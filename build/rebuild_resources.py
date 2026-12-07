@@ -219,8 +219,11 @@ def build_nodes(blocks, page_title: str):
             continue
         if tk[0] == "name_or_section":
             j = sig(i + 1)
-            nxt = toks[j][0] if j is not None else None
-            if nxt in ("field", "table", "level") and not in_level:
+            nxt = toks[j] if j is not None else None
+            if (nxt is not None and nxt[0] == "field" and nxt[1] in ENTRY_FIELDS
+                    and not in_level):
+                entry_starts.append((i, tk[1]))
+            elif nxt is not None and nxt[0] in ("table", "level") and not in_level:
                 entry_starts.append((i, tk[1]))
             continue
         if tk[0] == "para" and is_name_like(tk[1]) and not in_level:
@@ -239,11 +242,63 @@ def build_nodes(blocks, page_title: str):
     cur_section_depth = 0
 
     def price_like(v):
+        """只有「支線字母＋分數」「XP」「含分」才算價格；純數字多是屬性／效果值。"""
         v = v.strip()
         if not v:
             return False
+        if not re.search(r"[DCBAS]{1,3}\s*\+|\d+\s*[xX]\s*[pP]|分|ＸＰ|XP", v):
+            return False
         p, _, _ = v4.parse_price(v)
         return bool(p)
+
+    # 頁首共通說明提到的名稱（如「能量池『炁』」）→ 後面的同名區塊掛回條目層
+    pre_text = []
+    for tk in toks:
+        if tk[0] == "level":
+            break
+        if tk[0] == "field" and tk[1] == "能量池":
+            pre_text.append(tk[2])
+        elif tk[0] in ("para", "branch"):
+            pre_text.append(tk[1])
+    common_names = set()
+    for nm in re.findall(r"[「『“]([^」』”]{1,10})[」』”]", "".join(pre_text)):
+        common_names.add(nm.strip())
+    for tk in toks:
+        if tk[0] == "field" and tk[1] == "能量池":
+            for nm in re.split(r"[，,、/]", tk[2]):
+                nm = nm.strip()
+                if 2 <= len(nm) <= 10:
+                    common_names.add(nm)
+        elif tk[0] == "field" and tk[1] == "技能樹":
+            for nm in re.split(r"[，,、/]", tk[2].replace("開啓", "").replace("開啟", "")):
+                nm = nm.strip()
+                if 2 <= len(nm) <= 12:
+                    common_names.add(nm)
+    seen_level = False
+
+    SUFFIXES = ("技能樹", "能量池", "系列", "列表")
+
+    def _is_common(nm):
+        nm = nm.strip()
+        if nm in common_names:
+            return True
+        for c in common_names:
+            if len(c) >= 2 and nm.endswith(c):
+                return True
+            if len(nm) >= 3 and nm and nm in c:
+                return True
+        # 同一後綴時比對前段（地仙技能樹 vs 地仙道技能樹）
+        for suf in SUFFIXES:
+            if not nm.endswith(suf):
+                continue
+            a = nm[: -len(suf)]
+            for c in common_names:
+                if not c.endswith(suf):
+                    continue
+                b = c[: -len(suf)]
+                if a and b and (a.startswith(b) or b.startswith(a)):
+                    return True
+        return False
 
     for i, tk in enumerate(toks):
         kind = tk[0]
@@ -295,13 +350,19 @@ def build_nodes(blocks, page_title: str):
                 elif tk[1].strip() != page_title:
                     nodes.append(Node("para", 0, tk[1]))
                 continue
-            base = cur_base_depth if cur_base_depth > entry_depth else entry_depth
-            depth = min(base + 1, 6)
+            _nm = tk[1].strip()
+            if (seen_level and _is_common(_nm)
+                    and not any(t[0] == "level" for t in toks[i + 1:])):
+                depth = min(entry_depth + 1, 6)
+            else:
+                base = cur_base_depth if cur_base_depth > entry_depth else entry_depth
+                depth = min(base + 1, 6)
             nodes.append(Node("h", depth, tk[1]))
             cur_section_depth = depth
             last_h = depth
             continue
         if kind == "level":
+            seen_level = True
             title = tk[1]
             depth = level_depth
             nodes.append(Node("h", depth, title))
@@ -311,6 +372,14 @@ def build_nodes(blocks, page_title: str):
             continue
         if kind == "branch":
             name, val = tk[1], tk[2]
+            _nm0 = name.strip()
+            if (seen_level and _is_common(_nm0)
+                    and not any(t[0] == "level" for t in toks[i + 1:])):
+                depth = min(entry_depth + 1, 6)
+                nodes.append(Node("h", depth, name))
+                if val:
+                    nodes.append(Node("para", 0, val))
+                continue
             if price_like(val):
                 nodes.append(Node("h", min((cur_section_depth or cur_base_depth) + 1, 6), name))
                 nodes.append(Node("field", 0, "價格", val))
