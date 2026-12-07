@@ -1,0 +1,413 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""2.34 資源書重建（v5）。
+
+與 v4 抽取器的差別：
+  - 以「原始 HTML 區塊順序」為準，不做跨段落重排
+  - 保留 <table>，輸出為 Markdown 表格（列欄對應不變）
+  - 依 3.26 的閱讀節奏分層：頁 → 條目 → 等級 → 能力／分支 → 子項
+  - 不使用「其他標籤」概括可辨識的結構
+
+輸出為 Markdown；來源永遠是 Resource/資源/**/index.html。
+"""
+from __future__ import annotations
+
+import argparse
+import io
+import json
+import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import extract_v4 as v4  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+RES = ROOT / "Resource"
+SECTIONS = ["資源"]
+
+# ---------------------------------------------------------------- 區塊切分
+
+TABLE_RE = re.compile(r"(?is)<table\b.*?</table>")
+BLOCK_RE = re.compile(r"(?is)<table\b.*?</table>|</p\s*>")
+SEP_RE = re.compile(r"^[=\-—_]{6,}$")
+LABEL_RE = re.compile(r"^([^：:]{1,14})[：:]\s*(.*)$", re.S)
+
+LEVEL_PATTERNS = [
+    re.compile(r"^(?P<head>[DCBAS]{1,3})\s*級\s*[：:]?\s*(?P<rest>.*)$"),
+    re.compile(r"^(?P<head>第[一二三四五六七八九十百]+層)\s*[：:]?\s*(?P<rest>.*)$"),
+    re.compile(r"^(?P<head>\d+\s*(?:[~～\-]\s*\d+)?\s*級)\s*[：:]?\s*(?P<rest>.*)$"),
+]
+
+SENTENCE_END = "。！？；"
+SECTION_MARKS = ("*", "※", "◎", "●")
+ENTRY_FIELDS = {"本質", "價格", "分類", "前提", "描述", "體積", "特性", "能量池", "技能樹"}
+
+
+def table_rows(html: str):
+    """<table> → [[cell, ...], ...]；合併儲存格以空字串補齊，保持欄位對應。"""
+    rows = []
+    for tr in re.findall(r"(?is)<tr\b.*?</tr>", html):
+        cells = []
+        for m in re.finditer(r"(?is)<t([dh])\b([^>]*)>(.*?)</t\1>", tr):
+            attrs, inner = m.group(2), m.group(3)
+            span = 1
+            cs = re.search(r'colspan\s*=\s*"?(\d+)', attrs, re.I)
+            if cs:
+                span = max(1, int(cs.group(1)))
+            cells.append(v4.plain(inner))
+            cells.extend([""] * (span - 1))
+        if any(c.strip() for c in cells):
+            rows.append(cells)
+    return rows
+
+
+def parse_blocks(html: str):
+    """原始 HTML → [('p', text) | ('table', rows)]，順序與原文一致。"""
+    body = re.split(r"(?i)</head>", html, 1)[-1]
+    out = []
+    pos = 0
+    for m in BLOCK_RE.finditer(body):
+        chunk = body[pos:m.start()]
+        if m.group(0).lower().startswith("<table"):
+            out.append(("table", table_rows(m.group(0))))
+        else:
+            t = v4.plain(chunk)
+            if t:
+                for piece in v4._split_para(t):
+                    if piece:
+                        out.append(("p", piece))
+        pos = m.end()
+    tail = v4.plain(body[pos:])
+    if tail:
+        for piece in v4._split_para(tail):
+            if piece:
+                out.append(("p", piece))
+    return out
+
+
+# ---------------------------------------------------------------- 語意判讀
+
+def looks_like_sentence(t: str) -> bool:
+    if t.endswith(SENTENCE_END):
+        return True
+    if len(t) > 24 and len(re.findall(r"[，。；：！？]", t)) >= 2:
+        return True
+    return False
+
+
+def level_of(t: str):
+    s = t.strip()
+    for idx, pat in enumerate(LEVEL_PATTERNS):
+        m = pat.match(s)
+        if m:
+            head = m.group("head").strip()
+            rest = (m.group("rest") or "").strip()
+            # 純數字開頭但其實是散文（如 "1. 天仙"）不算等級
+            if re.match(r"^\d", head) and rest.startswith("."):
+                return None
+            if idx == 0:
+                head = head + " 級"
+            return head, rest
+    return None
+
+
+def classify(text: str):
+    t = text.strip()
+    if not t:
+        return None
+    if SEP_RE.match(t):
+        return ("sep",)
+    lv = level_of(t)
+    if lv:
+        return ("level", t.rstrip("：:").strip(), lv[1])
+    m = LABEL_RE.match(t)
+    if m:
+        lab, val = m.group(1).strip(), m.group(2).strip()
+        lab_clean = lab.lstrip("".join(SECTION_MARKS)).strip()
+        if v4.is_field_label(lab_clean):
+            return ("field", lab_clean, val)  # 保留原標籤，不改成別名
+        if not val:
+            return ("name_or_section", lab_clean)
+        if len(lab_clean) <= 16 and not looks_like_sentence(lab_clean):
+            return ("branch", lab_clean, val)
+        return ("para", t)
+    return ("para", t)
+
+
+def is_name_like(t: str) -> bool:
+    t = t.strip()
+    if not t or len(t) > 18:
+        return False
+    if re.search(r"[。！？；]", t):
+        return False
+    if t.endswith("："):
+        return False
+    # 價格或純數字不是名稱（避免把 "D+300"、"1000" 當條目名吃掉）
+    if re.fullmatch(r"[\d\s.,]+", t):
+        return False
+    if v4.parse_price(t)[0]:
+        return False
+    return True
+
+
+# ---------------------------------------------------------------- 結構化
+
+class Node:
+    """輸出節點：('h', depth, text) / ('field', label, value) / ('para', t) / ('table', rows) / ('sep',)"""
+
+    def __init__(self, kind, depth=0, a="", b=""):
+        self.kind, self.depth, self.a, self.b = kind, depth, a, b
+
+    def __repr__(self):
+        return f"{self.kind}:{self.depth}:{self.a[:20]}"
+
+
+def build_nodes(blocks, page_title: str):
+    toks = []
+    for kind, payload in blocks:
+        if kind == "table":
+            toks.append(("table", payload))
+        else:
+            c = classify(payload)
+            if c:
+                toks.append(c)
+
+    # --- 先判斷條目起點 ---
+    def sig(i):
+        for j in range(i, len(toks)):
+            if toks[j][0] != "sep":
+                return j
+        return None
+
+    entry_starts = []          # (index, name)
+    in_level = False
+    for i, tk in enumerate(toks):
+        if tk[0] == "sep":
+            in_level = False
+            continue
+        if tk[0] == "level":
+            in_level = True
+            continue
+        if tk[0] == "name_or_section":
+            j = sig(i + 1)
+            nxt = toks[j][0] if j is not None else None
+            if nxt in ("field", "table", "level") and not in_level:
+                entry_starts.append((i, tk[1]))
+            continue
+        if tk[0] == "para" and is_name_like(tk[1]) and not in_level:
+            j = sig(i + 1)
+            nxt = toks[j][0] if j is not None else None
+            if nxt == "field":
+                entry_starts.append((i, tk[1]))
+
+    multi = len(entry_starts) > 1
+    entry_depth = 2 if multi else 1
+    level_depth = entry_depth + 1
+
+    nodes = [Node("h", 1, page_title)]
+    last_h = 1
+    cur_base_depth = entry_depth
+    cur_section_depth = 0
+
+    def price_like(v):
+        v = v.strip()
+        if not v:
+            return False
+        p, _, _ = v4.parse_price(v)
+        return bool(p)
+
+    for i, tk in enumerate(toks):
+        kind = tk[0]
+        if kind == "sep":
+            cur_section_depth = 0
+            if nodes and nodes[-1].kind != "sep":
+                nodes.append(Node("sep"))
+            continue
+        if kind == "table":
+            nodes.append(Node("table", 0, tk[1]))
+            continue
+        if kind == "field":
+            nodes.append(Node("field", 0, tk[1], tk[2]))
+            continue
+        if kind == "para":
+            start = [s for s in entry_starts if s[0] == i]
+            if start:
+                cur_base_depth = entry_depth
+                cur_section_depth = 0
+                last_h = entry_depth
+                if multi and tk[1].strip() != page_title:
+                    nodes.append(Node("h", entry_depth, tk[1]))
+                elif tk[1].strip() != page_title:
+                    if tk[1].strip() == page_title and all(n.kind != "h" or n.depth == 1 for n in nodes):
+                        continue
+                    nodes.append(Node("para", 0, tk[1]))
+                continue
+            j = sig(i + 1)
+            nxt = toks[j] if j is not None else None
+            if (is_name_like(tk[1]) and not re.search(r"\d", tk[1]) and nxt
+                    and nxt[0] == "field" and nxt[1] in ENTRY_FIELDS
+                    and last_h >= cur_base_depth + 1):
+                depth = min(max(last_h, cur_base_depth) + 1, 6)
+                nodes.append(Node("h", depth, tk[1]))
+                last_h = depth
+                continue
+            if tk[1].strip() == page_title and all(n.kind != "h" or n.depth == 1 for n in nodes):
+                continue
+            nodes.append(Node("para", 0, tk[1]))
+            continue
+        if kind == "name_or_section":
+            start = [s for s in entry_starts if s[0] == i]
+            if start:
+                cur_base_depth = entry_depth
+                cur_section_depth = 0
+                last_h = entry_depth
+                if multi and tk[1].strip() != page_title:
+                    nodes.append(Node("h", entry_depth, tk[1]))
+                elif tk[1].strip() != page_title:
+                    nodes.append(Node("para", 0, tk[1]))
+                continue
+            base = cur_base_depth if cur_base_depth > entry_depth else entry_depth
+            depth = min(base + 1, 6)
+            nodes.append(Node("h", depth, tk[1]))
+            cur_section_depth = depth
+            last_h = depth
+            continue
+        if kind == "level":
+            title = tk[1]
+            depth = level_depth
+            nodes.append(Node("h", depth, title))
+            last_h = depth
+            cur_base_depth = depth
+            cur_section_depth = 0
+            continue
+        if kind == "branch":
+            name, val = tk[1], tk[2]
+            if price_like(val):
+                nodes.append(Node("h", min((cur_section_depth or cur_base_depth) + 1, 6), name))
+                nodes.append(Node("field", 0, "價格", val))
+                continue
+            depth = min((cur_section_depth or cur_base_depth) + 1, 6)
+            nodes.append(Node("h", depth, name))
+            last_h = depth
+            if val:
+                nodes.append(Node("para", 0, val))
+            continue
+
+    return nodes, {"entries": len(entry_starts), "multi": multi}
+
+
+# ---------------------------------------------------------------- 輸出
+
+def render_md(nodes, source_rel: str) -> str:
+    out = []
+    prev_kind = None
+    for n in nodes:
+        if n.kind == "h":
+            if out:
+                out.append("")
+            out.append("#" * min(max(n.depth, 1), 6) + " " + n.a)
+            prev_kind = "h"
+        elif n.kind == "sep":
+            out.append("")
+            out.append("---")
+            out.append("")
+            prev_kind = "sep"
+        elif n.kind == "field":
+            line = f"{n.a}：{n.b}" if n.b else f"{n.a}："
+            out.append(line)
+            prev_kind = "field"
+        elif n.kind == "para":
+            if prev_kind in ("h", "sep", "table"):
+                out.append("")
+            out.append(n.a)
+            prev_kind = "para"
+        elif n.kind == "table":
+            rows = n.a
+            if not rows:
+                continue
+            width = max(len(r) for r in rows)
+            rows = [r + [""] * (width - len(r)) for r in rows]
+            if out and prev_kind not in ("h", "sep"):
+                out.append("")
+            out.append("| " + " | ".join(rows[0]) + " |")
+            out.append("|" + "|".join(["---"] * width) + "|")
+            for r in rows[1:]:
+                out.append("| " + " | ".join(r) + " |")
+            prev_kind = "table"
+
+    text = "\n".join(out)
+    text = re.sub(r"\n{3,}", "\n\n", text).strip() + "\n"
+    head = f"# {nodes[0].a}\n\n> 來源：`{source_rel}`\n\n"
+    return head + text.split("\n", 1)[1].lstrip("\n") if text.startswith("# ") else head + text
+
+
+def rebuild(rel: str, show_nodes=False):
+    p = RES / rel / "index.html"
+    if not p.is_file():
+        raise SystemExit(f"找不到 {p}")
+    html = io.open(p, encoding="utf-8").read()
+    blocks = parse_blocks(html)
+    title = rel.split("/")[-1]
+    nodes, info = build_nodes(blocks, title)
+    if show_nodes:
+        for n in nodes:
+            if n.kind == "table":
+                print("TABLE", len(n.a), "列")
+            elif n.kind == "field":
+                print(f'  {" " * n.depth}欄位 {n.a}：{n.b[:40]}')
+            elif n.kind == "h":
+                print(f'{"#" * n.depth} {n.a[:50]}')
+            elif n.kind == "para":
+                print(f'    · {n.a[:50]}')
+            else:
+                print("---")
+    return render_md(nodes, rel), info
+
+
+def all_pages():
+    pages = []
+    for dp, _, fs in __import__("os").walk(RES / "資源"):
+        if "index.html" in fs:
+            pages.append(str(Path(dp).relative_to(RES)).replace("\\", "/"))
+    return sorted(pages)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--path", help="單頁相對路徑，例如 資源/瞳術/六道輪迴眼")
+    ap.add_argument("--all", action="store_true", help="整理 資源/ 全部頁面")
+    ap.add_argument("--out", help="輸出資料夾（預設 build/v5-out）")
+    ap.add_argument("--dump", action="store_true", help="印出節點結構")
+    args = ap.parse_args()
+
+    outdir = Path(args.out) if args.out else ROOT / "build" / "v5-out"
+    if args.all:
+        pages = all_pages()
+        stats = []
+        for n, rel in enumerate(pages, 1):
+            md, info = rebuild(rel)
+            target = outdir / (rel + ".md")
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(md, encoding="utf-8")
+            stats.append((rel, len(md), info["entries"], info["multi"]))
+            if n % 100 == 0:
+                print(f"  {n}/{len(pages)}")
+        print(f"完成 {len(pages)} 頁 → {outdir}")
+        multi = sum(1 for s in stats if s[3])
+        print(f"  多條目頁 {multi}，單條目頁 {len(pages)-multi}，平均 {sum(s[1] for s in stats)//len(stats)} 字")
+        return
+
+    rel = args.path
+    md, info = rebuild(rel, show_nodes=args.dump)
+    if not args.dump:
+        target = outdir / (rel + ".md")
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(md, encoding="utf-8")
+        print(f"{rel} → {target}  ({len(md)} 字, 條目 {info['entries']})")
+    else:
+        print(f"\n=== 條目 {info['entries']}，多條目={info['multi']} ===")
+
+
+if __name__ == "__main__":
+    main()
