@@ -118,6 +118,9 @@ def classify(text: str):
         return None
     if SEP_RE.match(t):
         return ("sep",)
+    # 「D 級技能樹：」這類是群組標題，不是等級
+    if re.fullmatch(r"[DCBAS]{0,3}\s*級?[^：:]{0,8}技能樹\s*[：:]?", t):
+        return ("name_or_section", t.rstrip("：:").strip())
     lv = level_of(t)
     if lv:
         return ("level", t.rstrip("：:").strip(), lv[1])
