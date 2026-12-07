@@ -542,3 +542,34 @@ schannel: AcquireCredentialsHandle failed: SEC_E_NO_CREDENTIALS (0x8009030E)
 - 維護者已明確表示：**分工是「AI 做本地整理與 commit，維護者負責 push」**
 - 維護者曾因 Copilot 陷入「驗證循環」而中止資源規範化工作 —— **接手時應避免逐頁問答式逼近目標**，改用「先定義規格、再批次驗證、輸出報告」的方式
 - 維護者**想看作業過程** —— 曾主動要求把思考過程改用中文輸出。過程可見對維護者有價值，別只給結論。
+
+## 2026-12-07 第五批：資源語意修正與閱讀指南
+
+### 本輪完成
+
+| 項目 | 位置 |
+|---|---|
+| 六項維護者確認納入研究文件 | `work/rules-research/REFORM-STRUCTURES.md` 第十節 |
+| 資源結構修正（機殼 S 級名稱、機裝體分行、蟲族欄位、太陽提升） | `build/rebuild_resources.py`＋`md-v2/` |
+| 規則閱讀指南 | `RULES-READING-GUIDE.md`（README 第 0 節入口） |
+| 資源頁閱讀提示 | `md-v2/閱讀提示.md` |
+| 特性覆蓋與基因鎖×構裝體 | `work/rules-research/RULE-CROSS-STUDY.md` |
+| 原文筆誤與差異 | `work/rules-research/ORIGINAL-TEXT-ISSUES.md` |
+
+### 待辦（依優先序）
+
+1. **維護者裁定**：提升-X 是否有專屬通則（`RULE-CROSS-STUDY.md` A-3）；B 級機裝體能否開鎖（同檔 B-3）。
+2. **原文筆誤**：業子／量子射線名稱、等離子組件價格欄位、力場組件能耗引用（`ORIGINAL-TEXT-ISSUES.md`）。
+3. **呈現改善**：兌換摘要、互斥可視化（`REFORM-STRUCTURES.md` 第七節），需先討論再動。
+4. 其餘 98→0 頁已清空，維持 `verify_v5` 全綠即可。
+
+### 續接方式
+
+```bash
+python build/rebuild_resources.py --all --out md-v2
+python build/index_v5.py && python build/verify_v5.py --all
+python build/quality_audit.py && python build/stats.py
+python build/source_index.py && python build/verify_citations.py
+python build/reform_scan.py
+```
+

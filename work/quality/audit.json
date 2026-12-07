@@ -255,7 +255,7 @@
  },
  {
   "path": "資源/專長/建卡專長",
-  "entries": 4,
+  "entries": 5,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
@@ -281,7 +281,7 @@
  },
  {
   "path": "資源/專長/戰鬥系專長",
-  "entries": 22,
+  "entries": 34,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 4,
@@ -307,7 +307,7 @@
  },
  {
   "path": "資源/專長/缺陷、天賦和怪癖/天賦",
-  "entries": 4,
+  "entries": 8,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 4,
@@ -333,10 +333,10 @@
  },
  {
   "path": "資源/專長/缺陷、天賦和怪癖/缺陷",
-  "entries": 1,
-  "multi": false,
+  "entries": 4,
+  "multi": true,
   "heading_jumps": 0,
-  "max_depth": 3,
+  "max_depth": 4,
   "tables": [],
   "feature_listed": 0,
   "feature_headed": 0,
@@ -883,7 +883,7 @@
  },
  {
   "path": "資源/技藝/劍法_刀法/古之六劍",
-  "entries": 5,
+  "entries": 6,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
@@ -1490,7 +1490,7 @@
   "entries": 0,
   "multi": false,
   "heading_jumps": 0,
-  "max_depth": 2,
+  "max_depth": 3,
   "tables": [],
   "feature_listed": 0,
   "feature_headed": 0,
@@ -2033,10 +2033,10 @@
  },
  {
   "path": "資源/技藝/特殊招式/箜篌曲",
-  "entries": 2,
+  "entries": 7,
   "multi": true,
   "heading_jumps": 0,
-  "max_depth": 3,
+  "max_depth": 2,
   "tables": [],
   "feature_listed": 0,
   "feature_headed": 0,
@@ -2530,7 +2530,7 @@
   "entries": 0,
   "multi": false,
   "heading_jumps": 0,
-  "max_depth": 1,
+  "max_depth": 2,
   "tables": [],
   "feature_listed": 0,
   "feature_headed": 0,
@@ -2631,10 +2631,10 @@
  },
  {
   "path": "資源/技藝/肉搏技藝/真釋迦擲象功",
-  "entries": 2,
+  "entries": 10,
   "multi": true,
   "heading_jumps": 0,
-  "max_depth": 2,
+  "max_depth": 3,
   "tables": [],
   "feature_listed": 0,
   "feature_headed": 0,
@@ -2699,7 +2699,7 @@
   "entries": 3,
   "multi": true,
   "heading_jumps": 0,
-  "max_depth": 2,
+  "max_depth": 3,
   "tables": [],
   "feature_listed": 0,
   "feature_headed": 0,
@@ -2972,7 +2972,7 @@
   "entries": 0,
   "multi": false,
   "heading_jumps": 0,
-  "max_depth": 1,
+  "max_depth": 2,
   "tables": [],
   "feature_listed": 0,
   "feature_headed": 0,
@@ -3771,7 +3771,7 @@
  },
  {
   "path": "資源/改造/特異本質改造/惡魔果實/超人系/幽靈果實",
-  "entries": 3,
+  "entries": 4,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
@@ -4164,10 +4164,10 @@
  },
  {
   "path": "資源/改造/特異本質改造/蟲族改造/基礎基因",
-  "entries": 30,
+  "entries": 31,
   "multi": true,
   "heading_jumps": 0,
-  "max_depth": 4,
+  "max_depth": 3,
   "tables": [],
   "feature_listed": 53,
   "feature_headed": 39,
@@ -4375,11 +4375,8 @@
   "max_depth": 4,
   "tables": [],
   "feature_listed": 6,
-  "feature_headed": 4,
-  "feature_unmatched": [
-   "詛咒之力特殊：無",
-   "雙一的蠟燭頭冠"
-  ],
+  "feature_headed": 6,
+  "feature_unmatched": [],
   "empty_entries": 0,
   "group_headings": 0
  },
@@ -4439,14 +4436,15 @@
  },
  {
   "path": "資源/改造/科技本質改造/人機改造/呼吸系統",
-  "entries": 2,
+  "entries": 5,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
   "tables": [],
-  "feature_listed": 10,
+  "feature_listed": 12,
   "feature_headed": 7,
   "feature_unmatched": [
+   "範圍抹殺",
    "能耗"
   ],
   "empty_entries": 0,
@@ -4454,15 +4452,16 @@
  },
  {
   "path": "資源/改造/科技本質改造/人機改造/循環系統",
-  "entries": 1,
-  "multi": false,
+  "entries": 6,
+  "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
   "tables": [],
-  "feature_listed": 13,
-  "feature_headed": 8,
+  "feature_listed": 22,
+  "feature_headed": 15,
   "feature_unmatched": [
    "月光",
+   "耗能",
    "能耗",
    "運動增強"
   ],
@@ -4471,35 +4470,35 @@
  },
  {
   "path": "資源/改造/科技本質改造/人機改造/插件",
-  "entries": 16,
+  "entries": 21,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
   "tables": [],
-  "feature_listed": 103,
-  "feature_headed": 18,
+  "feature_listed": 67,
+  "feature_headed": 37,
   "feature_unmatched": [
-   "X等於你的傳奇智力",
-   "不可豁免",
-   "並且獲得【高速5】效果。渦輪連打：你可以花費3點能源",
-   "並且當你受到近戰攻擊時",
-   "並獲得一個該技能上的所有專業。清醒：你不需要睡眠。",
-   "並超過目標的防禦附加成功數",
-   "以一個整輪動作",
-   "但不計入你正常的法術瞬發專長的上限內。這隻能儲存基於魔力爲能源的法術。"
+   "不確定之手",
+   "增幅",
+   "套裝",
+   "差價升級",
+   "本質改變",
+   "絕對防禦",
+   "耗能",
+   "能耗"
   ],
   "empty_entries": 0,
   "group_headings": 0
  },
  {
   "path": "資源/改造/科技本質改造/人機改造/消化系統",
-  "entries": 3,
+  "entries": 7,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
   "tables": [],
-  "feature_listed": 11,
-  "feature_headed": 7,
+  "feature_listed": 13,
+  "feature_headed": 9,
   "feature_unmatched": [
    "人工胃",
    "人機增強",
@@ -4514,41 +4513,32 @@
   "entries": 1,
   "multi": false,
   "heading_jumps": 0,
-  "max_depth": 1,
+  "max_depth": 2,
   "tables": [],
-  "feature_listed": 11,
-  "feature_headed": 0,
-  "feature_unmatched": [
-   "並可通過進入的體液分析基因。",
-   "人工生殖系統",
-   "免疫性病",
-   "分析人工生殖系統：無限制的性行爲",
-   "對性行爲的對象發生作用。對方視爲必然被命中但依然可以進行豁免如果同時安裝有人工皮膚和人工肌肉",
-   "就可以將外生殖器完全隱藏並收納",
-   "從外表上可以全然看不出。武器化：如果需要",
-   "感受強度可控。可以在器官內暗藏1支C級以下的任意藥劑"
-  ],
+  "feature_listed": 3,
+  "feature_headed": 3,
+  "feature_unmatched": [],
   "empty_entries": 0,
   "group_headings": 0
  },
  {
   "path": "資源/改造/科技本質改造/人機改造/神經系統",
-  "entries": 14,
+  "entries": 17,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
   "tables": [],
-  "feature_listed": 59,
-  "feature_headed": 40,
+  "feature_listed": 78,
+  "feature_headed": 54,
   "feature_unmatched": [
+   "上限突破",
    "單屬性上限突破",
+   "提升-人工腦",
+   "提升-機械心智",
    "提升-靈敏",
    "能耗",
-   "超載特殊：由於缺少3點屬性",
-   "超載特殊：由於缺少6點屬性",
    "進化神經",
-   "額外獲得1個特性。",
-   "額外獲得1個特性屬性疊加：本改造與位置爲“眼睛”的人機改造所提供的屬性加值相疊加。"
+   "黑暗視覺"
   ],
   "empty_entries": 0,
   "group_headings": 0
@@ -4568,39 +4558,37 @@
  },
  {
   "path": "資源/改造/科技本質改造/人機改造/義肢與義體",
-  "entries": 6,
+  "entries": 8,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 4,
   "tables": [],
-  "feature_listed": 16,
+  "feature_listed": 15,
   "feature_headed": 12,
   "feature_unmatched": [
-   "能耗",
-   "能耗特殊：由於缺少3點屬性",
-   "額外獲得1個特性。"
+   "能耗"
   ],
   "empty_entries": 0,
   "group_headings": 0
  },
  {
   "path": "資源/改造/科技本質改造/人機改造/運動系統",
-  "entries": 5,
+  "entries": 20,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
   "tables": [],
-  "feature_listed": 53,
-  "feature_headed": 22,
+  "feature_listed": 58,
+  "feature_headed": 29,
   "feature_unmatched": [
-   "並具有2點全能量抗力",
-   "人造肌肉",
    "提升―人造皮膚",
    "提升―人造肌肉",
    "提升―擬化",
    "提升―鋼筋鐵骨",
    "提升―鍊金骨骼",
-   "本質改變"
+   "耗能",
+   "能耗",
+   "高速移動"
   ],
   "empty_entries": 0,
   "group_headings": 0
@@ -4651,17 +4639,17 @@
   "heading_jumps": 0,
   "max_depth": 4,
   "tables": [],
-  "feature_listed": 69,
-  "feature_headed": 28,
+  "feature_listed": 47,
+  "feature_headed": 35,
   "feature_unmatched": [
-   "但是該移動動作只能用來移動",
    "信仰以爲盾",
-   "傳奇",
    "先鋒老兵靈能兄弟會",
-   "其也可以發動“正義狂熱”能力。",
-   "則可以每回合額外獲得一個移動動作",
    "反擊",
-   "天使降臨"
+   "帝皇的榮耀至上",
+   "憎恨巫術",
+   "正義狂熱",
+   "泰坦使者",
+   "無悔"
   ],
   "empty_entries": 0,
   "group_headings": 0
@@ -4701,17 +4689,13 @@
   "heading_jumps": 0,
   "max_depth": 4,
   "tables": [],
-  "feature_listed": 54,
+  "feature_listed": 33,
   "feature_headed": 27,
   "feature_unmatched": [
    "C+1000",
-   "上限爲爲4點。同時",
-   "以一個反射動作",
-   "你也可以將本能力帶來的所有屬性上的能量加值加在力量上（如消耗2點電力",
-   "你可以立即移動不超過你敏捷值/米。每移動1米",
-   "你失去敏捷帶來的閃避防禦。電力瞬移",
-   "你每有1點傳奇耐力則可以降低1點該傷害。",
-   "你的基礎移動速度增加10米"
+   "增幅",
+   "能耗",
+   "電力瞬移"
   ],
   "empty_entries": 0,
   "group_headings": 0
@@ -4785,7 +4769,7 @@
  },
  {
   "path": "資源/改造/科技本質改造/逆生命樹程序體：機殼",
-  "entries": 9,
+  "entries": 10,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 4,
@@ -5747,12 +5731,9 @@
   "max_depth": 3,
   "tables": [],
   "feature_listed": 13,
-  "feature_headed": 6,
+  "feature_headed": 9,
   "feature_unmatched": [
-   "加值轉換",
-   "暴力執法",
-   "精神抗性",
-   "賄賂"
+   "加值轉換"
   ],
   "empty_entries": 0,
   "group_headings": 0
@@ -5837,7 +5818,7 @@
  },
  {
   "path": "資源/物品/物品附魔與改造/特殊附魔",
-  "entries": 12,
+  "entries": 13,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 4,
@@ -5863,10 +5844,10 @@
  },
  {
   "path": "資源/物品/特異本質/A級以上輔助物品",
-  "entries": 1,
-  "multi": false,
+  "entries": 2,
+  "multi": true,
   "heading_jumps": 0,
-  "max_depth": 2,
+  "max_depth": 3,
   "tables": [],
   "feature_listed": 0,
   "feature_headed": 0,
@@ -5902,7 +5883,7 @@
  },
  {
   "path": "資源/物品/特異本質/C級武器",
-  "entries": 42,
+  "entries": 43,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
@@ -6008,7 +5989,7 @@
  },
  {
   "path": "資源/物品/特異本質/消耗品",
-  "entries": 64,
+  "entries": 68,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 4,
@@ -6034,7 +6015,7 @@
  },
  {
   "path": "資源/物品/特異本質/無支線輔助物品",
-  "entries": 40,
+  "entries": 41,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
@@ -6437,7 +6418,7 @@
  },
  {
   "path": "資源/物品/科技本質/輔助物品系列/D級輔助物品",
-  "entries": 14,
+  "entries": 15,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
@@ -6468,17 +6449,17 @@
   "heading_jumps": 0,
   "max_depth": 4,
   "tables": [],
-  "feature_listed": 35,
-  "feature_headed": 8,
+  "feature_listed": 32,
+  "feature_headed": 18,
   "feature_unmatched": [
-   "GUNDAM",
-   "人機一體化系統",
    "元氣【aura】轉換器",
-   "全周天屏幕",
-   "反中子干擾裝置",
    "對地特化",
    "對空特化",
-   "對艦特化"
+   "對艦特化",
+   "武器系統",
+   "翼騎兵變形",
+   "艦載機強化-日系",
+   "超級計算機"
   ],
   "empty_entries": 0,
   "group_headings": 0
@@ -6498,22 +6479,17 @@
  },
  {
   "path": "資源/物品/載具/B級機械類載具",
-  "entries": 20,
+  "entries": 21,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 4,
   "tables": [],
   "feature_listed": 34,
-  "feature_headed": 13,
+  "feature_headed": 27,
   "feature_unmatched": [
    "T-LINK-SYSTEM?FIELD",
-   "引力管",
-   "後燃推進",
-   "機體強化",
    "武器系統",
-   "相轉移裝甲",
-   "空天戰機",
-   "觀瞄系統"
+   "體積調整"
   ],
   "empty_entries": 0,
   "group_headings": 0
@@ -6533,22 +6509,22 @@
  },
  {
   "path": "資源/物品/載具/C級機械類載具",
-  "entries": 20,
+  "entries": 21,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 4,
   "tables": [],
-  "feature_listed": 103,
-  "feature_headed": 19,
+  "feature_listed": 47,
+  "feature_headed": 28,
   "feature_unmatched": [
-   "+1機動",
-   "+1硬度和無限動力源",
-   "+4護甲",
-   "也可以自行控制龍神丸",
-   "但是龍神丸攜帶的登龍劍視爲有對MS武器改造的版本。",
-   "使用技能時",
-   "傳送至龍神丸的額頭龍導口",
-   "光龍劍。"
+   "光龍劍。",
+   "多人駕駛系統；坦克底盤；履帶行走系統；比較簡單機械；機載武器系統",
+   "武器系統",
+   "炎龍拳",
+   "超天空幻龍波）",
+   "超龍雷拳",
+   "非封閉",
+   "額外招式（超飛龍拳"
   ],
   "empty_entries": 0,
   "group_headings": 0
@@ -6573,17 +6549,11 @@
   "heading_jumps": 0,
   "max_depth": 4,
   "tables": [],
-  "feature_listed": 74,
-  "feature_headed": 18,
+  "feature_listed": 41,
+  "feature_headed": 34,
   "feature_unmatched": [
-   "不會受到特別的懲罰",
-   "並且其加速度等同於它的最大速度",
-   "並能正常聽到周圍角色的談話",
-   "並非單純的動力",
-   "也能正常在封閉機器人中和外界交流。========================================================",
-   "以靈力提供的視覺成像",
-   "但惰性氣體泄漏緩慢",
-   "偵查系統"
+   "武器系統",
+   "非封閉"
   ],
   "empty_entries": 0,
   "group_headings": 0
@@ -6647,7 +6617,7 @@
  },
  {
   "path": "資源/物品/載具/無人機",
-  "entries": 12,
+  "entries": 13,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
@@ -6751,7 +6721,7 @@
  },
  {
   "path": "資源/物品/防具/魔幻輕甲",
-  "entries": 26,
+  "entries": 29,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 4,
@@ -6836,7 +6806,7 @@
  },
  {
   "path": "資源/物品/魔幻本質/C級武器",
-  "entries": 95,
+  "entries": 96,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 4,
@@ -6849,7 +6819,7 @@
  },
  {
   "path": "資源/物品/魔幻本質/C級魔法奇物",
-  "entries": 33,
+  "entries": 36,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
@@ -6901,7 +6871,7 @@
  },
  {
   "path": "資源/物品/魔幻本質/升級物品/其他升級物品",
-  "entries": 8,
+  "entries": 12,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 4,
@@ -6953,7 +6923,7 @@
  },
  {
   "path": "資源/物品/魔幻本質/智能神器/物品類智能神器",
-  "entries": 0,
+  "entries": 1,
   "multi": false,
   "heading_jumps": 0,
   "max_depth": 3,
@@ -6979,7 +6949,7 @@
  },
  {
   "path": "資源/物品/魔幻本質/概念武裝/事象兵器/、剣·ユキアネサ（雪女）",
-  "entries": 5,
+  "entries": 7,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
@@ -6992,7 +6962,7 @@
  },
  {
   "path": "資源/物品/魔幻本質/概念武裝/事象兵器/斬魔·鳴神",
-  "entries": 2,
+  "entries": 12,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
@@ -7005,10 +6975,10 @@
  },
  {
   "path": "資源/物品/魔幻本質/概念武裝/事象兵器/蛇雙·Ouroboros（銜尾蛇）",
-  "entries": 1,
-  "multi": false,
+  "entries": 8,
+  "multi": true,
   "heading_jumps": 0,
-  "max_depth": 2,
+  "max_depth": 3,
   "tables": [],
   "feature_listed": 0,
   "feature_headed": 0,
@@ -7018,7 +6988,7 @@
  },
  {
   "path": "資源/物品/魔幻本質/概念武裝/事象兵器/魔銃_ベルヴェルク（貝伯克）",
-  "entries": 7,
+  "entries": 9,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
@@ -7103,7 +7073,7 @@
  },
  {
   "path": "資源/物品/魔幻本質/消耗品/其他消耗品",
-  "entries": 24,
+  "entries": 25,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
@@ -7820,15 +7790,13 @@
   "entries": 0,
   "multi": false,
   "heading_jumps": 0,
-  "max_depth": 2,
+  "max_depth": 3,
   "tables": [],
   "feature_listed": 9,
-  "feature_headed": 5,
+  "feature_headed": 7,
   "feature_unmatched": [
    "快劍",
-   "攻防一體",
-   "瞬劍",
-   "靈活移動"
+   "瞬劍"
   ],
   "empty_entries": 0,
   "group_headings": 0
@@ -7853,11 +7821,9 @@
   "heading_jumps": 0,
   "max_depth": 3,
   "tables": [],
-  "feature_listed": 4,
-  "feature_headed": 3,
-  "feature_unmatched": [
-   "大師之威"
-  ],
+  "feature_listed": 9,
+  "feature_headed": 9,
+  "feature_unmatched": [],
   "empty_entries": 0,
   "group_headings": 0
  },
@@ -7934,10 +7900,10 @@
  },
  {
   "path": "資源/稱號/戰士類/幻獸騎士",
-  "entries": 1,
+  "entries": 0,
   "multi": false,
   "heading_jumps": 0,
-  "max_depth": 2,
+  "max_depth": 6,
   "tables": [],
   "feature_listed": 0,
   "feature_headed": 0,
@@ -9776,12 +9742,8 @@
   "max_depth": 3,
   "tables": [],
   "feature_listed": 5,
-  "feature_headed": 2,
-  "feature_unmatched": [
-   "槍械專精",
-   "重武器專攻",
-   "重武器精準"
-  ],
+  "feature_headed": 5,
+  "feature_unmatched": [],
   "empty_entries": 0,
   "group_headings": 0
  },
@@ -9844,9 +9806,12 @@
   "heading_jumps": 0,
   "max_depth": 3,
   "tables": [],
-  "feature_listed": 6,
-  "feature_headed": 6,
-  "feature_unmatched": [],
+  "feature_listed": 9,
+  "feature_headed": 7,
+  "feature_unmatched": [
+   "Oneshoot",
+   "onekill!"
+  ],
   "empty_entries": 0,
   "group_headings": 0
  },
@@ -10060,17 +10025,10 @@
   "heading_jumps": 0,
   "max_depth": 3,
   "tables": [],
-  "feature_listed": 14,
-  "feature_headed": 4,
+  "feature_listed": 7,
+  "feature_headed": 5,
   "feature_unmatched": [
-   "並且你在打坐恢復內力時",
-   "中級內力增強",
-   "你可以用反射動作啓動本能力。內功心法：根據你在D級時的選擇",
-   "恢復的數量翻倍。",
-   "持續時間與“中級內力增強”相同。內丹術：你以“中級內力增強”的能力每消耗2點內力換取1點你在使用本能力推動陽陰性武學時相關檢定的附加成功",
-   "持續時間與“中級內力增強”相同。太極心經：你的內力池上限再增加20點",
-   "提升――內功心法",
-   "提升――內功心法中級內力增強：你現在的極限屬性改爲6點屬性"
+   "提升――內功心法"
   ],
   "empty_entries": 0,
   "group_headings": 0
@@ -10389,10 +10347,10 @@
  },
  {
   "path": "資源/能量池/浩然之氣",
-  "entries": 0,
-  "multi": false,
+  "entries": 4,
+  "multi": true,
   "heading_jumps": 0,
-  "max_depth": 1,
+  "max_depth": 2,
   "tables": [],
   "feature_listed": 0,
   "feature_headed": 0,
@@ -10740,7 +10698,7 @@
  },
  {
   "path": "資源/能量池/魔力/法術列表/通用B級法術",
-  "entries": 45,
+  "entries": 52,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 3,
@@ -11279,14 +11237,9 @@
   "heading_jumps": 0,
   "max_depth": 3,
   "tables": [],
-  "feature_listed": 5,
-  "feature_headed": 1,
-  "feature_unmatched": [
-   "出血效應",
-   "分別獲得2點屬性和1個特性。",
-   "基因記憶特殊：由於沒有能量池和技能樹",
-   "自由奔跑"
-  ],
+  "feature_listed": 4,
+  "feature_headed": 4,
+  "feature_unmatched": [],
   "empty_entries": 0,
   "group_headings": 0
  },
@@ -12255,18 +12208,12 @@
   "entries": 0,
   "multi": false,
   "heading_jumps": 0,
-  "max_depth": 3,
+  "max_depth": 4,
   "tables": [],
   "feature_listed": 8,
-  "feature_headed": 1,
+  "feature_headed": 7,
   "feature_unmatched": [
-   "基質獨立頭腦",
-   "子彈時間",
-   "幻想映照現實",
-   "心勝於物",
-   "生物計算機",
-   "虛擬電腦",
-   "觀測改變現實"
+   "基質獨立頭腦"
   ],
   "empty_entries": 0,
   "group_headings": 0
@@ -13015,13 +12962,11 @@
   "entries": 1,
   "multi": false,
   "heading_jumps": 0,
-  "max_depth": 4,
+  "max_depth": 5,
   "tables": [],
-  "feature_listed": 7,
-  "feature_headed": 3,
+  "feature_listed": 10,
+  "feature_headed": 8,
   "feature_unmatched": [
-   "神威如獄",
-   "神恩如海",
    "鱗皮化龍――龍鱗鐵筋",
    "龍之精神丶龍魂加護丶鱗皮化龍"
   ],
@@ -13524,7 +13469,7 @@
  },
  {
   "path": "資源/血統/黑暗生物/妖怪/半妖",
-  "entries": 2,
+  "entries": 3,
   "multi": true,
   "heading_jumps": 0,
   "max_depth": 5,
@@ -13792,12 +13737,8 @@
   "max_depth": 6,
   "tables": [],
   "feature_listed": 13,
-  "feature_headed": 10,
-  "feature_unmatched": [
-   "刃之魔人",
-   "鋼之魂",
-   "黑暗生物"
-  ],
+  "feature_headed": 13,
+  "feature_unmatched": [],
   "empty_entries": 0,
   "group_headings": 0
  },
@@ -13893,11 +13834,8 @@
   "max_depth": 4,
   "tables": [],
   "feature_listed": 12,
-  "feature_headed": 8,
+  "feature_headed": 11,
   "feature_unmatched": [
-   "反哺",
-   "直感",
-   "通法",
    "黑暗生物"
   ],
   "empty_entries": 0,

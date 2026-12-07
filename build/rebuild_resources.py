@@ -67,22 +67,40 @@ def parse_blocks(html: str):
     body = re.split(r"(?i)</head>", html, 1)[-1]
     out = []
     pos = 0
+    FIELD_LIKE = re.compile(r"^(本質|價格|屬性|特性|特殊|前提|部位|描述|能量池|技能樹|先決條件|無限|分類|創作者|內容簡介)[：:]")
+    SEP_ONLY = re.compile(r"^[=＝\-—_]{6,}$")
+
     for m in BLOCK_RE.finditer(body):
         chunk = body[pos:m.start()]
         if m.group(0).lower().startswith("<table"):
             out.append(("table", table_rows(m.group(0))))
         else:
-            t = v4.plain(chunk)
-            if t:
-                for piece in v4._split_para(t):
-                    if piece:
-                        out.append(("p", piece))
+            lines = [v4.plain(x) for x in re.split(r"(?i)<br[^>]*>", chunk)]
+            lines = [x for x in lines if x]
+            # 只有「含欄位行」或「含分隔線」的 <br> 區塊才拆行，避免把一般段落切碎
+            if len(lines) >= 2 and (any(FIELD_LIKE.match(x) for x in lines)
+                                    or any(SEP_ONLY.match(x) for x in lines)):
+                for x in lines:
+                    out.append(("p", x))
+            else:
+                t = v4.plain(chunk)
+                if t:
+                    for piece in v4._split_para(t):
+                        if piece:
+                            out.append(("p", str(piece)))
         pos = m.end()
-    tail = v4.plain(body[pos:])
-    if tail:
-        for piece in v4._split_para(tail):
-            if piece:
-                out.append(("p", piece))
+    tail_html = body[pos:]
+    tl = [v4.plain(x) for x in re.split(r"(?i)<br[^>]*>", tail_html)]
+    tl = [x for x in tl if x]
+    if len(tl) >= 2 and (any(FIELD_LIKE.match(x) for x in tl) or any(SEP_ONLY.match(x) for x in tl)):
+        for x in tl:
+            out.append(("p", x))
+    else:
+        tail = v4.plain(tail_html)
+        if tail:
+            for piece in v4._split_para(tail):
+                if piece:
+                    out.append(("p", str(piece)))
     return out
 
 
@@ -139,7 +157,8 @@ def classify(text: str):
     if m:
         lab, val = m.group(1).strip(), m.group(2).strip()
         lab_clean = lab.lstrip("".join(SECTION_MARKS)).strip()
-        if v4.is_field_label(lab_clean) or lab_clean in ENTRY_FIELDS:
+        if (v4.is_field_label(lab_clean) or lab_clean in ENTRY_FIELDS
+                or lab_clean in ("顯性植入", "隱性植入", "部位", "先決條件", "無限")):
             return ("field", lab_clean, val)  # 保留原標籤，不改成別名
         if not val:
             return ("name_or_section", lab_clean)
@@ -264,11 +283,16 @@ def build_nodes(blocks, page_title: str):
 
     entry_starts = []          # (index, name)
     in_level = False
+    in_section = False
     for i, tk in enumerate(toks):
         if tk[0] == "sep":
             in_level = False
+            in_section = False
             continue
+        if tk[0] == "name_or_section":
+            in_section = True
         if tk[0] == "level":
+            in_section = False
             in_level = True
             continue
         if tk[0] == "name_or_section":
@@ -288,6 +312,24 @@ def build_nodes(blocks, page_title: str):
                     entry_starts.append((i, tk[1]))
                 elif level_group and nxt_tk[1] in STRONG_FIELDS:
                     entry_starts.append((i, tk[1]))
+
+    # 原文有「描述：隱藏的機殼內核－無神論」這種把名稱寫在描述欄位後的情況
+    for i, tk in enumerate(toks):
+        if tk[0] != "field" or tk[1] != "描述":
+            continue
+        val = tk[2].strip()
+        if val[:1] in ("\u201c", "\u2018", "\u300c", "\u300e", "\"", "'"):
+            continue          # 引號開頭是描述內容，不是資源名
+        core = re.sub(r"[（(][^）)]{1,40}[）)]\s*$", "", val).strip()
+        if not (2 <= len(core) <= 24) or re.search(r"[。，；！？：]", val):
+            continue
+        nxt = sig(i + 1)
+        if nxt is None:
+            continue
+        n = toks[nxt]
+        if n[0] == "field" and n[1] in ("屬性", "特性", "技能樹"):
+            toks[i] = ("para", val)
+            entry_starts.append((i, val))
 
     multi = len(entry_starts) > 1
     entry_depth = 3 if (group_flag or level_group) else (2 if multi else 1)
