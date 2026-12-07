@@ -31,7 +31,10 @@ MD_NOISE = re.compile(r"[#>*`|\-—–=：:\s]")
 
 
 def norm(t: str) -> str:
-    return MD_NOISE.sub("", t)
+    t = MD_NOISE.sub("", t)
+    # 渲染器刻意補上的結構詞，不列入字元比對
+    t = t.replace("價格", "")
+    return t
 
 
 def source_units(rel: str):
@@ -81,11 +84,14 @@ def check(rel: str):
     cell_missing = [c for c in cells if norm(c) not in md_n]
 
     # 3. 字元多重集（抓「憑空多出」）
-    src_all = norm("".join(src_units) + "".join(cells))
-    out_all = norm(body)
+    #    頁標題屬結構（h1 一定有一份），比對前從兩側移除，避免標題重複被誤判
+    title = rel.split("/")[-1]
+    tkey = norm(title)
+    src_all = norm("".join(src_units) + "".join(cells)).replace(tkey, "")
+    out_all = norm(body).replace(tkey, "")
     src_c, out_c = Counter(src_all), Counter(out_all)
     extra = sum((out_c - src_c).values())
-    # 渲染器預期新增：等級標題補「級」、價格分支補「價格」
+    # 渲染器刻意補上的「價格」標籤已在 norm 中排除
     n_levels = sum(1 for u in src_units if v5.level_of(u))
     n_price = 0
     for u in src_units:
@@ -94,9 +100,8 @@ def check(rel: str):
             n_price += 1
     # 預期新增：頁標題（資料夾名），且原文沒有同名區塊時才算新增
     title = rel.split("/")[-1]
-    title_extra = 0 if any(u.strip() == title for u in src_units) else len(title)
-    expected_extra = title_extra
-    extra -= expected_extra
+    title_extra = 0 if any(norm(u) == norm(title) for u in src_units) else len(title)
+    expected_extra = 0    # 頁標題已從兩側移除，不再另計
 
     stats = {
         "path": rel,

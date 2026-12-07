@@ -180,6 +180,31 @@ def build_nodes(blocks, page_title: str):
                 return j
         return None
 
+    # 第一段若與頁標題相同，視為頁標題本身（h1 已呈現），避免重複
+    def _flat(t):
+        return re.sub(r"\s+", "", t).strip().rstrip("：:")
+
+    _j0 = sig(0)
+    if _j0 is not None:
+        _tk = toks[_j0]
+        if _tk[0] in ("para", "name_or_section", "branch", "level"):
+            _t = _tk[1]
+            if _tk[0] == "branch":
+                _t = _tk[1] + "：" + _tk[2]
+            if _flat(_t) == _flat(page_title):
+                del toks[_j0]
+
+    # 群組標題：第一段為「X系列／X技能樹／X」且後面緊接分隔線 → 提升為 h2 群組，
+    # 之後的條目整體降一層，保留原文的從屬關係。
+    group_nodes = []
+    group_flag = False
+    _g = sig(0)
+    if _g is not None and toks[_g][0] == "name_or_section":
+        if _g + 1 < len(toks) and toks[_g + 1][0] == "sep":
+            group_nodes.append(Node("h", 2, toks[_g][1]))
+            del toks[_g]
+            group_flag = True
+
     entry_starts = []          # (index, name)
     in_level = False
     for i, tk in enumerate(toks):
@@ -202,10 +227,10 @@ def build_nodes(blocks, page_title: str):
                 entry_starts.append((i, tk[1]))
 
     multi = len(entry_starts) > 1
-    entry_depth = 2 if multi else 1
+    entry_depth = 3 if group_flag else (2 if multi else 1)
     level_depth = entry_depth + 1
 
-    nodes = [Node("h", 1, page_title)]
+    nodes = [Node("h", 1, page_title)] + group_nodes
     last_h = 1
     cur_base_depth = entry_depth
     cur_section_depth = 0
@@ -293,6 +318,14 @@ def build_nodes(blocks, page_title: str):
             if val:
                 nodes.append(Node("para", 0, val))
             continue
+
+    # 標題階層平滑：不允許一次跳超過一層（h2 直跳 h4）
+    prev = 1
+    for n in nodes:
+        if n.kind == "h":
+            if n.depth > prev + 1 and prev >= 1:
+                n.depth = prev + 1
+            prev = n.depth
 
     return nodes, {"entries": len(entry_starts), "multi": multi}
 
