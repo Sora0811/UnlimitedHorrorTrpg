@@ -80,7 +80,8 @@ v1 以 `p.startswith(("例", "舉例", "如：", "ST：", "玩家", …))` 判�
 | `rule_digest.py` | 以 `<p>` 正則解析並記錄 `<p>` 的 **UTF-8 位元組位移**（`[p12 @8539]`）；`<br>` 轉行；預設**全文不截斷**；截斷時顯示 `[截斷 85/210 字]`；新增 `--p N --context` 單段閱讀 |
 | `read_rules.py` | 預設全文；範例改為**標記** `[範例]` 而非刪除（`--skip-examples` 才略過）；檔尾印出段數／字數／標記數；`--topics` 只列小節 |
 | `source_index.py` | 完整索引（**不再截斷 40 條**）＋ `SUMMARY-INDEX.md` 摘要＋ `INDEX-STATS.json` 可重現統計；每列附位移 |
-| 分類工具 | 降為**檢索**：輸出全部命中與上下文，不給最終類別（見 `RULES-SUPPLEMENT-DRAFT-v2.md` 第七節） |
+| 分類工具 | 降為**檢索**：輸出全部命中與上下文，不給最終類別（見 `RULES-SUPPLEMENT-DRAFT-v3.md` 第六節） |
+| `rules_grep.py`（新增） | 跨規則／資源的關鍵字檢索：每筆附頁面、段號、UTF-8 位移與前後 N 段上下文；`--pages` 看分布、`--json` 輸出完整命中 |
 
 ## 四、可重現驗證
 
@@ -91,3 +92,21 @@ python build/read_rules.py 規則/戰鬥相關/偵測與定位 --limit 60  # 截
 ```
 
 修正後的統計：`work/rules-research/INDEX-STATS.json`（頁 64、段 10,347、索引 7,211、字 334,894）。
+
+## 五、三種閱讀模式（互相配合）
+
+| 模式 | 工具 | 用途 | 是否截斷 |
+|---|---|---|---|
+| 快速檢索 | `rules_grep.py <關鍵字>` | 這個詞在哪、出現幾次、上下文是什麼 | 不截斷；上下文預設前後 1 段 |
+| 摘要瀏覽 | `read_rules.py <頁> --topics`、`SUMMARY-INDEX.md` | 這頁有哪些小節、規模多大 | 不適用（只列標題） |
+| 完整閱讀 | `rule_digest.py <頁>`（預設全文）、`--p N` 單段 | 條件、例外、後續描述都在這裡 | 預設不截斷；有截斷必標示 |
+
+實測（本輪維護者確認的三項）：
+
+```bash
+python build/rules_grep.py 數據點數 --pages      # 11 處 / 1 頁（機殼）
+python build/rules_grep.py 武學推演 --pages      # 8 頁，每頁 1 處（標籤用法）
+python build/rules_grep.py 白刃等級數 --pages    # 24 處 / 5 頁（引用數值）
+```
+
+這三組結果正好對應三種性質：資源專屬機制、跨資源標籤、既有數值的引用寫法。
