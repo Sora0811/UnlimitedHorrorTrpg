@@ -208,6 +208,18 @@ def build_nodes(blocks, page_title: str):
             if c:
                 toks.append(c)
 
+    # 「名稱 價格」寫在同一行（如 墨麒麟 S+10000）→ 拆成名稱＋價格欄位
+    split_toks = []
+    for tk in toks:
+        if tk[0] == "para":
+            m = re.match(r"^(.{2,24}?)\s+([DCBAS]{1,2}\s*\+\s*\d+)\s*$", tk[1])
+            if m and is_name_like(m.group(1)):
+                split_toks.append(("para", m.group(1).strip()))
+                split_toks.append(("field", "價格", m.group(2).strip()))
+                continue
+        split_toks.append(tk)
+    toks = split_toks
+
     # 連續的編號/骰表項目合併為列表
     merged = []
     run = []

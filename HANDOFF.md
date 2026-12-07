@@ -573,3 +573,11 @@ python build/source_index.py && python build/verify_citations.py
 python build/reform_scan.py
 ```
 
+## 2026-12-07 第六批：階段性驗收
+
+- 驗收報告：`work/rules-research/ACCEPTANCE-REPORT.md`（15 頁抽查、六案例 30/30、全量統計、驗收紀錄）
+- 抽查工具：`build/acceptance_check.py`；回歸工具：`build/regression_cases.py`
+- 新增規則引用：`專用名詞` p88–p89「自相矛盾」通則（已寫入 `RULES-BASELINE.md` 第十二節）
+- 機裝體 B 級開鎖：**已確認無法開鎖**（`RULE-CROSS-STUDY.md` B-4）
+- 指南新增誤區 11（相近通則誤用）、12（忽略矛盾裁定）
+- 待改善：641 招式名未成標題、927 描述行誤成標題、機裝體技能樹節點為段落

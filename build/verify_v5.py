@@ -70,6 +70,10 @@ def check(rel: str):
             continue
         if norm(u) in md_n:
             continue
+        # 「名稱 價格」被拆成標題＋價格欄位時，只要兩部分都在就算保留
+        mp = re.match(r"^(.{2,24}?)\s+([DCBAS]{1,2}\s*\+\s*\d+)\s*$", u)
+        if mp and norm(mp.group(1)) in md_n and norm(mp.group(2)) in md_n:
+            continue
         m = re.match(r"^([^：:]{1,14})[：:]\s*(.*)$", u)
         if m:
             lab, val = norm(m.group(1)), norm(m.group(2))
