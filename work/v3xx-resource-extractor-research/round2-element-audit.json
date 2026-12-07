@@ -1,0 +1,57 @@
+{
+  "audit_version": "source-element-audit-0.1",
+  "source": {
+    "path": "D級輔助物品.htm",
+    "commit": "00184f92aa9157541169da607c647474287fb61a",
+    "sha256": "bf4fd8e5bcce709a56cf140eff3b88707403fabce39d1319051afbc001025842",
+    "byte_length": 157015
+  },
+  "html_body_element_counts": {
+    "body": 1,
+    "font": 598,
+    "o:p": 261,
+    "p": 266,
+    "span": 758
+  },
+  "candidate_boundary_relevant_tags": {
+    "a": 0,
+    "blockquote": 0,
+    "br": 0,
+    "caption": 0,
+    "div": 0,
+    "h1": 0,
+    "h2": 0,
+    "h3": 0,
+    "h4": 0,
+    "h5": 0,
+    "h6": 0,
+    "hr": 0,
+    "iframe": 0,
+    "img": 0,
+    "li": 0,
+    "object": 0,
+    "ol": 0,
+    "pre": 0,
+    "svg": 0,
+    "table": 0,
+    "tbody": 0,
+    "td": 0,
+    "tfoot": 0,
+    "th": 0,
+    "thead": 0,
+    "tr": 0,
+    "ul": 0
+  },
+  "ledger_block_tag_counts": {
+    "#comment": 6,
+    "p": 266
+  },
+  "ledger_nested_comment_marker_count": 5,
+  "checks": {
+    "source_p_count_matches_ledger_p_blocks": true,
+    "visible_nonwhitespace_text_outside_p_count": 0,
+    "nonwhitespace_text_inside_o_p_count": 10,
+    "source_hash_matches_ledger": true,
+    "unsupported_boundary_relevant_tags_present": []
+  }
+}

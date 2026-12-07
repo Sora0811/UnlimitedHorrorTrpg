@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0",
+  "item": {
+    "id": "uhtrpg-v326-r3-outcome-review-20261028",
+    "kind": "summary",
+    "project": "UHTrpg rulebook / V3.26 resource extractor research",
+    "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+    "task": "uhtrpg-v326-resource-extractor-research",
+    "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+    "stage": "round-3-small-field-trial",
+    "batch": "round3-samples-1-9-20",
+    "title": "第 3 輪五項人工裁決已記錄",
+    "summary": "已依 Work Review 匯出的五筆核准決定，為既有三筆樣本資料加入獨立人工裁決註記，並將可重用的提示／備註標籤處理方式及複合值保留規則寫入規格草案。A99 block 11 接續 block 10 的「供氧」特性；守衛崗哨 blocks 245–250 同屬 block 244「遙控」特性；A99 block 10 原始值不拆分；守衛崗哨 block 252 標註為「特性」且整段複合原文不拆分；「注意」「備註」「特殊」等同類提示標籤另列為物品特性，索引忽略。原始區塊逐段保留，並可追溯至 review ID。",
+    "validation": {
+      "status": "人工裁決已記錄；原型驗收仍未完成",
+      "completed": ["五筆 question 均有 approve 決定", "裁決以獨立附註加入，原始 machine extraction 與各 source block text_raw 保留", "提示／備註類標籤和 block 252 不拆分語意已寫入 SPEC_DRAFT.md"],
+      "not_verified": ["逐字元守恆", "第 3 輪抽取器確定性重跑", "完整 inline DOM 結構保存", "已確認規則之外的通用欄位語義"]
+    },
+    "nextSteps": "本次僅記錄既有人工決定；沒有重新執行抽取、修改抽取器或擴大研究。待你決定下一個工作範圍。",
+    "source": {
+      "uri": "file:///C:/Users/a2463/.codex/attachments/31caafa7-9a6a-44c4-86fd-254dfeb1788b/%E8%B2%BC%E4%B8%8A%E7%9A%84%E6%96%87%E5%AD%97.txt",
+      "label": "Work Review batch-review 匯出"
+    },
+    "related": [
+      {"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json", "label": "含人工裁決與逐區塊來源追溯的試抽紀錄"},
+      {"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md", "label": "更新後的第 3 輪人工核對報告"},
+      {"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/SPEC_DRAFT.md", "label": "加入已確認規則的規格草案"}
+    ],
+    "createdAt": "2026-10-28T00:00:00+08:00",
+    "reviewedSourceIds": [
+      "uhtrpg-v326-r3-q-a99-block11",
+      "uhtrpg-v326-r3-q-sentry-245-250",
+      "uhtrpg-v326-r3-q-special-labels",
+      "uhtrpg-v326-r3-q-a99-compound-value",
+      "uhtrpg-v326-r3-q-sentry-compound-stats"
+    ],
+    "reviewIds": [
+      "0128688f-ddc7-4a95-95af-3645926973ef",
+      "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+      "ce555d47-f2d3-4112-9de5-839ff7273da5",
+      "c632b5ff-e38c-4a28-a1a2-608568b64b98",
+      "965810b8-7e48-434b-a7c6-e837274769af"
+    ],
+    "trackingNote": "原提交的 item.id、questionId、project、task、stage、batch 均保留於原有檔案及 round3-field-trials.json；此為回報已記錄的裁決結果之新 summary item。"
+  }
+}

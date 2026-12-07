@@ -21,3 +21,6 @@ build/md-sample/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+__pycache__/
+*.pyc

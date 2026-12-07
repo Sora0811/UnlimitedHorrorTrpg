@@ -1,0 +1,218 @@
+[
+  {
+    "schemaVersion": "1.0",
+    "item": {
+      "id": "uhtrpg-v326-round3-summary",
+      "kind": "summary",
+      "project": "UHTrpg rulebook / V3.26 resource extractor research",
+      "task": "uhtrpg-v326-resource-extractor-research",
+      "stage": "round-3-small-field-trial",
+      "batch": "round3-samples-1-9-20",
+      "summary": "Round 0 source and permission gate, Round 1 ordered block ledger, Round 2 ledger audit and human-reviewed entry boundary candidates, and Round 3 three-item field trial are recorded. The selected entries contain 43 source blocks: each has an occurrence or unknown record; 36 occurrences and 7 unclassified blocks were retained. The 21-entry candidate list was initially human-checked without obvious split/merge or tail omissions. No further field decisions, full-page extraction, or final extractor schema are complete.",
+      "validation": {
+        "status": "partial",
+        "verified": ["Round 2 ledger rerun was byte-identical", "candidate boundaries received initial human review", "Round 3 selected-block accounting: 43 of 43 blocks represented"],
+        "not_verified": ["Round 3 deterministic rerun", "character-level conservation", "semantics of unknown blocks and specialized labels", "complete inline DOM preservation"]
+      },
+      "nextSteps": "Review the five separate decision items and the warnings. Keep Round 3 paused until human review; then decide whether to revise the sample extraction or define the next narrowly scoped validation step.",
+      "source": {
+        "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md",
+        "label": "Round 3 field trial report"
+      },
+      "related": [
+        {"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json", "label": "Per-block extraction results and provenance"},
+        {"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND2_ENTRY_CANDIDATES.md", "label": "Human-reviewed boundary candidates"},
+        {"uri": "https://github.com/qwe17283991/UHTrpg326/blob/00184f92aa9157541169da607c647474287fb61a/D%E7%B4%9A%E8%BC%94%E5%8A%A9%E7%89%A9%E5%93%81.htm", "label": "Fixed source page and commit"}
+      ],
+      "createdAt": "2026-10-28T00:00:00+08:00",
+      "trackingNote": "Research artifacts do not record a Codex task UUID. task is a stable producer key, not a claimed existing task ID."
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "item": {
+      "id": "uhtrpg-v326-r3-q-a99-block11",
+      "kind": "question",
+      "project": "UHTrpg rulebook / V3.26 resource extractor research",
+      "task": "uhtrpg-v326-resource-extractor-research",
+      "stage": "round-3-small-field-trial",
+      "batch": "round3-samples-1-9-20",
+      "questionId": "round3-a99-block11-relation",
+      "summary": "Decide how to relate A99呼吸面罩 block 11 to block 10 (供氧).",
+      "question": "Should block 11 be attached to the preceding 供氧 occurrence in block 10, retained as a separate unlabeled purchase option within the same item, or left unassociated until the source structure is reviewed further?",
+      "options": [
+        {"id": "attach-to-10", "label": "Attach to block 10 as continuation"},
+        {"id": "separate-option", "label": "Keep separate as an unlabeled purchase option"},
+        {"id": "leave-unassociated", "label": "Keep unknown and unassociated"}
+      ],
+      "reasoning": "The ledger records block 11 as unclassified because it has no label-colon prefix. It follows block 10 and begins with an alternative purchase statement; the extraction report explicitly leaves the relation unresolved.",
+      "validation": {"status": "not-run", "evidence": "ROUND3_FIELD_TRIALS.md; round3-field-trials.json, sample 1, blocks 10-11"},
+      "nextSteps": "Apply the chosen disposition only to this trial record after review; preserve the original block text either way.",
+      "source": {"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json", "label": "A99 sample, source blocks 10-11"},
+      "related": [{"uri": "https://github.com/qwe17283991/UHTrpg326/blob/00184f92aa9157541169da607c647474287fb61a/D%E7%B4%9A%E8%BC%94%E5%8A%A9%E7%89%A9%E5%93%81.htm", "label": "Fixed source page; see ledger block locators"}],
+      "createdAt": "2026-10-28T00:00:00+08:00",
+      "trackingNote": "task is a stable producer key because no existing Codex task UUID is present in the research artifacts."
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "item": {
+      "id": "uhtrpg-v326-r3-q-sentry-245-250",
+      "kind": "question",
+      "project": "UHTrpg rulebook / V3.26 resource extractor research",
+      "task": "uhtrpg-v326-resource-extractor-research",
+      "stage": "round-3-small-field-trial",
+      "batch": "round3-samples-1-9-20",
+      "questionId": "round3-sentry-245-250-relation",
+      "summary": "Decide whether guard post blocks 245-250 belong under 遙控 in block 244.",
+      "question": "Should the six unlabeled paragraphs in blocks 245-250 be represented as the continuation/content of the 遙控 section introduced in block 244, or retained as separate unknown blocks pending further structural evidence?",
+      "options": [
+        {"id": "attach-to-244", "label": "Associate blocks 245-250 with 遙控"},
+        {"id": "keep-unknown", "label": "Keep all six blocks unknown and unassociated"},
+        {"id": "partial-association", "label": "Review and associate only selected blocks"}
+      ],
+      "reasoning": "The six blocks immediately follow the 遙控 label block and are plausibly part of that section, but the existing trial marks each relation candidate-only. Their text is preserved individually; no parent relation was asserted.",
+      "validation": {"status": "not-run", "evidence": "ROUND3_FIELD_TRIALS.md; round3-field-trials.json, sample 20, blocks 244-250"},
+      "nextSteps": "Record any selected block-level association in review notes while retaining each original block and source locator.",
+      "source": {"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json", "label": "Guard post sample, source blocks 244-250"},
+      "related": [{"uri": "https://github.com/qwe17283991/UHTrpg326/blob/00184f92aa9157541169da607c647474287fb61a/D%E7%B4%9A%E8%BC%94%E5%8A%A9%E7%89%A9%E5%93%81.htm", "label": "Fixed source page; see ledger block locators"}],
+      "createdAt": "2026-10-28T00:00:00+08:00",
+      "trackingNote": "task is a stable producer key because no existing Codex task UUID is present in the research artifacts."
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "item": {
+      "id": "uhtrpg-v326-r3-q-special-labels",
+      "kind": "question",
+      "project": "UHTrpg rulebook / V3.26 resource extractor research",
+      "task": "uhtrpg-v326-resource-extractor-research",
+      "stage": "round-3-small-field-trial",
+      "batch": "round3-samples-1-9-20",
+      "questionId": "round3-special-label-treatment",
+      "summary": "Choose how to represent observed specialized labels before their semantic family is established.",
+      "question": "For labels such as 免疫毒氣 and 供氧 (A99 blocks 9-10), 刀鞘-specific labels (blocks 105-108), and 守衛崗哨 labels (blocks 242-244 and 251-254), should the trial keep each original label as an opaque specialized occurrence, or should any labels be assigned to an existing field family such as effect, rule section, restriction, or stat? If assigning, identify the label-to-family mappings; do not infer mappings for the remaining labels.",
+      "options": [
+        {"id": "preserve-raw-labels", "label": "Preserve all as raw specialized labels for now"},
+        {"id": "map-selected-labels", "label": "Map only labels explicitly identified in the review"},
+        {"id": "map-all-listed-labels", "label": "Assign a family to every listed label"}
+      ],
+      "reasoning": "Round 3 only established that these strings precede colons and retained their values. The report says their semantic role is provisional and does not prove that labels such as 免疫毒氣 or 注意 fit a shared category.",
+      "validation": {"status": "not-run", "evidence": "ROUND3_FIELD_TRIALS.md; round3-field-trials.json, samples 1, 9, and 20"},
+      "nextSteps": "If any mapping is selected, record it as a sample-specific reviewed interpretation; leave unselected labels unchanged and unnormalized.",
+      "source": {"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json", "label": "Specialized label occurrences and source blocks"},
+      "related": [{"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md", "label": "Round 3 interpretation limits"}],
+      "createdAt": "2026-10-28T00:00:00+08:00",
+      "trackingNote": "task is a stable producer key because no existing Codex task UUID is present in the research artifacts."
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "item": {
+      "id": "uhtrpg-v326-r3-q-a99-compound-value",
+      "kind": "question",
+      "project": "UHTrpg rulebook / V3.26 resource extractor research",
+      "task": "uhtrpg-v326-resource-extractor-research",
+      "stage": "round-3-small-field-trial",
+      "batch": "round3-samples-1-9-20",
+      "questionId": "round3-a99-block10-decomposition",
+      "summary": "Decide whether to split the multiple statements in A99 block 10 into sub-occurrences.",
+      "question": "For the 供氧 value in A99 block 10, which contains oxygen duration, canister cost, volume, weight, and replacement-action statements, should the trial retain one original labeled value or create separately traceable sub-occurrences while preserving that original value?",
+      "options": [
+        {"id": "retain-one-value", "label": "Retain one original value string"},
+        {"id": "split-with-parent", "label": "Add sub-occurrences linked to the preserved original value"},
+        {"id": "defer-splitting", "label": "Defer decomposition until a field-specific rule is evidenced"}
+      ],
+      "reasoning": "The existing extractor deliberately did not parse numbers, units, or multiple statements inside a value. The report records this as unproven rather than treating a successful label parse as semantic decomposition.",
+      "validation": {"status": "not-run", "evidence": "ROUND3_FIELD_TRIALS.md; round3-field-trials.json, sample 1, block 10"},
+      "nextSteps": "Any approved decomposition must retain the source block and full original value as the parent evidence.",
+      "source": {"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json", "label": "A99 sample, source block 10"},
+      "related": [{"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md", "label": "Round 3 field trial report"}],
+      "createdAt": "2026-10-28T00:00:00+08:00",
+      "trackingNote": "task is a stable producer key because no existing Codex task UUID is present in the research artifacts."
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "item": {
+      "id": "uhtrpg-v326-r3-q-sentry-compound-stats",
+      "kind": "question",
+      "project": "UHTrpg rulebook / V3.26 resource extractor research",
+      "task": "uhtrpg-v326-resource-extractor-research",
+      "stage": "round-3-small-field-trial",
+      "batch": "round3-samples-1-9-20",
+      "questionId": "round3-sentry-block252-decomposition",
+      "summary": "Decide whether guard post block 252 should remain one compound value or gain sub-occurrences.",
+      "question": "For 炮臺屬性 in guard post block 252, should 生命值、硬度、裝甲值 and the deployment-action sentence remain in the single original value, or should separately traceable sub-occurrences be added while retaining the full source string?",
+      "options": [
+        {"id": "retain-one-value", "label": "Retain one original value string"},
+        {"id": "split-with-parent", "label": "Add sub-occurrences linked to the preserved original value"},
+        {"id": "defer-splitting", "label": "Defer decomposition until a field-specific rule is evidenced"}
+      ],
+      "reasoning": "Round 3 explicitly kept the entire compound value as one occurrence and did not establish safe subfield boundaries or normalization rules.",
+      "validation": {"status": "not-run", "evidence": "ROUND3_FIELD_TRIALS.md; round3-field-trials.json, sample 20, block 252"},
+      "nextSteps": "If decomposition is approved, preserve the original value and provenance and add each interpreted part as a linked, reviewable occurrence.",
+      "source": {"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json", "label": "Guard post sample, source block 252"},
+      "related": [{"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md", "label": "Round 3 field trial report"}],
+      "createdAt": "2026-10-28T00:00:00+08:00",
+      "trackingNote": "task is a stable producer key because no existing Codex task UUID is present in the research artifacts."
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "item": {
+      "id": "uhtrpg-v326-r3-blocker-human-review",
+      "kind": "blocker",
+      "project": "UHTrpg rulebook / V3.26 resource extractor research",
+      "task": "uhtrpg-v326-resource-extractor-research",
+      "stage": "round-3-small-field-trial",
+      "batch": "round3-samples-1-9-20",
+      "summary": "Round 3 is explicitly paused pending human review; unresolved relationships and interpretation choices prevent treating the sample as semantically approved.",
+      "reasoning": "The trial report ends by awaiting human review and identifies unresolved blocks 11 and 245-250, provisional specialized-label semantics, and undecomposed compound values. Advancing to broader extraction before disposition would exceed the stated workflow gate.",
+      "validation": {"status": "blocked-pending-human-review", "blocked_scope": "next extraction/specification step", "current_artifacts": "remain reviewable"},
+      "nextSteps": "Resolve or explicitly defer the linked question items; then choose the next scope. This submission does not advance the workflow.",
+      "source": {"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md", "label": "Round 3 stop condition and unresolved items"},
+      "related": [{"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json", "label": "Trial records"}],
+      "createdAt": "2026-10-28T00:00:00+08:00",
+      "trackingNote": "task is a stable producer key because no existing Codex task UUID is present in the research artifacts."
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "item": {
+      "id": "uhtrpg-v326-r3-warning-ledger-flattening",
+      "kind": "warning",
+      "project": "UHTrpg rulebook / V3.26 resource extractor research",
+      "task": "uhtrpg-v326-resource-extractor-research",
+      "stage": "round-3-small-field-trial",
+      "batch": "round3-samples-1-9-20",
+      "summary": "The ordered ledger preserves paragraph text and locators but not a complete inline DOM tree; text flattening may hide markup boundaries relevant to later parsing.",
+      "reasoning": "Round 2 documented that inline span/font contents are flattened into paragraph text and that nested o:p text was captured in blocks 202-203 without preserving the inline tree. This is a future parsing risk; those nested blocks are outside the three Round 3 samples.",
+      "validation": {"status": "known-limitation", "scope": "ledger representation; not evidence of loss in the selected Round 3 blocks"},
+      "nextSteps": "Before relying on inline markup for semantics, inspect the source at the affected locator and decide whether the ledger needs an inline-node representation.",
+      "source": {"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND2_ENTRY_CANDIDATES.md", "label": "Documented inline-tree limitation"},
+      "related": [{"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND1_BLOCK_LEDGER.md", "label": "Ledger representation and limits"}],
+      "createdAt": "2026-10-28T00:00:00+08:00",
+      "trackingNote": "task is a stable producer key because no existing Codex task UUID is present in the research artifacts."
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "item": {
+      "id": "uhtrpg-v326-r3-warning-no-rerun",
+      "kind": "warning",
+      "project": "UHTrpg rulebook / V3.26 resource extractor research",
+      "task": "uhtrpg-v326-resource-extractor-research",
+      "stage": "round-3-small-field-trial",
+      "batch": "round3-samples-1-9-20",
+      "summary": "The Round 3 report does not establish a deterministic second run or character-level conservation; block accounting alone is not a semantic or exact-text pass.",
+      "reasoning": "ROUND3_FIELD_TRIALS.md records 43 of 43 selected blocks as occurrence or unknown, but explicitly says character-level conservation and deterministic rerun were not completed. Round 2 did establish a byte-identical rerun for the ledger, which does not establish Round 3 extractor repeatability.",
+      "validation": {"status": "not-run", "distinction": "Round 2 ledger rerun passed; Round 3 extraction rerun not established"},
+      "nextSteps": "If the reviewed sample is retained for implementation, add an explicitly scoped repeat-run and exact text reconstruction check before calling the field trial validated.",
+      "source": {"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md", "label": "Round 3 unproven checks"},
+      "related": [{"uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND1_BLOCK_LEDGER.md", "label": "Round 1/2 ledger verification context"}],
+      "createdAt": "2026-10-28T00:00:00+08:00",
+      "trackingNote": "task is a stable producer key because no existing Codex task UUID is present in the research artifacts."
+    }
+  }
+]

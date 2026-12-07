@@ -1,0 +1,5119 @@
+{
+  "ledger_version": "ordered-block-ledger-0.1",
+  "parser_version": "0.1.0",
+  "config": {
+    "body_only": true,
+    "block_tags": [
+      "blockquote",
+      "caption",
+      "div",
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "hr",
+      "img",
+      "li",
+      "ol",
+      "p",
+      "pre",
+      "table",
+      "td",
+      "th",
+      "tr",
+      "ul"
+    ],
+    "visible_text_policy": "preserve source text and entity spellings; text_visible is derived by HTML entity decoding",
+    "boundary_policy": "mark separator candidates only; do not split entries"
+  },
+  "source": {
+    "repository": "https://github.com/qwe17283991/UHTrpg326",
+    "commit": "00184f92aa9157541169da607c647474287fb61a",
+    "path": "D級輔助物品.htm",
+    "url": "https://github.com/qwe17283991/UHTrpg326/blob/00184f92aa9157541169da607c647474287fb61a/D%E7%B4%9A%E8%BC%94%E5%8A%A9%E7%89%A9%E5%93%81.htm",
+    "sha256": "bf4fd8e5bcce709a56cf140eff3b88707403fabce39d1319051afbc001025842",
+    "byte_length": 157015,
+    "encoding": "utf-8"
+  },
+  "summary": {
+    "ledger_block_count": 272,
+    "source_p_tag_count": 266,
+    "comment_marker_count": 11,
+    "warnings": []
+  },
+  "blocks": [
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 19,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: left; MARGIN: 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "=========================================================================================================== \n",
+      "text_visible": "=========================================================================================================== \n",
+      "block_index": 1
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 25,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "A99呼吸面罩（A99 aquata breather） ",
+      "text_visible": "A99呼吸面罩（A99 aquata breather） ",
+      "block_index": 2
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 28,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 3
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 31,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+200",
+      "text_visible": "價格：D+200",
+      "block_index": 4
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 36,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：頭盔（面具）",
+      "text_visible": "分類：頭盔（面具）",
+      "block_index": 5
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 39,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：1",
+      "text_visible": "體積：1",
+      "block_index": 6
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 42,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：1公斤",
+      "text_visible": "重量：1公斤",
+      "block_index": 7
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 45,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：A99呼吸器是一種能正好塞入絕地武士多功能腰帶的小型呼吸器。這種簡易的呼吸介面被設計為能向使用者提供可呼吸的氣體。 \n",
+      "text_visible": "描述：A99呼吸器是一種能正好塞入絕地武士多功能腰帶的小型呼吸器。這種簡易的呼吸介面被設計為能向使用者提供可呼吸的氣體。 \n",
+      "block_index": 8
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 49,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "免疫毒氣：佩戴者免疫吸入式毒素的影響。",
+      "text_visible": "免疫毒氣：佩戴者免疫吸入式毒素的影響。",
+      "block_index": 9
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 54,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "供氧：當你佩戴該物品時，無論身處何處都能正常呼吸。A99的迷你壓縮空氣罐能提供兩小時的氧氣，每瓶空氣罐10分，5瓶空氣罐的體積視為1點，5瓶空氣罐重量為0.1公斤，更換空氣罐是一個整輪動作。",
+      "text_visible": "供氧：當你佩戴該物品時，無論身處何處都能正常呼吸。A99的迷你壓縮空氣罐能提供兩小時的氧氣，每瓶空氣罐10分，5瓶空氣罐的體積視為1點，5瓶空氣罐重量為0.1公斤，更換空氣罐是一個整輪動作。",
+      "block_index": 10
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 63,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "或者你可以花費100分買一個體積為1，無限供氧的迷你壓縮空氣罐。 \n",
+      "text_visible": "或者你可以花費100分買一個體積為1，無限供氧的迷你壓縮空氣罐。 \n",
+      "block_index": 11
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 69,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "===========================================================================================================",
+      "text_visible": "===========================================================================================================",
+      "block_index": 12
+    },
+    {
+      "tag": "#comment",
+      "kind": "comment_marker",
+      "locator": {
+        "line": 71,
+        "column_1based": 132
+      },
+      "attributes": {
+        "comment": "EndFragment"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "non_visible_marker",
+      "text_raw": "",
+      "text_visible": "",
+      "block_index": 13
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 72,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: left; MARGIN: 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "單兵作戰護目鏡",
+      "text_visible": "單兵作戰護目鏡",
+      "block_index": 14
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 76,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: left; MARGIN: 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 15
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 80,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: left; MARGIN: 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 16
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 84,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: left; MARGIN: 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：頭盔",
+      "text_visible": "分類：頭盔",
+      "block_index": 17
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 88,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: left; MARGIN: 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：1",
+      "text_visible": "體積：1",
+      "block_index": 18
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 93,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: left; MARGIN: 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：0.2公斤",
+      "text_visible": "重量：0.2公斤",
+      "block_index": 19
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 98,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: left; MARGIN: 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：阿斯特拉制式單兵作戰護目鏡，可以為國際僱傭兵們提供最實時的作戰資訊。同時，加裝的輔助瞄準系統也大大提高了士兵的射擊精準度。",
+      "text_visible": "描述：阿斯特拉制式單兵作戰護目鏡，可以為國際僱傭兵們提供最實時的作戰資訊。同時，加裝的輔助瞄準系統也大大提高了士兵的射擊精準度。",
+      "block_index": 20
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 104,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: left; MARGIN: 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "夜視：佩戴者獲得黑暗視覺。",
+      "text_visible": "夜視：佩戴者獲得黑暗視覺。",
+      "block_index": 21
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 108,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: left; MARGIN: 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "未來火控模組：獲得同名模組系統。",
+      "text_visible": "未來火控模組：獲得同名模組系統。",
+      "block_index": 22
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 112,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: left; MARGIN: 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "輔助瞄準系統：佩戴本頭盔時，你在進行遠端攻擊時，你總是視作已經瞄準了5輪，這與其他同類能力疊加計算。",
+      "text_visible": "輔助瞄準系統：佩戴本頭盔時，你在進行遠端攻擊時，你總是視作已經瞄準了5輪，這與其他同類能力疊加計算。",
+      "block_index": 23
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 118,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: left; MARGIN: 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "耗能：每24小時消耗1枚標準能量電池，更換電池是1個整輪動作。",
+      "text_visible": "耗能：每24小時消耗1枚標準能量電池，更換電池是1個整輪動作。",
+      "block_index": 24
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 124,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: left; MARGIN: 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "===========================================================================================================",
+      "text_visible": "===========================================================================================================",
+      "block_index": 25
+    },
+    {
+      "tag": "#comment",
+      "kind": "comment_marker",
+      "locator": {
+        "line": 127,
+        "column_1based": 132
+      },
+      "attributes": {
+        "comment": "EndFragment"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "non_visible_marker",
+      "text_raw": "",
+      "text_visible": "",
+      "block_index": 26
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 128,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%; TEXT-AUTOSPACE: ideograph-numeric; TEXT-INDENT: 0pt; mso-pagination: none; mso-char-indent-count: 0.0000"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "人造尾",
+      "text_visible": "人造尾",
+      "block_index": 27
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 132,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: justify; TEXT-JUSTIFY: inter-ideograph; MARGIN: 0pt; LINE-HEIGHT: 150%; TEXT-AUTOSPACE: ideograph-numeric; TEXT-INDENT: 0pt; mso-pagination: none; mso-char-indent-count: 0.0000",
+        "align": "justify"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 28
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 139,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: justify; TEXT-JUSTIFY: inter-ideograph; MARGIN: 0pt; LINE-HEIGHT: 150%; TEXT-AUTOSPACE: ideograph-numeric; TEXT-INDENT: 0pt; mso-pagination: none; mso-char-indent-count: 0.0000",
+        "align": "justify"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 29
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 146,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: justify; TEXT-JUSTIFY: inter-ideograph; MARGIN: 0pt; LINE-HEIGHT: 150%; TEXT-AUTOSPACE: ideograph-numeric; TEXT-INDENT: 0pt; mso-pagination: none; mso-char-indent-count: 0.0000",
+        "align": "justify"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：外掛",
+      "text_visible": "分類：外掛",
+      "block_index": 30
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 153,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: justify; TEXT-JUSTIFY: inter-ideograph; MARGIN: 0pt; LINE-HEIGHT: 150%; TEXT-AUTOSPACE: ideograph-numeric; TEXT-INDENT: 0pt; mso-pagination: none; mso-char-indent-count: 0.0000",
+        "align": "justify"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：2",
+      "text_visible": "體積：2",
+      "block_index": 31
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 160,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: justify; TEXT-JUSTIFY: inter-ideograph; MARGIN: 0pt; LINE-HEIGHT: 150%; TEXT-AUTOSPACE: ideograph-numeric; TEXT-INDENT: 0pt; mso-pagination: none; mso-char-indent-count: 0.0000",
+        "align": "justify"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：10公斤",
+      "text_visible": "重量：10公斤",
+      "block_index": 32
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 167,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%; TEXT-AUTOSPACE: ideograph-numeric; TEXT-INDENT: 0pt; mso-pagination: none; mso-char-indent-count: 0.0000"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：這是一根由塑膠和金屬製造的尾巴。",
+      "text_visible": "描述：這是一根由塑膠和金屬製造的尾巴。",
+      "block_index": 33
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 173,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%; TEXT-AUTOSPACE: ideograph-numeric; TEXT-INDENT: 0pt; mso-pagination: none; mso-char-indent-count: 0.0000"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "效果：這根尾巴有連線脊椎的感測器，只要放置在尾骨部位就能如同真正的尾巴一般操控，可以用於卷取重量不超過15公斤的物體。",
+      "text_visible": "效果：這根尾巴有連線脊椎的感測器，只要放置在尾骨部位就能如同真正的尾巴一般操控，可以用於卷取重量不超過15公斤的物體。",
+      "block_index": 34
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 184,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%; TEXT-AUTOSPACE: ideograph-numeric; TEXT-INDENT: 0pt; mso-pagination: none; mso-char-indent-count: 0.0000"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "被本尾巴拿取的物品視為被持有。",
+      "text_visible": "被本尾巴拿取的物品視為被持有。",
+      "block_index": 35
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 188,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%; TEXT-AUTOSPACE: ideograph-numeric; TEXT-INDENT: 0pt; mso-pagination: none; mso-char-indent-count: 0.0000"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "這條尾巴不被判定為天生武器。",
+      "text_visible": "這條尾巴不被判定為天生武器。",
+      "block_index": 36
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 192,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%; TEXT-AUTOSPACE: ideograph-numeric; TEXT-INDENT: 0pt; mso-pagination: none; mso-char-indent-count: 0.0000"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "若你已經有尾巴了，則無法獲得本外掛。",
+      "text_visible": "若你已經有尾巴了，則無法獲得本外掛。",
+      "block_index": 37
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 196,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%; TEXT-AUTOSPACE: ideograph-numeric; TEXT-INDENT: 0pt; mso-pagination: none; mso-char-indent-count: 0.0000"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "============================================================================================= \n",
+      "text_visible": "============================================================================================= \n",
+      "block_index": 38
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 201,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [
+        {
+          "tag": "#comment",
+          "locator": {
+            "line": 201,
+            "column_1based": 59
+          },
+          "text_raw": "EndFragment"
+        }
+      ],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "反推式“彈簧”",
+      "text_visible": "反推式“彈簧”",
+      "block_index": 39
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 206,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 40
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 209,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 41
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 212,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：外掛（護臂/鞋襪）",
+      "text_visible": "分類：外掛（護臂/鞋襪）",
+      "block_index": 42
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 218,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：0.5公斤",
+      "text_visible": "重量：0.5公斤",
+      "block_index": 43
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 221,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：巨神公司在研發過程中被放棄的專案之一，其最初的設想是給戰士們在緊急時使用的反推助力裝置。但其最終評估的價值不如EXO外骨骼的噴氣裝置，輪迴之境將其技術吸納並進行了完善。",
+      "text_visible": "描述：巨神公司在研發過程中被放棄的專案之一，其最初的設想是給戰士們在緊急時使用的反推助力裝置。但其最終評估的價值不如EXO外骨骼的噴氣裝置，輪迴之境將其技術吸納並進行了完善。",
+      "block_index": 44
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 224,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "反推：當裝備者用對應位置的天生武器（拳掌/腿腳）攻擊命中目標後，裝備者可以消耗一個迅捷動作藉助產生的反作用力向反方向移動該次攻擊的最終成功數*1米，上限10米。",
+      "text_visible": "反推：當裝備者用對應位置的天生武器（拳掌/腿腳）攻擊命中目標後，裝備者可以消耗一個迅捷動作藉助產生的反作用力向反方向移動該次攻擊的最終成功數*1米，上限10米。",
+      "block_index": 45
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 236,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: left; MARGIN: 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "===========================================================================================================",
+      "text_visible": "===========================================================================================================",
+      "block_index": 46
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 240,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "六次元空間袋",
+      "text_visible": "六次元空間袋",
+      "block_index": 47
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 243,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 48
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 246,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 49
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 253,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：裝置（空間儲存裝置）",
+      "text_visible": "分類：裝置（空間儲存裝置）",
+      "block_index": 50
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 256,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：2",
+      "text_visible": "體積：2",
+      "block_index": 51
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 259,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：0.5公斤",
+      "text_visible": "重量：0.5公斤",
+      "block_index": 52
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 262,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：這個登山揹包看起來非常的普通，彷彿是隨手從地攤上買來的一般，但若你見到有人從裡面拿出任何東西都請別奇怪，因為這個揹包連線著六次元空間。不要計較六次元空間是什麼這個無趣的問題。",
+      "text_visible": "描述：這個登山揹包看起來非常的普通，彷彿是隨手從地攤上買來的一般，但若你見到有人從裡面拿出任何東西都請別奇怪，因為這個揹包連線著六次元空間。不要計較六次元空間是什麼這個無趣的問題。",
+      "block_index": 53
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 265,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "儲物：你可以將任何東西（除了生物）存入這個物品中，拿和取都是一個標準動作，前提只要你可以拿起該物品，這要求你拿起該物品後，依然為輕載。",
+      "text_visible": "儲物：你可以將任何東西（除了生物）存入這個物品中，拿和取都是一個標準動作，前提只要你可以拿起該物品，這要求你拿起該物品後，依然為輕載。",
+      "block_index": 54
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 272,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "揹包的開口可以無限擴大，因此不要糾結是否能裝的下一輛坦克這些小問題。",
+      "text_visible": "揹包的開口可以無限擴大，因此不要糾結是否能裝的下一輛坦克這些小問題。",
+      "block_index": 55
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 275,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "你無法將劇情物品放入。",
+      "text_visible": "你無法將劇情物品放入。",
+      "block_index": 56
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 278,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "===========================================================================================================",
+      "text_visible": "===========================================================================================================",
+      "block_index": 57
+    },
+    {
+      "tag": "#comment",
+      "kind": "comment_marker",
+      "locator": {
+        "line": 279,
+        "column_1based": 267
+      },
+      "attributes": {
+        "comment": "EndFragment"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "non_visible_marker",
+      "text_raw": "",
+      "text_visible": "",
+      "block_index": 58
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 283,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "模擬獸耳",
+      "text_visible": "模擬獸耳",
+      "block_index": 59
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 286,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 60
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 289,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 61
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 293,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：頭盔",
+      "text_visible": "分類：頭盔",
+      "block_index": 62
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 296,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "前提：無",
+      "text_visible": "前提：無",
+      "block_index": 63
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 299,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：1",
+      "text_visible": "體積：1",
+      "block_index": 64
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 302,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：0.5公斤",
+      "text_visible": "重量：0.5公斤",
+      "block_index": 65
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 305,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：這是一對安放在頭上的模擬獸耳，不管是看起來還是摸起來都跟真的一毛一樣。",
+      "text_visible": "描述：這是一對安放在頭上的模擬獸耳，不管是看起來還是摸起來都跟真的一毛一樣。",
+      "block_index": 66
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 308,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "情緒探測裝置：裝備後，本裝置會探測使用者大腦皮層的神經電訊號，根據情緒做出相應動作，這使得使用者在進行感受（察言觀色）的相關檢定時獲得1點附加成功。",
+      "text_visible": "情緒探測裝置：裝備後，本裝置會探測使用者大腦皮層的神經電訊號，根據情緒做出相應動作，這使得使用者在進行感受（察言觀色）的相關檢定時獲得1點附加成功。",
+      "block_index": 67
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 315,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "四聲道：不錯，擁有了它你就是四聲道猛漢了。裝備後，角色獲得靈敏聽覺，角色在調查（聆聽）檢定上獲得2點附加成功；當角色受到音波傷害時，額外受到2點傷害。",
+      "text_visible": "四聲道：不錯，擁有了它你就是四聲道猛漢了。裝備後，角色獲得靈敏聽覺，角色在調查（聆聽）檢定上獲得2點附加成功；當角色受到音波傷害時，額外受到2點傷害。",
+      "block_index": 68
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 323,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "DIY：角色可以自選耳朵樣式，包括但不限於野獸，獸人等。",
+      "text_visible": "DIY：角色可以自選耳朵樣式，包括但不限於野獸，獸人等。",
+      "block_index": 69
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 326,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "===========================================================================================================",
+      "text_visible": "===========================================================================================================",
+      "block_index": 70
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 328,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "蛛絲發射器",
+      "text_visible": "蛛絲發射器",
+      "block_index": 71
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 331,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 72
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 334,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "出自：《漫威蜘蛛俠》/《超凡蜘蛛俠》",
+      "text_visible": "出自：《漫威蜘蛛俠》/《超凡蜘蛛俠》",
+      "block_index": 73
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 337,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 74
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 341,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：裝置（手環）",
+      "text_visible": "分類：裝置（手環）",
+      "block_index": 75
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 344,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：1",
+      "text_visible": "體積：1",
+      "block_index": 76
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 347,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：忽略不計",
+      "text_visible": "重量：忽略不計",
+      "block_index": 77
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 350,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：蜘蛛俠皮特·帕克的最核心的小發明之一。",
+      "text_visible": "描述：蜘蛛俠皮特·帕克的最核心的小發明之一。",
+      "block_index": 78
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 353,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "配對：一個人一次性最多可裝備兩個蛛絲發射器（雙臂），哪怕你有更多的手臂。",
+      "text_visible": "配對：一個人一次性最多可裝備兩個蛛絲發射器（雙臂），哪怕你有更多的手臂。",
+      "block_index": 79
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 356,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "蛛絲：多個發射器可只消耗一個移動動作各發射出一根蛛絲，做出特殊的手勢，進行一次輕武器投擲攻擊檢定，若成功命中目標（任何物體，包括但不限於牆壁，樹枝，敵方單位，友方單位），則這次攻擊不造成傷害而是可以把自己拉到的目標的臨近位置，只能是你與目標的直線距離。（計算你所處位置的中心，以及目標位置的中心，然後進行連線，若連線穿越了任何障礙物，則你強制停留在障礙物靠近你原本位置的臨近位置，否則你可以到達指定目標的靠近你原本位置臨近位置），你可以和一個標準動作結合成為一次衝鋒攻擊，目標只要處於你所到達位置之後的觸及範圍即可，蛛絲的最大射程為25米。",
+      "text_visible": "蛛絲：多個發射器可只消耗一個移動動作各發射出一根蛛絲，做出特殊的手勢，進行一次輕武器投擲攻擊檢定，若成功命中目標（任何物體，包括但不限於牆壁，樹枝，敵方單位，友方單位），則這次攻擊不造成傷害而是可以把自己拉到的目標的臨近位置，只能是你與目標的直線距離。（計算你所處位置的中心，以及目標位置的中心，然後進行連線，若連線穿越了任何障礙物，則你強制停留在障礙物靠近你原本位置的臨近位置，否則你可以到達指定目標的靠近你原本位置臨近位置），你可以和一個標準動作結合成為一次衝鋒攻擊，目標只要處於你所到達位置之後的觸及範圍即可，蛛絲的最大射程為25米。",
+      "block_index": 80
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 365,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "蛛絲承重：單根蛛絲可承受總重量為100公斤的物體，蛛絲可承受的總重量可疊加。",
+      "text_visible": "蛛絲承重：單根蛛絲可承受總重量為100公斤的物體，蛛絲可承受的總重量可疊加。",
+      "block_index": 81
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 374,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "耗能：發射器內的蛛絲是由發射器內部的微型生產裝置合成的，需要消耗大型能量電池，每枚大型能量電池可以發射20發蛛絲，更換電池是1個整輪動作。",
+      "text_visible": "耗能：發射器內的蛛絲是由發射器內部的微型生產裝置合成的，需要消耗大型能量電池，每枚大型能量電池可以發射20發蛛絲，更換電池是1個整輪動作。",
+      "block_index": 82
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 379,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "===========================================================================================================",
+      "text_visible": "===========================================================================================================",
+      "block_index": 83
+    },
+    {
+      "tag": "#comment",
+      "kind": "comment_marker",
+      "locator": {
+        "line": 381,
+        "column_1based": 132
+      },
+      "attributes": {
+        "comment": "EndFragment"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "non_visible_marker",
+      "text_raw": "",
+      "text_visible": "",
+      "block_index": 84
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 382,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "脈衝",
+      "text_visible": "脈衝",
+      "block_index": 85
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 385,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 86
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 388,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 87
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 392,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：裝置（肩部掃描器）",
+      "text_visible": "分類：裝置（肩部掃描器）",
+      "block_index": 88
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 395,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：2",
+      "text_visible": "體積：2",
+      "block_index": 89
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 398,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：1公斤",
+      "text_visible": "重量：1公斤",
+      "block_index": 90
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 401,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：脈衝能幫助特工偵測出敵人的位置和其他可能被常人遺漏的資訊，也能癱瘓敵方的電子裝置。",
+      "text_visible": "描述：脈衝能幫助特工偵測出敵人的位置和其他可能被常人遺漏的資訊，也能癱瘓敵方的電子裝置。",
+      "block_index": 91
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 404,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "肩部：本物品佔用肩部裝備位。",
+      "text_visible": "肩部：本物品佔用肩部裝備位。",
+      "block_index": 92
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 408,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "掃描：本物品必須繫結在擁有“戰術地圖”的裝備或者盔甲上才可以使用，你可以用一個迅捷動作對你的敏感範圍內的環境進行脈衝掃描，系統會在你的“戰術地圖”上標記出各種可能的線索（包括但不限於隱藏的物品、暗門、機關、敵對單位、友方單位），這是一個基於雷達，C級科技本質的偵測手段，標記會持續5輪，隨後需要再一次進行脈衝掃描環境以進行標記。",
+      "text_visible": "掃描：本物品必須繫結在擁有“戰術地圖”的裝備或者盔甲上才可以使用，你可以用一個迅捷動作對你的敏感範圍內的環境進行脈衝掃描，系統會在你的“戰術地圖”上標記出各種可能的線索（包括但不限於隱藏的物品、暗門、機關、敵對單位、友方單位），這是一個基於雷達，C級科技本質的偵測手段，標記會持續5輪，隨後需要再一次進行脈衝掃描環境以進行標記。",
+      "block_index": 93
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 414,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "干擾：你可以用一個標準動作造成一次範圍為你的敏感範圍的電子脈衝，癱瘓一切除自己的裝備外的所有電子產品，這是一個C級的EMP力場效果，使用一次本效果將消耗8小時耗電量，EMP效果持續5輪。",
+      "text_visible": "干擾：你可以用一個標準動作造成一次範圍為你的敏感範圍的電子脈衝，癱瘓一切除自己的裝備外的所有電子產品，這是一個C級的EMP力場效果，使用一次本效果將消耗8小時耗電量，EMP效果持續5輪。",
+      "block_index": 94
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 421,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "耗能：每24小時就會消耗1枚大型能量電池，更換電池是5個整輪動作。",
+      "text_visible": "耗能：每24小時就會消耗1枚大型能量電池，更換電池是5個整輪動作。",
+      "block_index": 95
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 426,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "===========================================================================================================",
+      "text_visible": "===========================================================================================================",
+      "block_index": 96
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 429,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "“激流山姆”的刀鞘",
+      "text_visible": "“激流山姆”的刀鞘",
+      "block_index": 97
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 432,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 98
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 435,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 99
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 438,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "前提：需求力量6以上",
+      "text_visible": "前提：需求力量6以上",
+      "block_index": 100
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 442,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：裝置",
+      "text_visible": "分類：裝置",
+      "block_index": 101
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 445,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：3",
+      "text_visible": "體積：3",
+      "block_index": 102
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 448,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：3公斤",
+      "text_visible": "重量：3公斤",
+      "block_index": 103
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 451,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：山姆的刀鞘部位有一個扳機，可以將刀刃高速彈出，出鞘後恐怖的爆發力，將改造人的手臂以無與倫比的高速切下，來施展威力強大的拔刀術。",
+      "text_visible": "描述：山姆的刀鞘部位有一個扳機，可以將刀刃高速彈出，出鞘後恐怖的爆發力，將改造人的手臂以無與倫比的高速切下，來施展威力強大的拔刀術。",
+      "block_index": 104
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 460,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "耗能：每一次使用”加速扳機“需要消耗1塊大型標準能量電池，更換電池是一個整輪動作。",
+      "text_visible": "耗能：每一次使用”加速扳機“需要消耗1塊大型標準能量電池，更換電池是一個整輪動作。",
+      "block_index": 105
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 463,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "定製刀鞘：本裝置僅支援配套彎刀。",
+      "text_visible": "定製刀鞘：本裝置僅支援配套彎刀。",
+      "block_index": 106
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 468,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "懸掛裝置：本裝置不僅佔據彎刀的裝置位，同時佔據腰帶位，這使得本裝置無需持握。",
+      "text_visible": "懸掛裝置：本裝置不僅佔據彎刀的裝置位，同時佔據腰帶位，這使得本裝置無需持握。",
+      "block_index": 107
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 475,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "加速扳機：在拔出武器的回合額外支付一個迅捷動作，此回合內使用該武器進行近戰白刃攻擊時高速提升4點，破甲提升3點，並獲得3DP速度加值。",
+      "text_visible": "加速扳機：在拔出武器的回合額外支付一個迅捷動作，此回合內使用該武器進行近戰白刃攻擊時高速提升4點，破甲提升3點，並獲得3DP速度加值。",
+      "block_index": 108
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 480,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "=========================================================================================================== \n",
+      "text_visible": "=========================================================================================================== \n",
+      "block_index": 109
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 484,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "大型加速裝置",
+      "text_visible": "大型加速裝置",
+      "block_index": 110
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 487,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 111
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 490,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 112
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 493,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：護臂（佔用手腕裝備位）",
+      "text_visible": "分類：護臂（佔用手腕裝備位）",
+      "block_index": 113
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 497,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：2",
+      "text_visible": "體積：2",
+      "block_index": 114
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 500,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：8公斤",
+      "text_visible": "重量：8公斤",
+      "block_index": 115
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 503,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：你可以把它安裝在手臂上，發揮其功效。",
+      "text_visible": "描述：你可以把它安裝在手臂上，發揮其功效。",
+      "block_index": 116
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 506,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "能耗：每塊標準能量電池可使用10次，更換一枚電池是1個整輪動作。",
+      "text_visible": "能耗：每塊標準能量電池可使用10次，更換一枚電池是1個整輪動作。",
+      "block_index": 117
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 511,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "舞動雙拳：當你以雙手天生武器進行攻擊時，你可以以自由動作啟動，然後本次肉搏攻擊檢定獲得6DP器械加值以及2點附加成功。",
+      "text_visible": "舞動雙拳：當你以雙手天生武器進行攻擊時，你可以以自由動作啟動，然後本次肉搏攻擊檢定獲得6DP器械加值以及2點附加成功。",
+      "block_index": 118
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 516,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "===========================================================================================================",
+      "text_visible": "===========================================================================================================",
+      "block_index": 119
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 519,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "液體金屬頭盔",
+      "text_visible": "液體金屬頭盔",
+      "block_index": 120
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 522,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 121
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 525,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 122
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 528,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：頭盔",
+      "text_visible": "分類：頭盔",
+      "block_index": 123
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 531,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：2",
+      "text_visible": "體積：2",
+      "block_index": 124
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 534,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：1公斤",
+      "text_visible": "重量：1公斤",
+      "block_index": 125
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 537,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：利用液體金屬機器人制造技術所發展出的頭盔，除了對頭部起到保護作用外，還能隨使用者心意，瞬間讓使用者一輪內改變成另外一個人的外貌。",
+      "text_visible": "描述：利用液體金屬機器人制造技術所發展出的頭盔，除了對頭部起到保護作用外，還能隨使用者心意，瞬間讓使用者一輪內改變成另外一個人的外貌。",
+      "block_index": 126
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 540,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "改變外貌：穿戴者在進行掩飾（易容）的檢定時，獲得6DP器械加值。",
+      "text_visible": "改變外貌：穿戴者在進行掩飾（易容）的檢定時，獲得6DP器械加值。",
+      "block_index": 127
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 550,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "未來火控模組：獲得同名模組系統。",
+      "text_visible": "未來火控模組：獲得同名模組系統。",
+      "block_index": 128
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 553,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "紅外雷達：穿戴者獲得D級科技本質的偵查能力，獲得黑暗視覺。",
+      "text_visible": "紅外雷達：穿戴者獲得D級科技本質的偵查能力，獲得黑暗視覺。",
+      "block_index": 129
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 560,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "通訊器：獲得同名通訊器。",
+      "text_visible": "通訊器：獲得同名通訊器。",
+      "block_index": 130
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 563,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "耗能：每48小時消耗1枚大型能量電池，更換電池是一個整輪動作。",
+      "text_visible": "耗能：每48小時消耗1枚大型能量電池，更換電池是一個整輪動作。",
+      "block_index": 131
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 566,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "=========================================================================================================== \n",
+      "text_visible": "=========================================================================================================== \n",
+      "block_index": 132
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 570,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "戰地網路頭盔",
+      "text_visible": "戰地網路頭盔",
+      "block_index": 133
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 573,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 134
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 576,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 135
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 579,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：頭盔",
+      "text_visible": "分類：頭盔",
+      "block_index": 136
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 582,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：2",
+      "text_visible": "體積：2",
+      "block_index": 137
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 585,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：1公斤",
+      "text_visible": "重量：1公斤",
+      "block_index": 138
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 588,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "未來火控模組：獲得同名模組系統。",
+      "text_visible": "未來火控模組：獲得同名模組系統。",
+      "block_index": 139
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 591,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "頭部防禦：針對頸部以上的特定部位打擊，目標承受的特定部位減值增加6點。",
+      "text_visible": "頭部防禦：針對頸部以上的特定部位打擊，目標承受的特定部位減值增加6點。",
+      "block_index": 140
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 595,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "戰術地圖：可以探測以你為中心，半徑1000米範圍的平面地圖，這是一個C級別的科技本質偵查能力。若你隊友中有人也擁有本頭盔，則你們可以聯網，你可以看到他的戰術地圖。",
+      "text_visible": "戰術地圖：可以探測以你為中心，半徑1000米範圍的平面地圖，這是一個C級別的科技本質偵查能力。若你隊友中有人也擁有本頭盔，則你們可以聯網，你可以看到他的戰術地圖。",
+      "block_index": 141
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 603,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "通訊器：獲得同名通訊器。",
+      "text_visible": "通訊器：獲得同名通訊器。",
+      "block_index": 142
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 606,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "耗能：每48小時消耗1枚大型能量電池，更換電池是一個整輪動作。",
+      "text_visible": "耗能：每48小時消耗1枚大型能量電池，更換電池是一個整輪動作。",
+      "block_index": 143
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 609,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "===========================================================================================================",
+      "text_visible": "===========================================================================================================",
+      "block_index": 144
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 612,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "“孤狼”戰鬥用頭盔",
+      "text_visible": "“孤狼”戰鬥用頭盔",
+      "block_index": 145
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 615,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 146
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 618,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 147
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 621,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：頭盔",
+      "text_visible": "分類：頭盔",
+      "block_index": 148
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 624,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：2",
+      "text_visible": "體積：2",
+      "block_index": 149
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 627,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：1公斤",
+      "text_visible": "重量：1公斤",
+      "block_index": 150
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 630,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "夜視：使用者獲得【黑暗視覺】。",
+      "text_visible": "夜視：使用者獲得【黑暗視覺】。",
+      "block_index": 151
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 633,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "頭部防禦：針對頸部以上的特定部位打擊，目標承受的特定部位減值增加4點。",
+      "text_visible": "頭部防禦：針對頸部以上的特定部位打擊，目標承受的特定部位減值增加4點。",
+      "block_index": 152
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 637,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "未來火控模組：獲得同名模組系統。",
+      "text_visible": "未來火控模組：獲得同名模組系統。",
+      "block_index": 153
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 640,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "掃描：使用者獲得C級的科技本質的偵查能力。",
+      "text_visible": "掃描：使用者獲得C級的科技本質的偵查能力。",
+      "block_index": 154
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 645,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "耗能：每48小時消耗1枚大型能量電池，更換電池是一個整輪動作。",
+      "text_visible": "耗能：每48小時消耗1枚大型能量電池，更換電池是一個整輪動作。",
+      "block_index": 155
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 648,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "===========================================================================================================",
+      "text_visible": "===========================================================================================================",
+      "block_index": 156
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 651,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "先進單兵戰鬥系統",
+      "text_visible": "先進單兵戰鬥系統",
+      "block_index": 157
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 654,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 158
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 657,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 159
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 660,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：外掛",
+      "text_visible": "分類：外掛",
+      "block_index": 160
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 664,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：無",
+      "text_visible": "體積：無",
+      "block_index": 161
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 667,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：無",
+      "text_visible": "重量：無",
+      "block_index": 162
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 670,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：這是目前仍屬概念但在輪迴之境中擁有完成版的21世紀數字單兵戰鬥系統，由一整套元件組成，武裝到牙齒的精密度足以讓任何二等殘廢變成戰場屠夫。",
+      "text_visible": "描述：這是目前仍屬概念但在輪迴之境中擁有完成版的21世紀數字單兵戰鬥系統，由一整套元件組成，武裝到牙齒的精密度足以讓任何二等殘廢變成戰場屠夫。",
+      "block_index": 163
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 675,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "萬搭系統：任何科技本質的盔甲都可以花費本系統的購買分數獲得本系統的所帶來的能力。",
+      "text_visible": "萬搭系統：任何科技本質的盔甲都可以花費本系統的購買分數獲得本系統的所帶來的能力。",
+      "block_index": 164
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 678,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "便攜搭載：先進單兵作戰系統設計的戰服能夠裝載三十天份量的壓縮食水，以及最多24個彈夾、12顆手雷，這些物品在計算時無視負重，並且拿取這些物品所需動作下降一級。",
+      "text_visible": "便攜搭載：先進單兵作戰系統設計的戰服能夠裝載三十天份量的壓縮食水，以及最多24個彈夾、12顆手雷，這些物品在計算時無視負重，並且拿取這些物品所需動作下降一級。",
+      "block_index": 165
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 681,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "迷彩：本系統的迷彩塗裝可以使使用者在野外環境中的躲藏檢定獲得4DP器械加值。",
+      "text_visible": "迷彩：本系統的迷彩塗裝可以使使用者在野外環境中的躲藏檢定獲得4DP器械加值。",
+      "block_index": 166
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 686,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "環境調節：先進作戰服也能夠偵測所處環境，使用者無視炎熱和寒冷環境對你造成的影響（不包括極端炎熱或者極端寒冷環境）。",
+      "text_visible": "環境調節：先進作戰服也能夠偵測所處環境，使用者無視炎熱和寒冷環境對你造成的影響（不包括極端炎熱或者極端寒冷環境）。",
+      "block_index": 167
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 690,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: left; MARGIN: 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "未來火控模組：獲得同名模組系統。",
+      "text_visible": "未來火控模組：獲得同名模組系統。",
+      "block_index": 168
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 694,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "索敵：此模組根據內建的演算系統自行分辨視野內的情況，為每個判斷出的獨立物體勾畫輪廓線，並且在判斷出高危物體時即刻寄予警告，以便士兵迅速掌握情況。使使用者的調查（偵查）檢定獲得4DP器械加值。",
+      "text_visible": "索敵：此模組根據內建的演算系統自行分辨視野內的情況，為每個判斷出的獨立物體勾畫輪廓線，並且在判斷出高危物體時即刻寄予警告，以便士兵迅速掌握情況。使使用者的調查（偵查）檢定獲得4DP器械加值。",
+      "block_index": 169
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 699,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "夜視系統：提供高分辨度的夜視能力，獲得黑暗視覺。",
+      "text_visible": "夜視系統：提供高分辨度的夜視能力，獲得黑暗視覺。",
+      "block_index": 170
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 702,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "通訊系統：獲得同名通訊器。",
+      "text_visible": "通訊系統：獲得同名通訊器。",
+      "block_index": 171
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 705,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "===========================================================================================================",
+      "text_visible": "===========================================================================================================",
+      "block_index": 172
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 709,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "空間隱匿裝置",
+      "text_visible": "空間隱匿裝置",
+      "block_index": 173
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 715,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 174
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 720,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 175
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 725,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：裝置（腰帶）",
+      "text_visible": "分類：裝置（腰帶）",
+      "block_index": 176
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 730,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：1",
+      "text_visible": "體積：1",
+      "block_index": 177
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 735,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：1公斤",
+      "text_visible": "重量：1公斤",
+      "block_index": 178
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 740,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：透過進入次元夾縫中躲避攻擊，或是發起偷襲的優秀戰術道具。",
+      "text_visible": "描述：透過進入次元夾縫中躲避攻擊，或是發起偷襲的優秀戰術道具。",
+      "block_index": 179
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 745,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "行動式：本裝置需要掛在佩戴者的腰間，因此將佔據佩戴者的腰帶位。",
+      "text_visible": "行動式：本裝置需要掛在佩戴者的腰間，因此將佔據佩戴者的腰帶位。",
+      "block_index": 180
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 750,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "次元夾縫：佩戴者可以透過一個迅捷動作開啟並進入次元夾縫，以此獲得永久隱身的效果，這種隱身的原理是使你進入了異次元導致脫離了這一處空間。偵測能力對本能力帶來的隱身無效，免疫任何支線等級空間效果的目標無視本隱身效果。",
+      "text_visible": "次元夾縫：佩戴者可以透過一個迅捷動作開啟並進入次元夾縫，以此獲得永久隱身的效果，這種隱身的原理是使你進入了異次元導致脫離了這一處空間。偵測能力對本能力帶來的隱身無效，免疫任何支線等級空間效果的目標無視本隱身效果。",
+      "block_index": 181
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 755,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "而當你受到了任何傷害後，你需要以最終傷害數為DC進行一次敏捷+運動（平衡感）檢定，若檢定失敗則將因為空間波動而掉出次元夾縫，此時本裝置帶來的隱身效果失效，直到你再次透過一個迅捷動作開啟並進入次元夾縫為止。",
+      "text_visible": "而當你受到了任何傷害後，你需要以最終傷害數為DC進行一次敏捷+運動（平衡感）檢定，若檢定失敗則將因為空間波動而掉出次元夾縫，此時本裝置帶來的隱身效果失效，直到你再次透過一個迅捷動作開啟並進入次元夾縫為止。",
+      "block_index": 182
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 760,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "你在次元夾縫中無法對其他不處於次元夾縫中的目標進行任何行為。而從次元夾縫中主動現身也需要一個迅捷動作，當你主動從次元夾縫中現身後，你對未處於次元夾縫中的目標所進行的攻擊將獲得C級接觸攻擊效果，持續1輪，這在畫面上表現為你利用次元夾縫穿透了目標的護甲。",
+      "text_visible": "你在次元夾縫中無法對其他不處於次元夾縫中的目標進行任何行為。而從次元夾縫中主動現身也需要一個迅捷動作，當你主動從次元夾縫中現身後，你對未處於次元夾縫中的目標所進行的攻擊將獲得C級接觸攻擊效果，持續1輪，這在畫面上表現為你利用次元夾縫穿透了目標的護甲。",
+      "block_index": 183
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 765,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "特殊：本裝置所開啟的次元夾縫視為同一個空間，這意味著其他透過本裝置進入次元夾縫中的單位可以無視本裝置帶來的隱身效果如常影響到你，而你也同樣可以正常影響到對方。",
+      "text_visible": "特殊：本裝置所開啟的次元夾縫視為同一個空間，這意味著其他透過本裝置進入次元夾縫中的單位可以無視本裝置帶來的隱身效果如常影響到你，而你也同樣可以正常影響到對方。",
+      "block_index": 184
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 770,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "注意：本能力帶來的能力本質上是隱身，也就是反偵測能力，所以如常進行反偵測能力與偵測能力的對抗。",
+      "text_visible": "注意：本能力帶來的能力本質上是隱身，也就是反偵測能力，所以如常進行反偵測能力與偵測能力的對抗。",
+      "block_index": 185
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 775,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "============================================================================================================",
+      "text_visible": "============================================================================================================",
+      "block_index": 186
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 780,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [
+        {
+          "tag": "#comment",
+          "locator": {
+            "line": 780,
+            "column_1based": 59
+          },
+          "text_raw": "EndFragment"
+        }
+      ],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "量子噴射裝備",
+      "text_visible": "量子噴射裝備",
+      "block_index": 187
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 782,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 188
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 785,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 189
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 788,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：鞋",
+      "text_visible": "分類：鞋",
+      "block_index": 190
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 791,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：1",
+      "text_visible": "體積：1",
+      "block_index": 191
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 794,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：1.5公斤",
+      "text_visible": "重量：1.5公斤",
+      "block_index": 192
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 797,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：這種原本用於太空要塞的噴射器有揹包和靴子兩種樣式。",
+      "text_visible": "描述：這種原本用於太空要塞的噴射器有揹包和靴子兩種樣式。",
+      "block_index": 193
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 800,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "極限速度：穿戴本裝置後，你可以以一個移動動作啟動本物品，直線移動100米，你在移動的過程中極難被命中，任何攻擊你的檢定承受3DP減值，持續至你的下回合開始時。若中途撞上任何障礙物，則你受到20點鈍擊嚴重傷害，無法豁免，你在移動過程中無法提前停止。",
+      "text_visible": "極限速度：穿戴本裝置後，你可以以一個移動動作啟動本物品，直線移動100米，你在移動的過程中極難被命中，任何攻擊你的檢定承受3DP減值，持續至你的下回合開始時。若中途撞上任何障礙物，則你受到20點鈍擊嚴重傷害，無法豁免，你在移動過程中無法提前停止。",
+      "block_index": 194
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 817,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "裝備冷卻：“極限速度”結束後，該物品1分鐘後才能再次使用“極限速度”。",
+      "text_visible": "裝備冷卻：“極限速度”結束後，該物品1分鐘後才能再次使用“極限速度”。",
+      "block_index": 195
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 822,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "能耗：每塊標準能量電池可使用5次，更換一枚電池是五個整輪動作。",
+      "text_visible": "能耗：每塊標準能量電池可使用5次，更換一枚電池是五個整輪動作。",
+      "block_index": 196
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 825,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "=========================================================================================================== \n",
+      "text_visible": "=========================================================================================================== \n",
+      "block_index": 197
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 829,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "光學迷彩",
+      "text_visible": "光學迷彩",
+      "block_index": 198
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 832,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 199
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 835,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 200
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 840,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：披風",
+      "text_visible": "分類：披風",
+      "block_index": 201
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 842,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：3",
+      "text_visible": "體積：3",
+      "block_index": 202
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 845,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：3公斤",
+      "text_visible": "重量：3公斤",
+      "block_index": 203
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 847,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：它可以像一件覆蓋全身的輕薄斗篷一樣穿戴，利用獨特的可見光吸收/干涉技術，可以讓使用者從肉眼觀測中消失。",
+      "text_visible": "描述：它可以像一件覆蓋全身的輕薄斗篷一樣穿戴，利用獨特的可見光吸收/干涉技術，可以讓使用者從肉眼觀測中消失。",
+      "block_index": 204
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 850,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "能耗：每塊標準能量電池可使用10小時，更換一枚電池是三個整輪動作。",
+      "text_visible": "能耗：每塊標準能量電池可使用10小時，更換一枚電池是三個整輪動作。",
+      "block_index": 205
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 853,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "隱形：啟動後，你獲得隱形效果，這視為一個D級的反偵查能力，啟動是標準動作。",
+      "text_visible": "隱形：啟動後，你獲得隱形效果，這視為一個D級的反偵查能力，啟動是標準動作。",
+      "block_index": 206
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 858,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "躲藏：啟動後，你的躲藏相關檢定獲得8DP器械加值。",
+      "text_visible": "躲藏：啟動後，你的躲藏相關檢定獲得8DP器械加值。",
+      "block_index": 207
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 863,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "=========================================================================================================== \n",
+      "text_visible": "=========================================================================================================== \n",
+      "block_index": 208
+    },
+    {
+      "tag": "#comment",
+      "kind": "comment_marker",
+      "locator": {
+        "line": 865,
+        "column_1based": 37
+      },
+      "attributes": {
+        "comment": "EndFragment"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "non_visible_marker",
+      "text_raw": "",
+      "text_visible": "",
+      "block_index": 209
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 866,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "變形膠囊屋",
+      "text_visible": "變形膠囊屋",
+      "block_index": 210
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 869,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 211
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 872,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 212
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 877,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：裝置（空間儲存裝置）",
+      "text_visible": "分類：裝置（空間儲存裝置）",
+      "block_index": 213
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 880,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：3000",
+      "text_visible": "體積：3000",
+      "block_index": 214
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 883,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：100噸",
+      "text_visible": "重量：100噸",
+      "block_index": 215
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 886,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "完美房屋：這是一個1000立方米的半球形屋子，展開以後會變成一個半球形屋子，內部居住空間大約有200平米左右，有五個臥室，客廳、廚房、衛生間、浴室。生活用品一應俱全，大約相當於20世紀地球的科技水平，有舒適的床、衣櫃、電燈、空調、熱水器、電爐灶、電視機、收音機、保險櫃、坐便器、淋浴室等等。",
+      "text_visible": "完美房屋：這是一個1000立方米的半球形屋子，展開以後會變成一個半球形屋子，內部居住空間大約有200平米左右，有五個臥室，客廳、廚房、衛生間、浴室。生活用品一應俱全，大約相當於20世紀地球的科技水平，有舒適的床、衣櫃、電燈、空調、熱水器、電爐灶、電視機、收音機、保險櫃、坐便器、淋浴室等等。",
+      "block_index": 216
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 889,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "膠囊繫結：本物品與一個變形膠囊（膠囊贈送）繫結，需要一個300平米的空地來展開。",
+      "text_visible": "膠囊繫結：本物品與一個變形膠囊（膠囊贈送）繫結，需要一個300平米的空地來展開。",
+      "block_index": 217
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 896,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "能耗：變形膠囊屋中所有的電器都由大型能量電池供電，一顆大型能量電池可以提供一個人普通生活一個月的電量。變形膠囊屋有自己的儲水箱，最大可以儲存一個人一個月的正常生活用水量。",
+      "text_visible": "能耗：變形膠囊屋中所有的電器都由大型能量電池供電，一顆大型能量電池可以提供一個人普通生活一個月的電量。變形膠囊屋有自己的儲水箱，最大可以儲存一個人一個月的正常生活用水量。",
+      "block_index": 218
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 900,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "===========================================================================================================",
+      "text_visible": "===========================================================================================================",
+      "block_index": 219
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 903,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "恐怖機器人",
+      "text_visible": "恐怖機器人",
+      "block_index": 220
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 906,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 221
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 909,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+500",
+      "text_visible": "價格：D+500",
+      "block_index": 222
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 914,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：裝置（機器人）",
+      "text_visible": "分類：裝置（機器人）",
+      "block_index": 223
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 918,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "前提：需求智力3，需求駕駛技能3",
+      "text_visible": "前提：需求智力3，需求駕駛技能3",
+      "block_index": 224
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 921,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：5（體型為中型）",
+      "text_visible": "體積：5（體型為中型）",
+      "block_index": 225
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 925,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：20公斤",
+      "text_visible": "重量：20公斤",
+      "block_index": 226
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 928,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：在蘇聯的整個軍火庫中，最恰如其名的當屬恐怖機器人了。對於盟軍指揮官來說，這些機器蜘蛛帶來了與其體型不相稱的恐怖。機械腿奔跑過地面時發出熟悉的聲響，足以嚇壞一整排的士兵，人人都在散兵坑裡拼命得向外張望，試圖在為時過晚之前捕捉到月亮照在恐怖機器人金屬外殼上的那一絲閃光。而對於車輛乘員來說，即使咆哮的引擎掩蓋了威脅降臨的尖嘯，也趕不走那致命的恐懼。",
+      "text_visible": "描述：在蘇聯的整個軍火庫中，最恰如其名的當屬恐怖機器人了。對於盟軍指揮官來說，這些機器蜘蛛帶來了與其體型不相稱的恐怖。機械腿奔跑過地面時發出熟悉的聲響，足以嚇壞一整排的士兵，人人都在散兵坑裡拼命得向外張望，試圖在為時過晚之前捕捉到月亮照在恐怖機器人金屬外殼上的那一絲閃光。而對於車輛乘員來說，即使咆哮的引擎掩蓋了威脅降臨的尖嘯，也趕不走那致命的恐懼。",
+      "block_index": 227
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 931,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "遙控：恐怖機器人透過每輪的動作進行遙控，遙控中，控制者花費一個標準動作則恐怖機器人獲得一個標準動作，控制者花費一個移動動作，則恐怖機器人獲得一個移動動作，恐怖機器人沒有自由和迅捷動作。",
+      "text_visible": "遙控：恐怖機器人透過每輪的動作進行遙控，遙控中，控制者花費一個標準動作則恐怖機器人獲得一個標準動作，控制者花費一個移動動作，則恐怖機器人獲得一個移動動作，恐怖機器人沒有自由和迅捷動作。",
+      "block_index": 228
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 934,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "遙控的範圍為500米。",
+      "text_visible": "遙控的範圍為500米。",
+      "block_index": 229
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 937,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "恐怖機器人屬性：生命值20，裝甲值為6，硬度4點，每個移動動作可以移動30米，只能在陸地上移動，可以垂直攀爬。",
+      "text_visible": "恐怖機器人屬性：生命值20，裝甲值為6，硬度4點，每個移動動作可以移動30米，只能在陸地上移動，可以垂直攀爬。",
+      "block_index": 230
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 946,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "銥合金拆卸爪：恐怖機器人可以以標準動作對生物進行單體攻擊，攻擊檢定為你的智力+駕駛（戰鬥機器人）+4L武器傷害。",
+      "text_visible": "銥合金拆卸爪：恐怖機器人可以以標準動作對生物進行單體攻擊，攻擊檢定為你的智力+駕駛（戰鬥機器人）+4L武器傷害。",
+      "block_index": 231
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 951,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "恐怖機器人也可以以標準動作對載具進行攻擊，若該載具體積大於恐怖機器人，則你可以使用恐怖機器人潛入目標體內，你的攻擊檢定為你的智力+駕駛（戰鬥機器人），本次攻擊獲得D級接觸攻擊，若成功命中，則恐怖機器人潛伏進入載具內部（該載具體積必須大於恐怖機器人）。此後，每回合結束時恐怖機器人自動對該載具造成不可避免的8點結構值傷害（無需你控制）。此時，在該載具被破壞之前，恐怖機器人無法離開該載具，並且恐怖機器人無法受到攻擊（包括範圍和單體傷害）。並且此時若該載具爆炸，則恐怖機器人無豁免死亡。",
+      "text_visible": "恐怖機器人也可以以標準動作對載具進行攻擊，若該載具體積大於恐怖機器人，則你可以使用恐怖機器人潛入目標體內，你的攻擊檢定為你的智力+駕駛（戰鬥機器人），本次攻擊獲得D級接觸攻擊，若成功命中，則恐怖機器人潛伏進入載具內部（該載具體積必須大於恐怖機器人）。此後，每回合結束時恐怖機器人自動對該載具造成不可避免的8點結構值傷害（無需你控制）。此時，在該載具被破壞之前，恐怖機器人無法離開該載具，並且恐怖機器人無法受到攻擊（包括範圍和單體傷害）。並且此時若該載具爆炸，則恐怖機器人無豁免死亡。",
+      "block_index": 232
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 966,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "===========================================================================================================",
+      "text_visible": "===========================================================================================================",
+      "block_index": 233
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 969,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [
+        {
+          "tag": "#comment",
+          "locator": {
+            "line": 969,
+            "column_1based": 59
+          },
+          "text_raw": "EndFragment"
+        }
+      ],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "蜂窩式自動守衛崗哨",
+      "text_visible": "蜂窩式自動守衛崗哨",
+      "block_index": 234
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 971,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 235
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 974,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+1000",
+      "text_visible": "價格：D+1000",
+      "block_index": 236
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 979,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "前提：需求智力4以上，需求電腦技能等級2",
+      "text_visible": "前提：需求智力4以上，需求電腦技能等級2",
+      "block_index": 237
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 985,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：裝置（炮臺）",
+      "text_visible": "分類：裝置（炮臺）",
+      "block_index": 238
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 988,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：6",
+      "text_visible": "體積：6",
+      "block_index": 239
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 992,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：30公斤",
+      "text_visible": "重量：30公斤",
+      "block_index": 240
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 995,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：這款守衛崗哨擁有60個3段式激發無後坐力槍管。",
+      "text_visible": "描述：這款守衛崗哨擁有60個3段式激發無後坐力槍管。",
+      "block_index": 241
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 998,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "武器基本屬性：武器傷害4L，基本射程20米。 ",
+      "text_visible": "武器基本屬性：武器傷害4L，基本射程20米。 ",
+      "block_index": 242
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1005,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "武器特殊屬性：【無限彈藥】 \n",
+      "text_visible": "武器特殊屬性：【無限彈藥】 \n",
+      "block_index": 243
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1009,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "遙控：蜂窩式自動守衛崗哨有兩套 \nAI系統：",
+      "text_visible": "遙控：蜂窩式自動守衛崗哨有兩套 \nAI系統：",
+      "block_index": 244
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1014,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "一套為遙控，這種情況下，其在使用者的回合後行動，使用使用者的先攻，使用者控制炮臺攻擊是一個迅捷動作。",
+      "text_visible": "一套為遙控，這種情況下，其在使用者的回合後行動，使用使用者的先攻，使用者控制炮臺攻擊是一個迅捷動作。",
+      "block_index": 245
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1019,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "一套為自動，使用一個整輪動作對炮臺下令，炮臺每回合若沒有新命令則預設執行上一個命令。",
+      "text_visible": "一套為自動，使用一個整輪動作對炮臺下令，炮臺每回合若沒有新命令則預設執行上一個命令。",
+      "block_index": 246
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1023,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "2套系統之間的切換需要一個全回合動作，並讓炮臺處於你的觸及範圍內。",
+      "text_visible": "2套系統之間的切換需要一個全回合動作，並讓炮臺處於你的觸及範圍內。",
+      "block_index": 247
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1026,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "這個武器擁有8個高速攝像頭，能夠獲得周圍 \n360度的視野，並且能夠透過電動機快速水平360度轉動，智慧程式能夠自動攻擊，炮臺自動辨認距離最大為100米。",
+      "text_visible": "這個武器擁有8個高速攝像頭，能夠獲得周圍 \n360度的視野，並且能夠透過電動機快速水平360度轉動，智慧程式能夠自動攻擊，炮臺自動辨認距離最大為100米。",
+      "block_index": 248
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1030,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "炮臺每回合僅有一個標準動作用於攻擊。",
+      "text_visible": "炮臺每回合僅有一個標準動作用於攻擊。",
+      "block_index": 249
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1033,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "針對隱形單位或者躲藏的目標，炮臺擁有17DP+2附加成功的偵察檢定，若失敗，則無法攻擊該目標。",
+      "text_visible": "針對隱形單位或者躲藏的目標，炮臺擁有17DP+2附加成功的偵察檢定，若失敗，則無法攻擊該目標。",
+      "block_index": 250
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1036,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "炮臺輸出：無論是遙控還是AI，本炮臺的攻擊檢定使用固定為17DP+2附加成功（未計算武器部分）。",
+      "text_visible": "炮臺輸出：無論是遙控還是AI，本炮臺的攻擊檢定使用固定為17DP+2附加成功（未計算武器部分）。",
+      "block_index": 251
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1040,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "炮臺屬性：炮臺的生命值為42&nbsp;，硬度8點，裝甲值為3點。展開炮臺需要1個整輪動作。 \n",
+      "text_visible": "炮臺屬性：炮臺的生命值為42 ，硬度8點，裝甲值為3點。展開炮臺需要1個整輪動作。 \n",
+      "block_index": 252
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1052,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "地面炮臺：本炮臺只能安裝在固定的平面上。 ",
+      "text_visible": "地面炮臺：本炮臺只能安裝在固定的平面上。 ",
+      "block_index": 253
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1055,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "注意：炮臺無法作為單位計算，無法觸發任何因死亡而觸發的能力，也無法獲得任何增益效果，除非該增益可以強化物品。",
+      "text_visible": "注意：炮臺無法作為單位計算，無法觸發任何因死亡而觸發的能力，也無法獲得任何增益效果，除非該增益可以強化物品。",
+      "block_index": 254
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 1058,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "===========================================================================================================",
+      "text_visible": "===========================================================================================================",
+      "block_index": 255
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1061,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "風鈴",
+      "text_visible": "風鈴",
+      "block_index": 256
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1064,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "本質：科技本質",
+      "text_visible": "本質：科技本質",
+      "block_index": 257
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1067,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "價格：D+1000",
+      "text_visible": "價格：D+1000",
+      "block_index": 258
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1074,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "分類：裝置",
+      "text_visible": "分類：裝置",
+      "block_index": 259
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1077,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "體積：1",
+      "text_visible": "體積：1",
+      "block_index": 260
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1080,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "重量：0.2公斤",
+      "text_visible": "重量：0.2公斤",
+      "block_index": 261
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1083,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "描述：來自於某個與現實十分相近的未來世界，殺手用的輔助裝置，其前身是執行狙擊任務前以一定距離放置在預定火線附近的微型感應器，用來監測風向變化務求零誤差彈道，因此被業內人士匿稱為“風鈴”。輪迴之境提供的版本為經過重新設計，機能得到擴充套件的新型號。外形是一個樸素而不起眼的小盒，只有手掌大小，能吸附在任何平面上。內藏微型攝像頭等一系列高精度電子儀器，能夠將周圍的影像送到事先定好的接收器上並進行定位。",
+      "text_visible": "描述：來自於某個與現實十分相近的未來世界，殺手用的輔助裝置，其前身是執行狙擊任務前以一定距離放置在預定火線附近的微型感應器，用來監測風向變化務求零誤差彈道，因此被業內人士匿稱為“風鈴”。輪迴之境提供的版本為經過重新設計，機能得到擴充套件的新型號。外形是一個樸素而不起眼的小盒，只有手掌大小，能吸附在任何平面上。內藏微型攝像頭等一系列高精度電子儀器，能夠將周圍的影像送到事先定好的接收器上並進行定位。",
+      "block_index": 262
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1088,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "認主：風鈴獲得同名特性。",
+      "text_visible": "認主：風鈴獲得同名特性。",
+      "block_index": 263
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1091,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "固定：本裝置可以固定在任何你觸及範圍內的固定表面上，只需要一個自由動作。",
+      "text_visible": "固定：本裝置可以固定在任何你觸及範圍內的固定表面上，只需要一個自由動作。",
+      "block_index": 264
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1096,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "未來火控聯動：使用本裝置必須有未來火控模組，否則無法使用。",
+      "text_visible": "未來火控聯動：使用本裝置必須有未來火控模組，否則無法使用。",
+      "block_index": 265
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1099,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "超視野打擊：當你進行遠端槍械攻擊時，你可以先以風鈴作為目標，然後以風鈴為中心，計算與目標的視野線和效果線，達成曲線射擊的效果。但是需要如常計算射程，先計算你與風鈴的距離，然後計算風鈴與目標的距離。",
+      "text_visible": "超視野打擊：當你進行遠端槍械攻擊時，你可以先以風鈴作為目標，然後以風鈴為中心，計算與目標的視野線和效果線，達成曲線射擊的效果。但是需要如常計算射程，先計算你與風鈴的距離，然後計算風鈴與目標的距離。",
+      "block_index": 266
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1103,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "風鈴無法配合範圍攻擊（可以配合炮擊），如常配合【連射】【貫穿】【超級貫穿】等效果，不會連帶風鈴一起被攻擊。",
+      "text_visible": "風鈴無法配合範圍攻擊（可以配合炮擊），如常配合【連射】【貫穿】【超級貫穿】等效果，不會連帶風鈴一起被攻擊。",
+      "block_index": 267
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1106,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "（如你與目標A之間有一面牆阻擋，此時你將風鈴安防在牆外的一側，風鈴針對你與目標A之間都是可以攻擊的，則你此時可以藉助風鈴直接攻擊目標A）",
+      "text_visible": "（如你與目標A之間有一面牆阻擋，此時你將風鈴安防在牆外的一側，風鈴針對你與目標A之間都是可以攻擊的，則你此時可以藉助風鈴直接攻擊目標A）",
+      "block_index": 268
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1109,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "unclassified",
+      "text_raw": "外掛：被安置好的風鈴，若受到攻擊則按照擊破物品計算，也無法被非你以外的目標拆卸（目標可以將風鈴所處位置的平面拆走）。",
+      "text_visible": "外掛：被安置好的風鈴，若受到攻擊則按照擊破物品計算，也無法被非你以外的目標拆卸（目標可以將風鈴所處位置的平面拆走）。",
+      "block_index": 269
+    },
+    {
+      "tag": "p",
+      "kind": "separator_candidate",
+      "locator": {
+        "line": 1112,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "MARGIN: 0pt; LINE-HEIGHT: 150%"
+      },
+      "markers": [],
+      "boundary_hints": [
+        {
+          "type": "equals_rule_candidate",
+          "decision": "candidate_only",
+          "evidence": "text block contains four or more equals signs"
+        }
+      ],
+      "parse_status": "unclassified",
+      "text_raw": "=========================================================================================================== \n",
+      "text_visible": "=========================================================================================================== \n",
+      "block_index": 270
+    },
+    {
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1116,
+        "column_1based": 1
+      },
+      "attributes": {
+        "class": "MsoNormal",
+        "style": "TEXT-ALIGN: left; MARGIN: 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"
+      },
+      "markers": [
+        {
+          "tag": "#comment",
+          "locator": {
+            "line": 1117,
+            "column_1based": 88
+          },
+          "text_raw": "EndFragment"
+        },
+        {
+          "tag": "#comment",
+          "locator": {
+            "line": 1117,
+            "column_1based": 106
+          },
+          "text_raw": "EndFragment"
+        }
+      ],
+      "boundary_hints": [],
+      "parse_status": "empty_content_block",
+      "text_raw": "",
+      "text_visible": "",
+      "block_index": 271
+    },
+    {
+      "tag": "#comment",
+      "kind": "comment_marker",
+      "locator": {
+        "line": 1117,
+        "column_1based": 146
+      },
+      "attributes": {
+        "comment": "EndFragment"
+      },
+      "markers": [],
+      "boundary_hints": [],
+      "parse_status": "non_visible_marker",
+      "text_raw": "",
+      "text_visible": "",
+      "block_index": 272
+    }
+  ]
+}

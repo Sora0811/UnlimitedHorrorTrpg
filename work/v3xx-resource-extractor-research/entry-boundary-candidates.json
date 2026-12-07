@@ -1,0 +1,1167 @@
+{
+  "candidate_list_version": "v3xx-entry-boundaries-0.1",
+  "generator_version": "0.1.0",
+  "input_ledger_sha256": "4b6f6a991f7f6542bc51429709cbdc1f11b5f94c996ccd8db42f97c0415b9e89",
+  "source": {
+    "repository": "https://github.com/qwe17283991/UHTrpg326",
+    "commit": "00184f92aa9157541169da607c647474287fb61a",
+    "path": "D級輔助物品.htm",
+    "url": "https://github.com/qwe17283991/UHTrpg326/blob/00184f92aa9157541169da607c647474287fb61a/D%E7%B4%9A%E8%BC%94%E5%8A%A9%E7%89%A9%E5%93%81.htm",
+    "sha256": "bf4fd8e5bcce709a56cf140eff3b88707403fabce39d1319051afbc001025842",
+    "byte_length": 157015,
+    "encoding": "utf-8"
+  },
+  "method": {
+    "input": "existing ordered block ledger only; source HTML was not reparsed for this candidate generation",
+    "split_signal": "separator_candidate paragraphs made only of equals signs; each adjacent pair defines a candidate interval",
+    "name_signal": "first nonempty visible paragraph after the left separator; candidate only, not accepted title",
+    "field_signal": "up to three following paragraphs are checked only for label-colon shape as structural support; no field schema is assigned",
+    "empty_and_comment_policy": "retain within interval and expose locators; never use EndFragment comment as a separator"
+  },
+  "summary": {
+    "separator_candidate_count": 22,
+    "entry_candidate_count": 21,
+    "terminal_separator_block": 270,
+    "trailing_unassigned_blocks": [
+      271,
+      272
+    ]
+  },
+  "separator_blocks": [
+    {
+      "block_index": 1,
+      "locator": {
+        "line": 19,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 12,
+      "locator": {
+        "line": 69,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 25,
+      "locator": {
+        "line": 124,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 38,
+      "locator": {
+        "line": 196,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 93
+    },
+    {
+      "block_index": 46,
+      "locator": {
+        "line": 236,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 57,
+      "locator": {
+        "line": 278,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 70,
+      "locator": {
+        "line": 326,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 83,
+      "locator": {
+        "line": 379,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 96,
+      "locator": {
+        "line": 426,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 109,
+      "locator": {
+        "line": 480,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 119,
+      "locator": {
+        "line": 516,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 132,
+      "locator": {
+        "line": 566,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 144,
+      "locator": {
+        "line": 609,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 156,
+      "locator": {
+        "line": 648,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 172,
+      "locator": {
+        "line": 705,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 186,
+      "locator": {
+        "line": 775,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 108
+    },
+    {
+      "block_index": 197,
+      "locator": {
+        "line": 825,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 208,
+      "locator": {
+        "line": 863,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 219,
+      "locator": {
+        "line": 900,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 233,
+      "locator": {
+        "line": 966,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 255,
+      "locator": {
+        "line": 1058,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    },
+    {
+      "block_index": 270,
+      "locator": {
+        "line": 1112,
+        "column_1based": 1
+      },
+      "text_length_trimmed": 107
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_number": 1,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        2,
+        11
+      ],
+      "preceding_separator_block": 1,
+      "following_separator_block": 12,
+      "candidate_name": {
+        "block_index": 2,
+        "locator": {
+          "line": 25,
+          "column_1based": 1
+        },
+        "text_raw": "A99呼吸面罩（A99 aquata breather） ",
+        "display_text_trimmed": "A99呼吸面罩（A99 aquata breather）",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 3,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 4,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 5,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 2,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        13,
+        24
+      ],
+      "preceding_separator_block": 12,
+      "following_separator_block": 25,
+      "candidate_name": {
+        "block_index": 14,
+        "locator": {
+          "line": 72,
+          "column_1based": 1
+        },
+        "text_raw": "單兵作戰護目鏡",
+        "display_text_trimmed": "單兵作戰護目鏡",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 15,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 16,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 17,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [
+        {
+          "block_index": 13,
+          "locator": {
+            "line": 71,
+            "column_1based": 132
+          },
+          "marker": "EndFragment"
+        }
+      ],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 3,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        26,
+        37
+      ],
+      "preceding_separator_block": 25,
+      "following_separator_block": 38,
+      "candidate_name": {
+        "block_index": 27,
+        "locator": {
+          "line": 128,
+          "column_1based": 1
+        },
+        "text_raw": "人造尾",
+        "display_text_trimmed": "人造尾",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 28,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 29,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 30,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [
+        {
+          "block_index": 26,
+          "locator": {
+            "line": 127,
+            "column_1based": 132
+          },
+          "marker": "EndFragment"
+        }
+      ],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 4,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        39,
+        45
+      ],
+      "preceding_separator_block": 38,
+      "following_separator_block": 46,
+      "candidate_name": {
+        "block_index": 39,
+        "locator": {
+          "line": 201,
+          "column_1based": 1
+        },
+        "text_raw": "反推式“彈簧”",
+        "display_text_trimmed": "反推式“彈簧”",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 40,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 41,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 42,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [
+        {
+          "block_index": 39,
+          "locator": {
+            "line": 201,
+            "column_1based": 59
+          },
+          "marker": "EndFragment"
+        }
+      ],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 5,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        47,
+        56
+      ],
+      "preceding_separator_block": 46,
+      "following_separator_block": 57,
+      "candidate_name": {
+        "block_index": 47,
+        "locator": {
+          "line": 240,
+          "column_1based": 1
+        },
+        "text_raw": "六次元空間袋",
+        "display_text_trimmed": "六次元空間袋",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 48,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 49,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 50,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 6,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        58,
+        69
+      ],
+      "preceding_separator_block": 57,
+      "following_separator_block": 70,
+      "candidate_name": {
+        "block_index": 59,
+        "locator": {
+          "line": 283,
+          "column_1based": 1
+        },
+        "text_raw": "模擬獸耳",
+        "display_text_trimmed": "模擬獸耳",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 60,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 61,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 62,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [
+        {
+          "block_index": 58,
+          "locator": {
+            "line": 279,
+            "column_1based": 267
+          },
+          "marker": "EndFragment"
+        }
+      ],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 7,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        71,
+        82
+      ],
+      "preceding_separator_block": 70,
+      "following_separator_block": 83,
+      "candidate_name": {
+        "block_index": 71,
+        "locator": {
+          "line": 328,
+          "column_1based": 1
+        },
+        "text_raw": "蛛絲發射器",
+        "display_text_trimmed": "蛛絲發射器",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 72,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 73,
+            "label_prefix_candidate": "出自"
+          },
+          {
+            "block_index": 74,
+            "label_prefix_candidate": "價格"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 8,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        84,
+        95
+      ],
+      "preceding_separator_block": 83,
+      "following_separator_block": 96,
+      "candidate_name": {
+        "block_index": 85,
+        "locator": {
+          "line": 382,
+          "column_1based": 1
+        },
+        "text_raw": "脈衝",
+        "display_text_trimmed": "脈衝",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 86,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 87,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 88,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [
+        {
+          "block_index": 84,
+          "locator": {
+            "line": 381,
+            "column_1based": 132
+          },
+          "marker": "EndFragment"
+        }
+      ],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 9,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        97,
+        108
+      ],
+      "preceding_separator_block": 96,
+      "following_separator_block": 109,
+      "candidate_name": {
+        "block_index": 97,
+        "locator": {
+          "line": 429,
+          "column_1based": 1
+        },
+        "text_raw": "“激流山姆”的刀鞘",
+        "display_text_trimmed": "“激流山姆”的刀鞘",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 98,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 99,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 100,
+            "label_prefix_candidate": "前提"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 10,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        110,
+        118
+      ],
+      "preceding_separator_block": 109,
+      "following_separator_block": 119,
+      "candidate_name": {
+        "block_index": 110,
+        "locator": {
+          "line": 484,
+          "column_1based": 1
+        },
+        "text_raw": "大型加速裝置",
+        "display_text_trimmed": "大型加速裝置",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 111,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 112,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 113,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 11,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        120,
+        131
+      ],
+      "preceding_separator_block": 119,
+      "following_separator_block": 132,
+      "candidate_name": {
+        "block_index": 120,
+        "locator": {
+          "line": 519,
+          "column_1based": 1
+        },
+        "text_raw": "液體金屬頭盔",
+        "display_text_trimmed": "液體金屬頭盔",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 121,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 122,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 123,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 12,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        133,
+        143
+      ],
+      "preceding_separator_block": 132,
+      "following_separator_block": 144,
+      "candidate_name": {
+        "block_index": 133,
+        "locator": {
+          "line": 570,
+          "column_1based": 1
+        },
+        "text_raw": "戰地網路頭盔",
+        "display_text_trimmed": "戰地網路頭盔",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 134,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 135,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 136,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 13,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        145,
+        155
+      ],
+      "preceding_separator_block": 144,
+      "following_separator_block": 156,
+      "candidate_name": {
+        "block_index": 145,
+        "locator": {
+          "line": 612,
+          "column_1based": 1
+        },
+        "text_raw": "“孤狼”戰鬥用頭盔",
+        "display_text_trimmed": "“孤狼”戰鬥用頭盔",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 146,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 147,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 148,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 14,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        157,
+        171
+      ],
+      "preceding_separator_block": 156,
+      "following_separator_block": 172,
+      "candidate_name": {
+        "block_index": 157,
+        "locator": {
+          "line": 651,
+          "column_1based": 1
+        },
+        "text_raw": "先進單兵戰鬥系統",
+        "display_text_trimmed": "先進單兵戰鬥系統",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 158,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 159,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 160,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 15,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        173,
+        185
+      ],
+      "preceding_separator_block": 172,
+      "following_separator_block": 186,
+      "candidate_name": {
+        "block_index": 173,
+        "locator": {
+          "line": 709,
+          "column_1based": 1
+        },
+        "text_raw": "空間隱匿裝置",
+        "display_text_trimmed": "空間隱匿裝置",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 174,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 175,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 176,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 16,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        187,
+        196
+      ],
+      "preceding_separator_block": 186,
+      "following_separator_block": 197,
+      "candidate_name": {
+        "block_index": 187,
+        "locator": {
+          "line": 780,
+          "column_1based": 1
+        },
+        "text_raw": "量子噴射裝備",
+        "display_text_trimmed": "量子噴射裝備",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 188,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 189,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 190,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [
+        {
+          "block_index": 187,
+          "locator": {
+            "line": 780,
+            "column_1based": 59
+          },
+          "marker": "EndFragment"
+        }
+      ],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 17,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        198,
+        207
+      ],
+      "preceding_separator_block": 197,
+      "following_separator_block": 208,
+      "candidate_name": {
+        "block_index": 198,
+        "locator": {
+          "line": 829,
+          "column_1based": 1
+        },
+        "text_raw": "光學迷彩",
+        "display_text_trimmed": "光學迷彩",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 199,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 200,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 201,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 18,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        209,
+        218
+      ],
+      "preceding_separator_block": 208,
+      "following_separator_block": 219,
+      "candidate_name": {
+        "block_index": 210,
+        "locator": {
+          "line": 866,
+          "column_1based": 1
+        },
+        "text_raw": "變形膠囊屋",
+        "display_text_trimmed": "變形膠囊屋",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 211,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 212,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 213,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [
+        {
+          "block_index": 209,
+          "locator": {
+            "line": 865,
+            "column_1based": 37
+          },
+          "marker": "EndFragment"
+        }
+      ],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 19,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        220,
+        232
+      ],
+      "preceding_separator_block": 219,
+      "following_separator_block": 233,
+      "candidate_name": {
+        "block_index": 220,
+        "locator": {
+          "line": 903,
+          "column_1based": 1
+        },
+        "text_raw": "恐怖機器人",
+        "display_text_trimmed": "恐怖機器人",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 221,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 222,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 223,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 20,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        234,
+        254
+      ],
+      "preceding_separator_block": 233,
+      "following_separator_block": 255,
+      "candidate_name": {
+        "block_index": 234,
+        "locator": {
+          "line": 969,
+          "column_1based": 1
+        },
+        "text_raw": "蜂窩式自動守衛崗哨",
+        "display_text_trimmed": "蜂窩式自動守衛崗哨",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 235,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 236,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 237,
+            "label_prefix_candidate": "前提"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [
+        {
+          "block_index": 234,
+          "locator": {
+            "line": 969,
+            "column_1based": 59
+          },
+          "marker": "EndFragment"
+        }
+      ],
+      "empty_block_indices_inside_range": []
+    },
+    {
+      "candidate_number": 21,
+      "status": "needs_human_confirmation",
+      "content_block_range_inclusive": [
+        256,
+        269
+      ],
+      "preceding_separator_block": 255,
+      "following_separator_block": 270,
+      "candidate_name": {
+        "block_index": 256,
+        "locator": {
+          "line": 1061,
+          "column_1based": 1
+        },
+        "text_raw": "風鈴",
+        "display_text_trimmed": "風鈴",
+        "classification": "first_nonempty_paragraph_after_separator; not confirmed as semantic title"
+      },
+      "boundary_evidence": {
+        "left_marker_rule": "paragraph consisting only of four or more equals signs (candidate signal)",
+        "right_marker_rule": "next paragraph consisting only of four or more equals signs (candidate signal)",
+        "first_following_label_prefix_candidates": [
+          {
+            "block_index": 257,
+            "label_prefix_candidate": "本質"
+          },
+          {
+            "block_index": 258,
+            "label_prefix_candidate": "價格"
+          },
+          {
+            "block_index": 259,
+            "label_prefix_candidate": "分類"
+          }
+        ],
+        "strength": "strong_structure"
+      },
+      "comment_markers_inside_range": [],
+      "empty_block_indices_inside_range": []
+    }
+  ],
+  "trailing_unassigned": [
+    {
+      "block_index": 271,
+      "tag": "p",
+      "kind": "content_block",
+      "locator": {
+        "line": 1116,
+        "column_1based": 1
+      },
+      "text_visible": "",
+      "status": "unassigned_after_terminal_separator"
+    },
+    {
+      "block_index": 272,
+      "tag": "#comment",
+      "kind": "comment_marker",
+      "locator": {
+        "line": 1117,
+        "column_1based": 146
+      },
+      "text_visible": "",
+      "status": "unassigned_after_terminal_separator"
+    }
+  ]
+}

@@ -1,0 +1,1901 @@
+{
+  "trial_version": "v3xx-small-field-trial-0.1",
+  "extractor_version": "0.1.0",
+  "source": {
+    "repository": "https://github.com/qwe17283991/UHTrpg326",
+    "commit": "00184f92aa9157541169da607c647474287fb61a",
+    "path": "D級輔助物品.htm",
+    "url": "https://github.com/qwe17283991/UHTrpg326/blob/00184f92aa9157541169da607c647474287fb61a/D%E7%B4%9A%E8%BC%94%E5%8A%A9%E7%89%A9%E5%93%81.htm",
+    "sha256": "bf4fd8e5bcce709a56cf140eff3b88707403fabce39d1319051afbc001025842",
+    "byte_length": 157015,
+    "encoding": "utf-8"
+  },
+  "input_artifacts": {
+    "block_ledger_sha256": "4b6f6a991f7f6542bc51429709cbdc1f11b5f94c996ccd8db42f97c0415b9e89",
+    "candidate_list_sha256": "628dc010ec784b89b39960940681516bc2145f86737adc515a517d771881d8f5"
+  },
+  "method": {
+    "scope": "three selected entries only; all source blocks are read from the existing block ledger",
+    "selection": [
+      {
+        "candidate_entry_number": 1,
+        "reason": "ordinary item with basic fields and multiple named effect candidates"
+      },
+      {
+        "candidate_entry_number": 9,
+        "reason": "has an explicit prerequisite plus named behavior blocks"
+      },
+      {
+        "candidate_entry_number": 20,
+        "reason": "specialized device with weapon data, mixed stats, section-like text and unclassified prose"
+      }
+    ],
+    "label_rule": "recognize only a leading label followed by full-width or ASCII colon; do not infer labels from prose",
+    "common_label_candidates": [
+      "價格",
+      "分類",
+      "前提",
+      "描述",
+      "本質",
+      "重量",
+      "體積"
+    ],
+    "value_policy": "preserve exact text_raw after delimiter; keep visible decoded rendering separately; do not normalize values or units"
+  },
+  "samples": [
+    {
+      "sample_number": 1,
+      "candidate_entry_number": 1,
+      "entry_status": "human-reviewed boundary candidate; field semantics still under trial",
+      "candidate_name": "A99呼吸面罩（A99 aquata breather）",
+      "content_block_range_inclusive": [
+        2,
+        11
+      ],
+      "preceding_separator_block": 1,
+      "following_separator_block": 12,
+      "occurrences_in_source_order": [
+        {
+          "source_block": 2,
+          "field_kind": "name",
+          "label_raw": null,
+          "value_raw": "A99呼吸面罩（A99 aquata breather） ",
+          "value_visible": "A99呼吸面罩（A99 aquata breather） ",
+          "interpretation": "resource name",
+          "interpretation_status": "trial recognition"
+        },
+        {
+          "source_block": 3,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "本質",
+          "delimiter_raw": "：",
+          "value_raw": "科技本質",
+          "value_visible": "科技本質",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 4,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "價格",
+          "delimiter_raw": "：",
+          "value_raw": "D+200",
+          "value_visible": "D+200",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 5,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "分類",
+          "delimiter_raw": "：",
+          "value_raw": "頭盔（面具）",
+          "value_visible": "頭盔（面具）",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 6,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "體積",
+          "delimiter_raw": "：",
+          "value_raw": "1",
+          "value_visible": "1",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 7,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "重量",
+          "delimiter_raw": "：",
+          "value_raw": "1公斤",
+          "value_visible": "1公斤",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 8,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "描述",
+          "delimiter_raw": "：",
+          "value_raw": "A99呼吸器是一種能正好塞入絕地武士多功能腰帶的小型呼吸器。這種簡易的呼吸介面被設計為能向使用者提供可呼吸的氣體。 \n",
+          "value_visible": "A99呼吸器是一種能正好塞入絕地武士多功能腰帶的小型呼吸器。這種簡易的呼吸介面被設計為能向使用者提供可呼吸的氣體。 \n",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 9,
+          "field_kind": "specialized_label_candidate",
+          "label_raw": "免疫毒氣",
+          "delimiter_raw": "：",
+          "value_raw": "佩戴者免疫吸入式毒素的影響。",
+          "value_visible": "佩戴者免疫吸入式毒素的影響。",
+          "interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 10,
+          "field_kind": "specialized_label_candidate",
+          "label_raw": "供氧",
+          "delimiter_raw": "：",
+          "value_raw": "當你佩戴該物品時，無論身處何處都能正常呼吸。A99的迷你壓縮空氣罐能提供兩小時的氧氣，每瓶空氣罐10分，5瓶空氣罐的體積視為1點，5瓶空氣罐重量為0.1公斤，更換空氣罐是一個整輪動作。",
+          "value_visible": "當你佩戴該物品時，無論身處何處都能正常呼吸。A99的迷你壓縮空氣罐能提供兩小時的氧氣，每瓶空氣罐10分，5瓶空氣罐的體積視為1點，5瓶空氣罐重量為0.1公斤，更換空氣罐是一個整輪動作。",
+          "interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+          "interpretation_status": "observed label; semantics provisional",
+          "human_review_disposition": {
+            "review_id": "0128688f-ddc7-4a95-95af-3645926973ef",
+            "source_id": "uhtrpg-v326-r3-q-a99-block11",
+            "relation": "block 11 continues this 供氧 feature",
+            "complete_feature_source_blocks": [
+              10,
+              11
+            ],
+            "preserve_original_parts_and_paragraph_boundaries": true,
+            "split": false
+          },
+          "compound_value_review": {
+            "review_id": "c632b5ff-e38c-4a28-a1a2-608568b64b98",
+            "source_id": "uhtrpg-v326-r3-q-a99-compound-value",
+            "status": "confirmed_preserve_original_value",
+            "split": false,
+            "normalization": false
+          }
+        }
+      ],
+      "unclassified_blocks": [
+        {
+          "source_block": 11,
+          "locator": {
+            "line": 63,
+            "column_1based": 1
+          },
+          "text_raw": "或者你可以花費100分買一個體積為1，無限供氧的迷你壓縮空氣罐。 \n",
+          "text_visible": "或者你可以花費100分買一個體積為1，無限供氧的迷你壓縮空氣罐。 \n",
+          "reason": "block does not start with a label-colon pattern; retained without inferring a field or rewriting its meaning",
+          "possible_relation": {
+            "target_block": 10,
+            "status": "candidate_only",
+            "reason": "appears immediately after the labeled 供氧 block; may be a continuation or a separate purchase option"
+          },
+          "human_review_disposition": {
+            "review_id": "0128688f-ddc7-4a95-95af-3645926973ef",
+            "source_id": "uhtrpg-v326-r3-q-a99-block11",
+            "status": "resolved_as_continuation_of_feature",
+            "target_block": 10,
+            "feature_label_raw": "供氧",
+            "split": false
+          }
+        }
+      ],
+      "source_blocks_in_source_order": [
+        {
+          "source_block": 2,
+          "locator": {
+            "line": 25,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "A99呼吸面罩（A99 aquata breather） ",
+          "text_visible": "A99呼吸面罩（A99 aquata breather） ",
+          "source_markers": [],
+          "extraction": {
+            "classification": "resource_name",
+            "value_raw": "A99呼吸面罩（A99 aquata breather） ",
+            "display_for_review": "A99呼吸面罩（A99 aquata breather）",
+            "basis": "first_nonempty paragraph after the preceding separator; title candidate accepted for this trial"
+          }
+        },
+        {
+          "source_block": 3,
+          "locator": {
+            "line": 28,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "本質：科技本質",
+          "text_visible": "本質：科技本質",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "本質",
+            "delimiter_raw": "：",
+            "value_raw": "科技本質",
+            "value_visible": "科技本質",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 4,
+          "locator": {
+            "line": 31,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "價格：D+200",
+          "text_visible": "價格：D+200",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "價格",
+            "delimiter_raw": "：",
+            "value_raw": "D+200",
+            "value_visible": "D+200",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 5,
+          "locator": {
+            "line": 36,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "分類：頭盔（面具）",
+          "text_visible": "分類：頭盔（面具）",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "分類",
+            "delimiter_raw": "：",
+            "value_raw": "頭盔（面具）",
+            "value_visible": "頭盔（面具）",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 6,
+          "locator": {
+            "line": 39,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "體積：1",
+          "text_visible": "體積：1",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "體積",
+            "delimiter_raw": "：",
+            "value_raw": "1",
+            "value_visible": "1",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 7,
+          "locator": {
+            "line": 42,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "重量：1公斤",
+          "text_visible": "重量：1公斤",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "重量",
+            "delimiter_raw": "：",
+            "value_raw": "1公斤",
+            "value_visible": "1公斤",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 8,
+          "locator": {
+            "line": 45,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "描述：A99呼吸器是一種能正好塞入絕地武士多功能腰帶的小型呼吸器。這種簡易的呼吸介面被設計為能向使用者提供可呼吸的氣體。 \n",
+          "text_visible": "描述：A99呼吸器是一種能正好塞入絕地武士多功能腰帶的小型呼吸器。這種簡易的呼吸介面被設計為能向使用者提供可呼吸的氣體。 \n",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "描述",
+            "delimiter_raw": "：",
+            "value_raw": "A99呼吸器是一種能正好塞入絕地武士多功能腰帶的小型呼吸器。這種簡易的呼吸介面被設計為能向使用者提供可呼吸的氣體。 \n",
+            "value_visible": "A99呼吸器是一種能正好塞入絕地武士多功能腰帶的小型呼吸器。這種簡易的呼吸介面被設計為能向使用者提供可呼吸的氣體。 \n",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 9,
+          "locator": {
+            "line": 49,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "免疫毒氣：佩戴者免疫吸入式毒素的影響。",
+          "text_visible": "免疫毒氣：佩戴者免疫吸入式毒素的影響。",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "免疫毒氣",
+            "delimiter_raw": "：",
+            "value_raw": "佩戴者免疫吸入式毒素的影響。",
+            "value_visible": "佩戴者免疫吸入式毒素的影響。",
+            "label_family_candidate": "specialized_label_candidate",
+            "semantic_interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 10,
+          "locator": {
+            "line": 54,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "供氧：當你佩戴該物品時，無論身處何處都能正常呼吸。A99的迷你壓縮空氣罐能提供兩小時的氧氣，每瓶空氣罐10分，5瓶空氣罐的體積視為1點，5瓶空氣罐重量為0.1公斤，更換空氣罐是一個整輪動作。",
+          "text_visible": "供氧：當你佩戴該物品時，無論身處何處都能正常呼吸。A99的迷你壓縮空氣罐能提供兩小時的氧氣，每瓶空氣罐10分，5瓶空氣罐的體積視為1點，5瓶空氣罐重量為0.1公斤，更換空氣罐是一個整輪動作。",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "供氧",
+            "delimiter_raw": "：",
+            "value_raw": "當你佩戴該物品時，無論身處何處都能正常呼吸。A99的迷你壓縮空氣罐能提供兩小時的氧氣，每瓶空氣罐10分，5瓶空氣罐的體積視為1點，5瓶空氣罐重量為0.1公斤，更換空氣罐是一個整輪動作。",
+            "value_visible": "當你佩戴該物品時，無論身處何處都能正常呼吸。A99的迷你壓縮空氣罐能提供兩小時的氧氣，每瓶空氣罐10分，5瓶空氣罐的體積視為1點，5瓶空氣罐重量為0.1公斤，更換空氣罐是一個整輪動作。",
+            "label_family_candidate": "specialized_label_candidate",
+            "semantic_interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+            "interpretation_status": "observed label; semantics provisional",
+            "human_review_disposition": {
+              "review_id": "0128688f-ddc7-4a95-95af-3645926973ef",
+              "source_id": "uhtrpg-v326-r3-q-a99-block11",
+              "status": "human_confirmed_feature_continuation",
+              "feature_label_raw": "供氧",
+              "feature_source_blocks": [
+                10,
+                11
+              ],
+              "split": false
+            },
+            "compound_value_review": {
+              "review_id": "c632b5ff-e38c-4a28-a1a2-608568b64b98",
+              "source_id": "uhtrpg-v326-r3-q-a99-compound-value",
+              "status": "confirmed_preserve_original_value",
+              "split": false,
+              "normalization": false
+            }
+          }
+        },
+        {
+          "source_block": 11,
+          "locator": {
+            "line": 63,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "或者你可以花費100分買一個體積為1，無限供氧的迷你壓縮空氣罐。 \n",
+          "text_visible": "或者你可以花費100分買一個體積為1，無限供氧的迷你壓縮空氣罐。 \n",
+          "source_markers": [],
+          "extraction": {
+            "classification": "unclassified_content",
+            "reason": "block does not start with a label-colon pattern; retained without inferring a field or rewriting its meaning",
+            "possible_relation": {
+              "target_block": 10,
+              "status": "candidate_only",
+              "reason": "appears immediately after the labeled 供氧 block; may be a continuation or a separate purchase option"
+            },
+            "human_review_disposition": {
+              "review_id": "0128688f-ddc7-4a95-95af-3645926973ef",
+              "source_id": "uhtrpg-v326-r3-q-a99-block11",
+              "status": "human_confirmed_feature_continuation",
+              "feature_label_raw": "供氧",
+              "feature_source_blocks": [
+                10,
+                11
+              ],
+              "split": false
+            }
+          }
+        }
+      ],
+      "warnings": [
+        "No missing field values have been filled in.",
+        "Numeric values and units remain in raw strings; compound numeric text was not decomposed.",
+        "Specialized labels are recorded as occurrences; their meaning is not normalized into a global schema."
+      ],
+      "human_reviewed_features": [
+        {
+          "label_raw": "供氧",
+          "reviewed_category": "特性",
+          "source_blocks": [
+            10,
+            11
+          ],
+          "content_parts": [
+            {
+              "source_block": 10,
+              "text_raw": "供氧：當你佩戴該物品時，無論身處何處都能正常呼吸。A99的迷你壓縮空氣罐能提供兩小時的氧氣，每瓶空氣罐10分，5瓶空氣罐的體積視為1點，5瓶空氣罐重量為0.1公斤，更換空氣罐是一個整輪動作。",
+              "text_visible": "供氧：當你佩戴該物品時，無論身處何處都能正常呼吸。A99的迷你壓縮空氣罐能提供兩小時的氧氣，每瓶空氣罐10分，5瓶空氣罐的體積視為1點，5瓶空氣罐重量為0.1公斤，更換空氣罐是一個整輪動作。",
+              "locator": {
+                "line": 54,
+                "column_1based": 1
+              }
+            },
+            {
+              "source_block": 11,
+              "text_raw": "或者你可以花費100分買一個體積為1，無限供氧的迷你壓縮空氣罐。 \n",
+              "text_visible": "或者你可以花費100分買一個體積為1，無限供氧的迷你壓縮空氣罐。 \n",
+              "locator": {
+                "line": 63,
+                "column_1based": 1
+              }
+            }
+          ],
+          "paragraphs_and_notes_are_part_of_same_feature": true,
+          "split_into_separate_features_or_fields": false,
+          "review_id": "0128688f-ddc7-4a95-95af-3645926973ef",
+          "source_id": "uhtrpg-v326-r3-q-a99-block11",
+          "question_id": "round3-a99-block11-relation"
+        }
+      ]
+    },
+    {
+      "sample_number": 9,
+      "candidate_entry_number": 9,
+      "entry_status": "human-reviewed boundary candidate; field semantics still under trial",
+      "candidate_name": "“激流山姆”的刀鞘",
+      "content_block_range_inclusive": [
+        97,
+        108
+      ],
+      "preceding_separator_block": 96,
+      "following_separator_block": 109,
+      "occurrences_in_source_order": [
+        {
+          "source_block": 97,
+          "field_kind": "name",
+          "label_raw": null,
+          "value_raw": "“激流山姆”的刀鞘",
+          "value_visible": "“激流山姆”的刀鞘",
+          "interpretation": "resource name",
+          "interpretation_status": "trial recognition"
+        },
+        {
+          "source_block": 98,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "本質",
+          "delimiter_raw": "：",
+          "value_raw": "科技本質",
+          "value_visible": "科技本質",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 99,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "價格",
+          "delimiter_raw": "：",
+          "value_raw": "D+500",
+          "value_visible": "D+500",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 100,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "前提",
+          "delimiter_raw": "：",
+          "value_raw": "需求力量6以上",
+          "value_visible": "需求力量6以上",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 101,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "分類",
+          "delimiter_raw": "：",
+          "value_raw": "裝置",
+          "value_visible": "裝置",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 102,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "體積",
+          "delimiter_raw": "：",
+          "value_raw": "3",
+          "value_visible": "3",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 103,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "重量",
+          "delimiter_raw": "：",
+          "value_raw": "3公斤",
+          "value_visible": "3公斤",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 104,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "描述",
+          "delimiter_raw": "：",
+          "value_raw": "山姆的刀鞘部位有一個扳機，可以將刀刃高速彈出，出鞘後恐怖的爆發力，將改造人的手臂以無與倫比的高速切下，來施展威力強大的拔刀術。",
+          "value_visible": "山姆的刀鞘部位有一個扳機，可以將刀刃高速彈出，出鞘後恐怖的爆發力，將改造人的手臂以無與倫比的高速切下，來施展威力強大的拔刀術。",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 105,
+          "field_kind": "specialized_label_candidate",
+          "label_raw": "耗能",
+          "delimiter_raw": "：",
+          "value_raw": "每一次使用”加速扳機“需要消耗1塊大型標準能量電池，更換電池是一個整輪動作。",
+          "value_visible": "每一次使用”加速扳機“需要消耗1塊大型標準能量電池，更換電池是一個整輪動作。",
+          "interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 106,
+          "field_kind": "specialized_label_candidate",
+          "label_raw": "定製刀鞘",
+          "delimiter_raw": "：",
+          "value_raw": "本裝置僅支援配套彎刀。",
+          "value_visible": "本裝置僅支援配套彎刀。",
+          "interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 107,
+          "field_kind": "specialized_label_candidate",
+          "label_raw": "懸掛裝置",
+          "delimiter_raw": "：",
+          "value_raw": "本裝置不僅佔據彎刀的裝置位，同時佔據腰帶位，這使得本裝置無需持握。",
+          "value_visible": "本裝置不僅佔據彎刀的裝置位，同時佔據腰帶位，這使得本裝置無需持握。",
+          "interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 108,
+          "field_kind": "specialized_label_candidate",
+          "label_raw": "加速扳機",
+          "delimiter_raw": "：",
+          "value_raw": "在拔出武器的回合額外支付一個迅捷動作，此回合內使用該武器進行近戰白刃攻擊時高速提升4點，破甲提升3點，並獲得3DP速度加值。",
+          "value_visible": "在拔出武器的回合額外支付一個迅捷動作，此回合內使用該武器進行近戰白刃攻擊時高速提升4點，破甲提升3點，並獲得3DP速度加值。",
+          "interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+          "interpretation_status": "observed label; semantics provisional"
+        }
+      ],
+      "unclassified_blocks": [],
+      "source_blocks_in_source_order": [
+        {
+          "source_block": 97,
+          "locator": {
+            "line": 429,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "“激流山姆”的刀鞘",
+          "text_visible": "“激流山姆”的刀鞘",
+          "source_markers": [],
+          "extraction": {
+            "classification": "resource_name",
+            "value_raw": "“激流山姆”的刀鞘",
+            "display_for_review": "“激流山姆”的刀鞘",
+            "basis": "first_nonempty paragraph after the preceding separator; title candidate accepted for this trial"
+          }
+        },
+        {
+          "source_block": 98,
+          "locator": {
+            "line": 432,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "本質：科技本質",
+          "text_visible": "本質：科技本質",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "本質",
+            "delimiter_raw": "：",
+            "value_raw": "科技本質",
+            "value_visible": "科技本質",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 99,
+          "locator": {
+            "line": 435,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "價格：D+500",
+          "text_visible": "價格：D+500",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "價格",
+            "delimiter_raw": "：",
+            "value_raw": "D+500",
+            "value_visible": "D+500",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 100,
+          "locator": {
+            "line": 438,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "前提：需求力量6以上",
+          "text_visible": "前提：需求力量6以上",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "前提",
+            "delimiter_raw": "：",
+            "value_raw": "需求力量6以上",
+            "value_visible": "需求力量6以上",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 101,
+          "locator": {
+            "line": 442,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "分類：裝置",
+          "text_visible": "分類：裝置",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "分類",
+            "delimiter_raw": "：",
+            "value_raw": "裝置",
+            "value_visible": "裝置",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 102,
+          "locator": {
+            "line": 445,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "體積：3",
+          "text_visible": "體積：3",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "體積",
+            "delimiter_raw": "：",
+            "value_raw": "3",
+            "value_visible": "3",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 103,
+          "locator": {
+            "line": 448,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "重量：3公斤",
+          "text_visible": "重量：3公斤",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "重量",
+            "delimiter_raw": "：",
+            "value_raw": "3公斤",
+            "value_visible": "3公斤",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 104,
+          "locator": {
+            "line": 451,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "描述：山姆的刀鞘部位有一個扳機，可以將刀刃高速彈出，出鞘後恐怖的爆發力，將改造人的手臂以無與倫比的高速切下，來施展威力強大的拔刀術。",
+          "text_visible": "描述：山姆的刀鞘部位有一個扳機，可以將刀刃高速彈出，出鞘後恐怖的爆發力，將改造人的手臂以無與倫比的高速切下，來施展威力強大的拔刀術。",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "描述",
+            "delimiter_raw": "：",
+            "value_raw": "山姆的刀鞘部位有一個扳機，可以將刀刃高速彈出，出鞘後恐怖的爆發力，將改造人的手臂以無與倫比的高速切下，來施展威力強大的拔刀術。",
+            "value_visible": "山姆的刀鞘部位有一個扳機，可以將刀刃高速彈出，出鞘後恐怖的爆發力，將改造人的手臂以無與倫比的高速切下，來施展威力強大的拔刀術。",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 105,
+          "locator": {
+            "line": 460,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "耗能：每一次使用”加速扳機“需要消耗1塊大型標準能量電池，更換電池是一個整輪動作。",
+          "text_visible": "耗能：每一次使用”加速扳機“需要消耗1塊大型標準能量電池，更換電池是一個整輪動作。",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "耗能",
+            "delimiter_raw": "：",
+            "value_raw": "每一次使用”加速扳機“需要消耗1塊大型標準能量電池，更換電池是一個整輪動作。",
+            "value_visible": "每一次使用”加速扳機“需要消耗1塊大型標準能量電池，更換電池是一個整輪動作。",
+            "label_family_candidate": "specialized_label_candidate",
+            "semantic_interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 106,
+          "locator": {
+            "line": 463,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "定製刀鞘：本裝置僅支援配套彎刀。",
+          "text_visible": "定製刀鞘：本裝置僅支援配套彎刀。",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "定製刀鞘",
+            "delimiter_raw": "：",
+            "value_raw": "本裝置僅支援配套彎刀。",
+            "value_visible": "本裝置僅支援配套彎刀。",
+            "label_family_candidate": "specialized_label_candidate",
+            "semantic_interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 107,
+          "locator": {
+            "line": 468,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "懸掛裝置：本裝置不僅佔據彎刀的裝置位，同時佔據腰帶位，這使得本裝置無需持握。",
+          "text_visible": "懸掛裝置：本裝置不僅佔據彎刀的裝置位，同時佔據腰帶位，這使得本裝置無需持握。",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "懸掛裝置",
+            "delimiter_raw": "：",
+            "value_raw": "本裝置不僅佔據彎刀的裝置位，同時佔據腰帶位，這使得本裝置無需持握。",
+            "value_visible": "本裝置不僅佔據彎刀的裝置位，同時佔據腰帶位，這使得本裝置無需持握。",
+            "label_family_candidate": "specialized_label_candidate",
+            "semantic_interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 108,
+          "locator": {
+            "line": 475,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "加速扳機：在拔出武器的回合額外支付一個迅捷動作，此回合內使用該武器進行近戰白刃攻擊時高速提升4點，破甲提升3點，並獲得3DP速度加值。",
+          "text_visible": "加速扳機：在拔出武器的回合額外支付一個迅捷動作，此回合內使用該武器進行近戰白刃攻擊時高速提升4點，破甲提升3點，並獲得3DP速度加值。",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "加速扳機",
+            "delimiter_raw": "：",
+            "value_raw": "在拔出武器的回合額外支付一個迅捷動作，此回合內使用該武器進行近戰白刃攻擊時高速提升4點，破甲提升3點，並獲得3DP速度加值。",
+            "value_visible": "在拔出武器的回合額外支付一個迅捷動作，此回合內使用該武器進行近戰白刃攻擊時高速提升4點，破甲提升3點，並獲得3DP速度加值。",
+            "label_family_candidate": "specialized_label_candidate",
+            "semantic_interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        }
+      ],
+      "warnings": [
+        "No missing field values have been filled in.",
+        "Numeric values and units remain in raw strings; compound numeric text was not decomposed.",
+        "Specialized labels are recorded as occurrences; their meaning is not normalized into a global schema."
+      ]
+    },
+    {
+      "sample_number": 20,
+      "candidate_entry_number": 20,
+      "entry_status": "human-reviewed boundary candidate; field semantics still under trial",
+      "candidate_name": "蜂窩式自動守衛崗哨",
+      "content_block_range_inclusive": [
+        234,
+        254
+      ],
+      "preceding_separator_block": 233,
+      "following_separator_block": 255,
+      "occurrences_in_source_order": [
+        {
+          "source_block": 234,
+          "field_kind": "name",
+          "label_raw": null,
+          "value_raw": "蜂窩式自動守衛崗哨",
+          "value_visible": "蜂窩式自動守衛崗哨",
+          "interpretation": "resource name",
+          "interpretation_status": "trial recognition"
+        },
+        {
+          "source_block": 235,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "本質",
+          "delimiter_raw": "：",
+          "value_raw": "科技本質",
+          "value_visible": "科技本質",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 236,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "價格",
+          "delimiter_raw": "：",
+          "value_raw": "D+1000",
+          "value_visible": "D+1000",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 237,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "前提",
+          "delimiter_raw": "：",
+          "value_raw": "需求智力4以上，需求電腦技能等級2",
+          "value_visible": "需求智力4以上，需求電腦技能等級2",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 238,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "分類",
+          "delimiter_raw": "：",
+          "value_raw": "裝置（炮臺）",
+          "value_visible": "裝置（炮臺）",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 239,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "體積",
+          "delimiter_raw": "：",
+          "value_raw": "6",
+          "value_visible": "6",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 240,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "重量",
+          "delimiter_raw": "：",
+          "value_raw": "30公斤",
+          "value_visible": "30公斤",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 241,
+          "field_kind": "observed_common_metadata_label",
+          "label_raw": "描述",
+          "delimiter_raw": "：",
+          "value_raw": "這款守衛崗哨擁有60個3段式激發無後坐力槍管。",
+          "value_visible": "這款守衛崗哨擁有60個3段式激發無後坐力槍管。",
+          "interpretation": "field_label_observed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 242,
+          "field_kind": "specialized_label_candidate",
+          "label_raw": "武器基本屬性",
+          "delimiter_raw": "：",
+          "value_raw": "武器傷害4L，基本射程20米。 ",
+          "value_visible": "武器傷害4L，基本射程20米。 ",
+          "interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 243,
+          "field_kind": "specialized_label_candidate",
+          "label_raw": "武器特殊屬性",
+          "delimiter_raw": "：",
+          "value_raw": "【無限彈藥】 \n",
+          "value_visible": "【無限彈藥】 \n",
+          "interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 244,
+          "field_kind": "specialized_label_candidate",
+          "label_raw": "遙控",
+          "delimiter_raw": "：",
+          "value_raw": "蜂窩式自動守衛崗哨有兩套 \nAI系統：",
+          "value_visible": "蜂窩式自動守衛崗哨有兩套 \nAI系統：",
+          "interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+          "interpretation_status": "observed label; semantics provisional",
+          "human_review_disposition": {
+            "review_id": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+            "source_id": "uhtrpg-v326-r3-q-sentry-245-250",
+            "complete_feature_source_blocks": [
+              244,
+              245,
+              246,
+              247,
+              248,
+              249,
+              250
+            ],
+            "all_following_blocks_belong_to_this_feature": true,
+            "split": false
+          }
+        },
+        {
+          "source_block": 251,
+          "field_kind": "specialized_label_candidate",
+          "label_raw": "炮臺輸出",
+          "delimiter_raw": "：",
+          "value_raw": "無論是遙控還是AI，本炮臺的攻擊檢定使用固定為17DP+2附加成功（未計算武器部分）。",
+          "value_visible": "無論是遙控還是AI，本炮臺的攻擊檢定使用固定為17DP+2附加成功（未計算武器部分）。",
+          "interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 252,
+          "field_kind": "specialized_label_candidate",
+          "label_raw": "炮臺屬性",
+          "delimiter_raw": "：",
+          "value_raw": "炮臺的生命值為42&nbsp;，硬度8點，裝甲值為3點。展開炮臺需要1個整輪動作。 \n",
+          "value_visible": "炮臺的生命值為42 ，硬度8點，裝甲值為3點。展開炮臺需要1個整輪動作。 \n",
+          "interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+          "interpretation_status": "observed label; semantics provisional",
+          "human_review_disposition": {
+            "review_id": "965810b8-7e48-434b-a7c6-e837274769af",
+            "source_id": "uhtrpg-v326-r3-q-sentry-compound-stats",
+            "reviewed_category": "特性",
+            "label_raw_preserved": "炮臺屬性",
+            "value_policy": "preserve_entire_compound_raw_value",
+            "split": false,
+            "meaning": "特性標註表示整個複合原始值保留為一筆，不拆成數值或動作子欄位。"
+          }
+        },
+        {
+          "source_block": 253,
+          "field_kind": "specialized_label_candidate",
+          "label_raw": "地面炮臺",
+          "delimiter_raw": "：",
+          "value_raw": "本炮臺只能安裝在固定的平面上。 ",
+          "value_visible": "本炮臺只能安裝在固定的平面上。 ",
+          "interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+          "interpretation_status": "observed label; semantics provisional"
+        },
+        {
+          "source_block": 254,
+          "field_kind": "specialized_label_candidate",
+          "label_raw": "注意",
+          "delimiter_raw": "：",
+          "value_raw": "炮臺無法作為單位計算，無法觸發任何因死亡而觸發的能力，也無法獲得任何增益效果，除非該增益可以強化物品。",
+          "value_visible": "炮臺無法作為單位計算，無法觸發任何因死亡而觸發的能力，也無法獲得任何增益效果，除非該增益可以強化物品。",
+          "interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+          "interpretation_status": "observed label; semantics provisional",
+          "human_review_disposition": {
+            "review_id": "ce555d47-f2d3-4112-9de5-839ff7273da5",
+            "source_id": "uhtrpg-v326-r3-q-special-labels",
+            "reviewed_category": "特性",
+            "index_policy": "exclude_note_like_feature_from_index",
+            "label_raw_preserved": "注意"
+          }
+        }
+      ],
+      "unclassified_blocks": [
+        {
+          "source_block": 245,
+          "locator": {
+            "line": 1014,
+            "column_1based": 1
+          },
+          "text_raw": "一套為遙控，這種情況下，其在使用者的回合後行動，使用使用者的先攻，使用者控制炮臺攻擊是一個迅捷動作。",
+          "text_visible": "一套為遙控，這種情況下，其在使用者的回合後行動，使用使用者的先攻，使用者控制炮臺攻擊是一個迅捷動作。",
+          "reason": "block does not start with a label-colon pattern; retained without inferring a field or rewriting its meaning",
+          "possible_relation": {
+            "target_block": 244,
+            "status": "candidate_only",
+            "reason": "contiguous prose follows the 遙控 label block; section membership is not confirmed"
+          },
+          "human_review_disposition": {
+            "review_id": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+            "source_id": "uhtrpg-v326-r3-q-sentry-245-250",
+            "status": "resolved_as_feature_content",
+            "target_block": 244,
+            "feature_label_raw": "遙控",
+            "split": false
+          }
+        },
+        {
+          "source_block": 246,
+          "locator": {
+            "line": 1019,
+            "column_1based": 1
+          },
+          "text_raw": "一套為自動，使用一個整輪動作對炮臺下令，炮臺每回合若沒有新命令則預設執行上一個命令。",
+          "text_visible": "一套為自動，使用一個整輪動作對炮臺下令，炮臺每回合若沒有新命令則預設執行上一個命令。",
+          "reason": "block does not start with a label-colon pattern; retained without inferring a field or rewriting its meaning",
+          "possible_relation": {
+            "target_block": 244,
+            "status": "candidate_only",
+            "reason": "contiguous prose follows the 遙控 label block; section membership is not confirmed"
+          },
+          "human_review_disposition": {
+            "review_id": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+            "source_id": "uhtrpg-v326-r3-q-sentry-245-250",
+            "status": "resolved_as_feature_content",
+            "target_block": 244,
+            "feature_label_raw": "遙控",
+            "split": false
+          }
+        },
+        {
+          "source_block": 247,
+          "locator": {
+            "line": 1023,
+            "column_1based": 1
+          },
+          "text_raw": "2套系統之間的切換需要一個全回合動作，並讓炮臺處於你的觸及範圍內。",
+          "text_visible": "2套系統之間的切換需要一個全回合動作，並讓炮臺處於你的觸及範圍內。",
+          "reason": "block does not start with a label-colon pattern; retained without inferring a field or rewriting its meaning",
+          "possible_relation": {
+            "target_block": 244,
+            "status": "candidate_only",
+            "reason": "contiguous prose follows the 遙控 label block; section membership is not confirmed"
+          },
+          "human_review_disposition": {
+            "review_id": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+            "source_id": "uhtrpg-v326-r3-q-sentry-245-250",
+            "status": "resolved_as_feature_content",
+            "target_block": 244,
+            "feature_label_raw": "遙控",
+            "split": false
+          }
+        },
+        {
+          "source_block": 248,
+          "locator": {
+            "line": 1026,
+            "column_1based": 1
+          },
+          "text_raw": "這個武器擁有8個高速攝像頭，能夠獲得周圍 \n360度的視野，並且能夠透過電動機快速水平360度轉動，智慧程式能夠自動攻擊，炮臺自動辨認距離最大為100米。",
+          "text_visible": "這個武器擁有8個高速攝像頭，能夠獲得周圍 \n360度的視野，並且能夠透過電動機快速水平360度轉動，智慧程式能夠自動攻擊，炮臺自動辨認距離最大為100米。",
+          "reason": "block does not start with a label-colon pattern; retained without inferring a field or rewriting its meaning",
+          "possible_relation": {
+            "target_block": 244,
+            "status": "candidate_only",
+            "reason": "contiguous prose follows the 遙控 label block; section membership is not confirmed"
+          },
+          "human_review_disposition": {
+            "review_id": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+            "source_id": "uhtrpg-v326-r3-q-sentry-245-250",
+            "status": "resolved_as_feature_content",
+            "target_block": 244,
+            "feature_label_raw": "遙控",
+            "split": false
+          }
+        },
+        {
+          "source_block": 249,
+          "locator": {
+            "line": 1030,
+            "column_1based": 1
+          },
+          "text_raw": "炮臺每回合僅有一個標準動作用於攻擊。",
+          "text_visible": "炮臺每回合僅有一個標準動作用於攻擊。",
+          "reason": "block does not start with a label-colon pattern; retained without inferring a field or rewriting its meaning",
+          "possible_relation": {
+            "target_block": 244,
+            "status": "candidate_only",
+            "reason": "contiguous prose follows the 遙控 label block; section membership is not confirmed"
+          },
+          "human_review_disposition": {
+            "review_id": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+            "source_id": "uhtrpg-v326-r3-q-sentry-245-250",
+            "status": "resolved_as_feature_content",
+            "target_block": 244,
+            "feature_label_raw": "遙控",
+            "split": false
+          }
+        },
+        {
+          "source_block": 250,
+          "locator": {
+            "line": 1033,
+            "column_1based": 1
+          },
+          "text_raw": "針對隱形單位或者躲藏的目標，炮臺擁有17DP+2附加成功的偵察檢定，若失敗，則無法攻擊該目標。",
+          "text_visible": "針對隱形單位或者躲藏的目標，炮臺擁有17DP+2附加成功的偵察檢定，若失敗，則無法攻擊該目標。",
+          "reason": "block does not start with a label-colon pattern; retained without inferring a field or rewriting its meaning",
+          "possible_relation": {
+            "target_block": 244,
+            "status": "candidate_only",
+            "reason": "contiguous prose follows the 遙控 label block; section membership is not confirmed"
+          },
+          "human_review_disposition": {
+            "review_id": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+            "source_id": "uhtrpg-v326-r3-q-sentry-245-250",
+            "status": "resolved_as_feature_content",
+            "target_block": 244,
+            "feature_label_raw": "遙控",
+            "split": false
+          }
+        }
+      ],
+      "source_blocks_in_source_order": [
+        {
+          "source_block": 234,
+          "locator": {
+            "line": 969,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "蜂窩式自動守衛崗哨",
+          "text_visible": "蜂窩式自動守衛崗哨",
+          "source_markers": [
+            {
+              "tag": "#comment",
+              "locator": {
+                "line": 969,
+                "column_1based": 59
+              },
+              "text_raw": "EndFragment"
+            }
+          ],
+          "extraction": {
+            "classification": "resource_name",
+            "value_raw": "蜂窩式自動守衛崗哨",
+            "display_for_review": "蜂窩式自動守衛崗哨",
+            "basis": "first_nonempty paragraph after the preceding separator; title candidate accepted for this trial"
+          }
+        },
+        {
+          "source_block": 235,
+          "locator": {
+            "line": 971,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "本質：科技本質",
+          "text_visible": "本質：科技本質",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "本質",
+            "delimiter_raw": "：",
+            "value_raw": "科技本質",
+            "value_visible": "科技本質",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 236,
+          "locator": {
+            "line": 974,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "價格：D+1000",
+          "text_visible": "價格：D+1000",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "價格",
+            "delimiter_raw": "：",
+            "value_raw": "D+1000",
+            "value_visible": "D+1000",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 237,
+          "locator": {
+            "line": 979,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "前提：需求智力4以上，需求電腦技能等級2",
+          "text_visible": "前提：需求智力4以上，需求電腦技能等級2",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "前提",
+            "delimiter_raw": "：",
+            "value_raw": "需求智力4以上，需求電腦技能等級2",
+            "value_visible": "需求智力4以上，需求電腦技能等級2",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 238,
+          "locator": {
+            "line": 985,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "分類：裝置（炮臺）",
+          "text_visible": "分類：裝置（炮臺）",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "分類",
+            "delimiter_raw": "：",
+            "value_raw": "裝置（炮臺）",
+            "value_visible": "裝置（炮臺）",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 239,
+          "locator": {
+            "line": 988,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "體積：6",
+          "text_visible": "體積：6",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "體積",
+            "delimiter_raw": "：",
+            "value_raw": "6",
+            "value_visible": "6",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 240,
+          "locator": {
+            "line": 992,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "重量：30公斤",
+          "text_visible": "重量：30公斤",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "重量",
+            "delimiter_raw": "：",
+            "value_raw": "30公斤",
+            "value_visible": "30公斤",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 241,
+          "locator": {
+            "line": 995,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "描述：這款守衛崗哨擁有60個3段式激發無後坐力槍管。",
+          "text_visible": "描述：這款守衛崗哨擁有60個3段式激發無後坐力槍管。",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "描述",
+            "delimiter_raw": "：",
+            "value_raw": "這款守衛崗哨擁有60個3段式激發無後坐力槍管。",
+            "value_visible": "這款守衛崗哨擁有60個3段式激發無後坐力槍管。",
+            "label_family_candidate": "observed_common_metadata_label",
+            "semantic_interpretation": "field_label_observed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 242,
+          "locator": {
+            "line": 998,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "武器基本屬性：武器傷害4L，基本射程20米。 ",
+          "text_visible": "武器基本屬性：武器傷害4L，基本射程20米。 ",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "武器基本屬性",
+            "delimiter_raw": "：",
+            "value_raw": "武器傷害4L，基本射程20米。 ",
+            "value_visible": "武器傷害4L，基本射程20米。 ",
+            "label_family_candidate": "specialized_label_candidate",
+            "semantic_interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 243,
+          "locator": {
+            "line": 1005,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "武器特殊屬性：【無限彈藥】 \n",
+          "text_visible": "武器特殊屬性：【無限彈藥】 \n",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "武器特殊屬性",
+            "delimiter_raw": "：",
+            "value_raw": "【無限彈藥】 \n",
+            "value_visible": "【無限彈藥】 \n",
+            "label_family_candidate": "specialized_label_candidate",
+            "semantic_interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 244,
+          "locator": {
+            "line": 1009,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "遙控：蜂窩式自動守衛崗哨有兩套 \nAI系統：",
+          "text_visible": "遙控：蜂窩式自動守衛崗哨有兩套 \nAI系統：",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "遙控",
+            "delimiter_raw": "：",
+            "value_raw": "蜂窩式自動守衛崗哨有兩套 \nAI系統：",
+            "value_visible": "蜂窩式自動守衛崗哨有兩套 \nAI系統：",
+            "label_family_candidate": "specialized_label_candidate",
+            "semantic_interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+            "interpretation_status": "observed label; semantics provisional",
+            "human_review_disposition": {
+              "review_id": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+              "source_id": "uhtrpg-v326-r3-q-sentry-245-250",
+              "status": "human_confirmed_member_of_feature",
+              "feature_label_raw": "遙控",
+              "feature_source_blocks": [
+                244,
+                245,
+                246,
+                247,
+                248,
+                249,
+                250
+              ],
+              "split": false
+            }
+          }
+        },
+        {
+          "source_block": 245,
+          "locator": {
+            "line": 1014,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "一套為遙控，這種情況下，其在使用者的回合後行動，使用使用者的先攻，使用者控制炮臺攻擊是一個迅捷動作。",
+          "text_visible": "一套為遙控，這種情況下，其在使用者的回合後行動，使用使用者的先攻，使用者控制炮臺攻擊是一個迅捷動作。",
+          "source_markers": [],
+          "extraction": {
+            "classification": "unclassified_content",
+            "reason": "block does not start with a label-colon pattern; retained without inferring a field or rewriting its meaning",
+            "possible_relation": {
+              "target_block": 244,
+              "status": "candidate_only",
+              "reason": "contiguous prose follows the 遙控 label block; section membership is not confirmed"
+            },
+            "human_review_disposition": {
+              "review_id": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+              "source_id": "uhtrpg-v326-r3-q-sentry-245-250",
+              "status": "human_confirmed_member_of_feature",
+              "feature_label_raw": "遙控",
+              "feature_source_blocks": [
+                244,
+                245,
+                246,
+                247,
+                248,
+                249,
+                250
+              ],
+              "split": false
+            }
+          }
+        },
+        {
+          "source_block": 246,
+          "locator": {
+            "line": 1019,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "一套為自動，使用一個整輪動作對炮臺下令，炮臺每回合若沒有新命令則預設執行上一個命令。",
+          "text_visible": "一套為自動，使用一個整輪動作對炮臺下令，炮臺每回合若沒有新命令則預設執行上一個命令。",
+          "source_markers": [],
+          "extraction": {
+            "classification": "unclassified_content",
+            "reason": "block does not start with a label-colon pattern; retained without inferring a field or rewriting its meaning",
+            "possible_relation": {
+              "target_block": 244,
+              "status": "candidate_only",
+              "reason": "contiguous prose follows the 遙控 label block; section membership is not confirmed"
+            },
+            "human_review_disposition": {
+              "review_id": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+              "source_id": "uhtrpg-v326-r3-q-sentry-245-250",
+              "status": "human_confirmed_member_of_feature",
+              "feature_label_raw": "遙控",
+              "feature_source_blocks": [
+                244,
+                245,
+                246,
+                247,
+                248,
+                249,
+                250
+              ],
+              "split": false
+            }
+          }
+        },
+        {
+          "source_block": 247,
+          "locator": {
+            "line": 1023,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "2套系統之間的切換需要一個全回合動作，並讓炮臺處於你的觸及範圍內。",
+          "text_visible": "2套系統之間的切換需要一個全回合動作，並讓炮臺處於你的觸及範圍內。",
+          "source_markers": [],
+          "extraction": {
+            "classification": "unclassified_content",
+            "reason": "block does not start with a label-colon pattern; retained without inferring a field or rewriting its meaning",
+            "possible_relation": {
+              "target_block": 244,
+              "status": "candidate_only",
+              "reason": "contiguous prose follows the 遙控 label block; section membership is not confirmed"
+            },
+            "human_review_disposition": {
+              "review_id": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+              "source_id": "uhtrpg-v326-r3-q-sentry-245-250",
+              "status": "human_confirmed_member_of_feature",
+              "feature_label_raw": "遙控",
+              "feature_source_blocks": [
+                244,
+                245,
+                246,
+                247,
+                248,
+                249,
+                250
+              ],
+              "split": false
+            }
+          }
+        },
+        {
+          "source_block": 248,
+          "locator": {
+            "line": 1026,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "這個武器擁有8個高速攝像頭，能夠獲得周圍 \n360度的視野，並且能夠透過電動機快速水平360度轉動，智慧程式能夠自動攻擊，炮臺自動辨認距離最大為100米。",
+          "text_visible": "這個武器擁有8個高速攝像頭，能夠獲得周圍 \n360度的視野，並且能夠透過電動機快速水平360度轉動，智慧程式能夠自動攻擊，炮臺自動辨認距離最大為100米。",
+          "source_markers": [],
+          "extraction": {
+            "classification": "unclassified_content",
+            "reason": "block does not start with a label-colon pattern; retained without inferring a field or rewriting its meaning",
+            "possible_relation": {
+              "target_block": 244,
+              "status": "candidate_only",
+              "reason": "contiguous prose follows the 遙控 label block; section membership is not confirmed"
+            },
+            "human_review_disposition": {
+              "review_id": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+              "source_id": "uhtrpg-v326-r3-q-sentry-245-250",
+              "status": "human_confirmed_member_of_feature",
+              "feature_label_raw": "遙控",
+              "feature_source_blocks": [
+                244,
+                245,
+                246,
+                247,
+                248,
+                249,
+                250
+              ],
+              "split": false
+            }
+          }
+        },
+        {
+          "source_block": 249,
+          "locator": {
+            "line": 1030,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "炮臺每回合僅有一個標準動作用於攻擊。",
+          "text_visible": "炮臺每回合僅有一個標準動作用於攻擊。",
+          "source_markers": [],
+          "extraction": {
+            "classification": "unclassified_content",
+            "reason": "block does not start with a label-colon pattern; retained without inferring a field or rewriting its meaning",
+            "possible_relation": {
+              "target_block": 244,
+              "status": "candidate_only",
+              "reason": "contiguous prose follows the 遙控 label block; section membership is not confirmed"
+            },
+            "human_review_disposition": {
+              "review_id": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+              "source_id": "uhtrpg-v326-r3-q-sentry-245-250",
+              "status": "human_confirmed_member_of_feature",
+              "feature_label_raw": "遙控",
+              "feature_source_blocks": [
+                244,
+                245,
+                246,
+                247,
+                248,
+                249,
+                250
+              ],
+              "split": false
+            }
+          }
+        },
+        {
+          "source_block": 250,
+          "locator": {
+            "line": 1033,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "針對隱形單位或者躲藏的目標，炮臺擁有17DP+2附加成功的偵察檢定，若失敗，則無法攻擊該目標。",
+          "text_visible": "針對隱形單位或者躲藏的目標，炮臺擁有17DP+2附加成功的偵察檢定，若失敗，則無法攻擊該目標。",
+          "source_markers": [],
+          "extraction": {
+            "classification": "unclassified_content",
+            "reason": "block does not start with a label-colon pattern; retained without inferring a field or rewriting its meaning",
+            "possible_relation": {
+              "target_block": 244,
+              "status": "candidate_only",
+              "reason": "contiguous prose follows the 遙控 label block; section membership is not confirmed"
+            },
+            "human_review_disposition": {
+              "review_id": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+              "source_id": "uhtrpg-v326-r3-q-sentry-245-250",
+              "status": "human_confirmed_member_of_feature",
+              "feature_label_raw": "遙控",
+              "feature_source_blocks": [
+                244,
+                245,
+                246,
+                247,
+                248,
+                249,
+                250
+              ],
+              "split": false
+            }
+          }
+        },
+        {
+          "source_block": 251,
+          "locator": {
+            "line": 1036,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "炮臺輸出：無論是遙控還是AI，本炮臺的攻擊檢定使用固定為17DP+2附加成功（未計算武器部分）。",
+          "text_visible": "炮臺輸出：無論是遙控還是AI，本炮臺的攻擊檢定使用固定為17DP+2附加成功（未計算武器部分）。",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "炮臺輸出",
+            "delimiter_raw": "：",
+            "value_raw": "無論是遙控還是AI，本炮臺的攻擊檢定使用固定為17DP+2附加成功（未計算武器部分）。",
+            "value_visible": "無論是遙控還是AI，本炮臺的攻擊檢定使用固定為17DP+2附加成功（未計算武器部分）。",
+            "label_family_candidate": "specialized_label_candidate",
+            "semantic_interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 252,
+          "locator": {
+            "line": 1040,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "炮臺屬性：炮臺的生命值為42&nbsp;，硬度8點，裝甲值為3點。展開炮臺需要1個整輪動作。 \n",
+          "text_visible": "炮臺屬性：炮臺的生命值為42 ，硬度8點，裝甲值為3點。展開炮臺需要1個整輪動作。 \n",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "炮臺屬性",
+            "delimiter_raw": "：",
+            "value_raw": "炮臺的生命值為42&nbsp;，硬度8點，裝甲值為3點。展開炮臺需要1個整輪動作。 \n",
+            "value_visible": "炮臺的生命值為42 ，硬度8點，裝甲值為3點。展開炮臺需要1個整輪動作。 \n",
+            "label_family_candidate": "specialized_label_candidate",
+            "semantic_interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+            "interpretation_status": "observed label; semantics provisional",
+            "human_review_disposition": {
+              "review_id": "965810b8-7e48-434b-a7c6-e837274769af",
+              "source_id": "uhtrpg-v326-r3-q-sentry-compound-stats",
+              "reviewed_category": "特性",
+              "label_raw_preserved": "炮臺屬性",
+              "value_policy": "preserve_entire_compound_raw_value",
+              "split": false,
+              "meaning": "特性標註表示整個複合原始值保留為一筆，不拆成數值或動作子欄位。"
+            }
+          }
+        },
+        {
+          "source_block": 253,
+          "locator": {
+            "line": 1052,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "地面炮臺：本炮臺只能安裝在固定的平面上。 ",
+          "text_visible": "地面炮臺：本炮臺只能安裝在固定的平面上。 ",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "地面炮臺",
+            "delimiter_raw": "：",
+            "value_raw": "本炮臺只能安裝在固定的平面上。 ",
+            "value_visible": "本炮臺只能安裝在固定的平面上。 ",
+            "label_family_candidate": "specialized_label_candidate",
+            "semantic_interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+            "interpretation_status": "observed label; semantics provisional"
+          }
+        },
+        {
+          "source_block": 254,
+          "locator": {
+            "line": 1055,
+            "column_1based": 1
+          },
+          "tag": "p",
+          "text_raw": "注意：炮臺無法作為單位計算，無法觸發任何因死亡而觸發的能力，也無法獲得任何增益效果，除非該增益可以強化物品。",
+          "text_visible": "注意：炮臺無法作為單位計算，無法觸發任何因死亡而觸發的能力，也無法獲得任何增益效果，除非該增益可以強化物品。",
+          "source_markers": [],
+          "extraction": {
+            "classification": "labeled_occurrence",
+            "label_raw": "注意",
+            "delimiter_raw": "：",
+            "value_raw": "炮臺無法作為單位計算，無法觸發任何因死亡而觸發的能力，也無法獲得任何增益效果，除非該增益可以強化物品。",
+            "value_visible": "炮臺無法作為單位計算，無法觸發任何因死亡而觸發的能力，也無法獲得任何增益效果，除非該增益可以強化物品。",
+            "label_family_candidate": "specialized_label_candidate",
+            "semantic_interpretation": "possible_effect_rule_section_or_special_stat; semantic role not fixed",
+            "interpretation_status": "observed label; semantics provisional",
+            "human_review_disposition": {
+              "review_id": "ce555d47-f2d3-4112-9de5-839ff7273da5",
+              "source_id": "uhtrpg-v326-r3-q-special-labels",
+              "reviewed_category": "特性",
+              "index_policy": "exclude_note_like_feature_from_index",
+              "label_raw_preserved": "注意"
+            }
+          }
+        }
+      ],
+      "warnings": [
+        "No missing field values have been filled in.",
+        "Numeric values and units remain in raw strings; compound numeric text was not decomposed.",
+        "Specialized labels are recorded as occurrences; their meaning is not normalized into a global schema."
+      ],
+      "human_reviewed_features": [
+        {
+          "label_raw": "遙控",
+          "reviewed_category": "特性",
+          "source_blocks": [
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250
+          ],
+          "content_parts": [
+            {
+              "source_block": 244,
+              "text_raw": "遙控：蜂窩式自動守衛崗哨有兩套 \nAI系統：",
+              "text_visible": "遙控：蜂窩式自動守衛崗哨有兩套 \nAI系統：",
+              "locator": {
+                "line": 1009,
+                "column_1based": 1
+              }
+            },
+            {
+              "source_block": 245,
+              "text_raw": "一套為遙控，這種情況下，其在使用者的回合後行動，使用使用者的先攻，使用者控制炮臺攻擊是一個迅捷動作。",
+              "text_visible": "一套為遙控，這種情況下，其在使用者的回合後行動，使用使用者的先攻，使用者控制炮臺攻擊是一個迅捷動作。",
+              "locator": {
+                "line": 1014,
+                "column_1based": 1
+              }
+            },
+            {
+              "source_block": 246,
+              "text_raw": "一套為自動，使用一個整輪動作對炮臺下令，炮臺每回合若沒有新命令則預設執行上一個命令。",
+              "text_visible": "一套為自動，使用一個整輪動作對炮臺下令，炮臺每回合若沒有新命令則預設執行上一個命令。",
+              "locator": {
+                "line": 1019,
+                "column_1based": 1
+              }
+            },
+            {
+              "source_block": 247,
+              "text_raw": "2套系統之間的切換需要一個全回合動作，並讓炮臺處於你的觸及範圍內。",
+              "text_visible": "2套系統之間的切換需要一個全回合動作，並讓炮臺處於你的觸及範圍內。",
+              "locator": {
+                "line": 1023,
+                "column_1based": 1
+              }
+            },
+            {
+              "source_block": 248,
+              "text_raw": "這個武器擁有8個高速攝像頭，能夠獲得周圍 \n360度的視野，並且能夠透過電動機快速水平360度轉動，智慧程式能夠自動攻擊，炮臺自動辨認距離最大為100米。",
+              "text_visible": "這個武器擁有8個高速攝像頭，能夠獲得周圍 \n360度的視野，並且能夠透過電動機快速水平360度轉動，智慧程式能夠自動攻擊，炮臺自動辨認距離最大為100米。",
+              "locator": {
+                "line": 1026,
+                "column_1based": 1
+              }
+            },
+            {
+              "source_block": 249,
+              "text_raw": "炮臺每回合僅有一個標準動作用於攻擊。",
+              "text_visible": "炮臺每回合僅有一個標準動作用於攻擊。",
+              "locator": {
+                "line": 1030,
+                "column_1based": 1
+              }
+            },
+            {
+              "source_block": 250,
+              "text_raw": "針對隱形單位或者躲藏的目標，炮臺擁有17DP+2附加成功的偵察檢定，若失敗，則無法攻擊該目標。",
+              "text_visible": "針對隱形單位或者躲藏的目標，炮臺擁有17DP+2附加成功的偵察檢定，若失敗，則無法攻擊該目標。",
+              "locator": {
+                "line": 1033,
+                "column_1based": 1
+              }
+            }
+          ],
+          "all_blocks_belong_to_one_feature": true,
+          "split_into_separate_features_or_fields": false,
+          "review_id": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+          "source_id": "uhtrpg-v326-r3-q-sentry-245-250",
+          "question_id": "round3-sentry-245-250-relation"
+        }
+      ]
+    }
+  ],
+  "human_review_decisions": {
+    "source_file": "C:\\Users\\a2463\\.codex\\attachments\\31caafa7-9a6a-44c4-86fd-254dfeb1788b\\貼上的文字.txt",
+    "exported_at": "2026-10-28T06:51:11Z",
+    "group": {
+      "project": "UHTrpg rulebook / V3.26 resource extractor research",
+      "task": "uhtrpg-v326-resource-extractor-research",
+      "stage": "round-3-small-field-trial",
+      "batch": "round3-samples-1-9-20",
+      "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+      "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗"
+    },
+    "items": [
+      {
+        "source_id": "uhtrpg-v326-r3-q-special-labels",
+        "question_id": "round3-special-label-treatment",
+        "review_id": "ce555d47-f2d3-4112-9de5-839ff7273da5",
+        "decision": "approve",
+        "comment": "如果遇到「注意」「備註」「特殊」之類的，應作為該物品之特性另列，但若要製作索引，則忽略之。"
+      },
+      {
+        "source_id": "uhtrpg-v326-r3-q-sentry-245-250",
+        "question_id": "round3-sentry-245-250-relation",
+        "review_id": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+        "decision": "approve",
+        "comment": "其內容完整敘述為：\n遙控：蜂窩式自動守衛崗哨有兩套 AI系統：\n\n一套為遙控，這種情況下，其在使用者的回合後行動，使用使用者的先攻，使用者控制炮臺攻擊是一個迅捷動作。\n\n一套為自動，使用一個整輪動作對炮臺下令，炮臺每回合若沒有新命令則預設執行上一個命令。\n\n2套系統之間的切換需要一個全回合動作，並讓炮臺處於你的觸及範圍內。\n\n這個武器擁有8個高速攝像頭，能夠獲得周圍 360度的視野，並且能夠透過電動機快速水平360度轉動，智慧程式能夠自動攻擊，炮臺自動辨認距離最大為100米。\n\n炮臺每回合僅有一個標準動作用於攻擊。\n\n針對隱形單位或者躲藏的目標，炮臺擁有17DP+2附加成功的偵察檢定，若失敗，則無法攻擊該目標。\n\n這些都是隸屬於「遙控」特性之下，不應拆分。\n"
+      },
+      {
+        "source_id": "uhtrpg-v326-r3-q-sentry-compound-stats",
+        "question_id": "round3-sentry-block252-decomposition",
+        "review_id": "965810b8-7e48-434b-a7c6-e837274769af",
+        "decision": "approve",
+        "comment": "不拆分，保留為「特性」標註"
+      },
+      {
+        "source_id": "uhtrpg-v326-r3-q-a99-compound-value",
+        "question_id": "round3-a99-block10-decomposition",
+        "review_id": "c632b5ff-e38c-4a28-a1a2-608568b64b98",
+        "decision": "approve",
+        "comment": "直接保留其原始值。"
+      },
+      {
+        "source_id": "uhtrpg-v326-r3-q-a99-block11",
+        "question_id": "round3-a99-block11-relation",
+        "review_id": "0128688f-ddc7-4a95-95af-3645926973ef",
+        "decision": "approve",
+        "comment": "視為區域10的延續內容，其特性「供氧」完整敘述為：「當你佩戴該物品時，無論身處何處都能正常呼吸。A99的迷你壓縮空氣罐能提供兩小時的氧氣，每瓶空氣罐10分，5瓶空氣罐的體積視為1點，5瓶空氣罐重量為0.1公斤，更換空氣罐是一個整輪動作。\n或者你可以花費100分買一個體積為1，無限供氧的迷你壓縮空氣罐。」\n\n部分內容會包含分段與備註，不應拆分。\n"
+      }
+    ]
+  }
+}

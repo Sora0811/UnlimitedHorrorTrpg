@@ -1,0 +1,762 @@
+{
+  "schemaVersion": "1.0",
+  "exportType": "batch-review",
+  "batchReview": {
+    "group": {
+      "project": "UHTrpg rulebook / V3.26 resource extractor research",
+      "task": "uhtrpg-v326-resource-extractor-research",
+      "stage": "round-3-small-field-trial",
+      "batch": "round3-samples-1-9-20",
+      "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+      "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗"
+    },
+    "exportedAt": "2026-10-28T06:51:11Z",
+    "itemCount": 9,
+    "answeredCount": 5,
+    "unansweredCount": 4,
+    "items": [
+      {
+        "answered": false,
+        "responseStatus": "no_decision_recorded",
+        "review": {
+          "reviewId": "5879e02a-965c-46a1-819a-aa8dccfbcd7e",
+          "sourceId": "uhtrpg-v326-round3-summary",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "title": "V3.26 資源抽取研究進度摘要",
+          "questionId": null,
+          "decision": null,
+          "comment": "",
+          "read": true,
+          "done": true,
+          "archived": false,
+          "submission": null,
+          "submissionId": null,
+          "submissionSource": null,
+          "submittedBy": null,
+          "workSession": null,
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md",
+            "label": "第 3 輪欄位試抽報告"
+          },
+          "sources": [],
+          "related": [
+            {
+              "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json",
+              "label": "逐區塊抽取結果與來源追溯"
+            },
+            {
+              "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND2_ENTRY_CANDIDATES.md",
+              "label": "已由人工初步核對的條目邊界候選"
+            },
+            {
+              "uri": "https://github.com/qwe17283991/UHTrpg326/blob/00184f92aa9157541169da607c647474287fb61a/D%E7%B4%9A%E8%BC%94%E5%8A%A9%E7%89%A9%E5%93%81.htm",
+              "label": "固定版本來源頁面與 commit"
+            }
+          ],
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research",
+          "createdAt": "2026-10-28T06:51:11Z"
+        },
+        "item": {
+          "id": "uhtrpg-v326-round3-summary",
+          "kind": "summary",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "title": "V3.26 資源抽取研究進度摘要",
+          "summary": "已完成第 0 輪來源與權限確認、第 1 輪有序區塊帳本、第 2 輪帳本檢查與條目邊界候選，以及第 3 輪三筆物品欄位試抽。選取範圍共 43 個來源區塊，每個區塊都有欄位辨識或未分類紀錄；共保留 36 筆欄位／名稱 occurrence 與 7 個未分類區塊。21 筆條目候選已由人工初步核對，沒有發現明顯多切、少切或尾段遺漏。其餘欄位決定、全頁抽取及正式抽取器 schema 尚未完成。",
+          "validation": {
+            "status": "部分驗證",
+            "verified": [
+              "第 2 輪帳本重跑結果逐位元組一致",
+              "條目邊界候選已由人工初步核對",
+              "第 3 輪所選區塊 43/43 均有帳本對應紀錄"
+            ],
+            "not_verified": [
+              "第 3 輪抽取器確定性重跑",
+              "逐字元守恆",
+              "未知區塊與特殊標籤的語意",
+              "完整 inline DOM 結構保存"
+            ]
+          },
+          "nextSteps": "請先審閱五項獨立裁決問題與兩項警告。第 3 輪維持暫停；人工核對後，再決定是否修訂本次樣本抽取或提出下一個有限範圍的驗證步驟。",
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md",
+            "label": "第 3 輪欄位試抽報告"
+          },
+          "related": [
+            {
+              "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json",
+              "label": "逐區塊抽取結果與來源追溯"
+            },
+            {
+              "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND2_ENTRY_CANDIDATES.md",
+              "label": "已由人工初步核對的條目邊界候選"
+            },
+            {
+              "uri": "https://github.com/qwe17283991/UHTrpg326/blob/00184f92aa9157541169da607c647474287fb61a/D%E7%B4%9A%E8%BC%94%E5%8A%A9%E7%89%A9%E5%93%81.htm",
+              "label": "固定版本來源頁面與 commit"
+            }
+          ],
+          "createdAt": "2026-10-28T00:00:00+08:00",
+          "trackingNote": "研究紀錄未記載 Codex task UUID。task 欄使用穩定的提交端識別字串，並非宣稱它是既有任務 ID。",
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research"
+        }
+      },
+      {
+        "answered": false,
+        "responseStatus": "no_decision_recorded",
+        "review": {
+          "reviewId": "c52300a3-e1d5-4638-8204-17f21e20b8dc",
+          "sourceId": "uhtrpg-v326-r3-warning-no-rerun",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "title": "警告：尚未驗證第 3 輪重跑與逐字元守恆",
+          "questionId": null,
+          "decision": null,
+          "comment": "",
+          "read": true,
+          "done": true,
+          "archived": false,
+          "submission": null,
+          "submissionId": null,
+          "submissionSource": null,
+          "submittedBy": null,
+          "workSession": null,
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md",
+            "label": "第 3 輪尚未完成的驗證項目"
+          },
+          "sources": [],
+          "related": [
+            {
+              "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND1_BLOCK_LEDGER.md",
+              "label": "第 1／2 輪帳本驗證背景"
+            }
+          ],
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research",
+          "createdAt": "2026-10-28T06:51:11Z"
+        },
+        "item": {
+          "id": "uhtrpg-v326-r3-warning-no-rerun",
+          "kind": "warning",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "title": "警告：尚未驗證第 3 輪重跑與逐字元守恆",
+          "summary": "第 3 輪報告尚未證明抽取器重跑結果穩定，也未完成逐字元守恆檢查；區塊數量相符不等同語意或逐字內容驗證通過。",
+          "whyReview": "報告記錄所選 43 個區塊都有欄位或未分類項目，但明確指出逐字元守恆及確定性重跑尚未完成。第 2 輪帳本雖重跑一致，不能據此推定第 3 輪抽取器也可重現。",
+          "validation": {
+            "status": "尚未執行",
+            "distinction": "第 2 輪帳本重跑通過；尚未證明第 3 輪抽取重跑一致"
+          },
+          "nextSteps": "若保留此樣本供後續實作，應先加入明確範圍的重跑比對與原文重建檢查，再宣稱欄位試抽已驗證。",
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md",
+            "label": "第 3 輪尚未完成的驗證項目"
+          },
+          "related": [
+            {
+              "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND1_BLOCK_LEDGER.md",
+              "label": "第 1／2 輪帳本驗證背景"
+            }
+          ],
+          "createdAt": "2026-10-28T00:00:00+08:00",
+          "trackingNote": "研究紀錄未記載 Codex task UUID；task 使用穩定提交端識別字串。",
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research"
+        }
+      },
+      {
+        "answered": false,
+        "responseStatus": "no_decision_recorded",
+        "review": {
+          "reviewId": "7a8f668d-c1ff-451c-9067-e049a27337ab",
+          "sourceId": "uhtrpg-v326-r3-warning-ledger-flattening",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "title": "警告：帳本未保留完整 inline DOM 樹",
+          "questionId": null,
+          "decision": null,
+          "comment": "",
+          "read": true,
+          "done": true,
+          "archived": false,
+          "submission": null,
+          "submissionId": null,
+          "submissionSource": null,
+          "submittedBy": null,
+          "workSession": null,
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND2_ENTRY_CANDIDATES.md",
+            "label": "已記錄的 inline 樹限制"
+          },
+          "sources": [],
+          "related": [
+            {
+              "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND1_BLOCK_LEDGER.md",
+              "label": "帳本表示方式與限制"
+            }
+          ],
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research",
+          "createdAt": "2026-10-28T06:51:11Z"
+        },
+        "item": {
+          "id": "uhtrpg-v326-r3-warning-ledger-flattening",
+          "kind": "warning",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "title": "警告：帳本未保留完整 inline DOM 樹",
+          "summary": "有序帳本保留段落文字及來源定位，但未保存完整的 inline DOM 樹；文字展平可能遮蔽日後解析所需的標記邊界。",
+          "whyReview": "第 2 輪紀錄指出，inline span/font 內容已展平至段落文字；巢狀 o:p 文字也收錄在區塊 202–203，但沒有保留完整巢狀結構。這是後續解析風險，不代表這些區塊出現在第 3 輪三筆樣本中。",
+          "validation": {
+            "status": "已知限制",
+            "scope": "帳本表示方式；不是所選第 3 輪區塊已遺失內容的證據"
+          },
+          "nextSteps": "若未來需要依賴 inline 標記判讀語意，應依已記錄位置核對來源，再決定帳本是否需要保存 inline 節點結構。",
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND2_ENTRY_CANDIDATES.md",
+            "label": "已記錄的 inline 樹限制"
+          },
+          "related": [
+            {
+              "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND1_BLOCK_LEDGER.md",
+              "label": "帳本表示方式與限制"
+            }
+          ],
+          "createdAt": "2026-10-28T00:00:00+08:00",
+          "trackingNote": "研究紀錄未記載 Codex task UUID；task 使用穩定提交端識別字串。",
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research"
+        }
+      },
+      {
+        "answered": true,
+        "responseStatus": "answered",
+        "review": {
+          "reviewId": "ce555d47-f2d3-4112-9de5-839ff7273da5",
+          "sourceId": "uhtrpg-v326-r3-q-special-labels",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "title": "特殊標籤：暫存原標籤或歸入既有欄位類別",
+          "questionId": "round3-special-label-treatment",
+          "decision": "approve",
+          "comment": "如果遇到「注意」「備註」「特殊」之類的，應作為該物品之特性另列，但若要製作索引，則忽略之。",
+          "read": true,
+          "done": true,
+          "archived": false,
+          "submission": null,
+          "submissionId": null,
+          "submissionSource": null,
+          "submittedBy": null,
+          "workSession": null,
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json",
+            "label": "特殊標籤 occurrence 與來源區塊"
+          },
+          "sources": [],
+          "related": [
+            {
+              "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md",
+              "label": "第 3 輪的語意判讀限制"
+            }
+          ],
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research",
+          "createdAt": "2026-10-28T06:51:11Z"
+        },
+        "item": {
+          "id": "uhtrpg-v326-r3-q-special-labels",
+          "kind": "question",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "questionId": "round3-special-label-treatment",
+          "title": "特殊標籤：暫存原標籤或歸入既有欄位類別",
+          "summary": "請決定語意尚未確立的特殊標籤，現階段應如何記錄。",
+          "whyReview": "試抽只確認這些文字以冒號標籤形式出現並保留了值，尚未證明它們可歸入共用欄位類別。",
+          "question": "對於「免疫毒氣」、「供氧」（A99 區塊 9–10）、刀鞘專用標籤（區塊 105–108）及守衛崗哨標籤（區塊 242–244、251–254），應先將各自原始標籤保留為未分類的專用 occurrence，還是將其中部分歸入既有欄位類別（例如效果、規則段落、限制或數值）？若要歸類，請指出每個標籤對應的類別；沒有指定的標籤不推定其分類。",
+          "options": [
+            {
+              "id": "preserve-raw-labels",
+              "label": "目前全部保留原始標籤，不先歸類"
+            },
+            {
+              "id": "map-selected-labels",
+              "label": "只將審閱中明確指定的標籤歸類"
+            },
+            {
+              "id": "map-all-listed-labels",
+              "label": "為列出的每個標籤指定類別"
+            }
+          ],
+          "reasoning": "第 3 輪只確認這些字串出現在冒號前並保留其值。報告將其語意標為暫定，沒有證據能確認「免疫毒氣」或「注意」等標籤都適用同一類別。",
+          "validation": {
+            "status": "尚未裁決",
+            "evidence": "ROUND3_FIELD_TRIALS.md；round3-field-trials.json，第 1、9、20 個樣本"
+          },
+          "nextSteps": "若指定分類，將其記為限於本樣本且經人工確認的解讀；未指定的標籤維持原樣，不作正規化。",
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json",
+            "label": "特殊標籤 occurrence 與來源區塊"
+          },
+          "related": [
+            {
+              "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md",
+              "label": "第 3 輪的語意判讀限制"
+            }
+          ],
+          "createdAt": "2026-10-28T00:00:00+08:00",
+          "trackingNote": "研究紀錄未記載 Codex task UUID；task 使用穩定提交端識別字串。",
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research"
+        }
+      },
+      {
+        "answered": true,
+        "responseStatus": "answered",
+        "review": {
+          "reviewId": "63317fd5-390d-4a94-bfc0-d1ef16c3d989",
+          "sourceId": "uhtrpg-v326-r3-q-sentry-245-250",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "title": "蜂窩式自動守衛崗哨：區塊 245–250 與「遙控」的關係",
+          "questionId": "round3-sentry-245-250-relation",
+          "decision": "approve",
+          "comment": "其內容完整敘述為：\n遙控：蜂窩式自動守衛崗哨有兩套 AI系統：\n\n一套為遙控，這種情況下，其在使用者的回合後行動，使用使用者的先攻，使用者控制炮臺攻擊是一個迅捷動作。\n\n一套為自動，使用一個整輪動作對炮臺下令，炮臺每回合若沒有新命令則預設執行上一個命令。\n\n2套系統之間的切換需要一個全回合動作，並讓炮臺處於你的觸及範圍內。\n\n這個武器擁有8個高速攝像頭，能夠獲得周圍 360度的視野，並且能夠透過電動機快速水平360度轉動，智慧程式能夠自動攻擊，炮臺自動辨認距離最大為100米。\n\n炮臺每回合僅有一個標準動作用於攻擊。\n\n針對隱形單位或者躲藏的目標，炮臺擁有17DP+2附加成功的偵察檢定，若失敗，則無法攻擊該目標。\n\n這些都是隸屬於「遙控」特性之下，不應拆分。\n",
+          "read": true,
+          "done": true,
+          "archived": false,
+          "submission": null,
+          "submissionId": null,
+          "submissionSource": null,
+          "submittedBy": null,
+          "workSession": null,
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json",
+            "label": "守衛崗哨樣本，來源區塊 244–250"
+          },
+          "sources": [],
+          "related": [
+            {
+              "uri": "https://github.com/qwe17283991/UHTrpg326/blob/00184f92aa9157541169da607c647474287fb61a/D%E7%B4%9A%E8%BC%94%E5%8A%A9%E7%89%A9%E5%93%81.htm",
+              "label": "固定來源頁；區塊定位見帳本"
+            }
+          ],
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research",
+          "createdAt": "2026-10-28T06:51:11Z"
+        },
+        "item": {
+          "id": "uhtrpg-v326-r3-q-sentry-245-250",
+          "kind": "question",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "questionId": "round3-sentry-245-250-relation",
+          "title": "蜂窩式自動守衛崗哨：區塊 245–250 與「遙控」的關係",
+          "summary": "請判斷蜂窩式自動守衛崗哨的區塊 245–250 是否屬於區塊 244 的「遙控」段落。",
+          "whyReview": "六個段落緊接在「遙控」標籤後，可能是該段落的延續；但試抽紀錄只將它們標示為候選關聯，沒有建立從屬關係。",
+          "question": "區塊 245–250 是否應記為區塊 244「遙控」段落的延續／內容，還是應先維持為各自獨立的未知區塊，等待更多結構證據？",
+          "options": [
+            {
+              "id": "attach-to-244",
+              "label": "將區塊 245–250 關聯至「遙控」"
+            },
+            {
+              "id": "keep-unknown",
+              "label": "六個區塊都維持未知且不建立關聯"
+            },
+            {
+              "id": "partial-association",
+              "label": "逐段核對，只關聯選定區塊"
+            }
+          ],
+          "reasoning": "這六段緊接區塊 244 的「遙控」標籤，確有可能屬於該段落；但目前試抽逐段保留原文，並將關聯標為候選，未宣稱已有上層欄位關係。",
+          "validation": {
+            "status": "尚未裁決",
+            "evidence": "ROUND3_FIELD_TRIALS.md；round3-field-trials.json，第 20 個樣本，區塊 244–250"
+          },
+          "nextSteps": "請在審閱意見中註明要關聯的區塊；每段原文與來源位置仍須分別保留。",
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json",
+            "label": "守衛崗哨樣本，來源區塊 244–250"
+          },
+          "related": [
+            {
+              "uri": "https://github.com/qwe17283991/UHTrpg326/blob/00184f92aa9157541169da607c647474287fb61a/D%E7%B4%9A%E8%BC%94%E5%8A%A9%E7%89%A9%E5%93%81.htm",
+              "label": "固定來源頁；區塊定位見帳本"
+            }
+          ],
+          "createdAt": "2026-10-28T00:00:00+08:00",
+          "trackingNote": "研究紀錄未記載 Codex task UUID；task 使用穩定提交端識別字串。",
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research"
+        }
+      },
+      {
+        "answered": true,
+        "responseStatus": "answered",
+        "review": {
+          "reviewId": "965810b8-7e48-434b-a7c6-e837274769af",
+          "sourceId": "uhtrpg-v326-r3-q-sentry-compound-stats",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "title": "蜂窩式自動守衛崗哨：區塊 252 的複合數值是否拆分",
+          "questionId": "round3-sentry-block252-decomposition",
+          "decision": "approve",
+          "comment": "不拆分，保留為「特性」標註",
+          "read": true,
+          "done": true,
+          "archived": false,
+          "submission": null,
+          "submissionId": null,
+          "submissionSource": null,
+          "submittedBy": null,
+          "workSession": null,
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json",
+            "label": "守衛崗哨樣本，來源區塊 252"
+          },
+          "sources": [],
+          "related": [
+            {
+              "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md",
+              "label": "第 3 輪欄位試抽報告"
+            }
+          ],
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research",
+          "createdAt": "2026-10-28T06:51:11Z"
+        },
+        "item": {
+          "id": "uhtrpg-v326-r3-q-sentry-compound-stats",
+          "kind": "question",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "questionId": "round3-sentry-block252-decomposition",
+          "title": "蜂窩式自動守衛崗哨：區塊 252 的複合數值是否拆分",
+          "summary": "請決定守衛崗哨區塊 252 應保留為單一複合值或增加子項目。",
+          "whyReview": "「炮臺屬性」的值同時包含生命值、硬度、裝甲值與展開動作；試抽將整段保留為一筆 occurrence，尚未拆分子欄位。",
+          "question": "區塊 252 的「炮臺屬性」中，生命值、硬度、裝甲值與展開動作敘述應保留在同一原始值內，還是新增可追溯回完整原文的子項目？",
+          "options": [
+            {
+              "id": "retain-one-value",
+              "label": "保留為一段原始值"
+            },
+            {
+              "id": "split-with-parent",
+              "label": "保留原始值，並新增連結至原文的子項目"
+            },
+            {
+              "id": "defer-splitting",
+              "label": "等有明確欄位規則後再拆分"
+            }
+          ],
+          "reasoning": "第 3 輪將整段複合內容保留為一筆 occurrence，尚未建立可靠的子欄位界線或正規化規則。",
+          "validation": {
+            "status": "尚未裁決",
+            "evidence": "ROUND3_FIELD_TRIALS.md；round3-field-trials.json，第 20 個樣本，區塊 252"
+          },
+          "nextSteps": "若核准拆分，請保留完整原始值與來源追溯，並將每個解讀出的部分記為可審閱的連結 occurrence。",
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json",
+            "label": "守衛崗哨樣本，來源區塊 252"
+          },
+          "related": [
+            {
+              "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md",
+              "label": "第 3 輪欄位試抽報告"
+            }
+          ],
+          "createdAt": "2026-10-28T00:00:00+08:00",
+          "trackingNote": "研究紀錄未記載 Codex task UUID；task 使用穩定提交端識別字串。",
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research"
+        }
+      },
+      {
+        "answered": true,
+        "responseStatus": "answered",
+        "review": {
+          "reviewId": "c632b5ff-e38c-4a28-a1a2-608568b64b98",
+          "sourceId": "uhtrpg-v326-r3-q-a99-compound-value",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "title": "A99呼吸面罩：區塊 10 的複合內容是否拆分",
+          "questionId": "round3-a99-block10-decomposition",
+          "decision": "approve",
+          "comment": "直接保留其原始值。",
+          "read": true,
+          "done": true,
+          "archived": false,
+          "submission": null,
+          "submissionId": null,
+          "submissionSource": null,
+          "submittedBy": null,
+          "workSession": null,
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json",
+            "label": "A99 樣本，來源區塊 10"
+          },
+          "sources": [],
+          "related": [
+            {
+              "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md",
+              "label": "第 3 輪欄位試抽報告"
+            }
+          ],
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research",
+          "createdAt": "2026-10-28T06:51:11Z"
+        },
+        "item": {
+          "id": "uhtrpg-v326-r3-q-a99-compound-value",
+          "kind": "question",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "questionId": "round3-a99-block10-decomposition",
+          "title": "A99呼吸面罩：區塊 10 的複合內容是否拆分",
+          "summary": "請決定 A99呼吸面罩區塊 10 中多項敘述的處理方式。",
+          "whyReview": "區塊 10 的「供氧」值包含氧氣可用時間、氣罐價格、體積、重量及更換動作等敘述；現有試抽保留整段原文，沒有解析其中的數字或單位。",
+          "question": "A99 區塊 10 的「供氧」值應保留為一段原始內容，還是建立可追溯回原段落的子項目，同時保留完整原始值？",
+          "options": [
+            {
+              "id": "retain-one-value",
+              "label": "保留為一段原始值"
+            },
+            {
+              "id": "split-with-parent",
+              "label": "保留原始值，並新增連結至原文的子項目"
+            },
+            {
+              "id": "defer-splitting",
+              "label": "等有明確欄位規則後再拆分"
+            }
+          ],
+          "reasoning": "現有抽取方法刻意不解析數字、單位或同一值中的多項敘述。報告將此列為尚未證明的能力，沒有把標籤辨識成功當成語意拆分成功。",
+          "validation": {
+            "status": "尚未裁決",
+            "evidence": "ROUND3_FIELD_TRIALS.md；round3-field-trials.json，第 1 個樣本，區塊 10"
+          },
+          "nextSteps": "若核准拆分，仍須保留來源區塊與完整原始值作為各子項目的依據。",
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json",
+            "label": "A99 樣本，來源區塊 10"
+          },
+          "related": [
+            {
+              "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md",
+              "label": "第 3 輪欄位試抽報告"
+            }
+          ],
+          "createdAt": "2026-10-28T00:00:00+08:00",
+          "trackingNote": "研究紀錄未記載 Codex task UUID；task 使用穩定提交端識別字串。",
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research"
+        }
+      },
+      {
+        "answered": true,
+        "responseStatus": "answered",
+        "review": {
+          "reviewId": "0128688f-ddc7-4a95-95af-3645926973ef",
+          "sourceId": "uhtrpg-v326-r3-q-a99-block11",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "title": "A99呼吸面罩：區塊 11 的歸屬",
+          "questionId": "round3-a99-block11-relation",
+          "decision": "approve",
+          "comment": "視為區域10的延續內容，其特性「供氧」完整敘述為：「當你佩戴該物品時，無論身處何處都能正常呼吸。A99的迷你壓縮空氣罐能提供兩小時的氧氣，每瓶空氣罐10分，5瓶空氣罐的體積視為1點，5瓶空氣罐重量為0.1公斤，更換空氣罐是一個整輪動作。\n或者你可以花費100分買一個體積為1，無限供氧的迷你壓縮空氣罐。」\n\n部分內容會包含分段與備註，不應拆分。\n",
+          "read": true,
+          "done": true,
+          "archived": false,
+          "submission": null,
+          "submissionId": null,
+          "submissionSource": null,
+          "submittedBy": null,
+          "workSession": null,
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json",
+            "label": "A99 樣本，來源區塊 10–11"
+          },
+          "sources": [],
+          "related": [
+            {
+              "uri": "https://github.com/qwe17283991/UHTrpg326/blob/00184f92aa9157541169da607c647474287fb61a/D%E7%B4%9A%E8%BC%94%E5%8A%A9%E7%89%A9%E5%93%81.htm",
+              "label": "固定來源頁；區塊定位見帳本"
+            }
+          ],
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research",
+          "createdAt": "2026-10-28T06:51:11Z"
+        },
+        "item": {
+          "id": "uhtrpg-v326-r3-q-a99-block11",
+          "kind": "question",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "questionId": "round3-a99-block11-relation",
+          "title": "A99呼吸面罩：區塊 11 的歸屬",
+          "summary": "請判斷 A99呼吸面罩的區塊 11 應如何與區塊 10（供氧）建立關係。",
+          "whyReview": "區塊 11 沒有標籤冒號，因此試抽先將它保留為未分類內容。它緊接區塊 10，且以另一種購買方式起頭；現有紀錄沒有判定兩者關係。",
+          "question": "區塊 11 應接在區塊 10 的「供氧」內容之後、作為同一物品中獨立且無標籤的購買選項，還是先維持未分類且不建立關聯，等待進一步檢視來源結構？",
+          "options": [
+            {
+              "id": "attach-to-10",
+              "label": "視為區塊 10 的延續內容"
+            },
+            {
+              "id": "separate-option",
+              "label": "保留為獨立的無標籤購買選項"
+            },
+            {
+              "id": "leave-unassociated",
+              "label": "維持未分類且不建立關聯"
+            }
+          ],
+          "reasoning": "帳本將區塊 11 記為未分類，因為它不符合「標籤加冒號」的形式。它位於區塊 10 之後，並以另一種購買方式起頭；試抽報告明確保留此關係為未判定。",
+          "validation": {
+            "status": "尚未裁決",
+            "evidence": "ROUND3_FIELD_TRIALS.md；round3-field-trials.json，第 1 個樣本，區塊 10–11"
+          },
+          "nextSteps": "核對後只更新這筆試驗紀錄的關係判定；無論選哪種處理，原始區塊文字都應保留。",
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json",
+            "label": "A99 樣本，來源區塊 10–11"
+          },
+          "related": [
+            {
+              "uri": "https://github.com/qwe17283991/UHTrpg326/blob/00184f92aa9157541169da607c647474287fb61a/D%E7%B4%9A%E8%BC%94%E5%8A%A9%E7%89%A9%E5%93%81.htm",
+              "label": "固定來源頁；區塊定位見帳本"
+            }
+          ],
+          "createdAt": "2026-10-28T00:00:00+08:00",
+          "trackingNote": "研究紀錄未記載 Codex task UUID；task 使用穩定提交端識別字串。",
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research"
+        }
+      },
+      {
+        "answered": false,
+        "responseStatus": "no_decision_recorded",
+        "review": {
+          "reviewId": "e6e424d9-bdf0-400f-bf85-977ae4738636",
+          "sourceId": "uhtrpg-v326-r3-blocker-human-review",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "title": "阻塞：第 3 輪等待人工核對",
+          "questionId": null,
+          "decision": null,
+          "comment": "",
+          "read": false,
+          "done": true,
+          "archived": false,
+          "submission": null,
+          "submissionId": null,
+          "submissionSource": null,
+          "submittedBy": null,
+          "workSession": null,
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md",
+            "label": "第 3 輪停止條件與未解項目"
+          },
+          "sources": [],
+          "related": [
+            {
+              "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json",
+              "label": "試抽紀錄"
+            }
+          ],
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research",
+          "createdAt": "2026-10-28T06:51:11Z"
+        },
+        "item": {
+          "id": "uhtrpg-v326-r3-blocker-human-review",
+          "kind": "blocker",
+          "project": "UHTrpg rulebook / V3.26 resource extractor research",
+          "projectName": "UHTrpg 規則書：V3.26 資源抽取研究",
+          "task": "uhtrpg-v326-resource-extractor-research",
+          "taskName": "V3.26 資源抽取器研究與小樣本欄位試驗",
+          "stage": "round-3-small-field-trial",
+          "batch": "round3-samples-1-9-20",
+          "title": "阻塞：第 3 輪等待人工核對",
+          "summary": "第 3 輪目前依原流程暫停，等待人工核對。未解決的段落關係與語意判定尚未獲得確認，因此不能把本次樣本視為語意已核准。",
+          "whyReview": "試抽報告列出尚未確認的區塊 11、245–250、特殊標籤語意及複合值處理，並明確以等待人工核對作結。",
+          "reasoning": "在這些項目尚未裁決或明確延後前繼續擴大抽取，會越過現有工作流程的人工審閱關卡。",
+          "validation": {
+            "status": "等待人工核對",
+            "blocked_scope": "後續抽取／規格工作",
+            "current_artifacts": "仍可供審閱"
+          },
+          "nextSteps": "請裁決或明確暫緩相關問題，再決定後續工作範圍。本提交不會自行推進研究流程。",
+          "source": {
+            "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/ROUND3_FIELD_TRIALS.md",
+            "label": "第 3 輪停止條件與未解項目"
+          },
+          "related": [
+            {
+              "uri": "file:///D:/Codex/UHTRPG%20rulebook/work/v3xx-resource-extractor-research/round3-field-trials.json",
+              "label": "試抽紀錄"
+            }
+          ],
+          "createdAt": "2026-10-28T00:00:00+08:00",
+          "trackingNote": "研究紀錄未記載 Codex task UUID；task 使用穩定提交端識別字串。",
+          "sourceBaseDir": "D:\\Codex\\UHTRPG rulebook\\work\\v3xx-resource-extractor-research"
+        }
+      }
+    ]
+  }
+}
