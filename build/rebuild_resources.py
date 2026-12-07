@@ -41,7 +41,7 @@ LEVEL_PATTERNS = [
 
 SENTENCE_END = "。！？；"
 SECTION_MARKS = ("*", "※", "◎", "●")
-ENTRY_FIELDS = {"本質", "價格", "分類", "前提", "描述", "體積", "特性", "能量池", "技能樹"}
+ENTRY_FIELDS = {"本質", "價格", "分類", "前提", "描述", "體積", "特性", "能量池", "技能樹", "屬性", "特殊", "創作者", "內容簡介"}
 
 
 def table_rows(html: str):
@@ -103,6 +103,10 @@ def level_of(t: str):
         if m:
             head = m.group("head").strip()
             rest = (m.group("rest") or "").strip()
+            # 「D 級（每個 D+500）」的括號是價格註記，不算長句
+            note = re.fullmatch(r"[（(][^（）()]{0,20}[）)]", rest)
+            if not note and (len(rest) > 10 or re.search(r"[，。；！？]", rest)):
+                return None
             # 純數字開頭但其實是散文（如 "1. 天仙"）不算等級
             if re.match(r"^\d", head) and rest.startswith("."):
                 return None
@@ -112,12 +116,19 @@ def level_of(t: str):
     return None
 
 
+NUM_ITEM_RE = re.compile(r"^(\d{1,2})\s*[：:.．、]\s*(\S.*)$", re.S)
+
+
 def classify(text: str):
     t = text.strip()
     if not t:
         return None
     if SEP_RE.match(t):
         return ("sep",)
+    # 骰表／編號列表（1：血統、8. 技能…）→ 列表項
+    m = NUM_ITEM_RE.match(t)
+    if m and len(m.group(2)) <= 80:
+        return ("numitem", t)
     # 「D 級技能樹：」這類是群組標題，不是等級
     if re.fullmatch(r"[DCBAS]{0,3}\s*級?[^：:]{0,8}技能樹\s*[：:]?", t):
         return ("name_or_section", t.rstrip("：:").strip())
@@ -128,7 +139,7 @@ def classify(text: str):
     if m:
         lab, val = m.group(1).strip(), m.group(2).strip()
         lab_clean = lab.lstrip("".join(SECTION_MARKS)).strip()
-        if v4.is_field_label(lab_clean):
+        if v4.is_field_label(lab_clean) or lab_clean in ENTRY_FIELDS:
             return ("field", lab_clean, val)  # 保留原標籤，不改成別名
         if not val:
             return ("name_or_section", lab_clean)
@@ -140,7 +151,9 @@ def classify(text: str):
 
 def is_name_like(t: str) -> bool:
     t = t.strip()
-    if not t or len(t) > 18:
+    # 名稱常帶英文別名括號（機殼工具－醜惡（Qliphort Scout）），長度只看中文部分
+    core = re.sub(r"[（(][^）)]{1,40}[）)]\s*$", "", t).strip()
+    if not t or len(core) > 18:
         return False
     if re.search(r"[。！？；]", t):
         return False
@@ -176,6 +189,25 @@ def build_nodes(blocks, page_title: str):
             if c:
                 toks.append(c)
 
+    # 連續的編號/骰表項目合併為列表
+    merged = []
+    run = []
+    for tk in toks:
+        if tk[0] == "numitem":
+            run.append(tk[1])
+            continue
+        if len(run) >= 3 and not all(SEP_RE.match(x) for x in run):
+            merged.append(("list", run))
+        elif run:
+            merged.extend(("numitem", x) for x in run)
+        run = []
+        merged.append(tk)
+    if len(run) >= 3:
+        merged.append(("list", run))
+    elif run:
+        merged.extend(("numitem", x) for x in run)
+    toks = merged
+
     # --- 先判斷條目起點 ---
     def sig(i):
         for j in range(i, len(toks)):
@@ -185,6 +217,7 @@ def build_nodes(blocks, page_title: str):
 
     # 第一段若與頁標題相同，視為頁標題本身（h1 已呈現），避免重複
     def _flat(t):
+        t = re.sub(r"[—―–－\-]", "", t)
         return re.sub(r"\s+", "", t).strip().rstrip("：:")
 
     _j0 = sig(0)
@@ -208,6 +241,27 @@ def build_nodes(blocks, page_title: str):
             del toks[_g]
             group_flag = True
 
+    STRONG_FIELDS = {"屬性", "本質", "價格", "分類", "前提", "體積"}
+
+    def _next_field(idx):
+        j = sig(idx)
+        return toks[j] if j is not None else None
+
+    # 等級下若直接接「名稱＋強欄位」，視為等級群組（如改造每級兩個強化）
+    level_group = False
+    for i, tk in enumerate(toks):
+        if tk[0] != "level":
+            continue
+        nxt = sig(i + 1)
+        if nxt is None:
+            continue
+        p_tk = toks[nxt]
+        if p_tk[0] == "para" and is_name_like(p_tk[1]):
+            f = _next_field(nxt + 1)
+            if f and f[0] == "field" and f[1] in STRONG_FIELDS:
+                level_group = True
+                break
+
     entry_starts = []          # (index, name)
     in_level = False
     for i, tk in enumerate(toks):
@@ -226,15 +280,18 @@ def build_nodes(blocks, page_title: str):
             elif nxt is not None and nxt[0] in ("table", "level") and not in_level:
                 entry_starts.append((i, tk[1]))
             continue
-        if tk[0] == "para" and is_name_like(tk[1]) and not in_level:
+        if tk[0] == "para" and is_name_like(tk[1]):
             j = sig(i + 1)
-            nxt = toks[j][0] if j is not None else None
-            if nxt == "field":
-                entry_starts.append((i, tk[1]))
+            nxt_tk = toks[j] if j is not None else None
+            if nxt_tk is not None and nxt_tk[0] == "field":
+                if not in_level:
+                    entry_starts.append((i, tk[1]))
+                elif level_group and nxt_tk[1] in STRONG_FIELDS:
+                    entry_starts.append((i, tk[1]))
 
     multi = len(entry_starts) > 1
-    entry_depth = 3 if group_flag else (2 if multi else 1)
-    level_depth = entry_depth + 1
+    entry_depth = 3 if (group_flag or level_group) else (2 if multi else 1)
+    level_depth = 2 if level_group else entry_depth + 1
 
     nodes = [Node("h", 1, page_title)] + group_nodes
     last_h = 1
@@ -309,6 +366,12 @@ def build_nodes(blocks, page_title: str):
             continue
         if kind == "table":
             nodes.append(Node("table", 0, tk[1]))
+            continue
+        if kind == "list":
+            nodes.append(Node("list", 0, list(tk[1])))
+            continue
+        if kind == "numitem":
+            nodes.append(Node("para", 0, tk[1]))
             continue
         if kind == "field":
             nodes.append(Node("field", 0, tk[1], tk[2]))
@@ -422,6 +485,13 @@ def render_md(nodes, source_rel: str) -> str:
             line = f"{n.a}：{n.b}" if n.b else f"{n.a}："
             out.append(line)
             prev_kind = "field"
+        elif n.kind == "list":
+            if prev_kind in ("h", "sep", "table"):
+                out.append("")
+            for line in n.a:
+                out.append("- " + line)
+            out.append("")
+            prev_kind = "list"
         elif n.kind == "para":
             if prev_kind in ("h", "sep", "table"):
                 out.append("")

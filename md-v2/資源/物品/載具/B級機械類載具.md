@@ -321,7 +321,7 @@ T-LINK-SYSTEM?FIELD ：任一駕駛員，以自由 / 反射動作啓動，消耗
 
 ---
 
-ARX-7 強弩 （ B+4000 ）
+## ARX-7 強弩 （ B+4000 ）
 載具本質：由於加裝了 λ -Driver功能，變爲 特異本質
 載具類型：戰鬥機器人
 ARX-7 Arbalast 是以 M9 Gernsback 爲基礎加以修改並以實戰爲前提設計之實驗機，祕銀 (Mithril) 投入不存在的科技 (black-technology) 之試作機體，作品中祕銀首架擁有搭載λ -Driver 並參加實戰之 AS ，之後原計劃搭載於 M9 D 型 FALKE( 鷹式 ) 但由於種種因素因而未進行。

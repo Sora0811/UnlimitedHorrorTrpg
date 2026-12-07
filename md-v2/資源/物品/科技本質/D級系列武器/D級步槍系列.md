@@ -137,7 +137,7 @@
 
 ---
 
-文迪卡特種步槍（ Vendicare Exitus Rifle ）
+## 文迪卡特種步槍（ Vendicare Exitus Rifle ）
 本質：科技本質
 價格：D+1500
 分類：步槍

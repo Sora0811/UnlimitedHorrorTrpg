@@ -27,7 +27,7 @@ import os  # noqa: E402
 if os.environ.get("V5_OUT"):
     OUT = Path(os.environ["V5_OUT"])
 
-MD_NOISE = re.compile(r"[#>*`|\-—–=：:\s]")
+MD_NOISE = re.compile(r"[#>*`|\-—–―－=：:\s]")
 
 
 def norm(t: str) -> str:

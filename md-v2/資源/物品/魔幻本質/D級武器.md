@@ -685,7 +685,7 @@
 
 ---
 
-螺旋劍（ Kaladbolg/Caladbolg ）
+## 螺旋劍（ Kaladbolg/Caladbolg ）
 本質：魔幻本質
 價格：DD+1200
 分類：重劍
@@ -719,7 +719,7 @@
 
 ---
 
-赤原獵犬（ Hrunting/Frunting ）
+## 赤原獵犬（ Hrunting/Frunting ）
 本質：魔幻本質
 價格：DD+1600
 分類：重劍
