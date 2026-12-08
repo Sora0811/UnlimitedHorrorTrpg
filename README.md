@@ -1,7 +1,10 @@
 # 無限恐怖 TRPG 規則書 — 專案現況與工作紀錄
 
 > 本文件記錄這個 repo **實際存在的內容**，不描述尚未存在的功能。
-> 最後更新：2026-12-07（確認 2.34 為內容基準、3.26 為格式參考；資源書整理後再補充規則）。
+> 最後更新：**2026-12-08**（資源書整理完成；網頁回裝；標籤資料抽取）。
+>
+> **閱讀順序**：先看 §0 與 §0.5（現況，權威）；§1–§11 是 **2026-10～11 的歷史工作紀錄**，
+> 其中「尚未開始整理」「md/ 尚未依 3.26 完成」等敘述**已過期**，僅作沿革參考。
 >
 > 標記說明：**【觀察】** 由腳本或原始檔直接得到、可重現；**【決定】** 維護者已確認；**【假設】** 推測，尚未驗證；**【未知】** 目前無法判斷。
 
@@ -11,13 +14,78 @@
 
 | 你是誰 | 先讀這個 |
 |---|---|
-| 玩家／ST：想正確理解資源的兌換與能力 | **[RULES-READING-GUIDE.md](RULES-READING-GUIDE.md)**（規則閱讀指南，十個典型誤區） |
+| 玩家／ST：想正確理解資源的兌換與能力 | **[RULES-READING-GUIDE.md](RULES-READING-GUIDE.md)**（規則閱讀指南，**12** 個典型誤區） |
 | 想直接查資源 | [md-v2/INDEX.md](md-v2/INDEX.md)（1,019 頁）＋[md-v2/閱讀提示.md](md-v2/閱讀提示.md) |
-| 想在網頁上讀 | 開 http://127.0.0.1:8765/（見下方「網頁預覽」） |
-| 想了解工程與驗收 | [DELIVERY-2026-12-07.md](DELIVERY-2026-12-07.md) |
-| 想接續研究 | [work/rules-research/](work/rules-research/)（規則基準、改造結構、交叉研究、原文問題） |
+| 想在網頁上讀 | <https://sora0811.github.io/UnlimitedHorrorTrpg/>（整理版 `/reader/`、原文站 `/Resource/`） |
+| **要複查資料（協作者／Agent）** | **本文件 §0.5**（資料地圖、驗收命令、已知問題、禁止事項） |
+| 想了解工程與驗收 | [DELIVERY-2026-12-07.md](DELIVERY-2026-12-07.md)、[ACCEPTANCE-REPORT.md](work/rules-research/ACCEPTANCE-REPORT.md) |
+| 想接續研究 | [work/rules-research/](work/rules-research/)（規則基準、改造結構、交叉研究、原文問題、標籤設計） |
+
+## 0.5 資料複查指南（給協作者／Agent）
+
+> 這一節是**現況的權威來源**；數字皆可由指令重跑得到。
+
+### A. 資料地圖
+
+| 路徑 | 內容 | 規模 |
+|---|---|---|
+| `Resource/` | **原文**（CHM 轉換，未整理）：規則 64 頁、資源 1,019 頁、未開放 63 頁 | 33.1 MB |
+| `md-v2/` | **整理後資源書**：1,019 頁＋`INDEX.md`＋`閱讀提示.md` | 11.6 MB |
+| `reader/` | 網頁版（由 md-v2 產生）：1,019 頁＋目錄＋搜尋索引＋標籤資料 | 17.4 MB |
+| `work/rules-research/` | 研究：規則基準、改造結構、交叉研究、原文問題、驗收、標籤設計 | 0.6 MB |
+| `work/quality/` | 品質與網頁：品質報告、案例、統計 JSON、網頁整合、截圖 | — |
+| `build/` | 產生與驗證腳本（見 C） | — |
+
+### B. 現況數字（`work/quality/STATS.json`，2026-12-07）
+
+| 項目 | 值 |
+|---|---:|
+| 資源頁 | 1,019 |
+| 頁內條目 | 4,806 |
+| 多條目頁／單條目頁 | 396／623 |
+| 標題節點 | 28,706（等級 3,312） |
+| 表格 | 13 張／125 列 |
+| 驗收 | **1,019／1,019 通過**；缺內容 0、缺表格 0、索引 0 失效 |
+
+### C. 重跑與驗收（依序）
+
+```bash
+python build/rebuild_resources.py --all --out md-v2   # 由原文重建 md-v2
+python build/index_v5.py                              # 索引＋連結檢查
+python build/verify_v5.py --all --json build/v5-verify-mdv2.json
+python build/quality_audit.py                         # 空條目／跳階／表格
+python build/stats.py                                 # 產生 STATS.json
+python build/acceptance_check.py                      # 15 頁指定抽查
+python build/regression_cases.py                      # 六案例 30 項回歸
+python build/make_reader_site.py                      # 重建 reader/（含 tags.json）
+```
+
+驗收結果檔：`build/v5-verify-mdv2.json`、`work/quality/STATS.json`、
+`work/quality/ACCEPTANCE-SPOTCHECK.json`、`work/quality/audit.json`。
+
+### D. 已知問題（複查時請一併看）
+
+| # | 問題 | 影響 | 位置 |
+|---|---|---|---|
+| 1 | 招式名（如 `月兔`／`霧雨`）仍為段落、未成標題 | 呈現 | `資源/技藝/槍法/龍王槍術『怪奇談』` |
+| 2 | 描述行（`只允許主人乘坐，可飛行…`）被當成 h2 | 呈現 | `資源/物品/載具/S級生物類戰獸` |
+| 3 | 機裝體技能樹節點以段落呈現（非標題） | 呈現 | `資源/改造/科技本質改造/機裝體` |
+| 4 | 390px 真機未驗（headless 最小視窗約 500px） | 行動裝置 | `work/quality/WEB-INTEGRATION.md` |
+| 5 | 搜尋為子字串比對（**實驗功能**，未定正式規則） | 功能 | `reader/script.js` |
+| 6 | 原文筆誤：業子／量子射線名、等離子組件「特性：C+1000」、力場組件能耗引用 | 內容 | `work/rules-research/ORIGINAL-TEXT-ISSUES.md` |
+| 7 | 待維護者裁定：提升－X 通則、機裝體 B 級開鎖（已確認無法開鎖）、亞維頭環自指等 | 規則 | `RULE-CROSS-STUDY.md`、`ORIGINAL-TEXT-ISSUES.md` |
+
+### E. 複查時的硬規則
+
+1. **原文唯讀**：不得修改 `Resource/`；發現原文問題寫進 `ORIGINAL-TEXT-ISSUES.md`。
+2. **3.26 只作格式參考**，不得把 3.26 的文字移植進來。
+3. 引用一律附**完整路徑＋段號**（`資源/…/頁面` ／ `規則/…/頁面 §N`），標題會重複，不可只寫名稱。
+4. 不確定就標【未知】；不要用一般 RPG 常識補規則。
+5. 改動產出物後，**重跑 C 的驗收**並回報差異。
 
 ## 1. 專案目標與目前工程現況
+
+> ⚠ **本節起為歷史紀錄（2026-10～11）**。其中「實際重整尚未開始」「md/ 尚未依 3.26 完成」等敘述已被 §0.5 取代；現況請以 §0.5 為準。
 
 本 repo 是 Unlimited Horror TRPG 2.34 正式版規則書的整理專案，原始來源為 CHM。既有工程已完成解包、轉碼、規則／資源分區、資源目錄重整、導航重建，以及一版 Markdown 資源書。
 
@@ -37,7 +105,7 @@
 - 原專案文件中的「資源已完成抽取／出版」是 2026-10-22 的歷史里程碑，不代表本次格式整理已完成。11 月唯讀審查曾指出既有 Markdown 的結構與文字保留風險；當時獨立目錄內的轉換實驗不是正式出版成果。
 - 頁數口徑：1,019 為資源頁；64 為規則頁；63 為未開放頁；三者合計 1,146 個頁面。3,208 是索引記載的頁內條目數，不是頁數。
 
-本輪確認的是整理目標與格式預覽方向；實際重整尚未開始。不得以修改 2.34 原始 HTML 作為整理手段，除非維護者另行指定。
+~~本輪確認的是整理目標與格式預覽方向；實際重整尚未開始。~~ **（2026-12-08 已過期：整理已完成，見 §0.5）** 不得以修改 2.34 原始 HTML 作為整理手段，除非維護者另行指定。
 
 ## 2. 目錄結構【觀察】
 
@@ -728,15 +796,15 @@ python build/plan_rename.py        # 檔名＝標題對照表
 
 目前工作先完成 2.34 資源書的格式整理，再處理 2.34 規則書。早期「先把資源抽成通用結構化資料，供 App 使用」的方向只保留為歷史背景，不能取代目前確認的交付目標。
 
-### 網頁預覽
+## 12. 網頁（現況）
 
-`ash
-python build/make_reader_site.py   # 重建 reader/（1,019 頁）
-python -m http.server 8765         # 開 http://127.0.0.1:8765/
-`
+```bash
+python build/make_reader_site.py   # 重建 reader/（1,019 頁＋標籤資料）
+python -m http.server 8765         # 本機預覽 http://127.0.0.1:8765/
+```
 
-- 入口：/（三張卡片）、/reader/（整理版閱讀器）、/Resource/（原文站）
-- 搜尋：整理版內建但標示「實驗中」（1,019 筆索引；正式搜尋與篩查留待後續）
-- 標籤篩選（實驗）：/reader/tags.html，資料見 work/rules-research/TAGS-SEARCH-DESIGN.md
-- 正式站：<https://sora0811.github.io/UnlimitedHorrorTrpg/>（推送後 /reader/ 生效）
-- 整合紀錄與測試：work/quality/WEB-INTEGRATION.md（含截圖 work/quality/shots/）
+- 入口：`/`（三卡片）、`/reader/`（整理版閱讀器）、`/reader/guide/`（指南）、`/reader/tags.html`（標籤篩選，實驗）、`/Resource/`（原文）
+- 搜尋：整理版內建，**標示為實驗功能**（1,019 筆索引；正式搜尋與篩查待定）
+- 標籤資料：`reader/tags.json`（1,019 筆）；設計與待決規則見 `work/rules-research/TAGS-SEARCH-DESIGN.md`
+- 正式站：<https://sora0811.github.io/UnlimitedHorrorTrpg/>（推送 main 後生效）
+- 整合紀錄與測試：`work/quality/WEB-INTEGRATION.md`（截圖 `work/quality/shots/`）
