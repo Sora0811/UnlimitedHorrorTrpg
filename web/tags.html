@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>標籤篩選（實驗中）— Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#6b6b6b;--line:#e4e4e4;--accent:#8a5a2b;--bg:#faf9f7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif}
+header{padding:16px 20px;border-bottom:1px solid var(--line);background:#fff;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+header h1{font-size:17px;margin:0;color:var(--accent)}
+header .note{font-size:12px;color:var(--muted)}
+header a{font-size:13px;color:var(--accent);text-decoration:none}
+main{display:grid;grid-template-columns:250px 1fr;gap:20px;max-width:1180px;margin:0 auto;padding:20px}
+aside{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px;height:fit-content;position:sticky;top:12px}
+aside h2{font-size:13px;margin:14px 0 6px;color:#555;border-bottom:1px dashed var(--line);padding-bottom:4px}
+aside h2:first-child{margin-top:0}
+.facet label{display:flex;justify-content:space-between;gap:6px;font-size:13px;padding:2px 0;cursor:pointer}
+.facet label span{color:var(--muted);font-size:12px}
+#q{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:6px;font-size:14px}
+#clear{margin-top:10px;width:100%;padding:7px;border:1px solid var(--line);background:#f7f4ee;border-radius:6px;cursor:pointer;font-size:13px}
+#count{font-size:13px;color:var(--muted);margin-bottom:10px}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:10px}
+.card a{color:var(--accent);text-decoration:none;font-weight:600;font-size:15px}
+.card .meta{font-size:12px;color:var(--muted);margin-top:4px}
+.pill{display:inline-block;font-size:11px;padding:1px 7px;border-radius:10px;background:#f1ece4;color:#6b5334;margin-right:4px}
+@media (max-width:820px){main{grid-template-columns:1fr}aside{position:static}}
+</style>
+</head>
+<body>
+<header>
+  <h1>標籤篩選</h1>
+  <span class="note">實驗中：資料面已就緒，正式版再定篩選與排序規則</span>
+  <a href="index.html?page=guide/">← 回閱讀器</a>
+</header>
+<main>
+  <aside>
+    <input id="q" type="search" placeholder="名稱關鍵字…">
+    <h2>大分類</h2><div class="facet" id="f-cat"></div>
+    <h2>細分類</h2><div class="facet" id="f-sub"></div>
+    <h2>本質</h2><div class="facet" id="f-essence"></div>
+    <h2>階級</h2><div class="facet" id="f-grade"></div>
+    <h2>價格支線</h2><div class="facet" id="f-price"></div>
+    <h2>常見特性</h2><div class="facet" id="f-feat"></div>
+    <h2>關鍵字</h2><div class="facet" id="f-kw"></div>
+    <button id="clear">清除全部</button>
+  </aside>
+  <section>
+    <div id="count">載入中…</div>
+    <div id="list"></div>
+  </section>
+</main>
+<script>
+const GRADE_ORDER = ["S","AA","A","BB","B","CC","C","DD","D"];
+const state = { cat:new Set(), essence:new Set(), grade:new Set(), price:new Set(), feat:new Set(), kw:new Set(), q:'' };
+let DATA = [];
+
+fetch('tags.json').then(r => r.json()).then(rows => {
+  DATA = rows;
+  renderFacets();
+  applyFromURL();
+  render();
+});
+
+function countBy(key, n) {
+  const c = new Map();
+  DATA.forEach(r => {
+    const v = r[key];
+    const list = Array.isArray(v) ? v : (v ? [v] : []);
+    list.forEach(x => { if (x) c.set(x, (c.get(x) || 0) + 1); });
+  });
+  return [...c.entries()].sort((a, b) => b[1] - a[1]).slice(0, n);
+}
+
+function facet(el, key, items, limit) {
+  document.getElementById(el).innerHTML = items.slice(0, limit).map(([v, n]) =>
+    `<label><span><input type="checkbox" data-k="${key}" value="${v.replace(/"/g,'&quot;')}"> ${v}</span><span>${n}</span></label>`
+  ).join('');
+}
+
+function renderFacets() {
+  const top = new Map();
+  DATA.forEach(r => { const v = (r.cats || [])[0]; if (v) top.set(v, (top.get(v) || 0) + 1); });
+  facet('f-cat', 'cat', [...top.entries()].sort((a, b) => b[1] - a[1]), 12);
+  const sub = new Map();
+  DATA.forEach(r => (r.cats || []).slice(1).forEach(v => sub.set(v, (sub.get(v) || 0) + 1)));
+  if (document.getElementById('f-sub')) facet('f-sub', 'cat', [...sub.entries()].sort((a, b) => b[1] - a[1]), 14);
+  facet('f-essence', 'essence', countBy('essence', 99), 8);
+  facet('f-grade', 'grade', ['S','AA','A','BB','B','CC','C','DD','D'].map(g => [g, DATA.filter(r => r.grades.includes(g)).length]).filter(x => x[1]), 12);
+  facet('f-price', 'price', GRADE_PRICES(), 10);
+  facet('f-feat', 'feat', countBy('feats', 99), 12);
+  facet('f-kw', 'kw', countBy('kw', 99), 12);
+}
+
+function GRADE_PRICES() {
+  const c = new Map();
+  DATA.forEach(r => {
+    const m = (r.price || '').match(/^(D{1,2}|C{1,2}|B{1,2}|A{1,2}|S)/);
+    if (m) c.set(m[1], (c.get(m[1]) || 0) + 1);
+  });
+  return [...c.entries()].sort((a, b) => GRADE_ORDER.indexOf(a[0]) - GRADE_ORDER.indexOf(b[0]));
+}
+
+document.addEventListener('change', e => {
+  const cb = e.target;
+  if (cb.type !== 'checkbox') return;
+  const k = cb.dataset.k;
+  const map = { cat:'cat', essence:'essence', grade:'grade', price:'price', feat:'feat', kw:'kw' }[k];
+  if (cb.checked) state[map].add(cb.value); else state[map].delete(cb.value);
+  syncURL(); render();
+});
+
+document.getElementById('q').addEventListener('input', e => { state.q = e.target.value.trim().toLowerCase(); syncURL(); render(); });
+document.getElementById('clear').addEventListener('click', () => {
+  Object.keys(state).forEach(k => { if (k !== 'q') state[k].clear(); });
+  state.q = ''; document.getElementById('q').value = '';
+  document.querySelectorAll('input[type=checkbox]').forEach(c => c.checked = false);
+  syncURL(); render();
+});
+
+function pass(r) {
+  if (state.q && !r.n.toLowerCase().includes(state.q)) return false;
+  if (state.cat.size && ![...state.cat].every(v => r.cats.includes(v))) return false;
+  if (state.essence.size && !state.essence.has(r.essence)) return false;
+  if (state.grade.size && ![...state.grade].every(g => r.grades.includes(g))) return false;
+  if (state.price.size) {
+    const m = (r.price || '').match(/^(D{1,2}|C{1,2}|B{1,2}|A{1,2}|S)/);
+    if (!m || !state.price.has(m[1])) return false;
+  }
+  if (state.feat.size && ![...state.feat].every(f => r.feats.includes(f))) return false;
+  if (state.kw.size && ![...state.kw].every(k => r.kw.includes(k))) return false;
+  return true;
+}
+
+function render() {
+  const hits = DATA.filter(pass);
+  document.getElementById('count').textContent = `符合 ${hits.length} 頁（共 ${DATA.length} 頁）`;
+  document.getElementById('list').innerHTML = hits.slice(0, 200).map(r => {
+    const pills = [r.essence, ...r.grades.map(g => g + '級'), r.price].filter(Boolean).map(x => `<span class="pill">${x}</span>`).join('');
+    return `<div class="card"><a href="index.html?page=${encodeURIComponent(r.p)}">${r.n}</a>
+      <div class="meta">${pills} ${r.cats.join(' / ')}</div></div>`;
+  }).join('') + (hits.length > 200 ? '<p style="font-size:13px;color:#888">僅顯示前 200 筆</p>' : '');
+}
+
+function syncURL() {
+  const p = new URLSearchParams();
+  if (state.q) p.set('q', state.q);
+  ['cat','essence','grade','price','feat','kw'].forEach(k => { if (state[k].size) p.set(k, [...state[k]].join(',')); });
+  history.replaceState(null, '', p.toString() ? '?' + p : location.pathname);
+}
+
+function applyFromURL() {
+  const p = new URLSearchParams(location.search);
+  state.q = (p.get('q') || '').toLowerCase();
+  if (state.q) document.getElementById('q').value = p.get('q');
+  ['cat','essence','grade','price','feat','kw'].forEach(k => {
+    (p.get(k) || '').split(',').filter(Boolean).forEach(v => state[k].add(v));
+  });
+  document.querySelectorAll('input[type=checkbox]').forEach(c => {
+    if (state[c.dataset.k] && state[c.dataset.k].has(c.value)) c.checked = true;
+  });
+}
+</script>
+</body>
+</html>

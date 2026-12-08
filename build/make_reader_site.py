@@ -294,6 +294,14 @@ def build():
 
     (OUT / "search-index.json").write_text(json.dumps(search, ensure_ascii=False), encoding="utf-8")
 
+    # 標籤資料與標籤頁（實驗中）
+    tags_src = ROOT / "web" / "tags.html"
+    if tags_src.is_file():
+        shutil.copy(tags_src, OUT / "tags.html")
+    import subprocess, sys
+    subprocess.run([sys.executable, str(ROOT / "build" / "extract_tags.py")],
+                   cwd=str(ROOT), check=False)
+
     tree: dict = {}
     for item in search:
         node = tree
@@ -310,8 +318,9 @@ def build():
              'd.add(0,-1,"無限恐怖 TRPG（新版整理）","");',
              'd.add(1,0,"規則閱讀指南","guide/");',
              'd.add(2,0,"資源頁閱讀提示","tips/");',
-             'd.add(3,0,"原文規則書（另開）","../Resource/index.html");']
-    nid = 4
+             'd.add(3,0,"標籤篩選（實驗中）","tags.html");',
+             'd.add(4,0,"原文規則書（另開）","../Resource/index.html");']
+    nid = 5
 
     def walk(node):
         nonlocal nid
