@@ -737,4 +737,5 @@ python -m http.server 8765         # 開 http://127.0.0.1:8765/
 
 - 入口：/（三張卡片）、/reader/（整理版閱讀器）、/Resource/（原文站）
 - 搜尋：整理版內建（標題＋內文，1,019 筆索引）
-- 整合紀錄與測試：work/quality/WEB-INTEGRATION.md
+- 正式站：<https://sora0811.github.io/UnlimitedHorrorTrpg/>（推送後 /reader/ 生效）
+- 整合紀錄與測試：work/quality/WEB-INTEGRATION.md（含截圖 work/quality/shots/）

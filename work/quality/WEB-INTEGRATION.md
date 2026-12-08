@@ -57,42 +57,65 @@ reader/
 | 骰表／編號表 | 原文段落 | 列表項目 |
 | 搜尋 | 未開放 | 標題＋內文，1,019 筆 |
 
-## 四、實際測試（本機）
+## 四、實際測試
 
-```bash
-python -m http.server 8765 --bind 127.0.0.1
-```
+### 4.1 HTTP 層（本機 `python -m http.server`）
 
-| # | 檢查 | 方法 | 結果 |
-|---|---|---|---|
-| 1 | 首頁載入 | `GET /index.html` | 200，2,428 bytes（三入口卡片） |
-| 2 | 閱讀殼載入 | `GET /reader/index.html` | 200，3,532 bytes |
-| 3 | 目錄 | `GET /reader/left.htm` | 200，88,163 bytes；1,021 節點、**0 失效** |
-| 4 | 指南頁 | `GET /reader/guide/index.html` | 200；15 個 h2；含「誤區 12」 |
-| 5 | 提示頁 | `GET /reader/tips/index.html` | 200，4,798 bytes |
-| 6 | 搜尋索引 | `GET /reader/search-index.json` | 200，1,192,288 bytes；1,019 筆 |
-| 7 | 一般資源頁 | `GET /reader/資源/血統/人類/特異本質/新人類/` | 200，6,522 bytes |
-| 8 | 多階級頁（機殼） | `GET /reader/資源/改造/…/逆生命樹程序體：機殼/` | 200；5 個 h2；含「S 級」；含閱讀提示條 |
-| 9 | 原文站 | `GET /Resource/index.html` | 200（未受影響） |
-| 10 | 麵包屑 | 抽 30 頁解析首個連結 | **0 失效** |
-| 11 | 表格呈現 | 掃全站 | 11 頁含 `<table>`（含指南）；`.table-wrap` 可捲動 |
-| 12 | 行動裝置 | CSS media query（≤600px 縮排與字級） | 已設定；**未做實機視覺驗證** |
+| # | 檢查 | 結果 |
+|---|---|---|
+| 1 | `/index.html` | 200（三入口卡片） |
+| 2 | `/reader/index.html` | 200 |
+| 3 | `/reader/left.htm` | 200；1,021 節點、**0 失效** |
+| 4 | `/reader/guide/index.html` | 200；含「誤區 12」 |
+| 5 | `/reader/tips/index.html` | 200 |
+| 6 | `/reader/search-index.json` | 200；1,019 筆 |
+| 7 | 一般資源頁（新人類） | 200 |
+| 8 | 多階級頁（機殼） | 200；含 S 級與提示條 |
+| 9 | `/Resource/index.html` | 200（原文站未受影響） |
+| 10 | 麵包屑抽樣 30 頁 | 0 失效 |
+| 11 | 表格 | 11 頁含 `<table>`（`.table-wrap` 可捲動） |
 
-## 五、已知限制與發現問題
+### 4.2 真實渲染（headless Chrome，截圖存 `work/quality/shots/`）
+
+| 圖 | 內容 | 觀察 |
+|---|---|---|
+| `01-landing.png` | 入口三卡片 | 正常 |
+| `02-reader-guide.png` | 閱讀器＋指南 | 目錄樹（含圖示）、外殼內 iframe、頁內目錄皆正常 |
+| `03-page-shell.png` | 機殼頁 | 麵包屑／提示條／目錄（五階級＋S 級兩項）／欄位／層級皆正確 |
+| `04-search.png` | 搜尋「蟲族」 | 即時顯示 5 個結果、關鍵字高亮、摘要乾淨 |
+| `05-mobile.png` | 窄螢幕（500px） | 目錄與內文自動換行，無裁切 |
+
+### 4.3 本輪修正（由測試發現）
+
+| 問題 | 原因 | 修正 |
+|---|---|---|
+| 目錄樹沒有圖示 | `reader/` 沒帶 `img/` | 建置時複製 `Resource/img`（14 檔） |
+| 搜尋摘要出現 `#`、`**`、`|` | 索引直接取 Markdown 原文 | 產生索引時清除記號 |
+| 窄螢幕文字被裁切 | 目錄連結 `nowrap` 撐寬 | 允許換行＋`overflow-wrap:anywhere` |
+| 搜尋無法分享 | 只有輸入框 | 新增 `?q=關鍵字` 直接出結果 |
+
+## 五、repo 上的站（部署狀態）
+
+- 正式站：<https://sora0811.github.io/UnlimitedHorrorTrpg/>（GitHub Pages，main 分支根目錄）
+- 目前線上仍是舊入口（只有「正在前往規則書」跳轉頁）；`/reader/` 目前 404。
+- 本輪成果已 commit，**推送後**才會出現在線上：`/`（新入口）與 `/reader/`（整理版）。
+- 原文站 `/Resource/` 不受影響。
+
+## 六、已知限制
 
 | # | 問題 | 影響 | 處置 |
 |---|---|---|---|
-| 1 | 搜尋為子字串比對，未做斷詞或相關度排序 | 大量結果時排序粗略 | 後續可加權重（標題 > 內文） |
-| 2 | 指南與提示是獨立頁，無法在資源頁「就地展開」 | 需跳頁 | 目前以提示條連結 |
-| 3 | 規則區仍指向原文站（未轉 md） | 規則頁與資源頁樣式不同 | 原文保留，屬既定方向 |
-| 4 | 未做實機（手機／Safari）驗證 | 版面細節未知 | 待實機測試 |
-| 5 | `reader/` 為產生檔（1,019 頁） | repo 體積增加 | 可重跑 `make_reader_site.py` 重建 |
+| 1 | 搜尋為子字串比對，未斷詞、未加權 | 結果多時排序粗略 | 後續可加標題權重 |
+| 2 | 指南與提示為獨立頁，不能在資源頁就地展開 | 需跳頁 | 以提示條連結 |
+| 3 | 規則區仍指向原文站（未轉 md） | 兩區樣式不同 | 原文保留，屬既定方向 |
+| 4 | 390px 真機未驗（headless 最小視窗約 500px） | 極窄螢幕未知 | 需實機或裝置模擬 |
+| 5 | `reader/` 為產生檔（1,019 頁） | repo 體積增加 | `make_reader_site.py` 可重建 |
 
-## 六、重跑方式
+## 七、重跑方式
 
 ```bash
-python build/make_reader_site.py     # 重建 reader/
-python -m http.server 8765           # 本機預覽 http://127.0.0.1:8765/
+python build/make_reader_site.py                  # 重建 reader/
+python -m http.server 8765 --bind 127.0.0.1      # 預覽 http://127.0.0.1:8765/
+# 截圖（headless）
+chrome --headless=new --window-size=1280,900 --screenshot=out.png "http://127.0.0.1:8765/reader/index.html?q=蟲族"
 ```
-
-部署：GitHub Pages（main 分支根目錄），`/reader/` 隨 repo 一起發佈。

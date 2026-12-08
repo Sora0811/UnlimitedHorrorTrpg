@@ -396,6 +396,13 @@
     if (searchInput.value.trim().length >= 1) runSearch(searchInput.value);
   });
 
+  // 可直接分享的搜尋連結：index.html?q=關鍵字
+  const q0 = new URLSearchParams(location.search).get('q');
+  if (q0) {
+    searchInput.value = q0;
+    runSearch(q0);
+  }
+
   document.addEventListener('click', (e) => {
     if (!searchPanel.hidden && !searchForm.contains(e.target)) searchPanel.hidden = true;
   });

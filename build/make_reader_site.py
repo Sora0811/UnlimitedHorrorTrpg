@@ -117,7 +117,7 @@ PAGE_TPL = """<!DOCTYPE html>
 <style>
 :root{{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}}
 *{{box-sizing:border-box}}
-body{{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif}}
+body{{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}}
 .wrap{{max-width:860px;margin:0 auto;padding:28px 20px 80px}}
 .crumb{{font-size:13px;color:var(--muted);margin-bottom:10px}}
 .crumb a{{color:var(--accent);text-decoration:none}}
@@ -139,8 +139,8 @@ ul{{padding-left:22px}} ul li{{margin:4px 0}}
 .hint a{{color:#1b5fb0}}
 .toc{{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}}
 .toc b{{display:block;margin-bottom:6px}}
-.toc a{{color:var(--accent);text-decoration:none;margin-right:12px;white-space:nowrap}}
-@media (max-width:600px){{.wrap{{padding:18px 14px 60px}}h1{{font-size:22px}}h2{{font-size:19px}}}}
+.toc a{{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}}
+@media (max-width:600px){{.wrap{{padding:18px 14px 60px}}h1{{font-size:22px}}h2{{font-size:19px}}.toc a{{display:inline-block;margin:0 10px 4px 0}}}}
 </style>
 </head>
 <body>
@@ -241,6 +241,9 @@ def build():
 
     for f in ("style.css", "dtree.js", "dtree.css"):
         shutil.copy(ROOT / "Resource" / f, OUT / f)
+    # dtree 的圖示
+    if (ROOT / "Resource" / "img").is_dir():
+        shutil.copytree(ROOT / "Resource" / "img", OUT / "img")
 
     # 指南
     gbody, gtoc = md_to_html((ROOT / "RULES-READING-GUIDE.md").read_text(encoding="utf-8"))
@@ -281,8 +284,13 @@ def build():
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(page_html(name, crumb, body, hint, toc), encoding="utf-8")
         pages += 1
-        search.append({"t": name, "p": rel_noext + "/",
-                       "x": re.sub(r"\s+", " ", body_md)[:400]})
+        clean = re.sub(r"^#{1,6}\s*", "", body_md, flags=re.M)
+        clean = re.sub(r"^>\s*", "", clean, flags=re.M)
+        clean = clean.replace("**", "").replace("", "")
+        clean = re.sub(r"^\s*\|[-: |]+\|\s*$", " ", clean, flags=re.M)
+        clean = clean.replace("|", " ")
+        clean = re.sub(r"\s+", " ", clean).strip()
+        search.append({"t": name, "p": rel_noext + "/", "x": clean[:400]})
 
     (OUT / "search-index.json").write_text(json.dumps(search, ensure_ascii=False), encoding="utf-8")
 
@@ -342,7 +350,14 @@ def build():
 
   searchInput.addEventListener('input', () => {
     if (searchInput.value.trim().length >= 1) runSearch(searchInput.value);
-  });""")
+  });
+
+  // 可直接分享的搜尋連結：index.html?q=關鍵字
+  const q0 = new URLSearchParams(location.search).get('q');
+  if (q0) {
+    searchInput.value = q0;
+    runSearch(q0);
+  }""")
     (OUT / "script.js").write_text(js, encoding="utf-8")
 
     css = (OUT / "style.css").read_text(encoding="utf-8")
