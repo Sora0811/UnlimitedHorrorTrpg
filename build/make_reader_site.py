@@ -204,7 +204,7 @@ SEARCH_JS = r"""
     searchPanel.innerHTML = '';
     const head = document.createElement('p');
     head.id = 'search-message';
-    head.textContent = q ? (hits.length ? '找到 ' + hits.length + ' 個頁面' : '沒有符合的頁面') : '輸入關鍵字搜尋資源頁與指南';
+    head.textContent = q ? (hits.length ? '找到 ' + hits.length + ' 個頁面（實驗功能）' : '沒有符合的頁面') : '搜尋為實驗功能：目前僅做子字串比對，正式版另做篩查與排序';
     searchPanel.appendChild(head);
     hits.slice(0, 30).forEach((h) => {
       const a = document.createElement('a');
@@ -334,7 +334,9 @@ def build():
     lines += ["document.write(d);", "//--></script>", "</div></body></html>"]
     (OUT / "left.htm").write_text("\n".join(lines), encoding="utf-8")
 
-    shutil.copy(ROOT / "Resource" / "index.html", OUT / "index.html")
+    shell_src = (ROOT / "Resource" / "index.html").read_text(encoding="utf-8")
+    shell_src = shell_src.replace('placeholder="搜尋規則書"', 'placeholder="搜尋（實驗中）"')
+    (OUT / "index.html").write_text(shell_src, encoding="utf-8")
 
     js = (ROOT / "Resource" / "script.js").read_text(encoding="utf-8")
     js = js.replace("const DEFAULT_PAGE = '規則/本書說明/簡介/';", "const DEFAULT_PAGE = 'guide/';")

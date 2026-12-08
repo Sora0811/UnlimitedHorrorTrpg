@@ -586,7 +586,7 @@ python build/reform_scan.py
 
 - 新站 
 eader/：md-v2 1,019 頁轉靜態 HTML，沿用 Resource 外殼（iframe 閱讀器＋dtree 目錄）
-- 搜尋：原本是空殼，已實作（search-index.json 1,019 筆，標題＋內文比對、高亮、點擊載入）
+- 搜尋：原為空殼，已實作但**標示實驗中**（search-index.json 1,019 筆）；正式檢索與篩查留待後續階段
 - 入口：根 index.html 改為三卡片（整理版／指南／原文站）
 - 指南與提示：
 eader/guide/、

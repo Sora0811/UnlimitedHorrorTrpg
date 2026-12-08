@@ -359,7 +359,7 @@
     searchPanel.innerHTML = '';
     const head = document.createElement('p');
     head.id = 'search-message';
-    head.textContent = q ? (hits.length ? '找到 ' + hits.length + ' 個頁面' : '沒有符合的頁面') : '輸入關鍵字搜尋資源頁與指南';
+    head.textContent = q ? (hits.length ? '找到 ' + hits.length + ' 個頁面（實驗功能）' : '沒有符合的頁面') : '搜尋為實驗功能：目前僅做子字串比對，正式版另做篩查與排序';
     searchPanel.appendChild(head);
     hits.slice(0, 30).forEach((h) => {
       const a = document.createElement('a');
