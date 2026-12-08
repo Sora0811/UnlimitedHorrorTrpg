@@ -355,10 +355,11 @@
     return text.slice(0, i) + '<mark>' + text.slice(i, i + q.length) + '</mark>' + text.slice(i + q.length);
   }
 
-  function renderSearch(q, hits) {
-    searchPanel.innerHTML = '';
+  function renderSearch(q, hits, card) {
+    searchPanel.innerHTML = card || '';
     const head = document.createElement('p');
     head.id = 'search-message';
+    head.className = 'tcount';
     head.textContent = q ? (hits.length ? '找到 ' + hits.length + ' 個頁面（實驗功能）' : '沒有符合的頁面') : '搜尋為實驗功能：目前僅做子字串比對，正式版另做篩查與排序';
     searchPanel.appendChild(head);
     hits.slice(0, 30).forEach((h) => {
@@ -374,17 +375,69 @@
     });
   }
 
+  /* ===== 詞條卡（三行） ===== */
+  let TERMS = null;
+  async function loadTerms() {
+    if (TERMS) return TERMS;
+    try {
+      const res = await fetch(new URL('terms.json', BASE));
+      TERMS = await res.json();
+    } catch (_) {
+      TERMS = [];
+    }
+    return TERMS;
+  }
+
+  function findTerm(q) {
+    const m = q.match(/^(.*?)(\d{1,3})$/);
+    const base = (m ? m[1] : q).trim();
+    const param = m ? m[2] : '';
+    if (!base) return null;
+    for (const t of TERMS) if (t.term === base) return { t, param };
+    for (const t of TERMS) if ((t.aka || []).includes(base)) return { t, param };
+    for (const t of TERMS) if (base.length >= 2 && t.term.startsWith(base)) return { t, param: '' };
+    return null;
+  }
+
+  function termCard(hit, q) {
+    if (!hit) return '';
+    const t = hit.t;
+    const lines = [t.card].concat((t.notes || []).slice(0, 2)).filter(Boolean);
+    const aka = (t.aka && t.aka.length) ? `<span class="aka">又稱 ${t.aka.join('、')}</span>` : '';
+    const chips = Object.keys(t.param_values || {}).slice(0, 6)
+      .map((v) => `<a class="tchip" data-q="${t.term}${v}">${t.term} ${v}</a>`).join('');
+    return `<div class="tcard">
+      <div class="thead"><b>${mark(t.term, q)}${hit.param ? ' ' + hit.param : ''}</b>${aka}</div>
+      ${lines.map((l, i) => `<p class="${i ? 'tnote' : 'tmain'}">${l}</p>`).join('')}
+      <div class="tsrc">出處 ${t.source.page}${t.source.p ? ' p' + t.source.p : ''} ｜ ${t.pages || 0} 頁使用</div>
+      ${chips ? `<div class="tchips">${chips}</div>` : ''}
+    </div>`;
+  }
+
   async function runSearch(raw) {
     const q = (raw || '').trim();
     searchPanel.hidden = false;
     if (!q) { renderSearch('', []); return; }
     const data = await loadSearchIndex();
     if (data === null) { return; }
+    const terms = await loadTerms();
+    const hit = findTerm(q);
     const ql = q.toLowerCase();
+    const base = hit ? hit.t.term : '';
+    const pv = hit ? hit.param : '';
     const hits = data
-      .filter((d) => (d.t + ' ' + d.x).toLowerCase().includes(ql))
+      .filter((d) => {
+        const hay = (d.t + ' ' + d.x).toLowerCase();
+        if (pv) {
+          // 參數作為子項：只留實際帶「詞 值」的頁面
+          return hay.includes((base + pv).toLowerCase())
+              || hay.includes((base + ' ' + pv).toLowerCase())
+              || hay.includes(('【' + base + pv + '】').toLowerCase());
+        }
+        return hay.includes(ql) || (hit && hay.includes(base.toLowerCase()));
+      })
       .sort((a, b) => (b.t.toLowerCase().includes(ql) ? 1 : 0) - (a.t.toLowerCase().includes(ql) ? 1 : 0));
-    renderSearch(q, hits);
+    renderSearch(q, hits, termCard(hit, q));
   }
 
   searchForm.addEventListener('submit', (e) => {
@@ -394,6 +447,14 @@
 
   searchInput.addEventListener('input', () => {
     if (searchInput.value.trim().length >= 1) runSearch(searchInput.value);
+  });
+
+  searchPanel.addEventListener('click', (e) => {
+    const chip = e.target.closest('.tchip');
+    if (!chip) return;
+    e.preventDefault();
+    searchInput.value = chip.dataset.q;
+    runSearch(chip.dataset.q);
   });
 
   // 可直接分享的搜尋連結：index.html?q=關鍵字

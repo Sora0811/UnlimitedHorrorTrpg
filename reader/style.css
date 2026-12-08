@@ -362,3 +362,15 @@ body.dragging iframe { pointer-events: none; }
 .search-hit b{display:block;font-size:14px;color:#8a5a2b}
 .search-hit span{display:block;font-size:12px;color:#666;line-height:1.5}
 .search-hit mark{background:#ffe9a8;color:inherit}
+.tcard{background:#fbf7f0;border:1px solid #e8dfd0;border-radius:6px;padding:10px 12px;margin-bottom:8px}
+.thead{font-size:13px;margin-bottom:6px}
+.thead b{font-size:14px;color:#8a5a2b}
+.thead .aka{font-size:11px;color:#8a7a5a;margin-left:6px}
+.tcard p{margin:3px 0;font-size:12px;line-height:1.5;color:#333;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;-webkit-line-clamp:2}
+.tcard p.tnote{-webkit-line-clamp:1}
+.tcard p.tnote{color:#5a5142}
+.tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.tchips{margin-top:6px}
+.tchip{display:inline-block;font-size:11px;padding:2px 8px;margin:2px 4px 0 0;background:#fff;border:1px solid #ddd3c2;border-radius:10px;color:#7a5a30;cursor:pointer}
+.tchip:hover{background:#f3ead8}
+.tcount{font-size:12px;color:#888;margin:6px 0}
