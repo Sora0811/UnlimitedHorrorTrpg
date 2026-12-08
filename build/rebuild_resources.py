@@ -41,7 +41,8 @@ LEVEL_PATTERNS = [
 
 SENTENCE_END = "。！？；"
 SECTION_MARKS = ("*", "※", "◎", "●")
-ENTRY_FIELDS = {"本質", "價格", "分類", "前提", "描述", "體積", "特性", "能量池", "技能樹", "屬性", "特殊", "創作者", "內容簡介"}
+ENTRY_FIELDS = {"本質", "價格", "分類", "前提", "描述", "體積", "特性", "能量池", "技能樹", "屬性", "特殊", "創作者", "內容簡介",
+                "專業", "威力值", "動作", "能耗", "成分", "射程", "持續"}
 
 
 def table_rows(html: str):
@@ -147,8 +148,8 @@ def classify(text: str):
     m = NUM_ITEM_RE.match(t)
     if m and len(m.group(2)) <= 80:
         return ("numitem", t)
-    # 「D 級技能樹：」這類是群組標題，不是等級
-    if re.fullmatch(r"[DCBAS]{0,3}\s*級?[^：:]{0,8}技能樹\s*[：:]?", t):
+    # 「D 級技能樹／法術／武功」這類是群組標題，不是等級
+    if re.fullmatch(r"[DCBAS]{0,3}\s*級?[^：:]{0,8}(技能樹|法術|武功|招式|技能列表)\s*[：:]?", t):
         return ("name_or_section", t.rstrip("：:").strip())
     lv = level_of(t)
     if lv:
@@ -296,6 +297,7 @@ def build_nodes(blocks, page_title: str):
     entry_starts = []          # (index, name)
     in_level = False
     in_section = False
+    tree_ctx = False
     for i, tk in enumerate(toks):
         if tk[0] == "sep":
             in_level = False
@@ -303,8 +305,12 @@ def build_nodes(blocks, page_title: str):
             continue
         if tk[0] == "name_or_section":
             in_section = True
+            # 技能樹／法術型小節：其下的「名稱＋欄位」可成為條目
+            if re.search(r"(技能樹|法術|武功|招式|技能列表)$", tk[1].strip()):
+                tree_ctx = True
         if tk[0] == "level":
             in_section = False
+            tree_ctx = False
             in_level = True
             continue
         if tk[0] == "name_or_section":
@@ -351,6 +357,7 @@ def build_nodes(blocks, page_title: str):
     last_h = 1
     cur_base_depth = entry_depth
     cur_section_depth = 0
+    cur_level_depth = 0
 
     def price_like(v):
         """只有「支線字母＋分數」「XP」「含分」才算價格；純數字多是屬性／效果值。"""
@@ -433,11 +440,16 @@ def build_nodes(blocks, page_title: str):
         if kind == "para":
             start = [s for s in entry_starts if s[0] == i]
             if start:
-                cur_base_depth = entry_depth
-                cur_section_depth = 0
-                last_h = entry_depth
+                # 若目前在小節（如「D級XX技能樹」）之下，條目掛在小節內
+                anchor = cur_section_depth
+                inside = anchor > entry_depth
+                depth = min(anchor + 1, 7) if inside else entry_depth
+                cur_base_depth = depth
+                if not inside:
+                    cur_section_depth = 0
+                last_h = depth
                 if multi and tk[1].strip() != page_title:
-                    nodes.append(Node("h", entry_depth, tk[1]))
+                    nodes.append(Node("h", depth, tk[1]))
                 elif tk[1].strip() != page_title:
                     if tk[1].strip() == page_title and all(n.kind != "h" or n.depth == 1 for n in nodes):
                         continue
@@ -459,18 +471,22 @@ def build_nodes(blocks, page_title: str):
         if kind == "name_or_section":
             start = [s for s in entry_starts if s[0] == i]
             if start:
-                cur_base_depth = entry_depth
-                cur_section_depth = 0
-                last_h = entry_depth
+                anchor = cur_section_depth
+                inside = anchor > entry_depth
+                depth = min(anchor + 1, 7) if inside else entry_depth
+                cur_base_depth = depth
+                if not inside:
+                    cur_section_depth = 0
+                last_h = depth
                 if multi and tk[1].strip() != page_title:
-                    nodes.append(Node("h", entry_depth, tk[1]))
+                    nodes.append(Node("h", depth, tk[1]))
                 elif tk[1].strip() != page_title:
                     nodes.append(Node("para", 0, tk[1]))
                 continue
             _nm = tk[1].strip()
             if (seen_level and _is_common(_nm)
                     and not any(t[0] == "level" for t in toks[i + 1:])):
-                depth = min(entry_depth + 1, 6)
+                depth = min(entry_depth + 1, 7)
             else:
                 base = cur_base_depth if cur_base_depth > entry_depth else entry_depth
                 depth = min(base + 1, 6)
@@ -480,6 +496,7 @@ def build_nodes(blocks, page_title: str):
             continue
         if kind == "level":
             seen_level = True
+            cur_level_depth = last_h + 1
             title = tk[1]
             depth = level_depth
             nodes.append(Node("h", depth, title))
@@ -492,16 +509,16 @@ def build_nodes(blocks, page_title: str):
             _nm0 = name.strip()
             if (seen_level and _is_common(_nm0)
                     and not any(t[0] == "level" for t in toks[i + 1:])):
-                depth = min(entry_depth + 1, 6)
+                depth = min(entry_depth + 1, 7)
                 nodes.append(Node("h", depth, name))
                 if val:
                     nodes.append(Node("para", 0, val))
                 continue
             if price_like(val):
-                nodes.append(Node("h", min((cur_section_depth or cur_base_depth) + 1, 6), name))
+                nodes.append(Node("h", min((cur_section_depth or cur_base_depth) + 1, 7), name))
                 nodes.append(Node("field", 0, "價格", val))
                 continue
-            depth = min((cur_section_depth or cur_base_depth) + 1, 6)
+            depth = min((cur_section_depth or cur_base_depth) + 1, 7)
             nodes.append(Node("h", depth, name))
             last_h = depth
             if val:
@@ -528,7 +545,10 @@ def render_md(nodes, source_rel: str) -> str:
         if n.kind == "h":
             if out:
                 out.append("")
-            out.append("#" * min(max(n.depth, 1), 6) + " " + n.a)
+            if n.depth > 6:
+                out.append("**" + n.a + "**")
+            else:
+                out.append("#" * max(n.depth, 1) + " " + n.a)
             prev_kind = "h"
         elif n.kind == "sep":
             out.append("")
@@ -536,6 +556,8 @@ def render_md(nodes, source_rel: str) -> str:
             out.append("")
             prev_kind = "sep"
         elif n.kind == "field":
+            if prev_kind == "para":
+                out.append("")
             line = f"{n.a}：{n.b}" if n.b else f"{n.a}："
             out.append(line)
             prev_kind = "field"

@@ -64,6 +64,7 @@ Cross-Z Charge Enhance Mentos Suits：你在反射檢定上獲得12DP器械加�
 Cross-Z Charge Variable Chest Armour：你免疫B級以下的接觸攻擊。
 Force Sclash Arm：每場景一次，你可以花費移動動作支付3點意志力，隨後在生理系屬性中選擇一項並使其獲得4點能量加值，持續至變身解除爲止。
 Let's Break！
+
 前提：假面騎士Cross-Z
 價格：B+2000
 動作：標準動作
