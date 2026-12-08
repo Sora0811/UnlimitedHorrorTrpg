@@ -806,5 +806,7 @@ python -m http.server 8765         # 本機預覽 http://127.0.0.1:8765/
 - 入口：`/`（三卡片）、`/reader/`（整理版閱讀器）、`/reader/guide/`（指南）、`/reader/tags.html`（標籤篩選，實驗）、`/Resource/`（原文）
 - 搜尋：整理版內建，**標示為實驗功能**（1,019 筆索引；正式搜尋與篩查待定）
 - 標籤資料：`reader/tags.json`（1,019 筆）；設計與待決規則見 `work/rules-research/TAGS-SEARCH-DESIGN.md`
+- 詞條卡：`reader/terms.json`（174 條，含別名與參數）；搜尋「破甲」或「破甲4」會先出規則卡，下方才是資源頁
+- 詞條整合與缺口：`work/rules-research/TERMS-GAP.md`（神器／神兵已補；材質列為隱性詞條）
 - 正式站：<https://sora0811.github.io/UnlimitedHorrorTrpg/>（推送 main 後生效）
 - 整合紀錄與測試：`work/quality/WEB-INTEGRATION.md`（截圖 `work/quality/shots/`）
