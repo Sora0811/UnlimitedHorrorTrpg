@@ -1,0 +1,98 @@
+# 網頁整合紀錄（新版資料回裝）
+
+> 2026-12-07　位置：`D:\Codex\UHTRPG rulebook`
+> 目標：讓玩家透過既有入口網站介面查詢新版（md-v2）資料，並保留原文站與閱讀指南。
+
+## 一、既有網頁架構（整合前）
+
+| 元件 | 內容 |
+|---|---|
+| 根 `index.html` | 525 bytes，`meta refresh` 直接跳轉 `Resource/index.html` |
+| `Resource/index.html` | CHM 轉換站的外殼：頂欄＋目錄 iframe＋閱讀 iframe，支援 `?page=<相對路徑>#錨點` |
+| `Resource/left.htm` | dtree 目錄（`d.add(id,parent,name,url)`），指向各資料夾的 `index.html` |
+| `Resource/script.js` | 路徑驗證（`isValidPage`）、iframe 載入、歷史紀錄、錨點捲動、連結接管 |
+| `Resource/style.css` | 版面、目錄抽屜、閱讀區樣式 |
+| 搜尋 | **只有介面**：送出後顯示「搜尋功能尚未開放。」 |
+
+判定：資料來源是 `Resource/**/index.html`（原文頁）；**新版 md-v2 從未接入**，搜尋為空殼。
+
+## 二、整合方式
+
+新增 `reader/`（靜態站），沿用既有外殼與 URL 規則，不改動 `Resource/`（原文保留）：
+
+```
+reader/
+  index.html          沿用 Resource/index.html（DEFAULT_PAGE 改為 guide/）
+  script.js           同檔＋搜尋實作
+  style.css           同檔＋搜尋結果樣式
+  left.htm            由 md-v2/INDEX.md 產生的 dtree 目錄（1,021 個節點，0 失效）
+  search-index.json   1,019 筆（標題＋前 400 字）
+  資源/<路徑>/index.html   1,019 頁（由 md-v2 轉換）
+  guide/index.html    規則閱讀指南（12 誤區）
+  tips/index.html     資源頁閱讀提示
+```
+
+轉換與產生：`python build/make_reader_site.py`（自寫 Markdown → HTML，無外部依賴）。
+
+### 呈現對應
+
+| 需求 | 實作 |
+|---|---|
+| 資源分類 | dtree 依 `資源/<分類>/…` 分層，含「規則閱讀指南／資源頁閱讀提示／原文規則書（另開）」 |
+| 階級／價格／前提／技能樹／特性 | 標題層級 h1–h4；`欄位：值` 逐行；特性清單照原文 |
+| 多條目頁 | 每條目一個 h2，子能力 h3/h4 |
+| 表格 | 轉為 `<table>` 並包 `.table-wrap`（窄螢幕可橫向捲動） |
+| 頁內導覽 | 每頁自動產生「本頁目錄」（h2/h3 錨點） |
+| 跨頁引用 | 麵包屑：首頁／閱讀指南／閱讀提示／目前頁；路徑由頁面深度計算 |
+| 閱讀提示 | 8 個案例頁在頁首顯示藍色提示條，可跳指南或提示總表 |
+| 搜尋 | 標題＋內文子字串比對，即時顯示（輸入即搜），結果高亮、點擊載入 |
+
+## 三、與舊版的結構差異
+
+| 項目 | 舊（Resource） | 新（reader） |
+|---|---|---|
+| 頁面數 | 原文頁（含未開放） | 資源 1,019 頁（整理後） |
+| 多條目頁 | 原文 HTML 結構 | 條目 h2／特性 h3–h4 |
+| 等級標題 | 原文樣式 | `## D 級` 等，階級可辨識 |
+| 骰表／編號表 | 原文段落 | 列表項目 |
+| 搜尋 | 未開放 | 標題＋內文，1,019 筆 |
+
+## 四、實際測試（本機）
+
+```bash
+python -m http.server 8765 --bind 127.0.0.1
+```
+
+| # | 檢查 | 方法 | 結果 |
+|---|---|---|---|
+| 1 | 首頁載入 | `GET /index.html` | 200，2,428 bytes（三入口卡片） |
+| 2 | 閱讀殼載入 | `GET /reader/index.html` | 200，3,532 bytes |
+| 3 | 目錄 | `GET /reader/left.htm` | 200，88,163 bytes；1,021 節點、**0 失效** |
+| 4 | 指南頁 | `GET /reader/guide/index.html` | 200；15 個 h2；含「誤區 12」 |
+| 5 | 提示頁 | `GET /reader/tips/index.html` | 200，4,798 bytes |
+| 6 | 搜尋索引 | `GET /reader/search-index.json` | 200，1,192,288 bytes；1,019 筆 |
+| 7 | 一般資源頁 | `GET /reader/資源/血統/人類/特異本質/新人類/` | 200，6,522 bytes |
+| 8 | 多階級頁（機殼） | `GET /reader/資源/改造/…/逆生命樹程序體：機殼/` | 200；5 個 h2；含「S 級」；含閱讀提示條 |
+| 9 | 原文站 | `GET /Resource/index.html` | 200（未受影響） |
+| 10 | 麵包屑 | 抽 30 頁解析首個連結 | **0 失效** |
+| 11 | 表格呈現 | 掃全站 | 11 頁含 `<table>`（含指南）；`.table-wrap` 可捲動 |
+| 12 | 行動裝置 | CSS media query（≤600px 縮排與字級） | 已設定；**未做實機視覺驗證** |
+
+## 五、已知限制與發現問題
+
+| # | 問題 | 影響 | 處置 |
+|---|---|---|---|
+| 1 | 搜尋為子字串比對，未做斷詞或相關度排序 | 大量結果時排序粗略 | 後續可加權重（標題 > 內文） |
+| 2 | 指南與提示是獨立頁，無法在資源頁「就地展開」 | 需跳頁 | 目前以提示條連結 |
+| 3 | 規則區仍指向原文站（未轉 md） | 規則頁與資源頁樣式不同 | 原文保留，屬既定方向 |
+| 4 | 未做實機（手機／Safari）驗證 | 版面細節未知 | 待實機測試 |
+| 5 | `reader/` 為產生檔（1,019 頁） | repo 體積增加 | 可重跑 `make_reader_site.py` 重建 |
+
+## 六、重跑方式
+
+```bash
+python build/make_reader_site.py     # 重建 reader/
+python -m http.server 8765           # 本機預覽 http://127.0.0.1:8765/
+```
+
+部署：GitHub Pages（main 分支根目錄），`/reader/` 隨 repo 一起發佈。

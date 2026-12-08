@@ -581,3 +581,16 @@ python build/reform_scan.py
 - 機裝體 B 級開鎖：**已確認無法開鎖**（`RULE-CROSS-STUDY.md` B-4）
 - 指南新增誤區 11（相近通則誤用）、12（忽略矛盾裁定）
 - 待改善：641 招式名未成標題、927 描述行誤成標題、機裝體技能樹節點為段落
+
+## 2026-12-07 第七批：網頁回裝
+
+- 新站 
+eader/：md-v2 1,019 頁轉靜態 HTML，沿用 Resource 外殼（iframe 閱讀器＋dtree 目錄）
+- 搜尋：原本是空殼，已實作（search-index.json 1,019 筆，標題＋內文比對、高亮、點擊載入）
+- 入口：根 index.html 改為三卡片（整理版／指南／原文站）
+- 指南與提示：
+eader/guide/、
+eader/tips/；8 個案例頁頁首有提示條
+- 紀錄：work/quality/WEB-INTEGRATION.md（架構、修改、12 項測試、5 項限制）
+- 重跑：python build/make_reader_site.py → python -m http.server 8765
+

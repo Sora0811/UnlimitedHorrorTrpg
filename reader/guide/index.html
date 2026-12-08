@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>規則閱讀指南 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:nowrap}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a href="../index.html">首頁</a> ／ 規則閱讀指南
+
+<nav class="toc"><b>本頁目錄</b><a href="#s2-為什麼需要這份指南">為什麼需要這份指南</a><a href="#s3-誤區-1-同級多項強化-必須同時購買">誤區 1：同級多項強化＝必須同時購買</a><a href="#s4-誤區-2-技能樹階級-技能價格的支線等級">誤區 2：技能樹階級＝技能價格的支線等級</a><a href="#s5-誤區-3-特性配額-角色額外獲得的能力">誤區 3：特性配額＝角色額外獲得的能力</a><a href="#s6-誤區-4-無法同時使用-無法同時持有">誤區 4：無法同時使用＝無法同時持有</a><a href="#s7-誤區-5-強化-獨立改造">誤區 5：強化＝獨立改造</a><a href="#s8-誤區-6-計算改造數量時忽略自身">誤區 6：計算改造數量時忽略自身</a><a href="#s9-誤區-7-特性提升-獨立兌換項目">誤區 7：特性提升＝獨立兌換項目</a><a href="#s10-誤區-8-高階特性必然與低階特性疊加">誤區 8：高階特性必然與低階特性疊加</a><a href="#s11-太陽階梯逐條核對-本輪">太陽階梯逐條核對（本輪）</a><a href="#s12-誤區-9-特殊成長資源-通用貨幣">誤區 9：特殊成長資源＝通用貨幣</a><a href="#s13-誤區-10-個別資源的特殊規則-普遍規則">誤區 10：個別資源的特殊規則＝普遍規則</a><a href="#s14-誤區-11-找到相近的通則-就認為適用於當前問題">誤區 11：找到相近的通則，就認為適用於當前問題</a><a href="#s15-誤區-12-遇到完全矛盾的能力時-忽略既有的衝突">誤區 12：遇到完全矛盾的能力時，忽略既有的衝突裁定</a><a href="#s16-這份指南怎麼用">這份指南怎麼用</a><a href="#s17-相關文件">相關文件</a></nav>
+<h1 id="s1-無限恐怖-TRPG-2-34-規則閱讀指南-初版">無限恐怖 TRPG 2.34 規則閱讀指南（初版）</h1>
+<blockquote>2026-12-07　適用：玩家、ST、資源撰寫者、AI 輔助<br>本指南<strong>不是規則書</strong>，是閱讀方法：教你分辨「這句在講什麼層級」。<br>所有例子都附原文位置，可自行複核：<code>python build/rule_digest.py &lt;頁面&gt; --p &lt;段號&gt;</code>。<br><br><strong>來源標記約定</strong><br>- 【原文】＝ 資源或規則書原句（附頁面與段號）<br>- 【確認】＝ 維護者已確認的判定<br>- 【研究】＝ 本專案整理時的研究解釋（可被推翻）<br>- 【待確認】＝ 尚未有裁定</blockquote>
+<hr>
+<h2 id="s2-為什麼需要這份指南">為什麼需要這份指南</h2>
+<p>2.34 的資源頁把「資源層級、兌換關係、能力效果、撰寫格式」寫在同一頁裡，<br>而且同一個詞在不同資源可能代表不同層級。最常見的誤讀不是算錯數字，而是<strong>把不同層級混在一起</strong>：</p>
+<ul>
+<li>把「晉級條件」讀成「同時購買」</li>
+<li>把「技能樹開放階級」讀成「技能價格的支線級」</li>
+<li>把「撰寫配額」讀成「角色額外獲得的能力」</li>
+<li>把「使用時互斥」讀成「不能同時持有」</li>
+<li>把「強化」讀成「獨立改造」</li>
+</ul>
+<p>以下十二個誤區，每一個都給出：原文、錯誤讀法、正確讀法、判定依據、可延伸的閱讀經驗。</p>
+<hr>
+<h2 id="s3-誤區-1-同級多項強化-必須同時購買">誤區 1：同級多項強化＝必須同時購買</h2>
+<p><strong>參考案例</strong>：逆生命樹程序體：機殼</p>
+<p>【原文】<code>資源/改造/科技本質改造/逆生命樹程序體：機殼</code> p5：</p>
+<blockquote>本改造沒有技能樹，所以每級有兩個強化，必須全部強化才能進行下一級強化。</blockquote>
+<p><strong>錯誤讀法</strong>：D 級兩項得一次買齊、同時生效。</p>
+<p><strong>正確讀法</strong>【確認】：兩項是<strong>晉級條件</strong>——要升 C 級，必須先完成 D 級的兩項；但兩項可以<strong>分開購買</strong>，不是一次結帳。</p>
+<p>【研究】原文寫的是「才能進行下一級強化」，限制的是<strong>下一級</strong>，不是「本級必須同時持有」。</p>
+<p><strong>延伸經驗</strong>：看到「必須全部」「才能進行下一級」時，先問「這句在管哪一級？」</p>
+<hr>
+<h2 id="s4-誤區-2-技能樹階級-技能價格的支線等級">誤區 2：技能樹階級＝技能價格的支線等級</h2>
+<p><strong>參考案例</strong>：機裝體</p>
+<p>【原文】<code>資源/改造/科技本質改造/機裝體</code> p134（B 級技能樹下的節點）：</p>
+<blockquote>微型核聚變引擎　價格：B+2000　前提：電磁引擎</blockquote>
+<p>而 B 級技能樹裡也有 p135：</p>
+<blockquote>鈦合金零件　價格：D+500 … 無限：可多次購買，上限爲5</blockquote>
+<p><strong>錯誤讀法</strong>：B 級技能樹裡的技能就是 B 級；價格一定帶 B 支線。</p>
+<p><strong>正確讀法</strong>【確認】：四個概念要分開——<br>1. <strong>主體改造階級</strong>（D/C/B/A/S，買這個才能往下走）<br>2. <strong>技能樹開放階級</strong>（開到哪一級，決定你能買哪些節點）<br>3. <strong>個別技能價格</strong>（各自標價，可以低於開放階級，如 D+500 的鈦合金零件）<br>4. <strong>特性配額</strong>（撰寫時給幾個特性，見誤區 3）</p>
+<p>【研究】原文的「B級技能樹：」是<strong>分類標題</strong>，不是價格標籤；節點自己的「價格：」才是兌換代價。</p>
+<p><strong>延伸經驗</strong>：看到「X 級技能樹」，先找每個節點自己的「價格：」，不要用樹的級別推斷價格。</p>
+<hr>
+<h2 id="s5-誤區-3-特性配額-角色額外獲得的能力">誤區 3：特性配額＝角色額外獲得的能力</h2>
+<p><strong>參考案例</strong>：機裝體</p>
+<p>【原文】<code>資源/改造/科技本質改造/機裝體</code> p6：</p>
+<blockquote>購買後，角色失去基因鎖的效果…這表現爲，每級獲得一個同級特性。</blockquote>
+<p>【確認】這句話是<strong>資源撰寫時的特性配額說明</strong>，不是「角色每級自由多選一個特性」。<br>配額規則見 <code>Resource/規則/特殊規則部分/撰寫規則</code>（改造模板）。</p>
+<p><strong>錯誤讀法</strong>：買了機裝體每級多一個可自由挑選的特性。</p>
+<p><strong>正確讀法</strong>：配額說明的是「這一級應該寫幾個特性」，實際能力以該級列出的特性為準；<br>「雙特性」「三特性」是配額標記，不是兩個／三個獨立能力。</p>
+<p><strong>延伸經驗</strong>：括號裡的「（雙特性）」「（三特性）」是<strong>撰寫計數</strong>，別當成能力數量。</p>
+<hr>
+<h2 id="s6-誤區-4-無法同時使用-無法同時持有">誤區 4：無法同時使用＝無法同時持有</h2>
+<p><strong>參考案例</strong>：機裝體的射線組件</p>
+<p>【原文】<code>機裝體</code> p116：</p>
+<blockquote>組件：「冰凍射線組件」與「等離子射線組件」和「力場頻率共振組件」無法同時使用，若想使用另外的組件，需要以一個移動動作進行切換。</blockquote>
+<p><strong>錯誤讀法</strong>：這三種只能買一種。</p>
+<p><strong>正確讀法</strong>【確認】：可以<strong>都買、都持有</strong>；限制在<strong>使用</strong>——同一時間只有一個生效，切換花一個移動動作。<br>三個層次要分開：<strong>購買</strong>（能不能買）、<strong>持有</strong>（能不能同時擁有）、<strong>使用</strong>（同一時間生效哪個）。</p>
+<p><strong>延伸經驗</strong>：看到「無法同時使用」先問「是買不了，還是用不了？」</p>
+<hr>
+<h2 id="s7-誤區-5-強化-獨立改造">誤區 5：強化＝獨立改造</h2>
+<p><strong>參考案例</strong>：蟲族改造／基礎基因</p>
+<p>【原文】<code>資源/改造/特異本質改造/蟲族改造/基礎基因</code> p7–p10：</p>
+<blockquote>【強化】一些改造的名稱中會具有這一關鍵詞…其並不被視爲單獨的一種改造，而是屬於某種改造的升級或改進。<br>強化類改造與其基礎改造具有相同的部位、顯性/隱性植入方式…<br>在計算基於改造數量的先決條件時，強化類改造不被計入其中。</blockquote>
+<p><strong>錯誤讀法</strong>：每個【強化】都是獨立改造，佔部位、算數量。</p>
+<p><strong>正確讀法</strong>【確認】：</p>
+<ul>
+<li>強化<strong>繼承</strong>基礎改造的部位與植入方式，不額外佔部位</li>
+<li>強化<strong>不是獨立改造</strong>，計算「改造數量」時不計入</li>
+<li>但若個別描述明寫「改造或強化」，則兩者都計</li>
+</ul>
+<p><strong>延伸經驗</strong>：先看名稱有沒有【強化】關鍵詞，再決定它算不算「一個改造」。</p>
+<hr>
+<h2 id="s8-誤區-6-計算改造數量時忽略自身">誤區 6：計算改造數量時忽略自身</h2>
+<p><strong>參考案例</strong>：蟲族甲殼的「外骨骼」</p>
+<p>【確認】維護者案例：角色有 腐蝕唾液（C+1000）、液態死亡（D+500）、黏痰（D+500）、甲殼（C+1000）；<br>甲殼的「外骨骼」依「改造數量」給天生防禦，計算為 <strong>C+C = 6D → 6 點天生防禦</strong>。</p>
+<p><strong>錯誤讀法</strong>：只數其他改造（C+D+D=4D），或把強化也算進去。</p>
+<p><strong>正確讀法</strong>：</p>
+<ul>
+<li>計算範圍<strong>包含該改造自身</strong>，除非另有排除說明（故甲殼的 C 要算）</li>
+<li>強化<strong>不計入</strong>（故黏痰若只是強化就不算）</li>
+<li>個別描述寫「改造或強化」時才兩者都算</li>
+</ul>
+<p><strong>延伸經驗</strong>：算「有幾個改造」之前，先確認三件事：算不算自己、算不算強化、有沒有特別排除。</p>
+<hr>
+<h2 id="s9-誤區-7-特性提升-獨立兌換項目">誤區 7：特性提升＝獨立兌換項目</h2>
+<p><strong>參考案例</strong>：太陽階梯</p>
+<p>【原文】<code>資源/改造/特異本質改造/太陽階梯</code> p5–p10（D 級）與 p19–p23（C 級）：</p>
+<blockquote>D級　價格：D+1000　特性：二類生命（雙特性），病毒君王（雙特性），血肉根鬚，血肉共生（雙負特性），加值轉換<br>C級　價格：C+2000　特性：提升-二類生命（雙特性），加值轉換</blockquote>
+<p><strong>錯誤讀法</strong>：C 級可以單獨買「提升-二類生命」這個項目。</p>
+<p><strong>正確讀法</strong>【確認】：太陽階梯是<strong>階梯式主體改造</strong>——買的是「C 級」這個主體；<br>「提升-二類生命」是 C 級附帶的<strong>特性內容</strong>，不是獨立兌換項目。</p>
+<p><strong>延伸經驗</strong>：看到「提升-X」，先確認 X 是不是同一頁已經出現過的特性；若是，它是覆蓋，不是新商品。</p>
+<hr>
+<h2 id="s10-誤區-8-高階特性必然與低階特性疊加">誤區 8：高階特性必然與低階特性疊加</h2>
+<p><strong>參考案例</strong>：太陽階梯的二類生命、血肉根鬚</p>
+<p>【原文】<code>規則/其他相關/本質與加值</code> p58：</p>
+<blockquote>所有來源相同的 BUFF 類效果針對同一目標或者同一區域同一時間只能生效一個，一般來說，<strong>高級會覆蓋低級的，同級別的話，新的會覆蓋舊的</strong>。</blockquote>
+<p>同頁 p62（內在加值）則說：</p>
+<blockquote>屬於同一強化樹的不同等級的各個項目，其帶來的內在加值相互疊加；例如，D 級狼人血統和 C 級狼人血統的加值疊加。</blockquote>
+<p><strong>錯誤讀法</strong>：既然是同一條線，D 級與 C 級的二類生命一定疊加。</p>
+<p><strong>正確讀法</strong>【研究】：</p>
+<ul>
+<li>效果本身是<strong>覆蓋</strong>（高級蓋低級，除非該特性另有描述）</li>
+<li>但若該特性給的是<strong>內在加值</strong>，同一強化樹不同等級的內在加值<strong>可以疊加</strong></li>
+<li>兩條通則同時存在，判斷時要看「這條特性給的是效果還是內在加值」</li>
+</ul>
+<p>【待確認】「提升-X 必定覆蓋」目前只找到上述 BUFF 通則，尚無專指「提升-X」的條文；<br>太陽階梯個別特性的描述是否另有說明，需逐條核對。</p>
+<h3 id="s11-太陽階梯逐條核對-本輪">太陽階梯逐條核對（本輪）</h3>
+<p>【研究】以新版閱讀工具核對（<code>build/rule_digest.py</code>）：</p>
+<div class='table-wrap'><table><thead><tr><th>特性</th><th>D 級（p10 起）</th><th>C/B/A 級</th><th>承接方式（依描述）</th></tr></thead><tbody>
+<tr><td>二類生命</td><td>動物／植物雙態、光合作用</td><td>C 級「提升-二類生命」</td><td>覆蓋（同源效果）</td></tr>
+<tr><td>血肉根鬚</td><td>根鬚能力</td><td>B 級「提升-血肉根鬚」</td><td>覆蓋</td></tr>
+<tr><td>血肉共生</td><td>雙負特性</td><td>未再提升</td><td>一次性背負</td></tr>
+<tr><td>病毒君王</td><td>技能樹</td><td>S 級「提升-劇毒君王」</td><td>覆蓋</td></tr>
+</tbody></table></div>
+<p>註：特性清單名稱與正文標題不完全一致（例：清單寫「病毒君王」，正文另有「劇毒君王」），<br>本表以正文完整內容為準。</p>
+<p><strong>延伸經驗</strong>：先判斷「這是效果還是加值」，再決定疊加或覆蓋。</p>
+<hr>
+<h2 id="s12-誤區-9-特殊成長資源-通用貨幣">誤區 9：特殊成長資源＝通用貨幣</h2>
+<p><strong>參考案例</strong>：貝薩因都</p>
+<p>【原文】<code>資源/改造/特異本質改造/貝薩因都</code>：</p>
+<blockquote>p25 購買屬性：提升1點屬性所消耗的進化點爲當前屬性*4。<br>p27 貝薩因都一族的技能只能消耗進化點進行購買…任何自學技能的經驗減免的相關能力無法作用於本改造技能樹下的任何技能。<br>p28 心靈負擔：…每升級一次本改造，則你永久丟失1點決心…</blockquote>
+<p><strong>錯誤讀法</strong>：進化點就是分數或 XP 的另一個名字。</p>
+<p><strong>正確讀法</strong>【確認】：進化點是該改造<strong>專屬刻度</strong>：</p>
+<ul>
+<li>取得：符合條件的戰鬥、ST 依原文條件給予</li>
+<li>轉換：經驗值可 <strong>1：1</strong> 轉為進化點；<strong>不可逆</strong></li>
+<li>用途：屬性（當前×4）、專屬技能樹（只吃進化點）</li>
+<li>限制：自學技能的經驗減免不適用；升級有永久代價（決心）</li>
+</ul>
+<p>【待確認】分數與進化點之間<strong>沒有</strong>直接轉換描述（原文未提供）。</p>
+<p><strong>延伸經驗</strong>：遇到陌生貨幣，先找「怎麼拿、怎麼換、能換什麼、能不能換回去」四件事。</p>
+<hr>
+<h2 id="s13-誤區-10-個別資源的特殊規則-普遍規則">誤區 10：個別資源的特殊規則＝普遍規則</h2>
+<p><strong>參考案例</strong>：人機改造的差價升級</p>
+<p>【原文】<code>資源/改造/科技本質改造/人機改造/總綱</code> p9：</p>
+<blockquote>差價升級：人機改造是通過補全差價升級，如D級購買價格是D+500，C級購買的價格是C+1000，則已經擁有D級升級至C級效果只需要花費DD+500即可。</blockquote>
+<p>【確認】此段是<strong>人機改造自身</strong>的規則；其他資源是否比照，要看各自的描述與適用規則。</p>
+<p><strong>錯誤讀法</strong>：所有改造都能差價升級。</p>
+<p><strong>正確讀法</strong>：先確認「這段話寫在誰的頁面上」——寫在總綱頁，就只管人機改造。</p>
+<p><strong>延伸經驗</strong>：讀到好用的規則，先問「這是通則還是這一頁的規則？」通則通常在 <code>規則/</code> 下，且會寫「若沒有特殊說明」。</p>
+<hr>
+<h2 id="s14-誤區-11-找到相近的通則-就認為適用於當前問題">誤區 11：找到相近的通則，就認為適用於當前問題</h2>
+<p><strong>參考案例</strong>：太陽階梯的「提升-X」</p>
+<p>【原文】<code>規則/其他相關/本質與加值</code> p58：</p>
+<blockquote>所有來源相同的 BUFF 類效果…高級會覆蓋低級的…</blockquote>
+<p><strong>錯誤讀法</strong>：既然規則有「高級覆蓋低級」，所有「提升-X」都直接覆蓋。</p>
+<p><strong>正確讀法</strong>【研究】：</p>
+<ul>
+<li>這條通則限定在「<strong>BUFF 類效果</strong>」；同頁 p62 又說同一強化樹的<strong>內在加值可以疊加</strong>。</li>
+<li>「提升-X」是不是 BUFF、給的是效果還是加值，要看該特性自己的描述。</li>
+<li>相近 ≠ 適用；先確認通則的<strong>適用對象</strong>，再套用。</li>
+</ul>
+<p><strong>延伸經驗</strong>：套通則前先讀它的主語（「所有來源相同的 BUFF 類效果」），不是讀它的結論（「高級覆蓋低級」）。</p>
+<hr>
+<h2 id="s15-誤區-12-遇到完全矛盾的能力時-忽略既有的衝突">誤區 12：遇到完全矛盾的能力時，忽略既有的衝突裁定</h2>
+<p><strong>參考案例</strong>：機裝體的基因鎖</p>
+<p>【原文】<code>規則/關鍵字速查/專用名詞</code> p88–p89：</p>
+<blockquote>自相矛盾：當角色擁有完全自相矛盾的能力時，以<strong>對角色不利</strong>判定。<br>如角色擁有不會因衰老而死亡的能力，同時又擁有角色到20歲必然會死亡的能力時，則後者優先生效。</blockquote>
+<p>對照：機裝體 p6「不影響你進行開鎖檢定」 vs 構裝體 p50「無法開啓、也無法嘗試開啓」。</p>
+<p><strong>錯誤讀法</strong>：兩段都寫了，隨便挑一段對自己有利的讀。</p>
+<p><strong>正確讀法</strong>【確認】：兩者完全矛盾 → 依 p88 通則取<strong>對角色不利</strong>的一側 →<br>B 級機裝體取得構裝體特性後<strong>無法開鎖</strong>。</p>
+<p><strong>延伸經驗</strong>：看到兩條規則互相打架，先找 <code>專用名詞</code> 的「自相矛盾」條；<br>不要用「哪句寫得比較具體」或「哪句對我有利」來選。</p>
+<hr>
+<h2 id="s16-這份指南怎麼用">這份指南怎麼用</h2>
+<div class='table-wrap'><table><thead><tr><th>你遇到的狀況</th><th>先讀哪一節</th></tr></thead><tbody>
+<tr><td>同級有好幾項，不知道要買幾個</td><td>誤區 1、2</td></tr>
+<tr><td>技能樹裡的價格讓你看不懂</td><td>誤區 2</td></tr>
+<tr><td>看到「雙特性」「三特性」</td><td>誤區 3</td></tr>
+<tr><td>組件／部位寫「無法同時」</td><td>誤區 4、6</td></tr>
+<tr><td>蟲族基因的【強化】</td><td>誤區 5</td></tr>
+<tr><td>「改造數量」怎麼算</td><td>誤區 6</td></tr>
+<tr><td>「提升-X」是什麼</td><td>誤區 7、8</td></tr>
+<tr><td>新貨幣／新點數</td><td>誤區 9</td></tr>
+<tr><td>想把一頁的規則套到別頁</td><td>誤區 10</td></tr>
+<tr><td>找到一條很像的通則</td><td>誤區 11</td></tr>
+<tr><td>兩條規則互相矛盾</td><td>誤區 12</td></tr>
+</tbody></table></div>
+<p><strong>判讀四步驟</strong>（通用）：<br>1. 這句在<strong>哪一頁</strong>？（頁面決定適用範圍）<br>2. 這句在講<strong>哪個層級</strong>？（資源／階級／節點／特性／撰寫格式）<br>3. 這句限制的是<strong>購買、持有，還是使用</strong>？<br>4. 有沒有<strong>「若沒有特殊說明」</strong>？有，就是通則；沒有，就是個別規則。</p>
+<hr>
+<h2 id="s17-相關文件">相關文件</h2>
+<div class='table-wrap'><table><thead><tr><th>文件</th><th>用途</th></tr></thead><tbody>
+<tr><td><code>md-v2/README.md</code></td><td>資源書整理版入口</td></tr>
+<tr><td><code>md-v2/INDEX.md</code></td><td>1,019 頁索引</td></tr>
+<tr><td><code>md-v2/閱讀提示.md</code></td><td>個別資源頁的閱讀提示</td></tr>
+<tr><td><code>work/rules-research/RULES-BASELINE.md</code></td><td>規則體系基準</td></tr>
+<tr><td><code>work/rules-research/REFORM-STRUCTURES.md</code></td><td>改造類兌換結構研究</td></tr>
+<tr><td><code>work/rules-research/ORIGINAL-TEXT-ISSUES.md</code></td><td>原文筆誤與差異紀錄</td></tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

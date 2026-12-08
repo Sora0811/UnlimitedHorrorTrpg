@@ -2,12 +2,50 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="utf-8">
-  <title>Unlimited Horror TRPG</title>
-  <meta http-equiv="refresh" content="0; url=Resource/index.html">
-  <link rel="canonical" href="https://sora0811.github.io/UnlimitedHorrorTrpg/Resource/index.html">
-  <script>location.replace('Resource/index.html' + location.search + location.hash);</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unlimited Horror TRPG 2.34</title>
+  <style>
+    :root { --fg:#222; --muted:#6b6b6b; --line:#e4e4e4; --accent:#8a5a2b; --bg:#faf9f7; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg);
+           font:16px/1.8 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif; }
+    .wrap { max-width:820px; margin:0 auto; padding:56px 20px 72px; }
+    h1 { font-size:28px; margin:0 0 6px; letter-spacing:.02em; }
+    .sub { color:var(--muted); font-size:14px; margin-bottom:34px; }
+    .cards { display:grid; gap:14px; }
+    a.card { display:block; padding:18px 20px; background:#fff; border:1px solid var(--line);
+             border-radius:10px; text-decoration:none; color:inherit; transition:.15s; }
+    a.card:hover { border-color:var(--accent); transform:translateY(-1px); box-shadow:0 4px 14px rgba(0,0,0,.05); }
+    a.card b { display:block; font-size:17px; margin-bottom:4px; color:var(--accent); }
+    a.card span { font-size:14px; color:var(--muted); }
+    .meta { margin-top:34px; font-size:13px; color:var(--muted); }
+    .meta code { background:#f1efeb; padding:1px 5px; border-radius:3px; }
+    @media (max-width:600px) { .wrap { padding:36px 14px 56px; } h1 { font-size:23px; } }
+  </style>
 </head>
 <body>
-  <p>正在前往規則書⋯⋯如果沒有自動跳轉，請按 <a href="Resource/index.html">這裡</a>。</p>
+  <div class="wrap">
+    <h1>無限恐怖 TRPG 2.34</h1>
+    <p class="sub">Unlimited Horror TRPG ／ 規則書與資源書</p>
+
+    <div class="cards">
+      <a class="card" href="reader/index.html?page=guide/">
+        <b>新版整理版（資源書 1,019 頁）</b>
+        <span>以 2.34 原文為內容基準整理；附目錄、搜尋、頁內目錄與閱讀提示。</span>
+      </a>
+      <a class="card" href="reader/guide/index.html">
+        <b>規則閱讀指南</b>
+        <span>12 個典型誤區：兌換關係、層級、覆蓋與衝突裁定怎麼讀。</span>
+      </a>
+      <a class="card" href="Resource/index.html">
+        <b>原文規則書（未整理）</b>
+        <span>CHM 原始轉換版，規則區與資源區原樣；供對照與引用。</span>
+      </a>
+    </div>
+
+    <p class="meta">
+      資料基準：資源 1,019 頁／頁內條目 4,806／表格 13 張 125 列／驗收版本 <code>5b50d07</code>、<code>aa0b09a</code>。
+    </p>
+  </div>
 </body>
 </html>

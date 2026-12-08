@@ -13,6 +13,7 @@
 |---|---|
 | 玩家／ST：想正確理解資源的兌換與能力 | **[RULES-READING-GUIDE.md](RULES-READING-GUIDE.md)**（規則閱讀指南，十個典型誤區） |
 | 想直接查資源 | [md-v2/INDEX.md](md-v2/INDEX.md)（1,019 頁）＋[md-v2/閱讀提示.md](md-v2/閱讀提示.md) |
+| 想在網頁上讀 | 開 http://127.0.0.1:8765/（見下方「網頁預覽」） |
 | 想了解工程與驗收 | [DELIVERY-2026-12-07.md](DELIVERY-2026-12-07.md) |
 | 想接續研究 | [work/rules-research/](work/rules-research/)（規則基準、改造結構、交叉研究、原文問題） |
 
@@ -726,3 +727,14 @@ python build/plan_rename.py        # 檔名＝標題對照表
 - 跨版本補丁資料模型（v2.32／v2.34／私規）。
 
 目前工作先完成 2.34 資源書的格式整理，再處理 2.34 規則書。早期「先把資源抽成通用結構化資料，供 App 使用」的方向只保留為歷史背景，不能取代目前確認的交付目標。
+
+### 網頁預覽
+
+`ash
+python build/make_reader_site.py   # 重建 reader/（1,019 頁）
+python -m http.server 8765         # 開 http://127.0.0.1:8765/
+`
+
+- 入口：/（三張卡片）、/reader/（整理版閱讀器）、/Resource/（原文站）
+- 搜尋：整理版內建（標題＋內文，1,019 筆索引）
+- 整合紀錄與測試：work/quality/WEB-INTEGRATION.md
