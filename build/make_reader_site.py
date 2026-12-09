@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import html
+import hashlib
 import json
 import re
 import shutil
@@ -583,6 +584,9 @@ def build():
 
     shell_src = (ROOT / "Resource" / "index.html").read_text(encoding="utf-8")
     shell_src = shell_src.replace('placeholder="搜尋規則書"', 'placeholder="搜尋（實驗中）"')
+    # 目錄快取破除：left.htm 一變就換版本參數
+    _v = hashlib.md5((OUT / "left.htm").read_bytes()).hexdigest()[:8]
+    shell_src = shell_src.replace('src="left.htm"', 'src="left.htm?v=' + _v + '"')
     (OUT / "index.html").write_text(shell_src, encoding="utf-8")
 
     js = (ROOT / "Resource" / "script.js").read_text(encoding="utf-8")
