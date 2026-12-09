@@ -494,6 +494,8 @@ def build():
 
     tree: dict = {}
     for item in search:
+        if item["p"].startswith("規則/"):
+            continue  # 規則頁有自己的樹，不混進資源樹
         node = tree
         for seg in item["p"].strip("/").split("/")[:-1]:
             node = node.setdefault(seg, {})
