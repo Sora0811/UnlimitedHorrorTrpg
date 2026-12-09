@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>核心規則 — 規則頁排版預覽</title>
+<style>
+body{margin:0;background:#faf9f7;color:#222;font:16px/1.9 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:28px 20px 80px}
+h1{font-size:24px;margin:0 0 6px;border-bottom:2px solid #e4dcce;padding-bottom:8px}
+.note{font-size:13px;color:#8a8172;margin-bottom:22px}
+.rule{margin:12px 0}
+.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0;font-size:14px;color:#2c3e57}
+.ex summary{cursor:pointer;padding:7px 12px;list-style:none;display:flex;gap:8px;align-items:baseline;color:#2f5ba8;font-size:13px}
+.ex summary::-webkit-details-marker{display:none}
+.ex summary::before{content:"▸";font-size:11px;transition:transform .15s}
+.ex[open] summary::before{transform:rotate(90deg)}
+.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+.ex[open] summary{border-bottom:1px dashed #c9d8ef}
+.exbody{padding:8px 12px 10px;line-height:1.8}
+.tools{display:flex;gap:8px;margin:0 0 16px}
+.tools button{font:12px/1 inherit;padding:5px 10px;border:1px solid #d8cfc0;background:#fff;border-radius:14px;cursor:pointer;color:#6b5334}
+.tools button:hover{background:#f3ead8}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 2px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.tpop{position:absolute;z-index:99;width:290px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px;font-size:12px;line-height:1.6}
+.tpop .tpclose{position:absolute;top:2px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-weight:600;color:#8a5a2b;margin-bottom:6px;font-size:13px}
+@media(max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:20px}}
+</style></head><body><div class="wrap">
+<h1>核心規則</h1>
+<p class="note">規則＝正文；範例＝可折疊的藍色區塊。灰底虛線字可點開說明。</p>
+<div id="tpop" class="tpop" hidden><button class="tpclose">×</button><div class="tpbody"></div></div>
+<script>window.LOCAL_TERMS = {"物理傷害": "由實際的物體打擊、切割、造成形變，從而造成的傷害稱爲物理傷害。這包括了各種物質的武器或臨時武器，如刀、棍棒、牙齒、半截酒瓶等等。有些對象免疫物理傷害，這有可能是因爲它們不具備物質的實體（如靈魂），或者物理上的形態改變對它", "能量傷害": "由非物質的能量造成的傷害。能量傷害不受傷害減免的影響，但會被 “ 能量抗力 ” 抵消。也有一些效果使對象完全免疫某種能量傷害。", "純能量傷害": "純能量傷害：這是一類只能以 “ 能量 ” 描述的能量傷害，效果無法用物理作用解釋。作用於物體或者擁有 硬度的生物（如植物） 時，先被硬度抵消，然後造成餘量 1/2 傷害。", "精神傷害": "以精神能量進行直接攻擊的方式非常稀少，以這類方式進行的攻擊，不會被物理護甲所阻擋，包括盔甲防禦，盾牌防禦和天生防禦都不起作用，但是其他性質的防禦照常生效。同時當受到這種攻擊時，防禦者可以把自己的意志值加在防禦上，視爲完美", "力場傷害": "力場就是由特殊的能量形式所形成的可感的空間異變，但是這並不是空間系能力。", "毒素傷害": "毒素傷害就是由於角色受到了毒素的影響而受到的傷害，這種毒素一般都是通過某種方式，比如造成傷害或者吸入等，來讓目標中毒，中毒後的目標受到毒素效果影響。", "墜落傷害": "從高處掉下來，或者由於外力而撞擊障礙物時，會受到墜落傷害，墜落傷害起始計算距離爲 3 米，在此之上每超過 3 米，就會受到 1 點物理嚴重傷害，向上取整。可以進行反射檢定來豁免傷害，每 1 點 成功可以抵消 2 米的距離", "墜落物傷害": "從高處掉下來的物體對生物構成的傷害。初始計算距離爲 3 米，每高出 1 米即有 1DP ，命中目標後，物體的重量加權（即搬運物體時所需的最低力量要求）會作爲附加成功對目標造成物理嚴重傷害，目標可以進行反射豁免來減少受到的", "混合傷害": "某種情況下，傷害類型可能會混合。"};</script>
+<div class="tools"><button id="exp">展開全部範例</button><button id="col">收合全部</button></div>
+<p class="rule">無限恐怖 TRPG 遊戲一般由一名主持人（後稱 ST ，即 story teller ）和數名玩家（後稱 PC ，即 player character ）共同進行， ST 將負責爲 PC 創造世界與故事的起點，並根據 PC 的行動，以世界的角度給予回應，作爲世界的代言人， ST 不應對自己世界中的存在抱有善意或惡意。 PC 負責進行故事，並理應爲自己的行動承擔對應的責任。 
+ 當規則與 ST 的常識相沖突時， ST 有權更改規則以適合其常識，稱爲房規（下稱 HR ，即 house rule ），自然的，對於無法接受的 HR ， PC 也有掀桌的權利。</p>
+<p class="rule">檢定，競爭與對抗</p>
+<p class="rule">無限恐怖桌面扮演遊戲採用 10 面骰（以後統稱爲 D10 ，即 die 
+10 ）與成功數判定規則。當你的人物需要做些什麼事、並且在一次嘗試中成功或失敗會帶來不同後果時，你應該爲他進行一次 檢定 ，這通常包括了以下幾個步驟：</p>
+<p class="rule">1 ），確定你的 DP ： DP 即 dice pool ，它決定了你可以投幾枚 D10 。一般 DP 爲一項屬性值＋一項技能值＋（－）其他調整值，但依特定動作的說明或 ST 的判斷， DP 有可能等於一項屬性值、兩項屬性值之和或某個特殊的定值。</p>
+<p class="rule">2 ），確定你的加骰等級：若你在判定中，有一枚骰子數值爲 10 ，則你可以在此次判定中再擲一枚骰子；若它能取得成功，則將這次成功加入到總成功數中。此外，若這次擲骰也爲 10 ，則你可以再如此擲一枚，如此類推。這條規則稱爲 “ 10 加骰 ” 。有些能力或道具提供 “9 加骰 ” ，這意味着骰子數值爲 9 或 10 都可以獲得加骰。加骰的最低值爲 8 。一個簡單的類比可能會幫助你更好地理解這個規則：在飛行棋遊戲中，一般使用 D6 骰子，即 6 面正方骰。並且飛行棋遊戲執行“ 6 加骰”規則，即，每次投出一個 6 ，就可以再投擲一枚骰子。</p>
+<p class="rule">3 ），擲骰判定：擲相當於你 DP 數值的 D10 。如果一枚骰子的數值爲 8 、 9 或 10 ，則稱這枚骰子取得了 1 個成功。你取得成功的骰子的總數稱爲“成功數”。</p>
+<p class="rule">4 ），加入你的附加成功：高屬性和高技能值會帶來附加成功數。屬性達到 6 會獲得 1 個附加成功，每提升 5 再加一個（即屬性 11 有 2 個附加成功）。技能遵守了另外一套規則，詳見“技能概述”頁。當然你還可以通過其他手段獲得附加成功。你在進行判定時，若判定取得最終的有效成功數大於 0 ，則將這些附加成功數加在最後的成功數上。（詳情參考“附加成功使用”規則）</p>
+<p class="rule">5 ），與目標進行對比：難度（下稱 DC ，即 difficulty class ）是判定時的目標數值，判定的成功數大於或等於 DC 時，行動成功，成功數超出 DC 越多，行動越成功，反之則行動失敗。也有一些判定並不關注具體的目標數值，只關注自己的成功數，成功數決定他的行動做得有多好，例如一次攻擊造成多大傷害，一次奮力跳躍能跳多高等。 DC 取決於判定的形式屬於競爭還是對抗。</p>
+<p class="rule">競爭 ：競爭是指 DC 是一個固定的，預先設定值的判定，例如你想舉起一袋米，跳過一個坑，爬上一堵牆等。</p>
+<p class="rule">對抗 ：對抗是指 DC 是一個由對手進行的判定成功數的判定，例如你想在跑步比賽中勝過某個人，你試圖將別人撞出幾米遠等。</p>
+<details class="ex"><summary>範例 1　<span class="pv">，玩家 A 想要藉機背刺玩家 B ，他選擇了潛行…</span></summary><div class="exbody">，玩家 A 想要藉機背刺玩家 B ，他選擇了潛行靠近玩家 B 。兩名玩家都沒有能夠進行探測的設備或能力。這時候，玩家 A 需要投擲敏捷 + 潛行，並且這個投擲帶來的成功數將會成爲玩家 B 的偵查 DC 。只有當玩家 B 投擲的感知 + 調查成功數超過了這個 DC ，玩家 B 纔會發現玩家 A 。否則，玩家 B 會在毫不知情的情況下被插上一刀。</div></details>
+<p class="rule">機運骰</p>
+<p class="rule">偶然地，因爲某些原因，導致可以投擲的 D10 的 個數爲 0 或更低，你仍然能投擲一個 D10 ，這個 D10 只有投出 10 的時候纔會獲得一個成功數，並且能正常進行加骰，在這個擲骰中投出 1 的話，就會遭到一定的不利影響（由 ST 設定），這稱之爲大失敗。這樣的判定，稱爲機運骰。機運骰雖然名爲檢定，但是實際上並非檢定，其不受到任何增加檢定 DP 或者檢定結果的能力影響，除非該能力擁有特殊說明。並且，若機運骰的檢定中已經投出成功，則加骰中投出 1 也不視爲大失敗。</p>
+<p class="rule">附加成功的使用</p>
+<p class="rule">附加成功是追加在行動之上的成功數，它能讓你的行動做的更好，但沒辦法讓你失敗的行動變得成功。也就是說，如果你投擲得到的成功數爲 0 或者更低，那麼無論你有多少附加成功，這一次行動都要算作失敗。</p>
+<p class="rule">如你的一次檢定獲得的成功數爲 1 ，但是由於某些原因，你失去 1 點成功，這會讓你的檢定成功數變爲 0 ，此時你無法獲得附加成功。</p>
+<p class="rule">人物在 攻擊上所具有的附加成功數被稱之爲攻擊附加成功（包括裝備，屬性，技能，強化等帶來的攻擊附加成功）。</p>
+<p class="rule">人物一輪中每一個攻擊行動，都可以使用全部的攻擊附加成功。</p>
+<p class="rule">若該次攻擊行動可以造成多次攻擊，則在進行本次攻擊前，攻擊方需宣言將本次攻擊的全部攻擊附加成功分配在每次攻擊上。</p>
+<p class="rule">特殊：人物在一個攻擊動作中攻擊多個目標時，如範圍內的每個目標各攻擊一次，可以獲得該次攻擊所宣言的全部附加成功數。</p>
+<p class="rule">特殊：人物在一個攻擊動作中既攻擊多個目標，又對特殊目標有多次攻擊，則所有受到一次攻擊的目標應用全部攻擊附加成功，受到多次攻擊的目標，仍需正常分配攻擊附加成功。</p>
+<p class="rule">特殊：人物在一個攻擊動作中攻擊一個目標多次時，若在攻擊的過程獲得攻擊附加成功（命中，根據檢定獲得等），則人物可以立即使用這些攻擊附加成功，則一旦觸發一次後，後續同一次行動不會再次觸發。</p>
+<p class="rule">特殊：若使用多個武器針對同一個目標進行多次攻擊，或者針對多個目標進行攻擊，則根據其使用的武器等情況分配攻擊附加成功。</p>
+<p class="rule">人物在防禦上所具有的附加成功數被稱之爲防 御附加成功。</p>
+<p class="rule">人物使用防禦附加成功需要在攻擊方進行攻擊檢定之前宣言使用多少防禦附加成功，若防禦方使用附加成功（也包括減少對方攻擊成功數的技能，但不包括傷害吸收，減免或抵消的類似能力）抵消了攻擊方自然投擲骰子所得到的全部成功數（在計算攻擊的附加成功之前），則攻擊方攻擊失敗（未命中），那麼攻擊方的附加成功也不會產生效果，並且攻擊方附帶命中後造成的效果也全都不生效。</p>
+<p class="rule">然後人物在本回合將失去宣言點數的防禦附加成功。到人物的下次行動時，這些防禦附加成功會恢復。</p>
+<p class="rule">特殊的，當人物的基礎防禦歸0時，如衝鋒，多次攻擊減值，高速等原因，則你此時失去傳奇敏 捷和傳奇感知帶來的防禦附加成功。</p>
+<p class="rule">注意事項：</p>
+<p class="rule">防禦附加成功必須在一次攻擊投擲之前宣言使用的數量。因此有可能會出現防禦方宣言了 5 個附加成功，而攻擊方只投擲了 1 個成功數的局面。這種情況下，防禦方有 4 個附加成功 無可避免地浪費了 。</p>
+<p class="rule">也有可能防禦方忘記（或者其他理由）在攻擊投擲前宣言使用多少防禦附加成功，這種情況下，視爲沒有使用防禦附加成功。</p>
+<p class="rule">小數的舍入： 
+ 沒有特殊說明的情況下，當你通過計算得到小數時，無條件捨去小數點後的部分，這被稱之爲向下取整。</p>
+<p class="rule">關於規則中的“ / ”的含義</p>
+<p class="rule">“ / ”一般爲除法，即前面的除以後面的數值，如 6/ 決心附加成功數 +1 ，若決心附加成功數爲 1 ，則結果爲 3 。有一種情況例外，如 1/ 分鐘，這種情況下由於後面只是單位，沒有數字，所以結果爲 1 分鐘。</p>
+<p class="rule">多次乘 除法運算與加法 
+ 有時候規則讓你乘一個數（或數倍於一個數）或一個投出的值或加上一個數。當只有一個乘數或加數時，正常地乘或加那個數即可。而當有兩個或多個乘數乘以任何抽象值（比如修正或投出的值，以及成功數等）或同時有乘數和加數存在時， 先進行乘數運算，將這些乘數合併成一個單獨的乘數，即每個額外的乘數減一後加到第一個乘數上，在乘數運算結束後，再進行加數運算。</p>
+<p class="rule">若倍數的提升包括“再”字或者“額外”等類似字眼，則疊加該部分倍數時 ，在上述的公式中，無需-1.</p>
+<details class="ex"><summary>範例 2　<span class="pv">一個因血統獲得 2 倍陸行移動速度的人物使用了一…</span></summary><div class="exbody">一個因血統獲得 2 倍陸行移動速度的人物使用了一個暫時將陸行速度變爲 4 倍的能力，又穿了一雙令陸行移動速度增加 50 的鞋時，他此時實際的陸行移動速度是基礎速度 * （ 2+4-1 ） +50 。</div></details>
+<p class="rule">請注意，在某些情況下，有一個基礎值，針對基礎值的運算會優先衍生值的運算。</p>
+<details class="ex"><summary>範例 3　<span class="pv">一個角色的基礎移動速度增加 10 ，然後其陸行速…</span></summary><div class="exbody">一個角色的基礎移動速度增加 10 ，然後其陸行速度翻倍，他此時實際陸行移動速度爲（基礎速度 +10 ） *2.</div></details>
+<p class="rule">除法運算：</p>
+<p class="rule">有的規則讓你獲得某些將 XX 減半的能力，如消耗，休息的時間等。若你擁有多個，則按照乘法的規則進行計算。</p>
+<details class="ex"><summary>範例 4　<span class="pv">一個因血統獲得魔力消耗減半，然後你使用了使魔力消…</span></summary><div class="exbody">一個因血統獲得魔力消耗減半，然後你使用了使魔力消耗減半的能力，然後又拿了一個降低 1 點魔力消耗的武器。他此時實際低消耗魔力點數是基礎魔力 / （ 2+2-1 ） -1 點。</div></details>
+<p class="rule">當乘數是乘以是 現實中的值 （比如價格，距離），替換以不同的乘法規則，使用現實中的四則運算。</p>
+<script>
+document.getElementById('exp').onclick = () => document.querySelectorAll('details.ex').forEach(d => d.open = true);
+document.getElementById('col').onclick = () => document.querySelectorAll('details.ex').forEach(d => d.open = false);
+</script>
+</div>
+<script>
+(function(){
+  var pop=document.getElementById('tpop'), body=pop.querySelector('.tpbody');
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){
+      var name=el.dataset.t, v=el.dataset.v||'', d=window.LOCAL_TERMS||{};
+      var text=d[name]||d[name.replace(/傷害$/,'')]||'';
+      body.innerHTML='<div class="tname">'+name+(v?' '+v:'')+'</div>'+
+        (text? '<p>'+text+'</p>' : '<p>（此詞未收錄定義）</p>');
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      pop.style.top=(r.bottom+window.scrollY+8)+'px';
+      pop.style.left=Math.max(8, Math.min(r.left+window.scrollX, window.innerWidth-310))+'px';
+    } else if(!e.target.closest('#tpop')) { pop.hidden=true; }
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') pop.hidden=true; });
+  pop.querySelector('.tpclose').onclick=function(){ pop.hidden=true; };
+})();
+</script>
+</body></html>
