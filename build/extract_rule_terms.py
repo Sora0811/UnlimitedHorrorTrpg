@@ -200,6 +200,13 @@ def main():
     ok = [r for r in ok if r["term"] not in bl]
     if before != len(ok):
         print(f"黑名單排除 {before - len(ok)} 條")
+    # 衝突詞也納入 JSON，標記 conflict，交由 classify 判為「分立」
+    for c in conflicts:
+        first = c["items"][0]
+        ok.append({"term": c["term"], "card": first["card"], "page": first["page"],
+                   "p": first["p"], "kind": first["kind"], "chapter": "",
+                   "alt_pages": sorted({i["page"] for i in c["items"]}),
+                   "conflict": True})
     rows = sorted(ok, key=lambda x: (x["page"], x["p"]))
     OUT_JSON.write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
 
