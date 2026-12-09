@@ -8,12 +8,22 @@ body{margin:0;background:#faf9f7;color:#222;font:16px/1.9 -apple-system,"Segoe U
 h1{font-size:24px;margin:0 0 6px;border-bottom:2px solid #e4dcce;padding-bottom:8px}
 .note{font-size:13px;color:#8a8172;margin-bottom:22px}
 .rule{margin:12px 0}
-.ex{margin:10px 0 16px;padding:10px 14px;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0;font-size:14px;color:#2c3e57}
-.ex b{color:#2f5ba8;font-size:12px;letter-spacing:.08em}
+.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0;font-size:14px;color:#2c3e57}
+.ex summary{cursor:pointer;padding:7px 12px;list-style:none;display:flex;gap:8px;align-items:baseline;color:#2f5ba8;font-size:13px}
+.ex summary::-webkit-details-marker{display:none}
+.ex summary::before{content:"▸";font-size:11px;transition:transform .15s}
+.ex[open] summary::before{transform:rotate(90deg)}
+.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+.ex[open] summary{border-bottom:1px dashed #c9d8ef}
+.exbody{padding:8px 12px 10px;line-height:1.8}
+.tools{display:flex;gap:8px;margin:0 0 16px}
+.tools button{font:12px/1 inherit;padding:5px 10px;border:1px solid #d8cfc0;background:#fff;border-radius:14px;cursor:pointer;color:#6b5334}
+.tools button:hover{background:#f3ead8}
 @media(max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:20px}}
 </style></head><body><div class="wrap">
 <h1>傷害類型與防禦類型</h1>
-<p class="note">規則＝正文；範例＝藍色區塊。原文未改，僅呈現分離。</p>
+<p class="note">規則＝正文；範例＝可折疊的藍色區塊。原文未改，僅呈現分離。</p>
+<div class="tools"><button id="exp">展開全部範例</button><button id="col">收合全部</button></div>
 <p class="rule">傷害類型</p>
 <p class="rule">本遊戲中所有的傷害皆有傷害類型。</p>
 <p class="rule">若一個傷害帶有複數傷害類型，比如一個傷害既包括火焰傷害和神聖傷害，則必須有對應的全部傷害減免纔可以生效，若想要免疫，則也必須擁有對應全部的免疫能力纔可以生效。</p>
@@ -56,15 +66,15 @@ h1{font-size:24px;margin:0 0 6px;border-bottom:2px solid #e4dcce;padding-bottom:
 <p class="rule">墜落物傷害</p>
 <p class="rule">從高處掉下來的物體對生物構成的傷害。初始計算距離爲 3 米，每高出 1 米即有 1DP ，命中目標後，物體的重量加權（即搬運物體時所需的最低力量要求）會作爲附加成功對目標造成物理嚴重傷害，目標可以進行反射豁免來減少受到的傷害，每個勝利數豁免 1 點傷害，視爲對抗範圍傷害。墜落物傷害至多爲 20 點 。</p>
 <p class="rule">墜物傷害是一種物理傷害，材質類型關聯於物品的材質。</p>
-<div class="ex"><b>範例</b><br>如：物品的重量加權爲 5 ，其從 100 米高度下落，其 DP 爲 100DP+5 附加成功，最終結果爲 35 點傷害，目標進行反射豁免，成功數爲 10 點，此時造成的傷害爲 25 點，由於上限爲 20 點，所以目標受到 20 點嚴重傷害。</div>
+<details class="ex"><summary>範例 1　<span class="pv">物品的重量加權爲 5 ，其從 100 米高度下落…</span></summary><div class="exbody">物品的重量加權爲 5 ，其從 100 米高度下落，其 DP 爲 100DP+5 附加成功，最終結果爲 35 點傷害，目標進行反射豁免，成功數爲 10 點，此時造成的傷害爲 25 點，由於上限爲 20 點，所以目標受到 20 點嚴重傷害。</div></details>
 <p class="rule">注：某些墜落物無論多高也不會造成任何傷害，如水，海綿球等。</p>
 <p class="rule">注：由於力的作用於反作用效果，一個物品只有受到墜落傷害纔可以如常造成墜落物傷害。</p>
 <p class="rule">混合傷害</p>
 <p class="rule">某種情況下，傷害類型可能會混合。</p>
-<div class="ex"><b>範例</b><br>如：該傷害既爲火焰傷害同時也是褻瀆傷害。</div>
+<details class="ex"><summary>範例 2　<span class="pv">該傷害既爲火焰傷害同時也是褻瀆傷害。</span></summary><div class="exbody">該傷害既爲火焰傷害同時也是褻瀆傷害。</div></details>
 <p class="rule">此時，針對該傷害，你必須擁有全部對應其傷害類型的防禦能力（吸收，抵消，減免，忽略，反彈等）纔可以對其全部生效，但是對混合傷害中全部傷害類型都生效的防禦能力可以針對其中的傷害類型全部生效。</p>
-<div class="ex"><b>範例</b><br>如：你受到5點火焰和褻瀆傷害，此時你有2點火焰抗力和1點褻瀆抗力，則你最終受到4點傷害。</div>
-<div class="ex"><b>範例</b><br>如：你受到5點火焰和褻瀆傷害，此時你有3點全能量抗力，則你最終受到2點傷害。</div>
+<details class="ex"><summary>範例 3　<span class="pv">你受到5點火焰和褻瀆傷害，此時你有2點火焰抗力和…</span></summary><div class="exbody">你受到5點火焰和褻瀆傷害，此時你有2點火焰抗力和1點褻瀆抗力，則你最終受到4點傷害。</div></details>
+<details class="ex"><summary>範例 4　<span class="pv">你受到5點火焰和褻瀆傷害，此時你有3點全能量抗力…</span></summary><div class="exbody">你受到5點火焰和褻瀆傷害，此時你有3點全能量抗力，則你最終受到2點傷害。</div></details>
 <p class="rule">防禦類型：</p>
 <p class="rule">本遊戲的所有降低傷害的能力只包括以下幾種關鍵字說明：</p>
 <p class="rule">豁免，吸收，抵消，轉化，減免，忽略。不存在沒有關鍵字說明的傷害降低。所有在資源中出現的傷害降低類能力都有其關鍵字。</p>
@@ -81,8 +91,8 @@ h1{font-size:24px;margin:0 0 6px;border-bottom:2px solid #e4dcce;padding-bottom:
 <p class="rule">物理傷害吸收：物理傷害吸收只能吸收物理傷害，墜落傷害與墜落物傷害。</p>
 <p class="rule">全傷害吸收：全傷害吸收可以吸收物理傷害、能量傷害、墜落傷害、墜落物傷害、精神傷害、力場傷害。</p>
 <p class="rule">傷害吸收無法疊加。</p>
-<div class="ex"><b>範例</b><br>例 1 ：一個能力帶來 2 點全傷害吸收，一個能力帶來 3 點全傷害吸收，在作用時，取高生效，而非疊加，也就是隻有 3 點可以生效。</div>
-<div class="ex"><b>範例</b><br>例 2 ：若一個角色既有 5 點物理傷害吸收，又有 3 點全傷害吸收，在面對物理傷害時，取高生效，也就是 5 點物理傷害吸收生效。</div>
+<details class="ex"><summary>範例 5　<span class="pv">一個能力帶來 2 點全傷害吸收，一個能力帶來 3…</span></summary><div class="exbody">一個能力帶來 2 點全傷害吸收，一個能力帶來 3 點全傷害吸收，在作用時，取高生效，而非疊加，也就是隻有 3 點可以生效。</div></details>
+<details class="ex"><summary>範例 6　<span class="pv">若一個角色既有 5 點物理傷害吸收，又有 3 點…</span></summary><div class="exbody">若一個角色既有 5 點物理傷害吸收，又有 3 點全傷害吸收，在面對物理傷害時，取高生效，也就是 5 點物理傷害吸收生效。</div></details>
 <p class="rule">傷害減免（ damage resistance ）</p>
 <p class="rule">傷害減免是某種使物理傷害無效化的能力。傷害減免 X 代表，在受到的每一次物理傷害中，有 X 點被抵抗 ，也就是無效化 。</p>
 <p class="rule">傷害減免只對物理傷害生效。大部分傷害減免都有一個弱點，對於特定的某種來源無效，這寫作 DRX/ 某來源。</p>
@@ -93,8 +103,8 @@ h1{font-size:24px;margin:0 0 6px;border-bottom:2px solid #e4dcce;padding-bottom:
 <p class="rule">DR/ 傷害類型：如 DR/ 穿刺， DR/ 鈍擊， DR/ 揮砍。具備該傷害類型的武器或者傷害可以穿透這種傷害減免。這分別意味着有些生物體的表面結構堅固 , 可以抵擋穿透力不足的攻擊，只有集力量於一點的刺擊型武器才能刺入它的體內。而某些生物因內外結構堅實緻密而可以抵擋刃器造成的劃傷，只有鈍擊武器才能以沉重而渾厚的力量擊碎它。還有一些生物體柔韌異常，大力的砸擊或刺出小孔對它的生理功能無礙，只有寬闊的刃器對它造成又長又深的切割創口才能破壞它。</p>
 <p class="rule">有一些能力還會產生特殊的傷害減免類型。</p>
 <p class="rule">傷害減免無法疊加。</p>
-<div class="ex"><b>範例</b><br>例 1 ：一個能力帶來 2 點傷害減免，一個能力帶來 3 點傷害減免，在作用時，取高生效，而非疊加，也就是隻有 3 點可以生效。</div>
-<div class="ex"><b>範例</b><br>例 2 ：若一個角色既有 5DR/ 魔法，又有 3DR/ 神兵，在面對普通物理傷害時，取高生效，也就是 5DR/ 魔法生效。</div>
+<details class="ex"><summary>範例 7　<span class="pv">一個能力帶來 2 點傷害減免，一個能力帶來 3 …</span></summary><div class="exbody">一個能力帶來 2 點傷害減免，一個能力帶來 3 點傷害減免，在作用時，取高生效，而非疊加，也就是隻有 3 點可以生效。</div></details>
+<details class="ex"><summary>範例 8　<span class="pv">若一個角色既有 5DR/ 魔法，又有 3DR/ …</span></summary><div class="exbody">若一個角色既有 5DR/ 魔法，又有 3DR/ 神兵，在面對普通物理傷害時，取高生效，也就是 5DR/ 魔法生效。</div></details>
 <p class="rule">能量 抗力</p>
 <p class="rule">能量抗力可以爲人物減免能量傷害。能量抗力 X 意味着，每受到一次能量傷害，有 X 點被減免 ，也就是無效化 。</p>
 <p class="rule">能量抗力只對能量傷害生效。大部分的能量抗力都只對一種能量生效。比如雷電能量抗力，火焰能量抗力，但是並不存在純能量抗力。</p>
@@ -103,8 +113,8 @@ h1{font-size:24px;margin:0 0 6px;border-bottom:2px solid #e4dcce;padding-bottom:
 <p class="rule">火焰能量抗力除了可以抵消等額數值的能量傷害，還可以無視高溫環境所帶來的環境減值。如果你免疫火焰傷害，則無視高溫環境帶來的任何環境影響。</p>
 <p class="rule">寒冰能量抗力除了可以抵消等額數值的能量傷害，還可以無視低溫環境所帶來的環境減值。如果你免疫寒冰傷害，則無視低溫環境帶來的任何環境影響。</p>
 <p class="rule">能量抗力無法疊加。</p>
-<div class="ex"><b>範例</b><br>例 1 ： 例 1 ：一個能力帶來 2 點全能量抗力，一個能力帶來 3 點全能量抗力，在作用時，取高生效，而非疊加，也就是隻有 3 點可以生效。</div>
-<div class="ex"><b>範例</b><br>例 2 ： 若一個角色既有 5 點火焰抗力，又有 3 點全能量抗力，在面對火焰傷害時，取高生效，也就是 5 點火焰抗力生效。</div>
+<details class="ex"><summary>範例 9　<span class="pv">例 1 ：一個能力帶來 2 點全能量抗力，一個能…</span></summary><div class="exbody">例 1 ：一個能力帶來 2 點全能量抗力，一個能力帶來 3 點全能量抗力，在作用時，取高生效，而非疊加，也就是隻有 3 點可以生效。</div></details>
+<details class="ex"><summary>範例 10　<span class="pv">若一個角色既有 5 點火焰抗力，又有 3 點全能…</span></summary><div class="exbody">若一個角色既有 5 點火焰抗力，又有 3 點全能量抗力，在面對火焰傷害時，取高生效，也就是 5 點火焰抗力生效。</div></details>
 <p class="rule">傷害轉化</p>
 <p class="rule">傷害轉化是由於某些特定的防護方式讓某些傷害降低等級。如【防彈】可以針對遠程實彈武器。</p>
 <p class="rule">這些防禦手段一般都有特定對應的傷害類型。</p>
@@ -142,7 +152,7 @@ h1{font-size:24px;margin:0 0 6px;border-bottom:2px solid #e4dcce;padding-bottom:
 <p class="rule">7） 能量抗力或傷害減免生效。</p>
 <p class="rule">8） 傷害抵消生效。</p>
 <p class="rule">特殊：若一個角色免疫衝擊傷害，但是其傷害計算結果後傷害爲嚴重傷害，之後由於角色的轉化能力，將該傷害轉化爲了衝擊傷害，則由於順序已經過了免疫判斷階段，所以該衝擊傷害如常有效。</p>
-<div class="ex"><b>範例</b><br>舉例：</div>
+<details class="ex"><summary>範例 11　<span class="pv"></span></summary><div class="exbody"></div></details>
 <p class="rule">A 對 B 進行了攻擊，本次攻擊攻擊檢定 DP 爲 100 個，攻擊附加成功爲 10 個，造成的傷害爲火焰嚴重傷害，傷害上限爲 30 ，同時若成功命中，則一半的傷害提升 1 級，並額外造成 5 點雷電傷害。</p>
 <p class="rule">B 針對本次攻擊使用了 10 點防禦附加成功。</p>
 <p class="rule">經過檢定， A 的成功數爲 35 個，減去 10 個防禦附加成功，剩餘 20 個，此時攻擊命中，獲得 10 個攻擊附加成功。此時造成的總計傷害爲 35 點，但是由於 A 的傷害上限爲 30. 則此時總計造成爲 15 點火焰嚴重傷害和 15 點火焰惡性傷害以及 5 點額外的雷電傷害。</p>
@@ -163,4 +173,8 @@ h1{font-size:24px;margin:0 0 6px;border-bottom:2px solid #e4dcce;padding-bottom:
 <p class="rule">注：資源中指的格擋成功，或者防禦成功都是指的是對方沒有命中，而不是對面沒有造成傷害。</p>
 <p class="rule">注：防禦成功的意思就是攻擊方沒有命中。格擋成功的意思就是，當防禦方處於“格擋”狀態下時，攻擊方沒有命中。</p>
 <p class="rule">注：若一些資源的寫法爲：你對目標進行攻擊檢定，這次攻擊不造成傷害，改爲對目標造成XX效果。儘管本次攻擊沒寫前提爲若命中/若成功造成傷害，但該技能仍然屬於命中後攻擊特效，你仍然需要攻擊命中纔可以改爲對應效果。</p>
+<script>
+document.getElementById('exp').onclick = () => document.querySelectorAll('details.ex').forEach(d => d.open = true);
+document.getElementById('col').onclick = () => document.querySelectorAll('details.ex').forEach(d => d.open = false);
+</script>
 </div></body></html>

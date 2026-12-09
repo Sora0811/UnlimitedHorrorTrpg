@@ -8,30 +8,40 @@ body{margin:0;background:#faf9f7;color:#222;font:16px/1.9 -apple-system,"Segoe U
 h1{font-size:24px;margin:0 0 6px;border-bottom:2px solid #e4dcce;padding-bottom:8px}
 .note{font-size:13px;color:#8a8172;margin-bottom:22px}
 .rule{margin:12px 0}
-.ex{margin:10px 0 16px;padding:10px 14px;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0;font-size:14px;color:#2c3e57}
-.ex b{color:#2f5ba8;font-size:12px;letter-spacing:.08em}
+.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0;font-size:14px;color:#2c3e57}
+.ex summary{cursor:pointer;padding:7px 12px;list-style:none;display:flex;gap:8px;align-items:baseline;color:#2f5ba8;font-size:13px}
+.ex summary::-webkit-details-marker{display:none}
+.ex summary::before{content:"▸";font-size:11px;transition:transform .15s}
+.ex[open] summary::before{transform:rotate(90deg)}
+.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+.ex[open] summary{border-bottom:1px dashed #c9d8ef}
+.exbody{padding:8px 12px 10px;line-height:1.8}
+.tools{display:flex;gap:8px;margin:0 0 16px}
+.tools button{font:12px/1 inherit;padding:5px 10px;border:1px solid #d8cfc0;background:#fff;border-radius:14px;cursor:pointer;color:#6b5334}
+.tools button:hover{background:#f3ead8}
 @media(max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:20px}}
 </style></head><body><div class="wrap">
 <h1>能力等級與對抗</h1>
-<p class="note">規則＝正文；範例＝藍色區塊。原文未改，僅呈現分離。</p>
+<p class="note">規則＝正文；範例＝可折疊的藍色區塊。原文未改，僅呈現分離。</p>
+<div class="tools"><button id="exp">展開全部範例</button><button id="col">收合全部</button></div>
 <p class="rule">能力等級：</p>
 <p class="rule">資源部分中有很多比較能力等級的效果，因此特地明確能力的等級：</p>
 <p class="rule">能力擁有 6 個支線等級：無支線， D,C,B,A,S 。雙支線等於單支線等級。 S 級以上的能力皆視爲 S 級，沒有雙 S 或者更多 S 的級別能力。 
  無論能力內部怎麼稱呼，當進行類似不同能力或效果之間的等級比較時，以該能力的支線等級爲準。如無特別說明，則視爲其購買價格的等級。 
  血統、改造、稱號帶來的能力，其能力等級與其所購買時就已經決定了，除非特殊說明，否則不會自動升級或者降級。</p>
-<div class="ex"><b>範例</b><br>舉例：如果一個血統在 C 級時提供了免疫毒素的能力，且高級血統不提供更強的免疫毒素的能力，那麼這是一個 C 級的免疫毒素能力。</div>
+<details class="ex"><summary>範例 1　<span class="pv">如果一個血統在 C 級時提供了免疫毒素的能力，且…</span></summary><div class="exbody">如果一個血統在 C 級時提供了免疫毒素的能力，且高級血統不提供更強的免疫毒素的能力，那麼這是一個 C 級的免疫毒素能力。</div></details>
 <p class="rule">法術或類似效果的等級取其自身的等級，如果兩個法術等級一樣，則施法者等級高者爲勝。 
  若一個人物沒有對應免疫能力，則其仍會受到該能力的影響，哪怕該能力等級較低。</p>
-<div class="ex"><b>範例</b><br>舉例：虛招對抗成功仍然可以令一個沒有相關免疫能力的 A 級人物失去防禦。</div>
+<details class="ex"><summary>範例 2　<span class="pv">虛招對抗成功仍然可以令一個沒有相關免疫能力的 A…</span></summary><div class="exbody">虛招對抗成功仍然可以令一個沒有相關免疫能力的 A 級人物失去防禦。</div></details>
 <p class="rule">若沒有特殊說明，則該效果的等級與其施展該能力或者獲得該能力時的支線等級取高。</p>
-<div class="ex"><b>範例</b><br>如：一個法術購買時爲C級，則其可以造成C級不良狀態點數，當其升階後，則其造成的不良狀態點數也自動提升至B級。</div>
+<details class="ex"><summary>範例 3　<span class="pv">一個法術購買時爲C級，則其可以造成C級不良狀態點…</span></summary><div class="exbody">一個法術購買時爲C級，則其可以造成C級不良狀態點數，當其升階後，則其造成的不良狀態點數也自動提升至B級。</div></details>
 <p class="rule">能力等級帶來的免疫能力：</p>
 <p class="rule">免疫能力：一個免疫能力只能免疫其支線等級以下作爲來源的能力。</p>
-<div class="ex"><b>範例</b><br>例 1 ： C 級免疫心靈能力。</div>
+<details class="ex"><summary>範例 4　<span class="pv">C 級免疫心靈能力。</span></summary><div class="exbody">C 級免疫心靈能力。</div></details>
 <p class="rule">那麼其只能免疫無支線， D 級和 C 級的心靈效果。無法免疫 B 級或者更高的效果。</p>
-<div class="ex"><b>範例</b><br>例 2 ： D 級免疫心靈能力。</div>
+<details class="ex"><summary>範例 5　<span class="pv">D 級免疫心靈能力。</span></summary><div class="exbody">D 級免疫心靈能力。</div></details>
 <p class="rule">由於心靈免疫能力可以同時免疫情緒異常點數，那麼此時若有一個 A 級造成恐懼點數的能力，那麼其造成的恐懼點數依然生效，因爲其來源等級更高。</p>
-<div class="ex"><b>範例</b><br>例 3 ： D 級免疫屬性傷害。</div>
+<details class="ex"><summary>範例 6　<span class="pv">D 級免疫屬性傷害。</span></summary><div class="exbody">D 級免疫屬性傷害。</div></details>
 <p class="rule">此時人物受到了一個 D 級毒素，毒素的效果是每輪 1 點毒素傷害和 1 點屬性傷害。由於你免疫屬性傷害，此時雖然你不免疫毒素，但是也只會受到毒素傷害，而不會受到屬性傷害。</p>
 <p class="rule">關於矛盾能力：</p>
 <p class="rule">互相完全矛盾的能力，按支線等級決定優劣。在同等級下盾（防禦方）優先，較高級的矛（攻擊方）可以攻破低級的盾。</p>
@@ -45,7 +55,7 @@ h1{font-size:24px;margin:0 0 6px;border-bottom:2px solid #e4dcce;padding-bottom:
 <p class="rule">天賦，缺陷，怪癖帶來的視爲無支線等級。</p>
 <p class="rule">基礎戰鬥規則中造成的某些影響，若沒有特殊說明，皆視爲無支線等級，如突襲造成的措手不及。</p>
 <p class="rule">一些只有經驗沒有支線等級的能力則根據其花費的經驗按照自創技能的級別進行折算，得出其支線等級。（如專長，輪迴隊專長和某些特殊強化）</p>
-<div class="ex"><b>範例</b><br>如：玩家陸仁強化了稱號：魔法殺手 C 級，以此獲得了 C 級免疫措手不及能力。他在面對一個 C 級蟲族改造“刺舌”的時候，不會措手不及；但在面對一個 B 級“七夜體術”的時候，仍然會陷入措手不及狀態。</div>
+<details class="ex"><summary>範例 7　<span class="pv">玩家陸仁強化了稱號：魔法殺手 C 級，以此獲得了…</span></summary><div class="exbody">玩家陸仁強化了稱號：魔法殺手 C 級，以此獲得了 C 級免疫措手不及能力。他在面對一個 C 級蟲族改造“刺舌”的時候，不會措手不及；但在面對一個 B 級“七夜體術”的時候，仍然會陷入措手不及狀態。</div></details>
 <p class="rule">支線能力不會對抗的免疫能力列舉和說明：</p>
 <p class="rule">以下能力沒有針鋒相對的能力：</p>
 <p class="rule">免疫傷害：免疫傷害一般爲單獨免疫某個傷害類型，可以免疫的傷害類型一般爲鈍擊傷害，揮砍傷害，穿刺傷害，實彈傷害，純能量傷害，火焰傷害，冰霜傷害，雷電傷害，腐蝕傷害，音波傷害，光能傷害，精神傷害，力場傷害等</p>
@@ -99,4 +109,8 @@ h1{font-size:24px;margin:0 0 6px;border-bottom:2px solid #e4dcce;padding-bottom:
 <p class="rule">2.若角色獲得B級可疊加的不良狀態點數10點，再獲得C級能力，使原有的不良狀態點數增加3點。</p>
 <p class="rule">若此時角色免疫B級不良狀態點數，則角色最終爲0點，不計入10點和C級能力，因爲10點直接被免疫。</p>
 <p class="rule">如此時角色免疫C級不良狀態點數，則角色最終爲13點，因爲C級的能力使B級直接增加，而不是帶來C級不良狀態點數，所以免疫無效。</p>
+<script>
+document.getElementById('exp').onclick = () => document.querySelectorAll('details.ex').forEach(d => d.open = true);
+document.getElementById('col').onclick = () => document.querySelectorAll('details.ex').forEach(d => d.open = false);
+</script>
 </div></body></html>

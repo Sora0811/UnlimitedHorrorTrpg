@@ -36,13 +36,27 @@ body{{margin:0;background:#faf9f7;color:#222;font:16px/1.9 -apple-system,"Segoe 
 h1{{font-size:24px;margin:0 0 6px;border-bottom:2px solid #e4dcce;padding-bottom:8px}}
 .note{{font-size:13px;color:#8a8172;margin-bottom:22px}}
 .rule{{margin:12px 0}}
-.ex{{margin:10px 0 16px;padding:10px 14px;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0;font-size:14px;color:#2c3e57}}
-.ex b{{color:#2f5ba8;font-size:12px;letter-spacing:.08em}}
+.ex{{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0;font-size:14px;color:#2c3e57}}
+.ex summary{{cursor:pointer;padding:7px 12px;list-style:none;display:flex;gap:8px;align-items:baseline;color:#2f5ba8;font-size:13px}}
+.ex summary::-webkit-details-marker{{display:none}}
+.ex summary::before{{content:"▸";font-size:11px;transition:transform .15s}}
+.ex[open] summary::before{{transform:rotate(90deg)}}
+.ex summary .pv{{color:#7f8fa6;font-size:12px;font-weight:400}}
+.ex[open] summary{{border-bottom:1px dashed #c9d8ef}}
+.exbody{{padding:8px 12px 10px;line-height:1.8}}
+.tools{{display:flex;gap:8px;margin:0 0 16px}}
+.tools button{{font:12px/1 inherit;padding:5px 10px;border:1px solid #d8cfc0;background:#fff;border-radius:14px;cursor:pointer;color:#6b5334}}
+.tools button:hover{{background:#f3ead8}}
 @media(max-width:600px){{.wrap{{padding:18px 14px 60px}}h1{{font-size:20px}}}}
 </style></head><body><div class="wrap">
 <h1>{title}</h1>
-<p class="note">規則＝正文；範例＝藍色區塊。原文未改，僅呈現分離。</p>
+<p class="note">規則＝正文；範例＝可折疊的藍色區塊。原文未改，僅呈現分離。</p>
+<div class="tools"><button id="exp">展開全部範例</button><button id="col">收合全部</button></div>
 {rules}
+<script>
+document.getElementById('exp').onclick = () => document.querySelectorAll('details.ex').forEach(d => d.open = true);
+document.getElementById('col').onclick = () => document.querySelectorAll('details.ex').forEach(d => d.open = false);
+</script>
 </div></body></html>
 """
 
@@ -59,7 +73,11 @@ def build_page(rel: str) -> tuple[str, int, int]:
         if EX_RE.match(t):
             n_ex += 1
             t = EX_RE.sub('', t, count=1).lstrip(' ：:')
-            parts.append(f'<div class="ex"><b>範例</b><br>{safe}</div>')
+            safe = html.escape(t)
+            preview = t[:24] + ('…' if len(t) > 24 else '')
+            parts.append(
+                f'<details class="ex"><summary>範例 {n_ex}　<span class="pv">{html.escape(preview)}</span></summary>'
+                f'<div class="exbody">{safe}</div></details>')
         else:
             n_rule += 1
             parts.append(f'<p class="rule">{safe}</p>')

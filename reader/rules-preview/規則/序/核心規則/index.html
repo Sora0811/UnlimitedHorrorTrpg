@@ -8,12 +8,22 @@ body{margin:0;background:#faf9f7;color:#222;font:16px/1.9 -apple-system,"Segoe U
 h1{font-size:24px;margin:0 0 6px;border-bottom:2px solid #e4dcce;padding-bottom:8px}
 .note{font-size:13px;color:#8a8172;margin-bottom:22px}
 .rule{margin:12px 0}
-.ex{margin:10px 0 16px;padding:10px 14px;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0;font-size:14px;color:#2c3e57}
-.ex b{color:#2f5ba8;font-size:12px;letter-spacing:.08em}
+.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0;font-size:14px;color:#2c3e57}
+.ex summary{cursor:pointer;padding:7px 12px;list-style:none;display:flex;gap:8px;align-items:baseline;color:#2f5ba8;font-size:13px}
+.ex summary::-webkit-details-marker{display:none}
+.ex summary::before{content:"▸";font-size:11px;transition:transform .15s}
+.ex[open] summary::before{transform:rotate(90deg)}
+.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+.ex[open] summary{border-bottom:1px dashed #c9d8ef}
+.exbody{padding:8px 12px 10px;line-height:1.8}
+.tools{display:flex;gap:8px;margin:0 0 16px}
+.tools button{font:12px/1 inherit;padding:5px 10px;border:1px solid #d8cfc0;background:#fff;border-radius:14px;cursor:pointer;color:#6b5334}
+.tools button:hover{background:#f3ead8}
 @media(max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:20px}}
 </style></head><body><div class="wrap">
 <h1>核心規則</h1>
-<p class="note">規則＝正文；範例＝藍色區塊。原文未改，僅呈現分離。</p>
+<p class="note">規則＝正文；範例＝可折疊的藍色區塊。原文未改，僅呈現分離。</p>
+<div class="tools"><button id="exp">展開全部範例</button><button id="col">收合全部</button></div>
 <p class="rule">無限恐怖 TRPG 遊戲一般由一名主持人（後稱 ST ，即 story teller ）和數名玩家（後稱 PC ，即 player character ）共同進行， ST 將負責爲 PC 創造世界與故事的起點，並根據 PC 的行動，以世界的角度給予回應，作爲世界的代言人， ST 不應對自己世界中的存在抱有善意或惡意。 PC 負責進行故事，並理應爲自己的行動承擔對應的責任。 
  當規則與 ST 的常識相沖突時， ST 有權更改規則以適合其常識，稱爲房規（下稱 HR ，即 house rule ），自然的，對於無法接受的 HR ， PC 也有掀桌的權利。</p>
 <p class="rule">檢定，競爭與對抗</p>
@@ -26,7 +36,7 @@ h1{font-size:24px;margin:0 0 6px;border-bottom:2px solid #e4dcce;padding-bottom:
 <p class="rule">5 ），與目標進行對比：難度（下稱 DC ，即 difficulty class ）是判定時的目標數值，判定的成功數大於或等於 DC 時，行動成功，成功數超出 DC 越多，行動越成功，反之則行動失敗。也有一些判定並不關注具體的目標數值，只關注自己的成功數，成功數決定他的行動做得有多好，例如一次攻擊造成多大傷害，一次奮力跳躍能跳多高等。 DC 取決於判定的形式屬於競爭還是對抗。</p>
 <p class="rule">競爭 ：競爭是指 DC 是一個固定的，預先設定值的判定，例如你想舉起一袋米，跳過一個坑，爬上一堵牆等。</p>
 <p class="rule">對抗 ：對抗是指 DC 是一個由對手進行的判定成功數的判定，例如你想在跑步比賽中勝過某個人，你試圖將別人撞出幾米遠等。</p>
-<div class="ex"><b>範例</b><br>例如，玩家 A 想要藉機背刺玩家 B ，他選擇了潛行靠近玩家 B 。兩名玩家都沒有能夠進行探測的設備或能力。這時候，玩家 A 需要投擲敏捷 + 潛行，並且這個投擲帶來的成功數將會成爲玩家 B 的偵查 DC 。只有當玩家 B 投擲的感知 + 調查成功數超過了這個 DC ，玩家 B 纔會發現玩家 A 。否則，玩家 B 會在毫不知情的情況下被插上一刀。</div>
+<details class="ex"><summary>範例 1　<span class="pv">，玩家 A 想要藉機背刺玩家 B ，他選擇了潛行…</span></summary><div class="exbody">，玩家 A 想要藉機背刺玩家 B ，他選擇了潛行靠近玩家 B 。兩名玩家都沒有能夠進行探測的設備或能力。這時候，玩家 A 需要投擲敏捷 + 潛行，並且這個投擲帶來的成功數將會成爲玩家 B 的偵查 DC 。只有當玩家 B 投擲的感知 + 調查成功數超過了這個 DC ，玩家 B 纔會發現玩家 A 。否則，玩家 B 會在毫不知情的情況下被插上一刀。</div></details>
 <p class="rule">機運骰</p>
 <p class="rule">偶然地，因爲某些原因，導致可以投擲的 D10 的 個數爲 0 或更低，你仍然能投擲一個 D10 ，這個 D10 只有投出 10 的時候纔會獲得一個成功數，並且能正常進行加骰，在這個擲骰中投出 1 的話，就會遭到一定的不利影響（由 ST 設定），這稱之爲大失敗。這樣的判定，稱爲機運骰。機運骰雖然名爲檢定，但是實際上並非檢定，其不受到任何增加檢定 DP 或者檢定結果的能力影響，除非該能力擁有特殊說明。並且，若機運骰的檢定中已經投出成功，則加骰中投出 1 也不視爲大失敗。</p>
 <p class="rule">附加成功的使用</p>
@@ -53,11 +63,15 @@ h1{font-size:24px;margin:0 0 6px;border-bottom:2px solid #e4dcce;padding-bottom:
 <p class="rule">多次乘 除法運算與加法 
  有時候規則讓你乘一個數（或數倍於一個數）或一個投出的值或加上一個數。當只有一個乘數或加數時，正常地乘或加那個數即可。而當有兩個或多個乘數乘以任何抽象值（比如修正或投出的值，以及成功數等）或同時有乘數和加數存在時， 先進行乘數運算，將這些乘數合併成一個單獨的乘數，即每個額外的乘數減一後加到第一個乘數上，在乘數運算結束後，再進行加數運算。</p>
 <p class="rule">若倍數的提升包括“再”字或者“額外”等類似字眼，則疊加該部分倍數時 ，在上述的公式中，無需-1.</p>
-<div class="ex"><b>範例</b><br>例：一個因血統獲得 2 倍陸行移動速度的人物使用了一個暫時將陸行速度變爲 4 倍的能力，又穿了一雙令陸行移動速度增加 50 的鞋時，他此時實際的陸行移動速度是基礎速度 * （ 2+4-1 ） +50 。</div>
+<details class="ex"><summary>範例 2　<span class="pv">一個因血統獲得 2 倍陸行移動速度的人物使用了一…</span></summary><div class="exbody">一個因血統獲得 2 倍陸行移動速度的人物使用了一個暫時將陸行速度變爲 4 倍的能力，又穿了一雙令陸行移動速度增加 50 的鞋時，他此時實際的陸行移動速度是基礎速度 * （ 2+4-1 ） +50 。</div></details>
 <p class="rule">請注意，在某些情況下，有一個基礎值，針對基礎值的運算會優先衍生值的運算。</p>
-<div class="ex"><b>範例</b><br>例：一個角色的基礎移動速度增加 10 ，然後其陸行速度翻倍，他此時實際陸行移動速度爲（基礎速度 +10 ） *2.</div>
+<details class="ex"><summary>範例 3　<span class="pv">一個角色的基礎移動速度增加 10 ，然後其陸行速…</span></summary><div class="exbody">一個角色的基礎移動速度增加 10 ，然後其陸行速度翻倍，他此時實際陸行移動速度爲（基礎速度 +10 ） *2.</div></details>
 <p class="rule">除法運算：</p>
 <p class="rule">有的規則讓你獲得某些將 XX 減半的能力，如消耗，休息的時間等。若你擁有多個，則按照乘法的規則進行計算。</p>
-<div class="ex"><b>範例</b><br>例：一個因血統獲得魔力消耗減半，然後你使用了使魔力消耗減半的能力，然後又拿了一個降低 1 點魔力消耗的武器。他此時實際低消耗魔力點數是基礎魔力 / （ 2+2-1 ） -1 點。</div>
+<details class="ex"><summary>範例 4　<span class="pv">一個因血統獲得魔力消耗減半，然後你使用了使魔力消…</span></summary><div class="exbody">一個因血統獲得魔力消耗減半，然後你使用了使魔力消耗減半的能力，然後又拿了一個降低 1 點魔力消耗的武器。他此時實際低消耗魔力點數是基礎魔力 / （ 2+2-1 ） -1 點。</div></details>
 <p class="rule">當乘數是乘以是 現實中的值 （比如價格，距離），替換以不同的乘法規則，使用現實中的四則運算。</p>
+<script>
+document.getElementById('exp').onclick = () => document.querySelectorAll('details.ex').forEach(d => d.open = true);
+document.getElementById('col').onclick = () => document.querySelectorAll('details.ex').forEach(d => d.open = false);
+</script>
 </div></body></html>
