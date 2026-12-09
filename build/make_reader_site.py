@@ -506,12 +506,14 @@ def build():
              '<p><a href="javascript: d.openAll();">open all</a> | <a href="javascript: d.closeAll();">close all</a></p>',
              '<script type="text/javascript"><!--', 'd = new dTree("d");',
              'd.add(0,-1,"無限恐怖 TRPG（新版整理）","");',
-             'd.add(1,0,"規則閱讀指南","guide/");',
-             'd.add(2,0,"資源頁閱讀提示","tips/");',
-             'd.add(3,0,"標籤篩選（實驗中）","tags.html");',
-             'd.add(4,0,"規則書（新版排版）","");',
-             'd.add(5,0,"原文規則書（另開）","../Resource/index.html");']
-    nid = 6
+             'd.add(1,0,"規則書（新版排版）","");',
+             'd.add(2,0,"標籤篩選（實驗中）","tags.html");',
+             'd.add(3,0,"資源","");',
+             'd.add(4,0,"其他","");',
+             'd.add(5,4,"規則閱讀指南","guide/");',
+             'd.add(6,4,"資源頁閱讀提示","tips/");',
+             'd.add(7,4,"原文規則書（另開）","../Resource/index.html");']
+    nid = 8
 
     def walk(node):
         nonlocal nid
@@ -529,20 +531,51 @@ def build():
             walk(node[key])
             parent_holder[0] = prev
 
-    parent_holder = [0]
+    parent_holder = [3]
     walk(tree)
 
-    # 規則書子樹（掛在 id=4）
-    rtree: dict = {}
+    # 規則書子樹（掛在 id=1）：依原規則書順序；ST幫助／傳奇輪迴者歸入「其他」
+    RULE_ORDER = ["本書說明", "序", "遊戲玩法", "建立人物卡來參與遊戲", "戰鬥相關",
+                  "其他相關", "特殊規則部分", "關鍵字速查"]
+    OTHER_CATS = ["傳奇輪迴者", "ST幫助"]
+    rtree: dict = {c: {} for c in RULE_ORDER}
+    r_other: dict = {c: {} for c in OTHER_CATS}
     for rel_rule in rule_pages:
-        segs = rel_rule.split("/")[2:]  # 去掉 規則/<分類>
-        node = rtree.setdefault(rel_rule.split("/")[1], {})
+        cat = rel_rule.split("/")[1]
+        segs = rel_rule.split("/")[2:]
+        target_tree = rtree if cat in rtree else r_other
+        node = target_tree.setdefault(cat, {})
         for seg in segs[:-1]:
             node = node.setdefault(seg, {})
         node.setdefault("__files__", []).append(
             {"t": rel_rule.split("/")[-1], "p": rel_rule + "/"})
-    parent_holder = [4]
-    walk(rtree)
+
+    def walk_ordered(node):
+        nonlocal nid
+        for key in node:
+            if key == "__files__":
+                for f in sorted(node[key], key=lambda x: x["t"]):
+                    lines.append(f'd.add({nid},{parent_holder[0]},"{f["t"]}","{f["p"]}");')
+                    nid += 1
+                continue
+            me = nid
+            nid += 1
+            lines.append(f'd.add({me},{parent_holder[0]},"{key}","");')
+            prev = parent_holder[0]
+            parent_holder[0] = me
+            walk_ordered(node[key])
+            parent_holder[0] = prev
+
+    parent_holder = [1]
+    walk_ordered(rtree)
+    if r_other:
+        me = nid
+        nid += 1
+        lines.append(f'd.add({me},1,"其他","");')
+        prev = parent_holder[0]
+        parent_holder[0] = me
+        walk_ordered(r_other)
+        parent_holder[0] = prev
     lines += ["document.write(d);", "//--></script>", "</div></body></html>"]
     (OUT / "left.htm").write_text("\n".join(lines), encoding="utf-8")
 
