@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -49,7 +58,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>所有能夠感知到你的友方目標（包括你在內）的自然恢復速度翻倍。</p>
 <h3 id="s5-桃花舞技能樹">桃花舞技能樹</h3>
 <h4 id="s6-桃花琴">桃花琴</h4>
-<p>本質：特異本質<br>價格：C+1000<br>分類：特殊武器（古琴）<br>前提：掌握桃花舞總綱<br>體積：3<br>描述：桃花仙子所使用的樂器。<br>武器基本屬性：武器傷害6L<br>武器特殊屬性：【雙手】</p>
+<p>本質：特異本質<br>價格：C+1000<br>分類：特殊武器（古琴）<br>前提：掌握桃花舞總綱<br>體積：3<br>描述：桃花仙子所使用的樂器。<br>武器基本屬性：武器傷害6L<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span></p>
 <h4 id="s7-奇門精通">奇門精通</h4>
 <p>你在施展桃花舞技能樹下的能力時，若使用的關鍵技能爲表達-演奏，則可以將本武器的武器傷害加入該能力的相關檢定與傷害上限中。此外，你每掌握1個桃花舞技能樹下的能力（不包括本武器在內），本武器的武器傷害便提升1點。</p>
 <h4 id="s8-音樂精通">音樂精通</h4>
@@ -91,6 +100,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：S+8000<br>動作：標準動作<br>能耗：7<br>射程：風度值*200米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你如同一個仙子一般，你的身邊圍繞着大量的桃花，在戰場之中緩緩舞曲。<br>效果：你以風度+表達技能對目標進行一次遠程攻擊，該次攻擊的傷害上限爲你的風度+表達技能，造成音波惡性傷害。<br>若成功造成傷害，則額外對目標造成該次攻擊傷害值的“迷茫”點數，該“迷茫”點數可疊加，目標以意志豁免。<br>“迷茫”點數的持續時間爲1個場景，並且視作一種S級影響心靈的不良狀態點數，目標每有1點“迷茫”點數，便需要在所有檢定上承受1點無名減值，當“迷茫”點數超過目標的決心與智力較高者時，目標會陷入無助狀態。</p>
 <h4 id="s23-桃花迷陣">桃花迷陣</h4>
 <p>價格：S+16000<br>動作：10分鐘<br>能耗：9<br>射程：以自身爲中心<br>目標：見下<br>範圍：半徑爲自身風度值*500米<br>持續：風度值*1小時<br>描述：桃花塢的祕傳:桃花迷陣!以聲音的力量，在虛空中召喚一片龐大的桃花迷陣。<br>效果：你進行一次風度+表達技能檢定並記錄成功數，記錄的成功數稱爲“陣”，該次檢定中你最多隻能獲得風度+表達技能等級*1個成功數。<br>隨後在效果持續期間，範圍內所有目標無法施展低於S級的空間效果的能力，並且你可以直接對位於範圍內的所有目標模糊定位。<br>同時，所有敵方目標在離開影響範圍時必須通過一個DC爲“陣”的智力+學識（地理）檢定，若檢定未通過則其該次嘗試離開影響範圍的行動視作無效，但動作會返還給該目標。<br>此外，當位於影響範圍內時，你無法被定位，其他單位都可以花費一個標準動作，通過一個DC爲“陣”的智力+學識（地理）檢定，若該次檢定通過，則能夠遵循“偵測與定位”規則對你進行定位。<br>當你位於影響範圍內時，你失去所有動作，但在每輪行動開始時，你可以選擇進行以下一項行動：<br>1.使範圍內任意名敵方目標在所有檢定上承受等同於“陣”/點環境減值，持續1輪。<br>2.對範圍內任意名敵方目標造成等同於“陣”的嚴重傷害或不良狀態點數，不良狀態點數或傷害類型由你任意選擇一項，目標以強韌或反射或意志豁免，具體使用哪一項豁免由你選擇。你可以分別爲不同目標選擇不同的不良狀態點數或傷害類型，以及豁免方式，這些不良狀態點數可以疊加。<br>3.使範圍內所有友方目標在所有檢定上獲得等同於“陣”的幸運加值，持續1輪。<br>4.施展任意一項施展動作不超過整輪，屬於本流派的能力，並且該能力的射程與範圍若不爲“無”或“以自身爲中心”，則改爲你的風度值<em>500米與半徑等同於你的風度值</em>500米。<br>5.結束本能力的持續時間。<br>這在畫面效果上表現爲，你召喚出了一座大陣的虛影，並且大陣中有着諸如桃花木樁、桃花舞者、桃花劍客等隨從的幻象，你控制着他們與大陣對敵人發動攻擊，增幅隊友。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

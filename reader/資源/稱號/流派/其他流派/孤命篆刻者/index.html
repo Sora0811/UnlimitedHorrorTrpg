@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -45,7 +54,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s3-孤命篆刻者-總綱">孤命篆刻者-總綱</h2>
 <p>價格：B+4000<br>技能樹：開啓命運篆刻技能樹<br>特性：命運感知，怨憎白骨（雙特性），命運窺探，長河沉浸，命運絕望（負特性）<br>描述：因揹負不被常人理解的命運――斬殺惡龍的勇士將會成爲新的惡龍，遁入孤獨的世界中，手持刻刀描摹着自身命運的輪廓，縱使身體逐漸變形，心智逐漸扭曲，也始終不曾停下篆刻。<br>紛亂的命運如影隨形，縱使勇士鎮封自己、斬殺自己、放逐自己也始終無濟於事，惡龍的誕生是註定的命運，而承載命運而生的勇士註定無力反抗。<br>只有篆刻，將這可悲的命運篆刻，而在不知不覺間，卻刻下了命運的痕跡。<br>此身將隨心智而散，唯有篆刻命運的技藝將伴隨詛咒流傳。</p>
 <h3 id="s4-怨憎白骨">怨憎白骨</h3>
-<p>命運已經註定了悲慘的結局，自己將會從英雄墮落爲惡魔，怨憎是再所難免，但是，這般怨憎不論承受還是忽視都只會扭曲自己的心智，那麼，就只有接受，並且將之凝聚於骨，化爲刻刀，傾訴這一切。<br>你隨時以一個標準動作降低自己的生命上限將自己的末端肋骨化爲刻刀抽出，至多降低傳奇決心+傳奇沉着/點，召喚出的刻刀的傷害值爲你降低的生命上限的值+6L，分類爲匕首，具有【認主】【魔法】【格擋】特性，不可摧毀。該物品在用來使用本流派技能時獲得等同於傷害值的器械加值。刻刀同時只能存在一把。<br>每天一次，你可以將召喚出的刻刀以一個自由動作插入身體恢復原樣，這會在恢復化刀降低的生命值上限，並且返還的生命上限均填充爲完好生命值。同時給你帶來等同於歸還生命上限值的劇痛點數，不可豁免。</p>
+<p>命運已經註定了悲慘的結局，自己將會從英雄墮落爲惡魔，怨憎是再所難免，但是，這般怨憎不論承受還是忽視都只會扭曲自己的心智，那麼，就只有接受，並且將之凝聚於骨，化爲刻刀，傾訴這一切。<br>你隨時以一個標準動作降低自己的生命上限將自己的末端肋骨化爲刻刀抽出，至多降低傳奇決心+傳奇沉着/點，召喚出的刻刀的傷害值爲你降低的生命上限的值+6L，分類爲匕首，具有<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性，不可摧毀。該物品在用來使用本流派技能時獲得等同於傷害值的器械加值。刻刀同時只能存在一把。<br>每天一次，你可以將召喚出的刻刀以一個自由動作插入身體恢復原樣，這會在恢復化刀降低的生命值上限，並且返還的生命上限均填充爲完好生命值。同時給你帶來等同於歸還生命上限值的劇痛點數，不可豁免。</p>
 <h3 id="s5-命運窺探">命運窺探</h3>
 <p>每次進入影片或是目睹隊友或你態度友善以上的目標進入重度受傷狀態時，你都可以在下回合以標準動作進行一次手藝-雕刻檢定窺探命運，ST需要根據你的成功數告知你接下來可能會觸發的劇情，若ST覺得過於麻煩，也可以使其獲得等同於成功數的命運感知刻度點數。特殊的，本特性必須使用怨憎白骨刻刀與硬度3的巴掌大小木板。</p>
 <h3 id="s6-長河沉浸">長河沉浸</h3>
@@ -68,6 +77,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>ST有權決定是否開放本技能給PC</p>
 <h4 id="s15-因果延咒">因果延咒</h4>
 <p>前提：命運之花<br>價格：B+2000<br>動作：標準動作<br>能耗：見下<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：不限<br>描述：直視命運，自然也能干涉命運，就算會對自身有些小小的不利，也會被直白地忽視。<br>效果：以目標身體的一部分作爲媒介，消耗一朵未使用的命運之花，使得目標接下來遭遇一場評價爲艱苦絕倫的戰鬥並且無法獲得獎勵，這是一個B級因果律效果。作爲代價，如果目標存活你也將遭遇一場評價爲艱苦絕倫的戰鬥並且無法獲得獎勵，如果目標因此死亡則你獲得目標最高支線等級點的命運感知。<br>特殊：如果目標對你存在敵意，則你直接消耗等同於目標最高支線等級點命運感知取代目標身體的一部分作爲媒介。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

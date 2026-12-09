@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -58,6 +67,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：20xp<br>你可以進行長時間閱讀，骰「智力 + 學識」進行累加， DC10 ，智力上的每一個附加成功可以使 DC 降低 2 點，每次閱讀時長 1 小時，需要連續不斷的閱讀，一旦中斷，重新計算閱讀時間。<br>每次閱讀完成後（立即支付 2 點魔力，若無法支付，則遭受 2 點不可避免的亢奮點數，可以疊加，直到幻書被封印），你都能從你頭頂上方呼喚出巨大的雷雨雲（最多持續存在 1 小時）。<br>隨着你開始持續的吟唱詩篇（任意內容），每一輪佔用標準動作並支付 2 點魔力維持，雷霆會大面積的聲勢浩大的劈下來，覆蓋範圍以吟唱者爲中心直徑「書架等級 *60 米」的傷害值爲「學識等級 + 學識技能上的附加成功」點 AOE 能量傷害，除了吟唱者及其感知米內的友方生物，都會受到這次攻擊。<br>因爲這光速的閃電攻擊，以及交叉連鎖的閃電鏈，受攻擊者還要遭受 -8dp 反射檢定的不利，並且每一點傷害還帶來一點麻痹效果，強韌豁免，但可以疊加。<br>「蛐蛐凡人。」<br>史爾特的災厄之杖</p>
 <p>價格：C+2000<br>魔幻本質<br>長杖前端噴出的是藍白色火焰。<br>對於沒有強化丹特麗安的書架技藝的人物來說這是一根結構 13 硬度 4 傷害 1L 的白銀色長杖，具有儀式武器的特性，可以作爲法杖使用。<br>特別的，如果人物已強化丹特麗安的書架強化且擁有幻書時可獲得額外效果<br>此時長杖類別視爲擁有魔力池的神器，但仍可被 A 級以下的武器破壞<br>該魔力池無法通過常規手段充能，但魔力點數仍舊可以被書架強化者利用<br>如果單位持有幻書，可通過一個標準動作將其裝填至長杖內，給長杖填充相當於購買該幻書時消費的 XP 點數的魔力值，當此行爲填充的魔力值超過 18 點時，可以將任意點數的魔力值從長杖內去除，選定一個敏感範圍內目標，你進行智力+學識+去除的魔力點數的遠程攻擊檢定，對目標造成相當於成功數的火焰嚴重傷害，如果該效果在裝填回合並未使用，那麼在下一輪開始之前魔力池內的魔力點數就會流逝掉十分之一，額外的，這個效果最終都會爲長杖內魔力池留下一點魔力值</p>
 <p>注：被破壞的幻書會以 1D6 的天數後復活</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

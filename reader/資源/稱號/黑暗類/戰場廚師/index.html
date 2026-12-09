@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -75,7 +84,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s16-庖丁解牛">庖丁解牛</h3>
 <p>當你對一個已經有烹油層數的目標成功造成近戰傷害時，同時造成與傷害等值的恐懼點數，可以疊加，與 C 級“正確的食物”中的強韌一同豁免。並且“正確的食物”，“廚師的本職工作”以及本能力中的強韌豁免改爲耐力豁免。</p>
 <h3 id="s17-分筋錯骨">分筋錯骨</h3>
-<p>你的近戰攻擊無視目標的盔甲防禦以及盾牌防禦。但是這不視爲你有足夠高的破甲，所以這不會造成盔甲和盾牌等帶來的類似於【防能量武器】【防 8 加骰】等能力的失效，如果你此次攻擊所附帶的破甲可以擊穿其盔甲、盾牌防禦則其附帶特性依舊失效。</p>
+<p>你的近戰攻擊無視目標的盔甲防禦以及盾牌防禦。但是這不視爲你有足夠高的破甲，所以這不會造成盔甲和盾牌等帶來的類似於<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>【防 8 加骰】等能力的失效，如果你此次攻擊所附帶的破甲可以擊穿其盔甲、盾牌防禦則其附帶特性依舊失效。</p>
 <h3 id="s18-食物標記">食物標記</h3>
 <p>現在目標身上每有 1 層烹油，則其所有全檢定受到 1DP 環境減值。</p>
 <h3 id="s19-戰場廚師的行爲準則">戰場廚師的行爲準則</h3>
@@ -204,6 +213,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>全回合</p>
 <h3 id="s74-食用效果">食用效果</h3>
 <p>原材料所有效果疊加處理，提供的加值也疊加處理，每種料理只能參與一次，並且刷新腐爛時間。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

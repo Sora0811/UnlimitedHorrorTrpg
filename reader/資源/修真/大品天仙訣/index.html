@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -85,7 +94,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s23-第八層-大覺仙">第八層：大覺仙</h2>
 <p>價格：88XP<br>屬性：耐力+6，決心+6<br>特性：提升雙特性—— 無漏成仙體<br>特殊：無<br>描述：大覺金仙沒垢姿，西方妙相祖菩提；不生不滅三三行，全氣全神萬萬慈。空寂自然隨變化，真如本性任爲之；與天同壽莊嚴體，歷劫明心大法師。</p>
 <h3 id="s24-無漏成仙體">無漏成仙體</h3>
-<p>都來總是精氣神，謹固牢藏休漏泄，休漏泄，體中藏。大品天仙決要求之一是牢藏精氣神不漏泄，也就不存在精氣神的流失，也就是能時刻保持精氣充盈，神元氣足的最佳狀態，修爲至此境界，便是擁有了近乎無盡的體力和耐力，光風霽月，壽與天齊。<br>你增加相當於你耐力值的天生防禦，你的肉身獲得【防彈】和【防能量武器】，你的防禦沒有弱點，你的體表和體內的防禦相同。</p>
+<p>都來總是精氣神，謹固牢藏休漏泄，休漏泄，體中藏。大品天仙決要求之一是牢藏精氣神不漏泄，也就不存在精氣神的流失，也就是能時刻保持精氣充盈，神元氣足的最佳狀態，修爲至此境界，便是擁有了近乎無盡的體力和耐力，光風霽月，壽與天齊。<br>你增加相當於你耐力值的天生防禦，你的肉身獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>和<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>，你的防禦沒有弱點，你的體表和體內的防禦相同。</p>
 <h2 id="s25-第九層-混元一氣上方太乙金仙">第九層：混元一氣上方太乙金仙</h2>
 <p>價格：S+9600<br>技能樹：無<br>特殊：因爲沒有技能樹，額外獲得一個特性<br>特性：悟徹菩提真妙理（三特性），不生不滅<br>描述：本性圓明道自通，翻身跳出網羅中。修成變化非容易，煉就長生豈俗同？清濁幾番隨運轉，闢開數劫任西東。逍遙萬億年無計，一點神光永注空。</p>
 <h3 id="s26-悟徹菩提真妙理">悟徹菩提真妙理</h3>
@@ -145,13 +154,59 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h5 id="s50-三頭六臂">三頭六臂</h5>
 <p>價格：A+4000<br>動作：移動動作<br>能耗：7點真氣<br>射程：無<br>目標：自身<br>範圍：無<br>持續：決心值/輪<br>描述：孫悟空的知名神通之一，變成三頭六臂的惡相法身，揮舞起兵器便似紡車兒一般，滴流流，在那垓心裏飛舞，再多的敵人也會被打的莫能相近。<br>效果：持續時間內你長出三頭六臂，這使得你獲得全域視野，這代表你免疫S級措手不及，能夠一心三用，進行需要維持專注的行動時，你可以以一個動作同時維持三個；每輪你額外獲得一個基於上肢或者頭腦的標準動作；並且以一個整輪動作，你可以進行三次攻擊，這三次攻擊不視爲一次攻擊。</p>
 <h6 id="s51-千變萬化">千變萬化</h6>
-<p>價格：A+4000<br>動作：標準動作<br>能耗：7點真氣<br>射程：見下<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：將兵器變作數十到數千的數量進行投擲，以一變十，以十變百，以百變千，百千萬億照頭丟。百千萬億照頭丟。半天裏，好似蛇遊蟒攪、雨點流星，亂打妖邪。<br>效果：你將手中的武器變化爲無窮數目，你進行一次重武器投擲攻擊，這次攻擊你的武器會獲得【回力】特性，基礎射程和極限射程變爲你決心值*50米，你的攻擊檢定獲得你決心值/點表現加值，本次攻擊結束後，視爲對目標造成了無限大次數的攻擊並正常造成多次攻擊減值（這不會和其他額外能力一同起效，例如每次攻擊附帶額外傷害，或者根據多次攻擊次數獲得額外DP的能力等）。<br>若目標具備免疫多次攻擊減值的能力，則當本次攻擊你成功命中時，你進行力量+白刃（重武器投擲）與目標的感知+白刃（白刃格擋）進行一次對抗，若你成功，則目標的免疫多次攻擊減值的能力失效一輪。（這意味目標將承受無限大次數的攻擊並承受多次攻擊減值）</p>
+<p>價格：A+4000<br>動作：標準動作<br>能耗：7點真氣<br>射程：見下<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：將兵器變作數十到數千的數量進行投擲，以一變十，以十變百，以百變千，百千萬億照頭丟。百千萬億照頭丟。半天裏，好似蛇遊蟒攪、雨點流星，亂打妖邪。<br>效果：你將手中的武器變化爲無窮數目，你進行一次重武器投擲攻擊，這次攻擊你的武器會獲得<span class="tref" data-t="回力" data-v="" role="button" tabindex="0">回力</span>特性，基礎射程和極限射程變爲你決心值*50米，你的攻擊檢定獲得你決心值/點表現加值，本次攻擊結束後，視爲對目標造成了無限大次數的攻擊並正常造成多次攻擊減值（這不會和其他額外能力一同起效，例如每次攻擊附帶額外傷害，或者根據多次攻擊次數獲得額外DP的能力等）。<br>若目標具備免疫多次攻擊減值的能力，則當本次攻擊你成功命中時，你進行力量+白刃（重武器投擲）與目標的感知+白刃（白刃格擋）進行一次對抗，若你成功，則目標的免疫多次攻擊減值的能力失效一輪。（這意味目標將承受無限大次數的攻擊並承受多次攻擊減值）</p>
 <h6 id="s52-元神出竅">元神出竅</h6>
 <p>價格：A+4000<br>動作：標準動作<br>能耗：7點真氣<br>射程：無<br>目標：自身<br>範圍：無<br>持續：決心值/輪<br>效果：你使自身的元神脫離了肉體而單獨行動，你的元神視爲靈體生物，但是不會獲得靈體生物的生命值調整，你的元神不會繼承你肉身身上存在的任何非永久性效果，但是會繼承你肉身當前正在承受的全部的基於心智屬性生效的不良狀態點數。<br>你的元神和你的肉身都具有全部的能力，你必須將你所具有的所有種類能量池包括意志力暫時性的分割成兩份，並且在你元神迴歸肉體前不可更改。在你的元神迴歸肉體後，兩份能量池和意志力所剩餘的部分會合一，你可以以一個標準動作繼續操控自己的肉身行動，（如使用什麼能力、攻擊、偵查、搬運東西等），在接受到新的指令前，你的肉身會一直執行之前的命令，並且其在執行命令時不受你控制，只要你能夠感應到自己肉身的存在，便能以標準動作動作更改指令。<br>無論你的肉身死亡還是你的元神死亡，均會導致你死亡。<br>本能力持續時間結束後，你可以無需動作繼續花費7點真氣連續開啓。</p>
 <h6 id="s53-移山縮地">移山縮地</h6>
 <p>價格：A+4000<br>動作：見下<br>能耗：7點真氣<br>射程：見下<br>目標：見下<br>範圍：見下<br>持續：見下<br>描述：驅動山神搬運，以截嶺成峯，移山填海。<br>效果：你選擇一座規模、大小不超過太行山脈的山嶺，驅動山神，使其將此山搬運至你指定的位置，這視爲地形產生了巨大改變，並對山脈落點區域造成14級的特大地震。<br>山神沒有任何戰鬥力，基本屬性和能力等同造人，搬運山脈時，山神的搬運速度爲100米每輪的飛行速度，機動性爲笨拙，所需時間爲正常飛行時間和24小時取高（例：你命令山神將太行山搬運到一千米外，則其需要整整24小時才能完成這一行動，而非10輪；但是你命令山神將太行山搬運到遠遠超過24小時路程的地點時，則山神以100米每輪的飛行速度計算搬運所需的時間）。在搬運途中若山神被擊殺則山脈會立即迴歸原處。</p>
 <h6 id="s54-聚散無形">聚散無形</h6>
 <p>價格：A+4000<br>動作：反射動作<br>能耗：7點真氣<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：好大聖，將身一幌，只見滿洞紅光，預先走了。似這般手段，着實好耍子，正是那聚則成形，散則成氣。唬得個老魔頭魂飛魄散，衆羣精噬指搖頭。<br>效果：應對一次攻擊或效果，你可以啓動本能力，啓動後針對該次攻擊或效果你使自己立即變成無形無質的氣流，這會使你免疫單體攻擊的物理傷害，你立即解除自身承受的一切A級以下的空間封鎖、定身、禁錮及其他同類別效果。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

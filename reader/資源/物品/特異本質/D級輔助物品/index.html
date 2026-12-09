@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -122,10 +131,10 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你可以如同正常取出武器一樣從這個一人高的袋子中抽出一根騎槍，從騎槍袋取出的騎槍，武器傷害增加 3 點，破甲增加 2 點。</p>
 <p>認主：獲得同名特性。</p>
 <h3 id="s37-限量">限量</h3>
-<p>從騎槍袋取出的騎槍只能由你使用，獲得【認主】特性。並且同時取出一把，當有一把從騎槍袋取出的騎槍存在與外界時，你不可再從騎槍袋中取出騎槍，除非你擁有雙武器 / 多武器專長，此時你會取出來數量合適的騎槍。當你從騎槍袋取出的一根騎槍斷裂無法再次使用時，你可以重新從騎槍袋取出的一根新的騎槍。<br>=========================================================================================================== 夜笠</p>
+<p>從騎槍袋取出的騎槍只能由你使用，獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。並且同時取出一把，當有一把從騎槍袋取出的騎槍存在與外界時，你不可再從騎槍袋中取出騎槍，除非你擁有雙武器 / 多武器專長，此時你會取出來數量合適的騎槍。當你從騎槍袋取出的一根騎槍斷裂無法再次使用時，你可以重新從騎槍袋取出的一根新的騎槍。<br>=========================================================================================================== 夜笠</p>
 <p>本質：特異本質<br>價格：D+1000<br>分類：披風<br>描述：“天壤劫火” 亞拉斯特爾的火霧戰士所特有的黑衣，與亞拉斯特爾的羽翼爲一體，和使用者的意志同步，可在認知範圍內隨意變化，具有防禦及收納物品的功能。</p>
 <h3 id="s38-意志同步">意志同步</h3>
-<p>購買本物品時，必須選定自身當前擁有的1個通用能量池，隨後該能量池上限降低10點並使本武器獲得【認主】特性。</p>
+<p>購買本物品時，必須選定自身當前擁有的1個通用能量池，隨後該能量池上限降低10點並使本武器獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s39-隨意變化">隨意變化</h3>
 <p>穿戴者可使用一個自由動作，將全身的裝備僞裝成其需要的模樣，這不會給你提供任何實際效果，但穿戴者可以在通過本特性僞裝成對應目標的掩飾（僞裝）相關檢定上獲得3DP器械加值，持續至穿戴者花費1個自由動作解除本特性的僞裝爲止。</p>
 <h3 id="s40-收納物品">收納物品</h3>
@@ -149,7 +158,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>盔甲：盔甲防禦提升 1 點，封閉提升 1 點</p>
 <h3 id="s48-頭盔">頭盔</h3>
 <p>法術抗力提升 1 點。</p>
-<p>武器：武器破甲提升 1 點，破魔提升 1 點，獲得【魔法】特性<br>=========================================================================================================== 雙手高舉徽章</p>
+<p>武器：武器破甲提升 1 點，破魔提升 1 點，獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性<br>=========================================================================================================== 雙手高舉徽章</p>
 <p>本質：特異本質<br>價格：D+500<br>分類：道具<br>描述：爲了能夠更好的進行談判交流，避免多元宇宙毀於互相的猜疑鏈，於是有了這種規範問好禮儀的物品。雙手高舉徽章是一個非常明顯的項鍊，開啓後持續作用時間內，永遠不能進行遮擋和隱藏，就算是佩戴人以某種方法隱身也不行，它總會被看到，這是外交官的禮儀。</p>
 <h3 id="s49-外交官的自信">外交官的自信</h3>
 <p>當你進入任何生物的敏感範圍時，他們會自動對你模糊定位――這是外交官的強大自信。</p>
@@ -256,6 +265,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s90-太陽的光輝">太陽的光輝</h3>
 <p>佩戴者獲得 1 點快速醫療，該快速醫療可以與任何低於 2 的快速醫療疊加，由於是物品帶來的，所以疊加後本戒指帶來的快速醫療加成不視爲已有的快速醫療能力。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

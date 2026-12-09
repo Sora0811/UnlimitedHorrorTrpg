@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -49,6 +58,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s4-第三階">第三階</h2>
 <p>“我不用槍殺人；用槍殺人的人已經忘記了他父親的臉，我用心殺人。”<br>B+4000+10XP</p>
 <p>要求：楷覆功四階或更高，槍俠訓練第二階<br>你對槍械的操控已臻化境。你現在可以進行一種特殊的掃射而不會受到懲罰――這種攻擊視同於 10 發連射（因此會如同 10 發連射一般爲你帶來 +2DP 的加值），但在掃射範圍內的每個目標只會消耗一發子彈（最多仍爲 10 發攻擊 10 個目標），並且絕對不會誤傷到自己不想攻擊的目標。在進行這種攻擊的同時，你也如同單發射擊一般得到好處，包括因瞄準而來的加值。你可以因此使用某些連射技能（不包括以連射武器進行壓制攻擊的技能）。<br>在使用槍械進行單發射擊時，你在攻擊上獲得加值，其數量等同於楷覆功爲你的非攻擊性感知相關檢定增加的 DP 數量。並且你使用槍械時，你的槍械破甲值獲得等同於你的感知自動成功與你的沉着自動成功之和的提高。<br>並且，你在槍械攻擊上獲得等同於以下數值之和的自動成功：<br>你在沉着上的自動成功數量<br>楷覆功帶來的沉着相關檢定的自動成功數量。<br>若你在“出神”狀態下額外進行一整輪的瞄準併爲之使用意志點，你可以在對單個目標的一擊中將決心的自動成功數也加在攻擊 DP 以及傷害的自動成功上面。你在使用槍械攻擊特殊部位時不會再受到減值。此外，你在你的槍械傷害上限上額外增加等同於感知自動成功數量的數值。<br>你的自律、內省以及你對內心和外物的探求，也更加貼近本源和真理。你永遠不會措手不及，在先攻權上獲得等同於感知的加值。當你被突襲時，你可以消耗 1 點意志來使得你在突襲輪可以做一個標準動作（就如同你未被突襲一般）。若你在先攻權上高過所有人先攻數值的兩倍，你可以在自己的動作之外，額外先進行一個突襲輪。<br>你能夠洞悉針對你的攻擊，這使得你在防禦上獲得等同於以下數值之和的自動成功：<br>你在沉着上的自動成功數量<br>楷覆功帶來的沉着相關檢定的自動成功數量<br>當你受到槍械攻擊時，你不再承受防禦上的減值，能量武器攻擊你時，你的防禦減值也只有 -3 。<br>最後，你學習到所有作爲槍俠必須瞭解的知識，並且你通過內省完善了對這些知識的運用。你在關於禮儀和自然方面的知識，以及任何生存、馴獸和騎術方面的檢定上獲得等同於以下數值之和自動成功：<br>你在沉着上的自動成功數量<br>你在感知上的自動成功數量。<br>楷覆功帶來的沉着相關檢定的自動成功數量。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

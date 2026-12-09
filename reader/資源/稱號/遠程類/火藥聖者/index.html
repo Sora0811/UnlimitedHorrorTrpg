@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -48,7 +57,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s4-人類限定">人類限定</h3>
 <p>本稱號無法與任何會改變生物類型的血統兼容（如黑暗生物，光明生物，不死生物等）。若你在兌換本稱號後兌換了不兼容的血統，則你會立刻失去本稱號帶來的所有效果。</p>
 <h3 id="s5-火槍適應性">火槍適應性</h3>
-<p>當你持用火槍進行遠程槍械攻擊時，該次攻擊的武器傷害提升本稱號等級+1點，並且該火槍獲得【魔法】特性，若其已具備【魔法】特性，則改爲你這次攻擊再獲得1個附加成功。</p>
+<p>當你持用火槍進行遠程槍械攻擊時，該次攻擊的武器傷害提升本稱號等級+1點，並且該火槍獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，若其已具備<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，則改爲你這次攻擊再獲得1個附加成功。</p>
 <h3 id="s6-槍械掌握">槍械掌握</h3>
 <p>你的槍械技能提升1級，最高提升至5級。</p>
 <h2 id="s7-C級">C級</h2>
@@ -56,7 +65,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s8-槍械掌握">槍械掌握</h3>
 <p>你的槍械技能提升1級，最高提升至7級。</p>
 <h3 id="s9-火槍親和">火槍親和</h3>
-<p>當你使用火槍進行遠程槍械攻擊時，可以無需動作額外支付2點能量，隨後你該次攻擊獲得等同於你傳奇感知<em>2點+稱號等級</em>1點“同調”，你可以將“同調”點數以1：1的比例增加至該次攻擊的【高速優勢】、【破甲】與【破魔】中，你必須立刻分配“同調”點數，未分配的點數會立刻消失。</p>
+<p>當你使用火槍進行遠程槍械攻擊時，可以無需動作額外支付2點能量，隨後你該次攻擊獲得等同於你傳奇感知<em>2點+稱號等級</em>1點“同調”，你可以將“同調”點數以1：1的比例增加至該次攻擊的【高速優勢】、<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>與<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>中，你必須立刻分配“同調”點數，未分配的點數會立刻消失。</p>
 <h3 id="s10-弱點打擊">弱點打擊</h3>
 <p>當你使用火槍進行遠程槍械攻擊時，可以忽略6點特定部位攻擊減值。</p>
 <h2 id="s11-B級">B級</h2>
@@ -68,7 +77,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s14-A級">A級</h2>
 <p>價格：A+8000<br>技能樹：開啓A級聖者技能樹<br>特性：火藥的聖者（四特性）<br>特殊：無。<br>描述：無。</p>
 <h3 id="s15-火藥的聖者">火藥的聖者</h3>
-<p>當你持用火槍進行遠程槍械攻擊時，你可以在該次檢定上獲得等同於感知值的修行加值，同時火槍的極限射程額外增加你的感知值*30米，並且你可以忽略所有距離減值。<br>此外，你可以將這次攻擊所造成的傷害值中等同於自身傳奇感知的傷害轉爲惡性傷害，以此法轉化的惡性傷害不會受到【防彈】與【防能量武器】特性影響。</p>
+<p>當你持用火槍進行遠程槍械攻擊時，你可以在該次檢定上獲得等同於感知值的修行加值，同時火槍的極限射程額外增加你的感知值*30米，並且你可以忽略所有距離減值。<br>此外，你可以將這次攻擊所造成的傷害值中等同於自身傳奇感知的傷害轉爲惡性傷害，以此法轉化的惡性傷害不會受到<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>與<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性影響。</p>
 <h2 id="s16-D級聖者技能樹">D級聖者技能樹</h2>
 <p>信號彈</p>
 <p>價格：500<br>動作：標準動作<br>能耗：1點能量<br>射程：觸及<br>目標：無<br>範圍：無<br>持續：一個場景或30分鐘，取高<br>描述：無。<br>效果：你在自己手中生成一發信號彈，無論什麼人都可以使用這個信號彈，使用方法是使用一個移動動作用力扔向地面，之後該信號彈會立刻被消耗。<br>在使用後，只要在你感知*1公里的距離內，你都會感覺到，並且能知道信號彈使用者的確切位置。最多隻能同時存在兩個由你製作的信號彈。</p>
@@ -104,6 +113,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>爆裂火藥</p>
 <p>價格：A+4000<br>動作：結合在一次遠程槍械攻擊中<br>能耗：7點能量<br>射程：無<br>目標：無<br>範圍：無<br>持續：立即<br>效果：當你使用火槍進行遠程槍械攻擊時，若該次攻擊成功命中目標，則額外造成等同於你槍械技能等級*1點火焰惡性傷害，若以此法造成的火焰嚴重傷害被硬度以外的任意傷害降低能力（傷害抵消，傷害減免，傷害吸收，傷害忽略）所減低，則被因此被降低1點便對目標額外造成2點音波惡性傷害。<br>血凝彈</p>
 <p>價格：A+4000<br>動作：迅捷動作<br>能耗：見下<br>射程：無<br>目標：見下<br>範圍：無<br>持續：一場景<br>描述：你可以使用你的血來強化子彈。<br>效果：當你使用本稱號的“火藥製造”特性製作彈藥時，你可以花費迅捷動作額外支付20點能量並對自己造成10點不可避免的惡性傷害，隨後使你以此法制作的其中1枚彈藥獲得以下特殊效果：<br>使用火槍，消耗該彈藥所進行的遠程槍械攻擊所造成的傷害爲惡性傷害，且無法被以任何方式恢復，這是一個A級詛咒效果；此外，該次攻擊若成功造成傷害，則額外對目標造成16點物理惡性傷害，並且如同對方吸食了你的血液一般觸發“聖者之血”效果，無論目標是否爲黑暗生物。<br>你同一時間只能擁有不超過自身傳奇感知*2枚這種彈藥，並且該彈藥只能由你自己使用，如果轉交給他人使用則視爲普通彈藥。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

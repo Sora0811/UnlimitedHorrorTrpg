@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -82,7 +91,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s18-B-級鴿子技能樹">B 級鴿子技能樹</h2>
 <p>九頭鴿閃 / 阿爾法鴿襲</p>
 <p>價格：B+4000<br>動作：整輪動作<br>能耗：無<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：“一斬千擊咕！”<br>你用超乎想象的速度主動引起氣流擾動，粒子震動刀般的翅膀邊緣優雅的劃過敵人，還未發現便已變爲屍塊。</p>
-<p>效果：本技能只能在鴿子形態下使用，且有兩種使用方法<br>1. 你移動到一個距離你不超過你基礎移動速度一半的目標面前，對其進行最多等同於你傳奇敏捷 <em>1 次近戰肉搏攻擊，你在這幾次攻擊中獲得等同於你血統等級 </em>2 點【破甲】，此外目標視作陷入措手不及，這是一個 B 級措手不及效果。<br>2. 進行一次衝鋒攻擊，該次衝鋒攻擊可以自由轉向，無須沿直線移動，同時你可以對沖鋒路徑上的所有敵人各進行一次近戰肉搏攻擊，你該次攻擊增加 8 點【高速優勢】，並且每次攻擊都能獲得衝鋒攻擊帶來的增強加值，同時目標視作陷入措手不及，這是一個 B 級措手不及效果。<br>天翔鴿閃</p>
+<p>效果：本技能只能在鴿子形態下使用，且有兩種使用方法<br>1. 你移動到一個距離你不超過你基礎移動速度一半的目標面前，對其進行最多等同於你傳奇敏捷 <em>1 次近戰肉搏攻擊，你在這幾次攻擊中獲得等同於你血統等級 </em>2 點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>，此外目標視作陷入措手不及，這是一個 B 級措手不及效果。<br>2. 進行一次衝鋒攻擊，該次衝鋒攻擊可以自由轉向，無須沿直線移動，同時你可以對沖鋒路徑上的所有敵人各進行一次近戰肉搏攻擊，你該次攻擊增加 8 點【高速優勢】，並且每次攻擊都能獲得衝鋒攻擊帶來的增強加值，同時目標視作陷入措手不及，這是一個 B 級措手不及效果。<br>天翔鴿閃</p>
 <p>價格：B+4000<br>動作：標準動作<br>能耗：無<br>射程：接觸<br>目標：無<br>範圍：見效果<br>持續：立即<br>描述：“咕啦！”<br>你用不可思議的速度主動引發氣流擾動，形成真空龍捲風，然後翅膀優雅的劃過敵人的喉嚨。</p>
 <p>效果：本技能只能在鴿子形態下使用。<br>花費一個標準動作形成真空龍捲，之後以你爲中心半徑等同於你敏捷值 <em>10 米範圍的敵人需要進行一次 DC 等同於你敏捷值的反射檢定，若檢定未通過則會被強制往你身處的位置移動差值 </em>1 米，並視作陷入措手不及，這是一個 B 級措手不及效果，持續 1 輪。此外，你可以對一個位於你觸及範圍內的目標進行一次近戰肉搏攻擊，你在這次攻擊中獲得等同於你敏捷值一半的速度加值。</p>
 <p>升級：當你血統等級提升至 A 級後，你可以支付 BB+4000 將本技能提升至 A 級，這會使本技能造成的措手不及效果提升至 A 級，同時真空龍捲的持續時間提升至 2 輪，並且在真空龍捲持續期間你可以花費一個標準動作進行一次敏捷 + 天生武器傷害值檢定並對真空龍捲範圍內的敵人造成等同於該次檢定成功數的物理嚴重傷害與糾纏點數，目標分別以反射豁免傷害和糾纏點數。</p>
@@ -94,6 +103,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>極速鴿者</p>
 <p>價格：S+16000<br>動作：被動<br>描述：“極速者是什麼咕？”<br>效果：你在主動進行移動時可以穿越任何障礙物和其他目標，免疫環境效果，環境減值和環境影響。糾纏，疲勞等會降低你基礎移動速度的不良狀態或者類似效果你全部免疫。除非你願意，沒有東西可以擒抱到你，你免疫擒抱，摔絆，失速；你免疫任何心靈、空間與時間效果，這個免疫在對抗上視爲 A 級。<br>超越時間的速度</p>
 <p>價格：S+8000<br>動作：反射動作<br>能耗：無<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：“我到了咕！”<br>效果：每場景一次，你可以花費一個反射動作將自身狀態最多恢復至等同於自身傳奇敏捷 *1 輪前的狀態，包括你的能量池，生命值狀態，持續類效果的效果和持續時間。本技能每場恐怖片只能發動 2 次。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

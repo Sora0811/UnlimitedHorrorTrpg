@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -41,29 +50,29 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h1 id="s1-D級手槍系列">D級手槍系列</h1>
 <hr>
 <h2 id="s2-高斯手槍">高斯手槍</h2>
-<p>本質：科技本質<br>價格：D+100<br>分類：手槍<br>體積：1<br>前提：需求力量 2<br>武器基本屬性：武器傷害 5L ，破甲 4 ，基本射程 80 米，裝彈量 20+1<br>武器特殊屬性：【短點射】【長點射】【連射】</p>
+<p>本質：科技本質<br>價格：D+100<br>分類：手槍<br>體積：1<br>前提：需求力量 2<br>武器基本屬性：武器傷害 5L ，破甲 4 ，基本射程 80 米，裝彈量 20+1<br>武器特殊屬性：<span class="tref" data-t="短點射" data-v="" role="button" tabindex="0">短點射</span><span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span><span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span></p>
 <h3 id="s3-高斯彈藥">高斯彈藥</h3>
 <p>彈藥使用 2MMEC</p>
 <h3 id="s4-高斯武器">高斯武器</h3>
 <p>本武器攻擊時獲得 6 點高速，獲得【 9 加骰】特性。</p>
 <hr>
 <h2 id="s5-高能粒子脈衝手槍">高能粒子脈衝手槍</h2>
-<p>本質：科技本質<br>價格：D+100<br>分類：手槍<br>體積：1<br>前提：需求力量 2<br>武器基本屬性：武器傷害 5L ，破甲 2 ，基本射程 100 米，<br>武器特殊屬性：【短點射】【長點射】【連射】【能量武器】</p>
+<p>本質：科技本質<br>價格：D+100<br>分類：手槍<br>體積：1<br>前提：需求力量 2<br>武器基本屬性：武器傷害 5L ，破甲 2 ，基本射程 100 米，<br>武器特殊屬性：<span class="tref" data-t="短點射" data-v="" role="button" tabindex="0">短點射</span><span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span><span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span></p>
 <h3 id="s6-供能">供能</h3>
 <p>一枚標準能量電池可以發射 50 發。</p>
 <hr>
 <h2 id="s7-爆矢手槍">爆矢手槍</h2>
-<p>本質：科技本質<br>價格：D+100<br>分類：手槍<br>體積：2<br>前提：需求力量 4<br>武器基本屬性：武器傷害 5L ，破甲 2 ，基本射程 100 米，裝彈量 20+1<br>武器特殊屬性：【短點射】【長點射】【連射】【爆矢】</p>
+<p>本質：科技本質<br>價格：D+100<br>分類：手槍<br>體積：2<br>前提：需求力量 4<br>武器基本屬性：武器傷害 5L ，破甲 2 ，基本射程 100 米，裝彈量 20+1<br>武器特殊屬性：<span class="tref" data-t="短點射" data-v="" role="button" tabindex="0">短點射</span><span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span><span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span><span class="tref" data-t="爆矢" data-v="" role="button" tabindex="0">爆矢</span></p>
 <h3 id="s8-爆矢武器">爆矢武器</h3>
 <p>彈藥需要爆矢彈。</p>
 <hr>
 <h2 id="s9-電槍">電槍</h2>
-<p>本質：科技本質<br>價格：D+200<br>分類：手槍<br>體積：1<br>武器基本屬性：武器傷害 4L ，基本射程 50 米<br>武器特殊屬性：【能量武器】<br>耗能：一枚標準電池可以射擊 10 次，更換電池是一個整輪動作。</p>
+<p>本質：科技本質<br>價格：D+200<br>分類：手槍<br>體積：1<br>武器基本屬性：武器傷害 4L ，基本射程 50 米<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><br>耗能：一枚標準電池可以射擊 10 次，更換電池是一個整輪動作。</p>
 <h3 id="s10-連續射擊">連續射擊</h3>
 <p>當使用本武器連續對一個目標進行攻擊時，每次攻擊後，下次攻擊增加 1DP 器械加值，可以疊加，一旦改變攻擊目標則失去已累加的全部加值，重新計算。並且當目標收到傷害時，其受到（ 1+ 你通過本能力獲得的器械加值）的麻痹點數，強韌豁免，不可疊加。</p>
 <hr>
 <h2 id="s11-超電磁手炮">超電磁手炮</h2>
-<p>本質：科技本質<br>價格：D+500<br>分類：手槍<br>前提：需求力量 2<br>體積：2<br>武器基本屬性：武器傷害 5L 破甲 3 基本射程 80 米 裝彈量 20+1<br>武器特殊屬性：【能量武器】【短點射】</p>
+<p>本質：科技本質<br>價格：D+500<br>分類：手槍<br>前提：需求力量 2<br>體積：2<br>武器基本屬性：武器傷害 5L 破甲 3 基本射程 80 米 裝彈量 20+1<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="短點射" data-v="" role="button" tabindex="0">短點射</span></p>
 <h3 id="s12-超電磁彈藥">超電磁彈藥</h3>
 <p>彈藥使用超電磁彈藥</p>
 <h3 id="s13-電磁麻痹">電磁麻痹</h3>
@@ -72,27 +81,73 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>超電磁彈藥的價格爲對應的標準彈藥的 100 倍，不可進行改造。</p>
 <hr>
 <h2 id="s15-支配者-dominater">支配者 dominater</h2>
-<p>本質：科技本質<br>價格：D+500<br>分類：手槍<br>體積：2<br>前提：需求力量 2<br>描述：具有科幻感的手槍，公安科鎮壓反社會者的武器，可以在幾種模式中切換。適用於治安維護任務。<br>武器基本屬性：武器傷害 1B ，基本射程 40 米，裝彈量 100+1<br>武器特殊屬性：【長點射】</p>
+<p>本質：科技本質<br>價格：D+500<br>分類：手槍<br>體積：2<br>前提：需求力量 2<br>描述：具有科幻感的手槍，公安科鎮壓反社會者的武器，可以在幾種模式中切換。適用於治安維護任務。<br>武器基本屬性：武器傷害 1B ，基本射程 40 米，裝彈量 100+1<br>武器特殊屬性：<span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span></p>
 <h3 id="s16-麻醉模式">麻醉模式</h3>
 <p>使用本武器進行攻擊時，若成功命中，則對目標額外造成 5 點眩暈點數和 5 點麻痹點數，這是 D 級科技本質毒素，強韌分別豁免，不疊加。</p>
 <h3 id="s17-心理測量">心理測量</h3>
 <p>如同精神力技能思想探針，將槍口對準對方後可以進行心理測量。時刻啓用無需專注，半徑 10 米，心理測量結果會量化爲數值。<br>花費 DD+500 ，進行升級，此時可以開啓本武器的抹殺模式。</p>
 <h3 id="s18-第二形態">第二形態</h3>
 <p>抹殺模式</p>
-<p>描述：命中後身體會從着彈處開始崩解，碎成血沫。該模式用來抹殺危險的反社會分子。<br>武器基本屬性：武器傷害 7L ，破甲 3 ，基本射程 50 米，裝彈量 100+1<br>武器特殊屬性：【長點射】</p>
+<p>描述：命中後身體會從着彈處開始崩解，碎成血沫。該模式用來抹殺危險的反社會分子。<br>武器基本屬性：武器傷害 7L ，破甲 3 ，基本射程 50 米，裝彈量 100+1<br>武器特殊屬性：<span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span></p>
 <h3 id="s19-崩壞">崩壞</h3>
 <p>使用本武器進行攻擊時，若成功命中，則對目標額外造成 8 點毒素傷害，這是 C 級科技本質毒素，強韌豁免。</p>
 <h3 id="s20-切換">切換</h3>
 <p>切換兩個狀態是一個迅捷動作。<br>花費 C+1000 ，進行升級，此時可以開啓本武器的毀滅模式。</p>
 <h3 id="s21-第三形態">第三形態</h3>
 <p>毀滅模式</p>
-<p>描述：該模式用來對抗裝備了大型機械的敵人。<br>武器基本屬性：武器傷害 12L ，破甲 6 ，基本射程 100 米<br>武器特殊屬性：【能量武器】【長點射】</p>
+<p>描述：該模式用來對抗裝備了大型機械的敵人。<br>武器基本屬性：武器傷害 12L ，破甲 6 ，基本射程 100 米<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span></p>
 <h3 id="s22-蓄力">蓄力</h3>
-<p>本武器可以以標準動作進行蓄力，每次蓄力一次會消耗一次射擊次數，最多蓄力 4 次，蓄力一旦開始不可停下，當到 4 次後會強制進行發射。每次蓄力會提升 2 點武器傷害和 2 點破甲。同時蓄力後可以獲得【炮擊】特性。</p>
+<p>本武器可以以標準動作進行蓄力，每次蓄力一次會消耗一次射擊次數，最多蓄力 4 次，蓄力一旦開始不可停下，當到 4 次後會強制進行發射。每次蓄力會提升 2 點武器傷害和 2 點破甲。同時蓄力後可以獲得<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span>特性。</p>
 <p>耗能：本模式必須需要標準能量電池功能，每枚可以射擊 5 次，更換電池是一個整輪動作。</p>
 <h3 id="s23-切換">切換</h3>
 <p>切換三個狀態是一個迅捷動作。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

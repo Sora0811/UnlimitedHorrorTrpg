@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -44,7 +53,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <p>白觸發套裝<br>雪白之精靈<br>慾望之漩渦<br>觸手之具現<br>吾名爲夏莉懷特 ! 白觸發之姬 !<br>尊重吾輩之契約<br>浮現吧 ! 雪白精靈 !<br>伸展吧 ! 白觸發之鎧 !<br>專門爲觸手怪而設的女式鎧甲<br>對比起其他的鎧甲這一套鎧甲更加註重對於使用者身材的突顯，還有裝飾性。<br>白觸發套裝分爲3個部件，分別是佔據身體位的盔甲和佔據頭盔位的頭盔以及武器。</p>
 <h2 id="s3-白觸發之鎧">白觸發之鎧</h2>
-<p>本質：特異本質<br>價格：C+2000<br>分類：重甲<br>需求：力量或者敏捷需求 6 ，風度需求 6 ，傾城之貌 1<br>前提：女性或者扶他或者僞娘<br>描述：雪白金屬打造的鎧甲，薄薄的金屬片將會突顯使用者的美妙身形，上面充滿着一些淺藍色的雪花 , 由銀色的符文連結着各個冰花 , 關節的位置使用淺藍色的金屬打造看起來像寒冰構成一樣。看起來裝飾的意義比起防禦的意義更大，不過仔細一看可以發現符文散發着奇怪的褻瀆氣息，好像可以挑起人類心中最深刻的慾望一樣。<br>盔甲基本屬性：盔甲防禦 1 2 /1 2，4點盔甲減值<br>盔甲特殊屬性：【防彈】【法術抗力 4 】【封閉 2 】</p>
+<p>本質：特異本質<br>價格：C+2000<br>分類：重甲<br>需求：力量或者敏捷需求 6 ，風度需求 6 ，傾城之貌 1<br>前提：女性或者扶他或者僞娘<br>描述：雪白金屬打造的鎧甲，薄薄的金屬片將會突顯使用者的美妙身形，上面充滿着一些淺藍色的雪花 , 由銀色的符文連結着各個冰花 , 關節的位置使用淺藍色的金屬打造看起來像寒冰構成一樣。看起來裝飾的意義比起防禦的意義更大，不過仔細一看可以發現符文散發着奇怪的褻瀆氣息，好像可以挑起人類心中最深刻的慾望一樣。<br>盔甲基本屬性：盔甲防禦 1 2 /1 2，4點盔甲減值<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="法術抗力" data-v="4" role="button" tabindex="0">法術抗力 4</span><span class="tref" data-t="封閉" data-v="2" role="button" tabindex="0">封閉 2</span></p>
 <h3 id="s4-雪白之精靈">雪白之精靈</h3>
 <p>穿戴者獲得 4 點寒冰抗力，同時所有其他裝備也會變成白觸發套裝一般的風格，這是一個視覺效果。</p>
 <h3 id="s5-慾望之漩渦">慾望之漩渦</h3>
@@ -56,10 +65,10 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>盔甲：盔甲防禦提升 1 點，封閉提升 1 點</p>
 <h3 id="s8-頭盔">頭盔</h3>
 <p>法術抗力提升 1 點。</p>
-<p>武器：武器破甲提升 1 點，破魔提升 1 點，獲得【魔法】特性</p>
+<p>武器：武器破甲提升 1 點，破魔提升 1 點，獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性</p>
 <hr>
 <h2 id="s9-莫尼莎的兔子裝">莫尼莎的兔子裝</h2>
-<p>本質：特異本質<br>價格：C+3000<br>分類：重甲<br>描述：吸血鬼大法師莫尼莎爲了和六位同伴一起旅行，一改以往大霧遮天的黑暗風格，發明了這件可愛的兔子布偶裝。這件兔子布偶看起來圓滾滾十分可愛，雖然完全封閉，卻（幾乎）不會影響使用者的視線和行動，在女性輪迴者中有極高人氣。<br>盔甲防禦：10/10 ，盔甲減值 3<br>盔甲屬性：【封閉 2 】【法術抗力 4 】</p>
+<p>本質：特異本質<br>價格：C+3000<br>分類：重甲<br>描述：吸血鬼大法師莫尼莎爲了和六位同伴一起旅行，一改以往大霧遮天的黑暗風格，發明了這件可愛的兔子布偶裝。這件兔子布偶看起來圓滾滾十分可愛，雖然完全封閉，卻（幾乎）不會影響使用者的視線和行動，在女性輪迴者中有極高人氣。<br>盔甲防禦：10/10 ，盔甲減值 3<br>盔甲屬性：<span class="tref" data-t="封閉" data-v="2" role="button" tabindex="0">封閉 2</span><span class="tref" data-t="法術抗力" data-v="4" role="button" tabindex="0">法術抗力 4</span></p>
 <h3 id="s10-圓滾滾">圓滾滾</h3>
 <p>由於外形圓滾滾，穿戴者獲得體型 +1 （這不會改變你的相關屬性）。</p>
 <h3 id="s11-全封閉">全封閉</h3>
@@ -70,7 +79,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>穿戴者免疫自然本質的困難地形，並且免疫惡劣環境的影響。</p>
 <hr>
 <h2 id="s14-鑽石馬鎧">鑽石馬鎧</h2>
-<p>本質：特異本質<br>價格：D+1000<br>分類：重甲<br>描述：雖然叫做鑽石馬鎧，但並不是用現實中的鑽石所製作，而是由某個異世界的一種天藍色的礦石所製作。這種礦石擁有近乎無盡的使用方法，龐大且神祕的力量，用來做馬鎧也是一種特殊的奢侈，所以人們一般在古代的遺蹟或者廢棄的礦道冒險時獲得。<br>盔甲基本屬性：盔甲防禦 6/6<br>盔甲特殊屬性：【防彈】【防能量武器】【封閉 3 】</p>
+<p>本質：特異本質<br>價格：D+1000<br>分類：重甲<br>描述：雖然叫做鑽石馬鎧，但並不是用現實中的鑽石所製作，而是由某個異世界的一種天藍色的礦石所製作。這種礦石擁有近乎無盡的使用方法，龐大且神祕的力量，用來做馬鎧也是一種特殊的奢侈，所以人們一般在古代的遺蹟或者廢棄的礦道冒險時獲得。<br>盔甲基本屬性：盔甲防禦 6/6<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="3" role="button" tabindex="0">封閉 3</span></p>
 <h3 id="s15-鑽石的力量">鑽石的力量</h3>
 <p>2 點全傷害吸收。</p>
 <h3 id="s16-生物載具">生物載具</h3>
@@ -87,7 +96,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>前置：鑽石馬鎧<br>價格：1000<br>只要你騎乘在坐騎上，你和你的坐騎在對抗被摔絆、被衝撞、被擒抱時增加 2DP 的器械加值，並且在這種情況下，你的坐騎的體積視作等同於騎手體積 + 其坐騎體積。</p>
 <hr>
 <h2 id="s22-CMC-400動力裝甲">CMC-400動力裝甲</h2>
-<p>本質：特異本質<br>價格：C+2000<br>分類：重甲<br>前提：需求力量3<br>描述：這種裝甲幾句是一種輕型而小型化的裝甲堡壘，圓滑的外裝甲和肩甲使其總是能在槍林彈雨中穩穩地輸出火力，其供能是用小型冷聚變反應堆，換一個可以用20年，前提是你能活下來。<br>盔甲基本屬性：盔甲防禦9/9，盔甲減值2<br>盔甲特殊屬性：【三防】【防彈】【封閉2】</p>
+<p>本質：特異本質<br>價格：C+2000<br>分類：重甲<br>前提：需求力量3<br>描述：這種裝甲幾句是一種輕型而小型化的裝甲堡壘，圓滑的外裝甲和肩甲使其總是能在槍林彈雨中穩穩地輸出火力，其供能是用小型冷聚變反應堆，換一個可以用20年，前提是你能活下來。<br>盔甲基本屬性：盔甲防禦9/9，盔甲減值2<br>盔甲特殊屬性：<span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="封閉" data-v="2" role="button" tabindex="0">封閉 2</span></p>
 <h3 id="s23-強力助動">強力助動</h3>
 <p>你在力量上獲得2點器械加值。</p>
 <h3 id="s24-HUD面甲">HUD面甲</h3>
@@ -98,13 +107,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你在意志檢定上獲得1個附加成功。</p>
 <hr>
 <h2 id="s27-納米生化裝">納米生化裝</h2>
-<p>本質：特異本質<br>價格：C+2000<br>分類：重甲<br>描述：納米生化裝是爲了讓士兵們在嚴峻的環境中存活並贏得戰鬥而專門設計的服裝。<br>盔甲基本屬性：盔甲防禦 7/7 ，盔甲減值 2<br>盔甲特殊屬性：【防彈】【封閉 2 】</p>
+<p>本質：特異本質<br>價格：C+2000<br>分類：重甲<br>描述：納米生化裝是爲了讓士兵們在嚴峻的環境中存活並贏得戰鬥而專門設計的服裝。<br>盔甲基本屬性：盔甲防禦 7/7 ，盔甲減值 2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="封閉" data-v="2" role="button" tabindex="0">封閉 2</span></p>
 <h3 id="s28-作戰地圖">作戰地圖</h3>
 <p>可以探測以你爲中心，半徑 50 米範圍的平面地圖，這是一個 C 級別的科技本質偵查能力。</p>
 <h3 id="s29-通訊器">通訊器</h3>
 <p>獲得同名通訊器。</p>
 <h3 id="s30-三防">三防</h3>
-<p>獲得【三防】特性，可以在真空，水下等環境提供空氣，空氣自循環，無需補充。</p>
+<p>獲得<span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span>特性，可以在真空，水下等環境提供空氣，空氣自循環，無需補充。</p>
 <p>耗能：一枚大型能量電池可以提供 50 點能量，更換電池需要 10 分鐘。</p>
 <h3 id="s31-模式切換">模式切換</h3>
 <p>本盔甲可以在“力量模式”“敏捷模式”“護盾模式”和“隱身模式”之間以一個整輪動作進行切換，切換一次需要消耗 10 點能量，購買時默認爲“力量模式”。<br>力量模式<br>黑色的納米服上流動着淡淡的紅色光芒。</p>
@@ -124,7 +133,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>獲得同名光學迷彩，但是反偵察等級提升至 C 級。同時，每輪消耗 5 點能量，當能量歸 0 時，該模式自動解除。轉換到“無模式狀態”。</p>
 <hr>
 <h2 id="s39-賊刀-鎧">賊刀?鎧</h2>
-<p>本質：特異本質<br>價格：C+2000<br>分類：重甲<br>前提：需求力量 11<br>盔甲基本屬性：盔甲防禦 10/10 ，盔甲減值 3<br>盔甲特殊屬性：【防彈】【封閉 3 】</p>
+<p>本質：特異本質<br>價格：C+2000<br>分類：重甲<br>前提：需求力量 11<br>盔甲基本屬性：盔甲防禦 10/10 ，盔甲減值 3<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="封閉" data-v="3" role="button" tabindex="0">封閉 3</span></p>
 <h3 id="s40-賊刀">賊刀</h3>
 <p>你的雙手雙腳天生武器傷害提高 3L ，另外穿着賊刀?鎧的情況下如果你持有其他武器，那麼着裝者使用那個武器的攻擊時，攻擊檢定承受 10DP 器械減值。</p>
 <h3 id="s41-超級防護">超級防護</h3>
@@ -135,7 +144,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：特異本質<br>價格：C + 30 00<br>分類：重甲<br>描述：以厚實的亞麻聖紋布製作的厚重布甲，溫暖且賦予跟隨路德維希的刀斧手們無窮的勇氣</p>
 <h3 id="s44-盔甲基本特性">盔甲基本特性</h3>
 <p>盔甲防禦1 0 /1 0 ， 盔甲 減值 3</p>
-<p>盔甲特殊屬性：【防彈】【防能量武器】 【法術抗力6】</p>
+<p>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span> <span class="tref" data-t="法術抗力" data-v="6" role="button" tabindex="0">法術抗力 6</span></p>
 <h3 id="s45-超級防護">超級防護</h3>
 <p>穿戴者獲得2DR/-的傷害減免。</p>
 <h3 id="s46-刀斧手">刀斧手</h3>
@@ -150,7 +159,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>穿戴者在 全檢定 上獲得1點士氣加值。</p>
 <hr>
 <h2 id="s51-標準鐵血護甲">標準鐵血護甲</h2>
-<p>本質：特異本質<br>價格：C+3000<br>分類：重甲<br>描述：鐵血戰甲看起來十分暴露，但卻具有足夠的保護能力，讓鐵血戰士獵殺各種危險的種族。<br>盔甲基本屬性：盔甲防禦 9/9 ，盔甲減值 1<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：特異本質<br>價格：C+3000<br>分類：重甲<br>描述：鐵血戰甲看起來十分暴露，但卻具有足夠的保護能力，讓鐵血戰士獵殺各種危險的種族。<br>盔甲基本屬性：盔甲防禦 9/9 ，盔甲減值 1<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s52-鐵血戰甲">鐵血戰甲</h3>
 <p>鐵血戰士的通用護甲，該裝甲爲鐵血戰士穿戴時，無需改造則可讓鐵血戰士失去“特種體質”的負面效果。同時因爲不適合人類穿戴，非鐵血戰士種族購買時需要支付額外的 500 點用來改造護甲。</p>
 <h3 id="s53-超級防護">超級防護</h3>
@@ -183,9 +192,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>以一個整輪動作，可以設置該電腦啓動自爆程序，選擇不低於 1 分鐘超過 10 分鐘的一個時間點進行自爆，威力相當於微型火箭筒。特殊，出於鐵血對榮耀的追求，一旦自動自爆，本盔甲無法以任何形式脫下或者報廢。</p>
 <hr>
 <h2 id="s67-戰鬥修女動力裝甲">戰鬥修女動力裝甲</h2>
-<p>本質：特異本質<br>價格：C+3000<br>分類：重甲<br>前提：穿戴者必須爲女性，需求決心 6<br>盔甲基本屬性：盔甲防禦 9/9 ，盔甲減值 2<br>盔甲特殊屬性：【防彈】【防能量武器】【封閉 3 】</p>
+<p>本質：特異本質<br>價格：C+3000<br>分類：重甲<br>前提：穿戴者必須爲女性，需求決心 6<br>盔甲基本屬性：盔甲防禦 9/9 ，盔甲減值 2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="3" role="button" tabindex="0">封閉 3</span></p>
 <h3 id="s68-三防">三防</h3>
-<p>獲得【三防】特性，可以在真空，水下等環境提供空氣，空氣自循環，無需補充。</p>
+<p>獲得<span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span>特性，可以在真空，水下等環境提供空氣，空氣自循環，無需補充。</p>
 <h3 id="s69-單兵火箭揹包">單兵火箭揹包</h3>
 <p>獲得同名單兵火箭揹包，</p>
 <h3 id="s70-助動">助動</h3>
@@ -201,9 +210,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>耗能：每 24 小時消耗 1 枚大型能量電池。</p>
 <hr>
 <h2 id="s75-星際陸戰軍動力盔甲">星際陸戰軍動力盔甲</h2>
-<p>本質：特異本質<br>價格：C+3000<br>分類：重甲<br>前提：星際陸戰隊改造<br>描述：這件盔甲除了擁有高超的科技，還擁有神力和祈禱的加持。<br>盔甲基本屬性：盔甲防禦 11/11 ，盔甲減值 3<br>盔甲特殊屬性：【防彈】【防能量武器】【封閉 3 】</p>
+<p>本質：特異本質<br>價格：C+3000<br>分類：重甲<br>前提：星際陸戰隊改造<br>描述：這件盔甲除了擁有高超的科技，還擁有神力和祈禱的加持。<br>盔甲基本屬性：盔甲防禦 11/11 ，盔甲減值 3<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="3" role="button" tabindex="0">封閉 3</span></p>
 <h3 id="s76-三防">三防</h3>
-<p>獲得【三防】特性，可以在真空，水下等環境提供空氣，空氣自循環，無需補充。</p>
+<p>獲得<span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span>特性，可以在真空，水下等環境提供空氣，空氣自循環，無需補充。</p>
 <h3 id="s77-單兵火箭揹包">單兵火箭揹包</h3>
 <p>獲得同名單兵火箭揹包，</p>
 <h3 id="s78-助動">助動</h3>
@@ -218,7 +227,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>獲得同名模塊系統。</p>
 <hr>
 <h2 id="s83-終結者動力鎧甲">終結者動力鎧甲</h2>
-<p>本質：特異本質<br>價格：B+6000<br>分類：重甲<br>前提：星際陸戰隊改造<br>描述：Astartes 衆軍團的動力裝甲是最精良的專爲戰爭而開發的個人防護裝備，然而這也是 Astartes 衆軍團能獲得的唯一動力裝甲。對於更加厚實的盔甲的需求在長久以前就困擾着各個戰團。一些特定情況要求使用重型動力裝甲：登艦作戰，清掃隧道中的敵人，在母巢中的戰鬥――這些情況下陸戰隊員們要在狹窄的空間中承受非常密集的火力。在這種情況下，終結者動力鎧甲誕生了。<br>盔甲基本屬性：盔甲防禦 16/16 ，盔甲減值 4<br>盔甲特殊屬性：【防彈】【防能量武器】【封閉 5 】</p>
+<p>本質：特異本質<br>價格：B+6000<br>分類：重甲<br>前提：星際陸戰隊改造<br>描述：Astartes 衆軍團的動力裝甲是最精良的專爲戰爭而開發的個人防護裝備，然而這也是 Astartes 衆軍團能獲得的唯一動力裝甲。對於更加厚實的盔甲的需求在長久以前就困擾着各個戰團。一些特定情況要求使用重型動力裝甲：登艦作戰，清掃隧道中的敵人，在母巢中的戰鬥――這些情況下陸戰隊員們要在狹窄的空間中承受非常密集的火力。在這種情況下，終結者動力鎧甲誕生了。<br>盔甲基本屬性：盔甲防禦 16/16 ，盔甲減值 4<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="5" role="button" tabindex="0">封閉 5</span></p>
 <h3 id="s84-力場防禦">力場防禦</h3>
 <p>終結者動力鎧甲除了堅固無比的盔甲防禦外，其力場發生器還可以使穿戴者獲得 +6 力場防禦。</p>
 <h3 id="s85-助動">助動</h3>
@@ -226,7 +235,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s86-超級防護">超級防護</h3>
 <p>穿戴者獲得 5 點全能量抗力以及 5 點 DR/- 的傷害減免。</p>
 <h3 id="s87-三防">三防</h3>
-<p>獲得【三防】特性，可以在真空，水下等環境提供空氣，空氣自循環，無需補充。</p>
+<p>獲得<span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span>特性，可以在真空，水下等環境提供空氣，空氣自循環，無需補充。</p>
 <h3 id="s88-未來火控模塊">未來火控模塊</h3>
 <p>獲得同名模塊系統。</p>
 <h3 id="s89-動力拳套">動力拳套</h3>
@@ -238,6 +247,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s92-武器搭載">武器搭載</h3>
 <p>可以將一把體積小於等於 4 的武器安裝在腕部以替換手部裝甲。若如此做，則該武器免疫擊落武器影響，但是同時該武器永遠佔用你的一隻手；若安裝的爲遠程武器，則由於穩定性的提高，其武器傷害 +1 。將武器安裝於腕部或拆卸需耗時 1 個小時，且需要至少 1 人協助。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -51,7 +60,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s6-不可改變">不可改變</h3>
 <p>對於所有C級機裝改造者來說，若任何能力（血統，稱號，能量池等）使他具有改變形態或變身等類似能力，當他變成時，它會無可避免的承受3點惡性傷害.</p>
 <h3 id="s7-移植型動力裝甲">移植型動力裝甲</h3>
-<p>將人的體表嫁接用於動力裝甲的強化防護板和動力模塊，將操縱系統直接連接神經。<br>被改裝者視爲穿着動力裝甲，因此若他再次穿着動力裝甲（重甲），好處無法疊加。但由於模塊直接埋入體內，他可以在外邊穿着正常的衣物。其獲得8/8盔甲防禦，擁有【防彈】【封閉2】特性，你獲得1點全傷害吸收效果，由於是你自身的着裝，所以沒有盔甲減值。<br>爲了維持機件正常，你需要補充電力，詳情請看電力能量池部分。</p>
+<p>將人的體表嫁接用於動力裝甲的強化防護板和動力模塊，將操縱系統直接連接神經。<br>被改裝者視爲穿着動力裝甲，因此若他再次穿着動力裝甲（重甲），好處無法疊加。但由於模塊直接埋入體內，他可以在外邊穿着正常的衣物。其獲得8/8盔甲防禦，擁有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="封閉" data-v="2" role="button" tabindex="0">封閉 2</span>特性，你獲得1點全傷害吸收效果，由於是你自身的着裝，所以沒有盔甲減值。<br>爲了維持機件正常，你需要補充電力，詳情請看電力能量池部分。</p>
 <h3 id="s8-強化型人工內臟">強化型人工內臟</h3>
 <p>在人體內安裝強而有力的電子內臟，促進身體的活動和耐受力，可以將機械義肢的作用發揮到極致。<br>被改裝者體內植入強力人工內臟，並植入大量納米機械保護身體，因此他的身體機能與機械義肢具有高度協調，從而發揮出高度能力。納米機械可以協調身體機能和進行自我修補，因此他在運動判定上獲得3DP器械加值和1點附加成功，並且獲得1點快速醫療，你免疫C級以下的毒素與疾病。<br>人工內臟干擾了你體內超自然能量的運行。任何生理系能量池減少10點，並且你必須爲每一個應用此能量池的技能根據其技能的支線等級支付一定的經驗值以學習適應新身體狀態運行能量的方法：D級1，C級2，B級3，A級4，S級5。</p>
 <h2 id="s9-B級機裝體改造">B級機裝體改造</h2>
@@ -78,7 +87,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s19-密銀之法">密銀之法</h4>
 <p>價格：D+500<br>特性：軀體附魔</p>
 <h3 id="s20-軀體附魔">軀體附魔</h3>
-<p>你的身體被祕銀附魔，你的天生武器獲得【魔法】【銀】特性，同時你獲得法術抗力，等於你改造等級*2.</p>
+<p>你的身體被祕銀附魔，你的天生武器獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="銀" data-v="" role="button" tabindex="0">銀</span>特性，同時你獲得法術抗力，等於你改造等級*2.</p>
 <h3 id="s21-魔法本質">魔法本質</h3>
 <p>同時，在科技無效的影片中，你可以如常行動。</p>
 <h2 id="s22-C級技能樹">C級技能樹</h2>
@@ -100,7 +109,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s29-精金保護">精金保護</h4>
 <p>價格：C+1000<br>特性：軀體改造</p>
 <h3 id="s30-軀體改造">軀體改造</h3>
-<p>你的身體參雜了精金，你的“強化骨骼”特性中的傷害減免提升1點。並且你的天生武器獲得【精金】特性。同時，你的肉體獲得【防彈】【防能量武器】特性。</p>
+<p>你的身體參雜了精金，你的“強化骨骼”特性中的傷害減免提升1點。並且你的天生武器獲得<span class="tref" data-t="精金" data-v="" role="button" tabindex="0">精金</span>特性。同時，你的肉體獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。</p>
 <h4 id="s31-鋼鐵飛拳">鋼鐵飛拳</h4>
 <p>價格：C+2000<br>描述：超級系機器人的看家本事，一邊大喊招式名字一邊將拳頭噴射出去打擊敵人。某種程度上能夠控制走向；打擊完畢後會飛回或者生長出新的拳頭（拳套不會收回）。<br>特性：射程增幅、鋼鐵飛拳（雙特性）、增幅</p>
 <h3 id="s32-射程增幅">射程增幅</h3>
@@ -109,7 +118,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>消耗5點電力，以一個標準動作，你進行一次力量+肉搏/運動取高的攻擊檢定，本次攻擊的傷害上限也隨之改變，武器傷害爲天生武器傷害，並且附帶天生武器的一切效果，額外增加等同於力量附加成功+1的破甲（比如，力量6的超級機器人使用它擊中對方時破甲額外造成+2）。</p>
 <p>增幅：你可以選擇額外消耗1點電力，每消耗1點電力，你造成的傷害中有1點轉化爲惡性傷害，上限爲你在力量上的附加成功數。</p>
 <h4 id="s34-射線發生裝置">射線發生裝置</h4>
-<p>價格：C+2000<br>描述：購買此裝置後，你可以從雙眼（或者你所選擇的其他部位）發射出基本不屬於激光或者粒子流的射線。<br>分類：射線（裝置）<br>武器基本屬性：武器傷害7L，基本射程200米<br>武器特殊屬性：【能量武器】<br>能耗：每次發射消耗1點電力。</p>
+<p>價格：C+2000<br>描述：購買此裝置後，你可以從雙眼（或者你所選擇的其他部位）發射出基本不屬於激光或者粒子流的射線。<br>分類：射線（裝置）<br>武器基本屬性：武器傷害7L，基本射程200米<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><br>能耗：每次發射消耗1點電力。</p>
 <h3 id="s35-射線">射線</h3>
 <p>本武器的攻擊檢定以敏捷+運動（射線）作爲攻擊檢定，傷害上限爲武器傷害*2+運動技能。</p>
 <h4 id="s36-業子射線發生裝置">業子射線發生裝置</h4>
@@ -156,6 +165,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s55-零件替換">零件替換</h3>
 <p>購買後你獲得1點全能量抗力。</p>
 <p>無限：可多次購買，上限爲5.</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

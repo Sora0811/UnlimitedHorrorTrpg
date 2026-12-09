@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -75,7 +84,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s18-C-級七夜技能樹">C 級七夜技能樹</h3>
 <h2 id="s19-C-級七夜體術">C 級七夜體術</h2>
 <p>價格：C+2000<br>動作：迅捷動作<br>消耗：1 點意志力<br>持續：耐力值 *1 輪<br>被動：潛行技能提升一級，最高不超過 8<br>主動：基礎移動速度增加 10 米。並且你的攻擊檢定獲得 4DP 速度加值，防禦增加 4 點閃避加值。<br>你攻擊特定部位的減值減少 3 點（最低減到 0 ）<br>你可以在移動的過程中進行一次攻擊之後再次移動，移動的總距離不超過你的基礎移動速度。移動範圍中可以包括垂直於地面的部分，但回合結束的時候必須在穩定的支撐點上，否則就會墜落。<br>這是一個身法。<br>閃鞘・八點衝</p>
-<p>前置：處於 C 級七夜體術身法下<br>價格：10xp<br>動作：標準動作<br>消耗：無<br>描述：你的手迅速劃過冰冷的空氣 ， 隨之綻放的是無數的刀光 。 瞬間，敵人的身上只留下無數的傷痕。<br>被動：人物的近戰攻擊獲得【高速 3 】<br>主動：以一個標準動作對敵人作出一次近戰攻擊。若你使用的武器體積不大於你的體積一半，那麼你的這次攻擊視爲一次“連射”，不大於體積的視爲一次“長點射”，大於體積的則視爲一次“短點射”。你的本次攻擊不會波及目標之外的其他生物，除此之外你還增加兩倍於連射 DP 加值的高速優勢。你在攻擊前後，可以以一個自由動作移動不超過人物運動技能等級的距離，但你在一輪間移動的總距離不能超過你的最大移動距離。<br>進化：<br>前置：處於 B 級七夜體術身法下<br>價格：28XP<br>效果：現在你在啓動招式的同時還視爲進行了格擋，並且你的格擋防禦額外增加相當於高速優勢點數的加值。根據攻擊模式的不同，你在攻擊檢定上獲得一個 / 兩個 / 三個附加成功，分別對應短點射 / 長點射 / 連射。若你在攻擊的同時使用一點意志力，那麼在你下輪行動開始前，目標的全檢定獲得相當於本次受到傷害數的 DP 無名減值。<br>閃鞘・八穿</p>
+<p>前置：處於 C 級七夜體術身法下<br>價格：10xp<br>動作：標準動作<br>消耗：無<br>描述：你的手迅速劃過冰冷的空氣 ， 隨之綻放的是無數的刀光 。 瞬間，敵人的身上只留下無數的傷痕。<br>被動：人物的近戰攻擊獲得<span class="tref" data-t="高速" data-v="3" role="button" tabindex="0">高速 3</span><br>主動：以一個標準動作對敵人作出一次近戰攻擊。若你使用的武器體積不大於你的體積一半，那麼你的這次攻擊視爲一次“連射”，不大於體積的視爲一次“長點射”，大於體積的則視爲一次“短點射”。你的本次攻擊不會波及目標之外的其他生物，除此之外你還增加兩倍於連射 DP 加值的高速優勢。你在攻擊前後，可以以一個自由動作移動不超過人物運動技能等級的距離，但你在一輪間移動的總距離不能超過你的最大移動距離。<br>進化：<br>前置：處於 B 級七夜體術身法下<br>價格：28XP<br>效果：現在你在啓動招式的同時還視爲進行了格擋，並且你的格擋防禦額外增加相當於高速優勢點數的加值。根據攻擊模式的不同，你在攻擊檢定上獲得一個 / 兩個 / 三個附加成功，分別對應短點射 / 長點射 / 連射。若你在攻擊的同時使用一點意志力，那麼在你下輪行動開始前，目標的全檢定獲得相當於本次受到傷害數的 DP 無名減值。<br>閃鞘・八穿</p>
 <p>前置：處於 C 級七夜體術身法下<br>價格：18xp<br>動作：整輪動作<br>消耗：無<br>描述：你瞬間消失在敵人的眼前，幾乎在同一時間悄無聲息地出現在對方的身後，然後一刀劃過……<br>被動：你的躲藏（潛行）的相關檢定獲得 3DP 修行加值。<br>主動：這個招式需要以整輪動作啓動。指定一個距離你不超過基礎移動速度一半的目標，你可以瞬間移動到其身後，這視爲一次傳送，然後發動一次攻擊。這次攻擊中，人物視爲處於隱形狀態，但是任何偵測手段都可以識破此隱形。你在一輪間移動的總距離不能超過你的最大移動距離。<br>進化：<br>前置：處於 B 級七夜體術身法下<br>價格：28XP<br>效果：現在你可以以反射動作使用此招式以應對攻擊，你必須能察覺到這次攻擊，並且對方必須處於本招式的範圍內。在使用本招式後，先結算對方的攻擊，結算後若你沒有死亡或者失去意識，則你如常進行攻擊。如果你這麼做，你將失去你的下一輪的標準動作，移動動作和迅捷動作。<br>閃鞘・七夜</p>
 <p>前置：處於 C 級七夜體術身法下<br>價格：10xp<br>動作：整輪動作<br>消耗：無<br>描述：你的行動如風一般迅速，直到你的刀刃劃過咽喉，敵人才會發覺疼痛和死亡的到來。<br>被動：基礎移動速度增加 5 米<br>主動：以一個整輪動作，指定一個距離你不超過你基礎移動速度一半的目標，你對他發動一次衝鋒，但不獲得衝鋒的加值和減值。取而代之的，你在本次攻擊檢定上獲得 4 點附加成功。當你處於 B 級七夜體術身法下時改爲獲得 6 點附加成功。處於 A 級七夜體術身法下時改爲獲得 10 點附加成功。然後在攻擊之後，你可以以一個自由動作，移動不超過自身體積值的距離。<br>進化：<br>前置：處於 B 級七夜體術身法下<br>價格：10XP<br>效果：這次攻擊獲得 5 點高速優勢。若成功命中，則雙方還要進行一次衝撞對抗，但你可以用敏捷取代力量進行檢定，並獲得武器傷害等額的招式加值。若對方被擊退的距離超過了其體積的兩倍，則在移動後倒地。對方可以選擇減少自己移動的距離，但每少 1 米就要再承受 1 點無法避免的衝擊或嚴重傷害（由你選擇）。<br>閃鞘・一風</p>
 <p>前置：處於 C 級七夜體術身法下<br>價格：18xp<br>動作：整輪動作<br>消耗：無<br>描述：你瞬間消失在敵人的眼前，幾乎在同一時間出現在他的面前，在他的驚訝和慌亂中，輕易的穿透他的防禦。<br>被動：拌摔檢定獲得 3DP 修行加值<br>主動：以一個整輪動作，指定一個距離你不超過你移動速度一半的目標，你可以瞬間移動到其身前，這視爲一次傳送，然後發動一次接觸攻擊。這次攻擊中，人物視爲處於隱形狀態，但是任何偵測手段都可以識破此隱形。本次接觸攻擊不造成傷害，若成功命中，則進行摔絆檢定，對方的沉着每比你的敏捷低 1 點，則你在拌摔上可以獲得 1DP 的招式加值。若對方失敗，則他在倒地的同時受到等於失敗數的傷害，並且他受到等於失敗數的眩暈點數，強韌豁免。<br>進化：<br>前置：處於 B 級七夜體術身法下<br>價格：20XP<br>效果：現在被摔絆的目標若其失敗數大於其體積，則將震懾 1 輪。並且目標倒地的同時對周圍半徑其體積 / 米內的除其自己和你以外的所有目標造成相當於其失敗數的範圍嚴重傷害，反射豁免。<br>閃走・六兔</p>
@@ -88,7 +97,53 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s23-A-級七夜體術">A 級七夜體術</h2>
 <p>價格：A+8000<br>動作：迅捷動作<br>消耗：5 點意志力<br>持續：耐力值 *4 輪<br>被動：潛行技能再次提升一級，最高不超過 15 。<br>主動：基礎移動速度增加 40 米，並且你的攻擊檢定獲得 16DP 速度加值，防禦增加 16 點閃避加值。（取代 B 級的數據）<br>你攻擊任何特定部位時不再受到特定部位減值。<br>你 B 級的措手不及能力提升至 A 級。<br>你在進行對抗範圍傷害的反射豁免改爲獲得全部敏捷值。<br>你可以在移動的過程中進行穿插進行攻擊，甚至衝鋒後可以繼續移動，移動的總距離不超過你的基礎移動速度。移動範圍中可以包括任意地形（包括牆壁，天花板，管線等），但回合結束的時候必須在穩定的支撐點上，否則就會墜落。<br>如果已經獲得了魂之爆發的能力，那麼在魂之爆發狀態下，所有在移動範圍內，且目的地可明確定位的移動，都視爲傳送，無視非空間屏障性質的阻隔。<br>這是一個身法。<br>閃鞘・迷獄沙門</p>
 <p>前置：處於 A 級七夜體術身法下<br>價格：64xp<br>動作：整輪動作<br>消耗：3 點意志力<br>描述：你的攻擊是如此的緩慢，令人以爲能夠輕易躲開。然而，刀光閃過後，緩緩倒下的，卻又是誰？<br>效果：以一個整輪動作，選擇基礎移動速度一半的範圍內的一個目標並發動一次近戰攻擊。這次攻擊視爲衝鋒攻擊，但不獲得衝鋒的好處和壞處。針對目標，你進行兩次攻擊檢定，並取較高的一次作爲傷害結果，並且將另一次檢定成功數的一半作爲附加成功加入其中。你的攻擊看似緩慢，但其實已經達到了三次元下的極限。針對本次攻擊，你七夜體術帶來的措手不及能力提升至 S 級。<br>極死・七夜</p>
-<p>前置：處於 A 級七夜體術身法下<br>價格：64xp<br>動作：整輪動作或反射動作<br>消耗：3 點意志力<br>描述：接下對手攻擊後 , 擲出手中的武器同時瞬間躍到對手的頭上。防備武器的話頭就會被扭斷 , 防備頭頂的話就會被武器射中。無論如何也無法防禦的必殺技。<br>效果：本招式有兩種啓動方法。<br>第一種情況爲，當你進行格擋時受到攻擊，若對方造成的傷害低於你的格擋防禦值，並且對方距離你不超過你的感知值 *1 米，則你可以反射動作發動此招式。你不受到本次傷害，然後啓動本招式。<br>第二種情況爲整輪動作啓動。<br>啓動後，你進行一個跳躍檢定，若成功數足以使人物跳過目標生物，則你可以完整的使用此招式，否則只能對對方發動一次普通的投擲攻擊（若你沒有投擲物，則本次攻擊無法發動）。<br>完整的使用本招式，你發動 2 次攻擊，一次遠程投擲攻擊，一次近戰攻擊。你進行敏捷 + 躲藏（隱藏）檢定，目標以感知 + 調查（聆聽）或者感知 + 調查（偵查）進行對抗，若其失敗。則只能選擇防守這 2 次攻擊中的一次。針對另一次的攻擊失去基礎防禦，閃避防禦和格擋防禦。<br>針對肉搏攻擊，你在之前的跳躍檢定上獲得的每個成功，能夠爲你的肉搏檢定額外增加 1DP 招式加值。<br>針對投擲攻擊，由於絕大的速度和衝擊力，獲得 3 點高速優勢和【眩暈】特性，並且獲得傳奇力量和傳奇敏捷取低者 *2 的招式加值。需要注意的是，若你手中沒有可投擲物，則本次攻擊無法發動。<br>在判定上這視爲兩次攻擊，但是同時發生。</p>
+<p>前置：處於 A 級七夜體術身法下<br>價格：64xp<br>動作：整輪動作或反射動作<br>消耗：3 點意志力<br>描述：接下對手攻擊後 , 擲出手中的武器同時瞬間躍到對手的頭上。防備武器的話頭就會被扭斷 , 防備頭頂的話就會被武器射中。無論如何也無法防禦的必殺技。<br>效果：本招式有兩種啓動方法。<br>第一種情況爲，當你進行格擋時受到攻擊，若對方造成的傷害低於你的格擋防禦值，並且對方距離你不超過你的感知值 *1 米，則你可以反射動作發動此招式。你不受到本次傷害，然後啓動本招式。<br>第二種情況爲整輪動作啓動。<br>啓動後，你進行一個跳躍檢定，若成功數足以使人物跳過目標生物，則你可以完整的使用此招式，否則只能對對方發動一次普通的投擲攻擊（若你沒有投擲物，則本次攻擊無法發動）。<br>完整的使用本招式，你發動 2 次攻擊，一次遠程投擲攻擊，一次近戰攻擊。你進行敏捷 + 躲藏（隱藏）檢定，目標以感知 + 調查（聆聽）或者感知 + 調查（偵查）進行對抗，若其失敗。則只能選擇防守這 2 次攻擊中的一次。針對另一次的攻擊失去基礎防禦，閃避防禦和格擋防禦。<br>針對肉搏攻擊，你在之前的跳躍檢定上獲得的每個成功，能夠爲你的肉搏檢定額外增加 1DP 招式加值。<br>針對投擲攻擊，由於絕大的速度和衝擊力，獲得 3 點高速優勢和<span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>特性，並且獲得傳奇力量和傳奇敏捷取低者 *2 的招式加值。需要注意的是，若你手中沒有可投擲物，則本次攻擊無法發動。<br>在判定上這視爲兩次攻擊，但是同時發生。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

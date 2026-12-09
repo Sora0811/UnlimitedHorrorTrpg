@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -42,6 +51,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>海虎爆破拳（招式 . 拳法）<br>海虎白軍浪自創的拳法。電磁強者力量專用的武術，也可消耗雙倍的內力推動<br>氣灌雙拳<br>D+1000<br>當電磁力池還沒有空或內力至少還有 5 點時，天生武器的傷害提升 1 點。<br>同時，每支付 1 點能量，在肉搏時獲得 2DP 招式加值，上限爲你的耐力/力量的附加成功。<br>C+2000<br>只要電磁力能量池不低於 5 ，內力不低於 10 ，則天生武器的傷害再提升1點。同時可以忽略 2 點傷害減免。<br>並且你可以將能量凝結成勁轟入對手體內，並爆破製造傷害。<br>當你對敵方進行了一次成功的肉搏攻擊（確實造成了傷害）後，花費3點能量，可以以自由動作在對方體內埋下一道不穩定的能量，在回合結束時爆發出來，並直接造成相當於你攻擊時天生武器傷害的傷害。此傷害無視敵方的防禦、護甲，以及對身體內部無保護的 DR<br>B+4000<br>天空爆破拳<br>使用天空爆破拳時獲得增幅方法，需要一個移動動作啓用，啓動時，選擇每次攻擊時消耗的電磁力數。消耗的電磁力上限爲你生理系屬性最多的那個的附加成功數。持續一個場景，每次攻擊時都要消耗你選擇的那個數的電磁力，若電磁力不夠則強行停止。<br>啓動後如同電磁推動般爲近戰進行強化，每 1 點電磁力提升 1 點天生武器傷害，攻擊命中後額外造成相當於你天生武器傷害的嚴重傷害，這是內傷，這 1 點內傷不計算你的傷害上限中，同時無視傷害減免能力。目標耐力上的每 1 點自動成功數則將該數值降低 1 點。同時，目標會因爆破而後退 1 米（可以力量對抗， 1 點傷害 1 米，每 1 米 =DC1 ），若超過目標的體積，則目標倒地。<br>天空爆破拳每場戰鬥的使用次數不能多於肉搏技能等級，除非肉搏技能提升，否則這是永久性質的。</p>
 <h2 id="s2-A-級-6000">A 級 +6000</h2>
 <p>海虎爆破拳<br>" 利用身體各部穴道、氣門和發力點，就是海虎爆破拳力量的重點。共千百種不同的組合，使出的拳就能產生着不同的爆破效果。但要剎那間便能做到這極強的境界不但困難，還會浪費時間。 "<br>" 所以在實戰之時，可沒必要思想那麼多。 ... 只要把拳的意識融於體內。 "<br>" 跟着，便他媽的發拳轟下去就是 !"<br>現在這拳法叫做海虎爆破拳。<br>你現在以迅捷動作啓動，同時，你現在造成的內傷在治療時按照惡性傷害治療。並且每造成 1 點內傷會對目標造成 1 點生理屬性傷害，順序爲力量，敏捷，耐力，當傷害被治療時，該生理屬性傷害一同被治療。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

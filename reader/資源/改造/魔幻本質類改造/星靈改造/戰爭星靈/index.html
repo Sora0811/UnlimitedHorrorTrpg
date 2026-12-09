@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -48,7 +57,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s5-C級">C級</h2>
 <p>價格：C+1000<br>屬性：力量+3，耐力+3<br>技能樹：開啓戰爭星靈C級技能樹<br>特性：加值轉換，戰爭神力<br>特殊：無<br>描述：偉大的英雄爬上了巨神峯之巔，然後被賜予了神力<br>加值轉換：此等級的本改造獲得的屬性加值爲增強加值</p>
 <h3 id="s6-戰爭神力">戰爭神力</h3>
-<p>你的肉身被戰爭星靈改造，你增加3點天生防禦，並且獲得基於天生防禦的【防彈】。</p>
+<p>你的肉身被戰爭星靈改造，你增加3點天生防禦，並且獲得基於天生防禦的<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>。</p>
 <h2 id="s7-B級">B級</h2>
 <p>價格：B+2000<br>屬性：力量+4，耐力+4<br>技能樹：無<br>特性：加值轉換，聖盾庇佑，星靈本質<br>特殊：由於沒有技能樹，額外獲得1個特性<br>描述：戰爭星靈已經注入了你的肉體，你已經懂得如何使用這力量了<br>加值轉換：此等級的本改造獲得的屬性加值爲增強加值</p>
 <h3 id="s8-聖盾庇佑">聖盾庇佑</h3>
@@ -60,12 +69,58 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s11-戰爭之王">戰爭之王</h3>
 <p>你對於戰鬥的技藝已經出神入化，你D級選擇的技能檢定現在變爲【8加骰】，你的每次攻擊都會使目標額外受到你傳奇力量點/物理嚴重傷害，在視覺上體現爲目標每次都無法完全招架你的攻擊。</p>
 <h3 id="s12-墮天一擊">墮天一擊</h3>
-<p>一場景一次，以一個整輪動作啓動，消耗7點意志力，你 蓄積力量騰空而起，你跳躍至你上方傳奇力量<em>50米處，你於你敏感範圍內選擇一個點，你在一輪之後墜落至此處，將你傳奇力量</em>10米內的地形變爲困難地形，你進行一次近戰白刃/肉搏取高的攻擊檢定，造成檢定成功數/點範圍嚴重傷害，本次攻擊視爲衝鋒攻擊，會如常獲得衝鋒加值，但是不會降低你的基本防禦，並且帶有【高速12】的特性，範圍內所有目標以反射豁免，受到差值嚴重物理傷害與不可豁免的你傳奇力量值的惡性傷害，受到傷害的目標需要進行一次 敏捷+運動（平衡感）或力量+運動（平衡感）檢定，DC爲你造成的傷害，檢定失敗則會被擊倒。<br>在視覺上呈現爲，你 蓄積力量騰空而起，隨後一道耀眼的流星之光向下劃破天際，你披掛着星光，毀滅了這個區域。</p>
+<p>一場景一次，以一個整輪動作啓動，消耗7點意志力，你 蓄積力量騰空而起，你跳躍至你上方傳奇力量<em>50米處，你於你敏感範圍內選擇一個點，你在一輪之後墜落至此處，將你傳奇力量</em>10米內的地形變爲困難地形，你進行一次近戰白刃/肉搏取高的攻擊檢定，造成檢定成功數/點範圍嚴重傷害，本次攻擊視爲衝鋒攻擊，會如常獲得衝鋒加值，但是不會降低你的基本防禦，並且帶有<span class="tref" data-t="高速" data-v="12" role="button" tabindex="0">高速 12</span>的特性，範圍內所有目標以反射豁免，受到差值嚴重物理傷害與不可豁免的你傳奇力量值的惡性傷害，受到傷害的目標需要進行一次 敏捷+運動（平衡感）或力量+運動（平衡感）檢定，DC爲你造成的傷害，檢定失敗則會被擊倒。<br>在視覺上呈現爲，你 蓄積力量騰空而起，隨後一道耀眼的流星之光向下劃破天際，你披掛着星光，毀滅了這個區域。</p>
 <h2 id="s13-戰爭星靈C級技能樹">戰爭星靈C級技能樹</h2>
 <p>長矛投擲</p>
-<p>價格：C+1000<br>動作：標準動作<br>消耗：1點意志力<br>射程：投擲距離<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你已經精通投擲，你對準敵人的心臟，狠狠的將長矛擲向目標。<br>效果：你將手中的武器擲向目標，本次攻擊若打擊特殊部位，則無需承受特殊部位攻擊的減值，你進行一次重武器投擲攻擊檢定，該次攻擊檢定額外獲得8點招式加值，並額外獲得【回力】【高速8】【貫穿】特性。<br>聖盾打擊</p>
+<p>價格：C+1000<br>動作：標準動作<br>消耗：1點意志力<br>射程：投擲距離<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你已經精通投擲，你對準敵人的心臟，狠狠的將長矛擲向目標。<br>效果：你將手中的武器擲向目標，本次攻擊若打擊特殊部位，則無需承受特殊部位攻擊的減值，你進行一次重武器投擲攻擊檢定，該次攻擊檢定額外獲得8點招式加值，並額外獲得<span class="tref" data-t="回力" data-v="" role="button" tabindex="0">回力</span><span class="tref" data-t="高速" data-v="8" role="button" tabindex="0">高速 8</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性。<br>聖盾打擊</p>
 <p>價格：C+1000<br>動作：整輪動作<br>消耗：1點意志力<br>射程：接觸<br>目標：一個目標<br>範圍：見下<br>持續：立即<br>描述：你高高躍起，將手中的武器或盾牌狠狠的拍打在敵人的腦袋上。<br>效果：你對一個目標進行衝鋒，但是不獲得衝鋒帶來的好處和壞處。當你移動到可以觸及到目標的時候，你進行一個跳躍檢定，隨後你對目標發起一次近戰白刃攻擊，本次攻擊獲得相當於跳躍檢定成功數/點增強加值。<br>本次攻擊不會造成傷害，而是對目標造成相當於原本造成傷害數/點可疊加的眩暈點數，強韌豁免。<br>穿心攻（長）擊（矛）</p>
 <p>價格：C+1000<br>動作：標準動作<br>消耗：1點意志力<br>射程：以自己爲中心<br>目標：範圍內所有敵對目標<br>範圍：半徑力量/米的120度錐形範圍<br>持續：立即<br>描述：你揮動手中的利器，狠狠的刺穿前方的所有敵人<br>效果：你對前方所有目標分別進行三次近戰白刃攻擊，這些近戰白刃攻擊你獲得8DP招式加值，然後針對每個目標， 這三次攻擊視作一次攻擊，同時每攻擊一人則會承受2DP無名減值。<br>同時，若該目標沒有完好生命，則最差的生命值爲惡性傷害，則你針對該目標的攻擊檢定，每有1個10，則可以再額外獲得1個加骰（若你無法獲得加骰，則本能力則無法生效）。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

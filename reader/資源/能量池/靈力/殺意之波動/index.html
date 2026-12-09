@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -76,6 +85,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s8-意志-DC">意志 DC</h2>
 <p>12<br>“瞬獄殺”的真正形態就是圍繞全身的殺意之波動瞬間化爲實質，將對手行動徹底封住，然後，對手就只能眼睜睜地看着豪鬼將無數的波動之力送進自己的身體，然後爆發。<br>發動後，你進行一次近戰接觸攻擊。若命中，則對方視爲被你封入無盡殺意塑出的黑暗當中，可以立即對目標再發動一次近戰接觸攻擊，本次攻擊減去上一次的成功數，直至沒有丟出成功爲止，並且傷害上限上會失去屬性的調整值。<br>這種傷害同時作用於敵人的肉體與靈魂，普通的物理傷害吸收以及傷害減免無法對其作用，只有全傷害吸收和傷害抵消才能減少它的傷害。<br>在你每造成一次傷害之後，敵人可以選擇消耗 1 點意志，進行一次反射檢定。如果檢定結果大於接觸攻擊成功數的檢定，則視爲從你的封鎖中成功脫離，使你無法繼續製造傷害。<br>瞬獄殺全程製造的傷害在最後一起結算，你在啓動瞬獄殺時每有 2 點殺意，每次接觸攻擊的 DP+1 ，傷害上限 +1 。</p>
 <p>特殊：你在攻擊結束後，場景內所有人都會看到你背上出現一個粗曠狂野的漢字，比如【天】【神】【鬼】【龍】【滅】，由你自行指定。<br>增幅：起始 DC 每提高 2 點，你的傷害上限 +1 ，上限爲你的力量 / 敏捷取高。<br>狂氣之鬼<br>A+5500<br>這是一個被動技能。<br>當你購買本技能之後，你在化身爲戰鬼狀態時，你依然保有你的控制權。<br>並且你每有 2 點殺意值，你就可以忽略 1 點影響心靈的不良狀態點數。<br>同時，在戰鬼狀態下，你的殺意值已經填滿你當前的殺意槽後你依然可以使用靈力或者殺意能力。但是，若你的殺意值已經超過你最大殺意槽後，你將無法使用靈力或者殺意能力，如同靈感疲勞一般。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

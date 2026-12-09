@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -58,7 +67,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s8-盾牌基礎屬性">盾牌基礎屬性</h3>
 <p>武器傷害 2L ，基礎射程和最大射程爲（感知 + 操控） *10 米。</p>
 <h3 id="s9-盾牌特殊屬性">盾牌特殊屬性</h3>
-<p>【幽冥】</p>
+<p><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></p>
 <h3 id="s10-靈力武器">靈力武器</h3>
 <p>本武器只能創造者使用，扔出後直接消失。</p>
 <h3 id="s11-防禦加強">防禦加強</h3>
@@ -69,7 +78,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：D+500<br>動作：迅捷動作</p>
 <h3 id="s13-啓動-DC">啓動 DC</h3>
 <p>3</p>
-<p>射程：無<br>目標：自身<br>範圍：無<br>持續：一場景<br>描述：你將靈波覆蓋在手上，形成如爪形的靈質護手。<br>效果：你的天生武器獲得【幽冥】特性。你可以隨時釋放靈波，這是一個標準動作，若你如此作， 120 度錐形範圍，長度感知值 /1 米的錐形範圍內的所有目標進行意志豁免檢定， DC 爲你的靈力啓動檢定的成功數，若其失敗，則目盲一輪。然後你光榮之手的持續時間立即結束。<br>增幅：每提升3 點 DC ，則你的天生武器傷害增加 1L 。</p>
+<p>射程：無<br>目標：自身<br>範圍：無<br>持續：一場景<br>描述：你將靈波覆蓋在手上，形成如爪形的靈質護手。<br>效果：你的天生武器獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。你可以隨時釋放靈波，這是一個標準動作，若你如此作， 120 度錐形範圍，長度感知值 /1 米的錐形範圍內的所有目標進行意志豁免檢定， DC 爲你的靈力啓動檢定的成功數，若其失敗，則目盲一輪。然後你光榮之手的持續時間立即結束。<br>增幅：每提升3 點 DC ，則你的天生武器傷害增加 1L 。</p>
 <hr>
 <h2 id="s14-瞬步">瞬步</h2>
 <p>價格：D+500<br>動作：迅捷動作</p>
@@ -106,7 +115,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：C+1000<br>動作：標準動作</p>
 <h3 id="s29-啓動-DC">啓動 DC</h3>
 <p>4</p>
-<p>射程：見下<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：將意志凝聚在指尖，形成高壓的靈力彈攻擊敵人。<br>效果：發射靈丸是一個遠程投擲攻擊，但是運動上的專業爲射擊。基本射程 10 米，無視目標的天生防禦。你可以用感知屬性代替敏捷屬性進行攻擊判定。傷害上限爲武器傷害 *2+ 運動技能等級，發射出去的靈丸體積爲 1 。<br>靈丸的武器傷害爲 4L ，擁有【 9 加骰】【幽冥】特性，命中造成嚴重純能量傷害。</p>
+<p>射程：見下<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：將意志凝聚在指尖，形成高壓的靈力彈攻擊敵人。<br>效果：發射靈丸是一個遠程投擲攻擊，但是運動上的專業爲射擊。基本射程 10 米，無視目標的天生防禦。你可以用感知屬性代替敏捷屬性進行攻擊判定。傷害上限爲武器傷害 *2+ 運動技能等級，發射出去的靈丸體積爲 1 。<br>靈丸的武器傷害爲 4L ，擁有【 9 加骰】<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性，命中造成嚴重純能量傷害。</p>
 <p>增幅：每提升2 點 DC ，則靈丸的武器傷害增加 1 點，同時每因此增加 2 點武器傷害，靈丸的體積增加 2 點。</p>
 <hr>
 <h2 id="s30-靈光劍">靈光劍</h2>
@@ -115,7 +124,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>4</p>
 <p>射程：無<br>目標：自身<br>範圍：無<br>持續：一場景<br>效果：你創造一把靈光劍：</p>
 <h2 id="s32-靈光劍">靈光劍</h2>
-<p>分類：長劍<br>體積：3<br>基本武器屬性：武器傷害 4L<br>特殊武器屬性：【能量武器】【幽冥】</p>
+<p>分類：長劍<br>體積：3<br>基本武器屬性：武器傷害 4L<br>特殊武器屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></p>
 <h3 id="s33-靈力武器">靈力武器</h3>
 <p>本武器只能創造者使用，扔出後直接消失。</p>
 <h3 id="s34-擊破">擊破</h3>
@@ -143,6 +152,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>射程：決心 *1 米<br>目標：一處面積不大於 50 平方米的房屋<br>範圍：無<br>持續：1 天<br>描述：“這個房間 ~ 出不去啦 ~ ”<br>你雙手結五芒星印，將房間以靈力封鎖，使其呈現出莫比烏斯環效果，你打開門，打開窗，從任何地方離開都會在最終回到這裏打轉。你甚至會情不自禁的認爲――這一定是打開的方式不對。</p>
 <p>效果：你進行一次意志檢定，之後位於該房屋內的所有單位必須通過一個 DC 等同於你該次檢定成功數的意志檢定，若其該次檢定未通過，除非該房屋被嚴重破壞（通常指該空間的結構值減少超過一半，具體可由 ST 裁定），否則其在持續時間內無法以任何方式離開該房間，這是一個 C 級詛咒效果。此外，受到本能力影響的敵人不會主動針對該房屋進行攻擊，在劇情上表現爲他們完全想不到可以透過破壞房屋來離開這個房間，這是一個 B 級影響心靈的效果。<br>在施展本招式時你可以同時進行一次敏捷 + 手上功夫檢定來掩飾該行爲，能夠感知到你的目標可以以感知 + 調查檢定對抗，若其勝出則可以發現你施展了本招式，否則其不會發現你施展了本招式。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -55,7 +64,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s8-強化-天使降臨">強化 - 天使降臨</h3>
 <p>人物的血統更加適應天使的力量，他已經可以把更多的天使之力運用到戰鬥中去了。<br>但是純粹的強大力量反而讓人感覺不堪重負。現在，你在召喚天使降臨時，需要再消耗 1 點意志力，並且在天使降臨結束後，你受到的衝擊傷害變爲嚴重傷害。<br>身爲最強天使的米迦勒專注於肉體的強大和個人的武力。<br>在降臨時，人物的力量改爲增加 3 點內在加值，耐力改爲增加 3 點內在加值。<br>人物每回合額外獲得一個迅捷動作。</p>
 <h3 id="s9-天使祝福">天使祝福</h3>
-<p>每場景一次，當人物 即使身處困境也不放棄（比如身受重傷但是依然拔劍與一名罪犯對轟，或者在極端的險境飢渴難耐達到極點但依然堅持求生）或者與黑暗生物進行作戰時，你可以選擇以下 3 個效果中的一個：<br>1. 獲得 2 倍於血統等級的偏斜防禦直到場景結束。如果人物穿着盔甲，則盔甲特殊屬性額外獲得【防彈】【防能量武器】的特性，直至場景結束。<br>2. 你的攻擊額外獲得【神聖】屬性，並且如果你的攻擊已經具備【神聖】屬性，則其命中後，對目標額外造成相當於你血統等級的神聖傷害。同時你的武器傷害增加相當於血統等級的數值，直至場景結束。<br>3. 回覆等同於耐力值的衝擊傷害，或者一半的嚴重傷害，或者傳奇耐力點 / 惡性傷害。<br>而當人物拋棄同伴進行逃跑，並且使用辱罵聖子、聖母、聖靈（“我艹這鬼老天”也算）的話語時，米迦勒會剝奪天使降臨帶來的一切好處。直到他進行了一次持續 1 個小時以上的懺悔。</p>
+<p>每場景一次，當人物 即使身處困境也不放棄（比如身受重傷但是依然拔劍與一名罪犯對轟，或者在極端的險境飢渴難耐達到極點但依然堅持求生）或者與黑暗生物進行作戰時，你可以選擇以下 3 個效果中的一個：<br>1. 獲得 2 倍於血統等級的偏斜防禦直到場景結束。如果人物穿着盔甲，則盔甲特殊屬性額外獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>的特性，直至場景結束。<br>2. 你的攻擊額外獲得<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span>屬性，並且如果你的攻擊已經具備<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span>屬性，則其命中後，對目標額外造成相當於你血統等級的神聖傷害。同時你的武器傷害增加相當於血統等級的數值，直至場景結束。<br>3. 回覆等同於耐力值的衝擊傷害，或者一半的嚴重傷害，或者傳奇耐力點 / 惡性傷害。<br>而當人物拋棄同伴進行逃跑，並且使用辱罵聖子、聖母、聖靈（“我艹這鬼老天”也算）的話語時，米迦勒會剝奪天使降臨帶來的一切好處。直到他進行了一次持續 1 個小時以上的懺悔。</p>
 <h2 id="s10-B-級">B 級</h2>
 <p>價格：B+3600<br>屬性：11 點屬性自由分配（單屬性上限不能超過 4 ）<br>特性：屬性自由分配，強化 - 天使之羽，強化 - 天使降臨。<br>技能樹：無<br>特殊：由於缺少技能樹，額外獲得 3 點屬性。</p>
 <h3 id="s11-強化-天使之羽">強化 - 天使之羽</h3>
@@ -78,6 +87,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>通過天使之力的反覆灌注，天使之羽也變得越來越強大。<br>現在羽毛會主動幫助人物修復身體，人物平時即獲得 3 點快速醫療。<br>引爆天使之羽後，快速醫療變爲 8 ，持續一個場景。</p>
 <h2 id="s20-強化-天使降臨">強化 - 天使降臨</h2>
 <p>你在召喚天使降臨時，改爲消耗 7 點意志力，人物變得神勇善戰宛如天使真身。<br>在降臨時，人物的力量改爲增加 8 點內在加值，敏捷改爲增加 6 點內在加值，耐力改爲增加 8 點內在加值，感知改爲增加 6 點內在加值。<br>人物 A 級獲得的標準動作變爲獲得一個全回合動作。<br>同時人物對力量和戰鬥的感受，已經從最初的簡單依賴天使之力，轉變成了自己的戰鬥風格。當人物進行攻擊時，天界之炎回應人物與天使的共鳴纏繞到武器之上。若攻擊成功命中，則額外造成相當於人物傳奇沉着的惡性傷害。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

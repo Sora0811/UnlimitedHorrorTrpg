@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -45,7 +54,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>增幅：在施展本能力時，你可以同時使用或取下列方式之一增幅本能力：<br>1。每額外支付2點精神力，你便可以在該次意志檢定中獲得1個附加成功。<br>2。額外支付3點精神力，隨後將目標改爲“不超過你傳奇決心*1名目標”。<br>3。每額外支付5點精神力，本能力的影響心靈效果等級便提升1級。</p>
 <hr>
 <h2 id="s3-靈魂之矛">靈魂之矛</h2>
-<p>價格：B+2000<br>動作：標準<br>消耗：5 點精神力<br>規則：無<br>射程：意志值 * 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你能凝聚你的意志，化爲射穿對手精神的利矛。<br>效果：你進行一次遠程投擲攻擊檢定，你以精神力凝結出一支投擲用的標槍，該標槍武器傷害視爲 10L ，擁有【魔法】【幽冥】特性，根據你的需要獲得【重投擲武器】或者【輕投擲武器】特性，並且該標槍造成精神嚴重傷害。<br>若本技能成功造成傷害，則目標進行一次意志豁免， DC 爲所受到的傷害，若其失敗，則受到差值的失速點數，並且其攻擊檢定受到相當於差值的 DP 無名減值。<br>同時，若本技能成功命中，則會立即召喚出一個分身。<br>你的分身擁有本體的所有能力，由你控制，分身召喚時的狀態與你自身相同（生命值等，只計算角色身上的惡性部分），若你身上擁有有持續時間的效果，分身不繼承這些效果，若分身消耗任何能量池，則消耗的爲本體的。針對有消耗次數的能力，分身與本體共佔次數上限，同時分身的裝備都是通過精神力投影的，這些物品的被動效果已經在分身上體現，無法穿脫，所有消耗點數或者消耗能量無法使用，由於消耗品無法被投影，所以召喚出的分身無法繼承，持有，使用和複製消耗品，分身無法使用主神手錶的任何功能（包括插件），同時分身也無法啓動任何主動消耗動作的技能（招式，技藝，法術等）。分身在召喚出來後可以立即獲得一個標準動作，分身只有一條惡性生命槽，若生命值被打滿直接死亡，對分身造成的任何傷害皆爲惡性傷害。分身有自己的迅捷動作，移動動作與標準動作。當分身施展任何擁有持續時間的能力時，當分身消失時，這些能力立即結束。當分身攻擊時，分身最終造成的傷害（計算傷害減免等所有後）變爲原本的 1/4 ，最低爲 1 。<br>本能力帶來的失速點數，無名減值以及分身只能存在 1 輪，在你輪的結束時全部消失。分身死亡，消失，驅散等情況下，不會觸發任何死亡才能觸發的能力，哪怕該能力爲被動能力。</p>
+<p>價格：B+2000<br>動作：標準<br>消耗：5 點精神力<br>規則：無<br>射程：意志值 * 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你能凝聚你的意志，化爲射穿對手精神的利矛。<br>效果：你進行一次遠程投擲攻擊檢定，你以精神力凝結出一支投擲用的標槍，該標槍武器傷害視爲 10L ，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性，根據你的需要獲得<span class="tref" data-t="重投擲武器" data-v="" role="button" tabindex="0">重投擲武器</span>或者<span class="tref" data-t="輕投擲武器" data-v="" role="button" tabindex="0">輕投擲武器</span>特性，並且該標槍造成精神嚴重傷害。<br>若本技能成功造成傷害，則目標進行一次意志豁免， DC 爲所受到的傷害，若其失敗，則受到差值的失速點數，並且其攻擊檢定受到相當於差值的 DP 無名減值。<br>同時，若本技能成功命中，則會立即召喚出一個分身。<br>你的分身擁有本體的所有能力，由你控制，分身召喚時的狀態與你自身相同（生命值等，只計算角色身上的惡性部分），若你身上擁有有持續時間的效果，分身不繼承這些效果，若分身消耗任何能量池，則消耗的爲本體的。針對有消耗次數的能力，分身與本體共佔次數上限，同時分身的裝備都是通過精神力投影的，這些物品的被動效果已經在分身上體現，無法穿脫，所有消耗點數或者消耗能量無法使用，由於消耗品無法被投影，所以召喚出的分身無法繼承，持有，使用和複製消耗品，分身無法使用主神手錶的任何功能（包括插件），同時分身也無法啓動任何主動消耗動作的技能（招式，技藝，法術等）。分身在召喚出來後可以立即獲得一個標準動作，分身只有一條惡性生命槽，若生命值被打滿直接死亡，對分身造成的任何傷害皆爲惡性傷害。分身有自己的迅捷動作，移動動作與標準動作。當分身施展任何擁有持續時間的能力時，當分身消失時，這些能力立即結束。當分身攻擊時，分身最終造成的傷害（計算傷害減免等所有後）變爲原本的 1/4 ，最低爲 1 。<br>本能力帶來的失速點數，無名減值以及分身只能存在 1 輪，在你輪的結束時全部消失。分身死亡，消失，驅散等情況下，不會觸發任何死亡才能觸發的能力，哪怕該能力爲被動能力。</p>
 <p>增幅：可以同時或者選擇下列方式之一增加本異能。</p>
 <ul>
 <li>1. 每額外支付 1 點精神力，可以提升一倍射程。</li>
@@ -98,6 +107,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s14-心靈鏈接">心靈鏈接</h2>
 <p>價格：B+2000<br>動作：見下<br>消耗：5 點精神力<br>規則：無<br>射程：見下<br>目標：一個目標<br>範圍：無<br>持續：永久，至解消，如果施術者失去意識則效果暫時中止<br>效果：選擇一個目標後，你們雙方需要花費 24 小時的時間來建立彼此的心靈鏈接，這 24 小時內需要雙方專注，專注時不得進行其他任何行動，若採取了其他的行動，則視爲打斷，需要重新鏈接。<br>鏈接成功後，你創造出與目標之間的心靈鏈接。你們可以通過該鏈接進行心靈溝通，即使並無共通語言。鏈接被建立後，便沒有任何距離限制 ( 不過仍然不能跨越空間作用 ) 。<br>所有處於鏈接中的目標可以共享所有鏈接中人的視覺、聽覺、味覺或嗅覺。比如，你可以看到其他人能夠看到的東西，或者聽到他聽到的，或嚐到他嚐到的等等。鏈接中的任何人使用偵查檢定時，可以使用其中最高人的相關檢定。並且所有人獲得全局視野，鏈接中的任何人受到多次攻擊不會承受防禦減值。<br>他看到的聽到的，依然是他看到的聽到的，這可以視爲你擁有視野線，但是你依然需要效果線才能施展某些能力，你可以通過其他人的視野來施展某些只要看到就可以施展的能力。<br>被連接的感官可被其他異能或物品增強，這將帶給你加強後的感官。如果鏈接中的任何一個人受到感官類型的攻擊，比如凝視攻擊，目眩點數，耳鳴點數等，則所有人也會成爲其目標。<br>所有處於鏈接中的人可以無視距離，無視條件心靈溝通。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

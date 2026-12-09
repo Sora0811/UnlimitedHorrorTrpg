@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -47,11 +56,57 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s4-硬直">硬直</h2>
 <p>所有四天王格鬥技均會增加敵人的硬直值。</p>
 <h3 id="s5-計算">? 計算</h3>
-<p>硬直值 = 人物防禦。破甲、破魔或任何破除防禦及無視防禦的效果正常生效。例： A 角色基礎防禦 3 閃避防禦 3 洞察防禦 3 盔甲防禦 4 ，則硬直值爲 13 ； B 角色的天生武器有【破甲 4 】特性，則 A 角色硬直值下降爲9； C 角色的攻擊有【措手不及】特性，則 A 角色硬直值下降爲 7 。</p>
+<p>硬直值 = 人物防禦。破甲、破魔或任何破除防禦及無視防禦的效果正常生效。例： A 角色基礎防禦 3 閃避防禦 3 洞察防禦 3 盔甲防禦 4 ，則硬直值爲 13 ； B 角色的天生武器有<span class="tref" data-t="破甲" data-v="4" role="button" tabindex="0">破甲 4</span>特性，則 A 角色硬直值下降爲9； C 角色的攻擊有【措手不及】特性，則 A 角色硬直值下降爲 7 。</p>
 <h3 id="s6-累積">? 累積</h3>
 <p>你在使用四天王格鬥技攻擊時每次攻擊成功數都會累積爲硬直值。例： A 角色面對 B 角色的攻擊時硬直值爲 12 （參考上一部分）， B 對 A 發動夜之風后最終成功數爲 3 ，則 A 角色累積 3 點硬直。該攻擊成功數與最終造成傷害無關，不受傷害上限限制。</p>
 <h3 id="s7-效果">? 效果</h3>
 <p>1 回合內硬直值滿的角色陷入硬直狀態，面對陷入硬直狀態的敵人，你可以以迅捷動作發動一次追加攻擊（無論你有幾個迅捷動作，單回合內都只能發動一次追加攻擊），該攻擊僅可使用四天王格鬥技或普通攻擊。 1 回合內未能達成硬直條件，硬直值清零重新計算。<br>無論如何，一個目標單回合僅可產生一次硬直狀態，陷入硬直狀態的敵人防禦不會產生任何變化，但對於追加攻擊無法使用任何防禦附加成功，也不能針對追加攻擊使用反射動作。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -45,7 +54,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>原生體Orphnoch</p>
 <p>價格：D+600<br>屬性：力量＋2 耐力+1 感知＋1<br>能量池：無<br>特性：進化形態（三特性）<br>技能樹：你現在獲得購買D級專屬道具的權限。<br>特殊：由於沒有能量池，額外獲得一個特性<br>描述：覺醒成爲Orphnoch的人已經漸漸的偏離了人類的道路。</p>
 <h4 id="s4-進化形態">進化形態</h4>
-<p>你現在可以用一個移動動作消耗1點意志力變身成爲Orphnoch，持續一個場景或者10分鐘取低，也可以以一個自由動作解除變身，外形選擇一類動物作爲自己的本源，選擇後不可更改，變身後成爲擁有該動物特徵的盔甲形態體表顏色都以灰色爲基調，這象徵着“死亡”及“滅亡”，變化的時候瞳孔會變成灰色，臉上會浮現出相應特性形態的花紋，然後身體出現變化。 你的盔甲位、頭盔位、手套位和鞋部位會被佔用，你 獲得3點天生防禦，你的手部和腿部現在是武器傷害3L的天生武器，獲得基於天生防禦的【防彈】。被你殺死的人會在藍色的火焰中變爲一攤沙子，同樣，在你死亡時你也會粉碎成沙粒，不會留下任何屍體，任何非Orphnoch種族的人看見你的變身形態對你的印象立刻下降一級，最低爲敵對。</p>
+<p>你現在可以用一個移動動作消耗1點意志力變身成爲Orphnoch，持續一個場景或者10分鐘取低，也可以以一個自由動作解除變身，外形選擇一類動物作爲自己的本源，選擇後不可更改，變身後成爲擁有該動物特徵的盔甲形態體表顏色都以灰色爲基調，這象徵着“死亡”及“滅亡”，變化的時候瞳孔會變成灰色，臉上會浮現出相應特性形態的花紋，然後身體出現變化。 你的盔甲位、頭盔位、手套位和鞋部位會被佔用，你 獲得3點天生防禦，你的手部和腿部現在是武器傷害3L的天生武器，獲得基於天生防禦的<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>。被你殺死的人會在藍色的火焰中變爲一攤沙子，同樣，在你死亡時你也會粉碎成沙粒，不會留下任何屍體，任何非Orphnoch種族的人看見你的變身形態對你的印象立刻下降一級，最低爲敵對。</p>
 <h2 id="s5-C級-精英級">C級：精英級</h2>
 <p>價格：C+1200<br>屬性：力量+3 耐力+2 感知+1<br>技能樹：你現在獲得購買C級專屬道具的權限。<br>特性：極速分裂、本能覺醒<br>特殊：無<br>描述：Orphnoch的力量必須要捨棄人心才能完全發揮出來，抹殺自己的人性纔是Orphnoch變強的道路。</p>
 <h3 id="s6-極速分裂">極速分裂</h3>
@@ -55,7 +64,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s8-B級-幹部級">B級：幹部級</h2>
 <p>價格：B+3600<br>屬性：力量+4 耐力+2 感知+2<br>技能樹：你現在獲得購買B級專屬道具的權限。<br>特性：進化形態（三特性）<br>特殊：無<br>描述：現在的的你已經成爲了Orphnoch的幹部一樣的存在，擁有 SMART BRAIN的幸運四葉草級別能力。</p>
 <h3 id="s9-進化形態">進化形態</h3>
-<p>你現在變身的持續時間延長爲一個小時，你的由改造帶來的天生防禦提升至12點；你的天生武器傷害再提升3L，獲得3DR/神兵的傷害減免，並且獲得基於天生防禦的 【防能量武器】 【封閉2】。</p>
+<p>你現在變身的持續時間延長爲一個小時，你的由改造帶來的天生防禦提升至12點；你的天生武器傷害再提升3L，獲得3DR/神兵的傷害減免，並且獲得基於天生防禦的 <span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span> <span class="tref" data-t="封閉" data-v="2" role="button" tabindex="0">封閉 2</span>。</p>
 <h2 id="s10-A級-王之座下">A級：王之座下</h2>
 <p>價格：A+7200<br>屬性：力量+6 耐力+3 感知+3<br>技能樹：你現在獲得購買A級專屬道具的權限。<br>特性：賦予、進化形態（雙特性）<br>特殊：無<br>描述：你接受了 Orphnoch之王的力量，成爲了王座下的守護者，作爲獎勵，王賜予你永生。</p>
 <h3 id="s11-賦予">賦予</h3>
@@ -66,7 +75,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s14-Faiz變身器">Faiz變身器</h3>
 <p>價格：D+500<br>本質：特異本質<br>分類：腰帶<br>體積：2<br>描述：購買者獲得 Faiz Driver和Faiz Phone，Faiz Phone外觀爲黑紅銀配色的翻蓋手機，擁有正常手機的功能。<br>效果：現在使用者可以以一個迅捷動作打開手機按動變身代碼，完成後按“ Enter ”鍵報出“ Standing By！ ”待機，這將消耗一個移動動作。以一個標準動作將手機插入腰帶喊“ 變身 ”將完成植裝。 變身之後你獲得了一個全身甲，它的屬性如下。<br>注：在Orphnoch變身狀態下無法使用本物品，所以補充3D特性</p>
 <h3 id="s15-Faiz裝甲">Faiz裝甲</h3>
-<p>分類：輕甲<br>盔甲基本屬性：盔甲防禦6/6<br>盔甲特殊屬性：【防彈】【防能量武器】【三防】</p>
+<p>分類：輕甲<br>盔甲基本屬性：盔甲防禦6/6<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span></p>
 <h4 id="s16-日神金屬">日神金屬</h4>
 <p>穿戴者獲得2點火焰抗力，一點物理傷害吸收</p>
 <h4 id="s17-光子血液">光子血液</h4>
@@ -74,9 +83,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s18-手機插件">手機插件</h3>
 <p>前提：Faiz變身器<br>價格：D+500<br>本質：特異本質<br>分類：槍<br>體積：1<br>描述：Faiz變身手機可轉換成光束槍Phone Blaster，分兩種光束射擊模式，『Sigle Mode』單發模式和『Burst Mode』連射模式。<br>效果：以一個迅捷動作使手機變形，變爲一把手槍，數據如下。</p>
 <h3 id="s19-Phone-Blaster">Phone Blaster</h3>
-<p>本質：特異本質<br>分類：手槍<br>體積：1<br>前提：需求力量2<br>武器基本屬性：武器傷害5L，破甲2，基本射程100米，<br>武器特殊屬性：【短點射】【長點射】【連射】【能量武器】【無限子彈】</p>
+<p>本質：特異本質<br>分類：手槍<br>體積：1<br>前提：需求力量2<br>武器基本屬性：武器傷害5L，破甲2，基本射程100米，<br>武器特殊屬性：<span class="tref" data-t="短點射" data-v="" role="button" tabindex="0">短點射</span><span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span><span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>【無限子彈】</p>
 <h3 id="s20-深紅電鑽">深紅電鑽</h3>
-<p>前提：Faiz變身器<br>價格：D+1000<br>本質：特異本質<br>分類：裝置<br>體積：1<br>描述：你獲得了一個手電筒一樣的物品，可以將它掛在腰帶上，安裝在對應位置後，按動手機『Enter』鍵進行能量填充，發動音效『Exceed Charge』後，便能使出相應的必殺技。<br>效果：每場景一次，在faiz變身下才能發動，以一個整輪動作發動，將Faiz Pointer裝備在腿上，對自身移動範圍內的一個目標進行一次飛踢，進行肉搏檢定， 在這次攻擊中，你獲得8DP招式加值，並獲得【高速8】，並且這次攻擊最多將相當於天生武器傷害1/2的傷害值轉換爲惡性傷害。</p>
+<p>前提：Faiz變身器<br>價格：D+1000<br>本質：特異本質<br>分類：裝置<br>體積：1<br>描述：你獲得了一個手電筒一樣的物品，可以將它掛在腰帶上，安裝在對應位置後，按動手機『Enter』鍵進行能量填充，發動音效『Exceed Charge』後，便能使出相應的必殺技。<br>效果：每場景一次，在faiz變身下才能發動，以一個整輪動作發動，將Faiz Pointer裝備在腿上，對自身移動範圍內的一個目標進行一次飛踢，進行肉搏檢定， 在這次攻擊中，你獲得8DP招式加值，並獲得<span class="tref" data-t="高速" data-v="8" role="button" tabindex="0">高速 8</span>，並且這次攻擊最多將相當於天生武器傷害1/2的傷害值轉換爲惡性傷害。</p>
 <h2 id="s21-C級專屬道具">C級專屬道具</h2>
 <h3 id="s22-巨大沖擊">巨大沖擊</h3>
 <p>前提：Faiz變身器<br>價格：C+1000<br>分類：單手拳套<br>體積：1<br>描述：你獲得了一個拳套，這個拳套也可以當作一個相機使用，可以將它掛在腰帶上，安裝在對應位置後，按動手機『Enter』鍵進行能量填充，發動音效『Exceed Charge』後，便能使出相應的必殺技。<br>武器基本屬性：提升單手天生武器傷害2L。<br>武器特殊屬性：無<br>效果：每場景一次，在faiz變身下才能發動，以一個整輪動作發動，將拳套安裝在手上，選擇移動範圍內的一個目標，使用穿戴拳套的天生武器進行一次近戰肉搏攻擊檢定，本次攻擊獲得B級接觸攻擊效果，造成成功數 的嚴重傷害與糾纏點數， 對方以強韌豁免糾纏點數 ，糾纏點數可以疊加。</p>
@@ -90,16 +99,16 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>速度：200米 加速度200米 靈活性：普通<br>載員：體積小於等於6駕駛員1，此外可以再搭載1名體積小於等於6的乘員<br>出力：5 機動：5</p>
 <h4 id="s27-火力支援">火力支援</h4>
 <p>機械天馬可以以一個整輪動作變形稱爲一個戰鬥機器人，每輪可以使用一次火力壓制，視爲擁有三級火力手專長，武器屬性如下。</p>
-<p>武器基本屬性：武器傷害6L，破甲2<br>武器特殊屬性：【擊退】【火力壓制】【無限子彈】<br>機動天馬的手把可以抽出當作劍來使用，屬性如下。</p>
+<p>武器基本屬性：武器傷害6L，破甲2<br>武器特殊屬性：【擊退】<span class="tref" data-t="火力壓制" data-v="" role="button" tabindex="0">火力壓制</span>【無限子彈】<br>機動天馬的手把可以抽出當作劍來使用，屬性如下。</p>
 <h3 id="s28-Faiz-Edge">Faiz Edge</h3>
-<p>本質：科技本質<br>分類：長劍<br>體積：2<br>武器基本屬性：武器傷害6L，破甲3<br>武器特殊屬性：【能量武器】</p>
+<p>本質：科技本質<br>分類：長劍<br>體積：2<br>武器基本屬性：武器傷害6L，破甲3<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span></p>
 <h4 id="s29-赤刃斬">赤刃斬</h4>
-<p>每場景一次，在faiz變身下才能發動，以一個整輪動作發動，對自身移動範圍內的一個目標進行一次近戰白刃攻擊，本次攻擊獲得【9加骰】【高速8】以及2點附加成功。</p>
+<p>每場景一次，在faiz變身下才能發動，以一個整輪動作發動，對自身移動範圍內的一個目標進行一次近戰白刃攻擊，本次攻擊獲得【9加骰】<span class="tref" data-t="高速" data-v="8" role="button" tabindex="0">高速 8</span>以及2點附加成功。</p>
 <h2 id="s30-A級專屬道具">A級專屬道具</h2>
 <p>SB-555 T Faiz Blaster</p>
 <p>前提：Faiz變身器<br>價格：A+4000<br>本質：特異本質<br>分類：手提箱<br>體積：3<br>描述：將變身手機插入“SB-555 T Faiz Blaster”，待系統回應發出“Awakening！”提示音後，再次鍵入變身代碼“ 555 ”啓動，變身爲“Faiz・2”。<br>效果：在faiz變身的狀態下可以用一個整輪動作使用 “SB-555 T Faiz Blaster”變爲爆裂形態，全身甲的數據變爲如下。</p>
 <h3 id="s31-Faiz-Blaster裝甲">Faiz Blaster裝甲</h3>
-<p>分類：輕甲<br>盔甲基本屬性：盔甲防禦24/24<br>盔甲特殊屬性：【防彈】【防能量武器】【三防】</p>
+<p>分類：輕甲<br>盔甲基本屬性：盔甲防禦24/24<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span></p>
 <h4 id="s32-爆裂狀態">爆裂狀態</h4>
 <p>穿戴者力量獲得6點器械加值，敏捷獲得6點器械加值。</p>
 <h4 id="s33-超級防護">超級防護</h4>
@@ -109,7 +118,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s35-大炮模式">大炮模式</h4>
 <p>以一個移動動作變換形態，“ SB-555 T Faiz Blaster ”變爲炮形態，持續一輪。屬性如下</p>
 <h3 id="s36-光子破壞炮">光子破壞炮</h3>
-<p>分類：炮<br>武器基本屬性：武器傷害16L，破甲12，基本射程200米<br>武器特殊屬性：【炮擊】【能量武器】【無限子彈】</p>
+<p>分類：炮<br>武器基本屬性：武器傷害16L，破甲12，基本射程200米<br>武器特殊屬性：<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>【無限子彈】</p>
 <h4 id="s37-光子破壞">光子破壞</h4>
 <p>本武器造成傷害爲火焰嚴重傷害。</p>
 <h4 id="s38-炮擊">炮擊</h4>
@@ -122,6 +131,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>使用本武器造成的傷害中，有6點轉化爲惡性傷害。</p>
 <h4 id="s42-伸長">伸長</h4>
 <p>本武器的觸及變爲40米。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

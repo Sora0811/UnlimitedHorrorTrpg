@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -42,7 +51,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>事象兵器<br>爲了對抗黑獸、魔女 Nine 開發的武裝型魔道書。有着通常的武器無法比擬的性能。<br>爲了生產出來需要大量的靈魂、在第一次魔道大戰中犧牲的數百萬的人類的靈魂爲素材而製作的。在暗黑大戰期間魔女 Nine 利用這莫大的犧牲（ Cost ）才製作出來九個。<br>使用者基本上都是爲了追求強大的術式的人，精神力弱小的人就會被事象兵器的意識所侵食 · 破壞，所以說只有擁有堅定意志的持有者纔不會被事象兵器所控制。<br>每一件事象兵器都是獨一無二的存在，因此一個團隊內無法存在兩件相同的事象兵器。<br>如果無特殊描述，事象兵器的技能不能使用其本身以外的武器發動。</p>
 <hr>
 <h2 id="s2-蛇雙-Ouroboros-銜尾蛇">蛇雙· Ouroboros （銜尾蛇）</h2>
-<p>本質：魔幻本質<br>價格：C+1000<br>分類：鞭（概念武裝）<br>前提：需求力量 3 ，需求敏捷 3 ，需求白刃技能 3 ，需求運動技能 3 ，需求意志值 6 點以上<br>描述：蛇形的鏈鎖狀飛行道具、擁有抓住空間的能力。平時收束在異空間中，在使用的時候會自動顯現並纏繞在持有者的身邊。<br>武器基本屬性：武器傷害 8L ，破甲 3 ，破魔 3 ，觸及爲 10+1 米 / 意志值<br>武器特殊屬性：【魔法】</p>
+<p>本質：魔幻本質<br>價格：C+1000<br>分類：鞭（概念武裝）<br>前提：需求力量 3 ，需求敏捷 3 ，需求白刃技能 3 ，需求運動技能 3 ，需求意志值 6 點以上<br>描述：蛇形的鏈鎖狀飛行道具、擁有抓住空間的能力。平時收束在異空間中，在使用的時候會自動顯現並纏繞在持有者的身邊。<br>武器基本屬性：武器傷害 8L ，破甲 3 ，破魔 3 ，觸及爲 10+1 米 / 意志值<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <h3 id="s3-對虛靈武器">對虛靈武器</h3>
 <p>使用本武器可以正常攻擊靈體和虛體。</p>
 <h3 id="s4-蛇剎">蛇剎</h3>
@@ -59,7 +68,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：C+1000<br>使用本武器進行一次白刃攻擊檢定，視爲對觸及內的所有目標造成一次範圍攻擊，反射豁免。若成功對目標造成傷害，則目標受到等同於傷害一半的流血點數。本次攻擊無法結合”蛇剎”。</p>
 <h2 id="s9-裂閃牙">裂閃牙</h2>
 <p>價格：C+1000<br>使用整輪動作對目標進行一次衝鋒攻擊，這次的衝鋒攻擊中的移動視爲使用”蛇剎”進行的移動，表現爲使用“銜尾蛇”拉動身體向目標突進。本次衝鋒攻擊額外獲得等同衝鋒 DP 加值的高速，且若擊中目標之後沒有達到衝鋒距離的極限則可以繼續進行移動，每額外移動 3 米恢復 1 點基礎防禦。<br>術式強化（ OverDrive ） - 【 Jormungandr （世界蛇）】</p>
-<p>價格：A+4000<br>分類：鞭（概念武裝）<br>前提：擁有蛇雙 ·Ouroboros （銜尾蛇）<br>描述：將事象兵器的限制完全解除，顯示出其本來的姿態。“銜尾蛇”的鏈身上會被墨綠色的能量覆蓋，轉變爲大蛇的形狀，同時持有者會被綠色的能量環所纏繞。<br>武器基本屬性：武器傷害 14L ，破甲 8 ，破魔 8 ，【 8 加骰】，觸及爲 10+1 米 / 意志值。<br>武器特殊屬性：【魔法】【幽冥】</p>
+<p>價格：A+4000<br>分類：鞭（概念武裝）<br>前提：擁有蛇雙 ·Ouroboros （銜尾蛇）<br>描述：將事象兵器的限制完全解除，顯示出其本來的姿態。“銜尾蛇”的鏈身上會被墨綠色的能量覆蓋，轉變爲大蛇的形狀，同時持有者會被綠色的能量環所纏繞。<br>武器基本屬性：武器傷害 14L ，破甲 8 ，破魔 8 ，【 8 加骰】，觸及爲 10+1 米 / 意志值。<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></p>
 <h3 id="s10-對虛靈武器">對虛靈武器</h3>
 <p>使用本武器可以正常攻擊靈體和虛體。</p>
 <h3 id="s11-蛇剎">蛇剎</h3>
@@ -75,6 +84,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：A+4000<br>效果：消耗 1 點意志，用蛇鏈套住敵人的脖子進行絞殺，這是一次針對咽喉的部位攻擊且視爲接觸攻擊，無視部位減值，對方須分別進行強韌和意志檢定，以成功較低者對抗這次傷害，若失敗則目標會陷入無法發聲的狀態（其當輪無法使用任何聲音相關的能力，若處於在維持或者專注的聲音相關的能力則立即強制結束），且每失敗一點會使一點嚴重傷害加深一級，並獲得等量的眩暈。</p>
 <h2 id="s15-蛇麟煉翔牙">蛇麟煉翔牙</h2>
 <p>價格：A+4000<br>描述：捕捉到對手之後，大蛇的靈氣會從地面突起將敵人打到空中，給予來回的強力攻擊，最後由巨大的蛇頭一口吞噬。<br>效果：以一個整輪動作，花費 5 點意志，使用標準動作對目標進行一次接觸檢定，若成功造成傷害，則目標以敏捷 / 力量 + 運動（逃脫）對抗傷害數，若失敗，則每差值 1 點，目標向空中擊飛一米，每擊飛 3 米持有者可以使用 1 點意志召喚靈氣再發動一次對目標的白刃攻擊，視爲使用本武器攻擊，但是無法附加技能，同時不計算武器傷害，且至多追加 2 次，這些攻擊全部分別計算攻擊次數。當以上共計全部結束後，你可以對目標再進行一次攻擊，此次攻擊也使用本武器進行攻擊，但是無法附加技能，而武器傷害則變爲之前在空中（ 1/2 次）造成的總傷害數。同時，本次攻擊造成的傷害均爲褻瀆能量傷害。 神帰來 · 大蛇斬頭烈封餓<br>價格：S+8000<br>被動：獲得後，你使用本武器發動的任何技能，可以額外消耗 3 點意志，之後針對該技能造成的傷害會無視目標傷害減免、傷害吸收、能量抗力。同時若目標被殺死。則目標無法以任何方式復活。這是一個 S 級的命運來源效果。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

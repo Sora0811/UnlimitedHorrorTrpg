@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -53,21 +62,67 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s6-神威聖音">神威聖音</h3>
 <p>聖殿騎士以信仰和威權聞名，與聖殿騎士爲敵即與神爲敵，這使聖殿騎士在面對對手時如同獲得神力加持一般以聖言喝止對手，以武勇加速對手的潰敗。聖殿騎士發動攻擊時，受到攻擊的對手防禦上受到相當於聖殿騎士風度的士氣減值；聖殿騎士受到攻擊時，攻擊聖殿騎士的對手在攻擊上受到相當於聖殿騎士感知的士氣減值。</p>
 <h3 id="s7-聖盾">聖盾</h3>
-<p>聖殿騎士持有的具有【格擋】特性的武器，其武器傷害提升相當於傳奇感知的數值，並且在相關判定上視爲體積比原本高等量的數值。</p>
+<p>聖殿騎士持有的具有<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性的武器，其武器傷害提升相當於傳奇感知的數值，並且在相關判定上視爲體積比原本高等量的數值。</p>
 <h3 id="s8-自動防禦">自動防禦</h3>
-<p>當十字軍處於騎乘狀態，並持有具備【格擋】的武器時，十字軍始終視爲處於白刃格擋狀態，並且其格擋防禦值作爲掩蔽加值來加到坐騎的防禦和反射檢定中。</p>
+<p>當十字軍處於騎乘狀態，並持有具備<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>的武器時，十字軍始終視爲處於白刃格擋狀態，並且其格擋防禦值作爲掩蔽加值來加到坐騎的防禦和反射檢定中。</p>
 <h2 id="s9-十字軍技能樹">十字軍技能樹</h2>
 <p>盾擊</p>
-<p>價格：C+1000<br>動作：被動<br>效果：當十字軍處於騎乘狀態時，其使用具備【格擋】特性的武器發動攻擊時，獲得相當於武器體積的 DP 增強加值，並額外具備【暈眩】【威猛】特性，加骰提升一級。並且十字軍還可以將該武器視爲重投擲武器來進行投擲攻擊，並且其獲得【回力】。<br>反射盾</p>
-<p>價格：C+1000<br>動作：標準動作<br>能耗：3 點鬥氣或魔力<br>目標：自身與坐騎<br>範圍：無<br>持續：一個場景<br>效果：當十字軍處於騎乘狀態，並持有具備【格擋】特性的武器時，以一個標準動作消耗 3 點魔力或鬥氣，武器的輪廓向外衍生出廣域光幕，當其或其坐騎受到遠程攻擊時，將武器體積視爲加倍，受到近戰攻擊時，攻擊者受到相當於武器體積的神聖能量嚴重傷害，該傷害並且無視能量抗力，該效果持續一個場景。<br>聖十字攻擊</p>
+<p>價格：C+1000<br>動作：被動<br>效果：當十字軍處於騎乘狀態時，其使用具備<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性的武器發動攻擊時，獲得相當於武器體積的 DP 增強加值，並額外具備【暈眩】<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>特性，加骰提升一級。並且十字軍還可以將該武器視爲重投擲武器來進行投擲攻擊，並且其獲得<span class="tref" data-t="回力" data-v="" role="button" tabindex="0">回力</span>。<br>反射盾</p>
+<p>價格：C+1000<br>動作：標準動作<br>能耗：3 點鬥氣或魔力<br>目標：自身與坐騎<br>範圍：無<br>持續：一個場景<br>效果：當十字軍處於騎乘狀態，並持有具備<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性的武器時，以一個標準動作消耗 3 點魔力或鬥氣，武器的輪廓向外衍生出廣域光幕，當其或其坐騎受到遠程攻擊時，將武器體積視爲加倍，受到近戰攻擊時，攻擊者受到相當於武器體積的神聖能量嚴重傷害，該傷害並且無視能量抗力，該效果持續一個場景。<br>聖十字攻擊</p>
 <p>價格：C+1000<br>動作：全回合動作<br>能耗：3 點鬥氣或魔力<br>射程：接觸範圍<br>目標：單體<br>範圍：無<br>持續：立即<br>效果：十字軍用手中的武器畫出十字型攻擊，這視爲兩次獨立的攻擊，並在每次攻擊中增加相當於十字軍稱號等級的破魔值，若對象是黑暗生物，破魔值翻倍。<br>犧牲</p>
 <p>價格：C+1000<br>動作：標準動作<br>能耗：3 點魔力<br>射程：接觸範圍<br>目標：單體<br>範圍：無<br>持續：一個場景<br>效果：以一個標準動作，消耗 3 點魔力，十字軍可以與一個自願生物建立生命鏈接，當該生物受傷時，傷害可以部分轉移到十字軍身上，只要對象不離開十字軍的敏感感知範圍，該鏈接始終保持有效。十字軍可以自行決定轉移的傷害數量，效果發生在實際計算目標承受傷害之前。例如一次攻擊對目標計算傷害減免，抵消，吸收，轉化之後還將造成 5 點惡性， 6 點嚴重， 7 點衝擊傷害，目標實際擁有 13 點完好生命值，在這些傷害實際計算目標的生命值進行再次轉化確定目標死亡之前，十字軍可以從中承受 5 點惡性，目標實際受到 6 嚴重 7 衝擊，再按其生命值計算受傷程度，變爲 6 嚴重 7 衝擊填滿目標生命值。</p>
 <h2 id="s10-聖殿十字軍技能樹">聖殿十字軍技能樹</h2>
 <p>捨命攻擊</p>
 <p>價格：B+2000<br>動作：自由動作<br>能耗：5 點魔力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：1 輪<br>描述：聖殿十字軍可以進入舍棄防禦的決死戰鬥模式。<br>效果：你可以宣佈進入死鬥模式，然後你在防禦上設定一個無名減值，至多不超過他的基礎防禦，閃避防禦之和，他在這回合每次攻擊檢定中都可以得到雙倍的無名加值。<br>他同樣可以設定防禦上附加成功的減值，並將這些減值分配到攻擊上。<br>連鎖盾擊</p>
-<p>價格：B+2000<br>動作：全回合動作<br>能耗：5 點魔力<br>射程：觸及<br>目標：見下<br>範圍：無<br>持續：立即<br>效果：聖殿十字軍可以以一件具有【格擋】特性的武器向一個目標連續發動三次普通近戰白刃攻擊，這三次攻擊視爲三次攻擊。<br>他也可以用投擲武器攻擊來發動這個招式，這時變爲選擇最大射程範圍內三個目標，向每人發動一次遠程投擲攻擊，攻擊完成後武器回到手中。<br>長矛急速</p>
-<p>價格：B+2000<br>動作：自由動作<br>能耗：5 點鬥氣<br>射程：無<br>目標：見下<br>範圍：無<br>持續：立即<br>效果：當你使用擁有【長柄武器】特性的武器攻擊結束時，你可以立即再進行一次完全相同的攻擊，這兩次攻擊獨立計算，如果有能量消耗之類的話也同樣獨立計算。如果你的能量不足以支付同樣的消耗，就無法進行第二次攻擊。<br>如果一個招式本身帶給你多次獨立攻擊，你需要消耗那個招式的能量消耗，並且只能獲得那個招式中的第一次攻擊。這個能力帶來的效果每輪只能生效一次。<br>聖十字審判</p>
+<p>價格：B+2000<br>動作：全回合動作<br>能耗：5 點魔力<br>射程：觸及<br>目標：見下<br>範圍：無<br>持續：立即<br>效果：聖殿十字軍可以以一件具有<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性的武器向一個目標連續發動三次普通近戰白刃攻擊，這三次攻擊視爲三次攻擊。<br>他也可以用投擲武器攻擊來發動這個招式，這時變爲選擇最大射程範圍內三個目標，向每人發動一次遠程投擲攻擊，攻擊完成後武器回到手中。<br>長矛急速</p>
+<p>價格：B+2000<br>動作：自由動作<br>能耗：5 點鬥氣<br>射程：無<br>目標：見下<br>範圍：無<br>持續：立即<br>效果：當你使用擁有<span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span>特性的武器攻擊結束時，你可以立即再進行一次完全相同的攻擊，這兩次攻擊獨立計算，如果有能量消耗之類的話也同樣獨立計算。如果你的能量不足以支付同樣的消耗，就無法進行第二次攻擊。<br>如果一個招式本身帶給你多次獨立攻擊，你需要消耗那個招式的能量消耗，並且只能獲得那個招式中的第一次攻擊。這個能力帶來的效果每輪只能生效一次。<br>聖十字審判</p>
 <p>價格：B+2000<br>動作：全回合動作<br>能耗：3 點鬥氣與 3 點魔力<br>射程：以自身爲中心<br>目標：範圍所有單位，包括自己<br>範圍：見下<br>持續：立即<br>描述：十字軍將混合了自身聖血，神力和氣的武器駐入大地，浮現十字聖痕，燒灼神敵，驅除邪祟。<br>效果：以十字軍自身爲中心，造成兩個互相垂直的矩形區域，矩形長爲十字軍或其坐騎體積的兩倍，寬爲十字軍或其坐騎體積的一倍，取決於較高者的體積。矩形區域中所有生物，包括十字軍自身，承受相當於十字軍感知屬性 + 傳奇感知 + 稱號等級的神聖能量嚴重傷害，這個傷害可以豁免，但同時進行意志，反射，強韌三種豁免，取最低的結果來減少傷害，十字軍本人能以最高的豁免來減少傷害。此外，若該傷害影響黑暗生物，或與自身信仰不同但有信仰導向能力者，傷害變爲惡性傷害，受傷害的目標進行的豁免檢定，其結果可以每 1 點將 1 點傷害降爲嚴重，或免除 1 點嚴重傷害，由其自行分配。若該傷害影響光明生物，或與自身信仰相同的對象，傷害變爲衝擊傷害。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

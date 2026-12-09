@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -42,19 +51,65 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <h2 id="s2-GAU-98-速射炮">GAU-98 速射炮</h2>
 <p>本質：科技本質<br>價格：C+1000<br>分類：機槍<br>前提：力量需求 4<br>體積：3<br>描述：雖然已經得到了多次的改良，但是科學的改進重來都不會停止，在得到了進一步的授權之後，關於如同提升火力這一點，工程師們得到了更深入的靈感――一個支架。<br>武器基本屬性；武器傷害爲 1 0 L 基本射程 200 米，裝彈量400</p>
-<p>武器特殊屬性：【長點射】【連射】【支架】</p>
+<p>武器特殊屬性：<span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span><span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span><span class="tref" data-t="支架" data-v="" role="button" tabindex="0">支架</span></p>
 <h3 id="s3-火力支架">火力支架</h3>
 <p>這把速射炮擁有一個特殊摺疊式支架，當花費一個整輪動作支撐起武器，四根支撐構架會釘死地面，環繞底座卻又能讓武器可以隨意旋轉，不過因爲武器固定，此時要使用這把武器就無法進行移動，持續直到以一個反射或者迅捷動作解除。此時的攻擊獲得了 8 加骰，射程提升到 300 米，攻擊時可以將其中 1DP 轉換爲 1 點附加成功的器械加值，最多獲得 5 點附加成功。</p>
 <h3 id="s4-彈藥">彈藥</h3>
 <p>彈藥使用機槍彈，更換彈藥是一個整輪動作。</p>
 <hr>
 <h2 id="s5-脈衝彈射槍">脈衝彈射槍</h2>
-<p>本質：科技本質<br>價格：C+2000<br>分類：機槍<br>體積：3<br>前提：需求力量 7<br>武器基本屬性：武器傷害 8L ，破甲 6 ，【 9 加骰】，基本射程 200 米<br>武器特殊屬性：【無限彈藥】【雙手】【連射】【貫穿】【火力壓制】【支架】</p>
+<p>本質：科技本質<br>價格：C+2000<br>分類：機槍<br>體積：3<br>前提：需求力量 7<br>武器基本屬性：武器傷害 8L ，破甲 6 ，【 9 加骰】，基本射程 200 米<br>武器特殊屬性：<span class="tref" data-t="無限彈藥" data-v="" role="button" tabindex="0">無限彈藥</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span><span class="tref" data-t="火力壓制" data-v="" role="button" tabindex="0">火力壓制</span><span class="tref" data-t="支架" data-v="" role="button" tabindex="0">支架</span></p>
 <h3 id="s6-瘋狂掃射">瘋狂掃射</h3>
 <p>使用本武器進行掃射時，計算其火力壓制範圍時，基本射程視爲 400 米再進行計算。</p>
 <h3 id="s7-支架武器">支架武器</h3>
-<p>當使用【支架】特性時，武器傷害 +2L 。</p>
+<p>當使用<span class="tref" data-t="支架" data-v="" role="button" tabindex="0">支架</span>特性時，武器傷害 +2L 。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

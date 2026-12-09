@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -77,7 +86,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>能耗：5 點死氣之火<br>動作：迅捷動作<br>射程：無<br>目標：自身<br>持續：5 輪<br>描述：被嵐之火攻擊的敵人會不斷地分解<br>效果：啓動後，使用者的攻擊若成功造成傷害，則目標獲得相當於受到傷害數的燃燒點數，可以疊加，持續時間爲死氣之火的硬度 / 輪。<br>雨之火</p>
 <p>能耗：5 點死氣之火<br>動作：反射動作<br>射程：無<br>目標：自身<br>持續：5 輪<br>描述：現在起獲得熄滅之火能力。<br>效果：啓動後，當你的觸及或者射程範圍內有任意包括火焰傷害的攻擊時（包括不限於附帶火焰傷害，造成火焰傷害，轉化火焰傷害等）。你進行一次對應觸及或者射程的攻擊檢定，你攻擊的目標爲發動攻擊的目標。你每有 1 點成功數，則目標的攻擊檢定失去 1 成功。若目標的成功數被扣除至 0 ，則其攻擊完全無效，包括其攻擊帶來的一切效果。若爲固定傷害，則你每有 1 點成功數，則其傷害降低 1 點，若降低至 0 ，則該次攻擊完全無效，包括其帶來的一切效果。<br>此外，假如你擁有自由動作移動的能力，那麼你在發動本能力時可以直接獲得一個自由動作用於移動，然後再進行本能力的檢定。<br>晴之火</p>
 <p>能耗：5 點死氣之火<br>動作：迅捷動作<br>射程：無<br>目標：自身<br>持續：5 輪<br>效果：啓動後，由本能力帶來的每 1 點再生，則可以在回覆生命的同時，回覆 1 點不良狀態點數。<br>增幅：持續時間內，你可以自由動作每支付 1 點死氣之火，則同時再選擇一種不良狀態點數，效果持續 1 輪。<br>雷之火</p>
-<p>能耗：5 點死氣之火<br>動作：迅捷動作<br>射程：無<br>目標：自身<br>持續：5 輪<br>效果：啓動後，你死氣之火的硬度再提升 2 點。同時你可以將雷電能量當作遠程投擲武器釋放出去，武器傷害爲硬度，造成雷電嚴重傷害，基本射程爲決心 * 死氣之火純度等級（ D1-A4 ），擁有【連射】特性，若使用本能力造成傷害，則每造成 1 點傷害，則對目標造成 1 點麻痹不良狀態點數，可以疊加。<br>霧之火</p>
+<p>能耗：5 點死氣之火<br>動作：迅捷動作<br>射程：無<br>目標：自身<br>持續：5 輪<br>效果：啓動後，你死氣之火的硬度再提升 2 點。同時你可以將雷電能量當作遠程投擲武器釋放出去，武器傷害爲硬度，造成雷電嚴重傷害，基本射程爲決心 * 死氣之火純度等級（ D1-A4 ），擁有<span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span>特性，若使用本能力造成傷害，則每造成 1 點傷害，則對目標造成 1 點麻痹不良狀態點數，可以疊加。<br>霧之火</p>
 <p>能耗：5 點死氣之火<br>動作：迅捷動作<br>射程：無<br>目標：自身<br>持續：5 輪<br>描述：現在霧之火的使用者掌握了有形幻覺，你製造的幻覺可以如同實體一般造成肉體上而非精神上的傷害。<br>效果：啓動後，你死氣之火的硬度再降低 2 點。當你發動任何神祕學專業爲附魔，幻術，精神的能力或者幻術，影響心靈的效果時，若該技能不造成傷害同時目標需要進行對抗豁免。則若目標豁免失敗，則額外受到相當於對抗時你勝出點數的精神嚴重傷害。<br>同時你在 D 級和 C 級效果中的所有“ 1 ”改爲“ 2 ”（包括增幅）。<br>雲之火</p>
 <p>能耗：5點死氣之火+x<br>動作：移動動作<br>射程：觸及<br>目標：一件武器<br>持續：一場景<br>描述：現在起，雲之火的增殖能力可以開始使用在真實的武器上了，這就是武器增殖。用火焰複製出的武器真僞難辯，並且擁有和本體相當的能力，但是隻有短暫的持續時間。<br>效果：你只有處於死氣之火燃燒的狀態下纔可以啓動本能力，啓動後。選擇自己身上的一件武器，複製出另外一把，X爲你要複製的武器支線等級的平方（D1，C2，B3，A4，S5，無支線視爲1）。<br>複製出來的武器與原本的武器一模一樣。包括其當前存在的附魔，效果等，並且其若當前存在擁有持續時間的效果，則持續時間也一併複製。<br>被增殖的武器的支線等級最大不可以高於死氣之火的純度等級。當你將武器增殖能力用於箭矢、彈藥、投擲武器等遠程攻擊時，單次遠程攻擊發動之後可以支付死氣之火將其分裂，來產生連射效果，支付1點死氣之火獲得短點射特性，2點獲得長點射特性，3點獲得連射特性，4點獲得火力壓制特性。如果你使用了特殊子彈、特殊箭矢或特殊投擲武器等，則所有分裂出的武器都視爲擁有同樣的特性。特別的，如果你將一些原本並非武器的道具當作攻擊人用的武器，並且在白刃上擁有相關的專業，那你也可以將其視作武器一樣進行增殖，但是增殖出來的道具只能夠當作武器用於攻擊，失去原本所有的效果。</p>
 <p>增幅：持續時間內，你可以自由動作每支付一次複製目標武器所需的死氣之火，則你可以額外再複製一個。<br>特殊：這是一個新的能力，不與 D ， C 同時啓動。</p>
@@ -99,6 +108,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>能耗：5 點死氣之火<br>動作：迅捷動作<br>射程：無<br>目標：自身<br>持續：5 輪<br>描述：“幻覺，有形幻覺，潛藏在幻覺中的有形幻覺，從有形幻覺中萌生出來的幻覺，潛藏在真實中的謊言，潛藏在謊言之中的真實，這，就是霧。”<br>效果：啓動後，你死氣之火的硬度再降低 4 點。現在，當你造成物理傷害時，你可以將該物理傷害轉化爲精神傷害。並且當你以 B 級霧之火的效果造成精神傷害時，其變爲惡性精神傷害。</p>
 <h6 id="s15-雲之火">雲之火</h6>
 <p>能耗：見下<br>動作：被動<br>描述：一次性注入大量死氣之火，會使增殖的對象產生激烈變化而發生變異，這就是變異增殖。變異增殖屬於失控的增殖類型，無法和其他任何類型增殖一起使用，變異增殖的對象會瘋狂地增加數量和體積，直至失去死氣之火的供應。<br>效果：當你發動 D 級或者 C 級的效果時，你可以選擇發動本能力。發動後，你會立即支付相當於刻度上限 *4 的死氣之火，然後強行結束死氣之火的持續時間。之後，你根據 D 級和 C 級的效果來分配因此能力消耗的死氣之火，並且可以突破 D 級和 C 級效果的增幅上限（但不會突破原本召喚物的上限，次數等限制）。<br>若使用 D 級或者 C 級效果召喚的召喚物爲生物時，其不分敵我的對其攻擊範圍內最近的除使用者外的目標進行瘋狂攻擊。若召喚物不爲生物，則由於變異增殖的失控性，原本指定敵人或己方的範圍技能都會對範圍內所有目標生效。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

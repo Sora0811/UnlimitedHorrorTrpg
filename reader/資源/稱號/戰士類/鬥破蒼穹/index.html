@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -94,11 +103,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>獅虎碎金吟</p>
 <p>價格：C+1000<br>動作：標準動作<br>能耗：3點鬥氣<br>射程：力量值*10米<br>目標：所有敵對目標<br>範圍：以目標點爲中心半徑10米的範圍<br>持續：立即<br>描述：玄階高級，在迦南學院得到，聲波鬥技，獅虎齊嘯，萬獸臣服，有碎金震魂之大威能！<br>效果：選擇射程內任一點展開影響範圍，你進行一次敏捷+運動檢定，該次檢定中你獲得8DP能量加值，但你所能獲得的成功數上限爲敏捷+運動技能等級，隨後對範圍內的目標造成等同於該次檢定成功數/點音波嚴重傷害，目標以反射豁免。<br>焰分噬浪尺</p>
 <p>價格：C+1000<br>動作：標準動作<br>能耗：3點鬥氣<br>射程：見下<br>目標：所有敵對目標<br>範圍：見下<br>持續：立即<br>描述：地階低級，藥老所贈，練至大成，劈山斷浪，舉手投足。<br>效果：你選擇一個方向並使用當前持握的一把武器進行一次近戰白刃攻擊，隨後以自身爲源點，對寬度與高度爲武器體積<em>2米，長度爲你力量值</em>10米範圍內的所有目標造成等同於你該次檢定成功數的火焰嚴重傷害，受影響目標以反射檢定豁免，但其在該次檢定中需要承受等同你該次檢定成功數的無名減值。<br>鬥氣化甲</p>
-<p>價格：C+2000<br>動作：標準動作<br>能耗：3點鬥氣<br>射程：無<br>目標：自身<br>範圍：無<br>持續：本稱號等級*1小時<br>描述：聚氣化甲，凝虛爲實，是大斗師的基礎能力。<br>效果：施展本招式後，你視爲穿上了一件盔甲防禦12點，具【防彈】【防能量武器】特性的重甲，並且你能夠花費一個自由動作將本盔甲帶來的防禦轉換爲力場加值，將其轉換回盔甲加值同樣是一個自由動作。<br>當你穿着該重甲時，該重甲還會爲你提供1點全傷害吸收能力，但你每以此吸收1點傷害，便會失去1點鬥氣。<br>解除本招式的持續時間是一個自由動作。</p>
+<p>價格：C+2000<br>動作：標準動作<br>能耗：3點鬥氣<br>射程：無<br>目標：自身<br>範圍：無<br>持續：本稱號等級*1小時<br>描述：聚氣化甲，凝虛爲實，是大斗師的基礎能力。<br>效果：施展本招式後，你視爲穿上了一件盔甲防禦12點，具<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性的重甲，並且你能夠花費一個自由動作將本盔甲帶來的防禦轉換爲力場加值，將其轉換回盔甲加值同樣是一個自由動作。<br>當你穿着該重甲時，該重甲還會爲你提供1點全傷害吸收能力，但你每以此吸收1點傷害，便會失去1點鬥氣。<br>解除本招式的持續時間是一個自由動作。</p>
 <h2 id="s25-B級鬥破蒼穹技能樹">B級鬥破蒼穹技能樹</h2>
 <p>帝印訣</p>
 <p>價格：B+2000<br>動作：被動<br>描述：地階高級，相傳爲遠古某位鬥帝強者所創，共五式，開山印，翻海印，覆地印，湮天印，古帝印，印印相通。五印大成，有翻江倒海，吞天噬地之能！巔峯時期直逼天階鬥技！<br>效果：當你在進行的攻擊中攀附或施展了任意一項帶有本稱號“帝印訣”前綴的招式時，你該次攻擊獲得12DP招式加值與4個附加成功。<br>帝印訣●開山決</p>
-<p>前提：帝印訣<br>價格：C+1000<br>動作：結合在一次近戰攻擊中<br>能耗：3點鬥氣<br>射程：無<br>目標：無<br>範圍：無<br>持續：立即<br>描述：地階高級，古族祕法帝印決，相傳爲遠古某位鬥帝強者所創，共五式，開山印爲其中一印。印印相通，五印大成，有翻江倒海 ，吞天噬地之能！巔峯時期直逼天階鬥技！<br>效果：你該次攻擊分別獲得9點【破甲】與【破魔】。<br>增幅：本稱號每有1級，你便可以在施展本招式時額外支付1點鬥氣，使本招式提供的【破甲】與【破魔】提升1點。<br>帝印訣●翻海印</p>
+<p>前提：帝印訣<br>價格：C+1000<br>動作：結合在一次近戰攻擊中<br>能耗：3點鬥氣<br>射程：無<br>目標：無<br>範圍：無<br>持續：立即<br>描述：地階高級，古族祕法帝印決，相傳爲遠古某位鬥帝強者所創，共五式，開山印爲其中一印。印印相通，五印大成，有翻江倒海 ，吞天噬地之能！巔峯時期直逼天階鬥技！<br>效果：你該次攻擊分別獲得9點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>與<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>。<br>增幅：本稱號每有1級，你便可以在施展本招式時額外支付1點鬥氣，使本招式提供的<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>與<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>提升1點。<br>帝印訣●翻海印</p>
 <p>前提：帝印訣<br>價格：C+1000<br>動作：結合在一次近戰攻擊中<br>能耗：3點鬥氣<br>射程：無<br>目標：無<br>範圍：無<br>持續：立即<br>描述：地階高級，古族祕法帝印決，相傳爲遠古某位鬥帝強者所創，共五式，翻海印爲其中一印。印印相通，五印大成，有翻江倒海，吞天噬地之能！巔峯時期直逼天階鬥技！<br>效果：你該次攻擊若成功命中目標，則會對目標額外造成6點腐蝕嚴重傷害。<br>增幅：本稱號每有1級，你便可以在施展本招式時額外支付2點鬥氣，使本招式造成的腐蝕嚴重傷害提升1點。<br>帝印訣●覆地印</p>
 <p>前提：帝印訣<br>價格：C+1000<br>動作：結合在一次近戰攻擊中<br>能耗：3點鬥氣<br>射程：無<br>目標：無<br>範圍：無<br>持續：立即<br>描述：地階高級，古族祕法帝印決，相傳爲遠古某位鬥帝強者所創，共五式，覆地印爲其中一印。印印相通，五印大成，有翻江倒海 ，吞天噬地之能！巔峯時期直逼天階鬥技！<br>效果：你該次攻擊獲得15點【高速優勢】。<br>增幅：本稱號每有1級，你便可以在施展本招式時額外支付1點鬥氣，使本招式提供的【高速優勢】增加2點。<br>帝印訣●古帝印</p>
 <p>前提：帝印訣<br>價格：B+2000<br>動作：結合在一次近戰攻擊中<br>能耗：3點鬥氣<br>射程：無<br>目標：無<br>範圍：無<br>持續：立即<br>描述：地階高級，古族祕法帝印決，相傳爲遠古某位鬥帝強者所創，共五式，古帝印爲其中一印。印印相通，五印大成，有翻江倒海，吞天噬地之能！巔峯時期直逼天階鬥技！<br>效果：你該次攻擊若成功造成傷害，則額外對以目標爲中心，半徑10米範圍內的敵對目標（不包括該次攻擊的目標在內）造成等同於你該次傷害的力場嚴重傷害，受影響單位以反射檢定豁免。<br>帝印訣●湮天印</p>
@@ -108,12 +117,58 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>三千雷幻身</p>
 <p>前提：三千雷動<br>價格：A+4000<br>動作：標準動作<br>能耗：7點鬥氣<br>射程：無<br>目標：自身<br>範圍：無<br>持續：意志值*1輪<br>描述：風雷閣鎮閣之寶。據悉乃是由遠古流傳而下的鬥技，地階高級，此法修成，能凝雷幻身，雷幻身實力與本體相仿，本體不死。幻身則不滅，此種效外人以四字形容，堪比天階！三千雷幻身固然可怕，但修煉卻是異常困難，條件之一便是得先將三千雷動修煉至最高境界。分身由靈魂所凝。<br>效果：你在與你鄰接的位置召喚出一個與你當前完全相同的分身（包括但不限於物品，屬性，能力等），但該分身與你不視作同一人，分身的所有物品無法交由除該分身以外的任何單位（包括你自己）使用，否則該物品會立刻消失，並且無法複製消耗品。<br>分身在你每輪行動結束後行動，你可以如同操控自己一般操控分身行動，但其所受的所有影響（包括但不限於受到傷害，施展法術的能耗，使用或穿戴某些物品帶來的負面影響，能力或物品可使用的次數上限，召喚類能力可召喚的生物上限等）都會立刻反饋到你身上，這意味着你可能因爲一次範圍攻擊而承受兩次傷害，並且在你本身沒有足夠的能耗，某項能力沒有足夠的使用次數，召喚類能力已達到可召喚的上限時（如你的分身無法施展本招式），該分身也無法施展該項能力。<br>你與該分身視作擁有心靈鏈接，效果等同於“傳心術”。你同一時間只能以此法召喚1個分身，主動消解分身是一個整輪動作。<br>天冥修羅手</p>
 <p>價格：A+4000<br>動作：標準動作<br>能耗：7點鬥氣<br>射程：耐力*100米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：天冥宗鎮宗絕學。需要一種義無反顧的殺伐，生於一念之中。若大成，則需要帝印訣第五印學會方能將之超越。恐怖如斯！<br>效果：你與目標進行一次意志檢定對抗，若你勝出，則對目標造成等同於勝出數的純能量嚴重傷害，該次攻擊的傷害上限爲你的意志值，並且所造成的傷害無視目標的全傷害吸收能力。<br>大天造化掌</p>
-<p>價格：A+4000<br>動作：標準動作<br>能耗：7點鬥氣<br>射程：耐力*50米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：天階低級鬥技。在鬥聖遺骸手中使出，由造化聖者所創，威力巨大！恐怖如斯！<br>效果：你對目標進行一次近戰肉搏攻擊，該次攻擊具備A級接觸攻擊特性，同時你在這次檢定上獲得24DP能量加值，18點【破甲】與【破魔】，這次攻擊造成純能量嚴重傷害。<br>若該次攻擊成功對目標造成傷害，則額外對目標造成等同於你力量值的純能量嚴重傷害，目標以強韌檢定豁免。<br>金剛琉璃身</p>
+<p>價格：A+4000<br>動作：標準動作<br>能耗：7點鬥氣<br>射程：耐力*50米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：天階低級鬥技。在鬥聖遺骸手中使出，由造化聖者所創，威力巨大！恐怖如斯！<br>效果：你對目標進行一次近戰肉搏攻擊，該次攻擊具備A級接觸攻擊特性，同時你在這次檢定上獲得24DP能量加值，18點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>與<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>，這次攻擊造成純能量嚴重傷害。<br>若該次攻擊成功對目標造成傷害，則額外對目標造成等同於你力量值的純能量嚴重傷害，目標以強韌檢定豁免。<br>金剛琉璃身</p>
 <p>價格：A+4000<br>動作：整輪動作<br>能耗：7點鬥氣<br>射程：無<br>目標：自身<br>範圍：無<br>持續：意志值*1輪<br>描述：天階低級鬥技，以身化金剛琉璃，無鋒能破，無堅不摧，此技煉至大成，化金剛琉璃身，九丈九尺，乃爲極致，金光耀世，拳可崩天，腳可裂地！恐怖如斯！<br>效果：效果持續期間，你獲得96點臨時生命與8點全傷害吸收能力。<br>請注意，持續時間結束後，本招式提供的臨時生命會立刻清空，此外在同一場景內重複施展本招式時將無法獲得本招式提供的臨時生命。<br>黃泉天怒</p>
 <p>價格：A+4000<br>動作：整輪動作<br>能耗：7點鬥氣<br>射程：以自身爲中心<br>目標：所有敵方單位<br>範圍：半徑等同於自身耐力值*50米<br>持續：立即<br>描述：天階高級聲波鬥技，黃泉妖聖當年聞名之技，與黃泉指和黃泉掌有 “黃泉指，斷生死,黃泉怒，碎人魂”之說！<br>效果：你進行一次耐力+運動檢定，該次檢定能獲得的成功數上限爲耐力值+運動技能等級，隨後對範圍內的目標造成等同於該次檢定成功數的音波惡性傷害，目標以反射檢定豁免，但其該次檢定需要承受等同於你這次檢定成功數的無名減值。<br>本招式造成的傷害不會觸發A級以下的護命玉佩或類似的能力（包括但不限於替身甲，“福星高照”特性等，具體可由ST裁定），並且被本招式殺死的單位無法被任何A級以下的能力復活（包括但不限於作爲亡靈被召喚，時間倒流等）。</p>
 <h2 id="s27-S級鬥破蒼穹技能樹">S級鬥破蒼穹技能樹</h2>
 <p>納天地入體</p>
 <p>價格：S+8000<br>動作：被動<br>描述：納天地入體，威能可破蒼穹，身爲鬥帝的你，肉身可以橫穿位面。<br>效果：每部影片限本稱號等級*1次，現在你可以隨時通往一個你曾經去過的世界或者劇情世界中存在的異世界（異星球），這無需動作。你可以通過這種形式在任務中途回到主神空間的房間內部，中途用支線和點數進行強化，之後再回到影片內。<br>特殊的，ST有權無條件禁用本能力。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

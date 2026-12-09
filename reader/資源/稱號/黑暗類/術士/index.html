@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -245,7 +254,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s93-惡魔獵手">惡魔獵手</h4>
 <p>可以召喚來自惡魔強大的武器艾辛諾斯雙刃 , 並暫時獲得專長雙巧手 , 雙武器戰鬥 4, 在技擊上獲得專業 : 彎刀</p>
 <h5 id="s94-艾辛諾斯雙刃">艾辛諾斯雙刃 (</h5>
-<p>專業：彎刀<br>分類：刀 傷害類型 : 揮砍體積 3)<br>左手 傷害 11L ， 8 加骰，破甲 13, 【魔法】【幽冥】【神兵】 , 命中後額外造成智力附加成功數的褻瀆傷害。<br>右手 傷害 11L ， 8 加骰，破魔 13 ，【魔法】【幽冥】【神兵】 , 命中後額外造成智力附加成功數的火焰傷害。<br>在變身狀態下，你可以使用智力以取代任何一項屬性進行衍生屬性，能量池上限等計算，包括攻擊（包括不限於改變攻擊檢定主屬性，改變傷害上限）、基礎防禦（替代敏捷計算基礎防禦，替代感知計算基礎防禦）、生命（替代耐力計算生命）等，任何能量池的上限等。<br>啓動惡魔變需要一個整輪動作，並且需要消耗 30 點魔力，持續時間等於人物的耐力值，持續期間每輪需要消耗 5 點魔力。結束惡魔變之後，人物會失去所有移動動作並承受無法減免的疲乏 15 的效果，若魔力耗盡則再失去所有的標準動作並承受受無法減免的精神束縛 15 的效果。人物可以在自己的回合開始的時候選擇使用 1 點意志力，以在本回合避免失去標準動作。一天的長休息可以終止此狀態，但人物無法從這次短休息中獲得任何其他好處，也不會移除衝擊傷害。</p>
+<p>專業：彎刀<br>分類：刀 傷害類型 : 揮砍體積 3)<br>左手 傷害 11L ， 8 加骰，破甲 13, <span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span> , 命中後額外造成智力附加成功數的褻瀆傷害。<br>右手 傷害 11L ， 8 加骰，破魔 13 ，<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span> , 命中後額外造成智力附加成功數的火焰傷害。<br>在變身狀態下，你可以使用智力以取代任何一項屬性進行衍生屬性，能量池上限等計算，包括攻擊（包括不限於改變攻擊檢定主屬性，改變傷害上限）、基礎防禦（替代敏捷計算基礎防禦，替代感知計算基礎防禦）、生命（替代耐力計算生命）等，任何能量池的上限等。<br>啓動惡魔變需要一個整輪動作，並且需要消耗 30 點魔力，持續時間等於人物的耐力值，持續期間每輪需要消耗 5 點魔力。結束惡魔變之後，人物會失去所有移動動作並承受無法減免的疲乏 15 的效果，若魔力耗盡則再失去所有的標準動作並承受受無法減免的精神束縛 15 的效果。人物可以在自己的回合開始的時候選擇使用 1 點意志力，以在本回合避免失去標準動作。一天的長休息可以終止此狀態，但人物無法從這次短休息中獲得任何其他好處，也不會移除衝擊傷害。</p>
 <h4 id="s95-痛苦系法術">痛苦系法術</h4>
 <h2 id="s96-D-級-D-500">D 級（ D+500 ）</h2>
 <p>恐懼術</p>
@@ -458,6 +467,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h5 id="s180-法力消耗">法力消耗</h5>
 <p>8</p>
 <p>法術成分：言語，姿勢<br>專業：塑能 精神<br>施法時間：一個標準動作<br>距離：視線範圍 6*6 米範圍內<br>持續時間：立即<br>材料：一塊靈魂碎片<br>召喚暗元素的力量，讓其憤怒的力量具現化，造成毀滅性的後果，釋放暗影之怒，對範圍內的所有目標造成施法檢定成功數的範圍褻瀆傷害，反射豁免 , 若目標具有能量抗力效果，則視爲其能量抗力點數比原本的低智力上的附加成功數，並使所有受傷目標用意志對抗你的施法檢定成功數，你每點勝出都會令目標受到 1 點暈眩異常效果，不可疊加，但是可以成爲嚴重後果，甚至毀滅性後果。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

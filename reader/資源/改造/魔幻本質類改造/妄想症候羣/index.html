@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -47,7 +56,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你立刻獲得15點額外的XP紅利，並且之後每場影片結束後，你可以立即獲得3點XP作爲經驗紅利。任何情況下，紅利無法產生紅利。</p>
 <h2 id="s3-Di-Sword">Di-Sword</h2>
 <p>你獲得了以一個標準動作召喚或者遣返 Di-Sword的能力， Di-Sword只能召喚一把。<br>Di-Sword</p>
-<p>本質：特異本質<br>分類：長劍<br>前提：妄想症候羣<br>描述：以迪拉克之海的反因子構成，能夠隨意的與現實的物質反應，從而產生對生成現象，是把妄想變成現實的捷徑。未構成時，只有同爲Giga-lo-maniacs的人才能看到，是散發出藍色光譜的，擁有類似『劍』的外形的古怪武器。只有在構成之後，才能作爲武器被使用。一般來說，Giga-lo-maniacs若是沒有持有Di-Sword的話，是無法使用Real boot能力的。<br>武器基本屬性：武器傷害10L，【8加骰】<br>武器特殊屬性：【魔法】【幽冥】【認主】</p>
+<p>本質：特異本質<br>分類：長劍<br>前提：妄想症候羣<br>描述：以迪拉克之海的反因子構成，能夠隨意的與現實的物質反應，從而產生對生成現象，是把妄想變成現實的捷徑。未構成時，只有同爲Giga-lo-maniacs的人才能看到，是散發出藍色光譜的，擁有類似『劍』的外形的古怪武器。只有在構成之後，才能作爲武器被使用。一般來說，Giga-lo-maniacs若是沒有持有Di-Sword的話，是無法使用Real boot能力的。<br>武器基本屬性：武器傷害10L，【8加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h2 id="s4-幻象武器">幻象武器</h2>
 <p>本武器雖爲白刃武器，但不是人造武器，無法通過任何形式的附魔和改造。同時，本武器造成的所有影響皆爲幻象。</p>
 <h2 id="s5-神祕之劍">神祕之劍</h2>
@@ -56,6 +65,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本武器獲得相當於你傳奇智力+神祕學附加成功數的點數，每次攻擊之前，可以將該點數分配給破甲或者破魔，由你選擇。</p>
 <h2 id="s7-舉例">（舉例</h2>
 <p>你智力13，神祕學8，共有3點，則你在攻擊前可以分配給破甲3，破魔0或者破甲2，破魔1等不同的方式）</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

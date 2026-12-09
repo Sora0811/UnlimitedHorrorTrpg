@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -57,7 +66,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s9-A級">A級</h2>
 <p>技能樹：無<br>特性：提升-洞察（三特性），月之魔像（雙特性）<br>特殊：由於沒有技能樹和屬性，額外獲得3個特性<br>描述：你的白眼抵達了進化的終點――轉生眼。</p>
 <h3 id="s10-提升-洞察">提升-洞察</h3>
-<p>在本瞳術主動開啓期間，僅針對視覺，你的敏感範圍現在等同於你的模糊敏感範圍。（這意味着你可以清楚看到位於你模糊敏感範圍內的單位的面容，但某些以敏感範圍或者模糊範圍定義的能力，其範圍不會有任何變化，詳見“建卡”部分對敏感範圍的說明。）<br>此外，你的視野擴展到360度，你獲得A級免疫措手不及能力。此外，你可以花費標準動作選擇位於你敏感範圍內最多等同於你傳奇感知/件屬於你的或無主物品，之後你能夠如同親手持握該物品般使用該物品進行非戰鬥動作，當你以此方式持用物品，則在計算你的負重時將你的智力值視作力量值，受影響的物品會自動跟隨你移動的方向進行直線移動，每次移動的距離與你該次移動的距離相同，你同一時間最多隻能以本方式影響不超你傳奇感知/件物品，並且每影響1件物品，你在每輪行動開始時便需要爲此支付1點查克拉。<br>此外，你每輪行動開始時都會自動獲得1枚轉生求道玉，其不具備實體，轉生求道玉可以儲存，但你最多隻能擁有不超過你傳奇感知/枚轉生求道玉。你可以花費1個自由動作將1枚轉生求道玉轉換爲體積1，武器傷害12L，基礎射程100米，具備【魔法】特性的投擲武器，以此法轉換成投擲武器的轉生求道玉會在你下一輪行動開始時消失；你也可以花費一個自由動作消耗1枚轉生求道玉，若你本輪進行格擋，則格擋加值提升12點，或是使你本輪其中一次攻擊的武器傷害提升8L。</p>
+<p>在本瞳術主動開啓期間，僅針對視覺，你的敏感範圍現在等同於你的模糊敏感範圍。（這意味着你可以清楚看到位於你模糊敏感範圍內的單位的面容，但某些以敏感範圍或者模糊範圍定義的能力，其範圍不會有任何變化，詳見“建卡”部分對敏感範圍的說明。）<br>此外，你的視野擴展到360度，你獲得A級免疫措手不及能力。此外，你可以花費標準動作選擇位於你敏感範圍內最多等同於你傳奇感知/件屬於你的或無主物品，之後你能夠如同親手持握該物品般使用該物品進行非戰鬥動作，當你以此方式持用物品，則在計算你的負重時將你的智力值視作力量值，受影響的物品會自動跟隨你移動的方向進行直線移動，每次移動的距離與你該次移動的距離相同，你同一時間最多隻能以本方式影響不超你傳奇感知/件物品，並且每影響1件物品，你在每輪行動開始時便需要爲此支付1點查克拉。<br>此外，你每輪行動開始時都會自動獲得1枚轉生求道玉，其不具備實體，轉生求道玉可以儲存，但你最多隻能擁有不超過你傳奇感知/枚轉生求道玉。你可以花費1個自由動作將1枚轉生求道玉轉換爲體積1，武器傷害12L，基礎射程100米，具備<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性的投擲武器，以此法轉換成投擲武器的轉生求道玉會在你下一輪行動開始時消失；你也可以花費一個自由動作消耗1枚轉生求道玉，若你本輪進行格擋，則格擋加值提升12點，或是使你本輪其中一次攻擊的武器傷害提升8L。</p>
 <h3 id="s11-月之魔像">月之魔像</h3>
 <p>每場景一次，在本瞳術主動開啓期間，你可以花費1個整輪動作支付9點查克拉召喚月之魔像，月之魔像最多持續一個場景。<br>你同一時間只能擁有一具月之魔像，月之魔像和一般人一樣每輪也有迅捷、移動、標準動作，在你行動結束後行動，你可以每輪花費一個迅捷動作來操控月之魔像，之後本回合輪到月之魔像行動時，你能夠如同操控自己人物一般操控其行動，否則當回合月之魔像的行動輪將直接被跳過。</p>
 <h4 id="s12-月之魔像">月之魔像</h4>
@@ -74,6 +83,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>魔像的力量值與敏捷值皆等同於你的感知值，同時擁有DR5/-和DR10/神兵點傷害減免與10點全能量抗力。</p>
 <h3 id="s17-替身">替身</h3>
 <p>當你受到傷害時，你可以花費一個反射動作免疫該次傷害與其附帶的所有效果，但魔像會不可避免地受到你原本應承受的傷害。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

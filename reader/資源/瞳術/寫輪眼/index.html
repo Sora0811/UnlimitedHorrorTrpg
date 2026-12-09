@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -91,11 +100,57 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：A+4000<br>動作：隨時<br>能耗：5點查克拉和1點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：見下<br>描述：扭曲現實，可將對施術者不利的因素甚至死亡的傷害化爲夢境，將一切對施術者有利的因素和攻擊化爲現實，在幻術與現實中的縫隙自由穿梭，是改變命運之術。<br>效果：在施展本能力時，你必須在左眼和右眼中選定一隻，之後選定的眼睛永久失去視力，無法透過任何能力和方式修復（即使是滿狀態復活，主神修復甚至是洗點也沒有用），除非你爲此花費C+1000可以修復其中一隻。當你兩隻眼睛皆因此能力失去視力後，無論如何（即使是滿狀態復活，主神修復甚至是洗點也沒有用），你永久進入目盲狀態。<br>本效果啓動後，你將從以下2個能力中選擇一個發動：<br>1.你可以將自己的狀態倒回這之前的任意一點，最多倒回5輪，然後出現在你敏感範圍內的任意位置。<br>2.將自己移除這個世界，持續10輪，在此期間，你不會收到任何影響，同時你也無法影響他人，本能力結束時，你將出現在你離開的位置上。</p>
 <p>特殊：ST有權禁止你兌換本能力。<br>伊邪那美</p>
 <p>價格：A+4000<br>動作：標準動作<br>能耗：5點查克拉<br>射程：接觸<br>目標：一個目標<br>範圍：接觸<br>持續：見下<br>描述：令一個目標陷入無盡的時間死循環之中。<br>效果：你進行一次近戰肉搏接觸攻擊，該次攻擊不造成傷害，但只要命中目標，你便可以進行一次操控+交際/掩飾/表達技能任意子項檢定，目標以決心檢定進行對抗，若你勝出，則使目標不可避免地陷入無助狀態，直到其受到任意傷害之後，纔會於其受到傷害的該回合結束時從無助狀態中脫離。<br>這在畫面效果上表現爲你成功使對方的精神則陷入無盡時間循環中，在這期間，他身體處於深度睡眠狀態，精神在幻覺中不斷地與你進行戰鬥，但無論其勝出還是被殺死，這場幻覺中的戰鬥都會重新開始。<br>須佐能乎</p>
-<p>價格：A+4000<br>動作：標準動作<br>能耗：7點查克拉與7點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：見下<br>描述：召喚出日本傳說中天照大御神的弟弟破壞神須佐能乎。啓動最初召喚出須佐能乎的脊柱和胸肋骨，形成護盾保護施術者，並逐漸召喚出須佐能乎的完全體，形成魁悟的戰神。每個人所施展的須佐能乎顏色都不一樣。<br>效果：你必須有兩隻眼睛纔可以使用本能力，同時，每次施展本能力都會使你立刻獲得等同於本瞳術等級*2點“內耗”點數。<br>你進行一次意志檢定，之後在自己身後召喚出須佐能乎的虛影，其獲得等同於你該次檢定成功數的體積（其體積會影響須佐能乎的屬性調整），獲得相當於體積+你意志值的結構值，相當於你瞳術等級*5的硬度。<br>你在召喚出虛影的同時必須選擇一件位於基礎冷兵器列表中的武器，該武器視作擁有【魔法】【神兵】特性，並且該武器傷害與體積增加等同於虛影體積/4點，該虛影會跟隨你移動，持續一個場景或其被殺死爲止（兩者取低）。<br>虛影自身沒有任何動作，其存在期間，你位於完全處於封閉環境的掩蔽狀態下，但是其他目標與你保持視野線，你可以如常感知到周圍的情況，並且可以如同自身一般操控虛影進行近戰肉搏或白刃攻擊，並在該次攻擊上獲得等同於你決心值的能量加值，此外你還會在防禦上獲得等同於你沉着值的能量加值。</p>
+<p>價格：A+4000<br>動作：標準動作<br>能耗：7點查克拉與7點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：見下<br>描述：召喚出日本傳說中天照大御神的弟弟破壞神須佐能乎。啓動最初召喚出須佐能乎的脊柱和胸肋骨，形成護盾保護施術者，並逐漸召喚出須佐能乎的完全體，形成魁悟的戰神。每個人所施展的須佐能乎顏色都不一樣。<br>效果：你必須有兩隻眼睛纔可以使用本能力，同時，每次施展本能力都會使你立刻獲得等同於本瞳術等級*2點“內耗”點數。<br>你進行一次意志檢定，之後在自己身後召喚出須佐能乎的虛影，其獲得等同於你該次檢定成功數的體積（其體積會影響須佐能乎的屬性調整），獲得相當於體積+你意志值的結構值，相當於你瞳術等級*5的硬度。<br>你在召喚出虛影的同時必須選擇一件位於基礎冷兵器列表中的武器，該武器視作擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，並且該武器傷害與體積增加等同於虛影體積/4點，該虛影會跟隨你移動，持續一個場景或其被殺死爲止（兩者取低）。<br>虛影自身沒有任何動作，其存在期間，你位於完全處於封閉環境的掩蔽狀態下，但是其他目標與你保持視野線，你可以如常感知到周圍的情況，並且可以如同自身一般操控虛影進行近戰肉搏或白刃攻擊，並在該次攻擊上獲得等同於你決心值的能量加值，此外你還會在防禦上獲得等同於你沉着值的能量加值。</p>
 <h2 id="s20-S級輪迴眼技能樹">S級輪迴眼技能樹</h2>
 <p>萬象天引</p>
 <p>價格：S+8000<br>動作：標準動作<br>能耗：9點查克拉<br>射程：以你爲中心<br>目標：多個目標<br>範圍：半徑等同於你風度值*300米<br>持續：立即<br>描述：以自己爲中心，對指定目標產生強大吸引力的能力，施術者可以自由決定此術所吸引的目標和引力的強度。另外，此術並非只能將對手吸引到自己身邊，如果有必要，此術亦可將指定的物體按照自己的意願移動到其他地方。<br>效果：你進行一次感知+神祕學（塑能）檢定並選定範圍內任意名單位，目標以意志豁免，若你勝出，則對其造成等同於勝出數的力場惡性傷害與劇痛點數，該劇痛點數不可豁免，可疊加，並且你可以將在範圍內該單位最大移動差值<em>100米，本能力的傷害上限爲風度+神祕學+瞳術等級</em>4，特殊的是，本能力在目標進行意志豁免時，先進行豁免，然後計算傷害上限。<br>神羅天徵</p>
-<p>價格：S+8000<br>動作：反射動作<br>能耗：9點查克拉<br>射程：以你爲中心<br>目標：多個目標<br>範圍：半徑等同於你風度值*100米<br>持續：立即<br>描述：輪迴眼的血繼限界所給予的特殊幻術之一。集中能量，以自己爲中心，將施術者周圍的一切物體全部彈開。不同於衝擊波，這是一種特殊的全方位排斥力。此術可用作對敵方羣體的攻擊之用，也可以藉助強大的排斥力抵擋一切攻擊，在防禦的同時敵人一般也會受到影響，可以說是結合防禦與攻擊於一體的強大招數。<br>效果：每回合一次，你以感知+神祕學（塑能）檢定對範圍內所有單位（不包括你在內）分別進行一次近戰接觸攻擊，無視目標的基礎防禦，閃避防禦與格擋防禦，本能力的傷害上限爲風度+神祕學+瞳術等級<em>4，造成神聖嚴重傷害，只要對目標造成傷害，目標就會被擊退傷害值</em>100米並立刻倒地（若目標處於飛行則進入浮空）。同時，本回合內，在你施展本能力後所有位於本能力影響範圍內的單位免疫遠程實彈攻擊（泛指具備實體的攻擊，例如箭矢、子彈、投擲物等，但具備【能量武器】特性的遠程攻擊顯然不包括在內，具體可由ST裁定）造成的一切影響，這在視覺效果上表現爲你將所有進入該範圍內的遠程攻擊彈飛。</p>
+<p>價格：S+8000<br>動作：反射動作<br>能耗：9點查克拉<br>射程：以你爲中心<br>目標：多個目標<br>範圍：半徑等同於你風度值*100米<br>持續：立即<br>描述：輪迴眼的血繼限界所給予的特殊幻術之一。集中能量，以自己爲中心，將施術者周圍的一切物體全部彈開。不同於衝擊波，這是一種特殊的全方位排斥力。此術可用作對敵方羣體的攻擊之用，也可以藉助強大的排斥力抵擋一切攻擊，在防禦的同時敵人一般也會受到影響，可以說是結合防禦與攻擊於一體的強大招數。<br>效果：每回合一次，你以感知+神祕學（塑能）檢定對範圍內所有單位（不包括你在內）分別進行一次近戰接觸攻擊，無視目標的基礎防禦，閃避防禦與格擋防禦，本能力的傷害上限爲風度+神祕學+瞳術等級<em>4，造成神聖嚴重傷害，只要對目標造成傷害，目標就會被擊退傷害值</em>100米並立刻倒地（若目標處於飛行則進入浮空）。同時，本回合內，在你施展本能力後所有位於本能力影響範圍內的單位免疫遠程實彈攻擊（泛指具備實體的攻擊，例如箭矢、子彈、投擲物等，但具備<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性的遠程攻擊顯然不包括在內，具體可由ST裁定）造成的一切影響，這在視覺效果上表現爲你將所有進入該範圍內的遠程攻擊彈飛。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -43,7 +52,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s2-D-級">D 級</h2>
 <p>屬性：力量 +2 ，耐力 +2 ，敏捷 +2<br>能量池：無<br>特性：特種體質（三正特性一負特性），戰鬥民族<br>技能樹：無<br>描述：鐵血的故鄉在遙遠的其他星系，截然不同的身體結構給鐵血們帶來了極強的恢復能力和特殊的視力，他們是天生的戰鬥民族，在幼年時就可以選擇自己的戰鬥風格，並接受不同的訓練。你的面孔開始發生變化，你失去原來的嘴，長出特殊的口器，由四根尖銳的短觸手和一個暴露在外的口器組成。<br>特殊：由於沒有能量池和技能樹，額外獲得 2 點屬性和 1 個特性。</p>
 <h3 id="s3-特種體質">特種體質</h3>
-<p>你獲得靈敏嗅覺和黑暗視覺，你的嘴巴現在被視爲武器傷害爲 2L 的天生武器，當你暴露在類似地球的氧氣環境中時（具體由 ST 裁定），你每小時受到 1 點無法避免的惡性傷害，你在所有互動系技能相關檢定上承受 3DP 表現減值。當你購買至少擁有 1 點【封閉】並且自帶空氣自循環功能的盔甲時，你可以額外花費 800 分將其改造成適合鐵血戰士穿戴的甲冑。當你穿戴該甲冑時，無視本特性中的負面效果。</p>
+<p>你獲得靈敏嗅覺和黑暗視覺，你的嘴巴現在被視爲武器傷害爲 2L 的天生武器，當你暴露在類似地球的氧氣環境中時（具體由 ST 裁定），你每小時受到 1 點無法避免的惡性傷害，你在所有互動系技能相關檢定上承受 3DP 表現減值。當你購買至少擁有 1 點<span class="tref" data-t="封閉" data-v="" role="button" tabindex="0">封閉</span>並且自帶空氣自循環功能的盔甲時，你可以額外花費 800 分將其改造成適合鐵血戰士穿戴的甲冑。當你穿戴該甲冑時，無視本特性中的負面效果。</p>
 <h3 id="s4-戰鬥民族">戰鬥民族</h3>
 <p>你從以下三項訓練中選擇一項並獲得之。</p>
 <h3 id="s5-戰士訓練">戰士訓練</h3>
@@ -84,6 +93,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>當你進行攻擊檢定時，你獲得等同於自身調查技能的內在加值。</p>
 <h3 id="s23-馴獸訓練">馴獸訓練</h3>
 <p>你每有 1 點傳奇力量，便可使你所有動物夥伴的生理屬性增加 1 點。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

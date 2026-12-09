@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -143,7 +152,53 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>類別：祝福<br>消耗：7 點能量<br>射程：1 米 / 意志值<br>範圍：無<br>目標：1 個目標生物，可以是靈能者自身<br>持續時間：立即<br>施展時間：迅捷動作<br>效果：你引發隱藏於生物體內的英雄主義本能，使其完成難以想象的功績，發出悍勇兇猛的攻擊。目標立即獲得一個標準動作，該標準動作只能用於關鍵技能爲白刃或肉搏的攻擊。該次攻擊不可以使用招式，也無法獲得任何招式加值，但可以獲得等同於靈能檢定成功數的 DP 加值。<br>鮮血長槍</p>
 <p>類別：巫火<br>消耗：7 點能量<br>射程：投靈能檢定成功數個 d10 ，將結果相加所得出的米數。<br>範圍：射程內任意一點與靈能者自身之間的連線<br>目標：範圍內的所有敵人，以及你所選擇使其承受傷害的物體。<br>持續時間：立即<br>施展時間：標準動作<br>效果：鮮血的長槍自你手中飛出，貫穿所經過的一切。你對所有目標進行一次特殊的攻擊，該次攻擊視爲接觸攻擊，因此無視盔甲、格擋、力場、天生防禦，亦無視載具的裝甲，以你的意志值作爲攻擊檢定 DP ，沒有傷害上限，造成嚴重傷害，具有等同於你靈能檢定成功數的高速值，並且在對抗硬度和擊破裝甲效果時額外獲得等同於你靈能檢定成功數的破甲值。這視爲一個意志檢定，但並不視爲再次進行靈能檢定。</p>
 <h2 id="s30-S-級-聖吉列斯之劍">S 級 聖吉列斯之劍</h2>
-<p>類別：祝福<br>消耗：9 點能量<br>射程：無<br>範圍：無<br>目標：自身<br>持續時間：1 輪 / 靈能檢定成功數<br>施展時間：迅捷動作<br>效果：你自虛空中抽出猩紅的巨劍，以其包裹你自身的武器，而力量順着劍刃流入你的全身之中。 你獲得如下好處： ? 你手中的近戰武器，以及你所具有的一切天生武器，在破甲值上提升等同於你靈能檢定成功數的數值。以該武器進行攻擊時，破甲值可以減低力場防禦，並且該攻擊可以破壞力場，即使該力場原本不可以物理攻擊破壞。 ? 你在力量的相關檢定上獲得等同於你靈能檢定成功數的DP增強加值。 此外，在靈能完成的同時，你可以減少自己的成功數，並使你手中的近戰武器，以及你所具有的一切天生武器獲得好處。具體所需要減少的數值以及所獲得的好處見下。 減少 1 個成功所可以獲得的好處： ? 武器具有【魔法】與【幽冥】特性 ? 武器具有或提升【威猛 2 】 ? 武器具有【光明】特性 ? 武器獲得 9 加骰 ? 武器所造成的傷害類別轉換爲火焰，光能或力場。這不會使武器的攻擊方式發生改變。 ? 武器具有或提升【格擋 1 】 減少 2 成功所可以獲得的好處： ? 武器獲得 8 加骰 ? 武器具有【暈眩】特性 ? 武器具有或提升【破魔 1 】 減少 3 成功所可以獲得的好處： ? 武器具有【傳奇武器】特性 ? 武器無視至多 5 點傷害減免，或所可以無視的傷害減免數值提升 5 。 所有這些好處都可以重複選擇，但只有一部分具有重複選擇的意義。</p>
+<p>類別：祝福<br>消耗：9 點能量<br>射程：無<br>範圍：無<br>目標：自身<br>持續時間：1 輪 / 靈能檢定成功數<br>施展時間：迅捷動作<br>效果：你自虛空中抽出猩紅的巨劍，以其包裹你自身的武器，而力量順着劍刃流入你的全身之中。 你獲得如下好處： ? 你手中的近戰武器，以及你所具有的一切天生武器，在破甲值上提升等同於你靈能檢定成功數的數值。以該武器進行攻擊時，破甲值可以減低力場防禦，並且該攻擊可以破壞力場，即使該力場原本不可以物理攻擊破壞。 ? 你在力量的相關檢定上獲得等同於你靈能檢定成功數的DP增強加值。 此外，在靈能完成的同時，你可以減少自己的成功數，並使你手中的近戰武器，以及你所具有的一切天生武器獲得好處。具體所需要減少的數值以及所獲得的好處見下。 減少 1 個成功所可以獲得的好處： ? 武器具有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>與<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性 ? 武器具有或提升<span class="tref" data-t="威猛" data-v="2" role="button" tabindex="0">威猛 2</span> ? 武器具有【光明】特性 ? 武器獲得 9 加骰 ? 武器所造成的傷害類別轉換爲火焰，光能或力場。這不會使武器的攻擊方式發生改變。 ? 武器具有或提升<span class="tref" data-t="格擋" data-v="1" role="button" tabindex="0">格擋 1</span> 減少 2 成功所可以獲得的好處： ? 武器獲得 8 加骰 ? 武器具有【暈眩】特性 ? 武器具有或提升<span class="tref" data-t="破魔" data-v="1" role="button" tabindex="0">破魔 1</span> 減少 3 成功所可以獲得的好處： ? 武器具有【傳奇武器】特性 ? 武器無視至多 5 點傷害減免，或所可以無視的傷害減免數值提升 5 。 所有這些好處都可以重複選擇，但只有一部分具有重複選擇的意義。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

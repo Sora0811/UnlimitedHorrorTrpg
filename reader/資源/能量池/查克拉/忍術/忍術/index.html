@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -54,7 +63,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>專業：變化<br>威力值：4<br>價格：C+1000<br>動作：移動動作<br>能耗：3 點查克拉<br>射程：無<br>目標：自身<br>範圍：無<br>持續：神祕學等級 *1 輪<br>描述：秋道丁次在對付音忍時使出的忍術，乃是秋道一族相傳祕技能夠使身體一部份或全身暫時澎漲，但使用時會消耗大量卡路里。<br>效果：你進行一次施法檢定，如常受到施法上限影響。每 3 點成功數最多可以使自身任意數量的肢體的體積增加 1 點，肢體的成長會對戰鬥帶來很多古怪的優勢，例如你將雙手成長時，可以在擒抱和擊破武器時獲得體積上的優勢等等，但是這不會改變你的屬性。</p>
 <hr>
 <h2 id="s6-忍法-爪合">忍法・爪合</h2>
-<p>專業：變化<br>威力值：2<br>價格：D+500<br>動作：迅捷動作<br>能耗：1 點查克拉<br>成分：姿勢<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一個場景<br>描述：你通過長期的修行，習得了操控自己指甲戰鬥的技術<br>效果：持續時間內，你的單手或雙手長出又長又堅硬的指甲，你的雙手變爲體積 2 的天生武器，造成穿刺傷害，武器傷害爲你的出求生技能附加成功 +1/L ，擁有【魔法】特性，破甲與破魔等於本忍術的威力值 / 點。<br>在持續時間結束後，你長出的指甲會自動掉落成正常長度，你也可以無需動作主動消解本忍術。</p>
+<p>專業：變化<br>威力值：2<br>價格：D+500<br>動作：迅捷動作<br>能耗：1 點查克拉<br>成分：姿勢<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一個場景<br>描述：你通過長期的修行，習得了操控自己指甲戰鬥的技術<br>效果：持續時間內，你的單手或雙手長出又長又堅硬的指甲，你的雙手變爲體積 2 的天生武器，造成穿刺傷害，武器傷害爲你的出求生技能附加成功 +1/L ，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，破甲與破魔等於本忍術的威力值 / 點。<br>在持續時間結束後，你長出的指甲會自動掉落成正常長度，你也可以無需動作主動消解本忍術。</p>
 <p>增幅：你每有 1 級施法者等級，在施展本法術時便可以額外支付 2 點查克拉，使破魔和破甲分別提升 1 點。<br>研發：當本法術處於 C 級時，你花費 14XP 獲得爪擊，此時你在施展本忍術的同時，你可以將動作提升爲一個標準動作，若如此做，則你在施展法術結束後立即以天生武器對你觸及範圍內的一個目標進行一次近戰肉搏攻擊，並且目標陷入 D 級措手不及。<br>研發：當本法術處於 B 級時，你花費 21XP 獲得流爪，此時你施展本法術後，你的雙手天生武器獲得【 9 加骰】，並且你以雙手進行近戰肉搏攻擊時，若對目標成功造成傷害，則對目標造成相當於最終傷害數可以疊加的流血點數，目標強韌豁免。</p>
 <hr>
 <h2 id="s7-忍法-創造再生">忍法 - 創造再生</h2>
@@ -87,7 +96,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>專業：咒法<br>威力值：10<br>價格：A+6000<br>動作：迅捷或反射動作<br>能耗：見下<br>成分：無<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：通過蛻皮來實現脫身效果的替身術，在原地留下一張人皮或是直接從嘴裏吐出真正的自己。<br>效果：支付等同於自身查克拉池上限一半的查克拉以及10點生命值上限，隨後清除自身當前所有不良狀態點數，並將生命槽中所有惡性傷害轉換至嚴重傷害，將所有嚴重和衝擊傷害恢復至完好。</p>
 <hr>
 <h2 id="s17-螺旋丸">螺旋丸</h2>
-<p>專業：塑能<br>威力值：10<br>價格：A+6000<br>動作：標準動作<br>能耗：7點查克拉<br>成分：姿勢<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：第四代火影開發的A級忍術，將查克拉凝縮在一個小範圍內高速旋轉所產生的巨大撕裂力將敵人破壞的技巧。<br>效果：你以施法檢定進行一次近戰肉搏接觸攻擊，這次攻擊檢定獲得24DP能量加值，並具備10點【破魔】，造成純能量惡性傷害，這次攻擊的傷害上限爲感知+神祕學+天生武器傷害。<br>研發：</p>
+<p>專業：塑能<br>威力值：10<br>價格：A+6000<br>動作：標準動作<br>能耗：7點查克拉<br>成分：姿勢<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：第四代火影開發的A級忍術，將查克拉凝縮在一個小範圍內高速旋轉所產生的巨大撕裂力將敵人破壞的技巧。<br>效果：你以施法檢定進行一次近戰肉搏接觸攻擊，這次攻擊檢定獲得24DP能量加值，並具備10點<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>，造成純能量惡性傷害，這次攻擊的傷害上限爲感知+神祕學+天生武器傷害。<br>研發：</p>
 <h3 id="s18-風遁-螺旋手裏劍">風遁・螺旋手裏劍</h3>
 <p>當你掌握“影分身”後，你可以支付18XP進行研發，之後在施展本忍術時你可以對自身造成不可避免的10點嚴重傷害，但使用本忍術對目標造成傷害後，其傷害中等同於本忍術威力值的部分無法被治癒，這是一個A級疾病效果，同時本忍術獲得【風】關鍵字。</p>
 <h3 id="s19-仙法-螺旋手裏劍">仙法・螺旋手裏劍</h3>
@@ -111,6 +120,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>飛雷神導雷</p>
 <p>價格：70XP<br>能耗：7點查克拉<br>動作：整輪<br>範圍：見下<br>射程：無<br>持續：專注<br>描述：時空間結界的忍術，利用飛雷神術式在自身周圍張開結界，可將攻擊轉移到別處。<br>效果：你選擇一個方向，針對該方向創造一個結界牆，半徑爲你的神祕學等級/米，啓動本能力後，目標方向範圍內所來的所有遠程攻擊，只要有效果線，且效果線被結界牆阻擋，則會被本結界牆吸收，然後轉移到你選擇的一個飛雷神術式的位置，這意味着結界牆後面的目標不會受到任何影響。<br>增幅：花費1點意志力，你可以以反射動作施展本能力，此時持續時間變爲立即。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

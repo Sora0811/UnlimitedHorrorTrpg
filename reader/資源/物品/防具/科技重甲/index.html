@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -43,31 +52,31 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>未來重裝甲一般都是帶有動力驅動的甲冑。儘管由於精密的設計，它們不會像古代的重盔甲一樣太過影響動作，但這些裝甲一樣會限制使用者做出那些超出人類極限的動作。所有重裝甲都佔用盔甲位、頭盔位、手套位和鞋部位置。你可以使用相應的魔法物品或科技物品替換頭盔、手套與腳部位置的部分，但會失去原本贈送的相應位置物品（比如雷神之錘核子動力鎧甲替換頭盔部位會失去贈送的液態金屬頭盔，終結者動力鎧甲替換手套部位會失去贈送的動力拳套和風暴爆矢）。</p>
 <hr>
 <h2 id="s3-鐵馬鎧">鐵馬鎧</h2>
-<p>本質：科技本質<br>價格：100<br>分類：重甲<br>描述：冷兵器時代的巔峯之作，爲馬匹提供了極好的防禦，全身防護的鐵甲簡直不講道理<br>盔甲基本屬性：盔甲防禦 3/3 ，盔甲減值 1<br>盔甲特殊屬性：【防彈】【封閉 1 】</p>
+<p>本質：科技本質<br>價格：100<br>分類：重甲<br>描述：冷兵器時代的巔峯之作，爲馬匹提供了極好的防禦，全身防護的鐵甲簡直不講道理<br>盔甲基本屬性：盔甲防禦 3/3 ，盔甲減值 1<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="封閉" data-v="1" role="button" tabindex="0">封閉 1</span></p>
 <h3 id="s4-生物載具">生物載具</h3>
 <p>儘管叫“馬鎧”，但是在購買前可以提前設定大小形狀以適用於各種有生命的載具，比如霸王龍，科多獸，骷髏戰馬等，但是骷髏戰馬變成靈體後馬鎧自動脫落，包括人形載具和德魯伊等通過變形能力變成的載具， st 擁有最終解釋權。贈送轡頭、馬鞍、馬鐙等附屬裝備，馬鎧提供的所有效果除非特殊說明則只會給予載具。馬鎧的體積均爲 1 。</p>
 <hr>
 <h2 id="s5-金馬鎧">金馬鎧</h2>
-<p>本質：科技本質<br>價格：1000<br>分類：重甲<br>描述：教廷所用的金馬鎧，金光閃閃，一股土豪氣息撲面而來。儘管因爲追求外觀而稍微影響其性能，但影響不大<br>盔甲基本屬性：盔甲防禦 3/3 ，盔甲減值 2<br>盔甲特殊屬性：【防彈】【封閉 1 】</p>
+<p>本質：科技本質<br>價格：1000<br>分類：重甲<br>描述：教廷所用的金馬鎧，金光閃閃，一股土豪氣息撲面而來。儘管因爲追求外觀而稍微影響其性能，但影響不大<br>盔甲基本屬性：盔甲防禦 3/3 ，盔甲減值 2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="封閉" data-v="1" role="button" tabindex="0">封閉 1</span></p>
 <h3 id="s6-土豪">土豪</h3>
 <p>當你騎乘在這匹馬上時，你的社交檢定獲得 1DP 器械加值。</p>
 <h3 id="s7-生物載具">生物載具</h3>
 <p>儘管叫“馬鎧”，但是在購買前可以提前設定大小形狀以適用於各種有生命的載具，比如霸王龍，科多獸，骷髏戰馬等，但是骷髏戰馬變成靈體後馬鎧自動脫落，包括人形載具和德魯伊等通過變形能力變成的載具， st 擁有最終解釋權。贈送轡頭、馬鞍、馬鐙等附屬裝備，馬鎧提供的所有效果除非特殊說明則只會給予載具。馬鎧的體積均爲 1 。</p>
 <hr>
 <h2 id="s8-宇航服">宇航服</h2>
-<p>本質：科技本質<br>價格：500<br>分類：重甲<br>描述：宇航服，也稱爲航天服，這是保障航天員的生命活動和工作能力的個人密閉裝備。可防護空間的真空、高低溫、太陽輻射和微流星等環境因素對人體的危害。<br>盔甲基本屬性：盔甲防禦 0/0 ，盔甲減值 2<br>盔甲特殊屬性：【三防】</p>
+<p>本質：科技本質<br>價格：500<br>分類：重甲<br>描述：宇航服，也稱爲航天服，這是保障航天員的生命活動和工作能力的個人密閉裝備。可防護空間的真空、高低溫、太陽輻射和微流星等環境因素對人體的危害。<br>盔甲基本屬性：盔甲防禦 0/0 ，盔甲減值 2<br>盔甲特殊屬性：<span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span></p>
 <h3 id="s9-特殊護甲">特殊護甲</h3>
 <p>宇航服不會提供防禦能力，或者說他原本就不是一個爲了防禦而存在的護甲。這套普通的宇航服可以爲穿戴着提供宇宙中生存的能力，並且自帶了能 12 小時的氧氣包和冷卻水，當然也只是讓你被動生存而已。<br>當然，宇航服並沒有噴氣系統，所以宇宙的失重環境對你依然有效。</p>
 <hr>
 <h2 id="s10-T1-型宇航服">T1 型宇航服</h2>
-<p>本質：科技本質<br>價格：D+500<br>分類：重甲<br>描述：宇航服，也稱爲航天服，這是保障航天員的生命活動和工作能力的個人密閉裝備。可防護空間的真空、高低溫、太陽輻射和微流星等環境因素對人體的危害。<br>盔甲基本屬性：盔甲防禦 0/0 ，盔甲減值 2<br>盔甲特殊屬性：【三防】</p>
+<p>本質：科技本質<br>價格：D+500<br>分類：重甲<br>描述：宇航服，也稱爲航天服，這是保障航天員的生命活動和工作能力的個人密閉裝備。可防護空間的真空、高低溫、太陽輻射和微流星等環境因素對人體的危害。<br>盔甲基本屬性：盔甲防禦 0/0 ，盔甲減值 2<br>盔甲特殊屬性：<span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span></p>
 <h3 id="s11-特殊護甲">特殊護甲</h3>
 <p>宇航服不會提供防禦能力，或者說他原本就不是一個爲了防禦而存在的護甲。</p>
 <h3 id="s12-加強版">加強版</h3>
 <p>這套宇航服可以爲穿戴着提供宇宙中生存的能力，並且自帶了能無限補充的氧氣包與維生營養液，當然也只是讓你被動生存而已。此外，宇航服還帶有一個小型的噴射和平衡裝置，這能保證你在失重並且沒有着力點的宇宙中行動並且保持正常的視角，這視爲你擁有一個速度爲 10 米的懸浮移動能力，能讓你在失重的環境下全方位移動，並且在有重力的環境下做到跳躍時視爲已助跑的狀態。這能保證你不會因爲沒有着力點而無盡漂浮出去。<br>除了這些常規的能力，主神還爲這個宇航服添加了一個名爲迴歸傳送的工具，這能讓穿戴者可以在必要時回到飛船之中，當然，前提是你的飛船中有安裝名爲傳送室的設備（這個設備需要 B+2000 購買，並且安裝在一個至少 100 體積的航天載具中），只要飛船中有這個裝置，你便能花費 15 分鐘的時間（期間不能被打斷），隨後就會被傳送回飛船的傳送室中了。這視爲一個 B 級的時空來源的效果。</p>
 <hr>
 <h2 id="s13-戰鬥動力裝甲">戰鬥動力裝甲</h2>
-<p>本質：科技本質<br>價格：D+500<br>分類：重甲<br>盔甲基本屬性：盔甲防禦 6/6 ，盔甲減值 1<br>盔甲特殊屬性：【防彈】【防能量武器】【封閉 1 】</p>
+<p>本質：科技本質<br>價格：D+500<br>分類：重甲<br>盔甲基本屬性：盔甲防禦 6/6 ，盔甲減值 1<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="1" role="button" tabindex="0">封閉 1</span></p>
 <h3 id="s14-助動">助動</h3>
 <p>穿戴者在力量上獲得 1 點器械加值。</p>
 <h3 id="s15-保護">保護</h3>
@@ -81,7 +90,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>耗能：每 24 小時消耗 1 枚大型能量電池。</p>
 <hr>
 <h2 id="s19-能量動力裝甲">能量動力裝甲</h2>
-<p>本質：科技本質<br>價格：D+1500<br>分類：重甲<br>盔甲基本屬性：盔甲防禦 6/6 ，盔甲減值 2<br>盔甲特殊屬性：【防彈】【防能量武器】【封閉 1 】</p>
+<p>本質：科技本質<br>價格：D+1500<br>分類：重甲<br>盔甲基本屬性：盔甲防禦 6/6 ，盔甲減值 2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="1" role="button" tabindex="0">封閉 1</span></p>
 <h3 id="s20-助動">助動</h3>
 <p>穿戴者在力量上獲得 2 點器械加值。</p>
 <h3 id="s21-能量防禦">能量防禦</h3>
@@ -91,15 +100,15 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s23-視線增強">視線增強</h3>
 <p>穿戴者的敏感視距增加一倍，但是這不會增加你的模糊視距。</p>
 <h3 id="s24-三防">三防</h3>
-<p>獲得【三防】特性，可以在真空，水下等環境提供 2 小時的空氣，充滿需 15 分鐘。</p>
+<p>獲得<span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span>特性，可以在真空，水下等環境提供 2 小時的空氣，充滿需 15 分鐘。</p>
 <p>耗能：每 24 小時消耗 1 枚大型能量電池。</p>
 <hr>
 <h2 id="s25-高科技動力裝甲">高科技動力裝甲</h2>
-<p>本質：科技本質<br>價格：C+1500<br>分類：重甲<br>盔甲基本屬性：盔甲防禦 10/10 ，盔甲減值 2<br>盔甲特殊屬性：【防彈】【防能量武器】【封閉 2 】</p>
+<p>本質：科技本質<br>價格：C+1500<br>分類：重甲<br>盔甲基本屬性：盔甲防禦 10/10 ，盔甲減值 2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="2" role="button" tabindex="0">封閉 2</span></p>
 <h3 id="s26-助動">助動</h3>
 <p>穿戴者在力量上獲得 2 點器械加值。</p>
 <h3 id="s27-三防">三防</h3>
-<p>獲得【三防】特性，可以在真空，水下等環境提供 4 小時的空氣，充滿需 15 分鐘。</p>
+<p>獲得<span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span>特性，可以在真空，水下等環境提供 4 小時的空氣，充滿需 15 分鐘。</p>
 <h3 id="s28-超級防護">超級防護</h3>
 <p>獲得 2 點全能量抗力以及 2 點 DR/- 的傷害減免。</p>
 <h3 id="s29-紅外成像">紅外成像</h3>
@@ -111,9 +120,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>耗能：每 24 小時消耗 1 枚大型能量電池。</p>
 <hr>
 <h2 id="s32-審判庭動力裝甲">審判庭動力裝甲</h2>
-<p>本質：科技本質<br>價格：C+2500<br>分類：重甲<br>前提：需求決心 8<br>盔甲基本屬性：盔甲防禦 9/9 ，盔甲減值 2<br>盔甲特殊屬性：【防彈】【防能量武器】【封閉 3 】</p>
+<p>本質：科技本質<br>價格：C+2500<br>分類：重甲<br>前提：需求決心 8<br>盔甲基本屬性：盔甲防禦 9/9 ，盔甲減值 2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="3" role="button" tabindex="0">封閉 3</span></p>
 <h3 id="s33-三防">三防</h3>
-<p>獲得【三防】特性，可以在真空，水下等環境提供空氣，空氣自循環，無需補充。</p>
+<p>獲得<span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span>特性，可以在真空，水下等環境提供空氣，空氣自循環，無需補充。</p>
 <h3 id="s34-單兵火箭揹包">單兵火箭揹包</h3>
 <p>獲得同名單兵火箭揹包，</p>
 <h3 id="s35-助動">助動</h3>
@@ -129,36 +138,36 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>耗能：每 24 小時消耗 1 枚大型能量電池。</p>
 <hr>
 <h2 id="s40-戰地醫療動力盔甲">戰地醫療動力盔甲</h2>
-<p>本質：科技本質<br>價格：C+2000<br>分類：重甲<br>描述：這是地球聯邦爲了保護戰鬥中的醫療單位而設計的外星作戰重型盔甲。<br>盔甲基本屬性：盔甲防禦 9/9 ，盔甲減值 2<br>盔甲特殊屬性：【防彈】【防能量武器】【封閉 2 】</p>
+<p>本質：科技本質<br>價格：C+2000<br>分類：重甲<br>描述：這是地球聯邦爲了保護戰鬥中的醫療單位而設計的外星作戰重型盔甲。<br>盔甲基本屬性：盔甲防禦 9/9 ，盔甲減值 2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="2" role="button" tabindex="0">封閉 2</span></p>
 <h3 id="s41-助動">助動</h3>
 <p>穿戴者敏捷上獲得 1 點器械加值。</p>
 <h3 id="s42-三防">三防</h3>
-<p>獲得【三防】特性，可以在真空，水下等環境提供空氣，空氣自循環，無需補充。</p>
+<p>獲得<span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span>特性，可以在真空，水下等環境提供空氣，空氣自循環，無需補充。</p>
 <h3 id="s43-醫療系統">醫療系統</h3>
 <p>爲你的友方進行治療。這是一個標準動作，每消耗 1 點能量，你可以使他人恢復 1 點衝擊傷害，或者選擇消耗 5 點能量使他人恢復 1 點嚴重傷害 , 或者 10 點能量使他人恢復 1 點惡性傷害。你也可以消耗能量來恢復他人的不良狀態，每使用 3 點能量，可以使他人恢復 1 點不良狀態。消耗的能量上限爲你的醫療技能等級 *3.</p>
 <p>耗能：一枚大型能量電池可以提供 100 點能量，更換電池是 5 個整輪動作。</p>
 <hr>
 <h2 id="s44-NBC-作戰動力盔甲">NBC 作戰動力盔甲</h2>
-<p>本質：科技本質<br>價格：C+2000<br>分類：重甲<br>描述：地球聯邦人族殖民地的制式裝備。是爲外星作戰研製的功能強大的戰鬥服，爲人類提供生命保障， NBC 盔甲，這是用來外星作戰的重型盔甲。<br>盔甲基本屬性：盔甲防禦 9/9 ，盔甲減值 2<br>盔甲特殊屬性：【防彈】【防能量武器】【封閉 2 】</p>
+<p>本質：科技本質<br>價格：C+2000<br>分類：重甲<br>描述：地球聯邦人族殖民地的制式裝備。是爲外星作戰研製的功能強大的戰鬥服，爲人類提供生命保障， NBC 盔甲，這是用來外星作戰的重型盔甲。<br>盔甲基本屬性：盔甲防禦 9/9 ，盔甲減值 2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="2" role="button" tabindex="0">封閉 2</span></p>
 <h3 id="s45-助動">助動</h3>
 <p>穿戴者力量上獲得 2 點器械加值。</p>
 <h3 id="s46-三防">三防</h3>
-<p>獲得【三防】特性，可以在真空，水下等環境提供空氣，空氣自循環，無需補充。</p>
+<p>獲得<span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span>特性，可以在真空，水下等環境提供空氣，空氣自循環，無需補充。</p>
 <h3 id="s47-超級防護">超級防護</h3>
 <p>穿戴者獲得 2 點全能量抗力以及 2 點 DR/- 的傷害減免。</p>
 <h3 id="s48-C-14">C ― 14</h3>
 <p>本盔甲附帶一把“ C-14 “穿透型”電磁衝鋒槍”。</p>
 <h2 id="s49-C-14-穿透型-電磁衝鋒槍">C-14 “穿透型”電磁衝鋒槍</h2>
-<p>本質：科技本質<br>分類：衝鋒槍<br>描述：這把槍可以爲每一個機槍兵都提供強大的火力<br>武器基本屬性：武器傷害 6L ，破甲 6 ，基本射程 200 米<br>武器特殊屬性：【長點射】【連射】</p>
+<p>本質：科技本質<br>分類：衝鋒槍<br>描述：這把槍可以爲每一個機槍兵都提供強大的火力<br>武器基本屬性：武器傷害 6L ，破甲 6 ，基本射程 200 米<br>武器特殊屬性：<span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span><span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span></p>
 <h3 id="s50-電磁供能">電磁供能</h3>
-<p>只要 NBC 作戰動力盔甲還能使用，這把槍獲得【無限彈藥】特性。</p>
+<p>只要 NBC 作戰動力盔甲還能使用，這把槍獲得<span class="tref" data-t="無限彈藥" data-v="" role="button" tabindex="0">無限彈藥</span>特性。</p>
 <hr>
 <h2 id="s51-聯邦對蟲防護動力裝甲">聯邦對蟲防護動力裝甲</h2>
-<p>本質：科技本質<br>價格：D+1500<br>分類：重甲<br>描述：在星河艦隊的歷史長河中，人類跟蟲族的戰爭是一個長久的話題。大 K 星，科倫蘇達星，西格馬海灘等等，都是這場戰爭的犧牲品。戰爭再不斷升級，蟲族也在不斷進化，人類的武器，盔甲也在不斷進化，從一開始的防彈衣，到後來的防護服，到現在身穿的動力盔甲，種種方面都能說明這場戰爭在不斷的升級，誰會是最後的勝利者呢？那誰知道<br>盔甲基本屬性：盔甲防禦 6/6 ，盔甲減值 2<br>盔甲特殊屬性：【防彈】【封閉 1 】</p>
+<p>本質：科技本質<br>價格：D+1500<br>分類：重甲<br>描述：在星河艦隊的歷史長河中，人類跟蟲族的戰爭是一個長久的話題。大 K 星，科倫蘇達星，西格馬海灘等等，都是這場戰爭的犧牲品。戰爭再不斷升級，蟲族也在不斷進化，人類的武器，盔甲也在不斷進化，從一開始的防彈衣，到後來的防護服，到現在身穿的動力盔甲，種種方面都能說明這場戰爭在不斷的升級，誰會是最後的勝利者呢？那誰知道<br>盔甲基本屬性：盔甲防禦 6/6 ，盔甲減值 2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="封閉" data-v="1" role="button" tabindex="0">封閉 1</span></p>
 <h3 id="s52-助動">助動</h3>
 <p>穿戴者體型增加 1 （不改變你的屬性），力量上獲得 1 點器械加值，敏捷上獲得 1 點器械加值。</p>
 <h3 id="s53-三防">三防</h3>
-<p>獲得【三防】特性，可以在真空，水下等環境提供空氣，空氣自循環，無需補充。</p>
+<p>獲得<span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span>特性，可以在真空，水下等環境提供空氣，空氣自循環，無需補充。</p>
 <h3 id="s54-鞋底噴射裝置">鞋底噴射裝置</h3>
 <p>花費一個迅捷動作，你可以移動不超過你體積的距離。你可以在跳躍中使用該裝置，你的跳躍檢定獲得等於你體積數的附加成功。</p>
 <h3 id="s55-對蟲裝甲">對蟲裝甲</h3>
@@ -166,7 +175,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>耗能：每 24 小時消耗 1 枚大型能量電池。</p>
 <hr>
 <h2 id="s56-殘障人士外骨骼套裝">殘障人士外骨骼套裝</h2>
-<p>本質：科技本質<br>價格：C+2000<br>分類：重甲<br>描述：這本是塔納人爲觸角受損的殘障士兵開發的外骨骼，卻成爲了唯一可以被你們使用的外骨骼類型。<br>盔甲基本屬性：盔甲防禦 8/8 ，盔甲減值 2<br>盔甲特殊屬性：【防能量武器】</p>
+<p>本質：科技本質<br>價格：C+2000<br>分類：重甲<br>描述：這本是塔納人爲觸角受損的殘障士兵開發的外骨骼，卻成爲了唯一可以被你們使用的外骨骼類型。<br>盔甲基本屬性：盔甲防禦 8/8 ，盔甲減值 2<br>盔甲特殊屬性：<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s57-等離子炮">等離子炮</h3>
 <p>自帶兩個等離子小炮。</p>
 <h3 id="s58-未來火控模塊">未來火控模塊</h3>
@@ -191,7 +200,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s67-協調">協調</h3>
 <p>你在使用武器時的前提條件判定時，你的力量視爲比原本高 3 點。</p>
 <h3 id="s68-增防">增防</h3>
-<p>你的盔甲獲得【防彈】特性。</p>
+<p>你的盔甲獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性。</p>
 <h3 id="s69-輔助運算">輔助運算</h3>
 <p>你的運動檢定獲得 +3DP 器械加值。</p>
 <h3 id="s70-蜂雀模式">蜂雀模式</h3>
@@ -199,18 +208,18 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s71-飛行">飛行</h3>
 <p>你的外骨骼特化爲了飛翼與推進器的形式，你獲得相當於你基礎移動速度的飛行速度，機動性爲完美。</p>
 <h3 id="s72-增防">增防</h3>
-<p>你的盔甲獲得【封閉 2 】特性。</p>
+<p>你的盔甲獲得<span class="tref" data-t="封閉" data-v="2" role="button" tabindex="0">封閉 2</span>特性。</p>
 <h3 id="s73-輔助運算">輔助運算</h3>
 <p>你在防禦上獲得 6 點閃避防禦。</p>
 <hr>
 <h2 id="s74-北極星-超重型動力裝甲">“北極星”超重型動力裝甲</h2>
-<p>本質：科技本質<br>價格：B+4000<br>分類：重甲<br>前提：力量 11 ，耐力 6<br>盔甲基本屬性：盔甲防禦 16/16 ，盔甲減值 4<br>盔甲特殊屬性：【防彈】【防能量武器】【封閉 5 】【三防】</p>
+<p>本質：科技本質<br>價格：B+4000<br>分類：重甲<br>前提：力量 11 ，耐力 6<br>盔甲基本屬性：盔甲防禦 16/16 ，盔甲減值 4<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="5" role="button" tabindex="0">封閉 5</span><span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span></p>
 <h3 id="s75-助動">助動</h3>
 <p>穿戴者在力量上獲得 3 點器械加值。</p>
 <h3 id="s76-重擊">重擊</h3>
 <p>穿戴者的天生武器可以造成嚴重傷害，並且所有他的近戰攻擊將會承受 12DP 器械減值，獲得 8 點附加成功。</p>
 <h3 id="s77-夜視">夜視</h3>
-<p>使用者獲得【黑暗視覺】。</p>
+<p>使用者獲得<span class="tref" data-t="黑暗視覺" data-v="" role="button" tabindex="0">黑暗視覺</span>。</p>
 <h3 id="s78-火控裝置">火控裝置</h3>
 <p>使用者的遠程攻擊獲得 4 點附加成功。</p>
 <h3 id="s79-火控系統搭載">火控系統搭載</h3>
@@ -220,7 +229,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>耗能：每 2 小時消耗 1 枚大型能量電池，更換電池需要 1 分鐘。</p>
 <hr>
 <h2 id="s81-GANTZ-高級戰鬥服">GANTZ 高級戰鬥服</h2>
-<p>本質：科技本質<br>價格：B+6000<br>分類：重甲<br>盔甲基本屬性：盔甲防禦 16/16 ，盔甲減值 3<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：科技本質<br>價格：B+6000<br>分類：重甲<br>盔甲基本屬性：盔甲防禦 16/16 ，盔甲減值 3<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s82-助動">助動</h3>
 <p>穿戴者體積 +1 （這不會改變你的屬性），力量上獲得 4 點器械加值，耐力上獲得 2 點器械加值。</p>
 <h3 id="s83-意志強化">意志強化</h3>
@@ -232,13 +241,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>耗能：每 24 小時消耗 1 枚大型能量電池，一旦電池耗能結束，哪怕護盾還有剩餘能量也無法使用。</p>
 <hr>
 <h2 id="s86-守護神-重型動力裝甲">“守護神”重型動力裝甲</h2>
-<p>本質：科技本質<br>價格：B+8000<br>分類：重甲<br>前提：力量 9 ，耐力 6<br>盔甲基本屬性：盔甲防禦 10/14 ，盔甲減值 2<br>盔甲特殊屬性：【防彈】【防能量武器】【封閉 4 】【三防】</p>
+<p>本質：科技本質<br>價格：B+8000<br>分類：重甲<br>前提：力量 9 ，耐力 6<br>盔甲基本屬性：盔甲防禦 10/14 ，盔甲減值 2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="4" role="button" tabindex="0">封閉 4</span><span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span></p>
 <h3 id="s87-助動">助動</h3>
 <p>穿戴者在力量上獲得 3 點器械加值，穿戴者在耐力上獲得 2 點器械加值。</p>
 <h3 id="s88-偏斜立場">偏斜立場</h3>
 <p>使用者可以以一個標準動作打開一個偏斜立場，周圍半徑 15 米以內的所有友軍（包括自身）獲得 12 點偏斜防禦和 12 點力場防禦，同時獲得 DR4/- ，標準動作維持。</p>
 <h3 id="s89-夜視">夜視</h3>
-<p>使用者獲得【黑暗視覺】。</p>
+<p>使用者獲得<span class="tref" data-t="黑暗視覺" data-v="" role="button" tabindex="0">黑暗視覺</span>。</p>
 <h3 id="s90-能量護盾">能量護盾</h3>
 <p>使用者獲得 3 點全傷害吸收，並且可以指定一個在半徑 15 米內的目標獲得 3 點全傷害吸收。</p>
 <h3 id="s91-EMP-防禦盾">EMP 防禦盾</h3>
@@ -246,11 +255,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>耗能：每 1 小時消耗 1 枚大型能量電池，更換電池需要 1 分鐘。</p>
 <hr>
 <h2 id="s92-全包覆式動力外骨骼裝甲-Mark1">全包覆式動力外骨骼裝甲-Mark1</h2>
-<p>本質：科技本質<br>價格：D+1000<br>前提：使用者必須是人類，並且體積在4-6之間，智力不低於6，科學技能不低於5級<br>分類：重甲<br>盔甲基本屬性：盔甲防禦6/6，盔甲減值1<br>盔甲特殊屬性：【防彈】【封閉1】</p>
+<p>本質：科技本質<br>價格：D+1000<br>前提：使用者必須是人類，並且體積在4-6之間，智力不低於6，科學技能不低於5級<br>分類：重甲<br>盔甲基本屬性：盔甲防禦6/6，盔甲減值1<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="封閉" data-v="1" role="button" tabindex="0">封閉 1</span></p>
 <h3 id="s93-電弧反應堆">電弧反應堆</h3>
 <p>Mark1擁有50點能源上限，非戰鬥狀態下，Mark1每24小時會消耗1點能源，進入戰鬥狀態後每輪會消耗1點能源。能源可以通過電池補充，戰鬥中補充能源是一個整輪動作，每塊大型能量電池可以補充10點能源。</p>
 <h3 id="s94-火焰噴射器">火焰噴射器</h3>
-<p>Mark1左右手腕內皆有一個火焰噴射口，可以從中噴射火焰進行攻擊，武器傷害4L，具備【高速5】【火力壓制】特性，進行敏捷+槍械（噴射器）的檢定，對前方寬5米長100米範圍武器傷害值/點範圍火焰嚴重傷害，範圍內目標以反射豁免，你每有1點成功，則目標的反射豁免失去1DP，每次使用消耗5點能源。</p>
+<p>Mark1左右手腕內皆有一個火焰噴射口，可以從中噴射火焰進行攻擊，武器傷害4L，具備<span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span><span class="tref" data-t="火力壓制" data-v="" role="button" tabindex="0">火力壓制</span>特性，進行敏捷+槍械（噴射器）的檢定，對前方寬5米長100米範圍武器傷害值/點範圍火焰嚴重傷害，範圍內目標以反射豁免，你每有1點成功，則目標的反射豁免失去1DP，每次使用消耗5點能源。</p>
 <h3 id="s95-應急彈射">應急彈射</h3>
 <p>以一個移動動作啓動，需要消耗5點能源，你立即向一個方向以跳躍的方式移動80米；</p>
 <h3 id="s96-飛行裝置">飛行裝置</h3>
@@ -261,26 +270,26 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>穿戴和脫下Mark1需要5分鐘，若有協助者，則可以將時間縮短至1分鐘。盔甲的防禦和防彈等屬性，只對正面的攻擊有效，對於來自背後的攻擊無效。</p>
 <hr>
 <h2 id="s99-全包覆式動力外骨骼裝甲-Mark7">全包覆式動力外骨骼裝甲-Mark7</h2>
-<p>本質：科技本質<br>價格：C+2000<br>前提：使用者必須是人類，並且體積在4-6之間，智力不低於6，科學技能不低於5級<br>分類：重甲<br>盔甲基本屬性：盔甲防禦10/10，盔甲減值2<br>盔甲特殊屬性：【防彈】【防能量武器】【封閉2】</p>
+<p>本質：科技本質<br>價格：C+2000<br>前提：使用者必須是人類，並且體積在4-6之間，智力不低於6，科學技能不低於5級<br>分類：重甲<br>盔甲基本屬性：盔甲防禦10/10，盔甲減值2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="2" role="button" tabindex="0">封閉 2</span></p>
 <h3 id="s100-第三代電弧反應堆">第三代電弧反應堆</h3>
 <p>Mark7擁有100點能源上限，非戰鬥狀態下，Mark7每24小時會消耗1點能源，進入戰鬥狀態後每輪會消耗1點能源。能源可以通過電池補充，戰鬥中補充能源是一個整輪動作，每塊大型能量電池可以補充10點能源。</p>
 <h3 id="s101-通用裝甲">通用裝甲</h3>
 <p>Mark7會爲主人提供單輪移動速度爲100米的飛行速度，機動性爲普通。裝甲所有武器使用智力作爲主屬性，科學作爲主要技能進行檢定。穿戴和脫下Mark1僅需1分鐘，若有協助者則可將時間縮短至2個整輪動作。</p>
 <h3 id="s102-衝擊束流發射器">衝擊束流發射器</h3>
-<p>Mark7擁有掌部的兩個小型發射器和胸部的一個大型發射器，小型發射器視爲傷害爲4L的步槍，基本射程100米的步槍，具備【能量武器】特性，每次發射消耗2點能源，可以造成衝擊傷害或嚴重傷害，在發射前選擇傷害類型；大型發射器視爲武器傷害8L的步槍，基本射程300米，具備【能量武器】特性，每次發射消耗5點能源。</p>
+<p>Mark7擁有掌部的兩個小型發射器和胸部的一個大型發射器，小型發射器視爲傷害爲4L的步槍，基本射程100米的步槍，具備<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，每次發射消耗2點能源，可以造成衝擊傷害或嚴重傷害，在發射前選擇傷害類型；大型發射器視爲武器傷害8L的步槍，基本射程300米，具備<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，每次發射消耗5點能源。</p>
 <h3 id="s103-鐳射切割射線發射器">鐳射切割射線發射器</h3>
-<p>發射3道鐳射切割射線來殺傷敵人。你消耗10點能源進行一次遠程槍械攻擊檢定，這次攻擊具備【能量武器】特性，武器傷害爲6L，對前方100米90°扇形範圍內所有目標（不分敵我）造成檢定成功數/點範圍純能量嚴重傷害，受到影響的目標以反射豁免傷害。</p>
+<p>發射3道鐳射切割射線來殺傷敵人。你消耗10點能源進行一次遠程槍械攻擊檢定，這次攻擊具備<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，武器傷害爲6L，對前方100米90°扇形範圍內所有目標（不分敵我）造成檢定成功數/點範圍純能量嚴重傷害，受到影響的目標以反射豁免傷害。</p>
 <h3 id="s104-微型導彈">微型導彈</h3>
 <p>武器傷害8L，基本射程100米，爆炸半徑10米，最大裝彈量42枚的火箭炮，可以搭載使用支線級別不超過D級的導彈。你可以一個標準動作發射不超過（傳奇智力加科學技能等級帶來的附加成功）/枚導彈，分別攻擊不同目標，若這些目標位於同一片爆炸區域內則按照重疊爆炸物效果計算傷害。</p>
 <hr>
 <h2 id="s105-全包覆式動力外骨骼裝甲-Mark45">全包覆式動力外骨骼裝甲-Mark45</h2>
-<p>本質：科技本質<br>價格：B+4000<br>前提：使用者必須是人類，並且體積在4-6之間，智力不低於6，科學技能不低於5級<br>分類：重甲<br>盔甲基本屬性：盔甲防禦14/14，盔甲減值3<br>盔甲特殊屬性：【防彈】【防能量武器】【封閉3】【三防】</p>
+<p>本質：科技本質<br>價格：B+4000<br>前提：使用者必須是人類，並且體積在4-6之間，智力不低於6，科學技能不低於5級<br>分類：重甲<br>盔甲基本屬性：盔甲防禦14/14，盔甲減值3<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="3" role="button" tabindex="0">封閉 3</span><span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span></p>
 <h3 id="s106-實用化通用裝甲">實用化通用裝甲</h3>
 <p>Mark43會爲主人提供單輪移動速度200米的飛行能力，機動性爲完美。穿戴和脫下Mark43僅需要1個整輪動作，裝甲的所有武器以智力作爲主要屬性，科學作爲主要技能進行檢定，並且傷害上限會高提高等同（智力附加成功+科學技能附加成功）/點。</p>
 <h3 id="s107-第3-5-代電弧反應堆">第3.5+代電弧反應堆</h3>
 <p>擁有150點能源上限，每塊大型能量電池可以補充10點能源，非戰鬥狀態下，Mark45每24小時會消耗1點能源，進入戰鬥狀態後每輪會消耗1點能源。戰鬥中補充能源是一個整輪動作。</p>
 <h3 id="s108-衝擊束流發射器">衝擊束流發射器</h3>
-<p>衝擊束流發射器：Mark7擁有掌部的兩個小型發射器和胸部的一個大型發射器，小型發射器視爲傷害爲6L，基本射程150米的步槍，擁有【能量武器】特性，每次發射消耗1能源，可以造成衝擊傷害或嚴重傷害，在發射前選擇。大型發射器視爲武器傷害12L的步槍，基本射程500米，擁有【能量武器】【9加骰】【貫穿】特性，每次發射消耗10能源；大型發射器每進行一次攻擊，需要3輪時間散熱。</p>
+<p>衝擊束流發射器：Mark7擁有掌部的兩個小型發射器和胸部的一個大型發射器，小型發射器視爲傷害爲6L，基本射程150米的步槍，擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，每次發射消耗1能源，可以造成衝擊傷害或嚴重傷害，在發射前選擇。大型發射器視爲武器傷害12L的步槍，基本射程500米，擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>【9加骰】<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性，每次發射消耗10能源；大型發射器每進行一次攻擊，需要3輪時間散熱。</p>
 <h3 id="s109-肩部微型導彈">肩部微型導彈</h3>
 <p>武器傷害12L，破甲6，基礎射程100米，爆炸半徑20米的火炮，最大裝彈量8，可以搭載支線級別不超過C級的導彈，可以一次性將8枚導彈全部射出，可以攻擊同一目標，也可以攻擊不同目標，若這些目標位於同一片爆炸區域內則按照重疊爆炸物效果計算傷害，被攻擊者反射檢定失去發射導彈數個成功數。</p>
 <h3 id="s110-鑽地導彈">鑽地導彈</h3>
@@ -290,18 +299,64 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>屬性：智力11，感知11，決心8，風度6，操控6，沉着6<br>技能：無生理系技能，具備全部心智和社交系技能，所有技能等級4級。特殊：科學和學識技能爲8級，並且具備全專業。</p>
 <hr>
 <h2 id="s112-全包覆式動力外骨骼裝甲-Mark50">全包覆式動力外骨骼裝甲-Mark50</h2>
-<p>本質：科技本質<br>價格：A+8000<br>前提：使用者必須是人類，並且體積在4-6之間，智力不低於6，科學技能不低於5級<br>分類：重甲<br>盔甲基本屬性：盔甲防禦15/20，盔甲減值4<br>盔甲特殊屬性：【防彈】【防能量武器】【三防】【封閉8】【法術抗力3】</p>
+<p>本質：科技本質<br>價格：A+8000<br>前提：使用者必須是人類，並且體積在4-6之間，智力不低於6，科學技能不低於5級<br>分類：重甲<br>盔甲基本屬性：盔甲防禦15/20，盔甲減值4<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span><span class="tref" data-t="封閉" data-v="8" role="button" tabindex="0">封閉 8</span><span class="tref" data-t="法術抗力" data-v="3" role="button" tabindex="0">法術抗力 3</span></p>
 <h3 id="s113-納米化通用型裝甲">納米化通用型裝甲</h3>
 <p>Mark50會爲主人提供2倍於基礎移動速度的飛行速度，機動性爲完美。裝甲所有武器使用智力作爲主屬性，科學作爲主要技能檢定，並且以智力取代原本屬性計算傷害上限。</p>
 <h3 id="s114-掌部衝擊束流發射器">掌部衝擊束流發射器</h3>
-<p>視爲武器傷害12L，破甲8，固定射程1000米，具備【無限彈藥】【能量武器】特性的步槍，此後可以每輪消耗一個移動動作維持專注，視爲每輪都進行了一次攻擊。專注期間不能進行需要使用手部的動作，但其他行爲不受影響。</p>
+<p>視爲武器傷害12L，破甲8，固定射程1000米，具備<span class="tref" data-t="無限彈藥" data-v="" role="button" tabindex="0">無限彈藥</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性的步槍，此後可以每輪消耗一個移動動作維持專注，視爲每輪都進行了一次攻擊。專注期間不能進行需要使用手部的動作，但其他行爲不受影響。</p>
 <h3 id="s115-制導導彈">制導導彈</h3>
-<p>從手臂和肩部發射出的自動制導導彈，視爲武器傷害12L，破甲12，具備【炮擊】特性，基礎射程500米，爆炸半徑50米的火炮，最大裝彈量不超過64枚，可以搭載支線級別不超過B級的導彈。可以同時發射1到64枚導彈，可以對同一個目標使用，也可以分別對不同目標使用，若這些目標位於同一片爆炸區域內，使用更多枚導彈並不會按照集束爆炸物規則增加武器傷害，但是每枚額外發射的導彈會使目標的反射豁免失去1個成功數。</p>
+<p>從手臂和肩部發射出的自動制導導彈，視爲武器傷害12L，破甲12，具備<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span>特性，基礎射程500米，爆炸半徑50米的火炮，最大裝彈量不超過64枚，可以搭載支線級別不超過B級的導彈。可以同時發射1到64枚導彈，可以對同一個目標使用，也可以分別對不同目標使用，若這些目標位於同一片爆炸區域內，使用更多枚導彈並不會按照集束爆炸物規則增加武器傷害，但是每枚額外發射的導彈會使目標的反射豁免失去1個成功數。</p>
 <h3 id="s116-合金兵器">合金兵器</h3>
 <p>以一個移動動作，你可以將一隻手臂上的臂甲變爲任意基礎冷兵器中的武器，你在基礎冷兵器模板中選擇一項武器，獲得其武器基本屬性和特殊屬性，並且使其武器傷害提高12L，破甲提升12，獲得12高速，招式適應性提升到S級，與盔甲視爲同一整體。</p>
 <h3 id="s117-第五代電弧反應堆">第五代電弧反應堆</h3>
 <p>Mark50的反應堆擁有無限能源，穿戴和脫下Mark50僅需要一個移動動作激活胸口處的能源核心。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

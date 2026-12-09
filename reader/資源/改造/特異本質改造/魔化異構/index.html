@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -44,7 +53,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>描述：魔化異構是利用超自然力量將人體進行異化而形成的效果，它一般被認爲是一種對生命本質的褻瀆――或至少是一種不敬，因此有些能量和能力無法與魔化異構並存。<br>最初的化性應身儀式是從原始的鑄造儀式中常用的血釁和活祭發展而來的。在人類沒有掌握將超自然力量賦與物體的煉造之術的早期年代，這一儀式常常用於打造強力的武器和防具，以保護重要人物。早期的化性應身儀式需要集合大量的施術者、挑選時間和場地，並進行繁複的祭祀過程，因此個人很少擁有足夠的權力和財力來施行。<br>近代化性應身儀式得到了長足的發展，將原始巫術與技術拜物教相結合，創造出非人非物的魔性存在。</p>
 <p>特性：化身物品、活化物體（雙特性）、自我增益（五特性）<br>特殊：特殊前提，額外獲得1個特性，由於沒有屬性，額外獲得2個特性，一次性改造，額外獲得2個特性， 由於沒有技能樹，額外獲得1個特性。</p>
 <h3 id="s3-化身物品">化身物品</h3>
-<p>在他變爲物品時，除概念武裝外所有裝備失效，並且不可使用需要動作、語言成分的能力，暫時失去具有生理屬性的能量池，可以使用基礎物品本身的所有功能，如有消耗如常消耗物品能量，且你必須做化身物品時本兌換的其他特性纔會生效<br>即使處於人型，人物依然可以通過喝下燃料或喫下能量匣等方式補充能量，視爲物品的正常補充。人物也可以以此方法補充彈藥。<br>該物體只能移動自身的可動部件。例如，一把槍可以活動自身的零件以退出彈藥或射擊，但它無法自行瞄準，因爲它沒有可以使自己改變位置的活動部件。而一輛汽車可以開走。由於人物與物品已經結合爲一體，若人物使用自己，則相關檢定獲得3點附加成功（如變成載具進行駕駛檢定，變成槍械進行射擊檢定）。<br>該物品成爲【魔法物品】，獲得【魔法】特性，可以在魔法背景的影片世界使用，或者穿透相應的傷害減免。</p>
+<p>在他變爲物品時，除概念武裝外所有裝備失效，並且不可使用需要動作、語言成分的能力，暫時失去具有生理屬性的能量池，可以使用基礎物品本身的所有功能，如有消耗如常消耗物品能量，且你必須做化身物品時本兌換的其他特性纔會生效<br>即使處於人型，人物依然可以通過喝下燃料或喫下能量匣等方式補充能量，視爲物品的正常補充。人物也可以以此方法補充彈藥。<br>該物體只能移動自身的可動部件。例如，一把槍可以活動自身的零件以退出彈藥或射擊，但它無法自行瞄準，因爲它沒有可以使自己改變位置的活動部件。而一輛汽車可以開走。由於人物與物品已經結合爲一體，若人物使用自己，則相關檢定獲得3點附加成功（如變成載具進行駕駛檢定，變成槍械進行射擊檢定）。<br>該物品成爲【魔法物品】，獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，可以在魔法背景的影片世界使用，或者穿透相應的傷害減免。</p>
 <h3 id="s4-活化物體">活化物體</h3>
 <p>物品的結構值消失，計算時使用人物的生命值，並且如常具備衝擊，嚴重，惡性三條生命槽。若爲戰鬥機器人，則該戰鬥機器人的出力改爲玩家的力量與原本的出力取高。取消機動。並且玩家操控戰鬥機器人由於是自身操控所以按照正常操控，並不按照操控戰鬥機器人規則。同時基礎移動速度變爲戰鬥機器人的一半。</p>
 <h3 id="s5-自我增益">自我增益</h3>
@@ -63,6 +72,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你可以部分地融合你體內的兩件物品。你可以將化身掌控能力同時應用在兩件物品上，比如兩手分別變化出兩把槍。</p>
 <h5 id="s12-第三級">第三級</h5>
 <p>你可以完全融合體內的兩件物品。當你變成物品時，你可以同時變成兩件物品，它們之間以一種不可思議的完美方式無縫連接，都可以被使用，而且不會相互干擾，基礎數據：如硬度，裝甲值，速度等，兩者由你選擇使用哪部分的數值。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -148,6 +157,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p><strong>羽落藥劑</strong><br>價格：1000分<br>動作：1分鐘<br>能耗：1點魔力<br>射程：無<br>目標：無<br>範圍：無<br>持續：立即<br>描述：大多數魔幻世界中最基礎也最爲常見的藥劑。<br>效果：每次製造本藥水時都需要消耗1份太陽花，閃耀根與鍊金羽毛。<br>你進行一次智力+手藝-鍊金術檢定，若至少有5個成功數，則你可以獲得1瓶羽落藥劑，若有15個以上的成功數，則可以獲得3瓶羽落藥劑。<br>每20瓶羽落藥劑視爲1體積，標準動作服用羽落藥劑後可以免疫從高處掉下來而造成的墜落傷害，持續時間爲藥劑製作者的智力值*1分鐘。<br>你每在手藝-鍊金術技能或學識技能上有1個附加成功，便可以使飲用者在藥劑效果持續期間，在躲藏（潛行）技能相關檢定上獲得1DP無名加值。<br>藥劑在製作出來後具備等同於你智力+學識技能*1天的持續時間，持續時間結束後藥劑會變成沒有任何作用的液體。</p>
 <p><strong>強化格擋藥劑</strong><br>價格：1000分<br>動作：1分鐘<br>能耗：1點魔力<br>射程：無<br>目標：無<br>範圍：無<br>持續：立即<br>描述：大多數魔幻世界中最基礎也最爲常見的藥劑。<br>效果：每次製造本藥水時都需要消耗鮮血王冠1顆，鍊金用珍珠1顆，食人魚魚鱗1枚，苔原棉花1扎，融合劑1瓶與催化劑1瓶。<br>你進行一次智力+手藝-鍊金術檢定，若至少有5個成功數，則你可以獲得1瓶強化格擋藥劑，若有15個以上的成功數，則可以獲得3瓶強化格擋藥劑。<br>每20瓶強化格擋藥劑視爲1體積，標準動作服用強化格擋藥劑後可以在飲用者進行格擋動作或全力防禦時，使其在防禦上獲得1個附加成功（若同時進行格擋與全力防禦則可以獲得2個附加成功），持續時間爲藥劑製作者的智力值*1分鐘。<br>你每在手藝-鍊金術技能或學識技能上有1個附加成功，便可以使飲用者在藥劑效果持續期間，在進行格擋動作時，能夠在防禦上額外獲得1點格擋加值。<br>藥劑在製作出來後具備等同於你智力+學識技能*1天的持續時間，持續時間結束後藥劑會變成沒有任何作用的液體。</p>
 <p><strong>虛弱藥劑</strong><br>價格：1000分<br>動作：10分鐘<br>能耗：1點魔力<br>射程：無<br>目標：無<br>範圍：無<br>持續：立即<br>描述：大多數魔幻世界中最基礎也最爲常見的藥劑。<br>效果：每次製造本藥水時都需要消耗蜘蛛眼1顆，鍊金用糖1份，催化劑1瓶，鍊金用蘑菇1朵。<br>你進行一次智力+手藝-鍊金術檢定，若至少有5個成功數，則你可以獲得1瓶虛弱藥劑，若有15個以上的成功數，則可以獲得3瓶虛弱藥劑。<br>每20瓶虛弱藥劑視爲1體積，虛弱藥劑擁有以下四種使用方法：<br>1.直接花費標準動作飲用虛弱藥劑，飲用者需要通過一個DC爲8的強韌豁免檢定，若檢定未通過則承受差值的疲乏點數，不可疊加。<br>2.花費一個標準動作將一瓶虛弱藥劑塗在近戰武器或20支箭矢或100枚子彈上，若有單位被塗抹了虛弱藥劑的武器或彈藥擊傷，則需要通過一個DC爲8的強韌豁免檢定，若檢定未通過則承受差值的疲乏點數，不可疊加。<br>3.將一瓶藥劑視作“閃光彈”投擲出去，但造成的不良狀態點數改爲疲乏點數，不可疊加。<br>4.花費一個標準動作將一瓶虛弱藥劑混合在任意總體積不超過10的液體內，隨後飲用該液體的單位需要通過一個DC爲4的強韌豁免檢定，若檢定未通過則承受差值的疲乏點數，不可疊加，你可以同時消耗多瓶虛弱藥劑來增加可影響的液體體積和效果，每額外消耗1瓶便能使可影響的液體體積增加5點或是使DC提升2點，最高將DC提升至10點。藥劑摻入液體後持續等同於你智力值*1個小時，在持續時間結束後飲用該液體的單位不會受到上述效果影響。任何單位在看見該液體時都會被動進行一次DC爲5的感知+調查（偵查）檢定，若其檢定通過則會發現該液體被摻入了有害的藥劑。<br>你每在手藝-鍊金術技能或學識技能上有1個附加成功，便可以使受到本藥劑效果影響的單位在豁免本藥劑的效果的強韌檢定上承受1DP無名減值。<br>藥劑在製作出來後具備等同於你智力+學識技能*1天的持續時間，持續時間結束後藥劑會變成沒有任何作用的液體。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -135,6 +135,15 @@ table{{border-collapse:collapse;width:100%;font-size:15px}}
 th,td{{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}}
 th{{background:#f6f3ee}}
 ul{{padding-left:22px}} ul li{{margin:4px 0}}
+.tref{{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}}
+.tref:hover{{background:#e6dbc6}}
+.trefhint{{font-size:12px;color:#9a917f;margin-top:28px}}
+.tpop{{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}}
+.tpop .tpclose{{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}}
+.tpop .tname{{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}}
+.tpop p{{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}}
+.tpop p.tn{{color:#5a5142}}
+.tpop .tsrc{{font-size:11px;color:#9a8f7c;margin-top:6px}}
 .hint{{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}}
 .hint a{{color:#1b5fb0}}
 .toc{{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}}
@@ -149,7 +158,53 @@ ul{{padding-left:22px}} ul li{{margin:4px 0}}
 {hint}
 {toc}
 {body}
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){{
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){{
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('{termsurl}', location.href)).then(function(r){{return r.json();}})
+      .then(function(d){{terms={{}};d.forEach(function(t){{terms[t.term]=t;}});return terms;}});
+  }}
+  function card(t,v){{
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){{return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }}
+  function show(el){{
+    load().then(function(map){{
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({{block:'center'}});
+    }});
+  }}
+  document.addEventListener('click',function(e){{
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){{e.preventDefault();show(el);}}
+    else if(!e.target.closest('#tpop')){{pop.hidden=true;}}
+  }});
+  document.addEventListener('keydown',function(e){{if(e.key==='Escape')pop.hidden=true;}});
+  pop.querySelector('.tpclose').onclick=function(){{pop.hidden=true;}};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){{
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }}
+}})();
+</script>
 </body>
 </html>
 """
@@ -166,13 +221,34 @@ HINTS = {
 }
 
 
-def page_html(title, crumb, body, hint="", toc=None):
+TERM_RE = re.compile(r"【\s*([^】\s]{1,10}?)\s*(\d{1,3})?\s*】")
+
+
+def mark_terms(html_body: str, terms: dict) -> tuple[str, int]:
+    """【破甲 4】→ 可點的小標籤（只處理詞典裡有的詞）。"""
+    n = 0
+
+    def repl(m):
+        nonlocal n
+        name, val = m.group(1), m.group(2) or ""
+        if name not in terms:
+            return m.group(0)
+        n += 1
+        label = f"{name}{(' ' + val) if val else ''}"
+        return (f'<span class="tref" data-t="{name}" data-v="{val}" role="button" '
+                f'tabindex="0">{label}</span>')
+
+    return TERM_RE.sub(repl, html_body), n
+
+
+def page_html(title, crumb, body, hint="", toc=None, termsurl="terms.json"):
     toc_html = ""
     if toc and len(toc) > 3:
         items = "".join(f'<a href="#{sid}">{html.escape(t)}</a>' for lvl, t, sid in toc if lvl in (2, 3))
         if items:
             toc_html = f'<nav class="toc"><b>本頁目錄</b>{items}</nav>'
-    return PAGE_TPL.format(title=html.escape(title), crumb=crumb, hint=hint, toc=toc_html, body=body)
+    return PAGE_TPL.format(title=html.escape(title), crumb=crumb, hint=hint,
+                           toc=toc_html, body=body, termsurl=termsurl)
 
 
 SEARCH_JS = r"""
@@ -298,6 +374,18 @@ def build():
     if (ROOT / "Resource" / "img").is_dir():
         shutil.copytree(ROOT / "Resource" / "img", OUT / "img")
 
+    # 先產生 tags/terms，頁面標記要用
+    import subprocess, sys
+    for _script in ("extract_tags.py", "extract_terms.py"):
+        subprocess.run([sys.executable, str(ROOT / "build" / _script)],
+                       cwd=str(ROOT), check=False)
+
+    terms_path = OUT / "terms.json"
+    TERMS = {}
+    if terms_path.is_file():
+        for t in json.loads(terms_path.read_text(encoding="utf-8")):
+            TERMS[t["term"]] = t
+
     # 指南
     gbody, gtoc = md_to_html((ROOT / "RULES-READING-GUIDE.md").read_text(encoding="utf-8"))
     (OUT / "guide").mkdir()
@@ -333,9 +421,12 @@ def build():
             hint = (f'<div class="hint">閱讀提示：{inline(HINTS[rel_noext])} '
                     f'<a href="{up}tips/index.html">查看全部提示</a> · '
                     f'<a href="{up}guide/index.html">規則閱讀指南</a></div>')
+        marked, nterms = mark_terms(body, TERMS)
         target = OUT / rel_noext / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(page_html(name, crumb, body, hint, toc), encoding="utf-8")
+        up2 = "../" * (depth + 1)
+        target.write_text(page_html(name, crumb, marked, hint, toc,
+                                    termsurl=up2 + "terms.json"), encoding="utf-8")
         pages += 1
         clean = re.sub(r"^#{1,6}\s*", "", body_md, flags=re.M)
         clean = re.sub(r"^>\s*", "", clean, flags=re.M)
@@ -352,9 +443,7 @@ def build():
     if tags_src.is_file():
         shutil.copy(tags_src, OUT / "tags.html")
     import subprocess, sys
-    for script in ("extract_tags.py", "extract_terms.py"):
-        subprocess.run([sys.executable, str(ROOT / "build" / script)],
-                       cwd=str(ROOT), check=False)
+    pass
 
     tree: dict = {}
     for item in search:

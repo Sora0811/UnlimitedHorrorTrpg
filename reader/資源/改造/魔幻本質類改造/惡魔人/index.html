@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -42,13 +51,59 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>改造-惡魔人</p>
 <p>本質：魔幻本質<br>前提：接受此改造前，必須爲人類。<br>描述：被惡魔附體後，擁有堅定意志的人類是不會被惡魔肆意操控的。而是變成擁有惡魔的肉體與人類心靈的惡魔人。以惡魔人crybaby爲基準撰寫。<br>特殊：任何通過複製、拷貝、模仿等方式獲得該血統中任何一種或者多種能力。必須不可避免的承受“飢渴”特性。<br>價格：A+8000<br>屬性：力量+4 耐力+4 決心+4<br>能量池：無<br>技能樹：無<br>特性：惡魔變身（五特性），合體惡魔（三特性），惡魔人（負特性），飢渴（負特性）<br>特殊：由於沒有技能樹和分數翻倍以及一次性改造，額外獲得4個特性</p>
 <h2 id="s2-惡魔變身">惡魔變身</h2>
-<p>你可以用移動動作將人類肉體變身爲惡魔之軀，頭上生角，牙齒鋒利，手腳變爲爪子，下半身長出毛髮以及一條尾巴，身後長出蝙蝠翅。<br>此時，你的體積增加4點，你的天生武器的武器傷害獲得相當於你傳奇耐力與傳奇決心之和的提升，並且獲得【魔法】【黑暗】特性。此時你使用你的天生武器攻擊，若成功命中，則對目標額外造成傳奇力力量/點火焰嚴重傷害。<br>並且，你獲得相當於你傳奇耐力與傳奇決心之和的天生防禦。你的肉體獲得【防彈】【防能量武器】特性。同時獲得4點全傷害吸收以及4點全能量抗力。<br>你的基礎移動速度增加40米，並且你計算基礎移動速度的公式變爲力量*2+體積，而非力量+敏捷+體積。獲得相當於你基礎移動速度的完美飛行能力。<br>此變身能力可以一直維持，解除變身是一個迅捷動作。<br>變身後禁止心靈上的軟弱。只有變身後，角色的決心再21以上才能完美掌控更加強大的惡魔肉體，否則惡魔之魂佔據主動權，角色將陷入狂暴狀態，一切以慾望爲目標行動，色慾，食慾，貪慾，暴虐，殺戮，縈繞心頭，此狂暴狀態無法被驅散。此時角色每輪開始時自動獲得6點不可避免，可疊加的亢奮點數。</p>
+<p>你可以用移動動作將人類肉體變身爲惡魔之軀，頭上生角，牙齒鋒利，手腳變爲爪子，下半身長出毛髮以及一條尾巴，身後長出蝙蝠翅。<br>此時，你的體積增加4點，你的天生武器的武器傷害獲得相當於你傳奇耐力與傳奇決心之和的提升，並且獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>【黑暗】特性。此時你使用你的天生武器攻擊，若成功命中，則對目標額外造成傳奇力力量/點火焰嚴重傷害。<br>並且，你獲得相當於你傳奇耐力與傳奇決心之和的天生防禦。你的肉體獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。同時獲得4點全傷害吸收以及4點全能量抗力。<br>你的基礎移動速度增加40米，並且你計算基礎移動速度的公式變爲力量*2+體積，而非力量+敏捷+體積。獲得相當於你基礎移動速度的完美飛行能力。<br>此變身能力可以一直維持，解除變身是一個迅捷動作。<br>變身後禁止心靈上的軟弱。只有變身後，角色的決心再21以上才能完美掌控更加強大的惡魔肉體，否則惡魔之魂佔據主動權，角色將陷入狂暴狀態，一切以慾望爲目標行動，色慾，食慾，貪慾，暴虐，殺戮，縈繞心頭，此狂暴狀態無法被驅散。此時角色每輪開始時自動獲得6點不可避免，可疊加的亢奮點數。</p>
 <h2 id="s3-合體惡魔">合體惡魔</h2>
 <p>惡魔人可以發動惡魔的結合特性，可以掠奪敵人的軀體強化自身。當惡魔人親手殺死力量與耐力之和高於惡魔人的力量與耐力之和時，惡魔人可以選擇自身的一點力量或者一點耐力獲得提升，因此獲得的力量和耐力每分別擁有2點，則獲得1點快速醫療，獲得的快速醫療的上限爲傳奇決心/點。持續一場恐怖片。</p>
 <h2 id="s4-惡魔人">惡魔人</h2>
 <p>惡魔人永久變爲黑暗生物，並且由於惡魔崇尚肉體力量，即便是惡魔人也受其影響。變身狀態下不可以使用除自身天武外的其他武器。</p>
 <h2 id="s5-飢渴">飢渴</h2>
 <p>維持惡魔之軀需要大量能量，每日正常進食的食物是常人的十倍。惡魔在變身的狀態下食用任何食物都不會產生噁心或者其他附加效果。<br>同時，角色在面對肉食（如動物，肉類，怪物肉等），面對色慾（由該角色性取向決定），面對比自身弱小的生物（如無助狀態的目標），都要分別進行意志檢定。初始DC爲4，每次檢定成功則下次檢定DC增加2點。你可以通過完成以下事情使DC降回初始DC，食慾需要進行一次肉類飽食。色慾需要進行一次房事（自慰無效）。殘暴需要進行一次戰鬥並且殺死敵人。若檢定失敗，則進入狂暴狀態，之後角色由ST控制，角色必須以失敗項作爲自身準則進行行動，直至該DC降回初始DC。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

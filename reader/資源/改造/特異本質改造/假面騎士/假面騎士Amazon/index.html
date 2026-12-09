@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -46,7 +55,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s3-D級">D級</h2>
 <p>價格：D+1000<br>屬性：力量+2，耐力+2<br>能量池：無<br>技能樹：開啓 假面騎士 Amazons專屬道具<br>特性：Amazons （五特性），食人的怪物（二負特性），傳承的覺悟（正負特性），失去基因鎖（負特性），加值轉化<br>特殊：由於沒有能量池以及價格翻倍，額外獲得兩個特性</p>
 <h3 id="s4-Amazons">Amazons</h3>
-<p>你可以用移動動作將讓自己體內的 Amazons 因子打破平衡化身成爲 Amazons ：變身後你的肉體獲得3點天生防禦，肉體獲得【防彈】。雙手，雙腳，牙齒視爲天生武器，武器傷害爲改造等級*1L。當你以天生武器進行近戰攻擊併成功造成傷害時，你可以額外消耗一個迅捷動作，對目標造成相當於你最終造成傷害數的流血點數，不可疊加，強韌豁免。<br>此變身能力可以一直維持，解除變身是一個迅捷動作。</p>
+<p>你可以用移動動作將讓自己體內的 Amazons 因子打破平衡化身成爲 Amazons ：變身後你的肉體獲得3點天生防禦，肉體獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>。雙手，雙腳，牙齒視爲天生武器，武器傷害爲改造等級*1L。當你以天生武器進行近戰攻擊併成功造成傷害時，你可以額外消耗一個迅捷動作，對目標造成相當於你最終造成傷害數的流血點數，不可疊加，強韌豁免。<br>此變身能力可以一直維持，解除變身是一個迅捷動作。</p>
 <h3 id="s5-傳承的覺悟">傳承的覺悟</h3>
 <p>你獲得了名爲 Amazons 怪物的名號和傳承還有因子中說存在的覺悟。你可以從白刃/肉搏中選擇一個提升1級，最高5級。並且選擇該技能中的一個已擁有專業，在使用此專業進行檢定的時候獲得額外3DP專業加值。<br>你在獲得了覺悟之後，若你的意志力低於一半且沒有完好生命值時，你會立即獲得相當於剛好使自己進入狂躁狀態的亢奮不良點數，然後進入暴走狀態，暴走狀態下人物會失去理智，本能的攻擊在場的一切生物。但你可以設定一些優先條件，例如優先攻擊在場的最強者，或是迫使對人物造成最大傷害的目標等等，需要ST的認可。<br>暴走的持續時間爲耐力值*1分鐘。暴走結束時，因此獲得的亢奮點數一併清除。</p>
 <h3 id="s6-食人的怪物">食人的怪物</h3>
@@ -87,17 +96,17 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s24-加速者握柄">加速者握柄</h4>
 <p>喊出Amazons後利用一個迅捷動作轉動左邊的握把，在扭動時會啓動驅動器的核心裝置“Condorer Core”從而刺激佩戴者的Amazons細胞，完美控制直接體內的AMAZON細胞讓自己變成騎士形態的Amazons，區別於原本的怪物外貌，此時角色穿戴Amazons的盔甲，該盔甲擁有以下特性：</p>
 <h5 id="s25-Amazons盔甲">Amazons盔甲</h5>
-<p>分類：重甲<br>盔甲基本屬性：改造等級<em>4盔甲防禦/改造等級</em>4點盔甲防禦<br>盔甲特殊屬性：【認主】</p>
+<p>分類：重甲<br>盔甲基本屬性：改造等級<em>4盔甲防禦/改造等級</em>4點盔甲防禦<br>盔甲特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h4 id="s26-戰鬥者握柄">戰鬥者握柄</h4>
-<p>右側的握柄拔出後可以變形爲“Amazons之刃”、“Amazons之釵”、“Amazons之矛”、“Amazons之鞭”此時你選擇冷兵器模板裏面的匕首，鐮刀，短矛，鞭子中的一種，然後你不可避免的受到對應武器的武器體積的嚴重傷害，之後你獲得該武器，該武器額外獲得【認主】特性，並且一旦脫手，立即消失。該武器可以正常影響靈體和虛體。</p>
+<p>右側的握柄拔出後可以變形爲“Amazons之刃”、“Amazons之釵”、“Amazons之矛”、“Amazons之鞭”此時你選擇冷兵器模板裏面的匕首，鐮刀，短矛，鞭子中的一種，然後你不可避免的受到對應武器的武器體積的嚴重傷害，之後你獲得該武器，該武器額外獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性，並且一旦脫手，立即消失。該武器可以正常影響靈體和虛體。</p>
 <h4 id="s27-成長盔甲">成長盔甲</h4>
-<p>當改造等級在C級時，本盔甲與“戰鬥者握柄”獲得【魔法】特性，當改造等級在C級時，本盔甲與“戰鬥者握柄”獲得【幽冥】特性。</p>
+<p>當改造等級在C級時，本盔甲與“戰鬥者握柄”獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，當改造等級在C級時，本盔甲與“戰鬥者握柄”獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
 <h5 id="s28-新Amazons驅動器">新Amazons驅動器</h5>
 <p>前提：Amazons 改造<br>價格：C+2000<br>本質：特異本質<br>分類：裝置<br>體積：1<br>描述：Amazons New Omega變身時使用的變身腰帶。使用的驅動器的核心裝置“Neo Condorer Core”的複眼部爲白色。<br>將“Amazons注射器”注入腰帶中央的注射器支架中時，將內部的藥液注入，並將支架向上抬起，從核心中發出特殊脈衝刺激佩戴者的Amazons細胞，發出變身音效“NEW・O・ME・GA！”後，再說出“Amazons”的口令後啓動變身。爲了強化Amazons而反覆改良後開發，因注射器內部藥液的效果，佩戴者體表的Amazon細胞活性化，將武器變爲有着機械般複雜構造的東西的變質機構。由於性能高，是千翼以外幾乎無法駕馭的東西。</p>
 <h4 id="s29-強化變身">強化變身</h4>
 <p>插入Amazons注射器進行變身，區別於之前的Amazons驅動器的變身，這個變身的畫風要更加科技化一些，某些特殊世界會自動把你理解成該世界有的東西，並且使用該變生器進行變身戰鬥力比之前的舊款變身器更爲強大：</p>
 <h5 id="s30-Amazons盔甲">Amazons盔甲</h5>
-<p>分類：重甲<br>盔甲基本屬性：改造等級<em>6盔甲防禦/改造等級</em>6點盔甲防禦<br>盔甲特殊屬性：【防彈】【防能量武器】【認主】<br>屬性增強：力量和耐力獲得相當於改造等級/點器械加值。</p>
+<p>分類：重甲<br>盔甲基本屬性：改造等級<em>6盔甲防禦/改造等級</em>6點盔甲防禦<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><br>屬性增強：力量和耐力獲得相當於改造等級/點器械加值。</p>
 <h4 id="s31-細胞變化">細胞變化</h4>
 <p>可通過按壓注射器上部的推杆的特定次數，選擇Amazons細胞變異而成的“Amazons Neo之刃”、“Amazons Neo之針”、“Amazons Neo之爪”等武器進行武裝，音效爲“OO（對應的武器的名稱）Loading！”。</p>
 <h4 id="s32-Amazons-Neo之刃">Amazons Neo之刃</h4>
@@ -108,6 +117,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>前提：Amazons 改造<br>價格：200<br>本質：特異本質<br>分類：消耗品<br>體積：1</p>
 <h4 id="s35-蛋白質吸收">蛋白質吸收</h4>
 <p>這是濃縮了大量蛋白質的藥劑，可以滿足 Amazons 的任何食慾，只需要一劑，就可以滿足 Amazons 一個月內的食物。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

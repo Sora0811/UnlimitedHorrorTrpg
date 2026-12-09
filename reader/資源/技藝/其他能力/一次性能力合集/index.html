@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -126,7 +135,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <h2 id="s25-魂匣">魂匣</h2>
 <p>本質：魔幻本質<br>價格：CC+2000<br>動作：見效果<br>能耗：無<br>射程：接觸<br>目標：一件或多件 D級以上的物品<br>持續：永久<br>描述：魂匣很難形容算不算是道具，它的本質並非是器物，而是一種特殊儀式，將己身的靈魂靈格切割成七個等分，每一個等分可以藏入一個器物之中。這七個等分的靈魂，就是七條命，這與前兩種不死之身不一樣，是真正意義上的七條性命。<br>你現在可以切割自己的靈魂製作魂匣，這會使你的靈魂變得殘破不堪。當你死亡時，可以從魂匣處復活。<br>特殊的，從魂匣復活不會使你失去你的鼻子。</p>
-<p>效果：你將意志力上限分爲數量不等的數份，每個魂匣封入你的一部分意志力上限，這會使你本體失去這部分意志力上限。你本體的意志池仍可以擴展，但是魂匣內意志池不會受擴展影響，魂匣數量最多爲7個。<br>每製作一個魂匣需要一整天的時間，可以在主神空間進行。魂匣的製作只能進行一次，你必須第一次製作時決定製作多少個魂匣，在所有魂匣製作完成後，你失去本技藝，並且永遠無法再次購買本技藝。每個魂匣封入的意志力上限必須至少爲你的現有意志力上限除以[製作的魂匣數+1]，向下取整。<br>你可以將任意D級以上物品作爲自己的魂匣，想要這麼做，你必須擁有此物品的所有權，此物品不能爲智能神器，這將給物品帶來【認主】特性，且不會使物品失去原有功能。你也可以支付支線購買魂匣，一個標準的魂匣的價格是D+500，其體積爲1，結構值爲8，硬度爲4。攻擊人物攜帶的魂匣是一個特定部位攻擊，承受魂匣支線等級*2的特定部位攻擊減值。<br>當你死亡時，你的身體會瞬間泯滅，無法透過任何方式重構，但這不會使你失去基因鎖或基於肉體的改造等，同時你必須立即選擇在其中一個魂匣放置的位置復活，之後選擇的魂匣會永久損毀，不可以任何方式修復。<br>復活後，你失去所有沒有【認主】特性的物品（這些物品會散落在你死亡地點），你的意志池以先前封入此魂匣的意志池爲上限。若你之後獲得擴展意志池機會，你的意志池在此基礎上提升。除意志池外，你復活後的生命值上限爲7點，其餘數值（如能量池，血統，改造，技藝）等與復活前相同，在至少經過一次長休息後，你的生命值上限才能夠恢復至復活前的數值。<br>魂匣不可以放置在主神空間內，必須跟隨你一同輪迴。若你強行在魂匣放在主神空間，則你無法在主神空間復活。你無法得知你的魂匣被破壞。</p>
+<p>效果：你將意志力上限分爲數量不等的數份，每個魂匣封入你的一部分意志力上限，這會使你本體失去這部分意志力上限。你本體的意志池仍可以擴展，但是魂匣內意志池不會受擴展影響，魂匣數量最多爲7個。<br>每製作一個魂匣需要一整天的時間，可以在主神空間進行。魂匣的製作只能進行一次，你必須第一次製作時決定製作多少個魂匣，在所有魂匣製作完成後，你失去本技藝，並且永遠無法再次購買本技藝。每個魂匣封入的意志力上限必須至少爲你的現有意志力上限除以[製作的魂匣數+1]，向下取整。<br>你可以將任意D級以上物品作爲自己的魂匣，想要這麼做，你必須擁有此物品的所有權，此物品不能爲智能神器，這將給物品帶來<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性，且不會使物品失去原有功能。你也可以支付支線購買魂匣，一個標準的魂匣的價格是D+500，其體積爲1，結構值爲8，硬度爲4。攻擊人物攜帶的魂匣是一個特定部位攻擊，承受魂匣支線等級*2的特定部位攻擊減值。<br>當你死亡時，你的身體會瞬間泯滅，無法透過任何方式重構，但這不會使你失去基因鎖或基於肉體的改造等，同時你必須立即選擇在其中一個魂匣放置的位置復活，之後選擇的魂匣會永久損毀，不可以任何方式修復。<br>復活後，你失去所有沒有<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性的物品（這些物品會散落在你死亡地點），你的意志池以先前封入此魂匣的意志池爲上限。若你之後獲得擴展意志池機會，你的意志池在此基礎上提升。除意志池外，你復活後的生命值上限爲7點，其餘數值（如能量池，血統，改造，技藝）等與復活前相同，在至少經過一次長休息後，你的生命值上限才能夠恢復至復活前的數值。<br>魂匣不可以放置在主神空間內，必須跟隨你一同輪迴。若你強行在魂匣放在主神空間，則你無法在主神空間復活。你無法得知你的魂匣被破壞。</p>
 <hr>
 <h2 id="s26-通權達變-鐵杵成針">通權達變/鐵杵成針</h2>
 <p>本質：特異本質<br>價格：C+2000<br>動作：無<br>能耗：無<br>射程：無<br>目標：自身<br>持續：立即<br>描述：<br>“所有行動都要留有調整的餘地，按部就班的行爲是最愚蠢的，亢龍有悔，與時偕極”<br>“所有行動都要遵守既定的規則，當你拔刀千萬次後，每道軌跡都會如同藝術般完美，鐵杵成針，水滴石穿”</p>
@@ -231,6 +240,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s65-型月世界五大魔法系統的第二法">型月世界五大魔法系統的第二法</h3>
 <p>平行世界干涉技術 / 多重次元曲折現象，其作用是自由來往於平行世界之間，以及某種程度上進行平行世界間的物質交換<br>當你擁有第二法時，你便擁有了以下這些特殊的能力：<br>1. 你的本體處在主神特別開闢的空間之中，你在任何其他世界中出現的形態都是第二法所在那個世界進行的投影，投影所受到的任何傷害或精神攻擊等一切情況都會完美的反應在本體之上（該被打死還是會死）<br>2. 當你移動時，每一剎那都視作單獨投影到這個空間之中，你可以無視一切阻礙進行移動，不再受到任何困難地形、力、糾纏和擒抱等效果的影響，視作你以你的速度進行的完美飛行，並且不會受到任何物質障礙的阻擋<br>3. 多元宇宙的你進行了統一，你不會衰老也不會死亡，不再受到年齡的減值，免疫疾病及毒素，當你受到任何身體和精神上的傷害或異常狀態時，您可以將最終受到的傷害或特殊效果分擔在其他平行世界的你的身上，最多可以減弱你感知附加成功那麼多倍<br>4. 你的攻擊無視一切掩蔽和距離直接命中目標（需明確知道目標位置），是做這次攻擊穿越了空間直接命中，你的攻擊距離改爲無限<br>5. 撕裂空間，你可以穿越空間任意穿梭到你所知的地域</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

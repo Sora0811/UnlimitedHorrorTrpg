@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -40,11 +49,57 @@ ul{padding-left:22px} ul li{margin:4px 0}
 
 <h1 id="s1-波動拳">波動拳</h1>
 <p>D+500</p>
-<p>前提：有基於肉體的能量，肉搏技能 5 ，有至少一門基於肉體力量的 D 級以上肉搏技能強化。<br>現在你掌握了外放飛行道具的能力。這是任何高深的拳法家都必須掌握的技巧。<br>這視爲一次遠程肉搏攻擊。<br>使用標準動作，消耗 1 能量，你發射出一枚不大於你 1/3 體積，不小於你拳頭，形狀和顏色任意的波動氣勁。使用敏捷 + 運動 + 你的天生武器傷害作爲攻擊判定，或者力量 + 肉搏 + 你的天生武器傷害作爲攻擊判定。無法附帶你通常在天生武器攻擊中帶有的特性，這是一次遠程攻擊，你在近戰中獨有的各種加值無效。此攻擊額外獲得【高速 5 】和【魔法】，如果你的能量額外具有明顯的陣營和 / 或元素特性，可以加在波動拳中。射程爲 10 米×耐力。<br>真・波動拳<br>3XP</p>
+<p>前提：有基於肉體的能量，肉搏技能 5 ，有至少一門基於肉體力量的 D 級以上肉搏技能強化。<br>現在你掌握了外放飛行道具的能力。這是任何高深的拳法家都必須掌握的技巧。<br>這視爲一次遠程肉搏攻擊。<br>使用標準動作，消耗 1 能量，你發射出一枚不大於你 1/3 體積，不小於你拳頭，形狀和顏色任意的波動氣勁。使用敏捷 + 運動 + 你的天生武器傷害作爲攻擊判定，或者力量 + 肉搏 + 你的天生武器傷害作爲攻擊判定。無法附帶你通常在天生武器攻擊中帶有的特性，這是一次遠程攻擊，你在近戰中獨有的各種加值無效。此攻擊額外獲得<span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span>和<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>，如果你的能量額外具有明顯的陣營和 / 或元素特性，可以加在波動拳中。射程爲 10 米×耐力。<br>真・波動拳<br>3XP</p>
 <p>前提：波動拳<br>從此你所有的波動拳可以自由轉向追蹤目標。目標因爲掩蔽值帶來的防禦 -2 ，全掩蔽目標在 st 同意下可以承受減值命中。<br>豪波動<br>C+1000</p>
 <p>前提：波動拳<br>用整輪動作使用波動拳，放出不超過你敏捷數量的波動拳，這些波動拳不能攻擊同一個目標。同時每額外放出一個波動拳，需要額外消耗 1 點能量。<br>你的波動拳距離現在是耐力 X20 米。<br>龜派氣功波動拳<br>6XP</p>
-<p>前提：豪波動<br>你的波動拳現在不再是飛行的能量團，而改爲束狀延伸，粗細程度不超過你的身高的兩倍。由於你可以控制他的轉向，所以你可以無視對手的掩蔽防禦。甚至全掩蔽都可以命中，你在敏捷和肉搏上每有 1 點附加成功則可以忽略其 1 點掩蔽防禦。<br>你使用的波動拳由【高速 5 】特性改爲【高速 10 】。<br>真空波動拳<br>B+1500</p>
+<p>前提：豪波動<br>你的波動拳現在不再是飛行的能量團，而改爲束狀延伸，粗細程度不超過你的身高的兩倍。由於你可以控制他的轉向，所以你可以無視對手的掩蔽防禦。甚至全掩蔽都可以命中，你在敏捷和肉搏上每有 1 點附加成功則可以忽略其 1 點掩蔽防禦。<br>你使用的波動拳由<span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span>特性改爲<span class="tref" data-t="高速" data-v="10" role="button" tabindex="0">高速 10</span>。<br>真空波動拳<br>B+1500</p>
 <p>前提：豪波動<br>當你使用標準動作發射波動拳時，你可以消耗任意點能量，至多不超過你耐力附加成功的 2 倍。你每因此消耗 1 點能量，就在此波動拳的攻擊檢定中獲得 +2DP 加值，並獲得 +1 附加成功加值。<br>你現在發射的波動拳可以正常繼承你天生武器的全部效果，並且射程變爲耐力 X30 米。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

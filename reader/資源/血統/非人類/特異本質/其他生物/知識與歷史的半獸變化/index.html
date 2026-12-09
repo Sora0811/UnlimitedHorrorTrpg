@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -54,7 +63,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s7-三種神器之鏡">三種神器之鏡</h3>
 <p>你能夠花費自由動作投影出寶鏡，寶鏡同一時間最多只能有一件，寶鏡持續時間等同於你的學識技能 <em>1 輪，你能夠花費標準動作並支付 3 點通用能量激發寶鏡的力量，之後你可以選擇以你爲中心半徑 50 米的球形範圍內的所有友方單位身上的一種不良狀態點數，使其降低等同於你血統等級 </em>1 點，並且使其身上 1 點傷害恢復至完好（包括惡性傷害）。</p>
 <h3 id="s8-天照御史光劍">天照御史光劍</h3>
-<p>你能夠花費整輪動作支付 3 點通用能量並對距離你不超過你智力值 <em>10 米的單位進行一次智力 + 學識（歷史學） + 武器傷害（武器傷害等同於你血統等級 </em>2L ）的檢定以進行一次遠程接觸攻擊，該次攻擊具備【能量武器】【連射】特性，造成光能嚴重傷害。</p>
+<p>你能夠花費整輪動作支付 3 點通用能量並對距離你不超過你智力值 <em>10 米的單位進行一次智力 + 學識（歷史學） + 武器傷害（武器傷害等同於你血統等級 </em>2L ）的檢定以進行一次遠程接觸攻擊，該次攻擊具備<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span>特性，造成光能嚴重傷害。</p>
 <h2 id="s9-B-級">B 級</h2>
 <p>屬性：智力 +4 ，感知 +1 ，風度 +1 ，決心 +1 ，耐力 +1<br>特性：日出之國的天子，三種神器之鄉，轉世的高天原（雙特性）<br>技能樹：無<br>描述：你現在可以召喚出一座歷史之門，持續擾亂敵人的狀態，降低敵人的速度，這簡直是歷史的變革。此外，你還能同時藉助三種太古神器之力扭曲改寫歷史，迫使敵方本可發動的極義迴歸虛無不復存在！<br>特殊：由於沒有技能樹，額外獲得 1 個特性。</p>
 <h3 id="s10-日出之國的天子">日出之國的天子</h3>
@@ -70,13 +79,59 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s15-執教的鞭策">執教的鞭策</h3>
 <p>在獸化狀態下，你可以花費一個標準動作進行一次風度 + 學識（歷史學）檢定，對你視距內所有能夠聽到你聲音的敵人造成等同於該次檢定成功數的沮喪點數，該沮喪點數不可豁免，可疊加，可陷入毀滅性後果。這是一個基於語言的能力。</p>
 <h3 id="s16-痛心之頭槌">痛心之頭槌</h3>
-<p>你的頭視作武器傷害等同於血統等級 *2L 的天生武器，並且在獸化狀態下，你的頭還擁有相當於你武器傷害值的【破甲】與【破魔】，目標身上每擁有 1 點因“執教的鞭策”帶來的沮喪點數，你在使用頭對其進行近戰肉搏攻擊時便可以額外獲得 1 點附加成功。</p>
+<p>你的頭視作武器傷害等同於血統等級 *2L 的天生武器，並且在獸化狀態下，你的頭還擁有相當於你武器傷害值的<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>與<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>，目標身上每擁有 1 點因“執教的鞭策”帶來的沮喪點數，你在使用頭對其進行近戰肉搏攻擊時便可以額外獲得 1 點附加成功。</p>
 <h2 id="s17-S-級">S 級</h2>
 <p>屬性：智力 +6 ，感知 +6 ，風度 +6 ，決心 +3 ，耐力 +3<br>特性：邪馬臺的女王，似有似無的淨化（三特性）<br>技能樹：無<br>描述：你將創造新的歷史。<br>特殊：由於沒有技能樹，額外獲得 1 個特性。</p>
 <h3 id="s18-邪馬臺的女王">邪馬臺的女王</h3>
 <p>你將沉睡的邪馬臺女王卑彌呼的力量呼喚出來，對眼前的敵人進行最爲猛烈的全方位轟擊，花費一個標準動作並支付 9 點通用能量進行一次智力 + 學識（歷史學）檢定，你在該次檢定中增加等同於你風度值的內在加值，之後你召喚導彈羣對視距內所有敵方單位造成等同於你智力值的物理惡性傷害，目標可以以反射檢定進行豁免，但你該次檢定每有 1 點成功，則其反射豁免失去 1DP 。當你處於獸化狀態下時，你使用該能力無須能耗，同時可以以力量代替智力決定該次攻擊造成的傷害以及進行該能力的檢定。</p>
 <h3 id="s19-似有似無的淨化">似有似無的淨化</h3>
 <p>每場景一次，你可以花費一個整輪動作並支付 9 點通用能量，之後將以你爲中心半徑等同於你風度值 *1000 米的球型範圍內的友方單位身上所有 S 級以下的不良狀態點數、情緒異常和詛咒效果全部消除（無論其原本是否可以消除，包括不死鳥復活帶來的不良狀態點數等），若你發動本能力時處於獸化狀態下，獸化狀態也會一併被消除。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

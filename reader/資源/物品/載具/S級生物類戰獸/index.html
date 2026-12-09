@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -41,7 +50,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h1 id="s1-S級生物類戰獸">S級生物類戰獸</h1>
 <h2 id="s2-墨麒麟">墨麒麟</h2>
 <p>價格：S+10000<br>智力21、感知 21 、決心21<br>力量31、敏捷 21 、耐力 31<br>風度21、操控16、沉着21<br>體積8，生命60，防禦 21 、天生防禦22（防彈、防能量武器）、閃避防禦4、洞察防禦4、全能量抗力8，全傷害吸收8，快速醫療4、移動速度400米<br>神祕學 20 （全專業）、運動 15 、生存 15、肉搏15（踢擊）</p>
-<p>特性：警覺3，精通先攻3<br>武器：天生武器 12L ，破甲4，破魔12 ，8加骰，【神器】</p>
+<p>特性：警覺3，精通先攻3<br>武器：天生武器 12L ，破甲4，破魔12 ，8加骰，<span class="tref" data-t="神器" data-v="" role="button" tabindex="0">神器</span></p>
 <h2 id="s3-只允許主人乘坐-可飛行-機動性完美">只允許主人乘坐，可飛行，機動性完美</h2>
 <p>特性：心智免疫，戰鬥勇猛，靈魂綁定</p>
 <h3 id="s4-靈魂綁定">靈魂綁定</h3>
@@ -50,6 +59,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>免疫S級或以下基於心智屬性卻不基於生理屬性的能量或類能量對自己造成的效果（魔力、原力，道力等），但不影響不針對自己的效果（例如施法者自身），或針對環境的效果（如範圍攻擊，儘管你自己免疫那個範圍攻擊），你可以主動壓制這個能力來承受效果，這不需要動作。同時，若主人乘坐在其身上，則主人可一同享受該效果，不過主人免疫的效果變爲B級。</p>
 <h3 id="s6-戰鬥勇猛">戰鬥勇猛</h3>
 <p>墨麒麟每次攻擊後，下一次攻擊獲得+2DP士氣加值，最多爲墨麒麟的決心值。若主人此時乘坐在墨麒麟身上，則主人也享受該加值，該加值變爲主人和墨麒麟的決心值取高。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

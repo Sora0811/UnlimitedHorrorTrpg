@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -77,6 +86,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>專業：變化 創造 召喚<br>價格：B+3000<br>威力：6<br>動作：反射<br>能耗：5<br>成份：語言<br>射程：10 米·智力值<br>範圍：一個自願的目標<br>持續：3 輪，永久<br>描述：這個咒文暫時把生物凝固爲鐵塊似的物體，往往用於暫時救助同伴。<br>效果：你對一個自願目標使用此咒文，在施法時即選擇效果時間： 3 輪後再到其回合開始時自動解除，或者永久生效。這是一個類似石化的效果。<br>目標連同身上裝備立刻變成暗灰色、宛如鋼鐵的物質，但這並非真正的鋼鐵。它獲得以下改變：<br>* 昏迷。<br>* 失去原有的所有數據，成爲體積和形狀相同的物體。記錄法術生效前的所有數據和效果（包括暫時的）備用。<br>* 在規則上視爲物體，因此忽略任何影響生物的效果。<br>* 獲得硬度 10+ 威力值。<br>* 免疫火焰、寒冷和腐蝕，對光能和電流有威力值數的抗力。<br>* 即使在這一狀態下被部分破壞，只要撿回碎片並拼接修理，就不影響復原後的的狀態。但如果整個被破壞則不可復原。<br>只有解除石化或類似效果可以令受術者復原。復原後：<br>* 人物的年齡、記憶、屬性、受傷情況、中毒、疾病、詛咒、創傷效果及其他永久效果，保持在受術前的狀態。<br>* 其他持續效果依正常持續時間保留或消散。如果人物受術前因傷害而瀕死，解除法術後自動穩定。</p>
 <h6 id="s14-防禦咒文-夫巴哈">防禦咒文 夫巴哈</h6>
 <p>專業：結界 變化<br>威力：10<br>價格：A+6000<br>動作：標準<br>能耗：7<br>成份：語言，動作<br>射程：100 米·智力值<br>範圍：若干個目標<br>持續：1 輪·智力值<br>描述：這是賢者帶領英雄部隊，與魔王進行戰役級別作戰時所使用的法術，令凡人的部隊戰力倍增。<br>效果：依以下次序產生效果：<br>選擇一個主要目標，任何情況下，在衡量其基礎防禦和防禦上的附加成功時，視爲他的敏捷和感知比實際上高 X ， X= 威力值。這視爲屬性上的增強加值。<br>然後選擇至多 10 個二級目標，它們獲得 DR 爲威力值 / 精金。<br>然後選擇至多 100 個三級目標，它們獲得天生防禦值 = 威力值。若他們原本的天生防禦等於或高於威力值，則改爲天生防禦獲得威力值一半的增強加值。<br>然後選擇至多 1000 個四級目標，它們獲得臨時生命 = 威力值，以及 DR=1/ 精金。<br>然後投施法判定，所有目標在反射判定上獲得成功數那麼多的閃避加值。<br>範圍內，目擊你施展此法術、且在戰鬥中與你同一陣營的個體，若未被你選爲目標，則其防禦上獲得威力值一半的士氣加值，這是一個影響心靈的效果。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

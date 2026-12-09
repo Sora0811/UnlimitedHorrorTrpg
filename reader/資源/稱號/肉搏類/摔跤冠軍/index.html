@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -53,7 +62,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s7-C級-摔跤達人">C級-摔跤達人</h2>
 <p>價格：C+2000<br>技能樹：開啓 C級摔跤技<br>特性：千錘百煉，靈魂技藝， 劇痛忍耐（雙特性）</p>
 <h3 id="s8-靈魂技藝">靈魂技藝</h3>
-<p>你的天生武器在進行擒抱與使用本稱號下的技能時，獲得【魔法】、【幽冥】特性。</p>
+<p>你的天生武器在進行擒抱與使用本稱號下的技能時，獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>、<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
 <h3 id="s9-千錘百煉">千錘百煉</h3>
 <p>你在進行擒抱與使用本稱號下的技能時，你的肉搏技能等級每爲你帶來2點附加成功，則你的加骰提升1級，最高 8 加骰。</p>
 <h3 id="s10-劇痛忍耐">劇痛忍耐</h3>
@@ -63,7 +72,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s12-角力大師">角力大師</h3>
 <p>當你進行擒抱時，如果你擒抱的目標體積大於你，那麼你的每1點傳奇力量與傳奇耐力都可以使目標的體積視爲比原本小2點，最低將目標的體積降低到與你相同；如果你的體積大於或等於目標，你的體積視爲比原本高出傳奇力量與傳奇耐力之和的2倍的數值。</p>
 <h3 id="s13-抗打擊訓練">抗打擊訓練</h3>
-<p>你的每1點傳奇力量與傳奇耐力都會提升你的1點天生防禦。你因爲本能力獲得的天生防禦到達6點時，你獲得基於該天生防禦的【防彈】；你因爲本能力獲得的天生防禦到達12點時，你獲得基於該天生防禦的【防能量武器】。</p>
+<p>你的每1點傳奇力量與傳奇耐力都會提升你的1點天生防禦。你因爲本能力獲得的天生防禦到達6點時，你獲得基於該天生防禦的<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>；你因爲本能力獲得的天生防禦到達12點時，你獲得基於該天生防禦的<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>。</p>
 <h3 id="s14-金腰帶得主">金腰帶得主</h3>
 <p>當你進行力量相關或耐力相關的檢定時，獲得4 DP的士氣加值 。</p>
 <h2 id="s15-D級摔跤技">D級摔跤技</h2>
@@ -127,6 +136,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+ 2000<br>動作：標準動作<br>能耗：3點意志力<br>射程：觸及<br>目標：1個目標<br>範圍：無<br>持續：立即<br>描述：將對手的雙手扣在其身後，然後舉起摔在地上，同時也會將自身壓在其上。<br>效果：只有當你擒抱或者壓制了一個目標後才能使用本技能。<br>你對被擒抱或者被壓制中的一個目標造成相當於你們體積之和的鈍擊惡性傷害， 若成功造成傷害，則目標進行一次耐力豁免，DC爲所受到的傷害，若失敗，則震懾1輪。</p>
 <h3 id="s43-極限原子爆炸">極限原子爆炸</h3>
 <p>價格：B+2 000<br>動作：整輪動作<br>能耗：3點意志力<br>射程：觸及<br>目標：1個目標<br>範圍：無<br>持續：立即<br>描述：連續進行三次背摔，然後發動一次螺旋打樁機。<br>效果：你對目標發起一次擒抱。<br>在本次擒抱中你們需要進行3次擒抱對抗，每次你都會對目標造成勝利數的物理嚴重傷害。這被視爲3次不同的攻擊，因此分別計算傷害上限與多次攻擊減值。<br>每次造成傷害後，你從頭部肢體妨害點數、耳鳴點數、目眩點數、暈眩點數、劇痛點數、麻痹點數、沮喪點數中選擇一種不良點數，對目標造成該次傷害值的不良點數。此次攻擊造成的不良點數強韌豁免，可以疊加。如果目標擁有多個頭部，那麼每個頭部需要分別計算肢體妨害點數。<br>此外，只要你至少1次對抗勝出，你與目標就直接進入互爲擒抱狀態。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

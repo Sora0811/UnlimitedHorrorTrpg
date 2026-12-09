@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -46,6 +55,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s3-強天位">強天位</h2>
 <p>價格：<br>A+10000+20xp</p>
 <p>前提：<br>擁有小天位強化。<br>角色總強化不低於 S 級。<br>符合本訓練需求的相應武學訓練達到 A 級。<br>超越與天地元氣初步結合，天位武者能結合的天地元氣大大增加，開始能以本身的力量抗衡周圍天地元氣，便是強天位的境界。<br>【舞空】<br>飛行速度額外加 100 ，得到全速模式。在全速模式下，你可以進行時速 500 公里的高速飛行，每 6 點能量可以支持 1 小時。你必須用 3 個整輪動作進入這一模式。<br>【氣勁護罩】<br>你現在能展開的氣勁護罩，在防禦上有了較大幅度的提升，除非你自己認可，否則空間切割、移動類能力在你身上減少 6 個成功數，如果不需要對抗，則減少 6 點效果。只要能量池不空，你就能在任何極端環境中生存與戰鬥。<br>【天心洞察】<br>你在【武學推演】上獲得 12 附加成功，這取代低級的效果。你在偵查檢定中得到 +6 附加成功（洞察加值），被你發現的目標將被你鎖定氣息，只要他再次出現在距離你感知 x100 的範圍內，就會立刻被發現。<br>【天源內力】<br>雖然天心意識有所提高，但同步增強的出力，使得你在力量控制上依然難以表現出顯着的改觀。你的能量池上限每提升 10 點，你的攻擊就得到 +1 附加，最多不超過你的格鬥（白刃）技能附加成功等級。<br>你產生的範圍傷害，改變爲 C 級強化以上半減， A 級強化以上無效。<br>【天心演化】<br>天心意識的提升，讓你可以做到動念之間便以天心改變戰鬥環境，使之更適合你，或者更不適合敵人。你可以使用一個迅捷動作，小幅度改變身周的環境，使之更適合你的發揮。你只能引導這種改變的發生，而不能憑空造物。改變的方式應該在你符合條件的武學中擁有相應的表現形式（或者關鍵字）。<br>比如，你的武學帶有雷電屬性，則你可以聲明將雲團化作雷雲；你的武學擅長劈空氣勁，則你可以聲明在江河中掀起巨浪；你的武學帶有切割屬性，則你可以聲明在周圍的空間裏佈下細碎的無形裂痕。這不會對身處其中的敵人帶來直接的傷害，但環境的改變有可能使某些明顯受剋制的能力被壓制。這個效果不宜過強，但無論如何，視覺效果總是可以存在。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -74,7 +83,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>一小時全神貫注於閱讀本書</p>
 <h3 id="s14-激活時間">激活時間</h3>
 <p>一個自由動作</p>
-<p>描述：在主神空間中，你能爲某個（或某些）物品附加回飛蝠印，這些物品不包括消耗品。單次購買該強化可獲得每影片三枚蝠印，每一枚蝠印可使一個無支線物品獲得【回力】特性，但是每次觸發【回力】特性會消耗你 1 點魔力。<br>蝠印可被疊加，當三枚同時作用於單一物品時，你可將其用於不超過 D 級支線等級的物品，此時三枚蝠印視作一枚 D 級蝠印。同理，當重複購買第三夜禮時，你可以用六枚蝠印合成一枚 C 級蝠印，九枚蝠印合成一枚 B 級蝠印，依此類推，但你重複購買此法術的次數不能超過你的魔導書等級。<br>第四夜禮—— 4 Icky Eyeballs （四隻眼球枝上藏）： D+500</p>
+<p>描述：在主神空間中，你能爲某個（或某些）物品附加回飛蝠印，這些物品不包括消耗品。單次購買該強化可獲得每影片三枚蝠印，每一枚蝠印可使一個無支線物品獲得<span class="tref" data-t="回力" data-v="" role="button" tabindex="0">回力</span>特性，但是每次觸發<span class="tref" data-t="回力" data-v="" role="button" tabindex="0">回力</span>特性會消耗你 1 點魔力。<br>蝠印可被疊加，當三枚同時作用於單一物品時，你可將其用於不超過 D 級支線等級的物品，此時三枚蝠印視作一枚 D 級蝠印。同理，當重複購買第三夜禮時，你可以用六枚蝠印合成一枚 C 級蝠印，九枚蝠印合成一枚 B 級蝠印，依此類推，但你重複購買此法術的次數不能超過你的魔導書等級。<br>第四夜禮—— 4 Icky Eyeballs （四隻眼球枝上藏）： D+500</p>
 <p>威力值：2<br>花費：無<br>範圍：接觸個體 / 物品<br>成分：姿勢 / 特殊（見說明）<br>專業：附魔<br>專有：《十三夜書》<br>持續時間：一整部影片<br>施展時間：一小時全神貫注於閱讀本書</p>
 <h3 id="s15-開閉時間">開閉時間</h3>
 <p>一個自由動作</p>
@@ -96,6 +105,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>威力值：6<br>花費：無<br>範圍：劇本中<br>成分：書本<br>專業：預言、詛咒<br>專有：《十三夜書》<br>持續時間：一整部影片<br>施展時間：一小時全神貫注於閱讀本書<br>描述：每個劇本一次，通過貫穿過去現在未來的研讀，你將會對某個指定羣體的行爲、思維模式瞭如指掌。在研讀之前，你應對目標有相當程度的瞭解，就好像現實中的你知道貓科動物是什麼。以一個種族內的階級確定研讀可影響的範圍，不同階級的敵人無法視作同一羣體，如生化危機中的爬行者之於喪屍、天空侵犯中的哭臉面具之於笑臉、領導者之於普通民衆。你對該羣體的任何檢定 +11 附加成功。<br>第十二夜禮—— 12 Ghosts a-Ghosting （十二個鬼魂影茫茫）： A+6000</p>
 <p>威力值：10<br>花費：無<br>範圍：視野內<br>成分：書本、姿勢、語言<br>專業：附魔<br>專有：《十三夜書》<br>施展時間：一個標準動作<br>描述：你獲得 12 枚鬼魂印。你可以將它們自由分配給指定目標，每個目標最多不超過 4 枚。受鬼魂印指定的目標在被鎖定與攻擊時視作被 A 級魔幻本質的的反偵察效果所遮蓋，即使通過了偵察檢定也只能模糊定位。劇情表現上，被影響的單位的影子將會虛化並將其身形包裹，身形的界限被模糊並向着各個方向扭曲和伸展，不論用視覺、聽覺甚至觸覺探查都很難確定你真實身影的所在。特殊的，若你正處於第八夜禮的影響下，則每一枚鬼魂印還會提供 1 點全能量抗力。<br>增幅：你每在 A 以上的施法者等級可以令你重複購買本法術來獲得更多的魔鬼印（到達 S 級時一共可以購 2 次）<br>第十三夜禮—— 13 Thirsty Vampires （十三個血族飲瓊漿）： A+6000</p>
 <p>威力值：10<br>花費：無<br>範圍：視野內<br>成分：書本、姿勢、語言<br>專業：附魔<br>專有：《十三夜書》<br>施展時間：一個移動動作<br>描述：你獲得 13 枚吸血鬼印。受印者以近戰武器造成的傷害可以轉爲生命力補充至受印者體內，其造成的傷害會以 1:1 的比例治療自身（例如造成了 B 傷，就只能治療自己的 B 傷；造成了 L 傷，就只能治療自己的 L 傷或者 B 傷），但最高不超過其造成的傷害值與附身的吸血鬼印數目。特殊的，當受印者同時附有第十二夜禮時，則因全傷害吸收抵消的傷害同樣可轉爲生命力吸收，此時治療的固定爲嚴重傷害。但最高不超過附身的吸血鬼印數目。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

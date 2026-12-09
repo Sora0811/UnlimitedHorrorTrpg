@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -44,6 +53,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：A+6000<br>前提：天師強化<br>消耗：全部道力，最少 30 點。<br>動作：標準<br>射程：感知 + 風度 /10 米<br>範圍：見說明<br>持續：立即<br>描述：相傳神州太古之世，羣龍興洪水爲災，半神禹斬羣龍，平水患，制文策以御龍魂。龍力無敵，龍力絕對，龍王雖僅是一掠一纏便重回到天上，但已足以擊殺一切宵小。<br>效果：八威召龍咒可以進行單體攻擊或羣體攻擊，攻擊單體時，視爲傷害等於消耗道力的遠程能量武器，造成純粹的力場傷害，以感知 + 風度 + 神祕學作爲接觸攻擊判定。攻擊羣體時，需要進行智力 + 感知 + 神祕學判定，每個成功數影響半徑 1 米範圍，視爲傷害等於使用者道力消耗點數 1/3 的範圍傷害，閃避時判定 -8 ，視爲閃避能量武器的減值，造成純力場傷害，並且無視目標的傷害吸收和傷害抵消能力。龍族之魂極其高傲，不會隨意聽從他人的指令，即使有文策保護，使用者仍然會受到龍魂的反撲，進行一次強韌判定，若結果比自己耐力少，則每少一點對自己造成一點無法吸收減免的惡性傷害，此傷害只能在主神空間修復或自然恢復。</p>
 <h2 id="s3-開天風雷禹步制魔神咒">開天風雷禹步制魔神咒</h2>
 <p>價格：A+9000<br>前提：天師強化<br>消耗：全部道力，最少 30 點。<br>動作：整輪動作<br>射程：感知 /10 米<br>範圍：見說明<br>持續：專注<br>描述：雷霆之威，震撼天地，雷霆爲天地間最有威力的自然現象，相傳雷神有移山倒海，口吞日月之能。此文策借公孫軒轅式之威制御魔王星宿，召制八天雷神其中之一降臨於世。<br>效果：進行一次感知 + 風度 + 神祕學判定，每個成功數能影響 1 米的範圍。影響範圍內，狂雷天降，範圍內所有生物每輪會受到等於道力消耗點數 1/3 的雷電傷害，無法豁免，該傷害無法被能量抗力或能量免疫所抵抗，只能使其造成的傷害降低一級。使用開天風雷禹步制魔神咒時，每輪需要消耗一個標準動作維持，並且每輪可以更換位置。如果沒有中斷，那麼最多可以持續一個場景。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

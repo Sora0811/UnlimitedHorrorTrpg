@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -43,13 +52,59 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+4000<br>本質：科技本質<br>描述：利用高負荷密度裝甲，防護裏襯，精密的機械組件，融能關節。站在那裏，你就是藍色的鋼鐵身軀。現在全身上下只有大腦和臉部是你自己的東西，其餘的東西都被機械所替換，取而代之的是強勁的威力和強大的防護能力。<br>只要大腦完好，人物就不算死亡。</p>
 <p>屬性：力量+4 敏捷+2 耐力+4 感知+2<br>特性：負荷裝甲（雙特性），腦控芯片（雙特性），鋼鐵身軀，加值改變<br>特殊：一次性改造，額外獲得2個特性，由於沒有技能樹以及分數翻倍，額外2個特性。</p>
 <h2 id="s2-負荷裝甲">負荷裝甲</h2>
-<p>購買本改造後，你不能穿戴任何防具，但是你的身體獲得一套高科技盔甲，盔甲防禦18/18，視爲輕甲/重甲，按有利算，DR3/-，全傷害吸收2，能量抗力5，【防彈】【防能量武器】特性，同時你的肉搏可以造成嚴重傷害了。</p>
+<p>購買本改造後，你不能穿戴任何防具，但是你的身體獲得一套高科技盔甲，盔甲防禦18/18，視爲輕甲/重甲，按有利算，DR3/-，全傷害吸收2，能量抗力5，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性，同時你的肉搏可以造成嚴重傷害了。</p>
 <h2 id="s3-腦控芯片">腦控芯片</h2>
 <p>人物免疫影響心靈的效果，這是一個A級效果。同時你在攻擊，防禦，對抗範圍傷害的對抗檢定上獲得相當於你傳奇智力的DP器械加值。</p>
 <h2 id="s4-鋼鐵身軀">鋼鐵身軀</h2>
-<p>你免疫自然的毒素，疾病，同時不用再喫飯喝水，不用呼吸，你的肉體獲得【三防】，從此後，你免疫疲乏。</p>
+<p>你免疫自然的毒素，疾病，同時不用再喫飯喝水，不用呼吸，你的肉體獲得<span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span>，從此後，你免疫疲乏。</p>
 <h2 id="s5-加值改變">加值改變</h2>
 <p>本改造提供的屬性加值皆爲器械加值。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

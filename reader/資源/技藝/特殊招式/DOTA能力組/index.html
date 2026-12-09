@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -174,7 +183,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s59-B-級">B 級</h2>
 <p>指定目標距離改爲 80 米，導彈的飛行速度改爲 80 米，導彈的武器傷害改爲 12 點，自動制導 DP 改爲 38DP+6 附加，飛行時間增加的附加成功上限改爲 5 點。導彈現在需要被攻擊 4 次纔會被摧毀。</p>
 <h2 id="s60-A-級">A 級</h2>
-<p>指定目標距離改爲 200 米，導彈的飛行速度改爲 200 米，導彈的武器傷害改爲 24 點，自動制導 DP 改爲 62DP+8 附加，飛行時間增加的附加成功上限改爲 6 點。導彈現在需要被攻擊 5 次纔會被摧毀。導彈現在擁有【破甲 12 】【破魔 12 】【幽冥】【眩暈】特性。 粘性燃油 蝙蝠騎士給他的隊友潑燃油時，經常能聽見他在喋喋不休。</p>
+<p>指定目標距離改爲 200 米，導彈的飛行速度改爲 200 米，導彈的武器傷害改爲 24 點，自動制導 DP 改爲 62DP+8 附加，飛行時間增加的附加成功上限改爲 6 點。導彈現在需要被攻擊 5 次纔會被摧毀。導彈現在擁有<span class="tref" data-t="破甲" data-v="12" role="button" tabindex="0">破甲 12</span><span class="tref" data-t="破魔" data-v="12" role="button" tabindex="0">破魔 12</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>特性。 粘性燃油 蝙蝠騎士給他的隊友潑燃油時，經常能聽見他在喋喋不休。</p>
 <p>動作：迅捷 能量：消耗法力 冷卻： 1<br>效果：選擇 10 米範圍內的一個點，以法力凝聚的燃油浸透以這個點爲中心、 5 米半徑的圓形區域。該範圍內除你以外的單位都會受到粘性燃油的影響，移動速度減少 1 米。<br>該效果持續 3 輪，不可疊加；每次受到新的粘性燃油效果會令其身上的粘性燃油效果的持續時間按照受到最新一次粘性燃油的時間計算。</p>
 <h2 id="s61-C-級">C 級</h2>
 <p>粘性燃油的效果可以疊加，最多疊加 3 次。</p>
@@ -184,7 +193,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>粘性燃油的效果可以疊加，最多疊加 10 次，當效果疊滿的時候，目標獲得火焰易傷特性。</p>
 <h2 id="s64-C-級">C 級</h2>
 <p>肉鉤 屠夫的肉鉤是噩夢的象徵，鋒利的倒鉤暗示了他嗜血的本性。</p>
-<p>動作：標準 能量：消耗法力 冷卻： 2<br>效果：以一個標準動作，消耗法力將你的右手變爲血腥的肉鉤，並將其揮出 ―― 之後，它會勾住它碰到的目標，並拉回你的身邊。 變成肉鉤後，你的右手作爲天生武器，武器傷害變爲 4L 或你原本的取高，造成穿刺傷害，觸及範圍 10 米，並具有【軟兵器】特性。 只要你在這次攻擊中取得了成功數，你需與對方進行擒抱對抗（無需進行正常擒抱攻擊的接觸攻擊步驟）；若你在這次對抗中勝出，取代一般的擒抱效果，肉鉤會自動收回並將對方拉到你身前 1 米處。 無論是否命中目標，你創造出的肉鉤都會在你進行這次攻擊後消失。</p>
+<p>動作：標準 能量：消耗法力 冷卻： 2<br>效果：以一個標準動作，消耗法力將你的右手變爲血腥的肉鉤，並將其揮出 ―― 之後，它會勾住它碰到的目標，並拉回你的身邊。 變成肉鉤後，你的右手作爲天生武器，武器傷害變爲 4L 或你原本的取高，造成穿刺傷害，觸及範圍 10 米，並具有<span class="tref" data-t="軟兵器" data-v="" role="button" tabindex="0">軟兵器</span>特性。 只要你在這次攻擊中取得了成功數，你需與對方進行擒抱對抗（無需進行正常擒抱攻擊的接觸攻擊步驟）；若你在這次對抗中勝出，取代一般的擒抱效果，肉鉤會自動收回並將對方拉到你身前 1 米處。 無論是否命中目標，你創造出的肉鉤都會在你進行這次攻擊後消失。</p>
 <h2 id="s65-B-級">B 級</h2>
 <p>肉鉤的武器傷害改爲 8L ，觸及範圍改爲 20 米。</p>
 <h2 id="s66-A-級">A 級</h2>
@@ -499,6 +508,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>技能：決鬥 與石堂城的士兵進行單挑是令人無法抗拒的挑戰。<br>動作：迅捷 能量：消耗法力 冷卻： 10<br>效果：對 10 米內的一個目標使用。目標需要與你進行意志對抗，若未通過，則你與這個敵方單位會進入決鬥狀態，受到以下效果的影響： - 如果需要進行一次目標爲單體的攻擊，則你們的目標一定爲你們彼此；如果需要進行一次目標爲多個單位的攻擊，則你們的攻擊目標或範圍中一定包括你們彼此。 - 你們之間進行的攻擊不可使用能量。 - 若你們攻擊不到彼此，則會嘗試向你們彼此移動。 - 如果你們進行移動，必須以縮短你們之間的距離爲目的。 - 這是一個 A 級，影響心靈的效果。 決鬥的效果會持續 5 輪。你在攻擊上額外獲得 8DP 士氣加值。 暗殺 爲了完成預言然後返回家鄉，卡德爾必須和參加古老考驗那天一樣，做出完美的射擊。<br>動作：1 輪（在下一個你的回合開始時生效） 能量：消耗法力 冷卻： 6<br>效果：你必須使用槍械武器來使用此技能。 選擇一個在你槍械射程範圍內的目標。你需仔細地瞄準其一輪，接着，在下一輪你的回合開始時，你立刻以一個自由動作對其進行射擊。 在這次攻擊中，你獲得以下效果： - 瞄準了 1 輪。 - 獲得目標精確位置，視爲對目標視爲具有 S 級、科技本質的偵測等級。 - 不會受到射程減值；哪怕對方已經離開了你的最遠射程範圍，只要仍然在這個位面，就可以正常攻擊。 - 在攻擊中獲得 16DP 的表現加值。 無敵斬 “ 自律已有成果，勤練帶來力量。 ”<br>動作：整輪 能量：消耗法力 冷卻： 10<br>效果：你必須使用造成揮砍傷害的白刃武器來使用此技能。 以一個整輪動作啓動並維持。在無敵斬期間，你無法進行移動。 你每回合可以進行 3 次近戰白刃攻擊，你只能對體積 4 及以上的目標進行攻擊（顯然的，地面不可以被選擇爲攻擊對象）。 若你在一次攻擊後，觸及範圍內沒有任何可以被攻擊的目標，無敵斬會自動結束。 無敵斬會維持最多 3 個回合。在無敵斬期間，你視爲擁有 A 級、魔幻本質的反偵測手段。 無敵斬的攻擊會獲得 16DP 的速度加值。 死神鐮刀 空氣中充斥的死亡和苦難增強了瘟疫法師的瘟疫魔法。<br>動作：標準 能量：消耗法力 冷卻： 5<br>效果：選擇智力值 *10 米內的一個目標，以施法骰對其進行一次接觸攻擊，造成負能量嚴重傷害。在這次攻擊中，會額外獲得等同於對方非完好生命槽的附加成功的技藝加值。 被此能力殺死的目標無法被 A 級及以下的復活手段復活。這是 A 級、命運來源的效果。 時光倒流 如果斯吉茨格爾認爲世界當前的現實與他所渴望的不合，他就爬回過去的時間點來糾正錯誤。<br>動作：整輪 能量：消耗法力 冷卻： 16<br>效果：以一個整輪動作，你可以立刻回到 3 輪之前、你回合結束時的時間點。你的位置、生命和能量池皆會恢復到你那個時間點的狀態。 這是一個 A 級、時空分類的時光倒流效果。 巫術 萊恩將他的變形術用在敵人身上，扭曲其生命本質。<br>動作：標準 能量：消耗法力 冷卻： 5<br>效果：選擇你智力值 *10 米內的一個目標，以施法骰進行一次檢定，對方以強韌、意志和反射中最高一項進行對抗。若失敗，則被你強制變爲青蛙、綿羊、雞或魚中的一種生物，由你決定。 在被變形後，對方會受到如下影響： - 體積降低爲原本的 1/10 ，至少爲 1 ，但不會對你的數值產生任何影響。 - 移動速度降低爲 3 米 / 輪。 - 武器、防具等攜帶的物品都融入其體內，並失去除 “ 攜帶在身上就能發揮作用 ” 以外的效果。 - 失去該生物無法使用的能力對你產生的效果。 - 只能用肉搏技能進行格擋或攻擊。 - 說話會自動變爲該生物的叫聲，然而這並不會讓你可以與變形生物的同族交流。 巫術是 A 級、變形分類的效果。 變形效果會持續到對方的下個回合結束。 死亡之指 萊恩醜陋的手指正是他最強大力量的來源，能夠用惡魔的力量讓受害者完全崩潰。<br>動作：標準 能量：消耗法力 冷卻： 6<br>效果：選擇你智力值 *10 米內的一個目標，以施法骰進行一次攻擊檢定，目標以強韌對抗這次攻擊造成的傷害，若失敗則直接死亡。 這是一個 A 級、詛咒分類的即死效果。 時間結界 當超維視界的裂隙突現之時，所有不幸被其困住的可憐靈魂都將萬劫不復。<br>動作：標準 能量：消耗法力 冷卻： 15<br>效果：選擇一個 100 米內的點，以這個點爲中心、 50 米半徑內出現時間結界，範圍內除你以外的生物失去它們的下一輪的所有動作，並失去其閃避防禦，基礎防禦和格擋防禦，但不視爲無助狀態。 時間結界持續 1 輪。 這是 A 級的時間效果。<br>迴光返照 魔靄聖池中最爲扭曲的饋贈，凡人對死亡的認知在此力量前顯得異常可笑。敵之尖刀，我之傷藥；死地後生，迴光返照。</p>
 <p>動作：反射 能量：無 冷卻： 20<br>效果：直到你下一個回合開始，你受到的所有傷害都會吸收掉，然後根據吸收的傷害轉化爲治療效果。其中 3B=1L ， 3L=1A ，由你分配。 這是 A 級、詛咒來源的效果。可以免疫此效果的單位對你發動的攻擊不會被轉化爲治療效果。 魂斷 你是不是不想要這條命？惡魔掠奪者偷走的正是你最爲珍視的。<br>動作：標準 能量：消耗法力 冷卻： 15<br>效果：選擇你智力值 *10 米內的一個目標，你們進行意志對抗。若你獲勝，則你們雙方的完好血量值數目會互換。這不會導致你們中任何一方的生命值高於你們原本的生命值。 這是 A 級、附身來源的影響靈魂的效果。 末日詛咒 當佤什昂都的喪鐘報出一個名字時，這個名字主人的末日就將到來。<br>動作：標準 能量：消耗法力 冷卻： 16<br>效果：選擇你觸及範圍內的一個單位，對其進行一次攻擊。若這次攻擊造成了傷害，則其在之後的 3 輪內，每到其回合開始時都會受到火焰能量傷害，其數值等於他在這次攻擊中受到傷害的 1/4 。同時，在末日詛咒的持續期間，他的所有能量池都會被暫時封印，無法使用或轉換。 這是 A 級、詛咒來源的效果。<br>冰晶爆轟 卡爾德的寒霜之體中流出遠古的寒冰風暴，將這個世界的居民凍成他永恆力量的紀念碑。</p>
 <p>動作：特殊，見描述 能量：消耗法力 冷卻： 7<br>效果：你可以以自由動作製造一個冰晶標記，它的體積爲 1 ，外表看起來像是四個相連的、藍色的圓環。該標記可以被任何經過你允許的單位持有和使用，其他情況則會立刻消失。冰晶標記最多隻能存有一個。此外，若你離開了冰晶標記所在的位面，冰晶標記同樣會立刻消失。 以一個標準動作，持有者可以將標記激活。在激活後，標記會隨持有者的心意標記一個持有者 300 米內的點。 在 1 輪後，以標記點爲中心， 100 米半徑的範圍內將會迎來一次來自你的冰霜打擊。這次冰霜打擊無需你進行額外動作。你以施法骰進行一次檢定，造成凍寒能量傷害，強韌減免。對已進入冰封狀態的單位，若其完好生命槽低於你的檢定結果，則其身體和靈魂會隨着冰晶破碎，立刻死亡。 這是 A 級、創傷來源的即死效果。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

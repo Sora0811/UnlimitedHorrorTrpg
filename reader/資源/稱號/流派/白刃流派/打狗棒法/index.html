@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -96,7 +105,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s28-斜打狗背">斜打狗背</h4>
 <p>價格：C+1000<br>動作：標準動作<br>能耗：3 點內力<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：棒身幌動，以綿綿不絕的方式，擊敵面頰。<br>效果：你以近戰白刃攻擊對目標頭部進行任意次特定部位攻擊，直到你該次攻擊沒有命中目標爲止，你每次攻擊都會承受等同於本輪已進行的近戰白刃攻擊次數 *5DP 招式減值，但你每次攻擊都可以獲得等同於本輪已進行的近戰白刃攻擊次數 +3 點【高速優勢】，這視爲一次攻擊，但因攻擊頭部造成的暈眩點數可疊加計算，本能力帶來的暈眩點數無法與其他暈眩點數疊加，同時目標針對每次攻擊分別豁免眩暈點數。</p>
 <h4 id="s29-按狗低頭">按狗低頭</h4>
-<p>價格：C+1000<br>動作：被動<br>描述：棒身向敵後頸按落。<br>效果：你在使用武器分類具備“短棍”或“長棍”的武器時可以如同其具備【軟兵器】特性一般用其進行擒抱和摔拌，且你持用的該類武器皆視作適合進行擒抱的武器，並且你在用其進行擒抱和摔拌時獲得 8DP 招式加值與 4 個附加成功。</p>
+<p>價格：C+1000<br>動作：被動<br>描述：棒身向敵後頸按落。<br>效果：你在使用武器分類具備“短棍”或“長棍”的武器時可以如同其具備<span class="tref" data-t="軟兵器" data-v="" role="button" tabindex="0">軟兵器</span>特性一般用其進行擒抱和摔拌，且你持用的該類武器皆視作適合進行擒抱的武器，並且你在用其進行擒抱和摔拌時獲得 8DP 招式加值與 4 個附加成功。</p>
 <h4 id="s30-天下無狗">天下無狗</h4>
 <p>前提：習得“劈字訣”，“挑字訣”和“絆字訣”<br>價格：A+4000<br>動作：標準動作<br>能耗：7 點內力<br>射程：接觸<br>目標：多個目標<br>範圍：無<br>持續：立即<br>描述：「天下無狗」共有六變，是打狗棒法最後一招最後一變的絕招，這一招仗將出來，四面八方是棒，勁力所至，便有幾十條惡犬也一齊打死了，所謂「天下無狗」便是此義，棒法之精妙，已臻武學中的絕詣。<br>效果：你對觸及範圍內的敵人分別進行一次近戰白刃攻擊，每次攻擊都可以忽略目標防禦上的格擋加值，並使其陷入 A 級措手不及，同時目標需要分別進行一次下列檢定，其 DC 皆爲你該次攻擊的成功數：<br>力量 + 白刃（其手持武器的專業）檢定：若目標檢定未通過則其受到差值的麻痹點數，同時其正持用的所有非天生武器會被你擊落，可以疊加。</p>
 <h4 id="s31-敏捷-運動-平衡感-檢定">敏捷 + 運動（平衡感）檢定</h4>
@@ -105,6 +114,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>若目標檢定未通過則其受到差值的暈眩點數，可以疊加。</p>
 <h4 id="s33-強韌檢定">強韌檢定</h4>
 <p>若目標檢定未通過則其所有肢體受到差值的肢體妨害點數，可以疊加。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

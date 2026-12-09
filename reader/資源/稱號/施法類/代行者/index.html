@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -60,7 +69,53 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s9-B-級-每個-B-3000">B 級：每個 B+3000</h2>
 <p>白木之杭<br>被動<br>習得本技能後，你的所有式典升階爲 B 級。<br>現在你做出的黑鍵在復原詛咒概念的基礎上再獲得殺滅作爲概念。製作黑鍵時額外消耗 2 點魔力，你的黑鍵忽略對手 3 點任意來源的傷害減免或傷害吸收，傷害和殘留傷害提升 2 點，並且提升爲 9 加骰。<br>正式外典<br>習得本技能後，你的所有式典升階爲 B 級。<br>並且你在使用式典魔術時，式典魔術的持續時間再增加兩輪。作爲少數帶有防禦性的式典之一，你在使用式典魔術時再獲得一種額外的增幅方式，額外支付 5 點魔力，在防禦上獲得相當於風度值一半的偏斜防禦，以及在對抗影響心靈的效果和詛咒效果時獲得等量的士氣加值，持續到你的下一個回合開始時爲止。</p>
 <h2 id="s10-A-級-每個-A-6000">A 級：每個 A+6000</h2>
-<p>黑之銃身<br>教會以阿特拉斯的黑銃·原典爲範本所製造出的概念武裝，作爲紋身，同樣具有使“第五架空要素”自毀的概念，但其本身沒有實形而具現於黑鍵之上。製作黑鍵時額外投入 7 點魔力，你的黑鍵現在是傷害 4 ，破甲 4 ，破魔 4 ， 8 加骰，具有【幽冥】【神器】特性的武器，攻擊具有超自然血統的目標時，基礎傷害，破甲和破魔都得到相當於目標自身最高超自然能力等級的提升（ D1-S9 ）。這道法術使復原詛咒的效果獲得強化，現在復原詛咒不但阻止目標的快速醫療，還使快速醫療對目標自身造成等量嚴重傷害，持續你風度附加成功數 / 輪<br>第七聖典<br>同樣是教會所持有的以轉生斷絕爲概念的概念武裝，某種程度上來說，其能力來源於靈魂封印。你學會了一種新的式典增幅，在你使用式典時額外消耗 9 點魔力，此時對擁有快速醫療能力並擁有心智屬性的生物造成惡性傷害。主神處所得的僞典並不具有第七聖典的精靈奈奈子，但因此第七聖典中可以封印一個剛死去不超過 1 分鐘，又或是未死去的自願的靈魂，你可以將它帶回主神空間裏，爲其製造形體後可以將封印的靈魂轉入形體之中。製造形體需要的分數和支線相當於目標掌握的所有能力中支線和分數花費最高的那一項能力的花費，由此製造出的形體可以使用靈魂生前的全部能力。<br>聖葬炮典<br>被動<br>習得本技能後，你的所有式典升階爲 A 級。<br>你在使用式典魔術時，式典魔術的持續時間再增加一輪。這個式典魔術使你的每一擊有媲美最高級寶石魔術爆炸的威力。你在使用式典魔術時再獲得一種額外的增幅方式，額外支付 9 點魔力，你黑鍵進行攻擊時，如果命中將產生爆炸，造成你本次使用式典消耗的魔力點數的純能量範圍嚴重傷害，被直接命中的生物會受到這個範圍傷害並且無法迴避，但如果你將三把黑鍵擲向同一生物，傷害不會疊加。由於這是你自己的魔力引發，你無須迴避，但範圍裏其他生物（不分敵我）都必須進行反射判定來回避。此外，你投擲黑鍵時射程上升到你的視覺範圍，若你有能力看到 1 公里以外，投擲的黑鍵至多以音速飛行。（若對手在 1020 米外，黑鍵要下一輪才能飛到，由於沒有追蹤能力，只要對手進行過移動就必然失手。）</p>
+<p>黑之銃身<br>教會以阿特拉斯的黑銃·原典爲範本所製造出的概念武裝，作爲紋身，同樣具有使“第五架空要素”自毀的概念，但其本身沒有實形而具現於黑鍵之上。製作黑鍵時額外投入 7 點魔力，你的黑鍵現在是傷害 4 ，破甲 4 ，破魔 4 ， 8 加骰，具有<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神器" data-v="" role="button" tabindex="0">神器</span>特性的武器，攻擊具有超自然血統的目標時，基礎傷害，破甲和破魔都得到相當於目標自身最高超自然能力等級的提升（ D1-S9 ）。這道法術使復原詛咒的效果獲得強化，現在復原詛咒不但阻止目標的快速醫療，還使快速醫療對目標自身造成等量嚴重傷害，持續你風度附加成功數 / 輪<br>第七聖典<br>同樣是教會所持有的以轉生斷絕爲概念的概念武裝，某種程度上來說，其能力來源於靈魂封印。你學會了一種新的式典增幅，在你使用式典時額外消耗 9 點魔力，此時對擁有快速醫療能力並擁有心智屬性的生物造成惡性傷害。主神處所得的僞典並不具有第七聖典的精靈奈奈子，但因此第七聖典中可以封印一個剛死去不超過 1 分鐘，又或是未死去的自願的靈魂，你可以將它帶回主神空間裏，爲其製造形體後可以將封印的靈魂轉入形體之中。製造形體需要的分數和支線相當於目標掌握的所有能力中支線和分數花費最高的那一項能力的花費，由此製造出的形體可以使用靈魂生前的全部能力。<br>聖葬炮典<br>被動<br>習得本技能後，你的所有式典升階爲 A 級。<br>你在使用式典魔術時，式典魔術的持續時間再增加一輪。這個式典魔術使你的每一擊有媲美最高級寶石魔術爆炸的威力。你在使用式典魔術時再獲得一種額外的增幅方式，額外支付 9 點魔力，你黑鍵進行攻擊時，如果命中將產生爆炸，造成你本次使用式典消耗的魔力點數的純能量範圍嚴重傷害，被直接命中的生物會受到這個範圍傷害並且無法迴避，但如果你將三把黑鍵擲向同一生物，傷害不會疊加。由於這是你自己的魔力引發，你無須迴避，但範圍裏其他生物（不分敵我）都必須進行反射判定來回避。此外，你投擲黑鍵時射程上升到你的視覺範圍，若你有能力看到 1 公里以外，投擲的黑鍵至多以音速飛行。（若對手在 1020 米外，黑鍵要下一輪才能飛到，由於沒有追蹤能力，只要對手進行過移動就必然失手。）</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

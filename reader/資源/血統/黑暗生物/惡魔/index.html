@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -92,7 +101,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s19-地獄犬數據如下">地獄犬數據如下</h3>
 <p>力量 11 智力 1 風度 1<br>敏捷 6 感知 6 操控 1<br>耐力 11 決心 6 沉着 3<br>運動 4 （跳躍 平衡感 自我保護）<br>肉搏 5 （齧咬 擒抱）<br>躲藏 5 （隱藏，潛行）<br>生存 5 （追蹤 自我保護）</p>
 <p>專長：鋼鐵意志 3 精通先攻 3 死硬 3 健步如飛 3<br>體積 8 生命 23 基礎移動速度 30 米 先攻 14</p>
-<p>攻擊：天生武器傷害 5L 的牙齒，【魔法】【幽冥】【黑暗】特性。<br>防禦：天生防禦 10 點，擁有 2DR/ 光明的傷害減免</p>
+<p>攻擊：天生武器傷害 5L 的牙齒，<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>【黑暗】特性。<br>防禦：天生防禦 10 點，擁有 2DR/ 光明的傷害減免</p>
 <h4 id="s20-三頭齧咬">三頭齧咬</h4>
 <p>地獄犬以一個標準動作可以用三個頭攻擊 3 次，這不視爲一次攻擊。</p>
 <h4 id="s21-地獄之力">地獄之力</h4>
@@ -117,9 +126,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s30-馬納勃朗克成員-數據如下">“馬納勃朗克成員”數據如下</h3>
 <p>力量 8 智力 3 風度 3<br>敏捷 8 感知 8 操控 3<br>耐力 8 決心 8 沉着 3<br>運動 3 （逃脫 平衡感 自我保護）<br>肉搏 3 （爪）<br>白刃 4 （矛）<br>隱藏 3 （躲藏 潛行）<br>生存 2 （自我保護 追蹤）<br>調查 3 （搜索）<br>神祕學 3<br>掩飾 3 （唬騙）<br>脅迫 3 （威嚇 咆哮）</p>
 <p>專長：洞察人心 2 精通先攻 2<br>體積 5 生命 14 基礎移動速度 21 米，飛行速度 42 米（機動性普通）先攻 14</p>
-<p>攻擊：鋼叉：武器傷害 6L ，【魔法】【幽冥】【黑暗】</p>
+<p>攻擊：鋼叉：武器傷害 6L ，<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>【黑暗】</p>
 <h4 id="s31-爪">爪</h4>
-<p>天生武器傷害 4L ，【魔法】【幽冥】【黑暗】</p>
+<p>天生武器傷害 4L ，<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>【黑暗】</p>
 <p>防禦：天生防禦 10 點，擁有 2DR/ 光明的傷害減免</p>
 <h4 id="s32-地獄惡吏">地獄惡吏</h4>
 <p>獲得 4 點快速醫療，以及免疫心靈影響效果，黑暗生物。</p>
@@ -143,7 +152,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s40-神祕學-5-專業">神祕學 5 （專業</h4>
 <p>惡魔學）<br>脅迫 5 （威嚇 咆哮）</p>
 <p>專長：警覺 3 死硬 5 精通先攻 3 健步如飛 3<br>體積 8 生命 24 基礎移動速度 45 米 飛行速度 130 米（機動性靈活）先攻 28</p>
-<p>攻擊：天生武器傷害 9L 的牙齒，【魔法】【幽冥】【黑暗】特性。<br>防禦：天生防禦 20 點，擁有 5DR/ 光明的傷害減免</p>
+<p>攻擊：天生武器傷害 9L 的牙齒，<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>【黑暗】特性。<br>防禦：天生防禦 20 點，擁有 5DR/ 光明的傷害減免</p>
 <h4 id="s41-恐懼面容">恐懼面容</h4>
 <p>凡人單單是看見這些惡魔的可怕外表就有可能被嚇死。任何第一次看到蝗蟲魔軍的生物必須要通過意志檢定， DC 爲魔君的風度值，造成差值的恐懼點數，若目標沒有任何成功則會因恐懼而死亡。這是一個影響心靈的效果。</p>
 <h4 id="s42-地獄魔軍">地獄魔軍</h4>
@@ -168,10 +177,10 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s48-此惡魔領主的數據如下">此惡魔領主的數據如下</h3>
 <p>力量 31 智力 21 風度 26<br>敏捷 21 感知 21 操控 26<br>耐力 31 決心 21 沉着 21<br>肉搏 15 （全專業）<br>白刃 15 （全專業）<br>運動 15 （全專業）<br>潛行 10 （全專業）<br>生存 10 （全專業）<br>神祕學 15 （全專業）<br>學識 5 （全專業）<br>調查 10 （全專業）<br>感受 6 （全專業）<br>脅迫 10 （全專業）<br>交涉 10 （全專業）<br>掩飾 10 （全專業）</p>
 <p>專長：鋼鐵意志 3 魔鬼律師 3 聽我怒吼 3 洞察人心 3 死硬 3 即時備戰 雙武器攻擊 4 閃避與格擋 5 精通先攻 3 健步如飛 3<br>體積 15 生命 64 速度 75 米 飛行速度 666 米，機動性普通 先攻 51</p>
-<p>攻擊：爪子：武器傷害 13L ，破甲 10 ，擁有【魔法】【黑暗】【幽冥】【神兵】特性。</p>
+<p>攻擊：爪子：武器傷害 13L ，破甲 10 ，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>【黑暗】<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性。</p>
 <h4 id="s49-斬首之斧">斬首之斧</h4>
-<p>武器傷害 22L ，破甲 25 ，擁有【魔法】【黑暗】【幽冥】特性。</p>
-<p>防禦：天生防禦 32 ， 擁有 5DR/ 光明的傷害減免，肉體擁有【防彈】【防能量武器】【神兵】特性。</p>
+<p>武器傷害 22L ，破甲 25 ，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>【黑暗】<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
+<p>防禦：天生防禦 32 ， 擁有 5DR/ 光明的傷害減免，肉體擁有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性。</p>
 <h4 id="s50-地獄領主">地獄領主</h4>
 <p>獲得 8 點快速醫療，以及免疫心靈影響效果，黑暗生物。</p>
 <h4 id="s51-敏銳感知">敏銳感知</h4>
@@ -190,6 +199,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>當你成功控制惡魔領主時，你每有 1 點傳奇智力，傳奇風度和傳奇操控，則惡魔領主的某一項身體屬性就獲得 1 點褻瀆加值，增加順序依次爲力量、耐力、敏捷。</p>
 <h5 id="s58-地獄之門">地獄之門</h5>
 <p>價格：A+4000<br>能耗：見下<br>動作：整輪動作<br>目標：無<br>射程：無<br>範圍：無<br>持續：見下<br>描述：人物打開地獄之門，吞噬周遭一切靈魂。<br>效果：每部影片 1 次，使用全部“罪”，可以在面前 6 米的地方召喚出地獄之門。地獄之門無論從哪個方向看都是正面，造型與羅丹的雕塑“地獄之門”一樣。然後，地獄之門打開，任何感知到看到門後那永無止盡的淒厲哀嚎般地獄景象除你和你召喚出來以外的所有生物都會獲得 15 點精神束縛，不可疊加，不可豁免。<br>接着，地獄之門周圍會產生劇烈的靈魂之風，試圖將一切生靈捲入地獄之中。靈魂之風的影響範圍爲 666 米半徑，範圍內一切除你和你召喚出來以外有靈魂的生物每輪必須以意志對抗 DC6 ，若失敗則會被捲入門中，困在地獄之中，在劇情中視爲死亡。<br>由於地獄之門不會影響沒有靈魂的物體，所以依靠周圍物品可以來抵抗這股強風，全掩蔽的生物不會捲入地獄之門，但是扔需檢定，否則會因撞擊和壓迫而受到 1 點衝擊傷害。<br>此外，地獄之門開啓的第 X6 輪（第 6 輪，第 16 輪，第 26 輪），會有 9 名馬納勃朗克之惡爪從中走出；第 X3 輪（第 3 輪，第 13 輪，第 23 輪），會有 6 只地獄犬從中走出；第 X9 輪（第 9 輪，第 19 輪，第 29 輪），會有 3 只蝗蟲魔軍從中飛出。這些惡魔會完全聽從開啓地獄之門者的命令。<br>地獄之門在持續時間結束後關閉消失，同一輪內所有從地獄之門中走出的惡魔也會回到地獄之中。人物不可離開地獄之門超過 666 米（嘗試離開時會被神祕的力量強行拉回），並且每當得到罪時，獲得的罪會立刻被消耗，這些消耗會增加惡魔之門的開啓時間。<br>若開啓持續時間內，開啓者被殺死，則地獄之門會在 6 輪後關閉（或者其原本的關閉時間，取低）。<br>地獄之門每消耗 1 點罪，則開啓時間增加 1 輪。每輪地獄之門的影響半徑增加 66 米，地獄之門吸入的 DC 增加 1 點。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

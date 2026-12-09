@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -64,7 +73,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s13-魔靄領主的兵刃">魔靄領主的兵刃</h4>
 <p>價格：A+4000<br>分類：特殊附魔<br>描述：亞巴頓那始終纏繞着魔靄的兵刃總是可以砍下任何不屈服於他的人的腦袋。</p>
 <h4 id="s14-魔靄強化">魔靄強化</h4>
-<p>這是一種對白刃武器和盔甲的特殊附魔。<br>你選擇一把武器，然後花費 1 個小時對它進行魔靄強化，完成後該武器與你建立魔靄鏈接獲得【認主】特性，武器基礎傷害增加 6L ，破甲增加 4 點，破魔增加 4 點，增加 4 點高速，獲得【神兵】特性，使用武器進行攻擊後目標獲得不可豁免，可以疊加的 4 點糾纏點數。<br>你選擇一套盔甲，然後花費 1 個小時對它進行魔靄強化，完成後該盔甲與你建立魔靄鏈接獲得【認主】特性，盔甲防禦增加 10/10 ，盔甲減值減少 4 點，盔甲獲得【神兵】特性，攻擊者的加骰降低 1 級，最低 10 加骰。<br>你可以隨時對新的武器或者盔甲進行本附魔，但是附魔新的，則舊有的將失去本附魔。<br>來！我的夥伴！</p>
+<p>這是一種對白刃武器和盔甲的特殊附魔。<br>你選擇一把武器，然後花費 1 個小時對它進行魔靄強化，完成後該武器與你建立魔靄鏈接獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性，武器基礎傷害增加 6L ，破甲增加 4 點，破魔增加 4 點，增加 4 點高速，獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，使用武器進行攻擊後目標獲得不可豁免，可以疊加的 4 點糾纏點數。<br>你選擇一套盔甲，然後花費 1 個小時對它進行魔靄強化，完成後該盔甲與你建立魔靄鏈接獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性，盔甲防禦增加 10/10 ，盔甲減值減少 4 點，盔甲獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，攻擊者的加骰降低 1 級，最低 10 加骰。<br>你可以隨時對新的武器或者盔甲進行本附魔，但是附魔新的，則舊有的將失去本附魔。<br>來！我的夥伴！</p>
 <p>價格：A+4000<br>射程：無<br>目標：坐騎<br>範圍：無<br>持續：見下<br>描述：沉寂得猶如從濃霧裏走出來的死神，當你看見魔靄領主那坐騎的藍色雙眼時，你最好跪下來宣誓效忠。</p>
 <h4 id="s15-魔靄同化">魔靄同化</h4>
 <p>這是和魔靄強化類似的對生物載具的特殊附魔，你選擇一個生物坐騎，隨後花費 1 個小時將他同化，同化後你和它建立起了精神鏈接。你可以無需動作駕馭這個坐騎。你在這匹坐騎上時永遠不會摔落，並且上下它只需要一個自由動作。<br>你同時只能同化一匹坐騎，如果你對目前的坐騎不喜歡，那麼你可以解除同化，解除同化後該坐騎還原，然後你可以選擇心儀的新坐騎同化。<br>被你通話的坐騎無法被其他目標騎乘，也不會服從其他目標的命令，免疫 S 級的魅惑，脅迫，心靈操控類效果。<br>除了上述的效果外，被同化的坐騎還會獲得以下的好處：</p>
@@ -76,6 +85,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <li>5 、該坐騎的速度翻倍。</li>
 </ul>
 <p>在主人不需要它的時候，它會使用一個移動動作自主召喚一片厚重的濃霧，隨後消耗一個移動動作慢慢後退進入濃霧，隨後濃霧消失，坐騎也消失。主人需要它時只需要以迅捷動作打一個呼哨召喚，或者使用精神鏈接進行召喚，它就會從濃霧中現身，出現在主人身邊半米處。<br>這匹坐騎從此不會被真正的殺死。當任何攻擊使得此坐騎的生命槽被惡性傷害填滿時，它會自動被遣返，若主人死亡時，它也會遣返。<br>被魔靄同化的生物坐騎其外表會發生變化，其下半身變爲淡藍色的半透明虛影，臉部也會如此，雙眼的眼白眼球會消失變爲閃耀的類似藍寶石一樣的光點，並且全是散發着藍色的霧氣。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

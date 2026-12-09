@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -93,11 +102,57 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <ul>
 <li>1. 此次衝鋒中你的基礎移動速度提升一倍，並可以如一陣風一樣穿過阻擋你的生物以及障礙物，這被視爲一次瞬間移動。</li>
 <li>2. 你可以對所有被你穿過的敵人進行一次攻擊。</li>
-<li>3. 該次攻擊具有【高速 8 】效果，若已具備高速，則改爲增加 4 點高速。</li>
+<li>3. 該次攻擊具有<span class="tref" data-t="高速" data-v="8" role="button" tabindex="0">高速 8</span>效果，若已具備高速，則改爲增加 4 點高速。</li>
 </ul>
 <p><strong>斬</strong><br>價格：B+2000<br>動作：包含在一次攻擊動作中<br>消耗：5 點靈能<br>目標：自身<br>持續：立即<br>描述：隨着對血脈的熟悉，你能更加靈巧地使用自己的血脈力量了——比方說在攻擊敵人的一瞬間將武器虛化。<br>效果：你的本次攻擊視爲接觸攻擊，並且可以無視目標防禦上的格擋加值，傷害類型轉化爲力場傷害。</p>
 <h6 id="s25-A-級上古之血技能樹">A 級上古之血技能樹</h6>
 <p><strong>能量暴走</strong><br>價格：A+4000<br>動作：整輪動作<br>消耗：所有靈能<br>目標：範圍內所有單位<br>範圍：特殊<br>持續：5 輪<br>描述：歷代上古之血的擁有者們幾乎沒有一個能完美地控制住自己能量，當他們情緒出現極大的波動時，蘊含在她們體內的巨大能量將噴湧而出，在主神的改造下，選擇這一血脈的輪迴者也可以透過自我刺激的方式引發能量暴走。<br>效果：持續內除非人物失去意識，否則一經啓動無法自主停止。施展此能力後，靈能會停止自動恢復，持續一週。<br>消耗一個整輪動作和所有靈能，你發出一陣持續的，尖銳的咆哮。<br>與你距離在 100 米內的所有生物每輪會受到等同你消耗的靈能能量一半的純能量嚴重傷害，意志豁免。同時，範圍內的生物需要與你進行一次意志對抗，若失敗，則獲得無法豁免的 15 點耳鳴點數，無法疊加。在此範圍內的生物若想主動進行移動則必須以力量 + 運動（掙脫）與你的意志進行對抗，每有一點差值，便在移動速度上承受 10 米減值。<br>與你距離在 101-500 米內的生物每輪會受到等同於你消耗的靈能 1/3 的純粹能量嚴重傷害，意志豁免，每輪開始時他們都會被能量暴走產生的漩渦拉向你的位置。同時，範圍內的生物需要與你進行一次意志對抗，若失敗，則獲得無法豁免的 10 點耳鳴點數，無法疊加。其以力量 + 運動（掙脫）與你的意志進行對抗，每有一點差值，便會被拉近 5 米。<br>與你距離在 501 米到感知 *100 米範圍內的生物每輪會受到等同於你消耗的靈能四分之一的純粹能量嚴重傷害，意志豁免。<br>與此同時，你周圍一公里的範圍內所有 A 級或以下的空間能力都將被禁用（禁用的意思是不許使用而非使用後無效）。<br>在本技能結束後，你會立刻承受等同於你所消耗的靈能能量數的沮喪點數，該沮喪點數不可豁免，即便有免疫沮喪點數或免疫心靈效果的能力也會如常承受該沮喪點數帶來的一切影響，但不會使你陷入毀滅性後果。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

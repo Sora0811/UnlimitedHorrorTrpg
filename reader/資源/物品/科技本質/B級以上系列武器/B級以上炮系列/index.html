@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -42,13 +51,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <h2 id="s2-TAC-462-肩抗式能量炮">TAC-462 肩抗式能量炮</h2>
 <p>本質：科技本質<br>價格：B+2000<br>特殊：該武器可由 TAC-245 肩抗式榴彈炮支付差價升級，具備 TAC-245 肩抗式榴彈炮的全部特性<br>分類：炮<br>前提：力量需求 5<br>體積：4<br>描述：能量武器模塊的改進讓這把武器有了更優秀的戰術性效益，強大的毒素掛件可以說是那些士兵們的噩夢，沒有什麼比讓敵人自相殘殺更加具有戰術性的了。<br>武器基本屬性；武器傷害爲 18L ，破甲20，基本射程 350 米</p>
-<p>武器特殊屬性：【無限子彈】【支架】【炮擊】【制導】【能量武器】<br>重武器：使用本武器進行單體攻擊時，若目標體積小於 5 ，則每小 1 ，攻擊檢定受到1 DP 減值。</p>
+<p>武器特殊屬性：【無限子彈】<span class="tref" data-t="支架" data-v="" role="button" tabindex="0">支架</span><span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span><span class="tref" data-t="制導" data-v="" role="button" tabindex="0">制導</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><br>重武器：使用本武器進行單體攻擊時，若目標體積小於 5 ，則每小 1 ，攻擊檢定受到1 DP 減值。</p>
 <h3 id="s3-智能炮擊">智能炮擊</h3>
 <p>相對於個體的困難使用，智能 AI 已經幫助你進行射擊上的完美輔助，這讓你幾乎可以解放很多不必要的麻煩，你可以選擇使用智力代替敏捷進行攻擊檢定，或者選擇使用科技或者電腦代替槍械進行攻擊檢定，這個選擇只能選擇一次不再能更改。</p>
 <h3 id="s4-短長點炮擊">短長點炮擊</h3>
 <p>該武器具有短點射與長點射，但是其由原來的規則改爲指定射程內的連續爆炸範圍。你可以讓爆炸重疊，具體參考爆炸重疊規則 。 ===========================================================================================================</p>
 <h2 id="s5-鐵血等離子能量炮">鐵血等離子能量炮</h2>
-<p>本質：科技本質<br>價格：B+3000<br>分類：炮<br>體積：4<br>描述：鐵血技術製作的等離子能量炮，大多數時候被射擊裝載在鐵血戰士肩甲上。<br>武器基本屬性：武器傷害 20L ，破甲 20 ，基本射程 200 米<br>武器特殊屬性：【炮擊】【能量武器】<br>耗能：每塊大型能量電池可支持 1 次射擊，更換電池是一個整輪動作，可以一次性安裝 3 塊。<br>重武器：使用本武器進行單體攻擊時，若目標體積小於 5 ，則每小 1 ，攻擊檢定受到1 DP 減值。</p>
+<p>本質：科技本質<br>價格：B+3000<br>分類：炮<br>體積：4<br>描述：鐵血技術製作的等離子能量炮，大多數時候被射擊裝載在鐵血戰士肩甲上。<br>武器基本屬性：武器傷害 20L ，破甲 20 ，基本射程 200 米<br>武器特殊屬性：<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><br>耗能：每塊大型能量電池可支持 1 次射擊，更換電池是一個整輪動作，可以一次性安裝 3 塊。<br>重武器：使用本武器進行單體攻擊時，若目標體積小於 5 ，則每小 1 ，攻擊檢定受到1 DP 減值。</p>
 <h3 id="s6-熱能武器">熱能武器</h3>
 <p>本武器造成的傷害爲火焰嚴重傷害。</p>
 <h3 id="s7-爆炸">爆炸</h3>
@@ -57,7 +66,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>該武器發出的能量球帶有自導效果，如果目標在基本射程內，則無視目標的掩蔽加值。</p>
 <hr>
 <h2 id="s9-核融合自導火箭炮">核融合自導火箭炮</h2>
-<p>本質：科技本質<br>價格：A+6000<br>分類：炮<br>體積：4<br>描述：出自 XCOM 世界的外星科技。外形像是採用了不知名材料、加長版的單兵火箭炮，但外表多了些奇特的晶體結構和管線。利用外星技術產生等離子態的核融球體，並將其壓縮和制導，能繞開障礙物直接打擊敵人，威力驚人。<br>武器基本屬性：武器傷害 20L ，破甲 20 ，基本射程 200 米<br>武器特殊屬性：【炮擊】【能量武器】<br>耗能：每塊大型能量電池可支持 1 次射擊，更換電池是一個整輪動作，可以一次性安裝 3 塊。</p>
+<p>本質：科技本質<br>價格：A+6000<br>分類：炮<br>體積：4<br>描述：出自 XCOM 世界的外星科技。外形像是採用了不知名材料、加長版的單兵火箭炮，但外表多了些奇特的晶體結構和管線。利用外星技術產生等離子態的核融球體，並將其壓縮和制導，能繞開障礙物直接打擊敵人，威力驚人。<br>武器基本屬性：武器傷害 20L ，破甲 20 ，基本射程 200 米<br>武器特殊屬性：<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><br>耗能：每塊大型能量電池可支持 1 次射擊，更換電池是一個整輪動作，可以一次性安裝 3 塊。</p>
 <h3 id="s10-力場武器">力場武器</h3>
 <p>本武器造成的傷害爲力場傷害。</p>
 <h3 id="s11-爆炸">爆炸</h3>
@@ -67,6 +76,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s13-過載">過載</h3>
 <p>你可以消耗額外的能量電池增加其傷害。每額外消耗 1 枚，武器傷害增加 5 點，破甲增加 5 點，最多消耗5枚。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

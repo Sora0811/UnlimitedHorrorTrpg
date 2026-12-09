@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -61,7 +70,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s11-武裝系統">武裝系統</h3>
 <p>自由高達配置有大量武裝系統，包括頭部 GAU2 型近防機關炮 <em>2 ，肩部 M100“ 鯨魚 ” 等離子集束加農炮 </em>2 ，腰部 M15“ 旗魚 ” 磁軌炮 <em>2 ，手部武裝 “ 蠍虎座 ” 光束軍刀 </em>2 和反光束專用盾牌一面，，操作這些武器時不會因爲力量不足而受到減值。武器彈藥皆視爲無限，拿出，收回手部武裝都是移動動作，拋下是自由動作，和角色本身行動相似，機載武器皆有火控系統，自由高達本身能提供火控眼鏡的效果。<br>駕駛員可以以一個標準動作使用頭炮和手部武裝攻擊，或者肩部和腰部武裝攻擊，這些武器若成對，皆可在一次行動中攻擊兩次，在計算傷害上限和基礎防禦減值時，這兩次攻擊視爲同一次攻擊。以一個全回合動作，駕駛員可以操縱四種武裝（頭炮，肩炮，腰炮，手部武裝）各攻擊一次，這些武裝若成對，每種皆可在一次行動中攻擊兩次，算傷害上限和基礎防禦時，四種武器各自計算一次，你可以在這四種武器的攻擊中都使用完整的附加成功。</p>
 <h3 id="s12-頭部-GAU2-型近防機關炮">頭部 GAU2 型近防機關炮</h3>
-<p>將其視爲獲得對 MS 改造的高斯步槍<br>肩部 M100“ 鯨魚 ” 等離子集束加農炮：將其視爲獲得對 MS 改造的高能粒子束狙擊步槍，但是沒有發射間隔<br>腰部 M15“ 旗魚 ” 磁軌炮：將其視爲獲得對 MS 改造的高斯狙擊槍，但是沒有發射間隔<br>手部 “ 蠍虎座 ” 光束軍刀：將其視爲傷害 12L, 破甲 24,8 加骰的光束長劍，【能量武器】，除非使用另一把光劍或神器來格擋，否則格擋防禦減半，用於攻擊重裝甲單位或載具時破甲提升到 36 ，並擊破該數值一半的硬度，該武器已經獲得了對 MS 改造</p>
+<p>將其視爲獲得對 MS 改造的高斯步槍<br>肩部 M100“ 鯨魚 ” 等離子集束加農炮：將其視爲獲得對 MS 改造的高能粒子束狙擊步槍，但是沒有發射間隔<br>腰部 M15“ 旗魚 ” 磁軌炮：將其視爲獲得對 MS 改造的高斯狙擊槍，但是沒有發射間隔<br>手部 “ 蠍虎座 ” 光束軍刀：將其視爲傷害 12L, 破甲 24,8 加骰的光束長劍，<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>，除非使用另一把光劍或神器來格擋，否則格擋防禦減半，用於攻擊重裝甲單位或載具時破甲提升到 36 ，並擊破該數值一半的硬度，該武器已經獲得了對 MS 改造</p>
 <h3 id="s13-反光束盾牌">反光束盾牌</h3>
 <p>視爲獲得對 MS 改造的重盾，因此其體積爲 20 ，當你受到造成能量傷害的攻擊時，視爲你處於兩倍體積的硬度的牆壁之後（硬度 40 ），克服硬度的傷害纔會影響到你。若你持有專用盾牌，雖然你無法用盾牌進行格擋，但盾牌的體積值會作爲掩蔽加值加到你的防禦和反射判定上。</p>
 <h3 id="s14-GUNDAM">GUNDAM</h3>
@@ -159,7 +168,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>鎢鋼被設計用於跨次元戰爭，不但可以在宇宙中航行，其躍遷引擎還可以進行次元折躍，將鎢鋼視爲具有超空間模塊，並且每 250 光年只需要一輪，此外能傳送至其他位面，包括靈界，鎢鋼可以花費一輪的時間將自身轉化爲靈體或虛體（可以傳送的位面視世界而定，例如，在 3 版 D&amp;D 世界中也許可以傳送到天堂山或者深淵，但在星球大戰裏很可能沒有這樣的位面存在。）。此外，鎢鋼的基礎速度額外增加一倍，已經包含在基礎數據中。</p>
 <h3 id="s53-高性能管制人格-AI">高性能管制人格 AI</h3>
 <p>鎢鋼擁有的統御艦內各處魔導科技機關的綜合 AI ，其形成基於魔幻原理，提供類似 A 級科技載具解放者的觀瞄系統和超級計算機機能，但皆基於魔幻原理。</p>
-<p>武器系統：<br>作爲作戰用戰略巡航艦，鎢鋼有相當的容積進行載員，並有極其兇悍的火力，全艦多層網絡式結構中分佈了 14 部 “ 金羊毛 ” 近距防衛系統，兩部 “ 颶風 ” 多用途彈幕發射器，以及一門 “ 岡格尼爾 ” 主炮，操作這些武<br>器時不會因爲力量不足而受到減值。這些武器彈藥皆視爲無限，若武器系統操作員只有駕駛員一人，則只能以標準動作發射主炮，或以全回合動作發射主炮的同時使用其餘武裝的自動制導模式，此時每類武裝進行攻擊時，該類武裝的攻擊在計算基礎防禦和傷害上限時都視爲一次攻擊，但若有其他火力手參與，火力手可以單獨操作除了艦炮之外的任意武裝，被單獨操作的武裝傷害上限和基礎防禦獨立計算。 “ 金羊毛 ” 近距防衛系統：使用它如同使用法術 “ 陽炎炮 ” ，但施法判定被駕駛判定取代，武器傷害爲 18L ，具有貫穿屬性，用於計算穿透盔甲特性時破甲視爲 9 ，附加有穿透，強效（ +10DP ），可控，自導超魔專長，最大射程 1560 米。<br>“ 颶風 ” 多用途彈幕發射器：颶風彈幕發射器被用於發射能量彈進行火力壓制，其傷害視爲2 0L ，彈幕進行火力壓制的半徑爲5公里。擁有【能量武器】【魔法】特性。</p>
+<p>武器系統：<br>作爲作戰用戰略巡航艦，鎢鋼有相當的容積進行載員，並有極其兇悍的火力，全艦多層網絡式結構中分佈了 14 部 “ 金羊毛 ” 近距防衛系統，兩部 “ 颶風 ” 多用途彈幕發射器，以及一門 “ 岡格尼爾 ” 主炮，操作這些武<br>器時不會因爲力量不足而受到減值。這些武器彈藥皆視爲無限，若武器系統操作員只有駕駛員一人，則只能以標準動作發射主炮，或以全回合動作發射主炮的同時使用其餘武裝的自動制導模式，此時每類武裝進行攻擊時，該類武裝的攻擊在計算基礎防禦和傷害上限時都視爲一次攻擊，但若有其他火力手參與，火力手可以單獨操作除了艦炮之外的任意武裝，被單獨操作的武裝傷害上限和基礎防禦獨立計算。 “ 金羊毛 ” 近距防衛系統：使用它如同使用法術 “ 陽炎炮 ” ，但施法判定被駕駛判定取代，武器傷害爲 18L ，具有貫穿屬性，用於計算穿透盔甲特性時破甲視爲 9 ，附加有穿透，強效（ +10DP ），可控，自導超魔專長，最大射程 1560 米。<br>“ 颶風 ” 多用途彈幕發射器：颶風彈幕發射器被用於發射能量彈進行火力壓制，其傷害視爲2 0L ，彈幕進行火力壓制的半徑爲5公里。擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性。</p>
 <h3 id="s54-岡格尼爾-艦炮">“ 岡格尼爾 ” 艦炮</h3>
 <p>使用它如同使用法術 “ 烈陽光束 ” ，但是消耗整輪動作啓動，其額外獲得 15L （加上法術威力 6 ，其傷害上限爲 63 ）的武器傷害，並獲得超級貫穿特性取代原本攻擊第一目標後的穿透效果，能正常轟擊靈體，造成光能且灼熱傷害，射程5000米，你可以進行額外的蓄力，通過蓄力一整輪，其基本數字增 50% （ 7L 傷害， 6 高速， 9 破甲， 6 破魔），並且射程增加5000米，至多蓄力 4 輪，基礎效果提升至 200% ，其射程經過特殊處理，至多高達 20 公里。</p>
 <hr>
@@ -236,7 +245,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s85-武器裝備">武器裝備</h3>
 <p>自動裝載未來火控系統。</p>
 <h3 id="s86-改良型毀滅者攻堅炮">改良型毀滅者攻堅炮</h3>
-<p>將其視爲獲得對MS改造的爆矢步槍。並且命中後同時可以造成半徑１０米的與武器傷害相同的範圍傷害。額外獲得【眩暈】特性。</p>
+<p>將其視爲獲得對MS改造的爆矢步槍。並且命中後同時可以造成半徑１０米的與武器傷害相同的範圍傷害。額外獲得<span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>特性。</p>
 <h3 id="s87-激光加農炮-２">激光加農炮＊２</h3>
 <p>將其視爲獲得對MS改造的高能粒子脈衝步槍。</p>
 <h3 id="s88-ＭＫ４型聯裝爆矢槍-３">ＭＫ４型聯裝爆矢槍＊３</h3>
@@ -268,7 +277,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s100-掃雷裝置">掃雷裝置</h3>
 <p>裝置於車體前部。任何行進路途中的類似地雷的爆炸物都會被繳獲而非引爆。</p>
 <h3 id="s101-武器裝備">武器裝備</h3>
-<p>所有武器視爲已經加載未來火控模塊。<br>“怒火”型聯裝重爆矢，將其視爲獲得對MS改造的爆矢步槍。<br>“颱風”型導彈發射器，將其實視爲獲得對MS改造的榴彈發射器，並且額外獲得【眩暈】特性。<br>“審判”型雙駁突擊炮，將其視爲獲得對MS改造的重機槍，並且額外獲得【爆矢】特性。<br>“帝皇之錘”雙駁激光炮，將其視爲獲得對MS改造的高能離子束狙擊步槍。<br>“收割者”型六聯爆矢，將其視爲獲得對MS改造的六管轉輪機槍，額外獲得【爆矢】特性。</p>
+<p>所有武器視爲已經加載未來火控模塊。<br>“怒火”型聯裝重爆矢，將其視爲獲得對MS改造的爆矢步槍。<br>“颱風”型導彈發射器，將其實視爲獲得對MS改造的榴彈發射器，並且額外獲得<span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>特性。<br>“審判”型雙駁突擊炮，將其視爲獲得對MS改造的重機槍，並且額外獲得<span class="tref" data-t="爆矢" data-v="" role="button" tabindex="0">爆矢</span>特性。<br>“帝皇之錘”雙駁激光炮，將其視爲獲得對MS改造的高能離子束狙擊步槍。<br>“收割者”型六聯爆矢，將其視爲獲得對MS改造的六管轉輪機槍，額外獲得<span class="tref" data-t="爆矢" data-v="" role="button" tabindex="0">爆矢</span>特性。</p>
 <hr>
 <h2 id="s102-瓦爾基里戰鬥機-A-8000">瓦爾基里戰鬥機（ A+8000)</h2>
 <p>載具本質：科技本質<br>載具類型：輕型載具</p>
@@ -285,7 +294,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s107-2-聯裝光束炮-2">2 聯裝光束炮 *2</h3>
 <p>將其視爲獲得對MS改造的高斯狙擊步槍。</p>
 <h3 id="s108-機首-6-管爆矢突擊炮">機首 6 管爆矢突擊炮</h3>
-<p>將其視爲獲得對MS改造的六管轉輪機槍，額外獲得【爆矢】特性</p>
+<p>將其視爲獲得對MS改造的六管轉輪機槍，額外獲得<span class="tref" data-t="爆矢" data-v="" role="button" tabindex="0">爆矢</span>特性</p>
 <h3 id="s109-16-管火箭發射巢">16 管火箭發射巢</h3>
 <p>將其視爲獲得對MS改造的等離子小炮，並且同一回合最多可以打擊16個目標，針對同一目標只能打擊一次。<br>可選附件<br>太空戰改裝（ d+1000 ) ：可以在宇宙中飛行，獲得三防特性。</p>
 <h3 id="s110-改良引擎-C-4000">改良引擎（C +4000 ）</h3>
@@ -312,9 +321,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s119-雙聯重爆矢平臺">雙聯重爆矢平臺</h3>
 <p>加裝在機首兩側和主翼兩端的雙聯重爆矢武器組，將其視爲獲得對MS改造的重爆矢。</p>
 <h3 id="s120-旋風導彈發射巢">旋風導彈發射巢</h3>
-<p>懸掛在主翼下方左右各１的導彈發射巢，將其視爲獲得對MS改造的榴彈發射器。額外獲得【眩暈】特性。</p>
+<p>懸掛在主翼下方左右各１的導彈發射巢，將其視爲獲得對MS改造的榴彈發射器。額外獲得<span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>特性。</p>
 <h3 id="s121-渦輪光束炮">渦輪光束炮</h3>
-<p>將其視爲獲得對MS改造的高能離子束狙擊步槍，但是其需要２個整輪動作蓄力，以及一個整輪動作發射，並且【貫穿】特性變爲【超級貫穿】，同時傷害類型變爲【力場傷害】。</p>
+<p>將其視爲獲得對MS改造的高能離子束狙擊步槍，但是其需要２個整輪動作蓄力，以及一個整輪動作發射，並且<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性變爲<span class="tref" data-t="超級貫穿" data-v="" role="button" tabindex="0">超級貫穿</span>，同時傷害類型變爲【力場傷害】。</p>
 <h3 id="s122-其他裝備-需額外付費">其他裝備（需額外付費）</h3>
 <h4 id="s123-陶瓷裝甲板-Ｄ-２０００">陶瓷裝甲板（Ｄ＋２０００）</h4>
 <p>機體護甲提升至２０。</p>
@@ -367,13 +376,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s144-列剋星敦火箭">列剋星敦火箭</h3>
 <p>視爲傷害 30L ，破甲 20 ，高速 8 的火箭彈類武器，只能進行單發射擊，爆破半徑 100 米，自動制導時攻擊 DP 爲 69DP+11 附加，破甲 20 ，高速 8 ，自動制導時不受目標體積減值，射程 10 公里。</p>
 <h3 id="s145-重型等離子光束炮">重型等離子光束炮</h3>
-<p>視爲傷害 40L ，破甲 30 ， 9 加骰，高速 12 ，具有【超級貫穿】特性的能量武器，只能進行單發射擊，射程 4 公里</p>
+<p>視爲傷害 40L ，破甲 30 ， 9 加骰，高速 12 ，具有<span class="tref" data-t="超級貫穿" data-v="" role="button" tabindex="0">超級貫穿</span>特性的能量武器，只能進行單發射擊，射程 4 公里</p>
 <hr>
 <h2 id="s146-格拉尼">格拉尼</h2>
 <p>價格：A+16000<br>載具本質：特異本質<br>載具類型：重型載具<br>本是人們爲拯救困在數碼世界的孩子們造出的智能方舟，後來意外獲得自我意識，在對抗 D- 死神的戰爭中被改造成紅蓮騎士獸的座駕，非人也非數碼獸的怪獸。</p>
 <p>體積：6 生命： 82<br>護甲：30 硬度： 21<br>出力：21 機動： 21<br>速度：300 米，加速度： 60 ，靈活性：良好 移動能力：飛行，宇宙，水下，地面<br>能源：無限<br>載員：駕駛員 1<br>認主：激活系統並綁定個人信息成爲格拉尼的主人，獲得格拉尼的操控權。</p>
 <h3 id="s147-自我意識">自我意識</h3>
-<p>格拉尼擁有自我意識，你可以視其爲生物進行溝通。視爲力量和敏捷等於出力和機動，其餘屬性均爲 16 ，科學、電腦、學識、肉搏、運動、偵查等級 15 及獲得全專業，獲得精通先攻 3 、輕靈戰士 5 、警覺 3 專長。格拉尼身體視爲 12L 的天生武器，具有破甲 10 、破魔 10 、【神兵】特性。</p>
+<p>格拉尼擁有自我意識，你可以視其爲生物進行溝通。視爲力量和敏捷等於出力和機動，其餘屬性均爲 16 ，科學、電腦、學識、肉搏、運動、偵查等級 15 及獲得全專業，獲得精通先攻 3 、輕靈戰士 5 、警覺 3 專長。格拉尼身體視爲 12L 的天生武器，具有破甲 10 、破魔 10 、<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性。</p>
 <h3 id="s148-座駕模式">座駕模式</h3>
 <p>當駕駛員在格拉尼的背上作戰時，駕駛員可以將額外獲得一個移動動作並僅可用於移動，且進行任意基於力量或敏捷的檢定時，駕駛員可獲得等同於格拉尼的出力或機動的無名加值。</p>
 <h3 id="s149-科技結晶">科技結晶</h3>
@@ -381,6 +390,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s150-跨界方舟">跨界方舟</h3>
 <p>格拉尼內部有一個體積 20 的空間，只有得到主人允許才能以整輪動作進入。進入者免受外界影響，時間照常流逝。格拉尼進入方舟模式，移動速度改爲 600 ，機動性完美。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

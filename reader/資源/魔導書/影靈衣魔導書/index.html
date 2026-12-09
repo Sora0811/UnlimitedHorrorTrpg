@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -92,7 +101,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>白刃 5</p>
 <h3 id="s25-額外裝備">額外裝備</h3>
 <h4 id="s26-尤尼科之槍">尤尼科之槍</h4>
-<p>本質：魔幻本質<br>分類：長矛<br>體積：4<br>武器基本屬性：武器傷害 7L<br>武器特殊屬性：【雙手武器】【長柄武器】</p>
+<p>本質：魔幻本質<br>分類：長矛<br>體積：4<br>武器基本屬性：武器傷害 7L<br>武器特殊屬性：【雙手武器】<span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span></p>
 <h4 id="s27-震懾一擊">震懾一擊</h4>
 <p>在你的敏感範圍內，每輪有且僅有一次，你宣言並支付 5 點魔力，以施法骰對抗對方在標準動作中使用的檢定，若對方的行動不需要檢定，則對抗對方的意志骰，若對方對抗失敗，則該動作無法成功進行，無論成功與否，你失去你的下一輪。宣言並支付魔力的行爲不需要動作，但必須在對方進行動作前宣言。<br>災亡蟲之影靈衣</p>
 <p>花費：3 點魔力<br>威力值：4<br>範圍：自身<br>成分：語言，姿勢<br>專業：召喚<br>對抗：無<br>專有：無<br>持續時間：1 輪 / 每成功數<br>施展時間：一個標準動作<br>加成：僅限於裝備本影靈衣時，你額外獲得威力值減半的 DR/-</p>
@@ -108,7 +117,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>白刃 8</p>
 <h3 id="s33-額外裝備">額外裝備</h3>
 <h4 id="s34-光槍龍之劍">光槍龍之劍</h4>
-<p>本質：魔幻本質<br>分類：長劍<br>體積：2<br>武器基本屬性：武器傷害 9L<br>武器特殊屬性：【魔法】</p>
+<p>本質：魔幻本質<br>分類：長劍<br>體積：2<br>武器基本屬性：武器傷害 9L<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <h4 id="s35-劍刃衝撞">劍刃衝撞</h4>
 <p>你在攻擊對手時，你可以宣言並支付 3 點魔力，令本次攻擊在正常的效果外，同時如衝撞一般造成擊退效果，每擊退三米對手將受到一點衝擊傷害，若由於環境（如背後是牆）無法繼續後退，則對手之後應因後退受到的衝擊傷害將升級爲嚴重傷害，宣言的行爲不需要動作，但必須在攻擊成功前宣言。<br>天槍龍之影靈衣</p>
 <p>花費：5 點魔力<br>威力值：6<br>範圍：自身<br>成分：語言，姿勢<br>專業：召喚<br>對抗：無<br>專有：無<br>持續時間：1 輪 / 每成功數<br>施展時間：一個標準動作<br>加成：僅限於裝備本影靈衣時，你獲得等同於基礎移動速度的飛行速度，其機動性爲完美</p>
@@ -116,7 +125,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>白刃 10</p>
 <h3 id="s37-額外裝備">額外裝備</h3>
 <h4 id="s38-天槍龍之杖">天槍龍之杖</h4>
-<p>本質：魔幻本質<br>分類：長矛 / 戰錘<br>體積：2<br>武器基本屬性：武器傷害 10L ，造成穿刺或者鈍擊傷害<br>武器特殊屬性：【魔法】</p>
+<p>本質：魔幻本質<br>分類：長矛 / 戰錘<br>體積：2<br>武器基本屬性：武器傷害 10L ，造成穿刺或者鈍擊傷害<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <h4 id="s39-法杖之力">法杖之力</h4>
 <p>持有者進行施法檢定時獲得 4DP 加值。</p>
 <h4 id="s40-深度凍結">深度凍結</h4>
@@ -126,7 +135,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>白刃 10</p>
 <h3 id="s42-額外裝備">額外裝備</h3>
 <h4 id="s43-瓦爾基魯斯之斧">瓦爾基魯斯之斧</h4>
-<p>本質：魔幻本質<br>分類：斧<br>體積：4<br>武器基本屬性：武器傷害 13L<br>武器特殊屬性：【魔法】【雙手武器】【威猛】</p>
+<p>本質：魔幻本質<br>分類：斧<br>體積：4<br>武器基本屬性：武器傷害 13L<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>【雙手武器】<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span></p>
 <h4 id="s44-巨力衝擊">巨力衝擊</h4>
 <p>僅限於裝備本影靈衣時，你的攻擊可以造成以被攻擊對象爲圓心，你的力量附加成功數爲半徑的圓的範圍傷害，傷害點數等同於你造成的真實傷害，反射豁免，你與被攻擊對象不會受此範圍攻擊影響。<br>三叉龍之影靈衣</p>
 <p>花費：7 點魔力<br>威力值：10<br>範圍：自身<br>成分：語言，姿勢<br>專業：召喚<br>對抗：無<br>專有：無<br>持續時間：1 輪 / 每成功數<br>施展時間：一個標準動作<br>加成：僅限於裝備本影靈衣時，你可以無視目標一共不超過你威力值的傷害減免，傷害吸收和傷害抵消能力。</p>
@@ -134,7 +143,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>白刃 13</p>
 <h3 id="s46-額外裝備">額外裝備</h3>
 <h4 id="s47-三叉龍之劍">三叉龍之劍</h4>
-<p>本質：魔幻本質<br>分類：長劍<br>體積：2<br>武器基本屬性：武器傷害 12L<br>武器特殊屬性：【魔法】</p>
+<p>本質：魔幻本質<br>分類：長劍<br>體積：2<br>武器基本屬性：武器傷害 12L<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <h4 id="s48-放逐">放逐</h4>
 <p>花費 7 點魔力，以一個標準動作施法，你將一個在你敏感範圍內的對象放逐到異次元，持續時間爲施法成功數 / 輪，對方以強韌對抗，若你成功，則每點成功可減少 1 輪放逐時間，被放逐中的目標不會受到任何傷害和影響，也無法做出任何行動。<br>決戰兵器之影靈衣</p>
 <p>花費：7 點魔力<br>威力值：10<br>範圍：自身<br>成分：語言，姿勢<br>專業：召喚<br>對抗：無<br>專有：無<br>持續時間：1 輪 / 每成功數<br>施展時間：一個標準動作<br>加成：無</p>
@@ -142,11 +151,57 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>神祕 13</p>
 <h3 id="s50-額外裝備">額外裝備</h3>
 <h4 id="s51-決戰兵器之炮">決戰兵器之炮</h4>
-<p>本質：魔幻本質<br>分類：炮<br>體積：7<br>武器基本屬性：武器傷害 18L ，基本射程爲智力 *100 米。<br>武器特殊屬性：【無限子彈】【魔法】</p>
+<p>本質：魔幻本質<br>分類：炮<br>體積：7<br>武器基本屬性：武器傷害 18L ，基本射程爲智力 *100 米。<br>武器特殊屬性：【無限子彈】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <h4 id="s52-神祕大炮">神祕大炮</h4>
 <p>本武器的傷害上限爲你的施法主屬性 + 神祕學 + 武器傷害</p>
 <h4 id="s53-超級射擊">超級射擊</h4>
 <p>花費 7 點魔力，以一個整輪動作蓄力並射擊，造成從你開始，長度爲射程減半，半徑爲智力× 3 米的圓柱形範圍內，傷害數值等於你的武器傷害 + 神祕學等級 + 神祕學附加成功數 + 智力附加成功數的範圍傷害，反射豁免，你進行施法檢定，成功數爲目標的反射減值。<br>被此次攻擊命中的對象，在面對你的下次攻擊時失去所有閃避防禦。持續一個場景或者你下次攻擊爲止。<br>?</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

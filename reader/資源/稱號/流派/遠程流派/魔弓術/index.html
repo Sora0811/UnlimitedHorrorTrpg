@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -43,7 +52,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>魔弓術</p>
 <p>本質：魔幻本質<br>前提：弓箭技能等級5，需求智力4，需求敏捷4<br>價格：C+2000<br>技能樹：開啓魔弓術技能樹<br>特性：魔弓訓練（三特性），魔弓射藝專精<br>特殊：無<br>描述：魔弓術是荒野之民與信仰古神的少數族裔爲了對抗一神教的大軍而發明的巫術戰鬥法。魔弓術分爲射藝，儀式，輔助三類，分別賦與使用者不同的力量。</p>
 <h3 id="s3-魔弓訓練">魔弓訓練</h3>
-<p>你開啓魔力池，並且你通過本流派下能力製作的箭矢獲得【魔法】特性；你的弓箭技能提升2級，最高提升至7級。</p>
+<p>你開啓魔力池，並且你通過本流派下能力製作的箭矢獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性；你的弓箭技能提升2級，最高提升至7級。</p>
 <h3 id="s4-魔弓射藝專精">魔弓射藝專精</h3>
 <p>當你施展本流派技能樹下的招式時，你可以將弓箭手專長的效果結合在招式中使用，這意味着弓箭手專長下的需要消耗“標準動作”的能力改爲“包含在其他的弓箭攻擊動作中”。</p>
 <h3 id="s5-魔弓術技能樹">魔弓術技能樹</h3>
@@ -56,15 +65,15 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s9-梟的月下鳴啼">梟的月下鳴啼</h4>
 <p>價格：D+1000<br>動作：標準動作<br>能耗：1點魔力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：弓箭技能等級*1小時<br>描述：你的眼睛變得敏銳，不放過任何比新月更亮的光芒。<br>效果：效果持續期間，你獲得黑暗視覺，且視距翻倍；此外，你的遠程弓箭攻擊能夠無視目標最多4點防禦上的掩蔽加值。</p>
 <h4 id="s10-犬薔薇之箭">犬薔薇之箭</h4>
-<p>價格：C+1000<br>動作：30分鐘<br>能耗：無<br>射程：觸及<br>目標：一根箭矢<br>範圍：無<br>持續：永久<br>描述：你創造出一支淡紅色的魔法箭。<br>效果：你可以花費30分鐘使一根你持有的箭矢附加“犬薔薇之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，你這次攻擊增加6點【破魔】，並且可以忽略任意2點傷害降低類能力（傷害抵消，傷害忽略，傷害減免，傷害吸收），具體忽略哪一項由你決定。<br>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“犬薔薇之箭”。<br>這在畫面上表現爲你花費30分鐘進行一次儀式，將犬薔薇的花瓣與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的犬薔薇花瓣）。<br>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“犬薔薇之箭”，否則“犬薔薇之箭”的效果無法生效。</p>
+<p>價格：C+1000<br>動作：30分鐘<br>能耗：無<br>射程：觸及<br>目標：一根箭矢<br>範圍：無<br>持續：永久<br>描述：你創造出一支淡紅色的魔法箭。<br>效果：你可以花費30分鐘使一根你持有的箭矢附加“犬薔薇之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，你這次攻擊增加6點<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>，並且可以忽略任意2點傷害降低類能力（傷害抵消，傷害忽略，傷害減免，傷害吸收），具體忽略哪一項由你決定。<br>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“犬薔薇之箭”。<br>這在畫面上表現爲你花費30分鐘進行一次儀式，將犬薔薇的花瓣與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的犬薔薇花瓣）。<br>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“犬薔薇之箭”，否則“犬薔薇之箭”的效果無法生效。</p>
 <h4 id="s11-石榴之箭">石榴之箭</h4>
 <p>價格：C+1000<br>動作：1個小時<br>能耗：無<br>射程：觸及<br>目標：一根箭矢<br>範圍：無<br>持續：永久<br>描述：你創造出一支深紅色的魔法箭。<br>效果：你可以花費1個小時使一根你持有的箭矢附加“石榴之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，你該次攻擊造成的傷害無法以任何方式恢復，這是一個B級詛咒效果，其他單位可以通過DC爲你該次攻擊傷害值2倍，週期爲2小時的智力+醫學（手術）延長檢定來解除該效果。<br>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“石榴之箭”。<br>這在畫面上表現爲你花費1個小時進行一次儀式，將石榴的花瓣與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的石榴花瓣）。<br>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“石榴之箭”，否則“石榴之箭”的效果無法生效。</p>
 <h4 id="s12-金穗花之箭">金穗花之箭</h4>
-<p>價格：C+1000<br>動作：2個小時<br>能耗：無<br>射程：觸及<br>目標：一根箭矢<br>範圍：無<br>持續：永久<br>描述：你創造出一支淡金色的魔法箭。<br>效果：你可以花費1個小時使一根你持有的箭矢附加“金穗花之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，該次攻擊獲得【幽冥】特性，並且目標需要通過1個DC爲你該次攻擊傷害值的強韌檢定，若其檢定未通過則該次攻擊中等同於差值*1點傷害提升1級。<br>本箭矢效果無法對構裝體與不死生物起效。<br>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“金穗花之箭”。<br>這在畫面上表現爲你花費1個小時進行一次儀式，將1株金穗花與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的金穗花）。<br>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“金穗花之箭”，否則“金穗花之箭”的效果無法生效。</p>
+<p>價格：C+1000<br>動作：2個小時<br>能耗：無<br>射程：觸及<br>目標：一根箭矢<br>範圍：無<br>持續：永久<br>描述：你創造出一支淡金色的魔法箭。<br>效果：你可以花費1個小時使一根你持有的箭矢附加“金穗花之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，該次攻擊獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性，並且目標需要通過1個DC爲你該次攻擊傷害值的強韌檢定，若其檢定未通過則該次攻擊中等同於差值*1點傷害提升1級。<br>本箭矢效果無法對構裝體與不死生物起效。<br>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“金穗花之箭”。<br>這在畫面上表現爲你花費1個小時進行一次儀式，將1株金穗花與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的金穗花）。<br>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“金穗花之箭”，否則“金穗花之箭”的效果無法生效。</p>
 <h4 id="s13-穿透之箭">穿透之箭</h4>
-<p>價格：C+1000<br>動作：結合在一次遠程弓箭攻擊中<br>能耗：3點魔力<br>射程：等同於弓箭的射程<br>目標：無<br>範圍：無<br>持續：立即<br>描述：你的箭變得銳利強勁，有如啄木鳥的鐵喙。<br>效果：你該次攻擊獲得【貫穿】特性，並增加6點【破甲】與【破魔】。</p>
+<p>價格：C+1000<br>動作：結合在一次遠程弓箭攻擊中<br>能耗：3點魔力<br>射程：等同於弓箭的射程<br>目標：無<br>範圍：無<br>持續：立即<br>描述：你的箭變得銳利強勁，有如啄木鳥的鐵喙。<br>效果：你該次攻擊獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性，並增加6點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>與<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>。</p>
 <h4 id="s14-疾風勁草">疾風勁草</h4>
-<p>價格：C+1000<br>動作：結合在一次遠程弓箭攻擊中<br>能耗：3點魔力<br>射程：等同於弓箭的射程<br>目標：無<br>範圍：無<br>持續：立即<br>描述：你的箭擊有如風暴一般。<br>效果：你該次攻擊可以額外消耗不超過自身感知值+弓箭技能等級*1支箭矢，隨後在這次攻擊中獲得等同於以此法額外消耗的箭矢數量/2點無名加值，並獲得【連射】特性。<br>這個招式時消耗的箭必須相同。若不同，則按其中效果最差的一支箭計算。</p>
+<p>價格：C+1000<br>動作：結合在一次遠程弓箭攻擊中<br>能耗：3點魔力<br>射程：等同於弓箭的射程<br>目標：無<br>範圍：無<br>持續：立即<br>描述：你的箭擊有如風暴一般。<br>效果：你該次攻擊可以額外消耗不超過自身感知值+弓箭技能等級*1支箭矢，隨後在這次攻擊中獲得等同於以此法額外消耗的箭矢數量/2點無名加值，並獲得<span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span>特性。<br>這個招式時消耗的箭必須相同。若不同，則按其中效果最差的一支箭計算。</p>
 <h4 id="s15-夜朧的迷紗">夜朧的迷紗</h4>
 <p>價格：C+2000<br>動作：移動動作<br>能耗：3點魔力<br>射程：感知*5米<br>目標：所有目標<br>範圍：半徑10米<br>持續：感知值*1輪<br>描述：範圍內所有存在都映出乳白色的光輝，如同被滿月照亮。這光輝穿透所有煙和迷霧。<br>效果：你施展本能力，範圍內所有受影響的單位受到10點目眩點數，強韌豁免，隨後還會獲得“滿月”狀態，受該狀態影響的單位即使位於隱身狀態下也能夠被其他單位直接模糊定位，持續感知值*1輪。<br>研發：支付12XP進行研發，隨後受“滿月”狀態影響的單位還會在躲藏技能相關檢定上失去4個成功數。</p>
 <h4 id="s16-雄鷹擊">雄鷹擊</h4>
@@ -77,6 +86,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+2000<br>動作：整輪動作<br>能耗：5點魔力<br>射程：等同於弓箭的射程<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你在凝固的時間中拔箭，你的箭因此挾帶着苛烈的颶風。<br>效果：你對目標進行3次遠程攻擊攻擊，這3次攻擊無視射程減值，並且這是三次攻擊。</p>
 <h4 id="s20-獵神的寶衣">獵神的寶衣</h4>
 <p>價格：B+2000<br>動作：標準動作<br>能耗：5點魔力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：弓箭技能等級*1小時<br>描述：你就如身披阿爾忒彌斯的紗罩，並讓直視你的人發狂。<br>效果：效果持續期間，你在防禦上獲得12點偏斜加值，並且當前場景所有第一次看見你的敵方目標都會承受20點亢奮點數，受影響單位以決心檢定豁免。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

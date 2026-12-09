@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -92,7 +101,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s23-儲物">儲物</h3>
 <p>納戒內有 1.5 立方米的空間，可以用於容納物品，該空間是不定形的，因此裝入物品時不需要考慮形狀問題。消耗 1 內力，你可以以迅捷動作打開納戒的出入口，維持一輪。每輪你想要取出的物品會自動出現在最上層供你取走，因此這是一個移動動作。你不需要使用能量，就可以用一個迅捷動作檢視裏面的物品。</p>
 <h3 id="s24-強壓">強壓</h3>
-<p>你可以以自由動作消耗 1 內力，使用納戒召引先天罡氣。你戴着納戒的那隻手視爲擁有【幽冥】特性，並提升天生武器 1L ，持續 1 輪。如果你這樣做，你可以在攻擊判定上承受 -3 不利，攻擊附在人身上或進入人體內的靈體（視爲你的手在接觸對方身體時停下，只有先天罡氣進入體內攻擊）。</p>
+<p>你可以以自由動作消耗 1 內力，使用納戒召引先天罡氣。你戴着納戒的那隻手視爲擁有<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性，並提升天生武器 1L ，持續 1 輪。如果你這樣做，你可以在攻擊判定上承受 -3 不利，攻擊附在人身上或進入人體內的靈體（視爲你的手在接觸對方身體時停下，只有先天罡氣進入體內攻擊）。</p>
 <hr>
 <h2 id="s25-風后指環-贗品">風后指環（贗品）</h2>
 <p>本質：魔幻本質<br>價格：D+1000<br>分類：戒指<br>描述：銀子打造的戒指在黑暗中微微發光，除了一般環形的外表外，它在中央表面上有一個風后聖紋，這是聖奧爾索的國徽。</p>
@@ -181,16 +190,16 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>若你持握任何武器，在進行攻擊時視爲武器的體積 +1</p>
 <h3 id="s59-米爾伍德套裝">米爾伍德套裝</h3>
 <p>信奉“靈樹”的米爾伍德騎士的盔甲，很久以前因爲森林的消逝他們進行大規模的遷徙，最終他們在一副寒冷的繪畫中找到了自己的歸屬。<br>當你獲得 1 件米爾伍德式套裝中的一個部件後，你每再收集一件米爾伍德騎士套裝部件，則對你所穿戴的所有米爾伍德式套裝產生如下效果</p>
-<p>盔甲：盔甲防禦提升 1 點。每額外收集 2 套時，封閉提升 1 點，當收集到 3 套時，獲得【防彈】特性，當收集到 6 套時，獲得【防能量武器】特性。</p>
+<p>盔甲：盔甲防禦提升 1 點。每額外收集 2 套時，封閉提升 1 點，當收集到 3 套時，獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性，當收集到 6 套時，獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。</p>
 <h4 id="s60-手套">手套</h4>
 <p>若你持握任何盾牌，在進行格擋時視爲盾牌的體積再 +1 ，若你持握任何武器，在進行攻擊時視爲武器的體積再 +1 。</p>
 <h4 id="s61-長靴">長靴</h4>
 <p>你的基礎移動速度再增加 10 米。</p>
 <h4 id="s62-頭盔">頭盔</h4>
 <p>法術抗力提升 1 點。</p>
-<p>武器：武器傷害提升 1 點，破甲提升 1 點，破魔提升 1 點，當收集到 2 套時，獲得【魔法】特性，當收集到 4 套時，加骰提升 1 級，當收集到 6 套時，獲得【幽冥】特性。</p>
+<p>武器：武器傷害提升 1 點，破甲提升 1 點，破魔提升 1 點，當收集到 2 套時，獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，當收集到 4 套時，加骰提升 1 級，當收集到 6 套時，獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
 <h4 id="s63-盾牌">盾牌</h4>
-<p>抵破甲提升 1 點，當收集到 3 套時，獲得【防彈】特性，當收集到 6 套時，獲得【防能量武器】特性。</p>
+<p>抵破甲提升 1 點，當收集到 3 套時，獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性，當收集到 6 套時，獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。</p>
 <hr>
 <h2 id="s64-米爾伍德騎士長靴">米爾伍德騎士長靴</h2>
 <p>本質：魔幻本質<br>價格：D+1000<br>分類：鞋<br>描述：堅固耐用的騎士長靴，厚實的鑲嵌皮靴是米爾伍德騎士的特點。</p>
@@ -200,16 +209,16 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你的基礎移動速度 +10 米，並且你的跳躍總是視爲助跑過的。</p>
 <h3 id="s67-米爾伍德套裝">米爾伍德套裝</h3>
 <p>信奉“靈樹”的米爾伍德騎士的盔甲，很久以前因爲森林的消逝他們進行大規模的遷徙，最終他們在一副寒冷的繪畫中找到了自己的歸屬。<br>當你獲得 1 件米爾伍德式套裝中的一個部件後，你每再收集一件米爾伍德騎士套裝部件，則對你所穿戴的所有米爾伍德式套裝產生如下效果</p>
-<p>盔甲：盔甲防禦提升 1 點。每額外收集 2 套時，封閉提升 1 點，當收集到 3 套時，獲得【防彈】特性，當收集到 6 套時，獲得【防能量武器】特性。</p>
+<p>盔甲：盔甲防禦提升 1 點。每額外收集 2 套時，封閉提升 1 點，當收集到 3 套時，獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性，當收集到 6 套時，獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。</p>
 <h4 id="s68-手套">手套</h4>
 <p>若你持握任何盾牌，在進行格擋時視爲盾牌的體積再 +1 ，若你持握任何武器，在進行攻擊時視爲武器的體積再 +1 。</p>
 <h4 id="s69-長靴">長靴</h4>
 <p>你的基礎移動速度再增加 10 米。</p>
 <h4 id="s70-頭盔">頭盔</h4>
 <p>法術抗力提升 1 點。</p>
-<p>武器：武器傷害提升 1 點，破甲提升 1 點，破魔提升 1 點，當收集到 2 套時，獲得【魔法】特性，當收集到 4 套時，加骰提升 1 級，當收集到 6 套時，獲得【幽冥】特性。</p>
+<p>武器：武器傷害提升 1 點，破甲提升 1 點，破魔提升 1 點，當收集到 2 套時，獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，當收集到 4 套時，加骰提升 1 級，當收集到 6 套時，獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
 <h4 id="s71-盾牌">盾牌</h4>
-<p>抵破甲提升 1 點，當收集到 3 套時，獲得【防彈】特性，當收集到 6 套時，獲得【防能量武器】特性。</p>
+<p>抵破甲提升 1 點，當收集到 3 套時，獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性，當收集到 6 套時，獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。</p>
 <hr>
 <h2 id="s72-相偏折戒指">相偏折戒指</h2>
 <p>本質：魔幻本質<br>價格：D+1500<br>分類：戒指<br>效果：這是一枚粗重，看似銀製品的鐵指環，沒有任何裝飾，只在戒身刻滿折線形的圖案。</p>
@@ -231,7 +240,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：魔幻本質<br>價格：D+2000<br>分類：戒指<br>描述：這個象牙戒指是黛爾娜拉的一件遺物，她可以通過無人知曉的方法增加它 3 倍的力量。在以前它僅放射出一點光熱的地方，現在它沿着邊緣燃發出寒冷的白色火焰。火焰並不炙人──它摸起來非常舒服。戴着黛爾娜拉的普通靈魂石戒指時，你可以得到抵禦所有攻擊的增加保護，以及抵禦刺殺傷性的附加保護……這戒指的意圖大概是保護心臟免受震動和損傷，這也延伸到戴用者遭受的任何物理性痛苦。</p>
 <h3 id="s80-愛">愛</h3>
 <p>購買此戒指後，將此戒指贈送給真心想要保護的異性，思念與愛慕的力量變會永久守護着對方。</p>
-<p>認主：此戒指永不會被毀壞或奪取，此戒指對於被贈與者擁有【認主】特性。</p>
+<p>認主：此戒指永不會被毀壞或奪取，此戒指對於被贈與者擁有<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s81-守護">守護</h3>
 <p>被贈與者的防禦獲得 1 點無名加值，獲得 1 點能量抗力，同時攻擊被贈予者的效果加骰降低 1 級（最低 10 加骰）</p>
 <h3 id="s82-思念">思念</h3>
@@ -278,16 +287,16 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你可以花費 2 點意志和標準動作，瞬移到你的感知 / 米的範圍內的一點，你必須看見該點並且該點沒有被任何物品佔據。你可以用此能力擺脫類似於擒抱，蛛網術等限制行動的效果。</p>
 <hr>
 <h2 id="s100-鮮血淑女">鮮血淑女</h2>
-<p>本質：魔幻本質<br>價格：D+2000<br>分類：項鍊<br>前提：擁有魔力能量池。<br>描述：這條項鍊上篆刻着無數不規則的幾何圖案，仔細看去，這些圖案似乎形成了一個莫比烏斯環。從外形上來看，與其說是項鍊倒不如說是一條項圈，但無論使用者的脖子多粗都能自動變化成最合適的尺寸。<br>認主：獲得【認主】特性，但是認主後，會永久佔用主人 3 點魔力池上限。</p>
+<p>本質：魔幻本質<br>價格：D+2000<br>分類：項鍊<br>前提：擁有魔力能量池。<br>描述：這條項鍊上篆刻着無數不規則的幾何圖案，仔細看去，這些圖案似乎形成了一個莫比烏斯環。從外形上來看，與其說是項鍊倒不如說是一條項圈，但無論使用者的脖子多粗都能自動變化成最合適的尺寸。<br>認主：獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性，但是認主後，會永久佔用主人 3 點魔力池上限。</p>
 <h3 id="s101-魔服">魔服</h3>
-<p>以一個整輪動作，消耗 1 點魔力，鮮血淑女就可以在接下來的一天內爲你提供一套款式、顏色、尺寸可以任意變化的服裝。這件服裝純粹以魔力編織而成，因此比普通的衣服堅韌數倍，可以提供 4/4 的盔甲防禦，擁有【防彈】特性。你也可以以迅捷動作支付 1 點魔力，增加 1 點盔甲防禦，持續 10 輪，每次只能支付 1 點，但是獲得的盔甲加值可以疊加，持續時間每點魔力分別計算。<br>若盔甲防禦超過了 7/7 ，則獲得【防能量武器】特性。</p>
+<p>以一個整輪動作，消耗 1 點魔力，鮮血淑女就可以在接下來的一天內爲你提供一套款式、顏色、尺寸可以任意變化的服裝。這件服裝純粹以魔力編織而成，因此比普通的衣服堅韌數倍，可以提供 4/4 的盔甲防禦，擁有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性。你也可以以迅捷動作支付 1 點魔力，增加 1 點盔甲防禦，持續 10 輪，每次只能支付 1 點，但是獲得的盔甲加值可以疊加，持續時間每點魔力分別計算。<br>若盔甲防禦超過了 7/7 ，則獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。</p>
 <h3 id="s102-起飛">起飛</h3>
 <p>當你穿着“魔服”時，你可以花費 3 點魔力，以一個整輪動作，你可以通過魔力構築出一對羽翼來進行飛翔，在接下來的 5 輪內獲得等於自己基礎速度的飛行速度，機動性爲笨拙，若速度下降爲基礎速度的一半，則機動性變爲靈活。在擁有羽翼時對抗範圍傷害的豁免檢定 +4DP 環境加值。</p>
 <hr>
 <h2 id="s103-瑟西的贈禮">瑟西的贈禮</h2>
 <p>本質：魔幻本質<br>價格：DD+1500<br>分類：頭盔（帽子）<br>前提：需求決心 6 ，需求沉着 6 ，擁有魔力能量池，女性<br>描述：“我們是隱者，從死亡中迴歸；我們是人類，改變與力量——我們是女巫，智慧的源泉。”<br>在漫長到無聊的時間中，魔女的形象從未改變。<br>黑色或紫色的長袍與斗篷，古舊的掃帚和魔杖，煮熬着魔藥、散發詭異氣味的大釜，以及標誌性的尖帽——尤其是最後一個。<br>無論是全身刻滿歲月痕跡的巫婆，還是手持檞寄生與月桂的凱爾特魔女，都將自己力量的來源寄託在力之圓錐（ CONE OF POWER ）上，而她們所戴的尖頂寬沿帽，就是力之圓錐的象徵。甚至在某個人類近乎滅絕的遙遠未來，君臨死去行星的七位魔女，也遵循着古老的傳統，維持着魔女的典型形象——雖然她們的力量已經不再來自力之圓錐。<br>瑟西的贈禮是一頂尖頂寬沿的魔女帽。她浸透了無數世界中對魔女的思念而成形，以最令人畏懼的魔女瑟西（ Circe ）爲名，寄宿着永生的魂魄，不斷更換着主人，在世界與世界之間旅行着，時而回溯歷史之河追尋過去的碎片，時而穿越時空之壁探訪異界的風景。</p>
 <h3 id="s104-魔女專用">魔女專用</h3>
-<p>獲得【認主】特性。</p>
+<p>獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s105-偏轉惡意">偏轉惡意</h3>
 <p>穿戴者獲得 2/2 的完美防禦。</p>
 <h3 id="s106-解放">解放</h3>
@@ -306,6 +315,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>當你變形成任何非人或與人類相差過大的外形時，帽子會以一叢紫色的毛髮或紫色鱗片的樣子融入你的新形態中，如常地發揮其力量。</p>
 <p>可選規則：ST 可以開放此物品給男性人物使用，若如此做，請將所有關於魔女的描述改爲“巫師”“魔術師”或類似字眼。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

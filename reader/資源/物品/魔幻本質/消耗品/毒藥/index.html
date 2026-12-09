@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -40,7 +49,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <nav class="toc"><b>本頁目錄</b><a href="#s2-塗毒武器的攻擊">塗毒武器的攻擊</a><a href="#s3-淬毒">淬毒</a><a href="#s5-風暴爪蠍毒素">風暴爪蠍毒素</a><a href="#s6-淬毒-DC">淬毒 DC</a><a href="#s7-攝入方式">攝入方式</a><a href="#s8-中毒">中毒</a><a href="#s9-死躍蜘蛛毒素">死躍蜘蛛毒素</a><a href="#s10-淬毒-DC">淬毒 DC</a><a href="#s11-攝入方式">攝入方式</a><a href="#s12-中毒">中毒</a><a href="#s13-食腐蟲腦漿">食腐蟲腦漿</a><a href="#s14-淬毒-DC">淬毒 DC</a><a href="#s15-攝入方式">攝入方式</a><a href="#s16-中毒">中毒</a><a href="#s17-泰西爾根粉">泰西爾根粉</a><a href="#s18-攝入方式">攝入方式</a><a href="#s19-發作">發作</a><a href="#s20-中毒">中毒</a><a href="#s21-黑暗毒劑">黑暗毒劑</a><a href="#s22-淬毒-DC">淬毒 DC</a><a href="#s23-攝入方式">攝入方式</a><a href="#s24-中毒">中毒</a><a href="#s25-卓爾毒">卓爾毒</a><a href="#s26-淬毒-DC">淬毒 DC</a><a href="#s27-攝入方式">攝入方式</a><a href="#s28-中毒">中毒</a><a href="#s29-澤希爾之血">澤希爾之血</a><a href="#s30-淬毒-DC">淬毒 DC</a><a href="#s31-攝入方式">攝入方式</a><a href="#s32-中毒">中毒</a><a href="#s33-地獄螯刺蠍毒素">地獄螯刺蠍毒素</a><a href="#s34-淬毒-DC">淬毒 DC</a><a href="#s35-攝入方式">攝入方式</a><a href="#s36-中毒">中毒</a><a href="#s37-噩網蜘蛛毒素">噩網蜘蛛毒素</a><a href="#s38-淬毒-DC">淬毒 DC</a><a href="#s39-攝入方式">攝入方式</a><a href="#s40-中毒">中毒</a><a href="#s41-黑蓮花">黑蓮花</a><a href="#s42-攝入方式">攝入方式</a><a href="#s43-發作">發作</a><a href="#s44-狂亂迷霧">狂亂迷霧</a><a href="#s45-攝入方式">攝入方式</a><a href="#s46-中毒">中毒</a><a href="#s47-深淵毒劑">深淵毒劑</a><a href="#s48-淬毒-DC">淬毒 DC</a><a href="#s49-攝入方式">攝入方式</a><a href="#s50-中毒">中毒</a><a href="#s51-海德拉之毒">海德拉之毒</a><a href="#s52-淬毒-DC">淬毒 DC</a><a href="#s53-攝入方式">攝入方式</a><a href="#s54-中毒">中毒</a><a href="#s55-詛咒">詛咒</a></nav>
 <h1 id="s1-毒藥">毒藥</h1>
 <hr>
-<p>毒藥可以塗在武器上、裝在陷阱裏、用在飛鏢或毒針上以設法讓它滲進皮膚裏，或者噴出粉塵和氣體讓人吸入。當毒藥用任何方式接觸到受害者時就會發作，有些毒藥只能通過特定的方式攝入，這些會在描述時註明，例如只能通過食物或者淬毒的武器攝入。<br>毒藥是消耗品。它們通過某種特性影響目標。有些毒藥有後續效果，有些毒藥有發作時限，這些都在描述中註明。若無特殊說明，以下每種毒藥都是超自然毒素。<br>一般來說，毒藥只能塗抹在近戰冷兵器以及箭矢，弩矢類武器上。任何以能量形成劍刃（如光劍）以及無實體的箭矢（如投影弓）和擁有【能量武器】特性的武器或者彈藥無法使用毒藥。</p>
+<p>毒藥可以塗在武器上、裝在陷阱裏、用在飛鏢或毒針上以設法讓它滲進皮膚裏，或者噴出粉塵和氣體讓人吸入。當毒藥用任何方式接觸到受害者時就會發作，有些毒藥只能通過特定的方式攝入，這些會在描述時註明，例如只能通過食物或者淬毒的武器攝入。<br>毒藥是消耗品。它們通過某種特性影響目標。有些毒藥有後續效果，有些毒藥有發作時限，這些都在描述中註明。若無特殊說明，以下每種毒藥都是超自然毒素。<br>一般來說，毒藥只能塗抹在近戰冷兵器以及箭矢，弩矢類武器上。任何以能量形成劍刃（如光劍）以及無實體的箭矢（如投影弓）和擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性的武器或者彈藥無法使用毒藥。</p>
 <h2 id="s2-塗毒武器的攻擊">塗毒武器的攻擊</h2>
 <p>若塗毒的爲近戰冷兵器，則在持續時間內，其攻擊若成功造成傷害，則毒藥發作，每把武器塗毒後可以使用 10 次，這意味着使用本武器造成一次傷害就會使用一次毒素效果，無論對方是否生效。<br>若塗毒的爲箭矢、弩矢、暗器，則在持續時間內，使用其進行攻擊併成功造成傷害，則毒藥發作。<br>如果淬毒的武器同時對多個目標造成傷害，則全部影響（幾個目標就使用了幾次），但是毒藥無法在一場戰鬥中影響同一個目標兩次（如常減少次數）。</p>
 <h3 id="s3-淬毒">淬毒</h3>
@@ -164,6 +173,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s55-詛咒">詛咒</h3>
 <p>這種毒素不僅屬於毒素，同時屬於詛咒，所以免疫毒素或者豁免毒素的能力無法起效，只有同時免疫詛咒和毒素的效果方可將其無效化。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

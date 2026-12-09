@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -41,7 +50,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h1 id="s1-死靈之書">死靈之書</h1>
 <p>《死靈之書》<br>“ Al Azif ”，也就是《死靈之書》 (Necronomicon) 。最高位的魔導書，擁有各種不可思議的法術。召喚形態是擁有白玉般的肌膚，銀色的長髮，翡翠色的眼瞳的美麗少女，以 16 歲的相貌出現。<br>魔術甲冑</p>
 <h2 id="s2-B-級-魔術甲冑">B 級：魔術甲冑</h2>
-<p>本質：魔幻本質<br>分類：輕甲<br>描述：形象爲黑色的緊身皮裝，施法時全身的咒文都會發亮。術者的一隻眼睛變成紅色，一隻眼睛變成藍色。<br>盔甲基本屬性：盔甲防禦 10/10<br>盔甲特殊屬性：【防彈】【防能量武器】</p>
+<p>本質：魔幻本質<br>分類：輕甲<br>描述：形象爲黑色的緊身皮裝，施法時全身的咒文都會發亮。術者的一隻眼睛變成紅色，一隻眼睛變成藍色。<br>盔甲基本屬性：盔甲防禦 10/10<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s3-真實視覺">真實視覺</h3>
 <p>穿戴者獲得真實視覺。</p>
 <h3 id="s4-盔甲增強">盔甲增強</h3>
@@ -49,7 +58,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s5-魔力維持">魔力維持</h3>
 <p>每維持 10 輪需要 5 點魔力，魔導書可以用自己的魔力來支付。</p>
 <h2 id="s6-A-級-魔術甲冑">A 級：魔術甲冑</h2>
-<p>本質：魔幻本質<br>分類：輕甲<br>盔甲基本屬性：盔甲防禦 13/13<br>盔甲特殊屬性：【防彈】【防能量武器】【神兵】【法術抗力 6 】</p>
+<p>本質：魔幻本質<br>分類：輕甲<br>盔甲基本屬性：盔甲防禦 13/13<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><span class="tref" data-t="法術抗力" data-v="6" role="button" tabindex="0">法術抗力 6</span></p>
 <h3 id="s7-魔術之翼">魔術之翼</h3>
 <p>穿戴者的背後長出漆黑的魔術之翼，獲得速度爲智力 /10 米的完美飛行能力。</p>
 <h3 id="s8-真實視覺">真實視覺</h3>
@@ -88,7 +97,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s25-巴爾塞偃月刀">巴爾塞偃月刀</h6>
 <p>專業：創造<br>威力：2<br>價格：D+500<br>動作：標準<br>能耗：1<br>成份：語言，姿勢<br>射程：無<br>範圍：自身<br>持續：1 分鐘 <em> 施法成功數 </em> 威力值<br>效果：製造出一把純由法術構成，極爲銳利的彎刀。你可以創造多把偃月刀，但最多只能在兩隻手上各保留一把，並且在投擲中控制它們，如果你創造了第三把偃月刀，那麼第一把刀就會自動變成發亮的魔法文字，消散在空中。你可以用一個全回合動作丟出兩把彎刀，但會由於分心而分別承受 -2DP 的懲罰。它擁有以下數據：</p>
 <h6 id="s26-巴爾塞偃月刀">巴爾塞偃月刀</h6>
-<p>本質：魔幻本質<br>分類：彎刀，投擲武器<br>武器基本屬性：武器傷害 5L ，【 9 加骰】，基礎射程 5<em> 智力 </em> 威力值。<br>武器特殊屬性：【魔法】【回力】【輕投擲武器】</p>
+<p>本質：魔幻本質<br>分類：彎刀，投擲武器<br>武器基本屬性：武器傷害 5L ，【 9 加骰】，基礎射程 5<em> 智力 </em> 威力值。<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="回力" data-v="" role="button" tabindex="0">回力</span><span class="tref" data-t="輕投擲武器" data-v="" role="button" tabindex="0">輕投擲武器</span></p>
 <h4 id="s27-極限投擲">極限投擲</h4>
 <p>使用本武器進行投擲攻擊時，最大射程之內無視射程減值和對方的掩蔽加值（但是無法攻擊全掩蔽目標）。</p>
 <h4 id="s28-智力投擲">智力投擲</h4>
@@ -137,6 +146,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>在第一輪以一個標準動作啓動這個法術，這會消耗額外的 5 點魔力和 2 點意志。然後如果你在接下去的連續 4 輪裏面，每輪都以一個自由動作消耗 3 點魔力以維持這個法術，那麼在第四輪結束的時候，你可以用一個標準動作，讓時間迴歸 4 輪，回到第一輪你剛剛開始集中精神時光迴歸的時刻。在第二次時間流經過裏面，因爲已經知道了將發生什麼事情，所以你可以決定採用完全不同的策略和動作（雖然如果在一開始經過時間時採用不同動作，原來的時間流會有所改變）。即使時間倒回，對你而言這 4 輪依然是存在過的，所以傷勢和能量的消耗等都不會恢復。</p>
 <h4 id="s46-五-時間暫停">五 . 時間暫停</h4>
 <p>通過時間軸的調整，使得你可以在短時間內跳出時間流。你獲得 2 輪主觀時間可以自由行動，普通或是魔法火焰、寒冷、毒氣等依然會傷害你。由於你事實上已經不在這個世界的時間之內，所以法術作用期間，其他生物不會因你的攻擊或法術而受傷，你也不能以那些生物爲物理攻擊或法術的目標。區域法術持續時間若比該法術剩下的時間長，則可在它結束後繼續生效。若物品被其他生物所持有、攜帶或穿着，則你不能移動或傷害它們，但你可以影響無主物品。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

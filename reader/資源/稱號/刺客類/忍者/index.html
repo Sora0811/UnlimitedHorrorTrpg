@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -97,7 +106,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s26-求道玉">求道玉</h3>
 <p>你獲得了求道玉，這是一種由純能構成的黑色球體。用一個迅捷動作，你可以使用求道玉這一特殊物品。其具有硬度 20 ，生命值 20 ，基礎防禦與你本體一樣，以及 8 點力場防禦。最大數量等同你的傳奇決心。求道玉的屬性如下：</p>
 <h2 id="s27-求道玉">求道玉</h2>
-<p>體積：2<br>武器基本屬性：武器傷害16L，基礎射程50米<br>武器特殊屬性：【神兵】【魔法】【幽冥】【格擋】【輕投擲武器】</p>
+<p>體積：2<br>武器基本屬性：武器傷害16L，基礎射程50米<br>武器特殊屬性：<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span><span class="tref" data-t="輕投擲武器" data-v="" role="button" tabindex="0">輕投擲武器</span></p>
 <h3 id="s28-自動">自動</h3>
 <p>使用求道玉進行投擲攻擊無需用手，求道玉每輪自動進行格擋，並且多個求道玉提供的盾牌防禦疊加。</p>
 <p>載具：將一枚求道玉分配給你敏感範圍內的一個角色，該角色立即獲得等同你基礎移動速度的完美飛行能力，使用這個能力每回合需以迅捷動作維持。</p>
@@ -126,7 +135,53 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p><strong>完美表現</strong><br>價格：B+2000<br>動作：被動<br>描述：你的戰鬥流暢而優雅。<br>效果：每當你成功施展一次消耗查克拉的主動能力，你便在全檢定上獲得1DP士氣加值，最多以此法獲得不超過自身風度值*1點士氣加值，持續一個場景。</p>
 <p><strong>破釜沉舟</strong><br>價格：B+2000<br>動作：無<br>消耗：5點查克拉<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你向你的目標露出致命的破綻，然而這不過是一個幌子。你的對手經常會爲了輕率的進擊而後悔，而你，總是在他後悔的時候給他來上一記致命的反擊。<br>效果：每回合一次，當你受到近戰攻擊時並且目標在你的觸及範圍內時可以施展本招式，隨後針對目標該次攻擊，你分別失去等同於自身敏捷值的基礎防禦、閃避防禦、格擋防禦和盾牌防禦，隨後你立刻對目標進行一次近戰攻擊，你該次近戰攻擊中獲得等同你因此失去的防禦總數/2DP招式加值，你該次攻擊視作先於對方這次攻擊進行，若對方因此死亡，則其這次攻擊無效。</p>
 <h6 id="s41-忍者A級技能樹">忍者A級技能樹</h6>
-<p><strong>仙人模式</strong><br>價格：A+4000<br>動作：迅捷動作<br>消耗：見下<br>目標：自身<br>射程：無<br>範圍：無<br>持續：見下<br>被動：習得本能力後，開啓仙術查克拉能量池。<br>效果：啓動後，你每輪行動開始時都需要支付1點仙術查克拉維持本能力，否則持續時間會立刻結束。<br>效果持續期間，你的觸及範圍增加40米，並且所有攻擊獲得【魔法】【幽冥】特性。同時，你在所有攻擊檢定上你獲得相當於你決心值的DP能量加值。你獲得相當於你傳奇耐力/點的快速醫療，以及你的敏感範圍翻倍。</p>
+<p><strong>仙人模式</strong><br>價格：A+4000<br>動作：迅捷動作<br>消耗：見下<br>目標：自身<br>射程：無<br>範圍：無<br>持續：見下<br>被動：習得本能力後，開啓仙術查克拉能量池。<br>效果：啓動後，你每輪行動開始時都需要支付1點仙術查克拉維持本能力，否則持續時間會立刻結束。<br>效果持續期間，你的觸及範圍增加40米，並且所有攻擊獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。同時，你在所有攻擊檢定上你獲得相當於你決心值的DP能量加值。你獲得相當於你傳奇耐力/點的快速醫療，以及你的敏感範圍翻倍。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

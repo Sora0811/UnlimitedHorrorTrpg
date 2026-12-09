@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -44,7 +53,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <h2 id="s3-暗黑幻-想-拘束鎖鏈皮褲">暗黑幻♂想－拘束鎖鏈皮褲</h2>
 <p>分類：特異本質<br>價格：D+500<br>分類：輕甲<br>黑暗勢力之主 Van ♂樣的得意武裝之一。</p>
-<p>盔甲基本屬性：盔甲防禦 5/2<br>盔甲特殊屬性：【防彈】</p>
+<p>盔甲基本屬性：盔甲防禦 5/2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s4-肉-搏">肉♂搏</h3>
 <p>你以肉搏進行的攻擊檢定上獲得 1DP 表現加值。</p>
 <h3 id="s5-黑暗摔跤">黑暗摔跤</h3>
@@ -54,28 +63,28 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>注：這是一個粉紅資源。你的 ST 可在任何情況下以畫風不符爲由，宣佈禁止購買本項資源。</p>
 <hr>
 <h2 id="s7-神奇燕尾服">神奇燕尾服</h2>
-<p>本質：特異本質<br>價格：D+1000<br>分類：輕甲<br>描述：" 這件燕尾服能讓穿上它的人擁有驚人的能力。它能讓你跑得更快、身手更厲害、唱歌跳舞樣樣都很棒，簡單來說，它能讓你十八般武藝樣樣俱全。 "<br>盔甲基本屬性：4/4<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：特異本質<br>價格：D+1000<br>分類：輕甲<br>描述：" 這件燕尾服能讓穿上它的人擁有驚人的能力。它能讓你跑得更快、身手更厲害、唱歌跳舞樣樣都很棒，簡單來說，它能讓你十八般武藝樣樣俱全。 "<br>盔甲基本屬性：4/4<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s8-樣樣精通">樣樣精通</h3>
 <p>你可以在主神處（消耗 100 獎勵點）添加一種專業，此後在你穿上神奇燕尾服時，你可以以一個迅捷動作激活此專業，激活後你便被視爲擁有此專業且相關技能 +1 ，上限爲 4 。（同一時間只能開啓一個專業），第一次購買時你可以直接添加 3 個專業。</p>
 <hr>
 <h2 id="s9-叉叉刀片甲">叉叉刀片甲</h2>
-<p>本質：特異本質<br>價格：D+1000<br>分類：輕甲<br>描述：這件黑色的緊身皮甲內藏無數機巧武器，其原本的主人曾義由此得到“叉叉刀片（ X-Blade ）”的威名。<br>盔甲基本屬性：盔甲防禦 4/5<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：特異本質<br>價格：D+1000<br>分類：輕甲<br>描述：這件黑色的緊身皮甲內藏無數機巧武器，其原本的主人曾義由此得到“叉叉刀片（ X-Blade ）”的威名。<br>盔甲基本屬性：盔甲防禦 4/5<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s10-刀刃遍佈">刀刃遍佈</h3>
 <p>由於隨時隨地彈出的尖刺和刀刃，任何以天生武器對穿戴者進行近戰攻擊且命中都會導致攻擊者受到 4 點嚴重傷害。此外，每當任何生物對穿戴者進行一次擒抱檢定，或任一生物在其回合開始時與穿戴者處於擒抱狀態中時，該生物受到 6 點嚴重傷害。</p>
 <h3 id="s11-渾身皆刃">渾身皆刃</h3>
 <p>護甲的各處藏有 24 把飛刀，可以以自由動作取出使用。</p>
 <hr>
 <h2 id="s12-靈族盔甲">靈族盔甲</h2>
-<p>本質：特異本質<br>價格：D+500<br>分類：輕甲<br>描述：人類帝國步兵盔甲使用的是厚裝甲板，而靈族使用靈能驅動的戰鬥服。守護者的單兵盔甲由複雜的靈能板材構成，在遭到射彈和揮砍的衝擊時會變硬。支派武士的盔甲結構相似，但是包含了模鑄的甲片，進一步強化了戰鬥服。兩種盔甲鬥服都是由可以感應靈能的材料製成，會隨穿着者的動作和思考而做出反應，在戰士移動和作戰時，會不斷重塑和變化自身形態，就像手套一樣。這些戰鬥服之中，即使是武技長所使用的，最爲沉重和華麗的型號，也比其它種族笨大的盔甲輕盈。<br>盔甲基本屬性：盔甲防禦 6/7<br>盔甲特殊屬性：【防彈】【防能量武器】</p>
+<p>本質：特異本質<br>價格：D+500<br>分類：輕甲<br>描述：人類帝國步兵盔甲使用的是厚裝甲板，而靈族使用靈能驅動的戰鬥服。守護者的單兵盔甲由複雜的靈能板材構成，在遭到射彈和揮砍的衝擊時會變硬。支派武士的盔甲結構相似，但是包含了模鑄的甲片，進一步強化了戰鬥服。兩種盔甲鬥服都是由可以感應靈能的材料製成，會隨穿着者的動作和思考而做出反應，在戰士移動和作戰時，會不斷重塑和變化自身形態，就像手套一樣。這些戰鬥服之中，即使是武技長所使用的，最爲沉重和華麗的型號，也比其它種族笨大的盔甲輕盈。<br>盔甲基本屬性：盔甲防禦 6/7<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <hr>
 <h2 id="s13-亞楠獵人服">亞楠獵人服</h2>
-<p>本質：特異本質<br>價格：C+1500<br>分類：輕甲<br>描述：工廠製作的亞楠獵人服，可有效的幫助獵人抵抗怪獸的攻擊，且足夠輕便，讓獵人更好的輾轉騰挪，灰色的長風衣，附帶可拆卸皮質披肩<br>盔甲基本屬性：盔甲防禦8/8<br>盔甲特殊屬性：【防彈】【防能量武器】</p>
+<p>本質：特異本質<br>價格：C+1500<br>分類：輕甲<br>描述：工廠製作的亞楠獵人服，可有效的幫助獵人抵抗怪獸的攻擊，且足夠輕便，讓獵人更好的輾轉騰挪，灰色的長風衣，附帶可拆卸皮質披肩<br>盔甲基本屬性：盔甲防禦8/8<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s14-鈍化">鈍化</h3>
 <p>在面對用天生武器發起的攻擊時，其武器傷害視爲比原本低6點，有等於盔甲防禦/2的部分降級爲衝擊傷害。</p>
 <hr>
 <p>對魔用制式戰衣套裝<br>這是某個平行世界中，某個組織爲了對抗四處橫行的魔物，結合科技手段、東洋咒術和西洋鍊金術，經過十年時間而開發出來的對魔用制式戰衣。即使是普通人，在穿上之後也能擁有不俗的戰鬥力。一共有風衣、手套、戰靴三個部件，每個部件都有各自的能力，需要單獨購買。</p>
 <h2 id="s15-風衣">風衣</h2>
-<p>本質：特異本質<br>價格：C+1500<br>分類：見下<br>體積：3<br>描述：擁有着華麗的厚重感的大衣，有銀白、淺灰、墨藍和暗紅四種顏色可供選擇。在衣袖和下襟處繡有咒符，左胸和背後有代表組織的紋章――“十字架與片翼蛇”， PC 亦可自行決定紋章的圖案。風衣所用的材料是最新式的納米材料，並且在製作過程中加入了特殊的鍊金術材料，這使得風衣可以扛下極強的衝擊。<br>盔甲防禦：7/8<br>盔甲屬性：【防彈】【防能量武器】</p>
+<p>本質：特異本質<br>價格：C+1500<br>分類：見下<br>體積：3<br>描述：擁有着華麗的厚重感的大衣，有銀白、淺灰、墨藍和暗紅四種顏色可供選擇。在衣袖和下襟處繡有咒符，左胸和背後有代表組織的紋章――“十字架與片翼蛇”， PC 亦可自行決定紋章的圖案。風衣所用的材料是最新式的納米材料，並且在製作過程中加入了特殊的鍊金術材料，這使得風衣可以扛下極強的衝擊。<br>盔甲防禦：7/8<br>盔甲屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s16-特殊質地">特殊質地</h3>
 <p>本風衣在判定上同時視爲輕甲和重甲，視何者對穿着者更有利。</p>
 <h3 id="s17-扛擊">扛擊</h3>
@@ -102,7 +111,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>鞋：“助跑”特性中增加“若穿戴者在跳躍中進行助跑，則其再獲得 2 點附加成功。</p>
 <hr>
 <h2 id="s27-女武神作戰服">女武神作戰服</h2>
-<p>本質：特異本質<br>價格：CC+1500<br>前提：人類血統，未對身體改動過大的改造<br>分類：輕甲<br>描述：守望先鋒開發出來的特製緊身衣，外形是身後附帶有一堆收攏的機械翅膀的緊身衣，在使用天使降臨的時候，翅膀會張開產生特殊的力場。<br>盔甲基本屬性：盔甲防禦 6/6<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：特異本質<br>價格：CC+1500<br>前提：人類血統，未對身體改動過大的改造<br>分類：輕甲<br>描述：守望先鋒開發出來的特製緊身衣，外形是身後附帶有一堆收攏的機械翅膀的緊身衣，在使用天使降臨的時候，翅膀會張開產生特殊的力場。<br>盔甲基本屬性：盔甲防禦 6/6<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s28-守護天使">守護天使</h3>
 <p>在以自己爲圓心的半徑三十米距離內，只要身邊有友方單位存在，使用一個迅捷動作，就能夠以自身的移動速度進行飛行，機動性完美；該飛行會持續直到你本次移動完畢。每使用一次需要間隔一個整輪以令護甲進行充能冷卻，充能冷卻完畢後纔可以繼續使用。</p>
 <h3 id="s29-天使降臨">天使降臨</h3>
@@ -112,14 +121,60 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <h2 id="s31-狂氣的貴公子">狂氣的貴公子</h2>
 <p>本質：特異本質<br>價格：C+3000<br>分類：輕甲<br>前提：必須爲人類，體積 5<br>描述：“那……那小子的真面目，是戀童癖的變態騎士呀！！！”<br>在天照帝和黃金騎士手中敗而不死，一劍奪取Ⅱ代黑騎士性命，締造幻象大崩潰事件，領軍攻破哈斯哈――不管是知名度還是戰鬥力，Ⅲ代黑騎士迪克斯懷茲梅爾在歷代黑騎士中都是理所當然的第一。他的戰衣由依絲特親手縫製，在正面加裝了來自伐修的裝甲板，能夠提供良好的防禦能力。這件戰衣是黑色長風衣搭配黑色長靴的款式，橙色的三股巴紋位於左胸與領口處。迪克斯從未接受過正統傳授，然而他輕靈迅捷，變幻莫測的劍技，連普通的天位騎士，也未必能夠抗衡。</p>
-<p>盔甲防禦：5/5<br>盔甲屬性：【防彈】</p>
+<p>盔甲防禦：5/5<br>盔甲屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s32-模式">模式</h3>
 <p>有兩種模式可以啓動，同一時間只能存在一種模式，切換模式是一個整輪動作。</p>
 <h3 id="s33-七音-反擊">七音・反擊</h3>
 <p>穿戴者防禦上增加 4 點閃避防禦以及 4 點偏斜防禦，對抗範圍攻擊的豁免檢定獲得 2 個附加成功。若目標對你進行攻擊並且沒有命中，並且其在你的觸及範圍內，則你可以立即以一個反射動作對其進行一次普通攻擊的反擊。</p>
 <h3 id="s34-七音-追擊">七音・追擊</h3>
-<p>穿戴者的敏捷獲得 3 點褻瀆加值。並且進行肉搏，運動，白刃的攻擊檢定獲得 2 個附加成功。若你進行攻擊後未對該目標造成任何傷害，則你可以立即消耗一個迅捷動作對該目標再次發動一次普通攻擊的追擊，這次追擊額外獲得【高速 5 】特性。。</p>
+<p>穿戴者的敏捷獲得 3 點褻瀆加值。並且進行肉搏，運動，白刃的攻擊檢定獲得 2 個附加成功。若你進行攻擊後未對該目標造成任何傷害，則你可以立即消耗一個迅捷動作對該目標再次發動一次普通攻擊的追擊，這次追擊額外獲得<span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span>特性。。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

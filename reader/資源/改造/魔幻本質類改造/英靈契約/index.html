@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -48,19 +57,19 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>寶具也被稱爲[珍貴的幻想]，英靈在生前常年所遵循的概念，使用的物品和能力，被人類的幻想所昇華成爲寶具。<br>定下英靈契約後你獲得2點幻想點數，並且在你購買時你的永久屬性每有1點傳奇屬性則你獲得1點幻想點數。<br>你可以爲你已經獲得技能，招式，法術或者物品附加幻想點數， 該技能，招式，法術或者物品每有1級支線等級則需要額外消耗1點幻想點數（無支線：1，D:2，C:3以此類推）。使其獲得增強：</p>
 <h2 id="s5-技能-招式">技能，招式</h2>
 <p>該技能，招式的消耗爲通用能量池，則可以以意志力代替消耗，每1點意志力可以代替2點通用能量。</p>
-<p>法術：你可以如同“法術恆定術”一般對該法術進行恆定，如常消耗“法術恆定術”所需要的經驗。並且恆定後的法術若被解除，你可以重新通過本特性恆定，如同“法術恆定術”一般，若該能力被使用，則無法通過本特性重新恆定，這點與“法術恆定術”不同。但是你可以隨時以一個全回合動作啓動或者關閉自己身上通過本特性恆定的法術。<br>物品：該物品獲得【魔法】【認主】特性，若其本身爲B級以上物品，則額外獲得【神兵】特性，並且本質轉變爲魔幻本質。你獲得一個特殊的空間來保存你的寶具，隨時以一個自由動作召喚出來，放入也是一個自由動作。</p>
+<p>法術：你可以如同“法術恆定術”一般對該法術進行恆定，如常消耗“法術恆定術”所需要的經驗。並且恆定後的法術若被解除，你可以重新通過本特性恆定，如同“法術恆定術”一般，若該能力被使用，則無法通過本特性重新恆定，這點與“法術恆定術”不同。但是你可以隨時以一個全回合動作啓動或者關閉自己身上通過本特性恆定的法術。<br>物品：該物品獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性，若其本身爲B級以上物品，則額外獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，並且本質轉變爲魔幻本質。你獲得一個特殊的空間來保存你的寶具，隨時以一個自由動作召喚出來，放入也是一個自由動作。</p>
 <h2 id="s6-職階">職階</h2>
 <p>第三法中用於將英靈固定化的框架，你在獲得英靈時，可以額外消耗C+1000來選擇一個職階來獲得其特性，可選範圍包括了saber，rider，caster，archer，lancer，assassian，berserker，avenger，ruler，shielder</p>
 <h2 id="s7-saber">saber</h2>
 <h3 id="s8-對魔力">對魔力</h3>
 <p>此職階免疫C級或以下消耗基於心智屬性卻不基於生理屬性的能量或類能量（原力，魔力等）對自己造成的效果（包括傷害），但不影響不針對自己的效果（如施法者自身），或針對環境的效果（如範圍攻擊，儘管你自己免疫那個範圍攻擊）。你可以主動壓制這個能力來承受效果，這不需要動作。</p>
 <h3 id="s9-劍專精">劍專精</h3>
-<p>當你使用長劍，短劍，突刺劍分類的武器時，你的武器獲得【神兵】特性，若使用的本來就是神兵，則獲得【8加骰】，若其已擁有【神兵】和【8加骰】特性，則武器傷害額外增加3點。</p>
+<p>當你使用長劍，短劍，突刺劍分類的武器時，你的武器獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，若使用的本來就是神兵，則獲得【8加骰】，若其已擁有<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>和【8加骰】特性，則武器傷害額外增加3點。</p>
 <h2 id="s10-rider">rider</h2>
 <h3 id="s11-對魔力">對魔力</h3>
 <p>此職階免疫D級或以下消耗基於心智屬性卻不基於生理屬性的能量或類能量（原力，魔力等）對自己造成的效果（包括傷害），但不影響不針對自己的效果（如施法者自身），或針對環境的效果（如範圍攻擊，儘管你自己免疫那個範圍攻擊）。你可以主動壓制這個能力來承受效果，這不需要動作。</p>
 <h3 id="s12-騎乘">騎乘</h3>
-<p>你在駕駛或騎乘相關技能判定中獲得6DP的修行加值，以及3點附加成功。同時你使用“寶具”能力若自創的爲載具，則該載具獲得【認主】特性。但是若該載具被摧毀，則你只能在主神空間才能重新獲得。</p>
+<p>你在駕駛或騎乘相關技能判定中獲得6DP的修行加值，以及3點附加成功。同時你使用“寶具”能力若自創的爲載具，則該載具獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。但是若該載具被摧毀，則你只能在主神空間才能重新獲得。</p>
 <h2 id="s13-caster">caster</h2>
 <h3 id="s14-陣地作成">陣地作成</h3>
 <p>消耗1個小時，並支付5點魔力，你將一片土地滲透魔力成爲你的據點，進行一次智力+神祕學檢定，每成功數100米半徑範圍成爲你的據點，持續每點成功數*1天。<br>當你在自己的據點中時，你每輪都可以自由動作向據點投入魔力，你每投入2點魔力，便能使位於你據點範圍內的敵方單位在所有檢定上承受1點環境減值，同時使“據點”範圍內的友方輪迴者在所有檢定上獲得1點士氣加值，持續一輪。<br>你每輪可投入據點的魔力上限爲你的神祕學等級+1。</p>
@@ -81,7 +90,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s23-初狀迴歸">初狀迴歸</h3>
 <p>你可以以迅捷動作進行移動，但移動距離不可超過你的體積。</p>
 <h3 id="s24-長柄專精">長柄專精</h3>
-<p>當你使用擁有【長柄武器】特性的武器時，你的武器獲得【神兵】特性，若使用的本來就是神兵，則獲得【8加骰】，若其已擁有【神兵】和【8加骰】特性，則武器傷害額外增加3點。</p>
+<p>當你使用擁有<span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span>特性的武器時，你的武器獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，若使用的本來就是神兵，則獲得【8加骰】，若其已擁有<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>和【8加骰】特性，則武器傷害額外增加3點。</p>
 <h2 id="s25-assassian">assassian</h2>
 <h3 id="s26-氣配遮斷">氣配遮斷</h3>
 <p>你可以以特殊的方式隱匿行蹤，無論何時，你都可以以移動動作宣稱躲藏，所有對手都必須以感知+調查（偵查）對抗你的敏捷+躲藏（潛行），失敗的如同你隱形一般，對手中只要有一個人成功，所有人皆算成功，只要成功過一次，此遭遇中不能再進行這種躲藏嘗試。這種方式是躲避目標的觀察手段而非屏蔽，因此任何偵查的手段對氣配遮斷無效。<br>你在潛行相關檢定中獲得6點修行加值以及2點附加成功。</p>
@@ -96,7 +105,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s32-自陣防禦">自陣防禦</h3>
 <p>每輪一次，若一個在你敏感範圍內的隊友受到攻擊，你可以支付一個反射動作和1點意志力，瞬間移動到該隊友面前並強制將這次攻擊的目標更改爲你，若這是一個範圍攻擊則不會對該隊友造成傷害，但其他人，包括你都如常受到傷害，這意味着你會受到兩次傷害。</p>
 <h3 id="s33-盾專精">盾專精</h3>
-<p>當你使用盾牌進行格擋時，盾牌獲得【神兵】特性。</p>
+<p>當你使用盾牌進行格擋時，盾牌獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性。</p>
 <h2 id="s34-Avenger">Avenger</h2>
 <h3 id="s35-復仇者">復仇者</h3>
 <p>你在一個場景中第一次受到傷害時，以及生命槽不再有完好時，以及當生命槽中最嚴重的傷害爲惡性時，分別獲得2點臨時意志力，臨時意志力每場景清空一次。</p>
@@ -109,6 +118,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>僅限針對並非主神強化，來自影片/其他狀況下通常由第三法召喚出的英靈有效，你自動識破其真名，包括其所有特性和能力，以及寶具，除非其具有隱匿自身身份的能力。</p>
 <h3 id="s40-神明裁決">神明裁決</h3>
 <p>你總計獲得兩個令咒，如通常令咒般產生效力，但僅限針對並非主神強化，來自影片/其他情況下通常由第三法召喚出的英靈有效，這樣的令咒消耗後無法補充。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

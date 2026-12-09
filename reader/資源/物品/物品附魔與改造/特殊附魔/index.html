@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -47,7 +56,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s4-靈力武器">靈力武器</h3>
 <p>附魔後該武器獲得“靈力浸潤”特性。</p>
 <h3 id="s5-靈力浸潤">靈力浸潤</h3>
-<p>使用具有此特性的武器啓動“靈力攻擊”技能時，該武器獲得【幽冥】特性。</p>
+<p>使用具有此特性的武器啓動“靈力攻擊”技能時，該武器獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
 <hr>
 <h2 id="s6-能量附魔">能量附魔</h2>
 <p>本質：魔幻本質<br>分類：特殊 附魔<br>花費：第一級爲 500 ，第二級起每級比前一級多 500 ，當升級至三，六，九級分別需要 D ， DD ， C 級支線，其餘等級依然無需支線，上限爲 10 級。<br>能量：購買時選擇火焰，冰霜，雷電其中之一作爲額外的能量傷害附加到你的武器上，當武器成功的命中了敵人並起碼造成了 1 點傷害後，將會額外造成等於附魔等級 *2 的對應能量的嚴重傷害。<br>當到達三級時，你可以修改一次能量類型，並且額外可以選擇腐蝕。<br>當到達六級時，你可以修改一次能量類型，並且額外可以選擇音波。<br>當到達九級時，你可以修改一次能量類型，並且額外可以選擇力場。<br>本附魔不兼容其他的附魔，但是其可以兼容自身，你可以多次購買並選擇多個能量傷害進行附魔（每種能量同時只能存在一個），但是每個附魔單獨計算附魔等級，若選擇多個能量，則分別計算。</p>
@@ -69,7 +78,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s12-昏暗光芒">昏暗光芒</h3>
 <p>每添加一篇樂章均會亮起不同的光芒，天青、玫紅、土黃……該光亮視爲昏暗光源，範圍等同於火把。</p>
 <h3 id="s13-樂章奏響之時">樂章奏響之時</h3>
-<p>被黃昏之十二樂章攻擊時均會受到相當於受到傷害的負面狀態點數，該點數可以累計。計算相關免疫狀態時，以黃昏之十二樂章的總價值計算。被攻擊者每輪開始自己回合時均可進行一次豁免以抵消負面狀態點數。<br>每有一篇樂章奏響時，武器傷害增加 2 點。<br>每有一篇樂章奏響時，招式適應性提升 1 級。<br>當一篇樂章奏響時，獲得【 9 加骰】特性；當三篇樂章奏響時，提升到【 8 加骰】。<br>當三篇樂章奏響時，額外獲得相當於樂章篇數兩倍的破甲與破魔；當七篇樂章響起時，破甲與破魔的數值翻倍。<br>當五篇樂章奏響時，獲得【神兵】特性，且無視相當於樂章篇數的 DR 和傷害吸收；當九篇樂章響起時，該無視數翻倍。<br>當七篇樂章奏響時，豁免負面狀態點數需要扣除相當於樂章篇數的成功數；當十一篇樂章響起時，扣除成功數翻倍。<br>當九篇樂章奏響時，持有者的任何攻擊均視爲措手不及，該能力視爲是一個 S 級能力。<br>當十二樂章共同奏響之時，劍身失去所有光芒，以任何探知手段（包括最高超凡神力以及預言、探知類領域能力）均無法發現此劍本質，在探知人看來只是一把價值 10 分的普通冷兵器，並且以 10 分冷兵器計算影片難度及輪迴隊強度；<br>而此時黃昏之十二樂章也產生了質變，所有造成的負面狀態點數翻倍，並且不可豁免；攻擊無視任何防禦；攻擊無視任何超凡神力影響；黃昏之十二樂章的攻擊可以正常打擊通常由於空間原理或異界原理無法打擊的敵人，如夢中的佛萊蒂、鏡中的惡魔、黃昏界的法師等；可以擊破空間障壁，這包括但不限於靜滯場、固有結界、時間和空間的小屋等；可以同時打擊敵人在所有維度 / 次元的存在，所有藉由空間層次進行的防禦或者不死措施會因此失效，類似阿羅異同時在十八萬層空間內跳變將被一劍同時攻擊到；而巫妖藏在半位面的命匣也會在黃昏之十二樂章致使其主體毀滅的一擊下被同時攻擊到；利用無窮多宇宙的自己疊加進行防禦或其類似手段，也將被視爲單體而被同時打擊；擊中幻象時也會對本體造成同等傷害。</p>
+<p>被黃昏之十二樂章攻擊時均會受到相當於受到傷害的負面狀態點數，該點數可以累計。計算相關免疫狀態時，以黃昏之十二樂章的總價值計算。被攻擊者每輪開始自己回合時均可進行一次豁免以抵消負面狀態點數。<br>每有一篇樂章奏響時，武器傷害增加 2 點。<br>每有一篇樂章奏響時，招式適應性提升 1 級。<br>當一篇樂章奏響時，獲得【 9 加骰】特性；當三篇樂章奏響時，提升到【 8 加骰】。<br>當三篇樂章奏響時，額外獲得相當於樂章篇數兩倍的破甲與破魔；當七篇樂章響起時，破甲與破魔的數值翻倍。<br>當五篇樂章奏響時，獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，且無視相當於樂章篇數的 DR 和傷害吸收；當九篇樂章響起時，該無視數翻倍。<br>當七篇樂章奏響時，豁免負面狀態點數需要扣除相當於樂章篇數的成功數；當十一篇樂章響起時，扣除成功數翻倍。<br>當九篇樂章奏響時，持有者的任何攻擊均視爲措手不及，該能力視爲是一個 S 級能力。<br>當十二樂章共同奏響之時，劍身失去所有光芒，以任何探知手段（包括最高超凡神力以及預言、探知類領域能力）均無法發現此劍本質，在探知人看來只是一把價值 10 分的普通冷兵器，並且以 10 分冷兵器計算影片難度及輪迴隊強度；<br>而此時黃昏之十二樂章也產生了質變，所有造成的負面狀態點數翻倍，並且不可豁免；攻擊無視任何防禦；攻擊無視任何超凡神力影響；黃昏之十二樂章的攻擊可以正常打擊通常由於空間原理或異界原理無法打擊的敵人，如夢中的佛萊蒂、鏡中的惡魔、黃昏界的法師等；可以擊破空間障壁，這包括但不限於靜滯場、固有結界、時間和空間的小屋等；可以同時打擊敵人在所有維度 / 次元的存在，所有藉由空間層次進行的防禦或者不死措施會因此失效，類似阿羅異同時在十八萬層空間內跳變將被一劍同時攻擊到；而巫妖藏在半位面的命匣也會在黃昏之十二樂章致使其主體毀滅的一擊下被同時攻擊到；利用無窮多宇宙的自己疊加進行防禦或其類似手段，也將被視爲單體而被同時打擊；擊中幻象時也會對本體造成同等傷害。</p>
 <h3 id="s14-特效附魔">特效附魔</h3>
 <p>每次附魔，你可以選擇一個沒有選擇過的附魔效果獲得。</p>
 <h3 id="s15-虛弱">虛弱</h3>
@@ -110,7 +119,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s32-便攜形態">便攜形態</h3>
 <p>它獲得了便攜形態，該形態由你在改裝時指定，一般爲掛飾、戒指、手環、卡片等。它總是精緻好看的，但未必顯得昂貴。從攜帶形態切換到正常形態需要一個移動動作，反之亦然。</p>
 <h3 id="s33-魔導器">魔導器</h3>
-<p>被附魔的武器獲得【魔法】特性，若武器本身已有【魔法】特性，則改爲使用本武器進行攻擊時獲得 3DP 器械加值。</p>
+<p>被附魔的武器獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，若武器本身已有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，則改爲使用本武器進行攻擊時獲得 3DP 器械加值。</p>
 <h3 id="s34-魔力彈系統">魔力彈系統</h3>
 <p>獲得“魔力彈系統”。</p>
 <h3 id="s35-施法介質">施法介質</h3>
@@ -122,7 +131,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s38-便攜性態">便攜性態</h3>
 <p>它獲得了便攜形態，該形態由你在改裝時指定，一般爲掛飾、戒指、手環、卡片等。它總是精緻好看的，但未必顯得昂貴。從攜帶形態切換到正常形態需要一個移動動作，反之亦然。</p>
 <h3 id="s39-魔導器">魔導器</h3>
-<p>被附魔的武器獲得【魔法】特性，若武器本身已有【魔法】特性，則改爲使用本武器進行攻擊時獲得 3DP 器械加值。</p>
+<p>被附魔的武器獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，若武器本身已有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，則改爲使用本武器進行攻擊時獲得 3DP 器械加值。</p>
 <h3 id="s40-魔力彈">魔力彈</h3>
 <p>【魔力彈系統】</p>
 <h3 id="s41-戰鬥特化">戰鬥特化</h3>
@@ -165,16 +174,16 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s56-火與血">火與血</h3>
 <p>附魔後的武器獲得新特性“鐵與火”。</p>
 <h3 id="s57-鐵與火">鐵與火</h3>
-<p>以一個迅捷動作啓動本能力，啓動後本能力持續一個場景。<br>持續時間內，武器的基本屬性獲得相當於武器支線等級 *3 破甲和破魔的提升，同時加骰提升 1 級。武器的特殊屬性獲得【神聖】特性。並且使用本武器攻擊時，若成功造成傷害，則額外造成 2 點火焰傷害，同時目標需進行一個強韌豁免， DC 爲本次攻擊造成的傷害，若失敗，目標失去快速醫療，持續一場景，這是一個 C 級詛咒。<br>每次啓動巫師獵人之劍的特效，會消耗由鍊金術製成的水銀似的液體。這些液體被消耗後可自行恢復，但這需要通過十二小時的冷卻時間，才能進行第二次使用。<br>你也可在主神處購買專用鍊金術液體來補充劍的力量，價格爲每份 50 點，使用主神出售的液體爲巫師獵人之劍補充力量，其啓動的動作變爲整輪動作。</p>
+<p>以一個迅捷動作啓動本能力，啓動後本能力持續一個場景。<br>持續時間內，武器的基本屬性獲得相當於武器支線等級 *3 破甲和破魔的提升，同時加骰提升 1 級。武器的特殊屬性獲得<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span>特性。並且使用本武器攻擊時，若成功造成傷害，則額外造成 2 點火焰傷害，同時目標需進行一個強韌豁免， DC 爲本次攻擊造成的傷害，若失敗，目標失去快速醫療，持續一場景，這是一個 C 級詛咒。<br>每次啓動巫師獵人之劍的特效，會消耗由鍊金術製成的水銀似的液體。這些液體被消耗後可自行恢復，但這需要通過十二小時的冷卻時間，才能進行第二次使用。<br>你也可在主神處購買專用鍊金術液體來補充劍的力量，價格爲每份 50 點，使用主神出售的液體爲巫師獵人之劍補充力量，其啓動的動作變爲整輪動作。</p>
 <hr>
 <h2 id="s58-苦修">苦修</h2>
 <p>本質：魔幻本質<br>價格：B+6000<br>分類：特殊附魔<br>描述：精神的極限，肉體的極限，苦修者在追尋人的極限時無意間摸索到了肉體與精神的邊界，此時，靈與肉的界限已經模糊，只有如此才能體會更強大的境界。</p>
 <h3 id="s59-近戰神兵">近戰神兵</h3>
-<p>苦修者需選定一柄近戰非神兵的武器作爲苦修道具，被選中爲苦修道具的武器獲得【神兵】特性。</p>
+<p>苦修者需選定一柄近戰非神兵的武器作爲苦修道具，被選中爲苦修道具的武器獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性。</p>
 <h3 id="s60-艱苦修行">艱苦修行</h3>
 <p>你選中的武器被額外增加等同於你滿額負重的重量（這不計算該物品本身的體積），你的負重任何時候都視爲滿載，哪怕你的負重能力在之後獲得了提升。因此佩戴該武器以及任何裝備和物品都會讓你超重，獲得負重減值。</p>
 <h3 id="s61-武器增強">武器增強</h3>
-<p>作爲苦修道具的武器，武器傷害獲得相當於你的力量附加成功的提升，體積獲得相當於力量附加成功 /2 的提升，若你的苦修武器體積大於等於你的體積，你的武器獲得【格擋】特性。附魔後的武器，再計算其支線時，用其原本的支線等級與本附魔等級取高。<br>苦修武器額外獲得【崩飛】【壓制】【痛苦源於自身】【力量武器】【苦修成功】特性。</p>
+<p>作爲苦修道具的武器，武器傷害獲得相當於你的力量附加成功的提升，體積獲得相當於力量附加成功 /2 的提升，若你的苦修武器體積大於等於你的體積，你的武器獲得<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性。附魔後的武器，再計算其支線時，用其原本的支線等級與本附魔等級取高。<br>苦修武器額外獲得【崩飛】【壓制】【痛苦源於自身】【力量武器】【苦修成功】特性。</p>
 <h3 id="s62-崩飛">崩飛</h3>
 <p>當你 I 使用本武器進行攻擊時，若你成功造成傷害，則目標需要進行一次力量 + 運動（平衡感）的檢定， DC= 所受最終傷害。如果失敗，則會往後移動失敗差額米。如果中途撞倒障礙物，則對兩者造成剩餘距離米數的衝擊傷害。如果你主動降低對敵人造成的傷害，可以讓 DC 獲得等額提升，每降低 1 點，則 DC 增加 2 點。你使用武器造成的任何傷害都會觸發這個效果，你無法壓制這個效果。</p>
 <h3 id="s63-壓制">壓制</h3>
@@ -186,6 +195,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s66-苦修成功">苦修成功</h3>
 <p>在隨時手持苦修武器三年或通過三部影片後，並且支付 56 點 XP 之後，視爲苦修成功，該武器獲得以下變化：<br>苦修武器失去“壓制”以及“痛苦源於自身”特性。<br>你在任何與力量，耐力相關的檢定上獲得等同於你武器額外體積的 DP 加值，這是修行加值。<br>你“崩飛”特性中的“若你成功造成傷害，則目標需要進行一次力量 + 運動（平衡感）的檢定”描述變爲“若你成功造成傷害，則你可以令目標需要進行一次力量 + 運動（平衡感）的檢定”。<br>同時，你的苦修武器在攻擊體積小於武器體積的敵人時獲得體積差的附加成功，同時獲得體積差的 DP 器械減值。<br>持有者在進行強韌檢定時可以獲得等同於你力量上附加成功的附加成功。<br>持有者在意志檢定時可以獲得等同於你耐力上附加成功的附加成功。<br>持有者在進行反射檢定時可以以力量替換敏捷。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

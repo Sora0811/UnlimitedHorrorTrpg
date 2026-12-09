@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -55,9 +64,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s8-B-級-無在">B 級：無在</h2>
 <p>屬性：敏捷 +4 ，感知 +4<br>技能樹：無<br>特殊：由於沒有技能樹，額外得到 1 個特性<br>特性：存在的悖論 （雙特性） 狼人視界（雙特性）</p>
 <h3 id="s9-存在的悖論">存在的悖論</h3>
-<p>你是不存在的存在，存在的悖論，現在你可以將自身的存在抹消，使自身轉爲量子糾纏的狀態，你在【身形抹消】狀態下的反偵查等級提升至 B 。你不會被普通物理行爲影響或傷害到，也無法對外界施加普通的物理影響，只有具有【魔法】【能量傷害】【力場】【幽冥】等特性的行爲都可以正常傷害或影響到你，你也只能以這些方式影響外界。<br>你可以使用其在低級的狀態，這會使反偵查等級也降至對應等級。</p>
+<p>你是不存在的存在，存在的悖論，現在你可以將自身的存在抹消，使自身轉爲量子糾纏的狀態，你在【身形抹消】狀態下的反偵查等級提升至 B 。你不會被普通物理行爲影響或傷害到，也無法對外界施加普通的物理影響，只有具有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>【能量傷害】【力場】<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>等特性的行爲都可以正常傷害或影響到你，你也只能以這些方式影響外界。<br>你可以使用其在低級的狀態，這會使反偵查等級也降至對應等級。</p>
 <h3 id="s10-狼人視界">狼人視界</h3>
-<p>作爲狼人的優秀感知能力，你的敏感範圍提升 1 倍，這同時會增大你的模糊範圍，同時你獲得敏感範圍內的【盲感】能力。</p>
+<p>作爲狼人的優秀感知能力，你的敏感範圍提升 1 倍，這同時會增大你的模糊範圍，同時你獲得敏感範圍內的<span class="tref" data-t="盲感" data-v="" role="button" tabindex="0">盲感</span>能力。</p>
 <h2 id="s11-A-級-無存">A 級：無存</h2>
 <p>屬性：敏捷 +6 ，感知 +6，耐力+4<br>技能樹：無<br>特殊：由於沒有技能樹，額外獲得4點屬性<br>特性：密度抹消 （提升特性） 孤狼的無感（雙特性）</p>
 <h3 id="s12-密度抹消">密度抹消</h3>
@@ -72,6 +81,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>不可視的狼人可以做到的極限是從根源上抹消自己的存在，包括自己的存在本身、他人對自己記憶、自己留下的痕跡（例如有着自己影像的照片等）。<br>你可以隨時以一個全回合動作開啓這個狀態，使你本身成爲“從未存在”，不會受到從外界而來的一切干涉，也無法對外界產生任何干涉。<br>這個狀態無法主動關閉，你必須在開啓這個狀態前留下一個“訊息”，當這個“訊息”被滿足時，你就會立刻脫離這個狀態。（例如訊息爲“有人進入我的房間”時，當有人踏入你的房間的一瞬間，你就會立刻脫離這個狀態，這個效果必須是可以達成且是主觀效果，如時間流逝6秒，秋天到來時等自然客觀規律不能作爲訊息，具體由ST判定）</p>
 <h3 id="s17-虛幻的因果">虛幻的因果</h3>
 <p>你現在可以消除自身造成或者承受的影響，每兩輪一次，你可以選擇自身上一輪或本輪造成或者承受的效果點數（包括但不限於傷害、異常狀態、治療等），使它們各下降至多不超過你傳奇耐力和傳奇沉着之和的數值。<br>這些增加或減少的點數視爲該效果在上一輪內所發生的真實改變，將它插入最終的效果點數中。 這有可能部分改變已發生的事實，例如原本死亡的戰士現在其實並沒有死。若你改變了一個已經影響任一輪迴小隊成員支線獎勵或分數的事實，這一影響不會被轍消或重複，但因你的改變而發生的影響正常生效。（例如，你的隊伍殺死劇情人物得到 C+1000 ，你以此法術改變該劇情人物的死亡使之生存，不會使你已得到的 C+1000 被收回，任何人再次殺死他也不會得到獎勵。）</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

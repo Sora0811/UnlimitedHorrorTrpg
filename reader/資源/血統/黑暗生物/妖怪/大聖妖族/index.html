@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -115,7 +124,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s37-銷魂蝕骨">銷魂蝕骨</h3>
 <p>現在你造成的魅惑點數同時具有C級詛咒效果，這意味着只有同時免疫心靈和詛咒的目標才能夠免疫你造成的魅惑點數。現在，你對目標造成傷害時可以選擇不造成傷害，而是對目標造成你傳奇風度*1點的魅惑點數，不可豁免，可以疊加。</p>
 <h3 id="s38-本相化形">本相化形</h3>
-<p>你可以隨時以一個移動動作在本相和人身之間相互切換。<br>體積不足5的本相提升到5，因此如果你選擇的本相爲蚊子，則你的本相將是一隻體積5的蚊子。體積超過5的存在，則僅在畫面效果上，視你的種族獲得不同的體積（比如一條蟒蛇的體積能夠達到10或者15，藍鯨的體積能夠達到100），但是並不會獲得體積帶來的相應的好處或者壞處，僅僅是外形上的變化。<br>變爲本相之後，如果環境不適合生存（比如鯨魚出現在了地上，蚊子、鳥類出現在了水裏），則你每回合失去一個移動動作。<br>變化本相之後，將不能穿戴和你此時的狀態不相符的武器、裝備，比如一隻蚊子無法持握專門爲人類打造的武器，也無法穿戴專門爲人類準備的盔甲，但是靈長類動物（猴子、猩猩、狒狒等）不在此列。<br>你獲得相應的傷害爲3L、2破甲，具備【魔法】特性的天生武器，比如猛獸的牙齒、利爪，鳥類的喙和爪子，蟲類的口器和武器（比如螳螂的爪子，獨角仙的獨角），草食性動物的蹄子和角，植物的樹枝、葉片等。</p>
+<p>你可以隨時以一個移動動作在本相和人身之間相互切換。<br>體積不足5的本相提升到5，因此如果你選擇的本相爲蚊子，則你的本相將是一隻體積5的蚊子。體積超過5的存在，則僅在畫面效果上，視你的種族獲得不同的體積（比如一條蟒蛇的體積能夠達到10或者15，藍鯨的體積能夠達到100），但是並不會獲得體積帶來的相應的好處或者壞處，僅僅是外形上的變化。<br>變爲本相之後，如果環境不適合生存（比如鯨魚出現在了地上，蚊子、鳥類出現在了水裏），則你每回合失去一個移動動作。<br>變化本相之後，將不能穿戴和你此時的狀態不相符的武器、裝備，比如一隻蚊子無法持握專門爲人類打造的武器，也無法穿戴專門爲人類準備的盔甲，但是靈長類動物（猴子、猩猩、狒狒等）不在此列。<br>你獲得相應的傷害爲3L、2破甲，具備<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性的天生武器，比如猛獸的牙齒、利爪，鳥類的喙和爪子，蟲類的口器和武器（比如螳螂的爪子，獨角仙的獨角），草食性動物的蹄子和角，植物的樹枝、葉片等。</p>
 <h2 id="s39-B級-妖族統領">B級：妖族統領</h2>
 <p>屬性：無<br>技能樹：無<br>特性：提升-妖族本相（四特性），大妖內丹（雙特性），本命神通，妖族基因（負特性）<br>特殊：由於沒有屬性，額外獲得兩個特性。由於沒有技能樹，額外獲得一個特性<br>描述：好了好了，現在在西遊記裏你已經是一方洞主的級別了，可以做個草頭王，但是別說猴子和老豬，沙和尚都能生撕了你。</p>
 <h3 id="s40-提升-妖族本相">提升-妖族本相</h3>
@@ -145,7 +154,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s52-本命神通">本命神通</h3>
 <p>你從下列能力中選擇一項作爲你的本命神通，你可以隨時支付C+1000點再獲得一項本命神通：</p>
 <h3 id="s53-鋼鐵肌膚">鋼鐵肌膚</h3>
-<p>你增加相當於你血統等級*2點天生防禦。並且你的肉體獲得【防彈】特性。</p>
+<p>你增加相當於你血統等級*2點天生防禦。並且你的肉體獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性。</p>
 <h3 id="s54-極速癒合">極速癒合</h3>
 <p>你獲得快療1，若你爲耐力型，則你C級獲得的快速醫療增加1點，並改爲再生。同時，你的自然恢復速度翻倍，並且短休息時間縮短至10分鐘。</p>
 <h3 id="s55-迅風之力">迅風之力</h3>
@@ -153,9 +162,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s56-內壯">內壯</h3>
 <p>你選擇一個通用能量池，使其上限提高其一項關鍵屬性上的傳奇屬性*5點。</p>
 <h3 id="s57-本命武器">本命武器</h3>
-<p>你在基礎冷兵器模板中選擇一種武器，使其獲得【魔法】【認主】特性，並且你每有1點傳奇主屬性（基於你的妖族強化類型，如力量型就是力量，敏捷型就是敏捷，耐力型就是耐力，風度型就是風度，魅惑型則再風度和操控中任選。）則該武器的武器傷害提升1點。使用該武器進行攻擊時你獲得本血統等級/點內在加值。這視爲你把自己原形本相的一部分煉製成了武器，並可以爲其自由命名，本命武器的招式適性等同於本血統等級。</p>
+<p>你在基礎冷兵器模板中選擇一種武器，使其獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性，並且你每有1點傳奇主屬性（基於你的妖族強化類型，如力量型就是力量，敏捷型就是敏捷，耐力型就是耐力，風度型就是風度，魅惑型則再風度和操控中任選。）則該武器的武器傷害提升1點。使用該武器進行攻擊時你獲得本血統等級/點內在加值。這視爲你把自己原形本相的一部分煉製成了武器，並可以爲其自由命名，本命武器的招式適性等同於本血統等級。</p>
 <h3 id="s58-本命護甲">本命護甲</h3>
-<p>你把自己本相的羽毛、毛皮煉製成了一件護甲，該護甲擁有【防彈】【防能量武器】特性，你每有1點傳奇主屬性（基於你的妖族強化類型，如力量型就是力量，敏捷型就是敏捷，耐力型就是耐力，風度型就是風度，魅惑型則再風度和操控中任選。）則該盔甲防禦提高2點。</p>
+<p>你把自己本相的羽毛、毛皮煉製成了一件護甲，該護甲擁有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性，你每有1點傳奇主屬性（基於你的妖族強化類型，如力量型就是力量，敏捷型就是敏捷，耐力型就是耐力，風度型就是風度，魅惑型則再風度和操控中任選。）則該盔甲防禦提高2點。</p>
 <h2 id="s59-A級-妖王">A級：妖王</h2>
 <p>屬性：無<br>技能樹：無<br>特性：提升-妖族本相（四特性），妖王神通（三特性），妖族基因（負特性）<br>特殊：由於沒有技能樹，額外獲得一個特性。由於沒有屬性，額外獲得兩個特性。<br>描述：現在你已經是真正的妖王了，大約是黑熊精的級別。不過你別以爲自己能和猴子較勁，他認真起來還是能夠一棒子敲死你，老豬倒是需要三五耙子才能弄死你。</p>
 <h3 id="s60-提升-妖族本相">提升-妖族本相</h3>
@@ -214,6 +223,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你的美麗顛倒衆生，在任何存在眼中你都是最美麗的存在，現在你可以消耗一個標準動作以風度/操控取高+交際進行檢定，任何可以看到你的存在以意志進行豁免，若其失敗，每有5點失敗數，則其獲得1點崇拜點數。</p>
 <h3 id="s87-大聖之威">大聖之威</h3>
 <p>妖族大聖，天上地下，舉世無雙，天地滅而我不滅。你獲得0級神格，並不再被視爲凡物，你每擊殺一個敵對神明且對方神格高於你，則可以使你的神格提升一級，並可以選擇獲得其一個神職，每個敵對神明只能觸發本效果一次。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

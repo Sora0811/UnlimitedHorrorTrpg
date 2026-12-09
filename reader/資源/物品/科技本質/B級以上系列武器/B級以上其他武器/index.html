@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -51,7 +60,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>耗能：本武器平時體積爲 1 ，花費一個迅捷動作啓動，本武器使用大型能量電池供能，一枚大型能量電池可以戰鬥 10 分鐘，更換電池是一個移動動作，若沒有電力則無法啓動，失去武器基本屬性，武器特殊屬性，以及非“耗能”以外所有特性。</p>
 <hr>
 <h2 id="s6-衝雷拐">衝雷拐</h2>
-<p>本質：科技本質<br>價格：B+3000<br>分類：短棍<br>體積：1<br>描述：裝設電氣裝置的雙柺，是古老武術與未來科技相結合的產物。能以之擊、挑、甩、衝、側避回擊，更能召喚雷電殺傷敵人。<br>武器基本屬性：武器傷害 11L ，【 8 加骰】<br>武器特殊屬性：【擊飛】【格擋】</p>
+<p>本質：科技本質<br>價格：B+3000<br>分類：短棍<br>體積：1<br>描述：裝設電氣裝置的雙柺，是古老武術與未來科技相結合的產物。能以之擊、挑、甩、衝、側避回擊，更能召喚雷電殺傷敵人。<br>武器基本屬性：武器傷害 11L ，【 8 加骰】<br>武器特殊屬性：<span class="tref" data-t="擊飛" data-v="" role="button" tabindex="0">擊飛</span><span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span></p>
 <h3 id="s7-成對">成對</h3>
 <p>本武器是兩把，必須雙手各持一把纔可以使用，若失去一把，則失去本武器的所有特性。若遺失一把，在主神空間可以花費 C+1500 購買回來。</p>
 <h3 id="s8-雙重防禦">雙重防禦</h3>
@@ -64,7 +73,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>當你使用衝雷拐進行衝鋒時，你可以消耗 1 點意志，化爲雷光向前突進。若如此做，你本次衝鋒無視困難地形和體積小於你自身體積一半的障礙物。並且可以將防禦減低到 0 以下仍繼續衝鋒以換取 DP （這可能會讓你的防禦變爲負數），但總加值仍然不能超過力量值。同時你的本次衝鋒可以攻擊所有位於你移動路線內的敵人。當你的衝鋒動作完畢後，仍然位於衝鋒路線中你觸及範圍內的所有敵人將會受到天雷攻擊，天雷的傷害爲你感知值 /2 的雷電傷害，反射豁免，你本次衝鋒攻擊每造成 1 點傷害，則目標的反射豁免失去 1DP 。</p>
 <hr>
 <h2 id="s12-冰凍脈衝槍">冰凍脈衝槍</h2>
-<p>本質：科技本質<br>價格：B+3000<br>分類：噴射器<br>體積：4<br>前提：需求力量 7<br>描述：由“急凍人”維克多・弗萊斯製作的大型冰凍脈衝槍械，雖然造型老套，佔地龐大且沉重，但是一直作爲急凍人對抗蝙蝠俠的主要武器最大的原因就是因爲它無可匹敵的威力。它的外形類似於一個大型雙手火箭筒，上面有一圈一圈的加速環。<br>武器基本屬性：武器傷害 16L ，基本射程 200 米，裝彈量 10<br>武器特殊屬性：【能量武器】【雙手】</p>
+<p>本質：科技本質<br>價格：B+3000<br>分類：噴射器<br>體積：4<br>前提：需求力量 7<br>描述：由“急凍人”維克多・弗萊斯製作的大型冰凍脈衝槍械，雖然造型老套，佔地龐大且沉重，但是一直作爲急凍人對抗蝙蝠俠的主要武器最大的原因就是因爲它無可匹敵的威力。它的外形類似於一個大型雙手火箭筒，上面有一圈一圈的加速環。<br>武器基本屬性：武器傷害 16L ，基本射程 200 米，裝彈量 10<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span></p>
 <h3 id="s13-寒冰武器">寒冰武器</h3>
 <p>本武器造成的傷害爲寒冰嚴重傷害。</p>
 <h3 id="s14-冰封一切">冰封一切</h3>
@@ -72,9 +81,55 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s15-惡寒">惡寒</h3>
 <p>當本武器攻擊的目標身上有凍結點數時，造成傷害中等於目標凍結點數的傷害轉爲惡性傷害。</p>
 <h3 id="s16-光寒">光寒</h3>
-<p>雖然本武器造成的傷害爲寒冰嚴重傷害，但是目標必須同時具備光能抗力和寒冰抗力纔可以減免本武器造成的寒冰傷害，同時這不意味着本武器造成的傷害爲光能傷害。在擊破【防能量武器】特性上，視爲破甲 8.</p>
+<p>雖然本武器造成的傷害爲寒冰嚴重傷害，但是目標必須同時具備光能抗力和寒冰抗力纔可以減免本武器造成的寒冰傷害，同時這不意味着本武器造成的傷害爲光能傷害。在擊破<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性上，視爲破甲 8.</p>
 <p>能耗：本武器使用大型能量電池供能，一枚大型能量電池可以發射 10 發，更換電池是一個整輪動作。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

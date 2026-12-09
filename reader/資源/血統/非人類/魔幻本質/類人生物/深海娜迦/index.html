@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -43,7 +52,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s2-D-級">D 級</h2>
 <p>屬性：力量 +2 ，耐力 +1 ，敏捷 +1<br>能量池：無<br>特性：四臂（雙特性），蛇化身軀（雙正特性一負特性）<br>技能樹：開啓 D 級娜迦軍用戰術技能樹<br>描述：你的皮膚轉化爲深青色的鱗片，你的頭髮轉化爲拇指粗細的角質觸鬚，你失去了雙腿，取而代之的是一條長長的蛇尾巴，好消息是，你還保留着人類的生殖器，它們平時被鱗片遮蓋着，大多數人類在看到你時會下意識認爲你是黑暗邪惡的。<br>特殊：由於沒有能量池，額外獲得 1 個特性。</p>
 <h3 id="s3-四臂">四臂</h3>
-<p>你在肋下又長出了兩條胳膊，你可以用多條手臂來持握一把武器，除了最開始的兩隻手臂外，你每用一條手臂來協助持握，在計算使用該武器的力量需求時便視作你的力量比原本要高 2 點。<br>此外，你在宣言格擋時可以加入額外的手臂來進行格擋，除了最開始的兩隻手臂，你每增加一條手臂，便可使你在防禦上增加 2 點格擋加值，如果額外的手臂持有帶【格擋】特性的武器，則該武器的【格擋】特性亦可生效，每多使用一條額外的手臂進行格擋，便需要額外支付 1 點意志力。</p>
+<p>你在肋下又長出了兩條胳膊，你可以用多條手臂來持握一把武器，除了最開始的兩隻手臂外，你每用一條手臂來協助持握，在計算使用該武器的力量需求時便視作你的力量比原本要高 2 點。<br>此外，你在宣言格擋時可以加入額外的手臂來進行格擋，除了最開始的兩隻手臂，你每增加一條手臂，便可使你在防禦上增加 2 點格擋加值，如果額外的手臂持有帶<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性的武器，則該武器的<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性亦可生效，每多使用一條額外的手臂進行格擋，便需要額外支付 1 點意志力。</p>
 <h3 id="s4-蛇化身軀">蛇化身軀</h3>
 <p>你失去鞋襪位，但你獲得了水下呼吸能力和等同於基礎陸行速度的游泳速度，這在水下視爲機動性完美的飛行能力。此外，你獲得黑暗視覺。</p>
 <h2 id="s5-C-級">C 級</h2>
@@ -94,6 +103,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s29-A-級娜迦軍用戰術">A 級娜迦軍用戰術</h2>
 <h3 id="s30-劍式-至高迴旋舞">劍式·至高迴旋舞</h3>
 <p>價格：A+4000<br>動作：整輪動作<br>能耗：無<br>射程：接觸<br>目標：多個目標<br>範圍：無<br>持續：立即<br>效果：消耗一個整輪動作，對你觸及範圍內的所有單位分別進行等同於你最大攻擊次數一半（向下取整） *1 次近戰白刃攻擊（如果持有兩把武器，那麼最大攻擊次數爲 2 次，如果持有四把武器，那麼最大攻擊次數爲 4 次，以此類推），這些次攻擊不被視爲一次攻擊；然後如若這些攻擊中的一次攻擊成功造成傷害，則你的基礎防禦增加相當於該次傷害的數值，並且你進行了白刃格擋。<br>如果你掌握“劍式·攻擊預設”招式，則你可以在施展本招式時將設置了攻擊預設的手臂排除在外，這會讓你失去等同於設置了“攻擊預設”的手臂的攻擊次數，但你的“攻擊預設”不會被打斷。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -83,7 +92,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>專業：詛咒<br>威力：2<br>價格：D+500<br>動作：標準<br>能耗：1<br>成分：語言<br>射程：10 米 <em> 智力 </em> 威力值<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：凡人，你的軀體將獲得自由，皮膚與骨骼各種獲得應有的姿態，不再屈從於你的束縛。<br>效果：你進行一個施法檢定，造成等同於成功數褻瀆傷害，強韌豁免，若目標死於該褻瀆傷害，則會留下完整的皮膚與骨骼。<br>研發：若本法術研發至 C 級，則你可以額外消耗 2 點魔力，你可以選擇不造成傷害，而造成等同於成功數的肢體妨害效果，強韌豁免。<br>異化</p>
 <p>專業：詛咒<br>威力：2<br>價格：D+500<br>動作：標準<br>能耗：1<br>成分：語言<br>射程：10 米 <em> 智力 </em> 威力值<br>目標：一個目標<br>範圍：無<br>持續：1 輪 * 成功數<br>描述：我命令你的軀體開始增長，開始變異。<br>效果：你進行一個施法檢定，目標意志豁免，若你勝出，則你可以令皮膚表面異化出一張嘴，每有 5 個勝出數，它將回答你一個該目標所知的問題，這視爲他的軀體背叛了他的意志，這張嘴在回答完問題後會立即消失。<br>你也可以對自己施展這一項能力，視爲你多出了一張可以說話的嘴，例如當你被割掉舌頭後，你可用對自己施展該法術，來補足施法中的語言成分。<br>貪婪</p>
 <p>專業：變化<br>威力：2<br>價格：D+500<br>動作：標準動作<br>能耗：1<br>成分：語言<br>射程：無<br>目標：自身<br>範圍：無<br>持續：1 分鐘 * 成功數<br>效果：你詛咒自己瞳孔之中再生一瞳。<br>效果：你的視距變爲原來的二倍。<br>增幅：每當你的施法者等級提升 1 級，則可以額外消耗 2 點魔力，使視距再增加 1 倍。<br>憤怒</p>
-<p>專業：詛咒<br>威力：2<br>價格：D+500<br>動作：標準<br>能耗：1<br>成分：語言、姿勢<br>射程：10 米 <em> 智力 </em> 威力值<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：惹怒一個咒術師可不是個好選擇，你會死在今夜，沒人能救得了你。<br>效果：殷紅色的火焰從他皮膚上升起，燃盡他的生命，你以施法骰進行一次遠程攻擊檢定，武器傷害爲威力值，造成火焰或褻瀆傷害，由你自行選擇，具有【能量武器】特性<br>增幅：每當你的施法者等級提升 1 級，則可以額外消耗 2 點魔力，額外攻擊另外一個目標。</p>
+<p>專業：詛咒<br>威力：2<br>價格：D+500<br>動作：標準<br>能耗：1<br>成分：語言、姿勢<br>射程：10 米 <em> 智力 </em> 威力值<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：惹怒一個咒術師可不是個好選擇，你會死在今夜，沒人能救得了你。<br>效果：殷紅色的火焰從他皮膚上升起，燃盡他的生命，你以施法骰進行一次遠程攻擊檢定，武器傷害爲威力值，造成火焰或褻瀆傷害，由你自行選擇，具有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性<br>增幅：每當你的施法者等級提升 1 級，則可以額外消耗 2 點魔力，額外攻擊另外一個目標。</p>
 <h2 id="s21-C-級咒術技能樹">C 級咒術技能樹</h2>
 <p>靈魂分配</p>
 <p>專業：詛咒、防護<br>威力：4<br>價格：C+1000<br>動作：一小時<br>能耗：3<br>成分：語言、姿勢<br>射程：無<br>目標：自身<br>範圍：無<br>持續：見下<br>效果：你將生命本質本質注入某一臟器中（肝脾肺胃腎），然後將此臟器從你體內分割出來。你可以將該臟器放置在與你同一位面的任意地點，只要臟器未被破壞，對你除攻擊大腦以外的傷害均會有等同於威力值 / 向下轉化 1 級，精神傷害不受本影響。<br>臟器的生命值等於你的耐力值，一旦破壞，則本效果立即結束。<br>當你與本臟器不處於同一位面之後，該臟器立即視爲被破壞。<br>請注意，分離出來之後你將失去對應的效果，比如若你還需要呼吸，然後移除了肺，則你會進入窒息狀態。<br>修復本臟器相當於重新修復身體。<br>色慾</p>
@@ -93,6 +102,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>巫師塔</p>
 <p>專業：變化、結界<br>威力：6<br>價格：B+2000<br>動作：10 分鐘<br>能耗：每 1 小時支付 5 點魔力，若在戰鬥中改爲 1 輪支付 5 點魔力<br>成分：語言、姿勢<br>射程：無<br>目標：見下<br>範圍：見下<br>持續：永久<br>描述：你獲得了一個平日裏存在於靈界的巫師塔。<br>效果：你召喚一座巫師塔，進行一次施法檢定，巫師塔獲得等同於成功數的生命和你施法附加成功的硬度，巫師塔體積最小不低於 5 ，最大不超過 10 ，你可以乘坐其中，巫師塔具有等同於你基礎移動速度的飛行速度，機動性爲笨拙。你在巫師塔內視爲被全封閉，但你仍可以通過巫師塔觀察外界，或藉由巫師塔對外施法。巫師塔的防禦與你相同（但是無法進行格擋和全防禦）。<br>這個巫師塔只有你自己可以使用。<br>替身人偶</p>
 <p>專業：變化、詛咒、創造<br>威力：6<br>價格：B+2000<br>動作：6 小時<br>能耗：5<br>成分：語言、姿勢<br>射程：無<br>目標：自身<br>範圍：無<br>持續：1 小時 * 成功數<br>效果：你製造了一個替身人偶，在法術持續期間內，你獲得等同於威力值的傷害忽略，並且當你受到致死傷害時，將消耗掉這個人偶使你受到的該次無效化。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

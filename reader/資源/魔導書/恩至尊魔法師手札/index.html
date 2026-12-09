@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -72,12 +81,12 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s16-S">S</h4>
 <p>能量掠奪、時間操縱</p>
 <h5 id="s17-法陣煉成">法陣煉成</h5>
-<p>專業：創造<br>威力值：2<br>價格：D+500<br>動作：移動動作<br>能耗：1 點覺悟真氣<br>成份：姿勢、語言<br>射程：無<br>目標：自身<br>持續：一個場景<br>描述：通過魔力在手中煉成金色的法陣，法陣可以化爲各式武器。<br>效果：你可以用此法術製造出任何基礎近戰冷兵器列表中的武器，它的武器傷害爲威力值，擁有【魔法】特性。武器還擁有等於你的決心值的破甲和等於你沉着值的破魔，上限爲你決心的附加成功，該武器只能由你使用，一旦離手便會自動消解。<br>增幅：你的施法者等級每提升一級，你就可以額外支付 2 點覺悟真氣，使製成武器的破甲和破魔的上限增加 2 點。</p>
+<p>專業：創造<br>威力值：2<br>價格：D+500<br>動作：移動動作<br>能耗：1 點覺悟真氣<br>成份：姿勢、語言<br>射程：無<br>目標：自身<br>持續：一個場景<br>描述：通過魔力在手中煉成金色的法陣，法陣可以化爲各式武器。<br>效果：你可以用此法術製造出任何基礎近戰冷兵器列表中的武器，它的武器傷害爲威力值，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性。武器還擁有等於你的決心值的破甲和等於你沉着值的破魔，上限爲你決心的附加成功，該武器只能由你使用，一旦離手便會自動消解。<br>增幅：你的施法者等級每提升一級，你就可以額外支付 2 點覺悟真氣，使製成武器的破甲和破魔的上限增加 2 點。</p>
 <h6 id="s18-空間感知">空間感知</h6>
 <p>專業：預言<br>威力值：2<br>價格：D+500<br>動作：移動動作<br>能耗：1 點覺悟真氣<br>成份：語言<br>射程：無<br>目標：自身<br>持續：神祕學 *1 輪<br>描述：你可以感知空間的異常。<br>效果：法術持續時間內，你獲得等同於本法術等級的魔幻本質偵測能力，偵測範圍等同你的敏感範圍。<br>無盡迴廊</p>
 <p>關鍵詞：【空間】<br>專業：結界<br>威力值：4<br>價格：C+1000<br>動作：標準動作<br>能耗：3 點覺悟真氣<br>成份：姿勢、語言<br>射程：決心值 *1 米<br>目標：一個目標<br>持續：神祕學附加成功數 *1 輪<br>描述：你將一個目標周圍的空間固化，對方無論如何行動都只是在原地奔跑。<br>效果：你只能對站立在地面的目標施展此法術，進行一個施法檢定，與目標意志檢定進行對抗，若對方失敗，則對方無法移動位置，但若對方透過傳送形式（包括但不限於“次元支配”、“謝公屐”等）離開原地，則法術效果自動解除。</p>
 <h6 id="s19-靈魂出竅">靈魂出竅</h6>
-<p>專業：變化<br>威力值：4<br>價格：C+1000<br>動作：10 分鐘<br>能耗：3 點覺悟真氣<br>成份：無<br>射程：無<br>目標：自身<br>持續：1 分鐘 <em> 成功數 </em> 威力值<br>描述：你將自己的肉身留在原地，靈魂出竅。<br>效果：法術持續期間，你失去基礎速度並獲得等額的飛行速度，機動性完美，你像靈體一樣免疫普通物理攻擊，並有一半機會免疫魔法武器的物理攻擊，你可以如同靈體一般隱身，在偵查上視爲等同於本法術等級的魔幻本質反偵測能力，除此之外你不會獲得靈體的其他好處。<br>針對於某些直接可以看到靈體的能力，該隱形直接無效，並不按照偵測與反偵察規則對抗，並且所有對靈體起效的能力都會對靈魂狀態的你產生影響。（包括但不限於【幽冥】特性、“靈火”等。）<br>你的肉體視爲無助狀態，你可以在肉身周圍 5 米的範圍內使用反射動作解除法術並回歸你的肉身。若法術持續時間結束時你仍未迴歸肉身，你的靈魂會被強制拉回肉身，你的靈魂與肉身之間最短距離每有一米，你便需要承受 1 點無法豁免的嚴重傷害。<br>同時，由於靈體脫離了身體，你失去開啓基因鎖的機會。<br>法術持續期間，靈魂受到的傷害會轉移至肉身身上，這意味着範圍攻擊可能會對你造成二次傷害。<br>當肉身死亡時，靈魂也會同時死亡。</p>
+<p>專業：變化<br>威力值：4<br>價格：C+1000<br>動作：10 分鐘<br>能耗：3 點覺悟真氣<br>成份：無<br>射程：無<br>目標：自身<br>持續：1 分鐘 <em> 成功數 </em> 威力值<br>描述：你將自己的肉身留在原地，靈魂出竅。<br>效果：法術持續期間，你失去基礎速度並獲得等額的飛行速度，機動性完美，你像靈體一樣免疫普通物理攻擊，並有一半機會免疫魔法武器的物理攻擊，你可以如同靈體一般隱身，在偵查上視爲等同於本法術等級的魔幻本質反偵測能力，除此之外你不會獲得靈體的其他好處。<br>針對於某些直接可以看到靈體的能力，該隱形直接無效，並不按照偵測與反偵察規則對抗，並且所有對靈體起效的能力都會對靈魂狀態的你產生影響。（包括但不限於<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性、“靈火”等。）<br>你的肉體視爲無助狀態，你可以在肉身周圍 5 米的範圍內使用反射動作解除法術並回歸你的肉身。若法術持續時間結束時你仍未迴歸肉身，你的靈魂會被強制拉回肉身，你的靈魂與肉身之間最短距離每有一米，你便需要承受 1 點無法豁免的嚴重傷害。<br>同時，由於靈體脫離了身體，你失去開啓基因鎖的機會。<br>法術持續期間，靈魂受到的傷害會轉移至肉身身上，這意味着範圍攻擊可能會對你造成二次傷害。<br>當肉身死亡時，靈魂也會同時死亡。</p>
 <h6 id="s20-空間方向置換">空間方向置換</h6>
 <p>專業：結界<br>威力值：6<br>價格：B+3000<br>動作：整輪動作<br>能耗：5 點覺悟真氣<br>成份：姿勢、語言<br>射程：決心 *100 米<br>目標：威力值 *1 個目標<br>持續：1 輪 <em> 成功數 </em> 威力值<br>描述：你透過魔法的力量擾亂對手與重力的關聯，使其難以自控。<br>效果：你可以選擇射程內的最多不超過法術威力值 *1 個目標，所有你選擇的目標需要進行一次意志檢定對抗你的施法骰，若對方失敗，則你可以選擇一個方向，每次輪到對方行動時對方會以每輪 200 米的速度朝你選擇的方向“墜落”，若在“墜落”途中被任何障礙物所阻攔，則如同從高處掉下一般正常計算墜落傷害，法術持續期間你可以每輪以一個移動動作重新選擇方向。<br>若目標沒有完美機動性的飛行速度或懸浮能力，則其在未被障礙物阻攔前皆視爲措手不及狀態，該措手不及等級等同於本法術等級。<br>受影響的目標每輪行動時都可以重新進行一次意志檢定與你進行對抗，你沿用之前的結果作爲 DC ，每次對抗都會使 DC 下降 2 點。<br>擁有完美機動性飛行能力、懸浮能力或能夠免疫重力影響的目標不受此法術影響。</p>
 <h6 id="s21-界門">界門</h6>
@@ -103,6 +112,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <li>5. 使一個目標再次受到其上一輪時承受的所有不良狀態點數，以此法承受的不良狀態點數可疊加。</li>
 </ul>
 <p>6. 使一個目標的肉體與其身上物品的時間加速流動，最多增加 [ 神祕學等級 <em> 威力值 </em>1 年 ] ，這可能會導致某些物品被風化或失去其內在的能量和效果，某些擁有持續時間的法術 / 招式效果消失，也可能會導致某些生物的年齡增長而壽盡死亡。特殊的，這不會導致目標記憶增加或減少。<br>受影響的目標可以以一個意志檢定與你的施法檢定進行對抗，若目標成功，則不會受本法術影響。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -42,16 +51,62 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>惡靈騎士強化</p>
 <p>本質：特異本質<br>價格：B+3600<br>屬性：決心 +4 力量 +4 耐力 +3<br>特性：復仇天使（正負特性） 地獄騎士 煉獄活力 審判之眼 地獄之火（雙特性）<br>特殊：一次性血統，額外獲得兩個特性，由於沒有技能樹，額外再獲得 1 個特性。</p>
 <h2 id="s2-復仇天使">復仇天使</h2>
-<p>作爲被放逐的天使，惡靈騎士同時具有光與暗的特性。在判定血統時，惡靈騎士視爲同時具有光明生物和黑暗生物類別，這意味着惡靈騎士承受光明生物和黑暗生物帶來的負面效果。但是其又不是真正的光明生物和黑暗生物，因此無法強化光明生物和黑暗生物相關的能力，同時也無法通過其他能力變爲光明生物和黑暗生物，一旦獲得則直接爆體而亡。惡靈騎士的任何攻擊皆獲得【神聖】與【褻瀆】特性，並且其意志和強韌檢定中獲得 6DP 神聖加值以及 6DP 褻瀆加值。</p>
+<p>作爲被放逐的天使，惡靈騎士同時具有光與暗的特性。在判定血統時，惡靈騎士視爲同時具有光明生物和黑暗生物類別，這意味着惡靈騎士承受光明生物和黑暗生物帶來的負面效果。但是其又不是真正的光明生物和黑暗生物，因此無法強化光明生物和黑暗生物相關的能力，同時也無法通過其他能力變爲光明生物和黑暗生物，一旦獲得則直接爆體而亡。惡靈騎士的任何攻擊皆獲得<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span>與<span class="tref" data-t="褻瀆" data-v="" role="button" tabindex="0">褻瀆</span>特性，並且其意志和強韌檢定中獲得 6DP 神聖加值以及 6DP 褻瀆加值。</p>
 <h2 id="s3-地獄騎士">地獄騎士</h2>
-<p>惡靈騎士是出色的騎手和駕駛者。角色在進行駕駛相關檢定時獲得 6DP 內在加值。<br>惡靈騎士可以通過 1 小時的儀式，將總體積不超過自身意志值 *2 的機械類載具與自己進行靈魂綁定，被綁定的載具本質變爲特異本質，並且針對惡靈騎士獲得【認主】特性。<br>綁定的載具平時藏於一個特殊位面內，角色可通過一個自由動作召喚靜止狀態載具出現在角色身邊（會受到空間大小限制），或在保持接觸的情況下，通過自由動作遣散空載載具。<br>綁定後的載具可通過惡靈騎士的意識進行操作，這意味着角色可以遠程遙控載具，但是規則如同一般操作一樣，其有效操作距離相當於角色的感知 / 公里範圍。若超過範圍，則該載具自動返回特殊位面中。<br>需要注意的是，角色無法與載具感知相連，所以一旦載具離開角色的感知範圍後，角色將無法確定載具的動向，情況和位置。<br>角色同一時間只能綁定一個載具，綁定新的將解除舊有的。</p>
+<p>惡靈騎士是出色的騎手和駕駛者。角色在進行駕駛相關檢定時獲得 6DP 內在加值。<br>惡靈騎士可以通過 1 小時的儀式，將總體積不超過自身意志值 *2 的機械類載具與自己進行靈魂綁定，被綁定的載具本質變爲特異本質，並且針對惡靈騎士獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。<br>綁定的載具平時藏於一個特殊位面內，角色可通過一個自由動作召喚靜止狀態載具出現在角色身邊（會受到空間大小限制），或在保持接觸的情況下，通過自由動作遣散空載載具。<br>綁定後的載具可通過惡靈騎士的意識進行操作，這意味着角色可以遠程遙控載具，但是規則如同一般操作一樣，其有效操作距離相當於角色的感知 / 公里範圍。若超過範圍，則該載具自動返回特殊位面中。<br>需要注意的是，角色無法與載具感知相連，所以一旦載具離開角色的感知範圍後，角色將無法確定載具的動向，情況和位置。<br>角色同一時間只能綁定一個載具，綁定新的將解除舊有的。</p>
 <h2 id="s4-煉獄活力">煉獄活力</h2>
 <p>因爲來自下界的“祝福”，陰影中的惡靈騎士異常強大。在非日光直射情況下，惡靈騎士將自動展露出燃火顱骨的真容。真容狀態下，角色獲得2點快速醫療，並且可以使用“地獄之火”與“審判之眼”，角色可通過每輪消耗一個自由動作維持壓制真容。</p>
 <h2 id="s5-審判之眼">審判之眼</h2>
 <p>惡靈騎士的眼睛能洞悉靈魂並將之撕裂。角色獲得黑暗視覺與靈視。並且角色可以以一個標準動作，選擇一個敏感範圍內的目標，雙方以意志對抗，若目標失敗，則受到失敗數的恐懼點數，可以疊加。</p>
 <h2 id="s6-地獄之火">地獄之火</h2>
-<p>下層界的烈火永不停息的奔流在惡靈騎士體內。通過一個自由動作，角色可以將地獄烈焰包覆自身。在烈焰覆體狀態下，角色的所有近戰物理傷害造成的傷害變爲精神傷害，並且額外獲得【魔法】【幽冥】特性。若目標受到傷害，則同時受到等額的劇痛點數，強韌豁免。<br>角色也可以將地獄之火作爲投擲武器使用，基本射程相當於角色的意志值 *10 米，武器傷害爲角色決心值的一半，造成精神傷害，獲得【魔法】【幽冥】特性。若目標受到傷害，則同時受到等額的劇痛點數，強韌豁免。</p>
+<p>下層界的烈火永不停息的奔流在惡靈騎士體內。通過一個自由動作，角色可以將地獄烈焰包覆自身。在烈焰覆體狀態下，角色的所有近戰物理傷害造成的傷害變爲精神傷害，並且額外獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。若目標受到傷害，則同時受到等額的劇痛點數，強韌豁免。<br>角色也可以將地獄之火作爲投擲武器使用，基本射程相當於角色的意志值 *10 米，武器傷害爲角色決心值的一半，造成精神傷害，獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。若目標受到傷害，則同時受到等額的劇痛點數，強韌豁免。</p>
 <p>特殊：角色手持的近戰武器，以及所綁定的載具皆可獲得地獄之火的影響。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

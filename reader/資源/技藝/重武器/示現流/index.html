@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -42,7 +51,53 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：D + 500<br>前置：精通先攻 2<br>描述：超級機器人大戰中，曾伽 ・ 宗博魯特使用的招式，因此戰鬥機器人也可以使用（此時攻擊檢定更換爲機甲的）。<br>示現流講究先於敵人拔刀。<br>只有分類爲刀 / 劍的武器可以使用示現流。</p>
 <p>效果：你的白刃或駕駛提升一級，最高到 5. 你的先攻 +2.</p>
 <h2 id="s2-技能樹">技能樹</h2>
-<p>斬艦刀 ・ 電光石火 D+500 雖然名字叫做斬艦刀 ・ 電光石火，其實使用其他分類爲刀或者劍的武器也能使用。 標準動作使用，進行一次白刃近戰攻擊檢定，使出電光石火的一擊，對此次攻擊，這視爲 D 級的措手不及。同時你的先攻提升 4 點，持續一輪，這會影響你下一輪的行動順序。<br>斬艦刀 ・ 大車輪 C+1000 標準動作使用，將手中的武器丟出去，此時武器視爲投擲武器，使用白刃代替投擲進行一次投擲攻擊。武器旋轉呼嘯的飛向敵方，基本投擲距離 100 米，具有【威猛 6 】。下輪你會和開始時，武器會回到你的手上。如果載具使用此招式，則在攻擊檢定上獲得 4DP 招式加值。<br>斬艦刀 ・ 雷光斬 C+2000 整輪動作使用，進行一次衝鋒攻擊，此次攻擊中你獲得飛行效果，機動性良好，且可以曲線衝鋒。此次攻擊額外具有 6 點速度加值，造成傷害後，對方可以使用反射動作，進行一次反射檢定並進行一次移動（若如此做，下回合無法再進行移動，但是依然保有移動動作），減免造成的傷害。<br>斬艦刀 ・ 雲耀的太刀 B+4000 前置：武器斬艦刀 標準動作使用，選擇一名敵人，額外增加相當於該敵人體積的 DP ，然後對目標進行從上到下進行一刀兩斷的攻擊。對目標以及攻擊直線（斬艦刀體積 / 米）上的角色造成範圍傷害，除攻擊目標以外的角色可進行反射豁免降低傷害，此次攻擊會將敵人從頭到腳劈成兩半，因此可以視爲對頭部進行攻擊，並且忽略頭部特殊部位減值，並且忽略 6 點任意類型傷害減免、傷害抵消或傷害吸收。</p>
+<p>斬艦刀 ・ 電光石火 D+500 雖然名字叫做斬艦刀 ・ 電光石火，其實使用其他分類爲刀或者劍的武器也能使用。 標準動作使用，進行一次白刃近戰攻擊檢定，使出電光石火的一擊，對此次攻擊，這視爲 D 級的措手不及。同時你的先攻提升 4 點，持續一輪，這會影響你下一輪的行動順序。<br>斬艦刀 ・ 大車輪 C+1000 標準動作使用，將手中的武器丟出去，此時武器視爲投擲武器，使用白刃代替投擲進行一次投擲攻擊。武器旋轉呼嘯的飛向敵方，基本投擲距離 100 米，具有<span class="tref" data-t="威猛" data-v="6" role="button" tabindex="0">威猛 6</span>。下輪你會和開始時，武器會回到你的手上。如果載具使用此招式，則在攻擊檢定上獲得 4DP 招式加值。<br>斬艦刀 ・ 雷光斬 C+2000 整輪動作使用，進行一次衝鋒攻擊，此次攻擊中你獲得飛行效果，機動性良好，且可以曲線衝鋒。此次攻擊額外具有 6 點速度加值，造成傷害後，對方可以使用反射動作，進行一次反射檢定並進行一次移動（若如此做，下回合無法再進行移動，但是依然保有移動動作），減免造成的傷害。<br>斬艦刀 ・ 雲耀的太刀 B+4000 前置：武器斬艦刀 標準動作使用，選擇一名敵人，額外增加相當於該敵人體積的 DP ，然後對目標進行從上到下進行一刀兩斷的攻擊。對目標以及攻擊直線（斬艦刀體積 / 米）上的角色造成範圍傷害，除攻擊目標以外的角色可進行反射豁免降低傷害，此次攻擊會將敵人從頭到腳劈成兩半，因此可以視爲對頭部進行攻擊，並且忽略頭部特殊部位減值，並且忽略 6 點任意類型傷害減免、傷害抵消或傷害吸收。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

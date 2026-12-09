@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -51,7 +60,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s6-B級-告死鴉">B級：告死鴉</h2>
 <p>屬性：感知+4，耐力+4<br>技能樹：開啓B級告死鴉技能樹<br>特性：水銀之血（五特性），寒冷易傷（負特性），金屬過敏（負特性）<br>特殊：無<br>描述：你被舉行了注銀儀式，在水銀所制的荊棘纏繞的華貴座椅上，加熱的水銀荊棘纏繞，沿着皮膚被劃破的裂口收緊入體內，血液沿着中空的柔軟荊棘流入座椅後方，水銀蒸汽溫和的注入了你的血管，代替了血液的空缺.略微的高溫將藤蔓軟化，座椅向後躺平，這時，你大約已經死了.<br>一個巨大的，刻滿防腐符文的水晶罩子將你扣住，填滿水銀，封口，放入棺材.<br>你的靈魂變得沉重，而無法升入天堂.<br>然後，長眠導師復活了你―――<br>歡迎，新的告死鴉.<br>水銀在更高的層面上代表着意志.<br>你獲得一副半亡靈的軀體，但這裏的亡靈指的並非是那些骯髒的低等野獸，而是繼承了蒼銀榮光的守護者，在戰場上提着頭怒吼着衝鋒的不滅戰魂.你的身軀一部分可以完全化爲祝福聖銀，任意部分都可以變形，甚至在體外構成簡單的形狀，但變形而成的那部分外表總是流動的銀灰色。<br>然而，現在的你甚至比一個火元素更畏懼寒冷，並對金屬嚴重過敏――也許你該考慮一下僞鐵武器？</p>
 <h3 id="s7-水銀之血">水銀之血</h3>
-<p>現在你可以不喫不喝不睡不呼吸，並且不會因傷勢嚴重而昏迷。你免疫等同於本血統等級的毒素與疾病效果。<br>此外，你開啓一個名爲水銀槽的刻度，水銀槽上限等同於你的感知+耐力值。在非戰鬥場景中，你每輪行動開始時水銀槽都會自動增加不超過你的傳奇耐力<em>1點；在戰鬥場景中，每輪一次，你可以花費自由動作對自己造成不超過你傳奇耐力</em>1點不可避免的嚴重傷害並獲得等額的水銀槽刻度。<br>只要水銀槽不爲空，你便會獲得3DR/鈍擊與2點再生，該再生能力可以以1/4的速度來恢復惡性傷害（即每兩輪便可以通過本再生恢復1點惡性傷害），你每以該再生恢復自身1點嚴重傷害便會消耗1點水銀值，每以該再生恢復自身1點惡性傷害會消耗2點水銀值，你可以花費自由動作開啓或關閉本再生能力。<br>你無法進行任何基於肉體的改造和強化，若你在此之前已經擁有對應的改造或兌換，則其立刻失去所有效果，但仍會佔據你對應的模版位置。<br>不過，你獲得了名爲“聖銀武裝”的能力：你可以花費一個移動動作獲得一把基礎近戰冷兵器列表中的武器，你可以在不使用任何肢體持握該武器的情況下仍如同你正持握該武器一般使用它，該武器免疫擊落武器與擊破武器，武器傷害提升本血統等級<em>2L並獲得【魔法】【神聖】【幽冥】特性，該武器的持續時間爲永久，消解該武器是一個移動動作，你同一時間能夠以此法獲得多把基礎近戰冷兵器列表中的武器，但每把武器持續期間都會佔用你等同於該武器體積</em>5點水銀槽上限。<br>這在畫面效果上表現爲你可以將身體任意一部分化作流着銀灰色光芒的武器。</p>
+<p>現在你可以不喫不喝不睡不呼吸，並且不會因傷勢嚴重而昏迷。你免疫等同於本血統等級的毒素與疾病效果。<br>此外，你開啓一個名爲水銀槽的刻度，水銀槽上限等同於你的感知+耐力值。在非戰鬥場景中，你每輪行動開始時水銀槽都會自動增加不超過你的傳奇耐力<em>1點；在戰鬥場景中，每輪一次，你可以花費自由動作對自己造成不超過你傳奇耐力</em>1點不可避免的嚴重傷害並獲得等額的水銀槽刻度。<br>只要水銀槽不爲空，你便會獲得3DR/鈍擊與2點再生，該再生能力可以以1/4的速度來恢復惡性傷害（即每兩輪便可以通過本再生恢復1點惡性傷害），你每以該再生恢復自身1點嚴重傷害便會消耗1點水銀值，每以該再生恢復自身1點惡性傷害會消耗2點水銀值，你可以花費自由動作開啓或關閉本再生能力。<br>你無法進行任何基於肉體的改造和強化，若你在此之前已經擁有對應的改造或兌換，則其立刻失去所有效果，但仍會佔據你對應的模版位置。<br>不過，你獲得了名爲“聖銀武裝”的能力：你可以花費一個移動動作獲得一把基礎近戰冷兵器列表中的武器，你可以在不使用任何肢體持握該武器的情況下仍如同你正持握該武器一般使用它，該武器免疫擊落武器與擊破武器，武器傷害提升本血統等級<em>2L並獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性，該武器的持續時間爲永久，消解該武器是一個移動動作，你同一時間能夠以此法獲得多把基礎近戰冷兵器列表中的武器，但每把武器持續期間都會佔用你等同於該武器體積</em>5點水銀槽上限。<br>這在畫面效果上表現爲你可以將身體任意一部分化作流着銀灰色光芒的武器。</p>
 <h3 id="s8-寒冷易傷">寒冷易傷</h3>
 <p>你受到的寒冰傷害會提升1級（衝擊――嚴重――惡性）。當你一次性承受超過你當前生命值上限二分之一的寒冰傷害或陷入凍結狀態，則你還會同時陷入晶化狀態，並且失去本血統提供的快速醫療、再生與DR能力，以及“祈禱者”特性帶來的免疫即死效果。<br>另外，在你承受由寒冷環境帶來的減值、傷害與凍結點數時，其會在計算你的傷害降低能力與對應的豁免能力前翻倍計算。<br>最後，當你在晶化狀態下受到物理傷害或火焰傷害時，該傷害在計算你的傷害降低能力後翻倍計算。</p>
 <h3 id="s9-金屬過敏">金屬過敏</h3>
@@ -96,13 +105,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>1.在進行一次長休息後會完全恢復（這在畫面效果上表現爲你休息後進行了一次祈禱）。<br>2.此外，你也可以花費15分鐘進行一次感知+耐力檢定，隨後恢復等同於成功數的負能量，你每天最多隻能以此法恢復不超過本能量池上限三倍的能量，這在畫面上表現爲你進行了一次靈魂溝通。</p>
 <h2 id="s29-D級告死鴉技能樹">D級告死鴉技能樹</h2>
 <p>卡拉爾斬劍</p>
-<p>本質：魔幻本質<br>價格：500分<br>分類：特殊武器（卡拉爾斬劍）<br>前提：白刃技能不低於4級並擁有“卡拉爾斬劍”專業，力量與敏捷不低於3<br>體積：3<br>描述：這是一種特殊的劍，其前端加厚加重，新手極難上手，被稱爲直刃的戰鐮，他甚至可以施展鞭法，刀法，用抽的反而能發揮最大威力。<br>武器基本屬性：武器傷害4L，造成穿刺或揮砍傷害。<br>武器特殊屬性：【威猛】</p>
+<p>本質：魔幻本質<br>價格：500分<br>分類：特殊武器（卡拉爾斬劍）<br>前提：白刃技能不低於4級並擁有“卡拉爾斬劍”專業，力量與敏捷不低於3<br>體積：3<br>描述：這是一種特殊的劍，其前端加厚加重，新手極難上手，被稱爲直刃的戰鐮，他甚至可以施展鞭法，刀法，用抽的反而能發揮最大威力。<br>武器基本屬性：武器傷害4L，造成穿刺或揮砍傷害。<br>武器特殊屬性：<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span></p>
 <h3 id="s30-僞鐵">僞鐵</h3>
 <p>僅對持用者而言，本武器並非由金屬製成。</p>
 <h3 id="s31-多變">多變</h3>
 <p>你可以使用本武器施展刀法，劍法，鞭法與需要使用鐮刀施展的招式，但這不代表本武器具備施展這些招式所需的武器分類。</p>
 <h4 id="s32-注銀十字架">注銀十字架</h4>
-<p>本質：魔幻本質<br>價格：50分<br>分類：特殊武器（十字架）<br>前提：白刃技能不低於3級，力量不低於3<br>體積：4<br>描述：注了聖銀的石質十字架，並非是對人，而是對不死生物的兵器。<br>武器基本屬性：武器傷害3L，基本射程20米，造成鈍擊傷害。<br>武器特殊屬性：【威猛】【重投擲武器】</p>
+<p>本質：魔幻本質<br>價格：50分<br>分類：特殊武器（十字架）<br>前提：白刃技能不低於3級，力量不低於3<br>體積：4<br>描述：注了聖銀的石質十字架，並非是對人，而是對不死生物的兵器。<br>武器基本屬性：武器傷害3L，基本射程20米，造成鈍擊傷害。<br>武器特殊屬性：<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="重投擲武器" data-v="" role="button" tabindex="0">重投擲武器</span></p>
 <h3 id="s33-驅魔">驅魔</h3>
 <p>使用本武器進行攻擊時，若目標爲不死生物且你該次攻擊成功命中目標，則額外造成1點神聖嚴重傷害。</p>
 <h4 id="s34-悼亡者牧師袍">悼亡者牧師袍</h4>
@@ -132,7 +141,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：54XP<br>動作：被動<br>效果：“水銀之血”特性提供的DR/鈍擊改爲物理傷害吸收，並且該物理傷害吸收可與其他能力提供的物理傷害吸收疊加計算；此外，當你受到傷害時，若該次傷害的傷害類型包括穿刺傷害在內，則本能力提供的物理傷害吸收再提升2點。<br>水銀轉化II</p>
 <p>價格：54XP<br>動作：被動<br>效果：施展本血統B級特性提供的“聖銀武裝”能力時，所需的動作降低至迅捷動作，並且以此獲得的武器傷害再提6L。此外你在防禦上獲得8點招式加值和2個附加成功，當你受到攻擊時，若該次攻擊沒有命中你且攻擊方位於你的觸及範圍內，你無需動作對其進行一次近戰攻擊，該次近戰攻擊不可攀附任何能力，這被稱爲一次“反擊”，但其無法觸發與“反擊”類似的能力（如無雙將的旋迴等）。這在畫面效果上表現爲你能夠變形局部身體以抵抗傷害。<br>水銀洗禮III</p>
 <p>前提：掌握“水銀之血I”與“水銀轉化II”<br>價格：59XP<br>動作：被動<br>效果：你免疫所有C級以下，關鍵抵抗屬性包含生理系屬性在內的不良狀態點數。<br>水銀軀體IV</p>
-<p>前提：掌握“水銀之血I”、“水銀轉化II”與“水銀洗禮III”<br>價格：59XP<br>動作：被動<br>效果：你通過“聖銀武裝”獲得的武器獲得【神兵】特性且武器的觸及範圍增加10米，通過“水銀之血”獲得的再生能力提升2點。這在畫面效果上表現爲你的軀體允許80%轉化爲水銀。<br>不滅之體V</p>
+<p>前提：掌握“水銀之血I”、“水銀轉化II”與“水銀洗禮III”<br>價格：59XP<br>動作：被動<br>效果：你通過“聖銀武裝”獲得的武器獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性且武器的觸及範圍增加10米，通過“水銀之血”獲得的再生能力提升2點。這在畫面效果上表現爲你的軀體允許80%轉化爲水銀。<br>不滅之體V</p>
 <p>前提：掌握“水銀之血I”、“水銀轉化II”、“水銀洗禮III”與“水銀軀體IV”<br>價格：88XP<br>動作：被動<br>效果：你現在受到的物理傷害下降1級，最低爲衝擊傷害，同時“水銀洗禮III”可免疫的不良狀態點數等級提升至A級。<br>本能力無法通過任何方式提前獲得和使用。<br>灰燼新星</p>
 <p>價格：B+2000<br>動作：迅捷動作<br>能耗：5點負能量<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一個場景<br>描述：無<br>效果：效果持續期間，你每次進行近戰攻擊時都可以額外支付5點水銀槽的刻度，隨後若你該次攻擊命中目標，則會對以目標爲中心半徑等同於目標沉着值<em>20米範圍內的所有敵方單位（包括你該次攻擊的目標在內）造成等同於你（傳奇耐力+傳奇感知）</em>2點神聖兼火焰嚴重傷害，受影響的目標以反射豁免，但其在該次反射豁免檢定上需要承受等同於你該次攻擊造成傷害值的無名減值，若你該次攻擊命中複數目標，則由你選擇其中一個目標作爲中心點。<br>內臟凍結</p>
 <p>價格：B+2000<br>動作：標準動作<br>能耗：5點負能量與7點水銀槽的刻度<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>效果：你對目標進行一次近戰接觸攻擊，若成功造成傷害，則你再進行一次感知+神祕學檢定，你在該次檢定中獲得12DP能量加值，該次檢定中你最多隻能獲得你的感知+神祕學技能等級+血統等級*3個成功數，目標以強韌檢定對抗，但其在該次強韌檢定中失去10個成功數，若你勝出，則對目標造成等同於勝出數的褻瀆兼寒冷嚴重傷害。<br>葬禮詠唱</p>
@@ -152,6 +161,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s44-起源">起源</h3>
 <p>穩固</p>
 <p>前提：獲得“純淨的”、“ 趨向靜止的”、“ 穩定的”、“沉默的”與“安定的”元素基石並將其全部基石化<br>價格：A+4000<br>動作：被動<br>描述：終有一日，一切都會停止運動，正如應有的那樣.<br>效果：你不會因任何原因而被動改變位置，包括但不限於放逐，擊退，擊飛，變形和空間效果等。每場景傳奇耐力*1次，當你受到僅針對你的攻擊時，你可以完全免疫一次該次攻擊帶來的傷害和所有影響。<br>本能力無法通過任何方式無視前提獲得和使用。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

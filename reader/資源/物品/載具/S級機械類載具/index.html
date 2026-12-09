@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -52,7 +61,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s5-全彈爆發-鎖定系統">全彈爆發・鎖定系統</h3>
 <p>需要一輪的時間用於鎖定，可在下輪裏用標準動作同時對 14 名敵人進行射擊，或者對一名敵人進行14次打擊（“啄木鳥”機關炮 6 下，“旗魚”磁軌炮 6 下，“鯨魚”等離子光束加農炮 2 下，自行選定其武器射擊目標），這不視爲一次攻擊。</p>
 <h3 id="s6-固定武裝">固定武裝</h3>
-<p>MS 的所有射擊武器都自帶未來火控系統<br>頭部 MMI-GAU2 “ Picus ”“啄木鳥” 76mm 近接防禦機關炮× 2：將其視爲獲得對MS改造的衝鋒槍，破甲獲得+20加值。<br>M100 “ Balaena ”“鯨魚”等離子光束加農炮× 2 ，裝備在飛翼中：整輪動作使用，將其視爲獲得對MS改造的高斯狙擊步槍，額外獲得【光能武器】特性，【貫穿】特性變爲【超級貫穿】，並取消發射間隔，破甲獲得+20加值。<br>MMI-M15 “ Xiphias ”“旗魚”磁軌炮× 2 ，摺疊在臀部兩側，展開使用：將其視爲獲得對MS改造的高斯手槍，破甲獲得+20加值。<br>MA-M01 “ Lacerta ”蠍虎座光束劍× 2， 將其視爲傷害 12L, 破甲 24,8 加骰的光束長劍，【光能武器】，除非使用另一把光劍或神器來格擋，否則無法格擋，該武器已經獲得了對 MS 改造 反光線盾：視爲獲得對MS改造的重盾，並且若用其格擋額外獲得5點防禦上的附加成功，並且免疫射線類的攻擊。</p>
+<p>MS 的所有射擊武器都自帶未來火控系統<br>頭部 MMI-GAU2 “ Picus ”“啄木鳥” 76mm 近接防禦機關炮× 2：將其視爲獲得對MS改造的衝鋒槍，破甲獲得+20加值。<br>M100 “ Balaena ”“鯨魚”等離子光束加農炮× 2 ，裝備在飛翼中：整輪動作使用，將其視爲獲得對MS改造的高斯狙擊步槍，額外獲得【光能武器】特性，<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性變爲<span class="tref" data-t="超級貫穿" data-v="" role="button" tabindex="0">超級貫穿</span>，並取消發射間隔，破甲獲得+20加值。<br>MMI-M15 “ Xiphias ”“旗魚”磁軌炮× 2 ，摺疊在臀部兩側，展開使用：將其視爲獲得對MS改造的高斯手槍，破甲獲得+20加值。<br>MA-M01 “ Lacerta ”蠍虎座光束劍× 2， 將其視爲傷害 12L, 破甲 24,8 加骰的光束長劍，【光能武器】，除非使用另一把光劍或神器來格擋，否則無法格擋，該武器已經獲得了對 MS 改造 反光線盾：視爲獲得對MS改造的重盾，並且若用其格擋額外獲得5點防禦上的附加成功，並且免疫射線類的攻擊。</p>
 <hr>
 <h2 id="s7-機神-古蘭森-S-16000">機神 - 古蘭森（ S+16000 ）</h2>
 <p>載具本質：科技本質<br>載具類型：戰鬥機器人<br>Granzon 是機器人大戰遊戲中的戰鬥機器人，是 Neo Granzon 的先行雛形機，爲 EOTI 機關（後改組爲 DC ）爲對異星人戰鬥用真武士機動兵器！開發編號 DCAM － 00 ，運用了異星世界與地球技術的結合而製造出來的。它是原創機體，在第二次機器人大戰中初次登場。</p>
@@ -104,7 +113,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s28-抗加粒子炮盾">抗加粒子炮盾</h3>
 <p>將其視爲獲得對MS改造的重盾。</p>
 <h3 id="s29-額外武裝">額外武裝</h3>
-<p>S2 機關（ B+9000 ）：安裝了這個內置武裝以後， S2 機關將取代內置電池提供動力，使 EVANGELION 獲得無限動力。同時，若在“使徒融合”的條件下，使徒可以正常花費自己的能量池來施展某些技能或者招式<br>僞 . 朗基努斯之槍（ A+8000 ）：體積 30的長柄武器 ，視爲長槍，力量需求 30 ，基礎投擲距離 200 米，傷害 20L ， 9 加骰，破甲 9 ，擁有【重投擲武器】【貫穿】【神聖】【幽冥】【神兵】特性，這把武器無視 C 級以下任何物品、技能、法術提供的天生防禦、護甲防禦、力場防禦。消耗 3 點意志，一場景內無視 9 點任意來源的防禦和 3 點 DR 。並且無視 A.T.FIELD的效果。</p>
+<p>S2 機關（ B+9000 ）：安裝了這個內置武裝以後， S2 機關將取代內置電池提供動力，使 EVANGELION 獲得無限動力。同時，若在“使徒融合”的條件下，使徒可以正常花費自己的能量池來施展某些技能或者招式<br>僞 . 朗基努斯之槍（ A+8000 ）：體積 30的長柄武器 ，視爲長槍，力量需求 30 ，基礎投擲距離 200 米，傷害 20L ， 9 加骰，破甲 9 ，擁有<span class="tref" data-t="重投擲武器" data-v="" role="button" tabindex="0">重投擲武器</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span><span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，這把武器無視 C 級以下任何物品、技能、法術提供的天生防禦、護甲防禦、力場防禦。消耗 3 點意志，一場景內無視 9 點任意來源的防禦和 3 點 DR 。並且無視 A.T.FIELD的效果。</p>
 <hr>
 <h2 id="s30-御召戰艦-皇居">御召戰艦 皇居</h2>
 <p>價格：S +24000<br>載具本質：特異本質<br>載具類型：重型載具<br>體積：1200 生命：300</p>
@@ -112,7 +121,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>100 硬度：50</p>
 <p>載員：駕駛員必須爲體積6以下女性，可搭總計載最多3000體積以下成員<br>能源：無限<br>出力：41 機動：1<br>速度：500米/輪，加速度：100米，機動性笨拙，可以懸停 移動能力：飛行，宇宙。 能源：無限<br>特性：</p>
 <h3 id="s32-巨型單位">巨型單位</h3>
-<p>這艘戰艦的體積遠大於一般載具，想將完整狀態的它擊穿幾乎是一件不可能的事情。【貫穿】特性對其無效，在對抗【超級貫穿】效果時，若其命中戰艦時的傷害低於戰艦的裝甲值，其【超級貫穿】效果被終止。同時，由於其體積巨大，簡單的對其造成傷害的能力無法對其造成實質的傷害。這在表現上視爲受到的所有傷害下降1半。</p>
+<p>這艘戰艦的體積遠大於一般載具，想將完整狀態的它擊穿幾乎是一件不可能的事情。<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性對其無效，在對抗<span class="tref" data-t="超級貫穿" data-v="" role="button" tabindex="0">超級貫穿</span>效果時，若其命中戰艦時的傷害低於戰艦的裝甲值，其<span class="tref" data-t="超級貫穿" data-v="" role="button" tabindex="0">超級貫穿</span>效果被終止。同時，由於其體積巨大，簡單的對其造成傷害的能力無法對其造成實質的傷害。這在表現上視爲受到的所有傷害下降1半。</p>
 <h3 id="s33-專屬載具">專屬載具</h3>
 <p>這個載具只會認同一個駕駛員，在購買後確認其駕駛員，此後它與駕駛員綁定直到駕駛員死亡或它被擊毀爲止。駕駛員可以以一個整輪動作將其收入自己的精神空間（要求戰艦內除了船員和艦載機外沒有其他東西），或以一個整輪動作將其從精神空間中拿出。</p>
 <h3 id="s34-神風舞蹈">神風舞蹈</h3>
@@ -121,14 +130,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>提供 10 點力場防禦，此外有10 0 點能量，每消耗1點能量可以抵消1點傷害，每次最多5點。能量的補充方式是用一個標準動作來進行風度 + 表達：舞蹈的檢定，跳起召喚神風的舞蹈，其成功數即爲護盾恢復的數值，這樣的補充一輪只能進行一次，如果負責補充的是駕駛員，則成功數加倍。護盾只能抵禦外部攻擊，對來自載具內部的攻擊無能爲力。 量子通訊系統：能無視距離與世界上任何量子通訊設備或端口進行通訊，不過也兼容原始的電磁波通訊就是了，不會被等級低於 S 的效果竊聽。 艦載機系統：由於其體積過大，其能搭載總體積不超過 250 、單個體積不超過 50 的艦載機（當然用來存其他東西也不是不行），有彈射發射能力，發射艦載機時無需跑道並且初始速度就可以達到基本速度，佔用艦載機駕駛員的一個移動動作，而艦載機只要移動到戰艦表面上就可以視爲成功迴歸了戰艦。當戰艦收回至精神空間中時，其艦載機一同迴歸。</p>
 <p>武器：</p>
 <h3 id="s36-超日本帝國-激光炮組">“ 超日本帝國 ” 激光炮組</h3>
-<p>將其視爲獲得對艦改造的融合自導火箭炮。所有增幅效果爲滿，視爲永久超載狀態。爆炸範圍變爲十倍，獲得【貫穿】【神器】特性，額外擁有與破甲等額的破魔。</p>
+<p>將其視爲獲得對艦改造的融合自導火箭炮。所有增幅效果爲滿，視爲永久超載狀態。爆炸範圍變爲十倍，獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span><span class="tref" data-t="神器" data-v="" role="button" tabindex="0">神器</span>特性，額外擁有與破甲等額的破魔。</p>
 <hr>
 <p>終極重型攻城步戰機甲雷神S +24000</p>
 <p>載具本質：科技本質<br>載具類型：重型載具<br>體積：80 生命： 400<br>護甲：60 硬度： 30<br>速度：90 米加速度： 60 米靈活性：完美移動能力：陸地<br>載員：體積不超過 6 的駕駛員 1<br>出力：26 機動： 6<br>特性：體積調整，攻城火炮（雙特性），永生程序， EMP 抗性，移動要塞，戰術雷達<br>體積調整：雷神因其體積獲得 +5 護甲， -5 基礎防禦，已經反映在數據中</p>
 <h3 id="s37-攻城火炮">攻城火炮</h3>
 <p>雷神最初就是被設計爲泰倫的終極地面武器，其原型機更是能輕鬆毀滅一座城市的終極武器。小型化，量產化的雷神雖然不比原型機，但是其威力仍是地面部隊中最兇悍的。<br>雷神的手部已經改造爲雷神之錘，因此不能持握近戰兵器。</p>
 <h3 id="s38-雷神擁有四種武裝">雷神擁有四種武裝</h3>
-<p>二聯裝雷神之錘粒子光束 x2 ：分類爲炮，射程 10km ，傷害 30L ，【能量武器】【炮擊】，無限彈藥，可以使用一個標準動作進行兩次射擊，炮擊範圍半徑 10 米。<br>二聯裝 250mm 懲戒者火炮：分類爲炮，射程 50km ，由於角度問題僅能對空（不低於 5 米高度），單發火炮傷害 40L ，以一個標準動作可以射擊兩次。無限彈藥。<br>四聯裝 330mm 彈幕加農炮：以一個整輪動作，雷神可以變形，此時本身不可移動，以一個整輪動作可以對 10 公里內，半徑 100 米內的所有目標造成 40L 的範圍傷害，並且敵人在反射上受到 40 點無名減值，最多維持兩輪，之後需要一個移動動作變回可移動形態並有兩輪的散熱時間。無限彈藥。</p>
+<p>二聯裝雷神之錘粒子光束 x2 ：分類爲炮，射程 10km ，傷害 30L ，<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span>，無限彈藥，可以使用一個標準動作進行兩次射擊，炮擊範圍半徑 10 米。<br>二聯裝 250mm 懲戒者火炮：分類爲炮，射程 50km ，由於角度問題僅能對空（不低於 5 米高度），單發火炮傷害 40L ，以一個標準動作可以射擊兩次。無限彈藥。<br>四聯裝 330mm 彈幕加農炮：以一個整輪動作，雷神可以變形，此時本身不可移動，以一個整輪動作可以對 10 公里內，半徑 100 米內的所有目標造成 40L 的範圍傷害，並且敵人在反射上受到 40 點無名減值，最多維持兩輪，之後需要一個移動動作變回可移動形態並有兩輪的散熱時間。無限彈藥。</p>
 <h4 id="s39-加富林破片飛彈發射筒">加富林破片飛彈發射筒</h4>
 <p>分類爲炮，射程 20km ，對半徑 50 米內造成 20 點不分敵我的範圍傷害，無甲單位翻倍，反射豁免，在反射上受到 20 點減值。無限彈藥。<br>雷神是爲了毀滅重裝甲目標而設計的，除加富林破片飛彈發射筒外，所有的武器都可以無視武器傷害 1/4 的硬度，並有等同武器傷害一半的破甲。</p>
 <h3 id="s40-永生程序">永生程序</h3>
@@ -136,15 +145,61 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s41-EMP-抗性">EMP 抗性</h4>
 <p>雷神不會受到 EMP 的影響。</p>
 <h3 id="s42-移動要塞">移動要塞</h3>
-<p>破甲對雷神來說只有一半的效果，同時，雷神免疫接觸攻擊效果。<br>雷神擁有三防，【防彈】【防能量武器】特性，並且能儲存最多可以支撐 72 小時的氧氣，內置熱核聚變反應爐，視爲無限動力。</p>
+<p>破甲對雷神來說只有一半的效果，同時，雷神免疫接觸攻擊效果。<br>雷神擁有三防，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性，並且能儲存最多可以支撐 72 小時的氧氣，內置熱核聚變反應爐，視爲無限動力。</p>
 <h4 id="s43-戰術雷達">戰術雷達</h4>
 <p>雷神擁有 A 級半徑 50 公里的科技本質偵測手段，連接未來火控系統，在使用本身武器攻擊時提供 +10DP 器械加值。</p>
 <p>進化：額外支付 A+8000</p>
 <h4 id="s44-黑色戰錘">黑色戰錘</h4>
 <p>描述：只在極少數地區出現過的精銳雷神，是除了原型機奧丁之外擁有最強火力的地面重型機甲。<br>除原本的特性外，結構值提升爲 500 點，護甲提升爲 80 點，出力提升爲 28 點，並獲得全新的黑色戰錘粒子火炮以取代原本的二聯裝雷神之錘粒子光束，所有原有武器傷害獲得 +10 提升。</p>
 <h4 id="s45-黑色戰錘粒子火炮">黑色戰錘粒子火炮</h4>
-<p>採用換彈結構的能量武器，威力極爲恐怖，口徑雖只是稍稍加大，但是威力卻比二聯裝的雷神之錘更強。武器傷害 40L ，【炮擊】【能量武器】可以使用一個標準動作射擊兩次，無限彈藥。</p>
+<p>採用換彈結構的能量武器，威力極爲恐怖，口徑雖只是稍稍加大，但是威力卻比二聯裝的雷神之錘更強。武器傷害 40L ，<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>可以使用一個標準動作射擊兩次，無限彈藥。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

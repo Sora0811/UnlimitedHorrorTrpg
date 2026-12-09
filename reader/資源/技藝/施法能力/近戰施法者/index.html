@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -42,6 +51,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：魔幻本質<br>作者：撲克<br>價格：C+1000<br>前提：需要白刃 3 或肉搏 3<br>描述：-" 法師如何加點 , 在線等 , 急 !"<br>-" 全點生命 , 耐力 . 技能單手劍 , 雙手劍 , 格擋 , 暴擊 , 衝鋒 , 旋風舞 , 斬首 , 破甲全點滿 . 法術點個聖光就行了 "<br>-" 多謝了 "<br>取自魔戒世界觀 ," 灰袍 " 法師甘道夫的技藝魔改後形成 .<br>這會改變你所施放法術的形態，如火球術會表現爲你的雙手 / 武器燃着熊熊火光，奧術飛彈會表現爲你的周身圍繞着神祕的色彩。各種具有屬性的法術都會有與其相應的色彩降臨於你。召喚術表現爲揮手間，異界的生物踏破虛空而來聽你號令。治癒類則可能會變爲你恍若瘋魔一般攻擊你的隊友，但是卻不會造成任何的疼痛，傷害和受到的狀態反而在你的攻擊中癒合，化爲煙霧飄散而去。</p>
 <p>效果：學習這個技藝之後 , 選定白刃和肉搏兩項中的一項技能，該技能等級上升 1 級，最大爲8，以後你的施法檢定可以由智力 + 你所選定的技能來進行，同時改變法術上限。若你這樣做了，則你的法術射程改爲觸及這意味着你使用了範圍性的技能時，可能會誤傷你自己和近戰隊友。<br>衝鋒施法</p>
 <p>前提：近戰施法者<br>價格：C+1000<br>描述：“當時我衝上去就是一個炎爆糊臉！”<br>效果；現在你可以進行曲線衝鋒。 在衝鋒時，你可以不獲得攻擊上的加值，而改爲獲得攻擊法術施法骰檢定上的加值。結合在此次衝鋒中，你不進行攻擊而是可以施展一個標準動作及以下的攻擊法術，此時法術的射程變爲觸及。<br>特殊的，該能力無法與超魔共享。<br>這意味着你使用了範圍性的技能時，可能會誤傷你自己和近戰隊友。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

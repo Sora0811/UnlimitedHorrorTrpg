@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -84,7 +93,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>描述：這次進化更進一步強化了喪屍的肉體。更賦予了這些不知疲倦的戰士各種可怕的能力<br>根據 C 級的選擇，你將升級成對應的喪屍形態。<br>力量型</p>
 <p>前提：I 型 - 力量型<br>屬性：力量 +4 ，耐力 +4<br>特性：鋼鐵肌膚（雙特性），巨人投石兵，不死生物<br>技能樹：無<br>特殊：缺少技能樹，額外獲得 1 個特性<br>描述：充滿壓迫性的身軀，可怕的爆發力，和堅不可摧的身軀。這就是 II 型力量殭屍</p>
 <h3 id="s21-提升-鋼鐵肌膚">提升 - 鋼鐵肌膚</h3>
-<p>力量型喪屍的天生護甲提升 6 點，並獲得 3 點硬度，肉體獲得【防彈】特性。</p>
+<p>力量型喪屍的天生護甲提升 6 點，並獲得 3 點硬度，肉體獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性。</p>
 <h3 id="s22-巨人投石兵">巨人投石兵</h3>
 <p>II 型力量型喪屍的體格異常龐大，體積增加 2 點。巨大的體積使得喪屍非常善於利用手邊的一切東西（甚至包括隊友或者敵人）進行遠程攻擊。<br>你進行投擲攻擊後，在命中目標後造成等同於檢定成功數的範圍嚴重傷害，半徑範圍等同於你投擲武器的體積 / 米，你必須先行壓制住對方。</p>
 <h3 id="s23-不死生物">不死生物</h3>
@@ -114,7 +123,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s33-提升-鋼鐵肌膚">提升 - 鋼鐵肌膚</h3>
 <p>現在 TANK 的天生防禦再提升 6 點，硬度提升 4 點 .</p>
 <h3 id="s34-提升-鐵拳">提升 - 鐵拳</h3>
-<p>鐵拳的武器傷害提升 5L ，破甲增加 2 點，具有【黑暗】【眩暈】【威猛】特性。</p>
+<p>鐵拳的武器傷害提升 5L ，破甲增加 2 點，具有【黑暗】<span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>特性。</p>
 <h3 id="s35-坦克">坦克</h3>
 <p>TANK 就真的和他的名字一樣，如同主戰坦克的身材足以軋平他面前的一切。 TANK 在 B 級基礎上，體積再增大 4 點。當 TANK 進行衝鋒時，其衝鋒距離翻三倍，並且其對路徑上所有敵對目標進行一次近戰肉搏攻擊，如常計算衝鋒帶來的增強加值。<br>敏捷型</p>
 <h4 id="s36-Banshee-Phantom">Banshee/Phantom</h4>
@@ -143,6 +152,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你獲得 20 點基因點數。基因點有以下效果。基因點是一次性用品，用完就沒了，主神那裏都不能補充。<br>1 點基因點可以抵消 1 個 D 級負面特性。<br>2 點基因點可以允許暴君獲得一項原本不具有的 C 級喪屍特性。<br>2 點基因點可以讓暴君體積增大 1 點<br>3 點基因點可兌換 7 點 XP 。<br>3 點基因點可以讓暴君額外獲得 1 點快速醫療。<br>3 點基因點可以讓暴君額外提升 1 點硬度或者 1 點全傷害吸收。<br>5 點基因點可以允許暴君獲得一項原本不具有的 B 級喪屍特性。（若該特性爲多特性，則對應多出來的特性追加基因點）<br>5 點基因點可以重組暴君的身體。暴君獲得一具體積爲 5 的正常人類軀體作爲新的身體，可自由調整身高體重外貌。新的身體繼承其原有的一切能力和屬性，但是一些憑藉特殊的身體器官作用的能力會無法生效，除非這些器官能夠隱藏進新的身體裏。比如：憎惡想要保留肥脂身軀能力的話，他的新身軀就必須是一個 900 磅以上的大胖子。無論如何，暴君可以以一個自由動作在新形態和舊形態之間自由轉變。<br>10 點基因點可以允許暴君獲得一項原本不具有的 A 級喪屍特性。<br>20 點基因點可以讓暴君在經歷一次死亡效果之後立刻原地滿狀態復活，並且立刻獲得一個整輪動作，如果有敵人在場，則所有敵人視爲措手不及，這視爲 S 級的措手不及。（可選， ST 可以要求暴君 PC 選擇信仰 - 春哥）</p>
 <h3 id="s46-王八靈氣">王八靈氣</h3>
 <p>暴君虎軀一震，就能散發出一陣讓弱小生命臣服的強大靈氣。他能以一個自由動作展開一道 50 米半徑的靈氣。受影響的生物會獲得數量等於暴君風度值不可豁免的恐懼點數，無法疊加。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

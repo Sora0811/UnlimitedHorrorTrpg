@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -44,7 +53,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>鬥氣的產生是生命力燃燒的結果，要恢復鬥氣只能進一步燃燒自己的生命力，以自由動作對自己造成 1L 無法避免的傷害，你就能恢復 1 點鬥氣，不限制次數和數量，通常這種手段只能一輪恢復 1 點，特別的，額外花費 1 點意志，你可以選擇一次性恢復 5 點，但受 5L 傷害，花費 2 點意志，你可以選擇一次性恢復 10 點，但受 10L 傷害。另外，如果你完全休息了 8 小時，作爲生命力補充的結果，鬥氣也會完全恢復。<br>但是與血能一樣，即使傷勢能夠恢復，生命力是有限的，每天通過燃燒生命力恢復的鬥氣值不能超過自身的生命值。</p>
 <h2 id="s3-鬥氣的基本用法">鬥氣的基本用法</h2>
 <p>應對一次動作或者防禦，無需動作，消耗最多鬥氣等級點鬥氣，每點消耗的鬥氣可以讓你在任何基於生理屬性的檢定以及防禦上均可獲得 +3 的增強加值。該加值僅應對一次行動。如果你擁有多次攻擊能力或者被攻擊多次，則你需要爲每次的攻擊行動或者防禦行爲支付鬥氣。<br>你可以以移動動作爆發鬥氣，每輪需要消耗相當於你鬥氣等級 X2 的鬥氣，在鬥氣爆發的狀態下，你的鬥氣基本用法可以消耗的鬥氣翻倍。<br>D+1200<br>你獲得關鍵屬性 +5 的鬥氣，修習鬥氣之後，你在所有生理屬性上均獲得 +1 的修行加值。<br>此時的鬥氣僅僅是入門，無法進行外放，也無法看到任何的鬥氣光華。但已經體現出你與常人的不同。<br>你開啓D級圓桌騎士技能樹，你使用圓桌騎士技能時，你可以用鬥氣代替怒氣進行消耗，但是需要消耗3倍的鬥氣。<br>C+2400<br>在 D 級的基礎上你的鬥氣池擴大 10 點，所有生理屬性再額外獲得 +1 的修行加值。<br>此時鬥氣已經可以外放，根據鬥氣的種類不同外放的鬥氣有着不同的光華，例如嗜血鬥氣是紅色，火焰鬥氣是明黃色，寒冰斗氣是青色，神聖鬥氣是白色。鬥氣光芒強度在此時視爲昏暗，強度相當於火把；當鬥氣提升到 B 時，光芒強度升爲明亮；當鬥氣提升到 A 時，光照範圍額外提升三倍。<br>而此時，不同的鬥氣修習方法也產生了不同的效果，具體根據修習的鬥氣種類決定。<br>你開啓C級圓桌騎士技能樹。<br>B+3600<br>在 C 級的基礎上你的鬥氣池再擴大 15 點，所有生理屬性再額外獲得 +2 的修行加值。<br>此時你的鬥氣已經相當凝練，可以凝虛爲實。<br>以一個標準動作，你消耗相當於鬥氣上限十分之一的鬥氣，可以凝結一件鬥氣鎧甲，維持鬥氣鎧甲你需要每輪消耗鬥氣等級點的鬥氣。<br>你開啓B級圓桌騎士技能樹。<br>鬥氣盔甲</p>
-<p>本質：魔幻本質<br>分類：重甲<br>盔甲防禦：13/13<br>盔甲屬性：【防彈】【防能量武器】</p>
+<p>本質：魔幻本質<br>分類：重甲<br>盔甲防禦：13/13<br>盔甲屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s4-鬥氣吸收">鬥氣吸收</h3>
 <p>全傷害吸收 4</p>
 <h3 id="s5-力場盔甲">力場盔甲</h3>
@@ -58,7 +67,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s9-C-級">C 級</h2>
 <p>神聖鬥氣偏向守備與恢復，因此神聖鬥氣在鬥氣的基本用法上有如下變化<br>每點鬥氣爲你帶來的攻擊加值變爲 2 點，基於生理屬性的檢定和防禦上的加值變爲 4 點</p>
 <h2 id="s10-B-級">B 級</h2>
-<p>當你爆發鬥氣時，你獲得相當於鬥氣等級的快速醫療，你的攻擊附帶【神聖】特性。</p>
+<p>當你爆發鬥氣時，你獲得相當於鬥氣等級的快速醫療，你的攻擊附帶<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span>特性。</p>
 <h2 id="s11-A-級">A 級</h2>
 <p>你可以如常花費學習以下圓桌騎士的技能：療愈如聖泉、堅韌如古木。使用技能需要消耗相當於三倍怒氣的鬥氣。<br>你可以如常花費學習以下聖騎士的技能：聖愈如風、神聖光芒、天籟之音、生命源泉。使用技能需要消耗相當於技能等級三倍的鬥氣。<br>星空鬥氣<br>星空鬥氣每級需要額外花費相當於鬥氣等級五倍的 XP</p>
 <h2 id="s12-C-級">C 級</h2>
@@ -67,9 +76,55 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>當你使用鬥氣的基礎用法強化攻擊並且成功造成傷害，則同時目標受到等於傷害數的晶化點數，強韌豁免。</p>
 <h2 id="s14-A-級">A 級</h2>
 <p>當你的星空鬥氣提升到 A 時，因爆發星空鬥氣而獲得的速度加值翻倍。此時你可以凝結星空鬥氣獲得一把鬥氣長劍，維持鬥氣長劍你需要每輪消耗鬥氣等級 *2 點的鬥氣。<br>鬥氣長劍</p>
-<p>本質：魔幻本質<br>分類：長劍<br>體積：3<br>武器基本屬性：武器傷害 16L<br>武器特殊屬性：【魔法】【幽冥】【神兵】</p>
+<p>本質：魔幻本質<br>分類：長劍<br>體積：3<br>武器基本屬性：武器傷害 16L<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s15-無視鬥氣">無視鬥氣</h3>
 <p>使用該長劍攻擊時可以無視對方因鬥氣基礎用法而帶來的防禦加值。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

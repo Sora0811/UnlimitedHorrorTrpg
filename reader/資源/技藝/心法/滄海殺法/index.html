@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -60,6 +69,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>（需求：肉搏 7 、體魄 7 、沉着或決心 7 ， AA+6000 ）<br>以霸字訣義悟成的可怕拳招，招式一出，強暴霸道之極的雷勁會大量聚集於發招點，藉此擊出造成極爲強猛的破壞。這是一次近戰肉搏攻擊，該近戰攻擊額外增加消耗內力的附加成功。若命中則造成成功數的範圍傷害。攻擊時雷勁在招式命中處急劇的收縮膨脹收縮膨脹，形成半徑 1 米 /2 內力的雷氣球。雷球中的所有生物（不包括自己）會受到等於使用內力數的電擊嚴重範圍傷害，被命中的目標不可做反射豁免檢定。其餘生物可以以反射來豁免，但受到 -8 減值，針對此傷害雷電抗力和全能量抗力不能完全抵消，只能將傷害上調一級。並且受到最終傷害等額的麻痹點數，強韌豁免。每次使用至少需要 10 內力，最多一次可支付 30 內力，但每多支付 5 點就會對自身造成一點不可吸收的電系衝擊傷害。</p>
 <h3 id="s11-皇式-皇雷殺極滅寰宇">皇式――皇雷殺極滅寰宇</h3>
 <p>（需求：肉搏 9 、體魄 9 、沉着或決心 9 ， S+8000 ）<br>以皇字訣義悟成的毀滅拳招，招式一出，究極強猛的雷勁會完全聚集於發招點並且雷勁會在發招點進行極大限度的重複性互擊，作出究極的破壞。這是一次近戰肉搏攻擊，該近戰攻擊額外增加消耗內力的 DP ，每 3 點內力則額外在獲得 1 點成功。若命中則造成成功數的範圍傷害。形成半徑 1 米 /2 內力的雷氣球。雷球中的所有生物（不包括自己）會受到等於使用內力數的電擊嚴重範圍傷害，被命中的目標不可做反射豁免檢定。其餘生物可以以反射來豁免，但受到 -8 減值，無視能量抗力以及傷害吸收。並且受到最終傷害等額的麻痹點數，強韌豁免。<br>同時，你可以等於傷害數值的 DP 繼續進行攻擊，重複直到沒有傷害爲止。每次命中都會造成雷球，同時重複上述效果，直至本招數結束。<br>使用至少需要 10 內力，最多一次可支付 30 內力，但每多支付 2 點就會對自身造成一點不可吸收的電系嚴重傷害。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

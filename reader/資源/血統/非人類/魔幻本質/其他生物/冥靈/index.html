@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -74,7 +83,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s19-死亡喪鐘">死亡喪鐘</h3>
 <p>價格：C+1000<br>消耗：3 點熵<br>動作：整輪動作<br>射程：風度值 / 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你製造出低沉的次聲。次聲瀰漫開來。<br>效果：本效果只能影響範圍內擁有嚴重傷害的生物。該生物以意志或者強韌來進行豁免， DC 爲你的風度，若其失敗，則該生物身上的嚴重傷害立即轉化爲惡性傷害。若這讓其死亡，則該生物立剩餘的意志力立刻轉化爲你的熵。</p>
 <h3 id="s20-縛靈">縛靈</h3>
-<p>價格：C+1000<br>消耗：3 點熵<br>動作：整輪動作<br>射程：無<br>目標：自身<br>範圍：無<br>持續：傳奇風度 / 輪<br>效果：你選擇一個虛體或者靈體。在持續時間，其失去靈體和虛體帶來的特性。除了生命值調整部分以及失去基因鎖部分。並且【幽冥】依然可以對其造成惡性傷害。</p>
+<p>價格：C+1000<br>消耗：3 點熵<br>動作：整輪動作<br>射程：無<br>目標：自身<br>範圍：無<br>持續：傳奇風度 / 輪<br>效果：你選擇一個虛體或者靈體。在持續時間，其失去靈體和虛體帶來的特性。除了生命值調整部分以及失去基因鎖部分。並且<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>依然可以對其造成惡性傷害。</p>
 <h3 id="s21-浮靈">浮靈</h3>
 <p>價格：C+1000<br>消耗：見下<br>動作：被動<br>描述：你猛然摧毀一個實體物體。<br>效果：當你造成傷害時，若目標有任何降低傷害的能力（包括不限於傷害減免，傷害吸收，傷害忽略，傷害抵消，能量抗力，硬度等），你每消耗 1 點熵，則目標降低 1 點你選擇的對應能力。（這可以讓你突破使徒的 AT 力場）。</p>
 <h2 id="s22-B-級存在法">B 級存在法</h2>
@@ -92,6 +101,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B +2000<br>消耗：5點熵<br>動作：整輪動作<br>射程：無<br>目標：自身<br>範圍：無<br>持續：決心值 / 輪<br>效果：你強行移動進入一個活物目標的體內。<br>雙方進行意志對抗，若你成功，則你控制該軀體，你的所有檢定受到其意志檢定成功數的完美減值。在佔據期間，其所有心智系和互動系屬性使用你自身的，技能也使用你自身的。其他全部使用該目標的，你失去所有超自然能力，直至退出。<br>持續時間內，若目標死亡，則你強制退出，並昏迷 8 小時。<br>每輪其可以發起一次意志對抗將你逼出體內，其每次失敗後，下一次的檢定獲得12DP的完美加值。</p>
 <h3 id="s28-附體之魂">附體之魂</h3>
 <p>價格：B +2000<br>消耗：5點熵<br>動作：整輪動作<br>射程：無<br>目標：自身<br>範圍：無<br>持續：傳奇決心 / 輪<br>效果：你將一個已經死去的親近人的靈魂（一般視爲同隊的輪迴隊員）進入你的體內。<br>你獲得該靈魂的幫助，你的所有技能等級與目標靈魂等級取高。並且獲得其所有專業。同時你可以使用目標所有習得的招式和技能（若你現在自身無法滿足前提條件則無法使用，如能量池要求）。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

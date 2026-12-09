@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -85,9 +94,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s23-火">火</h3>
 <p>你可以購買價值爲 10 分的寶石並花費 1 個小時將自身的魔力儲存在任意枚寶石內，每 1 枚寶石儲存最多 5 點魔力，這會使你失去等額的魔力。<br>在這之後，你施展法術時可以花費 1 個迅捷動作從身上拿取任意數量的寶石並使用儲存在這些寶石中的魔力來代替自身的魔力作爲能耗（例：若 1 個法術的能耗包括增幅在內需要耗費 14 點魔力，則你可以迅捷動作取出 2 枚儲存了 5 點魔力的寶石然後消耗儲存在兩枚寶石中的所有魔力，加上自身再支付剩餘的 4 點魔力來施展它）施展法術，你同一時間內最多隻能擁有等同於血統等級 *4 枚該寶石，每 4 枚寶石視作 1 體積。<br>寶石中的魔力只能使用一次，無論是否耗盡寶石都會失去價值。無論如何，你用分數購買的這些寶石在非輪迴隊的手中來看，只是普通的石頭而已，毫無經濟價值，但是針對劇情中的某些具備施法者才能的角色可能會發現這塊石頭的不妥之處，具體由 ST 裁定。<br>你可以用此法做成的寶石能夠作爲“寶石炸彈”中用作投擲武器的寶石使用，若如此做，每點儲存在寶石中的魔力可造成的傷害提升 3 點。此外，以此法做成的寶石也可以直接當作爆炸物使用，具體屬性如下：</p>
 <h4 id="s24-寶石">寶石</h4>
-<p>本質：魔幻本質<br>分類：爆炸物，消耗品<br>體積：1<br>描述：遠坂家代代相傳的寶石魔術。<br>武器基本屬性：武器傷害 0B ，基礎射程單位 10 米<br>武器特殊屬性：【輕投擲武器】</p>
+<p>本質：魔幻本質<br>分類：爆炸物，消耗品<br>體積：1<br>描述：遠坂家代代相傳的寶石魔術。<br>武器基本屬性：武器傷害 0B ，基礎射程單位 10 米<br>武器特殊屬性：<span class="tref" data-t="輕投擲武器" data-v="" role="button" tabindex="0">輕投擲武器</span></p>
 <h3 id="s25-爆炸">爆炸</h3>
-<p>爆炸半徑 5 米，範圍傷害等同於寶石儲存的魔力值 *3L 的純能量嚴重傷害，不分敵我，反射豁免。同時具備【能量武器】特性，所以傷害中有一半會轉化爲惡性。寶石在被投擲出去後會自動觸發本特性。</p>
+<p>爆炸半徑 5 米，範圍傷害等同於寶石儲存的魔力值 *3L 的純能量嚴重傷害，不分敵我，反射豁免。同時具備<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，所以傷害中有一半會轉化爲惡性。寶石在被投擲出去後會自動觸發本特性。</p>
 <h3 id="s26-瞬間爆炸">瞬間爆炸</h3>
 <p>使用寶石時，投擲者進行一個敏捷 + 運動（輕投擲武器）的檢定，每有一個成功數，則目標的反射檢定便需要承受 1DP 無名減值。並且手雷的爆炸獲得 8 點【高速優勢】效果，這意味着目標的反射檢定再承受 8DP 無名減值。</p>
 <h3 id="s27-整合">整合</h3>
@@ -121,7 +130,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s41-架空-虛">架空（虛）</h3>
 <p>你獲得法術“本能着裝”以及“本能爆發”，具體內容如下：</p>
 <h2 id="s42-B-級-本能着裝">B 級：本能着裝</h2>
-<p>專業：召喚<br>威力值：6<br>動作：迅捷動作<br>能耗：5 點魔力<br>成分：姿勢<br>射程：見效果<br>目標：見效果<br>範圍：無<br>持續：意志值 *1 分鐘<br>描述：你的起源本質跟世界上所有之存在相逆，把你起源的力量纏繞在身上形成一個魔術防禦衣 , 外型爲黑色的條狀物相結合而成。<br>效果：法術持續期間，你獲得等同於本法術威力值一半的全能量抗力， DR/- 與【法術抗力】，並在防禦上獲得等同於本法術威力值的能量加值。</p>
+<p>專業：召喚<br>威力值：6<br>動作：迅捷動作<br>能耗：5 點魔力<br>成分：姿勢<br>射程：見效果<br>目標：見效果<br>範圍：無<br>持續：意志值 *1 分鐘<br>描述：你的起源本質跟世界上所有之存在相逆，把你起源的力量纏繞在身上形成一個魔術防禦衣 , 外型爲黑色的條狀物相結合而成。<br>效果：法術持續期間，你獲得等同於本法術威力值一半的全能量抗力， DR/- 與<span class="tref" data-t="法術抗力" data-v="" role="button" tabindex="0">法術抗力</span>，並在防禦上獲得等同於本法術威力值的能量加值。</p>
 <h2 id="s43-A-級-本能爆發">A 級：本能爆發</h2>
 <p>專業：召喚<br>威力值：10<br>動作：整輪動作<br>能耗：7 點魔力<br>成分：姿勢<br>射程：無<br>目標：無<br>範圍：無<br>持續：意志值 *1 輪<br>描述：無<br>效果：花費一個整輪動作並支付 7 點魔力，你召喚出一個體積等同於你的體積 + 你的耐力值的巨人，巨人爲虛體，不接受體積調整，只有 1 條生命槽，擁有 60 點生命值（巨人生命值不受自身耐力值影響），擁有迅捷、移動和標準動作，在你每輪行動結束後行動。巨人能夠以一個移動動作在你的敏感範圍內進行瞬間移動，其生理系屬性等同於你的智力值，所有生理系技能等級等同於你的神祕學技能等級，其他屬性皆爲空，擁有等同於你決心值 + 神祕學技能的天生防禦，擁有 15 點全傷害吸收。巨人的雙拳視作武器傷害 16L 的天生武器，造成純能量嚴重傷害，並且其近戰肉搏攻擊能夠忽略目標的能量抗力。你每輪能夠花費一個自由動作爲巨人恢復所有生命值。若巨人死亡，你會陷入不可豁免的震懾狀態，持續 1 輪。</p>
 <h3 id="s44-劍之起源">劍之起源</h3>
@@ -129,7 +138,53 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s45-B-級-無限劍制">B 級：無限劍制</h2>
 <p>專業：結界<br>威力值：6<br>動作：移動動作<br>能耗：5 點魔力<br>成分：姿勢，語言<br>射程：無<br>目標：無<br>範圍：以自身爲中心半徑等同於決心值 *1000 米<br>持續：意志值 *1 輪<br>描述：以你所在地爲圓心，周圍的環境無論原本爲何，都會被替換爲特殊場景，一般爲插滿武器的褐色荒野山丘，背後有巨大的齒輪在天空之中轉動，整個空間發出鋼鐵互相碰撞的聲音和熱血的 BGM ，這個場景的地上插滿着你所分析解讀過和投影過的所有近戰武器。<br>效果：“無限劍制”會跟隨你一起移動，在法術持續期間，你施展“投影魔術”只需 1 個自由動作。<br>特殊的， PC 可以自行決定無限劍制的背景和 BGM ，一旦決定後不可更改。</p>
 <h2 id="s46-A-級-無限劍舞">A 級：無限劍舞</h2>
-<p>專業：召喚<br>威力值：10<br>前提：無限劍制<br>動作：見效果<br>能耗：7 點魔力<br>成分：姿勢<br>射程：見效果<br>目標：見效果<br>範圍：見效果<br>持續：立即<br>描述：打開無限劍制後，你可以構造數十個兵器在你身邊懸浮，無數的神兵利器會向目標區域進行狂風鄹雨般的轟擊。<br>效果：你必須在展開無限劍制後才能使用本法術，本法術具備 2 種使用方法：<br>1. 你可以花費一個標準動作構造數十把武器並用其攻擊距離你不超過你智力值 *100 米的目標，你以施法檢定進行一次遠程接觸攻擊，造成物理嚴重傷害，該次攻擊傷害上限爲你的智力值 + 神祕學 + 威力值，具備 10 點【破魔】、 10 點【破甲】、 16 點【高速優勢】與【連射】【神兵】特性，並且可以無視目標的傷害減免能力，此外你每解讀完成過一把 D 級以上的近戰武器的圖紙，你這次檢定便能獲得 1DP 招式加值。<br>2. 你可以花費一個整輪動作構造數十把武器並用其攻擊距離你不超過你智力值 <em>100 米，半徑等同於你智力值 </em>100 米的球形範圍內的敵人，你以施法檢定進行一次遠程攻擊，造成等同於該次檢定成功數的物理嚴重傷害，對方以反射豁免，該次攻擊傷害上限爲你的智力值 + 神祕學 + 威力值，具備 10 點【破魔】、 10 點【破甲】、 16 點【高速優勢】與【神兵】特性，此外你每解讀完成過一把 D 級以上的近戰武器的圖紙，你這次檢定便能獲得 1DP 招式加值。</p>
+<p>專業：召喚<br>威力值：10<br>前提：無限劍制<br>動作：見效果<br>能耗：7 點魔力<br>成分：姿勢<br>射程：見效果<br>目標：見效果<br>範圍：見效果<br>持續：立即<br>描述：打開無限劍制後，你可以構造數十個兵器在你身邊懸浮，無數的神兵利器會向目標區域進行狂風鄹雨般的轟擊。<br>效果：你必須在展開無限劍制後才能使用本法術，本法術具備 2 種使用方法：<br>1. 你可以花費一個標準動作構造數十把武器並用其攻擊距離你不超過你智力值 *100 米的目標，你以施法檢定進行一次遠程接觸攻擊，造成物理嚴重傷害，該次攻擊傷害上限爲你的智力值 + 神祕學 + 威力值，具備 10 點<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>、 10 點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>、 16 點【高速優勢】與<span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，並且可以無視目標的傷害減免能力，此外你每解讀完成過一把 D 級以上的近戰武器的圖紙，你這次檢定便能獲得 1DP 招式加值。<br>2. 你可以花費一個整輪動作構造數十把武器並用其攻擊距離你不超過你智力值 <em>100 米，半徑等同於你智力值 </em>100 米的球形範圍內的敵人，你以施法檢定進行一次遠程攻擊，造成等同於該次檢定成功數的物理嚴重傷害，對方以反射豁免，該次攻擊傷害上限爲你的智力值 + 神祕學 + 威力值，具備 10 點<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>、 10 點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>、 16 點【高速優勢】與<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，此外你每解讀完成過一把 D 級以上的近戰武器的圖紙，你這次檢定便能獲得 1DP 招式加值。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

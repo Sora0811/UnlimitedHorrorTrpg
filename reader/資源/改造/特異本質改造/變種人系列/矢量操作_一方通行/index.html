@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -89,6 +98,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>反射：從現在起，開啓和關閉“反射”是一個自由動作，而且無需消耗意志力，除非你主動選擇關閉，否則只要你的意志池不爲空，“反射”就會24小時處於開啓狀態。啓動後，在持續時間內，所有遇到有害動能，有害熱能，有害電能，有害聲波，有害電能，友愛光能，有害力場都能反射。<br>同時你的反射不再是比對雙方成功數，而是改爲你每有1點成功數，則可以抵消目標造成的一點傷害，若正好全部抵消，則不會反射。若抵消之後你的成功數還有剩餘，則如常反射。</p>
 <h3 id="s25-內部精密操控">內部精密操控</h3>
 <p>你可以用矢量操作生物物理學的能力來使敵人的血液或生物電流倒流而死。花費1點意志力和一個標準動作，用你的天生武器對目標進行一次接觸攻擊判定，這次攻擊不會造成實際傷害，只需命中即可。命中之後，投智力+科學進行一次傷害判定，專業爲生物物理學，成功數直接給予對手相當於成功數的惡性傷害，以及相當於成功值的噁心、耳鳴、劇痛、麻痹、目眩、疲乏六種不良狀態點數，這些不良狀態點數可以疊加，也可以造成嚴重甚至毀滅性後果，對手可以用耐力+生存的強韌判定來豁免這一傷害和這些不良狀態點數，每1成功數可以使傷害和每種不良狀態點數全都減少1點。這些不良狀態點數可以通過超自然能力恢復或者休息的方式自然恢復。<br>你也可以利用矢量操作生物物理學的能力來讀取生物電流以讀取他人的記憶。花費1點意志力和一個標準動作，用你的天生武器對目標進行一次頭部的接觸攻擊判定，這次攻擊也不會造成實際傷害，只需命中即可。你可以進行一次智力+科學的判定，專業爲生物物理學，對目標的記憶進行一次探索，目標可以用意志進行對抗，矢量操作勝出的話可以讀取其表層思維，勝出數超過3點的話可以讀取其深層思維。<br>除了傷害他人以外，生物物理學也擁有改變生物體內物理運行，完成救死扶傷的能力。花費1點意志力和一個標準動作，對自己或目標生物進行一個接觸判定。投智力+科學，專業爲生物物理學，每1成功數可以移除1點衝擊傷害，每2成功數可以移除1點嚴重傷害，每4成功數可以移除1點惡性傷害，每1成功數可以移除1點創傷、毒素、藥物、疾病類的輕度不良狀態點數，每2成功數可以移除1點創傷、毒素、藥物、疾病類的重度不良狀態點數。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

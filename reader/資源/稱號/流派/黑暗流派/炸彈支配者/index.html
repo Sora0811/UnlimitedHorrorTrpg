@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -71,9 +80,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s16-剛性甲殼">剛性甲殼</h4>
 <p>價格：500<br>動作：被動<br>效果：此時你創造的炸彈生物 會得到一層堅固的外皮 ，你的炸彈生物獲得3點天生防禦， 可多次選擇，但至多選擇 你的傳奇耐力與傳奇風度取低/次。（物化後，該天生防禦會轉化爲裝甲值，並且可以與物化轉化的裝甲值疊加）</p>
 <h4 id="s17-魔法-炸彈">魔法 炸彈</h4>
-<p>價格：500<br>動作：被動<br>效果：此時你創造的炸彈生物其本身和爆炸獲得【魔法】特性。</p>
+<p>價格：500<br>動作：被動<br>效果：此時你創造的炸彈生物其本身和爆炸獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性。</p>
 <h4 id="s18-幽冥-炸彈">幽冥 炸彈</h4>
-<p>價格：D+500<br>前提：魔法炸彈<br>動作：被動<br>效果：此時你創造的炸彈生物其本身和爆炸獲得【幽冥】特性。</p>
+<p>價格：D+500<br>前提：魔法炸彈<br>動作：被動<br>效果：此時你創造的炸彈生物其本身和爆炸獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
 <h4 id="s19-傷害突破">傷害突破</h4>
 <p>價格：D+500<br>動作：被動<br>效果：此時你創造的炸彈生物的爆炸傷害無視目標1點傷害減免或者傷害吸收或者傷害抵消能力， 可多次選擇，但至多選擇 你的傳奇耐力與傳奇風度取低/次。</p>
 <h4 id="s20-定向爆破">定向爆破</h4>
@@ -95,7 +104,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s28-初級-能量轉換">初級 能量轉換</h4>
 <p>價格：D+500<br>動作：被動<br>效果：在你製造炸彈生物時，你可以選擇火焰，冰霜，雷電三種傷害，之後該炸彈生物會造成對應的能量傷害。</p>
 <h4 id="s29-中級能量轉換">中級能量轉換</h4>
-<p>價格：C+1000<br>前提：初級能量轉換<br>動作：被動<br>效果：在你製造炸彈生物時，你可以選擇光能，音波，腐蝕三種傷害，之後該炸彈生物會造成對應的能量傷害，並且獲得【能量武器】特性。</p>
+<p>價格：C+1000<br>前提：初級能量轉換<br>動作：被動<br>效果：在你製造炸彈生物時，你可以選擇光能，音波，腐蝕三種傷害，之後該炸彈生物會造成對應的能量傷害，並且獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性。</p>
 <h4 id="s30-增強傷害">增強傷害</h4>
 <p>價格：C+1000<br>動作：被動<br>效果：你的炸彈生物的爆炸造成的 傷害增加基礎傷害的一半，可多次選擇，但至多選擇 你的傳奇耐力與傳奇風度取低/次。 （如基礎爆炸傷害爲10L，使用本特性變爲15L，再次選擇變成20L）</p>
 <h4 id="s31-增強範圍">增強範圍</h4>
@@ -113,12 +122,58 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s37-瞬移">瞬移</h4>
 <p>價格：B+2000<br>動作：被動<br>效果：此時你創造的炸彈生物的移動變爲瞬間移動。<br>這是一個A級傳送能力。</p>
 <h4 id="s38-神兵">神兵</h4>
-<p>價格：B+2000<br>動作：被動<br>效果：此時你創造的炸彈生物其本身和爆炸獲得【神兵】特性。</p>
+<p>價格：B+2000<br>動作：被動<br>效果：此時你創造的炸彈生物其本身和爆炸獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性。</p>
 <h4 id="s39-死亡">死亡</h4>
 <p>價格：B+2000<br>動作：被動<br>效果：擁有本特性的炸彈生物在爆炸的時候，造成的傷害 提升1級（衝擊――嚴重――惡性） ，目標進行強韌豁免，每有1點成功，則 其中1點 傷害下降 1級（惡性――嚴重――衝擊――無傷害），最低下降爲不受傷害。</p>
 <h4 id="s40-留存">留存</h4>
 <p>價格：B+2000<br>動作：被動<br>效果：此時你創造的炸彈生物可以獲得本能力。<br>擁有這個 能力 的炸彈 生物 能夠引導自己的一部分本質――而非全部――來攻擊敵人。擁有這個特性的炸彈在用接觸攻擊擊中敵人的時候可以選擇不引爆自己，而是直接對目標造成相當於自身爆炸的傷害， 但是 沒有範圍傷害， 目標如常豁免。之後， 該炸彈生物繼續存在。</p>
 <p>特殊：本能力 無法與 “ 氣態 ” 和 “ 液態 ” 共存 。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -68,6 +77,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>技能樹：無<br>特性：直死魔眼（五特性）<br>特殊：由於沒有技能樹和屬性，額外獲得3個特性<br>描述：你現在可以完全理解死點的意義，並引導目標之死。</p>
 <h3 id="s14-直死魔眼">直死魔眼</h3>
 <p>現在你啓動“感知死亡”只需要花費一個迅捷動作，並且可以無視所有S級或以下的免疫因果律的效果。<br>若目標爲生物，攻擊生物的死點時，由於死點並不在生物身上，並且沒有硬度的概念，所以無視生物的硬度，無視生物本身的天生防禦，盔甲防禦和盾牌防禦，並且無視這些盔甲盾牌的其他能力。<br>但是生物的行動會使死點的位置產生變化，因此你在攻擊時受到無名減值，相當於目標當前的（基礎防禦+閃避防禦）*5。<br>只要你命中死點，則目標宣告死亡，這是一個S級的即死效果。<br>但若你該次攻擊因你的DP數爲0或更低而只能投擲機運骰來決定是否可以命中，並在該次機運骰中擲出10而獲得成功，那麼目標也能進行一次機運骰，若目標也擲出10，你對死點的干涉由於某種不可抗力因素而失敗。<br>若目標免疫即死效果，則其因你攻擊死點而受到的傷害皆爲惡性傷害，並且只能被主神治癒。並且該傷害無視目標的傷害減免，傷害忽略，傷害吸收和傷害抵消能力。<br>在攻擊死線或死點時，你可以選擇對目標進行特定部位攻擊，但這次攻擊你需要承受雙倍的特定部位攻擊減值，若你這麼做，則由該次特定部位攻擊帶來的不良狀態點數累積至重度不良狀態時，會視作進入毀滅性後果。<br>若目標爲物品，若該物品擁有基礎防禦（如穿着在身上的盔甲，拿在手中的武器，正在移動的載具等），則你在攻擊時受到的減值如同目標爲生物。若沒有基礎防禦，則你的攻擊不受減值，你攻擊物品的死點時，無視物品的裝甲值和硬度，物品的結構值直接降低爲0而毀滅，因此毀滅的事物其原本的功用一概無法發揮（比如手雷）。<br>攻擊概念的死點時，你的攻擊不受減值，只要至少獲得1個成功即可將你所理解的概念毀滅。你應當在攻擊前與ST在概念毀滅的效果上取得一致，然後再進行對概念之死的理解。<br>每次你攻擊一個目標的死點或死線後，你不可避免的受到5點嚴重傷害，該嚴重傷害恢復難度等同於惡性傷害。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

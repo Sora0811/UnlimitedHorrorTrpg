@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -72,21 +81,21 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s16-史萊姆-A">史萊姆 A</h2>
 <p>屬性：力量 +3 ，耐力 +4 ，決心 +2 ，風度 +3<br>技能樹：開啓 A 級史萊姆技能樹<br>特性：分則能成（雙特性），提升 - 快速修復， 強效魅惑 ，失去基因鎖（負特性）<br>特殊：無<br>描述：你已經是獨當一面的史萊姆女王了，但是成爲魔物之王還是保持人類的生活方式依舊取決於你。</p>
 <h3 id="s17-分則能成">分則能成</h3>
-<p>生長障礙總是不好的。現在你對身體的控制已經極度完善了。你可以將你體內的一位僕人提升爲女僕長。提拔爲女僕長後，對應的“內質點數”將永久被佔用。<br>你隨時可以用一個整輪動作，將女僕長直接逼出體外，她與你完全相同（但是沒有任何物品），可以使用你所有具備【認主】特性的物品。某些有使用次數的能力其與你共享次數，女僕長由你操控。<br>當女僕長在你體內時，在你受到一次會死亡的傷害時，改爲女僕長死亡，然後取消本次傷害。<br>當女僕長不在你體內且你死亡時，你的本體死亡，你的意識會轉移到女僕長身上，此時視爲女僕長死亡。你的非【認主】物品依然處於本體位置，你視爲在女僕長身上原地復活，你永久失去 3 點“內質點數”。</p>
+<p>生長障礙總是不好的。現在你對身體的控制已經極度完善了。你可以將你體內的一位僕人提升爲女僕長。提拔爲女僕長後，對應的“內質點數”將永久被佔用。<br>你隨時可以用一個整輪動作，將女僕長直接逼出體外，她與你完全相同（但是沒有任何物品），可以使用你所有具備<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性的物品。某些有使用次數的能力其與你共享次數，女僕長由你操控。<br>當女僕長在你體內時，在你受到一次會死亡的傷害時，改爲女僕長死亡，然後取消本次傷害。<br>當女僕長不在你體內且你死亡時，你的本體死亡，你的意識會轉移到女僕長身上，此時視爲女僕長死亡。你的非<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>物品依然處於本體位置，你視爲在女僕長身上原地復活，你永久失去 3 點“內質點數”。</p>
 <h3 id="s18-提升-快速修復">提升 - 快速修復</h3>
 <p>獲得 4 點再生。</p>
 <h3 id="s19-強效魅惑">強效魅惑</h3>
 <p>本血統及其技能樹下的所有能力造成的魅惑點數，若目標擁有對應的免疫能力，還需要額外通過相當於目標感知值一半的意志豁免檢定，否則，仍有一半魅惑點數會如常生效。</p>
 <h3 id="s20-專屬裝備">專屬裝備</h3>
 <h4 id="s21-史萊姆洋裙">史萊姆洋裙</h4>
-<p>價格：C+1000<br>分類：輕甲<br>描述：或許你很好奇，爲什麼你的皮膚沒有給你帶來偏斜防禦，這件裝備會解答你的疑問。洋裙是用你體液分泌物製作的衣服，整件衣服是可流動式的，你可以自定義它的造型，但是她們至少會覆蓋你百分之 50 的身體，以及隱私部位。<br>盔甲基本屬性：盔甲防禦 7/7 ，【防彈】<br>盔甲特殊屬性：【認主】</p>
+<p>價格：C+1000<br>分類：輕甲<br>描述：或許你很好奇，爲什麼你的皮膚沒有給你帶來偏斜防禦，這件裝備會解答你的疑問。洋裙是用你體液分泌物製作的衣服，整件衣服是可流動式的，你可以自定義它的造型，但是她們至少會覆蓋你百分之 50 的身體，以及隱私部位。<br>盔甲基本屬性：盔甲防禦 7/7 ，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><br>盔甲特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h4 id="s22-流動膠體">流動膠體</h4>
 <p>這件裝備沒有人可以將其脫下，它會隨着你的變形而變化成合適的外形，你可以將這件衣服融合進你的體內，所有防禦和特性依然生效。此時如果你裝備了其他輕甲，這些輕甲只有視覺效果，但不會生效。</p>
 <h4 id="s23-深陷">深陷</h4>
 <p>每當你收到近戰攻擊時，相當於血統等級 / 點的部分降低一級（惡性――嚴重――衝擊）。</p>
 <h4 id="s24-液態護甲">液態護甲</h4>
 <p>這件盔甲的盔甲防禦可以隨時轉化爲偏斜防禦。</p>
-<p>升級：花費 CC+1000<br>分類：輕甲<br>描述：這件“盔甲”變得更貼身了，這使得你的行動變得更加敏捷，但是防禦力卻並沒有下降。<br>盔甲基本屬性：盔甲防禦 11/11<br>盔甲特殊屬性：【認主】【防能量武器】</p>
+<p>升級：花費 CC+1000<br>分類：輕甲<br>描述：這件“盔甲”變得更貼身了，這使得你的行動變得更加敏捷，但是防禦力卻並沒有下降。<br>盔甲基本屬性：盔甲防禦 11/11<br>盔甲特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h4 id="s25-流動膠體">流動膠體</h4>
 <p>這件裝備沒有人可以將其脫下，它會隨着你的變形而變化成合適的外形，你可以將這件衣服融合進你的體內，所有防禦和特性依然生效。此時如果你裝備了其他輕甲，這些輕甲只有視覺效果，但不會生效。</p>
 <h4 id="s26-深陷">深陷</h4>
@@ -95,7 +104,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>這件盔甲的盔甲防禦可以隨時轉化爲偏斜防禦。</p>
 <h4 id="s28-輕盈">輕盈</h4>
 <p>你的基礎移動速度提升血統等級 *10 米，反射檢定獲得 6 點附加成功。</p>
-<p>升級：花費 BB+2000<br>分類：輕甲<br>描述：現在這件衣服已經和薄紗沒什麼區別了（當然你希望它能遮住的還是能遮住的），防禦力也進一步強化。<br>盔甲基本屬性：盔甲防禦 15/15<br>盔甲特殊屬性：【認主】【防能量武器】【神兵】</p>
+<p>升級：花費 BB+2000<br>分類：輕甲<br>描述：現在這件衣服已經和薄紗沒什麼區別了（當然你希望它能遮住的還是能遮住的），防禦力也進一步強化。<br>盔甲基本屬性：盔甲防禦 15/15<br>盔甲特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h4 id="s29-流動膠體">流動膠體</h4>
 <p>這件裝備沒有人可以將其脫下，它會隨着你的變形而變化成合適的外形，你可以將這件衣服融合進你的體內，所有防禦和特性依然生效。此時如果你裝備了其他輕甲，這些輕甲只有視覺效果，但不會生效。</p>
 <h4 id="s30-深陷">深陷</h4>
@@ -131,7 +140,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p><strong>守護之盾</strong><br>價格：B+2000<br>能耗：見下<br>動作：迅捷<br>目標：無<br>射程：無<br>範圍：無<br>持續：一個場景<br>效果：你分離出部分身體，變化成一面巨大的盾牌，這面盾牌持續一個場景，你佔用最少 1 點“內質點數”，每佔用一點，則本盾牌體積增加 1 點。該能力每天只能使用傳奇耐力 / 次。</p>
 <p><strong>守護者</strong><br>本質：魔幻本質<br>分類：重盾<br>體積：見下</p>
 <p><strong>盾牌特殊屬性</strong></p>
-<p>【格擋】【防彈】【防能量武器】【認主】</p>
+<p><span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <p><strong>活體</strong></p>
 <p>這個武器在計算武器分類時，在天生武器和人造武器中取最優者決定。</p>
 <p><strong>護衛</strong></p>
@@ -157,12 +166,58 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p><strong>史萊姆樂園</strong><br>價格：A+4000<br>能耗：對自己造成 7 點不可避免的嚴重傷害以及 7 點意志力<br>動作：整輪動作<br>射程：以你爲中心<br>目標：所有非你以外的目標<br>範圍：四周耐力值 <em>50 米，或是正前方 180 度，射程改爲耐力值 </em>100 米<br>持續：整輪動作維持<br>描述：你將生命力和精神力融合在一起，散佈在空中，範圍內的空氣會呈現淡淡的粉色，將快樂帶給所有人吧。<br>效果：本效果施展後，所有目標在其輪結束時受到本效果影響：<br>目標需要進行 DC 爲你決心或沉着取高的意志檢定，以及 DC 爲你耐力值一半的強韌檢定。若其失敗，每有 1 點失敗，則獲得 1 點針對你的可疊加魅惑點數。<br>若目標陷入重度不良狀態後，則每輪從耐力、智力以及沉着選擇一個受到 1 點屬性傷害，該屬性傷害即使脫離重度不良狀態也不會恢復。<br>當有任何一項屬性因此歸零，目標會永久轉化成一隻全屬性爲 2 的迷你羅帕，他們只擁有“吞噬”這個能力。<br>你獲得一個無限大的空間，裏面只能用來存放羅帕，空間會爲羅帕提供生存環境和食物，打開、關閉這個空間是一個移動動作。<br>你可以餵養你的羅帕，具體效果需要和 st 商議。</p>
 <p><strong>墮落之引</strong><br>價格：A+4000<br>能耗：5 點意志力<br>動作：標準動作<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>效果：你釋放出一團帶有你意志的生命能量，你以天生武器進行一次近戰肉搏接觸攻擊，你可以將耐力值的一半作爲內在加值加入本次攻擊檢定中。若成功命中，則根據目標單位的情況時，會造成不同的侵染效果：<br>自願的生物<br>生命值低於你耐力值 + 傳奇耐力的生物，只計算永久生命值，臨時生命、裝備、 buff 帶來的生命值不計入其中。<br>沒有完好生命值，或是惡性傷害過半的生物。<br>符合上述情況的目標，若其被命中，則其需要進行 DC 等同於你耐力值的強韌檢定以及一個等同於傷害值的意志檢定。若其失敗，則差值 / 輪內每輪增加 1 點無法避免的魅惑點數和劇痛點數。當目標因此效果進入迷情狀態並因爲劇痛點數陷入毀滅性後果時，將被永久轉化爲羅帕，<br>若不符合上述要求，則觸發痛楚。若你成功造成傷害，目標強韌豁免，若其失敗，則其差值 / 輪內每輪獲得相當於失敗數的可疊加的魅惑點數、劇痛點數以及麻痹點數。你可以以一個標準動作解除本效果。</p>
 <p><strong>化身盔甲</strong><br>價格：A+4000<br>能耗：5 點意志力<br>動作：標準動作<br>射程：基礎移動範圍內<br>目標：一個目標<br>範圍：無<br>持續：1 小時 / 解消<br>效果：你會化作一團藍色的流漿移動到目標身上，化成一副淡藍色的軟甲，如果對方沒有裝備護甲，則獲得一件史萊姆盔甲。</p>
-<p><strong>史萊姆盔甲</strong><br>分類：輕甲<br>盔甲基本屬性：盔甲防禦 12/12<br>盔甲特殊屬性：【防彈】【防能量武器】【神兵】</p>
+<p><strong>史萊姆盔甲</strong><br>分類：輕甲<br>盔甲基本屬性：盔甲防禦 12/12<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <p><strong>超級防護</strong></p>
 <p>穿戴者獲得相當於你傳奇耐力 / 點全傷害吸收，你傳奇決心 / 點全能量抗力。<br>如果對方已經裝備護甲，則二者合爲一體，一切數據和特性取高，同時你也能享受該護甲的效果。如果你裝備了史萊姆洋裙，那麼洋裙的加值和這件盔甲可以疊加。<br>你和目標共享除該“史萊姆盔甲”以外的所有傷害減免、法術抗力、傷害忽略，快速醫療、再生、天生防禦，取兩者較高值。在盔甲狀態下，除精神傷害、力場傷害和自殘導致的傷害以外，目標承受的所有傷害皆由你承受。<br>當目標受到不良效果時，你可以選擇由誰來承受。<br>當你處在盔甲狀態下，你和目標同步移動，且被視爲同一個目標。你失去移動動作，每個回合的標準動作只能用來施展史萊姆技能樹下的技能。“曖昧的挽留”和“緊閉的戀愛之瞳”在這個狀態下依然有效。<br>當你們受到範圍傷害或是同時影響多個目標的能力時，你們只受到一次攻擊或影響，你可以選擇誰來承受。（無論這個效果是否有害）<br>當你以盔甲狀態死亡時，你不會死亡，而是從目標身上脫落，所有生命值被惡性傷害填滿。你每有一點傳奇耐力和傳奇決心，就可以將一點生命值轉化爲嚴重，並且一小時內失去“化身盔甲”這個技能。<br>你可以隨時通過一個標準動作離開目標，結束盔甲狀態。</p>
 <p>特殊：一生只有兩次，你可以選擇一個目標（通常是你的戀人和你最好的朋友），永久佔用 3 點“內質點數”，跟對方產生永久的融合。目標的天生防禦增加 3 點，基礎耐力增加 1 點，你們彼此之間視爲擁有 5 級的守護戰士專長。</p>
 <h6 id="s43-羅帕說明">羅帕說明</h6>
 <p>若沒有特殊說明，羅帕視爲失去原本的記憶，視你爲主人，絕對服從與你，如同奴役術。<br>當其成爲羅帕時，若沒有特殊說明，其屬性會恢復到原本的情況。<br>若其屬性因此降低而導致某些能力失去前提，則其無法使用該能力。<br>羅帕的能力若沒有特殊說明則與其原本完全相同，並且獲得以下提升。<br>羅帕獲得 3 點偏斜防禦，獲得相當於其敏感範圍的盲感，獲得蛛行術。<br>羅帕獲得 4 根觸手作爲天生武器，武器傷害 2L ，可以正常影響和接觸靈體，觸及 5 米。<br>你可以隨時解除羅帕，這會讓羅帕恢復正常。<br>變成羅帕是一個魔法效果，可以被驅散。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

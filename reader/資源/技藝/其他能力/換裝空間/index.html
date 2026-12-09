@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -46,6 +55,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s3-真正原型">真正原型</h2>
 <p>等一下經人提醒突然想到啦！真正的原型是……魔法少女小圓和黃昏版遊戲裏曉美焰的時停儲物盾牌和延時迫擊炮羣<br>這視爲一個空間口袋，外觀是體積 1 的背囊、帽子、袖袋或其他類似道具，幾乎沒有重量。<br>空間的內部爲近似於武器庫的空曠房間，大小爲 500 平方米，高度爲 2 米。<br>可以如普通空間袋般存放物品，但無法裝入有清醒意識和心智的生物。昏迷狀態的生物在其中會凍結時間視作靜物，但每個生物會佔用持有者的 1 意志上限，持有者無法使用這些意志。任何人在持有空間袋時，可以以一個標準動作將意識納入其中，拿取和操作其中的物體，這視作本體陷入目盲和定身狀態，精神體的分身在空間袋內搬運，因此可能無法搬動太重的物體。<br>特別地，在空間內部，持有者可以以意念構築武器架，武器放置在其上視作便於運用的形態，如槍已上膛並用支架架好，拔刀術的刀斜插在鞘中。每個武器架只能放置一把武器（黑檀木 - 白象牙等特殊雙持武器可視爲一把），武器架的數量不能超過你當前的最高屬性值（購買時決定，一經決定不得變更）。<br>一旦武器在武器架上設置好，角色可以如同取用小巧道具一樣，用一個迅捷動作拔出最多兩把武器，令其在空氣中幻化出來。收回武器只需要放開手，武器就會自行化作虛像迴歸空間的架上，爲一個自由動作。<br>如果角色擁有即時備戰 2 ，還可以將武器的拔出與攻擊或移動動作結合，不再佔用拔出的迅捷動作。<br>爲武器填裝、還鞘等動作仍然需要將武器幻化出來並手動操作，有攻擊間隔的武器比如高斯狙擊槍，也必須在手上多持有一個回合才能再次射擊。</p>
 <p>可選：你在使用這種方式取出武器時，必須清楚地說出“着裝 + 武器的名稱或愛稱”，否則需額外消耗 1 意志。<br>可選：你可以用這種方式穿上鎧甲，但每維持鎧甲 1 回合需要消耗 1 意志或者 2 點任意能量。即時備戰也可以用於鎧甲的着裝，每件鎧甲佔用 1 個武器架。<br>可選：你可以用一個迅捷動作，同時着裝一件鎧甲和最多兩把武器，但武器與鎧甲間將具有綁定關係，佔用同一個武器架，無法單獨着裝。以此方法着裝的全套武器依然適用即時備戰，但維持一回合需要 2 意志或 3 點任意能量。<br>增幅：【小矮人僕役】 DD+1000<br>現在空間裏多出了兩個可愛的小矮人，他們是無敵的，無法離開這個空間，具有力量 5 、敏捷 5 ，會代替你完成武器的入鞘、裝填、拉槍栓等工作，每人每回合最多處理 1 把武器。你只需要將武器放入袋中等待相應的回合數，就可以如同武器已經經你的手調整完畢般再次使用。這可能適用於許多有攻擊間隔的武器，但只是節省行動，而不會使它們能夠真正地連續攻擊，除非你購買多把同樣的武器並輪換使用。<br>同時，矮人僕役可以幫助你搬運比較重的道具，但這隻會把它們送出來，而不會提供着裝效果。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

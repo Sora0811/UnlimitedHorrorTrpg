@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -76,7 +85,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：D+1000<br>分類：消耗品/丹藥<br>描述：提煉人體精華所煉製的大藥。<br>效果：你每次在主神空間休息期間僅可以服用一顆，你需要進行DC爲100的延時檢定進行煉化，檢定爲強韌檢定，每個週期爲6小時，完全煉化後你將立即獲得11 XP，特殊的該XP僅可以用來自創人狩功法及其技能樹的技能。<br>庖丁解人</p>
 <p>價格：D+500<br>能耗：1點通用能量<br>動作：附加在一次攻擊中<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：始臣之解人之時，所見無非人者。三年之後，未嘗見全人也。方今之時，臣以神遇而不以目視，官知止而神欲行。依乎天理，因其固然，今臣之刀十九年矣，所解數千人矣，而刀刃若新發於硎。彼節者有間，而刀刃者無厚；以無厚入有間，恢恢乎其於遊刃必有餘地矣。<br>效果：當你攻擊一個人形生物時，你可以啓動本能力。<br>此時，該次攻擊檢定獲得3點破甲，並且再獲得6DP招式加值和1點附加成功。<br>剔骨</p>
 <p>價格：D+500<br>能耗：1點通用能量<br>動作：標準動作<br>射程：接觸<br>目標：一個人形生物<br>範圍：無<br>持續：見下<br>描述：剔骨刀數，例該三千三百五十七刀，每十刀一歇，一吆喝。頭一日例該先剮三百五十七刀，如大指甲片，在胸膛左右起。初動刀，則有血流寸許，再動刀則無血矣。<br>效果：你進行一次白刃攻擊，當目標生命值因此攻擊被惡性傷害填滿時他不會死亡，而是傷勢立即穩定並變爲定身1輪，額外的溢出傷害將改爲等額可疊加的精神束縛，精神束縛進入重度後改爲額外的傷害變爲等額可疊加劇痛，以此類推，順序爲精神束縛、劇痛、糾纏、恐懼、肢體妨害。<br>披皮</p>
-<p>價格：D+500<br>動作：被動<br>描述：你將死人的皮膚縫在了自己身上形成了一層厚厚的表皮<br>效果：你每次親手殺死一個支線等級不低於你的人形生物則你獲得1點天生防禦，上限爲稱號等級*2，當你獲得的天生防禦超過5點後，你再獲得1點封閉。<br>研發：若你再花費D+500，則上限再翻一倍，且此時超過5點後，你肉體獲得【防彈】。<br>恐怖殺戮</p>
+<p>價格：D+500<br>動作：被動<br>描述：你將死人的皮膚縫在了自己身上形成了一層厚厚的表皮<br>效果：你每次親手殺死一個支線等級不低於你的人形生物則你獲得1點天生防禦，上限爲稱號等級*2，當你獲得的天生防禦超過5點後，你再獲得1點封閉。<br>研發：若你再花費D+500，則上限再翻一倍，且此時超過5點後，你肉體獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>。<br>恐怖殺戮</p>
 <p>價格：D+500<br>能耗：1點通用能量<br>動作：附加在一次攻擊中<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即描述：你將屬於獵食者恐怖的氣息凝聚的攻擊之上。<br>效果：當你攻擊一個人形生物時，你可以啓動本能力。<br>此時，該次攻擊檢定獲得4DP招式加值，並且傷害類型轉變爲褻瀆傷害。<br>勾月-上弦月</p>
 <p>價格：D+500<br>動作：自由動作<br>能耗：1點通用能量<br>射程：無<br>目標：自身<br>範圍：無<br>持續：1分鐘<br>效果：啓動後，你的攻擊和防禦獲得4點速度加值，並且你的攻擊無視目標的1點傷害忽略。<br>這是一個身法。<br>未知的恐怖</p>
 <p>價格：D+500<br>動作：標準動作<br>能耗：1點通用能量<br>射程：無<br>目標：自身<br>範圍：無<br>持續：1分鐘<br>描述：你所代表的未知的隱藏在黑暗中對人類懷有惡意的狩獵者，是未知的恐怖，是無定的存在。<br>效果：你獲得D級隱形。<br>特殊的，若試圖偵測你的目標爲人形生物，則你的反偵察能力本質永遠視爲與其相同。<br>若試圖偵測你的目標爲非人形生物，則你的反偵察等級降低一級，在劇情表現上爲，獵物的狗狂吠着，貓立起汗毛，而可憐的獵物卻對危險一無所知。</p>
@@ -97,6 +106,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+2000<br>動作：標準動作<br>能耗：5點通用能量<br>射程：接觸<br>目標：一個人形生物<br>範圍：無<br>持續：立即<br>描述：輕輕拂過獵物的胸口，如同情人的呢喃，你的心，歸我了。<br>效果：你發動一次以肉搏爲關鍵技能的接觸攻擊，若成功命中，則不造成傷害，而是以應該造成的傷害值作爲DC，目標強韌豁免。若目標失敗，且差值超過目標的傳奇耐力*3則目標立即死亡，這是一個B級即死效果，<br>特殊的，若目標沒有內臟或者無需內臟也可生存，則免疫即死效果，但是會受到失敗數的嚴重穿刺傷害。<br>饕餮</p>
 <p>價格：B+2000<br>動作：標準動作<br>能耗：5點通用能量<br>射程：接觸<br>目標：一個人形生物<br>範圍：無<br>持續：立即<br>描述：天底下有幾個巧笑倩兮說着看似掏心窩情話的女子，真願意爲心愛人送出心肝？你才幾歲，喫過幾副人心，憑什麼勝得過我？！<br>效果：你對目標進行一次近戰攻擊，本次攻擊必定命中，這意味着無論如何計算目標的防禦附加成功，則你最少剩餘1點攻擊上的成功。這會如常命中後的其他被動效果。<br>大魔</p>
 <p>價格：B+2000<br>動作：反射動作<br>能耗：5點通用能量<br>射程：視線內<br>目標：一個人形生物<br>範圍：無<br>持續：立即<br>描述：日啖人心一百副，甲子可做長生人，別看同樣是啖心肝，多了，也會知道滋味各有不同，有些人像肥鵝，油膩反胃，益處不大。有些是啖蛇龜，有些小毒，卻能治病。有些是蟹肉，經霜味更美，已是上品，可續斷筋骨。<br>效果：當任何人形生物對你進行任何檢定時，你可以對其進行一次威嚇檢定，目標的該次檢定失去相當於你威嚇檢定成功數的成功數。若其成功數下降爲0，則其該次檢定直接失敗，在劇情上視爲其被你的恐怖氣息所震懾，無法動彈。<br>（若目標這次檢定的結果爲範圍結果，則依然對本次檢定生效，這會造成整體效果下降）</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

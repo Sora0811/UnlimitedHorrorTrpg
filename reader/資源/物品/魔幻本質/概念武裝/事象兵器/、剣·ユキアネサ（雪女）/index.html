@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -42,7 +51,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>事象兵器<br>爲了對抗黑獸、魔女 Nine 開發的武裝型魔道書。有着通常的武器無法比擬的性能。<br>爲了生產出來需要大量的靈魂、在第一次魔道大戰中犧牲的數百萬的人類的靈魂爲素材而製作的。在暗黑大戰期間魔女 Nine 利用這莫大的犧牲（ Cost ）才製作出來九個。<br>使用者基本上都是爲了追求強大的術式的人，精神力弱小的人就會被事象兵器的意識所侵食 · 破壞，所以說只有擁有堅定意志的持有者纔不會被事象兵器所控制。<br>每一件事象兵器都是獨一無二的存在，因此一個團隊內無法存在兩件相同的事象兵器。<br>如果無特殊描述，事象兵器的技能不能使用其本身以外的武器發動。</p>
 <hr>
 <h2 id="s2-剣-ユキアネサ-雪女">、剣 · ユキアネサ（雪女）</h2>
-<p>本質：魔幻本質<br>價格：C+1000<br>分類：彎刀（概念武裝）<br>描述：可以操作冷氣的冰之刃、將大氣中的水分冷卻、使用凍結的能力。名字的由來是雪女的別名。對黑獸的仇恨會對持有者帶來強烈的精神支配，使持有者的精神變得病態。<br>武器基本屬性：武器傷害 8L ，破魔 2<br>武器特殊屬性：【魔法】【幽冥】 冰翔劍：可通過斬擊或者突刺將空氣中的水分凝結成冰刃射出，提升自身的攻擊範圍，你在攻擊時可以將造成的傷害變爲寒冰傷害，同時其觸及會提升 6 米。</p>
+<p>本質：魔幻本質<br>價格：C+1000<br>分類：彎刀（概念武裝）<br>描述：可以操作冷氣的冰之刃、將大氣中的水分冷卻、使用凍結的能力。名字的由來是雪女的別名。對黑獸的仇恨會對持有者帶來強烈的精神支配，使持有者的精神變得病態。<br>武器基本屬性：武器傷害 8L ，破魔 2<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span> 冰翔劍：可通過斬擊或者突刺將空氣中的水分凝結成冰刃射出，提升自身的攻擊範圍，你在攻擊時可以將造成的傷害變爲寒冰傷害，同時其觸及會提升 6 米。</p>
 <h3 id="s3-霜凍">霜凍</h3>
 <p>使用本武器對目標成功造成傷害後，若目標有凍結點數，則可以將其凍結點數增加 2 點。</p>
 <h3 id="s4-雪之心">雪之心</h3>
@@ -60,9 +69,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+2000<br>效果：使用整輪動作進行一次衝鋒攻擊，持有者可以對沖鋒路徑上所有觸及範圍內的所有單位進行一次攻擊。在這次衝鋒攻擊中，持有者計算最終的衝鋒加值，然後再分別進行攻擊檢定，並且持有者還會額外獲得等同衝鋒 DP 加值等額的高速。</p>
 <h2 id="s10-裂氷">裂氷</h2>
 <p>價格：B+2000<br>效果：使用標準動作對攻擊範圍內的敵人發動一次白刃攻擊，受到攻擊的對象身上若是有凍結點數則其需先以強韌對抗持有者的攻擊檢定，若失敗則在本次攻擊中失去基本防禦，閃避防禦和格擋防禦。同時，這次攻擊每造成 1 點傷害，則降低目標身上的 1 點凍結點數，每降低的 1 點凍結點數會使本次攻擊額外造成 1 點寒冰嚴重傷害。<br>術式強化（ OverDrive ） - 【虛空刃 · 雪風】</p>
-<p>本質：魔幻本質<br>價格：A+4000<br>分類：彎刀（概念武裝）<br>描述：只有真正擺脫雪女的控制，轉而控制雪女的人才有資格持有的形態。<br>武器基本屬性：武器傷害 15L ，破魔 6 ，【 8 加骰】<br>武器特殊屬性：【魔法】【幽冥】【光明】【神兵】</p>
+<p>本質：魔幻本質<br>價格：A+4000<br>分類：彎刀（概念武裝）<br>描述：只有真正擺脫雪女的控制，轉而控制雪女的人才有資格持有的形態。<br>武器基本屬性：武器傷害 15L ，破魔 6 ，【 8 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>【光明】<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s11-凍牙氷刃">凍牙氷刃</h3>
-<p>你在攻擊時可以將造成的傷害變爲寒冰傷害，若如此做，你的觸及不變，但是攻擊範圍變爲 60 米，同時本次攻擊獲得【能量武器】以及高速 8 特性。</p>
+<p>你在攻擊時可以將造成的傷害變爲寒冰傷害，若如此做，你的觸及不變，但是攻擊範圍變爲 60 米，同時本次攻擊獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>以及高速 8 特性。</p>
 <h3 id="s12-霜凍">霜凍</h3>
 <p>當你使用本武器造成傷害時，則目標受到等同於傷害數的凍結點數，強韌豁免，不可疊加。或者將已有的凍結點數提升 6 點，無豁免。</p>
 <p>技能樹：開啓虛空刃 · 雪風技能樹，該技能樹中的所有能力必須持有本武器才能使用。</p>
@@ -71,6 +80,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+2000<br>使用一個迅捷 / 反射動作，消耗 3 點意志，持有者可以爲自己創造一對寒冰鑄就的雙翼，使自己獲得等同自身移動速度的飛行速度，機動性爲完美，持續一個場景或者持有者以一個自由動作驅散。在展現冰翼的狀態下，持有者免疫凍結點數。</p>
 <h2 id="s14-煉獄氷夜">煉獄氷夜</h2>
 <p>價格：B+2000<br>效果：花費一個標準動作刺擊地面，進行一次攻擊檢定，以落點爲中心， 120 米的範圍內將會凍結爲冰面，除持有者以外的所有單位視爲受到困難地形的影響。站在冰面上的所有其他單位每輪行動開始時須過一個 DC 爲攻擊檢定成功數的強韌檢定，將會承受等同失敗數值的凍結點數。這是一個環境效果，冰面持續一個場景。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

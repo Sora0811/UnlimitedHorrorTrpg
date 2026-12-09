@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -157,6 +166,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>“以前身處三維世界時，他其實根本沒看見過自己的世界，如果把三維世界也比做一張畫，他看到的只是那張畫與他的臉平面垂直放置時的樣子。看到的只是畫的側面一條線；只有從四維看，畫纔對他平放了。他會這樣描述：任何東西都不可能擋住它後面的東西，任何封閉體的內部也都是能看到的。”<br>你可以以一個整輪動作啓動這個能力。在啓動此規律後，在你的視野範圍內任何遮擋物都會不起作用。你可以清楚地看到物體後面的人、那個人的衣服袋中的東西、衣服下面的肉體。在這個狀態下，當你攻擊時，你無視任何掩蔽防禦和盔甲防禦，基於盔甲與裝備的 DR 、能量抗力與傷害吸收也對你無效。在視覺上，你的攻擊直接出現在敵人的體內，甚至你可以在不破壞對方體表的情況下拿出對方完整的腦子。該效果持續 3 輪。</p>
 <h3 id="s44-負向調律">- 負向調律</h3>
 <p>“它在未激活狀態下由特製力場束縛，看起來就像是一張完全無害的二維薄膜。但當它抵達目標空間後，束縛力場就會消失，此武器不可逆地發動，將接觸到的三維空間中的一個維度無限蜷縮，導致三維立體空間塌陷，變成二維平面空間並不斷擴展。而二維化的進程如同一個巨大的氣泡無休無止的膨脹，被捲入其中的所有三維物質不可避免地變爲二維，喪失大量物理特性並在失去厚度概念後崩解，留下沒有光學特徵但有質量的二維平面殘骸。”<br>你可以以一個整輪動作使用該能力。進行一次智力 + 科學（專業：二向箔）的檢定，你的手中會多出一片沒有厚度概念的膜。之後，指定一個你視線範圍內的點，因爲力場的束縛，二向箔會以等同於你智力× 20 米的速度向那個點飛去。在這個過程中，二向箔視爲結構值 1 、防禦 0 ，但只會受到帶有【消解力場】關鍵字攻擊的物品。在達到那個點後，它會立刻開始降維攻擊――令周圍的一切東西向着二維空間轉變。在以二向箔爲中心、二向箔傷害× 10 米的範圍內，所有生物每輪都需進行一次反射檢定，與你在製造二向箔時的檢定結果對抗，若失敗則受到差額的惡性傷害。此外，一切移動速度未達到光速的生物皆無法離開此範圍，這意味着，在二向箔範圍內的對象只可以以傳送離開，或者移動速度達到 10 萬千米 / 輪亦可衝破此範圍。<br>此效果持續你的稱號等級或者你科學上的附加成功數取高輪。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

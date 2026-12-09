@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -57,19 +66,65 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s8-天使">天使</h3>
 <p>鏖殺公/暴虐公：<br>你只有在身着靈裝的情況下才能放召喚天使，這是兩把巨劍，擁有以下數據：</p>
 <h2 id="s9-鏖殺公-Sandalphon">鏖殺公（Sandalphon）</h2>
-<p>本質：魔幻本質<br>分類：重劍<br>體積：5<br>描述：一柄大劍狀的武器，平時收在收在王座椅背中，而王座也可以用來滑行和抵擋攻擊。使用鏖殺公時如果施展全力便可發動〈最後之劍（最後の剣/ハルヴァンヘレヴ）〉，將劍身化作一把超過十米的巨劍，可以隨意切開任何物體，破壞力極強，易暴走且難以控制。<br>武器基本屬性：武器傷害15L，破甲6，破魔6<br>武器特殊屬性：【魔法】【神兵】【威猛】【認主】</p>
+<p>本質：魔幻本質<br>分類：重劍<br>體積：5<br>描述：一柄大劍狀的武器，平時收在收在王座椅背中，而王座也可以用來滑行和抵擋攻擊。使用鏖殺公時如果施展全力便可發動〈最後之劍（最後の剣/ハルヴァンヘレヴ）〉，將劍身化作一把超過十米的巨劍，可以隨意切開任何物體，破壞力極強，易暴走且難以控制。<br>武器基本屬性：武器傷害15L，破甲6，破魔6<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h3 id="s10-劍鞘載具">劍鞘載具</h3>
 <p>本武器附帶的劍鞘可以作爲載具使用，作爲載具時爲每輪40米的飛行速度，機動性良好，硬度15，具有20點生命值。並且在你的回合結束後會自動遮擋你的身體，爲你的防禦提供6點掩蔽加值。</p>
 <h3 id="s11-最後之劍">最後之劍</h3>
-<p>消耗5點意志，啓動Sandalphon最後之劍模式。最後之劍模式下鏖殺公傷害提升5L，武器體積增加至20點並獲得【9加骰】，無視任何B級以下超自然來源的傷害吸收效果，同時該次攻擊額外獲得【破甲4】【破魔4】。最後之劍只會持續一次攻擊。在一個場景你只能啓動一次最後之劍或終焉之劍。</p>
+<p>消耗5點意志，啓動Sandalphon最後之劍模式。最後之劍模式下鏖殺公傷害提升5L，武器體積增加至20點並獲得【9加骰】，無視任何B級以下超自然來源的傷害吸收效果，同時該次攻擊額外獲得<span class="tref" data-t="破甲" data-v="4" role="button" tabindex="0">破甲 4</span><span class="tref" data-t="破魔" data-v="4" role="button" tabindex="0">破魔 4</span>。最後之劍只會持續一次攻擊。在一個場景你只能啓動一次最後之劍或終焉之劍。</p>
 <h3 id="s12-Nahema">Nahema</h3>
 <p>當你沉着值爲1時，鏖殺公會強制轉換爲暴虐公。</p>
 <h2 id="s13-暴虐公-Nahema-ナヘマー">暴虐公（Nahema/ナヘマー）</h2>
-<p>本質：魔幻本質<br>分類：重劍<br>體積：5<br>前提：當沉着值爲1時，進入Nahema狀態。天使轉變爲Nahema。<br>描述：反轉並且能力完全解放時出現的“魔王”，破壞力較鏖殺公要更加強大。暴虐公可以通過吸收王座而轉化爲〈終焉之劍（終焉の剣/ペイヴァーシュヘレヴ）〉，與“最後之劍”相似，而且破壞力還要超過前者。<br>武器基本屬性：武器傷害15L，破甲6，破魔6<br>武器特殊屬性：【魔法】【神兵】【威猛】【認主】【8加骰】</p>
+<p>本質：魔幻本質<br>分類：重劍<br>體積：5<br>前提：當沉着值爲1時，進入Nahema狀態。天使轉變爲Nahema。<br>描述：反轉並且能力完全解放時出現的“魔王”，破壞力較鏖殺公要更加強大。暴虐公可以通過吸收王座而轉化爲〈終焉之劍（終焉の剣/ペイヴァーシュヘレヴ）〉，與“最後之劍”相似，而且破壞力還要超過前者。<br>武器基本屬性：武器傷害15L，破甲6，破魔6<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>【8加骰】</p>
 <h3 id="s14-終焉之劍">終焉之劍</h3>
-<p>消耗5點意志，啓動Nahema終焉之劍模式。終焉之劍模式下Nahema傷害提升5L，，武器體積增加至20點，無視任何A級以下超自然來源的傷害吸收效果，同時該次攻擊額外獲得【破甲4】【破魔4】【幽冥】【褻瀆】。最後之劍只會持續一次攻擊。在一個場景你只能啓動一次最後之劍或終焉之劍。</p>
+<p>消耗5點意志，啓動Nahema終焉之劍模式。終焉之劍模式下Nahema傷害提升5L，，武器體積增加至20點，無視任何A級以下超自然來源的傷害吸收效果，同時該次攻擊額外獲得<span class="tref" data-t="破甲" data-v="4" role="button" tabindex="0">破甲 4</span><span class="tref" data-t="破魔" data-v="4" role="button" tabindex="0">破魔 4</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="褻瀆" data-v="" role="button" tabindex="0">褻瀆</span>。最後之劍只會持續一次攻擊。在一個場景你只能啓動一次最後之劍或終焉之劍。</p>
 <h3 id="s15-特殊效果">特殊效果</h3>
 <p>Nahema狀態會使靈裝暴走。暴走的靈裝每回合不再下降沉着，而是改爲每回合對自身造成5點不可吸收減免的嚴重傷害。Nahema狀態下每回合都需要通過一個DC爲4+進入Nahema狀態回合數的意志判定，如果不通過則進入人物暴走狀態。暴走狀態的人物完全失去控制，不可主動解除Nahema，直到因爲傷害導致昏迷爲止。<br>暴走狀態下你僅可以選擇一個你攻擊的目標，但是不能選擇你攻擊的形式。ST會根據你與目標的情況來判定你這次行動（比如說直線撞塌了一個超市跟一個加油站）。當你選擇的目標死亡時，你會因爲暴走而任意攻擊，直至昏迷或靈裝解除。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

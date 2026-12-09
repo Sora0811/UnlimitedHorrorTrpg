@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -41,12 +50,58 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h1 id="s1-天賦英豪">天賦英豪</h1>
 <p>本質：特異本質<br>價格：C+1200<br>屬性：力量 +3 ，耐力 +3 ，決心 +2<br>特性：蠻勇（三特性），粗放（負特性），飛毛腿（雙特性）<br>特殊：一次性血統，額外獲得兩個特性，由於沒有技能樹，額外獲得 2 點屬性<br>描述：在傳統評書中往往出現這樣的強者。他們生來力大無窮，粗魯豪放，擅使沉重兵刃，萬人難敵。他們往往不太聰明，但死心塌地、一往無前。他們是項羽、是李元霸、是羅士信、是李逵、是路通、是牛皋……是你。</p>
 <h2 id="s2-蠻勇">蠻勇</h2>
-<p>當你在主神空間購買近戰兵器時，只有一次，你可以免費獲得“武器改造：重量級”。這一般包括鳳翅鎦金钂、一字鑌鐵鐧、金剛降魔杵、八楞紫金錘等，具體請與 ST 商議。同時你可以無視【雙手】特性，並且你不會因爲傷勢而昏迷。</p>
+<p>當你在主神空間購買近戰兵器時，只有一次，你可以免費獲得“武器改造：重量級”。這一般包括鳳翅鎦金钂、一字鑌鐵鐧、金剛降魔杵、八楞紫金錘等，具體請與 ST 商議。同時你可以無視<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span>特性，並且你不會因爲傷勢而昏迷。</p>
 <h2 id="s3-粗放">粗放</h2>
 <p>你使用非力量屬性進行的攻擊檢定，獲得 6DP 內在減值。</p>
 <h2 id="s4-飛毛腿">飛毛腿</h2>
 <p>你的基礎移動速度增加 10 米。並且當你以標準動作轉爲移動動作進行移動時，本次移動你可以多移動一倍的距離。</p>
 <p>特殊：本血統視爲人類血統。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

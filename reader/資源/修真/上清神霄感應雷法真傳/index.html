@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -51,7 +60,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>築基</p>
 <p>價格：D+1 0 00<br>能量池：真氣<br>特性：掌心雷 （雙特性）<br>技能樹：打開D級技能樹<br>描述：上清雷法修行者，需搭建法壇，汲取九天雷霄真意，進行淬鍊身體。<br>此時有霹靂從天而降。過得此劫，則築基有成，過不去，身死道消。</p>
 <h3 id="s6-掌心雷">掌心雷</h3>
-<p>有掌心雷可用於攻擊。掌心雷需要手部動作。標準動作，進行一次遠程攻擊，攻擊鑑定爲感知+神祕學(道術)+武器傷害（武器傷害等於上清雷法修行者層數），造成雷電嚴重傷害。射程爲感知×10米。攻擊聲音很大，相當於雷聲的程度，被擊中的敵人獲得等同武器傷害的耳鳴值，強韌抵消。懼怕雷電和神聖力量的生物 （如黑暗生物） 會獲得等於武器傷害的恐懼值，意志抵消，不疊加。<br>你所施展的所有雷法擁有【魔法】【能量武器】特性。</p>
+<p>有掌心雷可用於攻擊。掌心雷需要手部動作。標準動作，進行一次遠程攻擊，攻擊鑑定爲感知+神祕學(道術)+武器傷害（武器傷害等於上清雷法修行者層數），造成雷電嚴重傷害。射程爲感知×10米。攻擊聲音很大，相當於雷聲的程度，被擊中的敵人獲得等同武器傷害的耳鳴值，強韌抵消。懼怕雷電和神聖力量的生物 （如黑暗生物） 會獲得等於武器傷害的恐懼值，意志抵消，不疊加。<br>你所施展的所有雷法擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性。</p>
 <h3 id="s7-傷害上限爲">傷害上限爲</h3>
 <p>感知+神祕學+武器傷害</p>
 <p>特殊：雷法中的所有強化皆爲圍繞掌心雷強化，使用者只要額外花費真氣就可以疊加不同的雷法技能在掌心雷上並一同成效，除非技能中有特殊說明。但是每個技能只能疊加一次。</p>
@@ -71,7 +80,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s13-雷火天衣">雷火天衣</h3>
 <p>以一個迅捷動作並佔用3點真氣池上限開啓，雷法修行者會擁有一身藍白色的道袍。</p>
 <h2 id="s14-雷火天衣">雷火天衣</h2>
-<p>本質：魔幻本質<br>分類：輕甲<br>盔甲防禦：6/6<br>盔甲屬性：【防彈】【防能量武器】</p>
+<p>本質：魔幻本質<br>分類：輕甲<br>盔甲防禦：6/6<br>盔甲屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s15-力場防護">力場防護</h3>
 <p>盔甲防禦爲力場加值。</p>
 <h3 id="s16-能量抵抗">能量抵抗</h3>
@@ -115,7 +124,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s33-自在">自在</h3>
 <p>出竅級的雷法修行者，已不受天地約束。修行者可不受天地惡劣環境影響，並可在任何自然環境下生存活動不受負面影響，包括但不限於太空、地心、深海。</p>
 <h3 id="s34-精純">精純</h3>
-<p>你的掌心雷獲得【神兵】特性 。</p>
+<p>你的掌心雷獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性 。</p>
 <h3 id="s35-五行道途">五行道途</h3>
 <p>不同的人會走上不同的路，但這無分高下。你從以下五個能力中任選一個獲得，其餘每個 BB + 6 000。當人物獲得以下全部能力後，五行圓滿，修行者層數提高到九，雷法所有效果在對抗上視爲S級。</p>
 <h3 id="s36-除穢">除穢</h3>
@@ -125,11 +134,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s38-通明">通明</h3>
 <p>對應土之斂藏，你在使用雷法時 ， 可以 在檢定結束後決定放棄多少成功數 ，並能把決心加在傷害上限上。</p>
 <h3 id="s39-無前">無前</h3>
-<p>對應金之肅殺，你的掌心雷獲得【超級貫穿】特性，射程提升到視距。</p>
+<p>對應金之肅殺，你的掌心雷獲得<span class="tref" data-t="超級貫穿" data-v="" role="button" tabindex="0">超級貫穿</span>特性，射程提升到視距。</p>
 <h3 id="s40-慈悲">慈悲</h3>
 <p>對應水之流變，你可以選擇雷法只造成衝擊傷害，同時造成等於感知值的眩暈點數，不可豁免，可疊加。若命中的是不死生物，怨靈，黑暗生物等，則其不會受到眩暈點數，而是改爲生命值上限降低。若降低爲0，則視爲該生物被超度。</p>
 <h3 id="s41-D級技能樹">D級技能樹</h3>
-<p>五行神雷以下每個D+ 5 00，五行神雷可以用於附加在掌心雷上。每次攻擊只能選擇一種，並讓你的雷法獲得【貫穿】特性</p>
+<p>五行神雷以下每個D+ 5 00，五行神雷可以用於附加在掌心雷上。每次攻擊只能選擇一種，並讓你的雷法獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性</p>
 <h4 id="s42-庚金神雷">庚金神雷</h4>
 <p>動作：結合於掌心雷<br>能耗：1<br>射程：同掌心雷<br>目標：同掌心雷<br>範圍：同掌心雷<br>持續：立即<br>效果：使用掌心雷時，對植物或木質防具、載具內的敵人額外造成等於修行者層數的物理傷害。掌心雷增加等於修行者層數的破甲。<br>研發：10XP，使用時再增加等於修行者層數的破甲</p>
 <h4 id="s43-乙木神雷">乙木神雷</h4>
@@ -169,6 +178,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+4000<br>描述：左翅有風，右翅有雷，雷火天衣上展開青白電光纏繞而成的摩天雷翅。<br>效果：雷火天衣的盔甲防禦增加6/6，並獲得等於雷法修行者層數的全傷害吸收。打開雷火天衣後人物獲得等於3倍基礎速度的飛行速度，機動性爲良好。額外佔用自己的真氣池時每額外佔用3點，則飛行速度增加基礎速度的一倍或機動性上升一級。</p>
 <h6 id="s61-天雷海">天雷海</h6>
 <p>價格：B+4000<br>效果：人物現在召引天雷時，雷域中所有敵人將會被視爲具有雷電弱點，修行者對其造成的雷法傷害增加修行者層數加感知附加成功數點，同時雷域範圍半徑擴大到模糊敏感範圍，並且會以爲修行者爲中心點移動。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

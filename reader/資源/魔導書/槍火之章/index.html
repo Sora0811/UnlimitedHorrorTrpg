@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -45,31 +54,31 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s4-B-級">B 級</h4>
 <p>特殊的，槍火之章提供的是槍械而非甲胃。雙槍一黑一白，黑色的稍長且沉重，白色的則短而輕。被無名天書自身分別稱爲地與天。</p>
 <h4 id="s5-地">地</h4>
-<p>本質：魔幻本質<br>分類：手槍（大型自動手槍）<br>體積：2<br>前提：力量需求 6<br>武器基本屬性：武器傷害 10L ，破甲 6 ，基礎射程 300 米，裝彈量 7+1<br>武器特殊屬性：【無限子彈】【短點射】【魔法】【幽冥】【黑暗】</p>
+<p>本質：魔幻本質<br>分類：手槍（大型自動手槍）<br>體積：2<br>前提：力量需求 6<br>武器基本屬性：武器傷害 10L ，破甲 6 ，基礎射程 300 米，裝彈量 7+1<br>武器特殊屬性：【無限子彈】<span class="tref" data-t="短點射" data-v="" role="button" tabindex="0">短點射</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>【黑暗】</p>
 <h4 id="s6-強效瞄準">強效瞄準</h4>
 <p>使用本武器進行攻擊時，視爲已經瞄準了 3 輪。</p>
 <h4 id="s7-天">天</h4>
-<p>本質：魔幻本質<br>分類：手槍（小型自動手槍）<br>體積：1<br>前提：力量需求 3<br>武器基本屬性：武器傷害 8L ，破魔 6 ，基礎射程 100 米，裝彈量 7+1<br>武器特殊屬性：【無限子彈】【短點射】【長點射】【連射】【魔法】【幽冥】【光明】</p>
+<p>本質：魔幻本質<br>分類：手槍（小型自動手槍）<br>體積：1<br>前提：力量需求 3<br>武器基本屬性：武器傷害 8L ，破魔 6 ，基礎射程 100 米，裝彈量 7+1<br>武器特殊屬性：【無限子彈】<span class="tref" data-t="短點射" data-v="" role="button" tabindex="0">短點射</span><span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span><span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>【光明】</p>
 <h4 id="s8-高智射擊">高智射擊</h4>
 <p>使用本武器進行攻擊時，攻擊檢定獲得相當於智力附加成功數的附加成功。<br>將兩把手槍合並可以變爲步槍 / 機槍 / 霰彈槍中的一種，數據如下：</p>
 <h4 id="s9-天地">天地</h4>
-<p>本質：魔幻本質<br>分類：步槍<br>體積：3<br>前提：力量需求 9<br>武器基本屬性：武器傷害 15L ，破甲 6 ，破魔 6 ，基礎射程 1000 米，裝彈量 7+1<br>武器特殊屬性：【魔法】【幽冥】【貫穿】</p>
+<p>本質：魔幻本質<br>分類：步槍<br>體積：3<br>前提：力量需求 9<br>武器基本屬性：武器傷害 15L ，破甲 6 ，破魔 6 ，基礎射程 1000 米，裝彈量 7+1<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span></p>
 <h4 id="s10-絕對瞄準">絕對瞄準</h4>
 <p>使用本武器進行攻擊時，視爲已經瞄準了 4 輪，同時瞄準上限 +1 。</p>
 <h4 id="s11-天地">天地</h4>
-<p>本質：魔幻本質<br>分類：機槍<br>體積：3<br>前提：力量需求 9<br>武器基本屬性：武器傷害 11L ，破甲 6 ，破魔 6 ，基礎射程 500 米，裝彈量 49+1<br>武器特殊屬性：【無限子彈】【火力壓制】【魔法】【幽冥】</p>
+<p>本質：魔幻本質<br>分類：機槍<br>體積：3<br>前提：力量需求 9<br>武器基本屬性：武器傷害 11L ，破甲 6 ，破魔 6 ，基礎射程 500 米，裝彈量 49+1<br>武器特殊屬性：【無限子彈】<span class="tref" data-t="火力壓制" data-v="" role="button" tabindex="0">火力壓制</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></p>
 <h4 id="s12-高智射擊">高智射擊</h4>
 <p>使用本武器進行攻擊時，攻擊檢定獲得相當於智力附加成功數的附加成功。</p>
 <h4 id="s13-天地">天地</h4>
-<p>本質：魔幻本質<br>分類：散彈槍<br>體積：4<br>前提：力量需求 9<br>武器基本屬性：武器傷害 12L ，破甲 6 ，破魔 6 ，基礎射程 500 米，裝彈量 7+1<br>武器特殊屬性：【無限子彈】【爆矢】【魔法】【幽冥】</p>
+<p>本質：魔幻本質<br>分類：散彈槍<br>體積：4<br>前提：力量需求 9<br>武器基本屬性：武器傷害 12L ，破甲 6 ，破魔 6 ，基礎射程 500 米，裝彈量 7+1<br>武器特殊屬性：【無限子彈】<span class="tref" data-t="爆矢" data-v="" role="button" tabindex="0">爆矢</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></p>
 <h4 id="s14-散射">散射</h4>
 <p>使用本武器進行攻擊時，可以選擇攻擊任意數量個相鄰的目標，併爲每個目標承受 -1DP 器械減值。<br>在應對使用無字天書的法術時，天地被視爲 C 級道具而非 B 級道具。如果天地發生了損毀，那麼法師可以支付 1 點意志立即重構它。</p>
 <h4 id="s15-A-級">A 級</h4>
-<p>現在天與地上刻有金色的蝌蚪般的文字，並且具有不同顏色的靈氣環繞。<br>天地變化的所有類型的槍械全部獲得【 9 加骰】和【神兵】特性，破魔、破甲再加 2 。<br>在應對使用無字天書的法術時，天地被視爲 D 級道具而非 A 級道具。如果天地發生了損毀，那麼法師可以支付 1 點意志立即重構它。<br>槍火之章的本體；<br>穿着黑袍，將自己籠罩於迷霧之下的不知名物體，精通漢語，以老朽自稱，真名不可知。</p>
+<p>現在天與地上刻有金色的蝌蚪般的文字，並且具有不同顏色的靈氣環繞。<br>天地變化的所有類型的槍械全部獲得【 9 加骰】和<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，破魔、破甲再加 2 。<br>在應對使用無字天書的法術時，天地被視爲 D 級道具而非 A 級道具。如果天地發生了損毀，那麼法師可以支付 1 點意志立即重構它。<br>槍火之章的本體；<br>穿着黑袍，將自己籠罩於迷霧之下的不知名物體，精通漢語，以老朽自稱，真名不可知。</p>
 <p>屬性：力量 2 ，敏捷 7 ，耐力 3 ，智力 9 ，感知 7 ，決心 7 ，風度 5 ，操控 4 ，沉着 8<br>技能：所有技能均視爲 1 特殊：槍械 8 （手槍，步槍 , 霰彈槍，狙擊槍，炮，瞄準，掃射），神祕學 8 （創造，變化，結界，預言，）<br>特殊：擁有 B 級魔力槽，並且能施展所有記載於其上的 C 級和以下的法術。</p>
 <h4 id="s16-鬼械神">鬼械神</h4>
 <p>盤古</p>
-<p>本質：魔幻本質<br>分類：炮<br>體積：見下<br>描述：依照開天闢地之傳說而誕生之物，事實上是以盤古的軀體的一部分作爲動力源，合以無字天書的驅動程序方能啓用的最強計算源。憑藉着由炁形成的機體，這既是——被稱爲“原初”的，機械之神靈。<br>武器基本屬性：見下<br>武器特殊屬性：【魔法】【幽冥】【神兵】【超級貫穿】</p>
+<p>本質：魔幻本質<br>分類：炮<br>體積：見下<br>描述：依照開天闢地之傳說而誕生之物，事實上是以盤古的軀體的一部分作爲動力源，合以無字天書的驅動程序方能啓用的最強計算源。憑藉着由炁形成的機體，這既是——被稱爲“原初”的，機械之神靈。<br>武器基本屬性：見下<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><span class="tref" data-t="超級貫穿" data-v="" role="button" tabindex="0">超級貫穿</span></p>
 <h4 id="s17-死星裝置">死星裝置</h4>
 <p>小型死星這一裝置的藍本，事實上就是以盤古爲核心而構成的超大型死星“原核”，盤古剝離所有的金屬並用以強化自身，骰智力 + 神祕學（創造），每有一點成功，就可吸收體積 1 的金屬，並獲得 1 體積、 1 護甲防禦和 1 武器傷害。特殊的，盤古可以選擇直接吸收一個死星來代替，並獲得死星的體積、武器傷害和護甲防禦。</p>
 <h4 id="s18-殲星炮">殲星炮</h4>
@@ -95,7 +104,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s28-炮">炮</h4>
 <p>2 點威力值提升 1 點傷害， 1 點威力值提升 1 點破甲， 1 點威力值提升 10 米基礎射程。<br>超負荷</p>
 <p>花費：1 （可增幅）<br>範圍：接觸<br>成分：語言，動作<br>專業：變化<br>對抗：無<br>專有：《槍火之章》<br>持續時間：直到射擊<br>施展時間：一個迅捷動作<br>在一把槍械內部施加重壓，使其變化構造並能夠放出爆炸式的炮擊。該槍械每有1點體積則獲得1點增強加值，上限爲威力值。然後將你施法的成功數加到傷害上限上。射擊結束後，該槍械將會損壞，非永久存續的槍械就立即消失。</p>
-<p>增幅：你每提升 1 個施法者等級，則你在施展本法術時，可以額外花費 1 點魔力，使該槍械獲得 【魔法】【幽冥】【貫穿】【爆矢】中的一項。<br>操控</p>
+<p>增幅：你每提升 1 個施法者等級，則你在施展本法術時，可以額外花費 1 點魔力，使該槍械獲得 <span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span><span class="tref" data-t="爆矢" data-v="" role="button" tabindex="0">爆矢</span>中的一項。<br>操控</p>
 <p>花費：2/ 每體積值<br>威力值：4<br>範圍：一個目標<br>距離：10 米 / 每智力<br>成分：語言，姿勢<br>專業：變化<br>對抗：無<br>專有：《槍火之章》<br>持續時間：10 分鐘<br>施展時間：一個標準動作<br>使用魔力操縱一個金屬構成的物體，其實際原理是激活並引導其自身的力量，而非是使用外力來推動它。一般而言，可以使體積較小的物體懸浮，使其獲得相當於施法附加成功數的敏捷，力量和相當於其體積的生命值，硬度等於威力值，並獲得基於這些屬性的相關衍生屬性。這個物體沒有心智系和社交系屬性。<br>你可以操縱物體進行行動，這個動作無法獲得人物的屬性、技能以及對象本身提供的加值以外的任意加值。在操控狀態下，角色被視爲接觸了這個物體。特殊的，如果你使用操縱來進行攻擊，列如操縱一把刀進行劈砍，這個動作將被視作一個攻擊動作。<br>同調</p>
 <p>花費：2/ 每體積值<br>威力值：4<br>範圍：見說明<br>成分：姿勢<br>專業：變化<br>對抗：無<br>專有：《槍火之章》<br>持續時間：10 分鐘 / 成功數<br>施展時間：一個標準動作<br>選定在一個在你感知中的由金屬構成的物體（被同調物體），然後可使你接觸的一個金屬構成的物體（同調物體）模擬目標的狀態。這一般是指獲得目標的傷害，和硬度等參數，但無法改變體積，如果同調槍械或者類似有能耗或者彈夾類設定的物品時，其裝彈量，能耗等全部取低計算。</p>
 <h4 id="s29-舉例說明">舉例說明</h4>
@@ -125,6 +134,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h5 id="s38-其攻擊的判定-DP-爲">其攻擊的判定 DP 爲</h5>
 <p>智力 + 槍械 + 武器傷害 - 目標防禦 - 距離減值，射擊距離爲投入的所有槍械中最高的一個。<br>小型死星一併獲得所有投入其中物體的特性（相同特性取數值最高的計算）。特殊的，如果你投入了多件物體，那麼將它們合併爲一件物體計算。但無論如何，其體積 / 武器傷害 / 護甲防禦不會超過你相關屬性的二倍。</p>
 <p>增幅：若每輪投入 9 點魔力，那麼角色可以不用專注來維持這個法術，但是仍然最多維持一個小型死星。並且其每回合自動行動。<br>?</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

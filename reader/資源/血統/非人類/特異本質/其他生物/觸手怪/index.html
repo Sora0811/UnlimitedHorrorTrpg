@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -43,7 +52,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s2-D-級-辣雞觸手怪">D 級：辣雞觸手怪</h2>
 <p>屬性：耐力 +2 ，力量 +1 ，決心 +1<br>能量池：無<br>特性：異化（三特性）<br>技能樹：開啓 D 級觸手怪技能樹<br>特殊：由於沒有能量池，額外獲得 1 個特性。</p>
 <h3 id="s3-異化">異化</h3>
-<p>以自由動作花費 X 點意志，觸手怪可以在身體的任何部位長出 X 只觸手，觸手怪擁有的觸手數量上限也爲血統等級 *2+ 傳奇耐力。每次收到傷害時，該傷害每有 2L 或 1A ，則觸手怪會斷開一根觸手，所有脫落的觸手以及觸手怪產出的體液會在 6 秒內溶解、蒸發。觸手可以當作擁有“鞭”武器分類的白刃武器使用，也可以視作“手”來作爲天生武器使用（可用來施展指法），無論何種使用形式，觸手都具備【長柄兵器】【軟兵器】特性。觸手的觸及範圍爲 2 米，當做天生武器使用的時候視作武器傷害 2L 的天生武器，傷害類型爲鈍擊或穿刺，當作鞭使用時視同基礎冷兵器模版中的“長鏈”，觸手不能作爲多武器使用。<br>多根觸手可以同時用來進行一次近戰攻擊，每有一根觸手參與攻擊，則你本次近戰攻擊檢定獲得 1 點環境加值。你現在在使用觸手對目標成功造成傷害可以以一個迅捷動作注射一種體液，你每次只能使用一種體液。</p>
+<p>以自由動作花費 X 點意志，觸手怪可以在身體的任何部位長出 X 只觸手，觸手怪擁有的觸手數量上限也爲血統等級 *2+ 傳奇耐力。每次收到傷害時，該傷害每有 2L 或 1A ，則觸手怪會斷開一根觸手，所有脫落的觸手以及觸手怪產出的體液會在 6 秒內溶解、蒸發。觸手可以當作擁有“鞭”武器分類的白刃武器使用，也可以視作“手”來作爲天生武器使用（可用來施展指法），無論何種使用形式，觸手都具備【長柄兵器】<span class="tref" data-t="軟兵器" data-v="" role="button" tabindex="0">軟兵器</span>特性。觸手的觸及範圍爲 2 米，當做天生武器使用的時候視作武器傷害 2L 的天生武器，傷害類型爲鈍擊或穿刺，當作鞭使用時視同基礎冷兵器模版中的“長鏈”，觸手不能作爲多武器使用。<br>多根觸手可以同時用來進行一次近戰攻擊，每有一根觸手參與攻擊，則你本次近戰攻擊檢定獲得 1 點環境加值。你現在在使用觸手對目標成功造成傷害可以以一個迅捷動作注射一種體液，你每次只能使用一種體液。</p>
 <h2 id="s4-C-級-精英觸手怪">C 級：精英觸手怪</h2>
 <p>屬性：耐力 +3 ，力量 +2 ，決心 +1<br>特性：提升 - 異化（雙特性）<br>技能樹：開啓 C 級觸手怪技能樹<br>描述：你的觸手上長出如同小觸鬚一樣的軟軟的肉刺，現在你已是觸手怪中的精英，一些黃色 av 中的魔法少女的對手，但是不是那些遊戲和動畫中的姬騎士和馬猴燒酒的一合之敵。<br>特殊：無</p>
 <h3 id="s5-提升-異化">提升 - 異化</h3>
@@ -51,7 +60,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s6-B-級-強大的觸手怪">B 級：強大的觸手怪</h2>
 <p>屬性：耐力 +4 ，力量 +2 ，決心 +2<br>特性：提升 - 異化（雙特性），肉盾<br>技能樹：開啓 B 級觸手怪技能樹<br>特殊：無<br>描述：現在你可以充當一些本子裏的主角了，對手可以是一些稍微強大的女性，比如一些姬騎士和馬猴燒酒就很不錯。</p>
 <h3 id="s7-提升-異化">提升 - 異化</h3>
-<p>你的觸手觸及範圍再提升 2 米，武器傷害再提升 2L ，並且獲得 2 點【破魔】。此外，你現在在使用觸手對目標成功造成傷害後可以以自由動作一次性注射四種體液，但在這次攻擊中每種體液只能注射一次。</p>
+<p>你的觸手觸及範圍再提升 2 米，武器傷害再提升 2L ，並且獲得 2 點<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>。此外，你現在在使用觸手對目標成功造成傷害後可以以自由動作一次性注射四種體液，但在這次攻擊中每種體液只能注射一次。</p>
 <h3 id="s8-肉盾">肉盾</h3>
 <p>若觸手怪處於擒抱狀態，在其受到針對他的單體攻擊時可以立刻消耗一個反射動作與任意一名被他擒抱的單位進行一次反射檢定對抗，若你勝利，則該次攻擊改爲由該單位承受，若該單位因此而死亡，溢出的傷害亦不會傷害到觸手怪，這無須動作，但你每回合能使用該能力的次數最多爲你的傳奇耐力 * 次。</p>
 <h2 id="s9-A-級-恐-怖的觸手怪">A 級：恐 怖的觸手怪</h2>
@@ -65,13 +74,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：D+500<br>動作：見效果<br>能耗：無<br>射程：見效果<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：和人類的那啥玩意兒一樣，可以履行上帝的某種職責。特別的，也可以用來噁心人。<br>效果：這是你的體液之一，當你使用觸手命中並造成傷害時，可以以自由動作注射到目標體內，你也可以以一個標準動作進行一次敏捷 + 運動（噴吐攻擊）遠程投擲攻擊檢定，基本射程與極限射程等同於你傳奇耐力 <em>10 米，傷害上限爲運動 + 傳奇耐力 </em>2 。若命中並造成傷害，目標會受到等同於傷害值一半的噁心點數，強韌豁免，不可疊加。這是一個 D 級自然本質的毒素效果。<br>侵犯</p>
 <p>價格：D+500<br>動作：迅捷動作<br>能耗：無<br>射程：無<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：觸手怪標配能力，沒這能力你好意思說你是觸手怪？！<br>效果：若你成功擒抱一個目標並且將其壓制，你可以花費一個迅捷動作進行一次力量 + 肉搏（擒抱）檢定，目標以意志檢定對抗，若目標失敗，則受到差值的沮喪點數或亢奮點數，意志豁免，不可疊加，具體受到哪種點數由目標選擇。<br>小觸手爬爬爬</p>
 <p>價格：D+500<br>動作：被動<br>描述：異化時在自己的身下長出毛茸茸一樣的粉色小觸手。<br>效果：你的陸行移動速度增加 20 米，當你使用觸手成功擒抱一個目標後，你可以帶着他以自身基礎移動速度四分之一的速度進行移動。<br>堅毅表皮</p>
-<p>價格：D+1000<br>動作：被動<br>描述：無<br>效果：你獲得 3 點天生防禦，並且由於自身的油滑體液同時在防禦上獲得 3 點偏斜加值。同時觸手怪可以正常碰觸靈體和虛體，但是這並不視爲其擁有【幽冥】特性。</p>
+<p>價格：D+1000<br>動作：被動<br>描述：無<br>效果：你獲得 3 點天生防禦，並且由於自身的油滑體液同時在防禦上獲得 3 點偏斜加值。同時觸手怪可以正常碰觸靈體和虛體，但是這並不視爲其擁有<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
 <h2 id="s13-C-級觸手怪技能樹">C 級觸手怪技能樹</h2>
 <p>消化液</p>
 <p>價格：C+2000<br>動作：見效果<br>能耗：無<br>射程：見效果<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：無<br>效果：這是你的體液之一，當你使用觸手命中並造成傷害時，可以以自由動作注射到目標體內，你也可以以一個標準動作進行一次敏捷 + 運動（噴吐攻擊）遠程投擲攻擊檢定，基本射程與極限射程等同於你傳奇耐力 <em>10 米，傷害上限爲運動 + 傳奇耐力 </em>2 。若命中並造成傷害，目標會額外受到 4 點腐蝕嚴重傷害，並且需要進行一次 DC 爲 5+ 你的傳奇耐力 + 觸手怪血統等級的強韌檢定，若檢定未通過，則會受到 1 點耐力傷害。如果目標的耐力因此被降低至 0 ，則會被溶解爲一灘富有營養的液體，觸手怪可以以一個移動動作吸收掉這些液體，將相當於目標原來耐力值的生命值轉爲完好。這是一個 C 級超自然毒素效果。<br>神經毒素 - 麻痹</p>
 <p>價格：C+1000<br>動作：見效果<br>能耗：無<br>射程：見效果<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：無<br>效果：這是你的體液之一，當你使用觸手命中並造成傷害時，可以以自由動作注射到目標體內，目標會受到等同於該次攻擊傷害值的麻痹點數，強韌豁免，該麻痹點數可疊加。<br>穿越於黑暗之物</p>
 <p>價格：C+2000<br>動作：標準動作<br>能耗：1 點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：總是從黑暗的角落裏面冒出來的觸手怪讓女性心懼不已。<br>效果：當你位於昏暗或黑暗環境下時，你可以花費一個標準動作傳送至你敏感範圍內的任意一點，但該地點必須是你已知（包括但不限於親眼看過該地點，親身抵達過此處等）的地點，你在使用此能力時可以攜帶一個被你壓制的單位進行移動，如果你同時壓制着其他單位，沒被你帶着傳送走的單位會自動脫離被壓制和擒抱的狀態。<br>針刺觸鬚</p>
-<p>價格：C+1000<br>動作：被動<br>描述：讓自己的觸手長出觸鬚來，這些觸鬚在攻擊時如同針刺一樣。<br>效果：你的觸手增加等同於血統等級的【破甲】與【破魔】，並可以無視等同於血統等級 *1 點傷害減免能力。<br>神經毒素-催眠</p>
+<p>價格：C+1000<br>動作：被動<br>描述：讓自己的觸手長出觸鬚來，這些觸鬚在攻擊時如同針刺一樣。<br>效果：你的觸手增加等同於血統等級的<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>與<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>，並可以無視等同於血統等級 *1 點傷害減免能力。<br>神經毒素-催眠</p>
 <p>價格：C+2000<br>動作：見效果<br>能耗：無<br>射程：見效果<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：無<br>效果：最基本的毒素，但是也會有出其不意的效果。<br>效果：這是你的體液之一，當你使用觸手命中並造成傷害時，可以以自由動作注射到目標體內，在表現形式上則是噴射到目標臉上。目標會受到等同於該次攻擊傷害值的的欲眠不良點數，意志豁免，不可疊加。<br>你也可以以一個標準動作進行一次敏捷+運動（噴吐攻擊）遠程投擲攻擊檢定，基本射程與極限射程等同於你傳奇耐力<em>10米，傷害上限爲運動+傳奇耐力</em>2，然後本次攻擊不造成傷害，而是造成相當於傷害數的欲眠不良點數，意志豁免，不可疊加。<br>特殊的，你的這種體液可以保留下來，最多保持等於你血統等級*5ML，每1毫升算作1份，可以加入到某些液體中，將含有催眠毒素的液體飲下或者注射入體內的單位需要進行一次DC等於你當時保留體液時的耐力值的意志豁免檢定，承受差值的不可疊加的欲眠點數。<br>這是一個C級超自然毒素和影響心靈的效果，必須同時免疫兩種效果纔不會受到該毒素影響。<br>弱化毒腺</p>
 <p>價格：C+1000<br>動作：見效果<br>能耗：無<br>射程：見效果<br>目標：一個目標<br>範圍：無<br>持續：一個場景<br>描述：無<br>效果：這是你的體液之一，當你使用觸手命中並造成傷害時，可以以自由動作注射到目標體內，目進行一次強韌檢定，DC等於 你的血統等級*2+你掌握的觸手怪體液數量，若其失敗，則在基於耐力以及意志的檢定的結果是丟失相當於你血統等級+你掌握的觸手怪體液數量/個成功數。<br>這是一個C級超自然毒素和影響心靈的效果， 必須同時免疫兩種效果纔不會受到該毒素影響。<br>狂暴鞭撻</p>
 <p>價格：C+2000<br>動作：標準動作<br>能耗：3點意志力<br>射程：觸及範圍<br>目標：一個目標<br>持續：特殊</p>
@@ -101,6 +110,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>毒素 - 腐化</p>
 <p>價格：A+4000<br>動作：見效果<br>能耗：無<br>射程：見效果<br>目標：一個目標<br>範圍：無<br>持續：30 分鐘<br>描述：強烈腐蝕心神的毒素，就算是內心再堅強，在這種毒素面前都不堪一擊。<br>效果：這是你的體液之一，當你使用觸手命中並造成傷害時，可以以自由動作注射到目標體內，受影響的目標在接下來的 30 分鐘內的所有對抗性相關的檢定都失去 8 個成功數，並且在進行對抗性檢定時需要進行兩次檢定並取低者作爲結果。<br>同時目標每有 4 點“迷幻”點數，便在決心和沉着上分別受到 1 點褻瀆減值，在持續時間內該減值隨 “迷幻”點數的變化而變化。<br>這是一個 A 級超自然毒素與影響心靈的效果，需要同時免疫兩者才能夠免疫該毒素的影響。<br>毒素 - 催情</p>
 <p>價格：A+4000<br>動作：見效果<br>能耗：無<br>射程：見效果<br>目標：一個目標<br>範圍：無<br>持續：見效果<br>描述：就算是心智最堅強的女神都會這這種毒素的效果下墮落。<br>效果：這是你的體液之一，當你使用觸手命中並造成傷害時，可以以自由動作注射到目標體內，目標會立刻受到 2 點不可避免的魅惑或是“迷幻”點數，該點數可疊加，具體受到那種由你選擇。同時，你可以選擇你擁有的一種體液，使目標對該體液上癮，目標在被注射催情體液後不會立刻發作，發作週期爲 2 小時，忍耐 DC 等同於你的耐力值，目標可以選擇以意志檢定或強韌檢定進行對抗。若檢定未通過，目標便會受到差值的魅惑或“迷幻”點數（具體受到哪種根據你注射時所選擇的點數而定），該點數可疊加，戒斷時間爲你的傳奇耐力 *1 次。此外，在上癮期間，目標在對抗你所選擇的體液的相關檢定中失去 8 個成功數。<br>這是一個 A 級影響心靈的能力和超自然毒素效果，需要同時免疫兩者才能夠免疫該毒素的影響。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

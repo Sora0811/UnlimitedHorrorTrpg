@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -50,6 +59,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>等級：S<br>價格：SS+20000<br>專業：<br>威力：16<br>動作：整輪<br>能耗：40<br>射程：100 米 . 智力值<br>範圍：10 米 . 智力值，特殊（見描述）<br>持續：立即<br>描述：以【元素論】爲基礎理論的極大抹殺咒法。通過破壞構成世界的四大基礎，將火、地、水這三極從區域排除，使僅剩的風之元素將佔據絕對的支配地位。其所代表的【運動】性質將會誘使限定區域內一切事物無限加速，事象會因爲超出極限的流動而導致形態崩潰與存在的消解，物質的粒子從相互作用力間脫出，時間的流動脫軌暴走，形成轟擊一切的湮滅狂瀾，擊穿空間之壁、朝着無窮盡的隨機平行世界逃逸。在世界之理的動盪當中，法術區域將誕生出一塊無法容納任何存在的虛無空白。<br>效果：未完成</p>
 <h2 id="s6-饕餮">饕餮</h2>
 <p>等級：S<br>價格：SS+20000<br>專業：<br>威力：16<br>動作：整輪<br>能耗：40<br>射程：100 米 . 智力值，特殊（見描述）<br>範圍：10 米 . 智力值，特殊（見描述）<br>持續：立即<br>描述：以【元素論】爲基礎理論的極大消解咒法。通過破壞構成世界的四大基礎，將火、風、地這三極從區域排除，使僅剩的水之元素將佔據絕對的支配地位。其所代表的【攝取】性質將會打破事象之間的界限分野，一切都因爲自身定義的消抹而重新融爲一體，從根源上喪失自我與意義。因果間的連接模糊不清，物質融合成粒子的濃湯，森羅萬象迴歸原初之混沌。即使等到法術效果結束，失去的部分也因爲永久的變質而無法復原，是四大元素論咒法中性質最爲惡劣也最難抵禦的一式。<br>效果：法術發動的一瞬間，選定區域內的一切事物都會因爲四大元素的平衡崩壞而失去自我定義與彼此的分界，開始無可避免的【消解】與【融合】效應。如果用光學手段從法術範圍外進行觀測，可以看到法術作用的區域就像是一副彩色正在融化的油畫，紛亂的色彩逐漸統合成爲純粹而又不可名狀的“一”。<br>・如果能從範圍內脫離，則使用反射或強韌較高者 VS 施法判定，並且承受失敗差額的嚴重傷害。這種傷害是因爲自體存在溶解 / 流失而導致的損毀，沒有性質，無法被抵消和減免，忽視硬度、能量抗力、 DR 、與傷害吸收。<br>・如果無法從範圍內脫離，則會承受施法骰成功數的惡性傷害。這種傷害是因爲自體存在溶解 / 流失而導致的損毀，沒有性質，無法被抵消和減免，忽視硬度、能量抗力、 DR 、與傷害吸收。<br>你可以用以下方式來抵消該法術的效果：<br>――降低 1 點意志上限，抵消 1 點傷害，上限恢復時視同屬性傷害。<br>――消耗 1 點意志，抵消 1 點傷害。<br>――降低 1 點所有生理能量池上限，抵消 1 傷害，恢復時如同屬性傷害。<br>――降低 1 點所有心智能量池上限，抵消 1 傷害，恢復時如同屬性傷害。（靈力需要增加扣除 2 點靈力池上限）<br>・非傳奇、神器的無主物體會因爲物質結構的崩潰而在一瞬間消滅，無論結構值和硬度有多少。<br>・空間類能力（傳送等）若要發動，也需要與施法判定進行對抗，失敗則無法生效。如果該能力沒有施法判定，則以意志對抗。<br>・無論敵人在法術發動瞬間是否從範圍內脫離，只要受到傷害，消解效應就會持續發生，每輪行動結束後都會自動從高級到低級，將敵人身上非被動的持續性效果（包括永久）移除。移除的效果等級爲【傷害數 /2 】個 D 支線。如果全部的 D 支線被移除，那麼該效果自動從對方身上消失，就如同時間結束一般。如果在移除一個持續性效果時後還有剩餘，那麼將繼續移除下一個效果的 D 支線，直到消耗完爲止。<br>・法術施放完後，被打破的元素平衡會在這個世界上刻上難以痊癒的傷痕。在作用範圍內，消解效應依然不斷持續，範圍內的一切既然在持續的流失自我的本質。這表現爲【饕餮】將持續運轉，，任何進入法術範圍的單位都視作被【饕餮】命中，但是施法判定成功數視作第一次的 1/2 ，每輪降低 1 點，直至完全消除。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

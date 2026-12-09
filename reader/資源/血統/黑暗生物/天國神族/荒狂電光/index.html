@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -83,12 +92,58 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>關鍵字：雷<br>前提：無月之雷雲<br>價格：27XP<br>動作：標準動作<br>能耗：5 點氣<br>射程：2 成功數 / 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你將無月之雷雲的能量聚集在雙腳上，向前斜斜跳出，以纏繞在腳上的雷電攻擊敵人。<br>效果：你進行一次跳躍檢定，每兩個成功數允許你跳出一米。你選擇一個範圍內的敵人，跳到他旁邊並以腳對其發動一次普通的蹴擊攻擊，進行一次近戰肉搏接觸攻擊檢定，本次攻擊不造成傷害。若成功命中，則立刻對目標造成一次無月之雷雲，並且你檢定每有 1 點成功數，則目標的反射檢定失去 1DP 。</p>
 <h2 id="s21-B-級">B 級</h2>
 <p>暗黑雷光拳</p>
-<p>關鍵字：電<br>前提：無月之雷雲<br>價格：54XP<br>動作：標準動作<br>能耗：5 點氣<br>射程：近戰<br>目標：一個或多個目標<br>範圍：半徑 5 米<br>持續：立即<br>描述：向前擊出直拳的同時，在手中聚集大量的電離子，形成強烈的電擊。<br>效果：你在手上製造出一個巨大的雷球。雷球是一個傷害值爲 20L ，【破甲 10 】【破魔 10 】【能量武器】，造成雷電且褻瀆傷害，半徑 5 米的範圍攻擊，反射豁免。你可以選擇任意目標不承受範圍傷害。敏捷和感知低於 11 的人無法通過反射來減輕傷害，可進行反射的目標敏捷視爲比原本的低 10 點。你可以在使用此技能的同時向觸及範圍內的一個敵人發動一次近戰肉搏接觸攻擊，這次攻擊不會造成傷害，但若成功命中敵人，那麼他不能以反射檢定來減免傷害。所有受到傷害者都必須進行一個 DC= 雷球傷害值的強韌檢定，若失敗，則獲得 15 點麻痹點數，不可豁免，麻痹效果每輪減少 1 點。<br>增幅：當你的血統等級達到 A 時，你可以額外支付 5 點氣，如果你這麼做，那麼暗黑雷光拳的傷害增加 5 點。<br>增幅：當你的血統等級達到 S 時，你可以再額外支付 5 點氣，如果你這麼做，那麼暗黑雷光拳的傷害再增加 5 點。<br>宿命·幻影·震死</p>
-<p>關鍵字：電<br>價格：54XP<br>動作：標準動作<br>能耗：5 點氣<br>射程：見描述<br>目標：一個或多個目標<br>範圍：見描述<br>持續：立即<br>描述：你將雷電纏繞全身，並且在空中快速的向前突進，毀滅沿路的一切敵人。<br>效果：若你沒有飛行能力，則你立即獲得等於基礎移動速度的完美飛行能力，結束時，若你沒有其他飛行能力且你處於空中則會如常墜落。<br>你的全身纏繞着雷電，對你沿路所有觸及範圍內的生物都造成 30L 雷電且褻瀆的嚴重傷害，擁有【能量武器】特性。</p>
+<p>關鍵字：電<br>前提：無月之雷雲<br>價格：54XP<br>動作：標準動作<br>能耗：5 點氣<br>射程：近戰<br>目標：一個或多個目標<br>範圍：半徑 5 米<br>持續：立即<br>描述：向前擊出直拳的同時，在手中聚集大量的電離子，形成強烈的電擊。<br>效果：你在手上製造出一個巨大的雷球。雷球是一個傷害值爲 20L ，<span class="tref" data-t="破甲" data-v="10" role="button" tabindex="0">破甲 10</span><span class="tref" data-t="破魔" data-v="10" role="button" tabindex="0">破魔 10</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>，造成雷電且褻瀆傷害，半徑 5 米的範圍攻擊，反射豁免。你可以選擇任意目標不承受範圍傷害。敏捷和感知低於 11 的人無法通過反射來減輕傷害，可進行反射的目標敏捷視爲比原本的低 10 點。你可以在使用此技能的同時向觸及範圍內的一個敵人發動一次近戰肉搏接觸攻擊，這次攻擊不會造成傷害，但若成功命中敵人，那麼他不能以反射檢定來減免傷害。所有受到傷害者都必須進行一個 DC= 雷球傷害值的強韌檢定，若失敗，則獲得 15 點麻痹點數，不可豁免，麻痹效果每輪減少 1 點。<br>增幅：當你的血統等級達到 A 時，你可以額外支付 5 點氣，如果你這麼做，那麼暗黑雷光拳的傷害增加 5 點。<br>增幅：當你的血統等級達到 S 時，你可以再額外支付 5 點氣，如果你這麼做，那麼暗黑雷光拳的傷害再增加 5 點。<br>宿命·幻影·震死</p>
+<p>關鍵字：電<br>價格：54XP<br>動作：標準動作<br>能耗：5 點氣<br>射程：見描述<br>目標：一個或多個目標<br>範圍：見描述<br>持續：立即<br>描述：你將雷電纏繞全身，並且在空中快速的向前突進，毀滅沿路的一切敵人。<br>效果：若你沒有飛行能力，則你立即獲得等於基礎移動速度的完美飛行能力，結束時，若你沒有其他飛行能力且你處於空中則會如常墜落。<br>你的全身纏繞着雷電，對你沿路所有觸及範圍內的生物都造成 30L 雷電且褻瀆的嚴重傷害，擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性。</p>
 <p>增幅：當你的血統等級達到 A 時，你可以額外支付 10 點氣，如果你這麼做，那麼你在發動此技能時會出現三個幻影，直到你下回合行動開始前，所有針對你的單體攻擊進行一個機運檢定，若未獲得成功則失手。</p>
 <h2 id="s22-A-級">A 級</h2>
 <p>命運之矢</p>
-<p>關鍵字：電<br>價格：88XP<br>動作：標準動作<br>能耗：7 點氣<br>射程：10 感知 / 米<br>目標：自身<br>範圍：半徑 10 感知 / 米<br>持續：一回合<br>描述：以無月之雷雲作爲定位，從天際召喚下巨大的落雷，摧毀範圍內的一切。<br>效果：你召喚出無月之雷雲的雷球，然後一道粗大的電光從天而降，擊打在雷球的落點上，對範圍內所有生物造成毀滅性的傷害。命運之矢造成相當於你感知值的雷電且褻瀆的嚴重傷害，【破甲 15 】【破魔 15 】。敏捷和感知低於 16 的人無法通過反射檢定來減免傷害，可進行反射的目標敏捷視爲比原本的低 10 點，並且反射檢定最終的成功數受到相當於你感知附加成功數的 DP 減值。另外，所有受到傷害者都必須進行一個 DC= 受到傷害值的強韌豁免，若失敗，則震懾一輪。<br>若在雷雨天氣使用此技能，則基礎傷害值增加 5L 。<br>若在室內或地底等看不到天空的地方使用此技能，則需要額外支付 10 點氣。</p>
+<p>關鍵字：電<br>價格：88XP<br>動作：標準動作<br>能耗：7 點氣<br>射程：10 感知 / 米<br>目標：自身<br>範圍：半徑 10 感知 / 米<br>持續：一回合<br>描述：以無月之雷雲作爲定位，從天際召喚下巨大的落雷，摧毀範圍內的一切。<br>效果：你召喚出無月之雷雲的雷球，然後一道粗大的電光從天而降，擊打在雷球的落點上，對範圍內所有生物造成毀滅性的傷害。命運之矢造成相當於你感知值的雷電且褻瀆的嚴重傷害，<span class="tref" data-t="破甲" data-v="15" role="button" tabindex="0">破甲 15</span><span class="tref" data-t="破魔" data-v="15" role="button" tabindex="0">破魔 15</span>。敏捷和感知低於 16 的人無法通過反射檢定來減免傷害，可進行反射的目標敏捷視爲比原本的低 10 點，並且反射檢定最終的成功數受到相當於你感知附加成功數的 DP 減值。另外，所有受到傷害者都必須進行一個 DC= 受到傷害值的強韌豁免，若失敗，則震懾一輪。<br>若在雷雨天氣使用此技能，則基礎傷害值增加 5L 。<br>若在室內或地底等看不到天空的地方使用此技能，則需要額外支付 10 點氣。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -148,7 +157,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s48-特別定製的棺材">特別定製的棺材</h2>
 <p>本質：科技本質<br>價格：200<br>分類：裝置（棺材）<br>體積：7<br>描述：這個黑色棺材是由著名吸血鬼迪奧 - 布蘭度所設計的。</p>
 <h3 id="s49-棺材">棺材</h3>
-<p>這個棺材能夠裝下一個體積不大於 6 的人形生物以外，它還具有防水、防彈、防紫外線，裝甲值 10 ，結構值 10 ，並且具有【封閉 3 】，硬度也高達 5 。雖然不透氣但是內部空氣可供 1 小時呼吸，在水中可以漂浮。可謂吸血鬼居家旅行必備棺材。</p>
+<p>這個棺材能夠裝下一個體積不大於 6 的人形生物以外，它還具有防水、防彈、防紫外線，裝甲值 10 ，結構值 10 ，並且具有<span class="tref" data-t="封閉" data-v="3" role="button" tabindex="0">封閉 3</span>，硬度也高達 5 。雖然不透氣但是內部空氣可供 1 小時呼吸，在水中可以漂浮。可謂吸血鬼居家旅行必備棺材。</p>
 <hr>
 <h2 id="s50-動力盔甲卸除裝置">動力盔甲卸除裝置</h2>
 <p>本質：科技本質<br>價格：200<br>分類：裝置<br>前提：擁有動力盔甲<br>描述：外表是一個的長方形鐵盒子，中間有一個人形凹槽，身穿封閉式動力盔甲的人站在裏面，會從鐵盒子周圍伸出許多精密儀器，將你身穿的動力盔甲從你的身上脫掉並儲存在該裝置中。</p>
@@ -189,7 +198,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>角色可以自選耳朵樣式，包括但不限於野獸，獸人等。</p>
 <hr>
 <h2 id="s67-神經連接裝置">神經連接裝置</h2>
-<p>本質：科技本質<br>價格：500<br>分類：裝置<br>描述：裝備在頸部的量子接續通訊終端裝置（大小形狀如同頸圈的 C 字型機械造物）。能夠連線到全球網絡，和腦細胞進行量子規模的無線通訊，能傳送假想的感覺情報到腦部，同時也能消除現實的各種感覺。<br>認主：本物品擁有腦訊息認證系統，獲得【認主】特性。</p>
+<p>本質：科技本質<br>價格：500<br>分類：裝置<br>描述：裝備在頸部的量子接續通訊終端裝置（大小形狀如同頸圈的 C 字型機械造物）。能夠連線到全球網絡，和腦細胞進行量子規模的無線通訊，能傳送假想的感覺情報到腦部，同時也能消除現實的各種感覺。<br>認主：本物品擁有腦訊息認證系統，獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s68-有線直連">有線直連</h3>
 <p>有線直連通信是兩個同時佩戴本設備的目標，然後透過 XSB 線連結通信，而非使用無線方式與所在的網絡服務器進行相互通信。在有線直連的情況下，防護牆的九成都將失去作用，所以直連一般只限親人或戀人。直連的兩人可不必開口，直接透過連接終端進行思考對話；</p>
 <h3 id="s69-無線聯機">無線聯機</h3>
@@ -240,6 +249,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>現代魔法使用電腦進行編程，可以編程 B 級或 B 級以下法術。</p>
 <p>能耗：每塊標準能量電池可使用 12 小時，更換一枚電池需要 5 分鐘。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

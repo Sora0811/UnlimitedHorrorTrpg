@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -91,13 +100,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s24-紫外線彈">紫外線彈</h4>
 <p>本質：魔幻本質<br>分類：材質改造<br>描述：狼人針對吸血鬼所開發的子彈，通過某種技術在彈頭內保存有極強的紫外線，對吸血鬼來說相當於直接照射程度的陽光。<br>效果：當傷害到吸血鬼（或具有類似的畏懼陽光特性的種族）時，會額外造成三點惡性傷害，且一輪內行動受到 -3DP 減值，視爲處於光照下。使用時攻擊 -2DP 。<br>價格：所有子彈都具有這種類型，價格是原本的十五倍。</p>
 <h4 id="s25-特攻類穿甲彈">特攻類穿甲彈</h4>
-<p>本質：科技本質<br>分類：材質改造 + 物品改造<br>描述：彈頭由白金制就，上面佈滿了細密的螺旋狀紋路，彈頭整體的流線相當銳利，而後方裝填爆炸物的彈身部分卻顯得很粗壯。彈身上有紅黃藍三條螺紋標記。這種特攻類穿甲彈是專門爲了有效徂殺躲在防彈車體內的目標而開發出來的。雖然子彈不是一定可以擊穿防彈車體的裝甲。但是到目前爲止，還沒有任何防彈玻璃或者是避彈衣可以擋得住它的輕輕一擊。無論是從彈頭的設計還是彈體爆炸物的裝填都以提升強穿透力爲前提。但與其超強的穿透力相對應，普通的槍支根本無法承受這種子彈擊發時產生的爆炸力。<br>效果：使用本子彈會 +4 破甲，命中後額外造成 1 點惡性傷害，並且使本次攻擊獲得【貫穿】特性，攻擊物品時可以再忽略 5 點硬度。該彈擊發時產生的後坐力極大，因此在射擊時所需的基本力量提升 3 點，使用本子彈只能單發射擊。<br>價格：所有子彈都具有這種類型，每一發需要花費 100 分。</p>
+<p>本質：科技本質<br>分類：材質改造 + 物品改造<br>描述：彈頭由白金制就，上面佈滿了細密的螺旋狀紋路，彈頭整體的流線相當銳利，而後方裝填爆炸物的彈身部分卻顯得很粗壯。彈身上有紅黃藍三條螺紋標記。這種特攻類穿甲彈是專門爲了有效徂殺躲在防彈車體內的目標而開發出來的。雖然子彈不是一定可以擊穿防彈車體的裝甲。但是到目前爲止，還沒有任何防彈玻璃或者是避彈衣可以擋得住它的輕輕一擊。無論是從彈頭的設計還是彈體爆炸物的裝填都以提升強穿透力爲前提。但與其超強的穿透力相對應，普通的槍支根本無法承受這種子彈擊發時產生的爆炸力。<br>效果：使用本子彈會 +4 破甲，命中後額外造成 1 點惡性傷害，並且使本次攻擊獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性，攻擊物品時可以再忽略 5 點硬度。該彈擊發時產生的後坐力極大，因此在射擊時所需的基本力量提升 3 點，使用本子彈只能單發射擊。<br>價格：所有子彈都具有這種類型，每一發需要花費 100 分。</p>
 <h4 id="s26-貧鈾穿-甲彈">貧鈾穿 甲彈</h4>
 <p>本質：科技本質<br>分類：物品改造<br>描述：使用核廢料貧化鈾製作而成的彈頭，長期使用可能導致輻射症狀。<br>效果：使用這種彈藥會使武器的破甲 +1 。使用時攻擊 -1DP 。<br>價格：所有彈藥都擁有這種類型，價格爲原本的 10 倍。</p>
 <h4 id="s27-曳光彈">曳光彈</h4>
 <p>本質：科技本質<br>分類：物品改造<br>描述：曳光彈能夠顯示子彈的軌跡，用以指示或辯識當前的射擊狀態，通常混裝於其他彈藥之間。<br>效果：使用這種彈藥的武器在連射時獲得 +1 洞察加值並且視爲擁有激光瞄準器，但是通過彈道發現射手位置的目視判定難度降爲 1 。使用時攻擊獲得 2DP 器械減值。<br>價格：所有的彈藥都擁有這種類型，價格爲原本的 5 倍。</p>
 <h4 id="s28-對靈體子彈">對靈體子彈</h4>
-<p>本質：魔幻本質<br>分類：物品改造<br>描述：它們是用來對付鬼魂的。他只對鬼魂和不死生物產生特殊效果，對人類和其他生物造成正常傷害。<br>效果：這種子彈在射擊靈體時，如常造成傷害，但是並不視爲擁有【魔法】和【幽冥】特性。<br>價格：所有彈藥都有這種類型。價格是原來的 50 倍。</p>
+<p>本質：魔幻本質<br>分類：物品改造<br>描述：它們是用來對付鬼魂的。他只對鬼魂和不死生物產生特殊效果，對人類和其他生物造成正常傷害。<br>效果：這種子彈在射擊靈體時，如常造成傷害，但是並不視爲擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>和<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。<br>價格：所有彈藥都有這種類型。價格是原來的 50 倍。</p>
 <h4 id="s29-穩定尾翼脫殼穿甲彈">穩定尾翼脫殼穿甲彈</h4>
 <p>本質：科技本質<br>分類：物品改造<br>描述：這種彈藥擁有強勁的貫穿能力，但脫離後的次口徑彈藥缺乏軟殺傷性。<br>效果：使用這種彈藥會使武器傷害減少 2 點，但是破甲增加 4 點。<br>價格：除榴彈和霰彈外所有的彈藥都擁有這種類型，價格爲原本的 20 倍。</p>
 <h4 id="s30-燃燒彈-乾冰彈-強酸彈">燃燒彈／乾冰彈／強酸彈</h4>
@@ -107,9 +116,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s31-橡膠彈">橡膠彈</h2>
 <p>本質：科技本質<br>分類：材質改造<br>描述：這是由橡膠製作成的子彈。<br>效果：使用橡膠彈則只能造成衝擊傷害。<br>價格：只有手槍彈，步槍彈和機槍彈具有這種類型。價格不變。</p>
 <h2 id="s32-聖銀彈">聖銀彈</h2>
-<p>本質：魔幻本質<br>分類：材質改造<br>描述：由大量的神職人員們用幾乎一年的時間不間斷的進行祈禱，往一直處於特殊熔化狀態的白銀中注入純淨的聖力，這種子彈被稱作聖銀彈，一年大約只能製造一百發左右。<br>效果：使用聖銀彈的射擊可以增加 2 點破甲和 6 點破魔，以及使你的攻擊獲得【魔法】【神聖】【銀】特性。使用時攻擊獲得 2DP 器械減值。<br>只有手槍彈，步槍彈和機槍彈具有這種類型，價格爲 50 分 1 發。</p>
+<p>本質：魔幻本質<br>分類：材質改造<br>描述：由大量的神職人員們用幾乎一年的時間不間斷的進行祈禱，往一直處於特殊熔化狀態的白銀中注入純淨的聖力，這種子彈被稱作聖銀彈，一年大約只能製造一百發左右。<br>效果：使用聖銀彈的射擊可以增加 2 點破甲和 6 點破魔，以及使你的攻擊獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span><span class="tref" data-t="銀" data-v="" role="button" tabindex="0">銀</span>特性。使用時攻擊獲得 2DP 器械減值。<br>只有手槍彈，步槍彈和機槍彈具有這種類型，價格爲 50 分 1 發。</p>
 <h2 id="s33-半金屬包覆彈">半金屬包覆彈</h2>
-<p>本質：科技本質<br>分類：物品改造<br>描述：即性質惡劣，聲名狼籍的達姆彈。<br>效果：使用這種彈藥會爲武器帶來【爆矢】特性，然而這種彈藥的穿透力嚴重不足，被攻擊的目標若有盔甲防禦，其盔甲防禦值視爲比原本值高 2 點。使用時攻擊承受 1DP 器械減值。<br>價格：手槍彈、步槍彈和機槍彈擁有這種類型，價格爲原本的 10 倍。</p>
+<p>本質：科技本質<br>分類：物品改造<br>描述：即性質惡劣，聲名狼籍的達姆彈。<br>效果：使用這種彈藥會爲武器帶來<span class="tref" data-t="爆矢" data-v="" role="button" tabindex="0">爆矢</span>特性，然而這種彈藥的穿透力嚴重不足，被攻擊的目標若有盔甲防禦，其盔甲防禦值視爲比原本值高 2 點。使用時攻擊承受 1DP 器械減值。<br>價格：手槍彈、步槍彈和機槍彈擁有這種類型，價格爲原本的 10 倍。</p>
 <h2 id="s34-破片彈">破片彈</h2>
 <p>本質：科技本質<br>分類：物品改造<br>描述：破片手雷的子彈版本。<br>效果：使用這種彈藥的武器攻擊後若成功造成傷害，則對目標額外造成 5 點嚴重穿刺傷害。使用時攻擊承受 1DP 器械減值。<br>價格：在手槍、步槍、機槍以及霰彈槍擁有這種類型，價格爲5 00 分 1 發。</p>
 <h2 id="s35-腐蝕彈">腐蝕彈</h2>
@@ -119,7 +128,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s37-閃光彈">閃光彈</h2>
 <p>本質：科技本質<br>分類：物品改造<br>描述：閃光彈的的子彈版本<br>效果：命中後，目標受到 5 點目眩不良點數，耐力豁免，這些不良狀態會以每輪 1 點的速度自行恢復。<br>價格：在手槍、步槍、機槍以及霰彈槍擁有這種類型，價格爲 10 分 1 發。</p>
 <h2 id="s38-銘文彈藥">銘文彈藥</h2>
-<p>本質：魔幻本質<br>分類：物品改造<br>描述：這種子彈的彈殼表面通過激光雕刻上了密密麻麻的銘文，並通過了道士灌輸真氣製造而成，對黑暗生物可造成大量傷害。<br>效果：使用這種彈藥攻擊時可以忽略黑暗生物至多 4 點任意類型的防禦，並且可以選擇將這次攻擊造成的傷害一半將轉換成神聖能量傷害，以及使你的攻擊獲得【魔法】【神聖】特性。若你該次攻擊不具備【貫穿】或者【超級貫穿】特性，這種子彈將會留在黑暗生物體內，並且在目標每輪行動開始時造成額外 1 點神聖嚴重傷害，這個傷害無法被抵消吸收，持續到目標拔除了子彈爲止。<br>目標可以以一個迅捷動作強行拔出子彈，這會對其造成 1 點無法吸收減免的穿刺嚴重傷害，也可以花費 15 分鐘進行一次 DC 爲 5 的智力 + 醫療 ( 手術）檢定，若成功則可以取出子彈並無須承受額外傷害。此外，目標也可以整輪動作進行一次 DC 爲 3 的智力 + 醫療（急救）檢定臨時止住傷害，持續 15 分鐘。 如果用這種子彈攻擊非黑暗生物，你將無法從這種子彈中獲得任何好處。<br>使用這種彈藥時你在遠程槍械攻擊檢定上承受 3DP 器械減值。</p>
+<p>本質：魔幻本質<br>分類：物品改造<br>描述：這種子彈的彈殼表面通過激光雕刻上了密密麻麻的銘文，並通過了道士灌輸真氣製造而成，對黑暗生物可造成大量傷害。<br>效果：使用這種彈藥攻擊時可以忽略黑暗生物至多 4 點任意類型的防禦，並且可以選擇將這次攻擊造成的傷害一半將轉換成神聖能量傷害，以及使你的攻擊獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span>特性。若你該次攻擊不具備<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>或者<span class="tref" data-t="超級貫穿" data-v="" role="button" tabindex="0">超級貫穿</span>特性，這種子彈將會留在黑暗生物體內，並且在目標每輪行動開始時造成額外 1 點神聖嚴重傷害，這個傷害無法被抵消吸收，持續到目標拔除了子彈爲止。<br>目標可以以一個迅捷動作強行拔出子彈，這會對其造成 1 點無法吸收減免的穿刺嚴重傷害，也可以花費 15 分鐘進行一次 DC 爲 5 的智力 + 醫療 ( 手術）檢定，若成功則可以取出子彈並無須承受額外傷害。此外，目標也可以整輪動作進行一次 DC 爲 3 的智力 + 醫療（急救）檢定臨時止住傷害，持續 15 分鐘。 如果用這種子彈攻擊非黑暗生物，你將無法從這種子彈中獲得任何好處。<br>使用這種彈藥時你在遠程槍械攻擊檢定上承受 3DP 器械減值。</p>
 <p>價格：只有手槍彈，步槍彈和機槍彈具有這種類型，價格爲 100 分 1 發。</p>
 <h2 id="s39-海怪">海怪</h2>
 <p>本質：科技本質<br>分類：物品改造<br>描述：這是星際陸戰隊用以射擊遠處的目標而改造的彈藥。<br>效果：使用這種彈藥攻擊時，忽略 5 點由超出基礎射程而帶來的減值。這仍無法使武器的攻擊超出最大射程。同時，使用這種彈藥攻擊時，武器的破甲值會提升 1 。<br>價格：只有步槍彈和機槍彈具有這種類型，價格爲5分1發。</p>
@@ -133,9 +142,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：科技本質<br>分類：材質改造<br>描述：這裏面除了火藥之外還裝滿了鐵砂。<br>效果：使用這種子彈會在進行單發射擊時，自動連射並獲得相應好處（強制攻擊目標四周的目標，哪怕你不想這麼做也不行），同時沒有連射自動攻擊造成的 dp 減值。<br>價格：散彈具有這種類型，價值是原來的的 50 倍。</p>
 <h4 id="s43-穿甲矛彈">穿甲矛彈</h4>
 <p>本質：科技本質<br>分類：物品改造<br>描述：細小的類似飛鏢的穿甲彈藥。<br>效果：這種子彈在射擊時目標若爲對輕裝甲時，在計算破甲之前其盔甲防禦減半，但是若目標爲載具或者重裝甲時不但沒有加值，而且對方的重甲提供的盔甲防禦或者裝甲值視爲 2 倍。<br>價格：霰彈具有這種類型。價格是原來的 2 倍。<br>24 號散彈</p>
-<p>本質：科技本質<br>分類：物品改造<br>描述：特裝的彈頭，降低了衝擊力之後換來了爆炸的特性<br>效果：使用這種子彈會使槍械破甲 -2 ，但是攻擊具有【爆矢】特性。<br>價格：散彈具有這種類型，價值是原來的的 50 倍。</p>
+<p>本質：科技本質<br>分類：物品改造<br>描述：特裝的彈頭，降低了衝擊力之後換來了爆炸的特性<br>效果：使用這種子彈會使槍械破甲 -2 ，但是攻擊具有<span class="tref" data-t="爆矢" data-v="" role="button" tabindex="0">爆矢</span>特性。<br>價格：散彈具有這種類型，價值是原來的的 50 倍。</p>
 <h4 id="s44-獨頭彈">獨頭彈</h4>
-<p>本質：科技本質<br>分類：物品改造<br>描述：特裝的具備衝擊力的彈頭，但是降低了其造成傷害的能力<br>效果：使用這種子彈會使傷害降低 2 點，但是攻擊具有【眩暈】特性。<br>價格：散彈具有這種類型，價格是原來的 50 倍。</p>
+<p>本質：科技本質<br>分類：物品改造<br>描述：特裝的具備衝擊力的彈頭，但是降低了其造成傷害的能力<br>效果：使用這種子彈會使傷害降低 2 點，但是攻擊具有<span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>特性。<br>價格：散彈具有這種類型，價格是原來的 50 倍。</p>
 <hr>
 <h5 id="s45-榴彈可改造類型">榴彈可改造類型</h5>
 <h6 id="s46-破甲彈">破甲彈</h6>
@@ -153,6 +162,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p><strong>空氣燃燒彈</strong><br>本質：科技本質<br>分類：物品改造<br>描述：這種導彈會瞬間爆炸，然後燃起大火，通過大火迅速消耗空氣的氧氣，對敵人造成巨大的傷害。<br>效果：使用本導彈在造成傷害的同時，會點燃周圍的氧氣。立即對範圍內的所有目標再次造成 10 點火焰嚴重傷害。特殊的，因爲會點燃氧氣，在第一輪爆炸時處在傷害範圍內的敵人，若第二輪結束時還在範圍內，則進行一個強韌檢定， DC 爲第一輪受到的火焰傷害，若失敗，則將差值部分的傷害提升爲惡性傷害。該效果對不需要呼吸的目標不起作用。<br>價格：導彈具有這種類型，價格增加 200 分。</p>
 <p><strong>鑽地導彈</strong><br>本質：科技本質<br>分類：物品改造<br>描述：這是一種針對導彈的改造，使導彈不是擊中目標後爆炸，而是擊中目標後鑽入目標內部進行爆炸。<br>效果：使用本導彈進行攻擊時破甲增加 2 點，破壞物體時額外忽略 5 點硬度。這種導彈在命中任何一個載具，堡壘，房間等目標時，會進行鑽入，計算你武器的破甲值與該阻擋物的結構值，若超過，則可以如常鑽入然後在內部進行爆炸，對內部的人員直接造成打擊，忽略對應的掩蔽以及封閉效果。<br>價格：導彈具有這種類型，價格增加 200 分。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

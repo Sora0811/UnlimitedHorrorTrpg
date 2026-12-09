@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -75,6 +84,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s18-施法範圍">施法範圍</h4>
 <p>以你爲圓心，半徑智力 *10 的圓。不識別你以外的敵我。</p>
 <p>持續時間：特殊<br>很多人以爲，劍魔在魔法方面僅僅是個半吊子。事實上，流星雨的攻擊超過了絕大部分魔法，原因很簡單，流星雨在釋放時，除了對釋放本身有要求外，對劍也有要求。舞劍者必須付出自己全心全靈和傳說中的魔劍精靈產生共鳴，兩者合而爲一進入狂舞的境界，進而轉變成一波波如流星雨般的攻擊，然而因施法者需過度的發動自己的能力，使得施法者在流星雨結束後會失去意識的呆呆站立着，就算恢復，也只能拖着身體緩步向前，且在一段時間內會失去部分技能的使用能力。<br>第一輪將體內的魔力全部逼出體外，劍之精靈化爲人形飛出，圍繞着你飛舞。在你的第二輪開始時人形劍之精靈在剎那間升到高空，質化成無數的光劍，呼嘯着從空中落下，射向周圍所有物體。在落下的過程中還會獲得大地吸引的力量。你接下來會無法進行動作，每回合受到 3 點無法豁免的嚴重傷害，直到你全部生命變爲嚴重或惡性（並且人物在釋放時間內無法接受任何治療或者任意恢復效果的增益，包括但不限於再生，恢復魔法一類。），你也可以主動停止。因爲劍之精靈的圍繞，你在施法過程中會獲得 10 點全傷害吸收，每輪都會有光劍從天空落下，你造成的傷害爲你逼出的魔力 + 施法骰。受到傷害的人都可以投一個反射骰抵消傷害， 1 點成功 /1 點傷害，同時你還會獲得等同於你武器傷害的自動成功。施法完畢後，你會失去意識 10 輪 OR10 分鐘。 24 小時內，失去劍魔的所有能力。同時你進行一次判定， DP 爲你使用流星雨的武器傷害，如果這次判定沒有獲得任何一個成功，那麼你的武器會直接粉碎，無法修復。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

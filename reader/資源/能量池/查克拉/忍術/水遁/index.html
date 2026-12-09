@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -40,7 +49,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <nav class="toc"><b>本頁目錄</b><a href="#s2-水遁-水鮫彈之術">水遁・水鮫彈之術</a><a href="#s3-水遁-水飴拿原">水遁 - 水飴拿原</a><a href="#s4-水遁-鐵炮彈">水遁・鐵炮彈</a><a href="#s5-水遁-水分身">水遁・水分身</a><a href="#s6-水分身">水分身</a><a href="#s7-心靈鏈接">心靈鏈接</a><a href="#s8-水下生物">水下生物</a><a href="#s9-水遁">水遁</a><a href="#s10-水遁-霧隱術">水遁・霧隱術</a><a href="#s11-水遁-豪水腕之術">水遁 - 豪水腕之術</a><a href="#s12-水遁-水陣壁">水遁・水陣壁</a><a href="#s13-水遁-水牢之術">水遁 - 水牢之術</a><a href="#s14-水遁-爆水衝波">水遁・爆水衝波</a><a href="#s15-水遁-水龍彈">水遁・水龍彈</a><a href="#s16-水遁-大鮫彈之術">水遁・大鮫彈之術</a><a href="#s17-水遁-大瀑布之術">水遁・大瀑布之術</a></nav>
 <h1 id="s1-水遁">水遁</h1>
 <h2 id="s2-水遁-水鮫彈之術">水遁・水鮫彈之術</h2>
-<p>關鍵字：【水】<br>專業：塑能<br>威力值：4<br>價格：C+1000<br>動作：標準動作<br>能耗：3 點查克拉<br>成分：語言，姿勢<br>射程：感知 *10 米<br>目標：所有敵方單位<br>範圍：半徑 50 米的球型範圍<br>持續：立即<br>描述：水形成鯊魚的樣子衝擊敵人，對指定範圍進行打機，有很大的破壞力。<br>效果：你進行一次施法檢定，對範圍內所有敵人造成等同於該次檢定成功數的純能量範圍嚴重傷害與暈眩點數，受影響的單位分別以反射豁免傷害，以強韌豁免暈眩點數，該暈眩點數可疊加。<br>增幅：你每有1級施法者等級，則你在施展本忍術時可以額外支付1點查克拉，每支付的1點查克拉可以使本能力的傷害與眩暈點數分別提升1點。<br>升階：當本法術升階至B級時，獲得【高速8】效果。<br>升階：當本法術升階至A級時，射程變爲感知值*20米。<br>升階：當本法術升階至S級時，範圍變爲100米球形範圍。</p>
+<p>關鍵字：【水】<br>專業：塑能<br>威力值：4<br>價格：C+1000<br>動作：標準動作<br>能耗：3 點查克拉<br>成分：語言，姿勢<br>射程：感知 *10 米<br>目標：所有敵方單位<br>範圍：半徑 50 米的球型範圍<br>持續：立即<br>描述：水形成鯊魚的樣子衝擊敵人，對指定範圍進行打機，有很大的破壞力。<br>效果：你進行一次施法檢定，對範圍內所有敵人造成等同於該次檢定成功數的純能量範圍嚴重傷害與暈眩點數，受影響的單位分別以反射豁免傷害，以強韌豁免暈眩點數，該暈眩點數可疊加。<br>增幅：你每有1級施法者等級，則你在施展本忍術時可以額外支付1點查克拉，每支付的1點查克拉可以使本能力的傷害與眩暈點數分別提升1點。<br>升階：當本法術升階至B級時，獲得<span class="tref" data-t="高速" data-v="8" role="button" tabindex="0">高速 8</span>效果。<br>升階：當本法術升階至A級時，射程變爲感知值*20米。<br>升階：當本法術升階至S級時，範圍變爲100米球形範圍。</p>
 <hr>
 <h2 id="s3-水遁-水飴拿原">水遁 - 水飴拿原</h2>
 <p>關鍵字：【水】<br>專業：咒法<br>威力值：4<br>價格：C+1000<br>動作：標準動作<br>能耗：3 點查克拉<br>射程：操控 * 5米<br>目標：見下<br>範圍：半徑 500 米的範圍<br>持續：立即<br>描述：此術是將查克拉轉換爲水飴從口中吐出，瀰漫在地面上像水窪一樣，只要腳踩踏在水飴上面便可將敵人黏在上面。<br>效果：選擇射程範圍內地面上的一點，之後進行一次施法檢定，對範圍內所有站在地面的敵人造成等同於該次檢定成功數的糾纏點數，目標以反射豁免，該糾纏點數可疊加。<br>增幅：你每有1級施法者等級，則你在施展本忍術時可以額外支付2點查克拉，每支付的1點查克拉可以使本能力的施法檢定增加1DP。<br>升階：當本法術升階至B級時，射程變爲操控*10米。<br>升階：當本法術升階至A級時，射程變爲操控*20米。<br>升階：當本法術升階至S級時，不再侷限於地面。</p>
@@ -77,17 +86,63 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>升階：當本法術升階至A級時，範圍變爲感知值*100米的球型範圍。<br>升階：當本法術升階至S級時，範圍變爲感知值*200米的球型範圍。</p>
 <hr>
 <h2 id="s15-水遁-水龍彈">水遁・水龍彈</h2>
-<p>關鍵字：【水】<br>專業：塑能<br>威力值：6<br>價格：B+3000<br>動作：標準動作<br>能耗：5 點查克拉<br>成分：語言，姿勢<br>射程：感知 * 5 0 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：將查克拉釋放爲長着利牙的巨型水龍 , 施術者把大量的查克拉注入水中，再把水凝聚爲龍形態以攻擊敵人的一招。<br>效果：你以施法檢定對目標進行一次遠程接觸攻擊， 武器傷害視爲本法術的威力值。 該次攻擊具備6點破甲， 6 點【破魔】以及【能量武器】特性，造成嚴重傷害。<br>同時，目標還需要通過一個 DC 爲該次攻擊傷害值的強韌檢定，若檢定未通過則會被擊退差值 *5 米，若中途撞上障礙物則會停止移動並受到等同於剩餘米數一半的鈍擊嚴重傷害。<br>你每有 1 點傳奇智力，本次攻擊便可忽略目標任意 1 點能量抗力或 1 點全傷害吸收能力，具體優先忽略哪項由你選擇。</p>
+<p>關鍵字：【水】<br>專業：塑能<br>威力值：6<br>價格：B+3000<br>動作：標準動作<br>能耗：5 點查克拉<br>成分：語言，姿勢<br>射程：感知 * 5 0 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：將查克拉釋放爲長着利牙的巨型水龍 , 施術者把大量的查克拉注入水中，再把水凝聚爲龍形態以攻擊敵人的一招。<br>效果：你以施法檢定對目標進行一次遠程接觸攻擊， 武器傷害視爲本法術的威力值。 該次攻擊具備6點破甲， 6 點<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>以及<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，造成嚴重傷害。<br>同時，目標還需要通過一個 DC 爲該次攻擊傷害值的強韌檢定，若檢定未通過則會被擊退差值 *5 米，若中途撞上障礙物則會停止移動並受到等同於剩餘米數一半的鈍擊嚴重傷害。<br>你每有 1 點傳奇智力，本次攻擊便可忽略目標任意 1 點能量抗力或 1 點全傷害吸收能力，具體優先忽略哪項由你選擇。</p>
 <p>增幅：你每有1級施法者等級，則你在施展本法術時可以額外支付2點查克拉，每支付的1點魔力可以使本法術的武器傷害提升1點。<br>增幅：你每有1級施法者等級，則你在施展本法術時可以額外支付2點查克拉，每支付的1點魔力可以使本法術的破甲提升1點。</p>
 <hr>
 <h2 id="s16-水遁-大鮫彈之術">水遁・大鮫彈之術</h2>
 <p>關鍵字：【水】<br>專業：塑能<br>威力值：10<br>價格：A+6000<br>動作：標準動作<br>能耗：7 點查克拉<br>成分：語言，姿勢<br>射程：感知 *100 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：水遁・水鮫彈之術的升級版，讓巨大的查克拉氣彈化爲大鯊魚的形狀，破壞力更大。向目標炸裂，而且能吸收對方忍術中的查克拉並進一步提升破壞力，<br>直接將對方的查克拉轉換爲自己的力量！此術遇強則強。跟對方硬碰硬時，可以吸收對方的查克拉，變得更加巨大。</p>
-<p>效果：你以施法檢定進行一次遠程接觸攻擊， 武器傷害視爲本法術的威力值。 該次攻擊具備10點【破魔】以及【能量武器】特性，若成功命中，則對目標造成等同於該次檢定成功數的暈眩點數，強韌豁免，可以疊加。若目標當前擁有任意源自於具備能耗的能力（這包括以電池驅動以及無限能源在內）所提供的全傷害吸收、抵消、忽略能力及能量抗力，則本忍術可以無視這部分能力，你以此法無視數值總值最多不能超過本忍術威力值兩倍，之後再對目標額外造成等同於你以此法所無視的數值之和的純能量惡性傷害。<br>增幅：你每有1級施法者等級，則你在施展本法術時可以額外支付4點查克拉，每支付的1點魔力可以使本法術的武器傷害提升1點。<br>增幅：你每有1級施法者等級，則你在施展本法術時可以額外支付4點查克拉，每支付的1點魔力可以使本法術的破甲提升1點。</p>
+<p>效果：你以施法檢定進行一次遠程接觸攻擊， 武器傷害視爲本法術的威力值。 該次攻擊具備10點<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>以及<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，若成功命中，則對目標造成等同於該次檢定成功數的暈眩點數，強韌豁免，可以疊加。若目標當前擁有任意源自於具備能耗的能力（這包括以電池驅動以及無限能源在內）所提供的全傷害吸收、抵消、忽略能力及能量抗力，則本忍術可以無視這部分能力，你以此法無視數值總值最多不能超過本忍術威力值兩倍，之後再對目標額外造成等同於你以此法所無視的數值之和的純能量惡性傷害。<br>增幅：你每有1級施法者等級，則你在施展本法術時可以額外支付4點查克拉，每支付的1點魔力可以使本法術的武器傷害提升1點。<br>增幅：你每有1級施法者等級，則你在施展本法術時可以額外支付4點查克拉，每支付的1點魔力可以使本法術的破甲提升1點。</p>
 <hr>
 <h2 id="s17-水遁-大瀑布之術">水遁・大瀑布之術</h2>
-<p>關鍵字：【水】<br>專業：塑能<br>威力值：10<br>價格：A+6000<br>動作：標準動作<br>能耗：7 點查克拉<br>成分：語言，姿勢<br>射程：感知 *100 米<br>目標：見下<br>範圍：半徑等同於感知值 *50 米的球形範圍<br>持續：立即<br>描述：利用查克拉將大量的水捲上數十米的高空，像瀑布一樣將對手卷入其中的忍術，以猛烈的水量衝擊敵人，此忍術的威力可以媲美自然災害，屬於相當危險的忍術，<br>效果：你對範圍內所有敵人分別以施法檢定進行一次遠程接觸攻擊， 武器傷害視爲本法術的威力值。 該次攻擊具備10點【破魔】與 8 點【高速優勢】，造成鈍擊嚴重傷害，並且對受影響的單位造成等同於該次攻擊傷害值的暈眩點數，強韌豁免，可以疊加。<br>若受影響的目標有至少一半的體積浸沒在水體中（包括但不限於小溪、河流、溫泉、大海等），並且你該次攻擊對其造成的傷害高於其當前生命值上限的三分之一（向上取整），則目標會不可避免地陷入無助狀態，持續 1 輪。</p>
+<p>關鍵字：【水】<br>專業：塑能<br>威力值：10<br>價格：A+6000<br>動作：標準動作<br>能耗：7 點查克拉<br>成分：語言，姿勢<br>射程：感知 *100 米<br>目標：見下<br>範圍：半徑等同於感知值 *50 米的球形範圍<br>持續：立即<br>描述：利用查克拉將大量的水捲上數十米的高空，像瀑布一樣將對手卷入其中的忍術，以猛烈的水量衝擊敵人，此忍術的威力可以媲美自然災害，屬於相當危險的忍術，<br>效果：你對範圍內所有敵人分別以施法檢定進行一次遠程接觸攻擊， 武器傷害視爲本法術的威力值。 該次攻擊具備10點<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>與 8 點【高速優勢】，造成鈍擊嚴重傷害，並且對受影響的單位造成等同於該次攻擊傷害值的暈眩點數，強韌豁免，可以疊加。<br>若受影響的目標有至少一半的體積浸沒在水體中（包括但不限於小溪、河流、溫泉、大海等），並且你該次攻擊對其造成的傷害高於其當前生命值上限的三分之一（向上取整），則目標會不可避免地陷入無助狀態，持續 1 輪。</p>
 <p>增幅：你每有1級施法者等級，則你在施展本法術時可以額外支付4點查克拉，每支付的1點魔力可以使本法術的武器傷害提升1點。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

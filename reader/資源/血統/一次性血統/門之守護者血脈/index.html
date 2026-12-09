@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -68,11 +77,57 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s14-生命之門-治癒之箭">生命之門――治癒之箭</h4>
 <p>價格：B+2000<br>動作：標準動作<br>能耗：5 點門之力<br>射程：500 米<br>目標：一個生物<br>持續：立即<br>描述：在門裏產生出一把臨時的光之弓和一枝光之箭。門之守護者可以用治癒之箭，遠程治癒自己或他人。<br>效果：你進行一次弓箭遠程接觸攻擊檢定，若成功命中，則進行一次沉着 + 求生檢定，本檢定的上限爲你的沉着+求生，記錄全部成功數，消耗 1 點成功數，則治癒目標的一點衝擊傷害，消耗 2 點成功數，則治癒目標的一點嚴重傷害，消耗 4 點成功數，則治癒目標的一點惡性傷害，必須以衝擊 - 嚴重 - 惡性的順序進行治療。</p>
 <h4 id="s15-熾熱之門-火焰武裝">熾熱之門――火焰武裝</h4>
-<p>價格：B+2000<br>動作：標準動作<br>能耗：5 點門之力<br>射程：接觸<br>目標：一把武器<br>範圍：無<br>持續：見下<br>效果：門之守護者以火焰增強自己的近戰類、弓箭類、槍械類武器的威力。<br>效果：該武器的攻擊獲得【魔法】和【高速 5 】的特性，攻擊檢定獲得 4 點附加成功，使用本武器造成的所有傷害變爲火焰傷害。在成功給予對方傷害時，迪額外造成 4 點火焰嚴重傷害。並且對目標額外造成相當於傷害數的燃燒點數，反射豁免，可以疊加。你進行沉着 + 求生檢定，此能力最多可以維持成功數 / 輪（至少 1 輪），本檢定的上限爲你的沉着+求生。</p>
+<p>價格：B+2000<br>動作：標準動作<br>能耗：5 點門之力<br>射程：接觸<br>目標：一把武器<br>範圍：無<br>持續：見下<br>效果：門之守護者以火焰增強自己的近戰類、弓箭類、槍械類武器的威力。<br>效果：該武器的攻擊獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>和<span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span>的特性，攻擊檢定獲得 4 點附加成功，使用本武器造成的所有傷害變爲火焰傷害。在成功給予對方傷害時，迪額外造成 4 點火焰嚴重傷害。並且對目標額外造成相當於傷害數的燃燒點數，反射豁免，可以疊加。你進行沉着 + 求生檢定，此能力最多可以維持成功數 / 輪（至少 1 輪），本檢定的上限爲你的沉着+求生。</p>
 <h4 id="s16-迫擊之門-爆發之力">迫擊之門――爆發之力</h4>
 <p>價格：B+2000<br>動作：自由動作<br>能耗：5 點門之力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：1 輪<br>描述：門之守護者以爆發之力增強自己，發揮超越想象的戰鬥能力。<br>效果：門之守護者在力量和敏捷上各獲得 4 點增強加值，並在任何力量和敏捷相關的檢定上獲得 4 點附加成功。<br>增幅：每額外消耗 3 點門之力，就可以選擇在力量或敏捷上再增加 2 點增強加值，並在力量或敏捷相關的檢定上再獲得 1 點附加成功。你最多增幅你傳奇決心+傳奇沉着/次。</p>
 <h4 id="s17-光之門">光之門</h4>
 <p>價格：B+2000<br>動作：一個標準動作<br>能耗：5 點門之力<br>射程：視線內<br>目標：見下<br>範圍：無<br>持續：見下<br>描述：門之守護者把各種類的門結合，創造出全新的門。<br>效果：在你的背後，出現一個巨大的光之門 (100 米 *36 米）。這是一個結界效果，你獲得門之光的保護，會發出七色的光華。你獲得 18 點力場防禦，所有針對你的攻擊和接觸，都有 70% 額外失手的機率（攻擊者都需要投一次 d10 的檢定，大於等於 8 即成功），在光之門的持續時間內，你可以每輪一次，在該輪開始時，宣告給予一個對象（包括自己），使其獲得本效果，第一輪的時候你只能選擇你自己作爲目標。你進行沉着 + 求生檢定，此能力最多可以維持成功數 / 輪（至少 1 輪），本檢定的上限爲你的沉着+求生。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

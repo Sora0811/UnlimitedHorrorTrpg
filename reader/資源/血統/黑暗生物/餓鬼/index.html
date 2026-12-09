@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -50,7 +59,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s6-C-級-食人鬼變化">C 級 / 食人鬼變化</h2>
 <p>屬性：力量 +3 ，耐力 +2 ，感知 +1<br>特性：畏懼佛力（負特性），天武強化，武器提升，黃泉活力<br>技能樹：開啓 C 級鬼族技能樹<br>特殊：無</p>
 <h3 id="s7-天武強化">天武強化</h3>
-<p>你現在的雙手視爲 3L ，破甲 1 的天生武器，並且可以正常接觸靈體，但是這並不視爲你擁有【幽冥】特性。</p>
+<p>你現在的雙手視爲 3L ，破甲 1 的天生武器，並且可以正常接觸靈體，但是這並不視爲你擁有<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
 <h3 id="s8-黃泉活力">黃泉活力</h3>
 <p>你獲得 2DR/ 光明的傷害減免。</p>
 <h3 id="s9-武器提升">武器提升</h3>
@@ -90,7 +99,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>鬼族技能樹下的所有技能中的“能耗”皆爲消耗生氣。<br>你每獲得一個能力，你的生氣池上限獲得等同於能力等級的提升（ D 爲 1 ， S 爲 5 ）<br>被稱爲“某形態”的能力全部是變身型的能力，你同時只能使用一種。</p>
 <h4 id="s27-D-級鬼族技能樹">D 級鬼族技能樹</h4>
 <h5 id="s28-紫色婆婆菜刀">紫色婆婆菜刀</h5>
-<p>價格：D+500<br>分類：刀<br>武器基本屬性：武器傷害 7L<br>武器特殊屬性：【魔法】【幽冥】</p>
+<p>價格：D+500<br>分類：刀<br>武器基本屬性：武器傷害 7L<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></p>
 <h5 id="s29-生氣構成">生氣構成</h5>
 <p>你以自由動作花費 1 點生氣，纔可以創造出這把虛幻的菜刀，菜刀持續你耐力 + 決心 / 分鐘。</p>
 <h5 id="s30-血肉之引">血肉之引</h5>
@@ -110,14 +119,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：D+500<br>動作：整輪<br>能耗：1點生氣<br>持續：1 分鐘 * 耐力<br>描述：你可以從自己身上召喚出一反木棉，這是一種看上去像木棉一樣，軟綿綿地長條妖怪，在空中慢悠悠地飛行。<br>效果：一反木棉看上去像是一條被風吹起的布條，體積 2 ，屬性爲力量 1 ，敏捷 4 ，耐力 2 ，智力－，感知 2 ，堅毅 1 ，風度 1 ，操控 1 ，沉着 3 的生物。它不懂任何語言，但你可以在 30 米之內以心靈感應對它下令。<br>一反木棉會對生物進行糾纏攻擊，視爲擒抱，在這次攻擊中肉搏技能爲 3 ，以敏捷代替力量。被糾纏的活物幾乎不受任何影響，但它會感到精神振奮，並且會獲得等同於步行速度的完美飛行能力。事實上這是一反木棉的捕食方式：以這種方式飛行 1 輪，一反木棉會吸取少許生物的生氣，每輪會對目標造成 1 點衝擊傷害。但在被糾纏的生活不會感到受傷，也不會因爲這些衝擊傷害而失去意識。但當一反木棉離開之後，他會感覺到身體衰弱和疲憊。<br>若被糾纏者是鬼族，他可以通過支付生氣代替受到傷害， 1 點生氣可以抵消 1 點傷害。</p>
 <h6 id="s37-C-級鬼族技能樹">C 級鬼族技能樹</h6>
 <p><strong>鬼火</strong><br>價格：C+1000<br>動作：標準<br>能耗：3點生氣<br>範圍：見下<br>射程：見下<br>目標：見下<br>持續：決心 * 輪。<br>效果：你製造一個鬼火。</p>
-<p><strong>鬼火</strong><br>分類：投擲武器<br>武器基本屬性：武器傷害 2L ，【 9 加骰】，基本射程 20 米<br>武器特殊屬性：【魔法】</p>
+<p><strong>鬼火</strong><br>分類：投擲武器<br>武器基本屬性：武器傷害 2L ，【 9 加骰】，基本射程 20 米<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <p><strong>照明</strong></p>
 <p>你可以用該鬼火照明，照明範圍爲 10 米 * 感知值。</p>
 <p><strong>附身</strong></p>
 <p>你只能使用鬼火進行投擲攻擊，當鬼火成功命中一個目標時，則鬼火附着在目標身上，目標身上不超過 C 級的幻術效果、隱形效果則被解除。同時，若該目標爲靈體，則該靈體可被所有人可見，這是一個附身效果。</p>
-<p>增幅：當你使用鬼火做投擲武器時，每額外投入 1 點生氣，則鬼火的武器傷害提升 1 點，投入的生氣上限爲血統等級 *2 點。<br>增幅：若增幅的投入大於 2 點，則鬼火獲得【幽冥】特性。<br>若增幅的投入大於 4 點，則鬼火獲得【 8 加骰】特性。<br>若增幅的投入大於 6 點，則鬼火的基本射程翻倍，並且造成褻瀆傷害。<br>若增幅的投入大於 8 點，則鬼火獲得【神兵】特性。</p>
+<p>增幅：當你使用鬼火做投擲武器時，每額外投入 1 點生氣，則鬼火的武器傷害提升 1 點，投入的生氣上限爲血統等級 *2 點。<br>增幅：若增幅的投入大於 2 點，則鬼火獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。<br>若增幅的投入大於 4 點，則鬼火獲得【 8 加骰】特性。<br>若增幅的投入大於 6 點，則鬼火的基本射程翻倍，並且造成褻瀆傷害。<br>若增幅的投入大於 8 點，則鬼火獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性。</p>
 <p><strong>山姥形態</strong><br>價格：C+1000<br>動作：標準<br>能耗：3點生氣<br>範圍：自身<br>持續：1 輪 * 沉着<br>描述：你可以集合怨恨的力量，使自己的存在被黃泉所扭曲，從而變成山姥。<br>效果：當你使用此能力時，你的外形變成一個高大的、雖然美麗但被扭曲的中年婦女形像。你的力量，敏捷，耐力均獲得 2 點褻瀆加值。同時在本形態下你獲得一把巨大的菜刀，數值相當於“紫色婆婆菜刀”，若你已經擁有本技能，則該武器傷害提升 3 點，獲得 4 點破魔，並且加骰提升 1 級。</p>
-<p><strong>金剛角</strong><br>分類：大斧<br>描述：從外型來看，這是一把單手大斧，造形粗獷，斧柄有一條鎖鏈連接在你的手上。<br>武器基本屬性：武器傷害 15L ，破甲 6 ，破魔 4 ，【 8 加骰】<br>武器特殊屬性：【魔法】【幽冥】</p>
+<p><strong>金剛角</strong><br>分類：大斧<br>描述：從外型來看，這是一把單手大斧，造形粗獷，斧柄有一條鎖鏈連接在你的手上。<br>武器基本屬性：武器傷害 15L ，破甲 6 ，破魔 4 ，【 8 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></p>
 <p><strong>弒殺</strong></p>
 <p>使用本武器攻擊非植物，非構裝體，非不死生物，非虛體，非靈體的生物時，其攻擊檢定獲得 2 點附加成功。</p>
 <p><strong>鎖鏈</strong></p>
@@ -133,15 +142,61 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>分類：長刀</p>
 <h4 id="s41-武器傷基本屬性">武器傷基本屬性</h4>
 <p>傳奇力量 <em>2 的武器傷害，傳奇決心 </em>2 的破甲，傳奇沉着 *2 的破魔，【 8 加骰】</p>
-<p>武器特殊屬性：【魔法】【幽冥】【黑暗】【長柄武器】【雙手】【神兵】</p>
+<p>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>【黑暗】<span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h4 id="s42-心靈感應">心靈感應</h4>
 <p>你可以與心靈感應與你的持用者溝通、共享他的感覺，並且你可以使用所有不需要肢體動作的能力。</p>
 <h4 id="s43-重鑄身體">重鑄身體</h4>
 <p>當你以此刀的形態造成四十九點惡性傷害或殺死七個有智能的人型生物之後，你重新塑造出人形的身體。此時你發生如下變化：<br>刀是你身體的一部分，刀和人共享你的生命值。同時，只要任何一方保存，都可以通過生氣再生。<br>你失去“天武強化”特性，你的肉搏技能下降爲 3 點，若已經爲 3 以下，則不會下降。<br>你失去自己的名字。當別人以你的名字稱呼你時，你會明白他們在稱呼你，但你會忘記他們稱呼的名字――無論那是你的名字還是外號。你在自我介紹時無法說出特定的名字，無論真假。你只知道刀的名字叫鬼切丸。這不是詛咒，因此不能在主神處修復。</p>
 <h3 id="s44-羅城門鬼形態">羅城門鬼形態</h3>
-<p>價格：B+2000<br>動作：標準<br>能耗：5點生氣<br>範圍：自身<br>持續：1 輪 * 沉着<br>描述：你集結怨恨與殺意的力量，將自己化身爲羅城門鬼的形態。<br>效果：你的力量，敏捷，耐力均獲得 3 點褻瀆加值，你的體積增加 4 點，全身長出黑毛，變得面目可憎。你的爪子作爲天生武器傷害提升 8L ，增加 4 點破甲以及 4 點破魔，擁有【魔法】【幽冥】特性，你可以正常持握其他武器或物品。同時獲得“黃泉之力”能力，若已經擁有，則使用該能力時，改爲每消耗 1 點生氣，獲得 2 點附加成功。</p>
+<p>價格：B+2000<br>動作：標準<br>能耗：5點生氣<br>範圍：自身<br>持續：1 輪 * 沉着<br>描述：你集結怨恨與殺意的力量，將自己化身爲羅城門鬼的形態。<br>效果：你的力量，敏捷，耐力均獲得 3 點褻瀆加值，你的體積增加 4 點，全身長出黑毛，變得面目可憎。你的爪子作爲天生武器傷害提升 8L ，增加 4 點破甲以及 4 點破魔，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性，你可以正常持握其他武器或物品。同時獲得“黃泉之力”能力，若已經擁有，則使用該能力時，改爲每消耗 1 點生氣，獲得 2 點附加成功。</p>
 <h3 id="s45-霸皇鳳吼">霸皇鳳吼</h3>
 <p>前提：持有金剛角<br>價格：B+2000<br>動作：標準動作<br>能耗：5點生氣<br>範圍：無<br>射程：觸及<br>目標：一個目標<br>持續：立即<br>描述：這是前鬼在獲得生金剛角之後習得的強橫招式，以絕強無比的力量運起金剛角從高空斬下，紅色的電芒會在斧刃劃過的空中瞬間燃起，形成巨大的紅色火鳥的形象。<br>效果：你以“金剛角”發動一次近戰攻擊，本次攻擊獲得 12DP 招式加值，並且破甲與破魔一起提升 6 點，同時忽略目標的格擋防禦。若本次攻擊成功命中，則紅色雷光鬼神之力會自斧刃中貫穿目標的身體，無視目標的 4 點傷害減免，額外造成 4 點雷電惡性傷害。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

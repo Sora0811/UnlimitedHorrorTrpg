@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -42,42 +51,42 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <p>魔裝束<br>以強大的意志將靈力物質化並與身體融合，從而帶來強大力量的戰鬥技巧。稍有不慎，使用者就會化爲妖魔，因此在正統除魔師業界被視爲禁忌之術。</p>
 <h2 id="s2-化魔武裝">化魔武裝</h2>
-<p>本質：魔幻本質<br>前提：擁有靈力<br>價格：D+1000<br>分類：概念武裝（輕甲）<br>描述：你喚醒心中潛藏的黑暗慾念，以狂亂的血腥慾望操縱靈力，使自己暫時妖魔化。狂暴的靈氣在你的體表流動，形成常人也可見的模糊的妖獸形外殼，就像沒做好的特攝道具服。<br>盔甲基本屬性：盔甲防禦 4/4<br>盔甲特殊屬性：【防彈】【防能量武器】</p>
+<p>本質：魔幻本質<br>前提：擁有靈力<br>價格：D+1000<br>分類：概念武裝（輕甲）<br>描述：你喚醒心中潛藏的黑暗慾念，以狂亂的血腥慾望操縱靈力，使自己暫時妖魔化。狂暴的靈氣在你的體表流動，形成常人也可見的模糊的妖獸形外殼，就像沒做好的特攝道具服。<br>盔甲基本屬性：盔甲防禦 4/4<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s3-靈力甲冑">靈力甲冑</h3>
 <p>本盔甲需要花費一個標準動作，意志 DC4 點來創造出來，只能創造者使用，你可以保持此狀態 2 輪，每意志檢定的成功數可以多正常使用此能力 1 輪。之後若你不解除化魔武裝，你每輪會累計 1 靈力疲勞。</p>
 <h3 id="s4-黑暗加持">黑暗加持</h3>
 <p>穿戴者的力量獲得 2 點褻瀆加值，穿戴者的敏捷獲得 2 點褻瀆加值。</p>
 <h3 id="s5-黑暗增強">黑暗增強</h3>
-<p>你獲得 2 點物理傷害吸收。天生武器的武器傷害獲得 2L 的提升，並且獲得【魔法】特性。</p>
+<p>你獲得 2 點物理傷害吸收。天生武器的武器傷害獲得 2L 的提升，並且獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性。</p>
 <h3 id="s6-妖魔化">妖魔化</h3>
 <p>若你在化魔武裝的狀態下使靈力疲勞等於或超過你的意志值，你會失去理性，暫時成爲完全的妖魔。此其間你會全力參與戰鬥和殺戮，優先攻擊你印象最深刻的人（先是敵人，然後是親密的朋友，然後是熟人和陌生人）。這會持續到你的靈感疲勞達到上限爲止，然後你自動解除化魔武裝並暈倒 4 小時。妖魔化時玩家失去對人物的控制權。</p>
 <h2 id="s7-魔裝束">魔裝束</h2>
-<p>本質：魔幻本質<br>價格：C+2000<br>前提：化魔武裝<br>分類：概念武裝（輕甲）<br>描述：你將內心的嗜血慾望與強大的自制與理性結合，有意識地利用妖魔化的力量。異質的靈氣在你的體表凝聚爲裝甲。這裝甲是真實可見的，在能力的持續時間內它就如真正的物質一般，但它的形態扭曲可怖，有着不規則的刺與尖牙，以及獰笑般的花紋。<br>盔甲基本屬性：盔甲防禦 7/7<br>盔甲特殊屬性：【防彈】【防能量武器】</p>
+<p>本質：魔幻本質<br>價格：C+2000<br>前提：化魔武裝<br>分類：概念武裝（輕甲）<br>描述：你將內心的嗜血慾望與強大的自制與理性結合，有意識地利用妖魔化的力量。異質的靈氣在你的體表凝聚爲裝甲。這裝甲是真實可見的，在能力的持續時間內它就如真正的物質一般，但它的形態扭曲可怖，有着不規則的刺與尖牙，以及獰笑般的花紋。<br>盔甲基本屬性：盔甲防禦 7/7<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s8-靈力甲冑">靈力甲冑</h3>
 <p>本盔甲需要花費一個標準動作，意志 DC6 點來創造出來，只能創造者使用，你可以保持此狀態 2 輪，每意志檢定的成功數可以多正常使用此能力 1 輪。之後若你不解除化魔武裝，你每輪會累計 1 靈力疲勞。</p>
 <h3 id="s9-黑暗加持">黑暗加持</h3>
 <p>穿戴者的力量獲得 3 點褻瀆加值，穿戴者的敏捷獲得 3 點褻瀆加值。</p>
 <h3 id="s10-黑暗增強">黑暗增強</h3>
-<p>你獲得 3 點物理傷害吸收， 3 點腐蝕能量抗力， 3 點火焰能量抗力， 3 點寒冷能量抗力。天生武器的武器傷害獲得 3L 的提升，並且獲得【魔法】【幽冥】【黑暗】特性，同時當你使用天生武器進行攻擊時，你在決心或者沉着上的每個自動成功將 1 點傷害提升一級。</p>
+<p>你獲得 3 點物理傷害吸收， 3 點腐蝕能量抗力， 3 點火焰能量抗力， 3 點寒冷能量抗力。天生武器的武器傷害獲得 3L 的提升，並且獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>【黑暗】特性，同時當你使用天生武器進行攻擊時，你在決心或者沉着上的每個自動成功將 1 點傷害提升一級。</p>
 <h3 id="s11-妖魔化">妖魔化</h3>
 <p>若你在魔裝束的狀態下使靈力疲勞等於或超過你的意志值，你的靈魂會被完全拖入黑暗面。你會被一種莫名的犯罪慾望驅使，背叛你的朋友和隊友，而不記後果。但你保留了你的理性和你的記憶，甚至你的全部技能。你懂得自我隱藏和暗算的重要性，但你知道你的精神狀態很快就會部分恢復原狀，因此你會抓緊時間傷害或殺死你的隊友。你會保持這種狀態直到靈力疲勞達到上限，在此之前玩家失去對人物的控制權。<br>若你進入黑暗面，當你恢復時你會疲乏，並且你會因你爲力量而喚醒的心中的黑暗面所詛咒。你的身上會永久出現非人特徵如角、尖牙或鱗片等，這些特徵沒有實際意義，但正常的穿着打扮無法掩蓋。你雖然會恢復你的正常情感和價值觀，但你在戰鬥中依然會受到嗜血慾望的驅使：每當你有能力殺死一個人時，你必需用你的意志對抗你自己的操控 + 感知 +3 ，如果失敗，你就必須殺死他。你永久獲得黑暗生物特性。這一詛咒可以在主神空間修復，視爲 C 級詛咒。</p>
 <h2 id="s12-靈魔武鎧">靈魔武鎧</h2>
-<p>本質：魔幻本質<br>價格：B+4000<br>前提：魔裝束<br>分類：概念武裝（輕甲）<br>描述：你將內心的嗜血慾望與強大的自制與理性結合，有意識地利用妖魔化的力量。異質的靈氣在你的體表凝聚爲裝甲。這裝甲是真實可見的，在能力的持續時間內它就如真正的物質一般，但它的形態扭曲可怖，有着不規則的刺與尖牙，以及獰笑般的花紋。<br>盔甲基本屬性：盔甲防禦 10/10<br>盔甲特殊屬性：【防彈】【防能量武器】</p>
+<p>本質：魔幻本質<br>價格：B+4000<br>前提：魔裝束<br>分類：概念武裝（輕甲）<br>描述：你將內心的嗜血慾望與強大的自制與理性結合，有意識地利用妖魔化的力量。異質的靈氣在你的體表凝聚爲裝甲。這裝甲是真實可見的，在能力的持續時間內它就如真正的物質一般，但它的形態扭曲可怖，有着不規則的刺與尖牙，以及獰笑般的花紋。<br>盔甲基本屬性：盔甲防禦 10/10<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s13-靈力甲冑">靈力甲冑</h3>
 <p>本盔甲需要花費一個標準動作，意志 DC8 點來創造出來，只能創造者使用，你可以保持此狀態 2 輪，每意志檢定的成功數可以多正常使用此能力 1 輪。之後若你不解除化魔武裝，你每輪會累計 1 靈力疲勞。</p>
 <h3 id="s14-黑暗加持">黑暗加持</h3>
 <p>穿戴者的力量獲得 6 點褻瀆加值，穿戴者的敏捷獲得 6 點褻瀆加值。</p>
 <h3 id="s15-黑暗增強">黑暗增強</h3>
-<p>你獲得相當於你自身決心值的臨時生命，同一場景重複開啓不會使你再次獲得臨時生命。你獲得 4DR/- 的傷害減免，以及 5 點全能量抗力。天生武器的武器傷害獲得 4L 的提升，破甲獲得 2 點提升，並且獲得【魔法】【幽冥】【黑暗】特性，同時當你使用天生武器進行攻擊時，你的攻擊檢定獲得相當於你決心附加成功的附加成功，並且你在決心和沉着上的每個自動成功將 1 點傷害提升一級。</p>
+<p>你獲得相當於你自身決心值的臨時生命，同一場景重複開啓不會使你再次獲得臨時生命。你獲得 4DR/- 的傷害減免，以及 5 點全能量抗力。天生武器的武器傷害獲得 4L 的提升，破甲獲得 2 點提升，並且獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>【黑暗】特性，同時當你使用天生武器進行攻擊時，你的攻擊檢定獲得相當於你決心附加成功的附加成功，並且你在決心和沉着上的每個自動成功將 1 點傷害提升一級。</p>
 <hr>
 <h2 id="s16-榮譽的光輝">榮譽的光輝</h2>
 <p>本質：魔幻本質<br>價格：BB+4000<br>分類：概念武裝<br>描述：通過在盔甲上雕刻、繪製帶有宗教與信仰色彩的紋章，或者附着聖物與裝飾，人物得以大幅度增加力量與信念。傾向於慈憫的人物的紋章可能是天使的雙翼、聖盃、星星等樣式，裝飾則可能是背後伸出的羽翼形聖印、銀色圓環或華麗斗篷；喜愛殺戮的人物的紋章多半是骷髏、惡魔頭顱或滴血的爪子等樣式，裝飾則往往是背後伸出的蛇形聖印、頂端飾有骷髏的聖印、獠牙或犄角。其餘主要的紋章與裝飾還包括鷹徽、龍紋、雄獅、寶劍、十字架、新月等等樣式。</p>
 <h3 id="s17-非唯一性">非唯一性</h3>
 <p>魔眼殺不會和其他的概念武裝相沖突。你甚至你可以爲創造重型鎧甲的概念武裝附加“榮譽的光輝”。在購買時選定其附加的概念武裝以及具有的能力，每次召喚此概念武裝時獲得“榮譽的光輝”的效果。</p>
 <h3 id="s18-附着重甲">附着重甲</h3>
-<p>“榮譽的光輝”只能附着於重型鎧甲上，且只有在人物驕傲的將鎧甲及所附加的裝飾展露與外面時纔有效。在爲自己的盔甲附着“榮譽的光輝”後，該盔甲獲得【認主】特性。但是若進行一個持續時間至少 1 小時的轉贈儀式，或者在臨死前將盔甲交給他人以傳承意志，則可以轉交給他人，針對新的主人，該盔甲獲得【認主】特性。這會使該盔甲的本質變爲魔幻本質。</p>
+<p>“榮譽的光輝”只能附着於重型鎧甲上，且只有在人物驕傲的將鎧甲及所附加的裝飾展露與外面時纔有效。在爲自己的盔甲附着“榮譽的光輝”後，該盔甲獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。但是若進行一個持續時間至少 1 小時的轉贈儀式，或者在臨死前將盔甲交給他人以傳承意志，則可以轉交給他人，針對新的主人，該盔甲獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。這會使該盔甲的本質變爲魔幻本質。</p>
 <h3 id="s19-增強盔甲">增強盔甲</h3>
-<p>被“榮譽的光輝”附着後，鎧甲的盔甲防禦會翻倍，無視 C 級以下的破甲，對於 B 級以上的破甲增加 2 點抵破甲（與其他類似效果疊加），盔甲增加 1 點【封閉】，增加 2 點【法術抗力】，若盔甲本身具備傷害減免特性，則傷害減免增加 1 點，若盔甲本身具備能量抗力，則能量抗力增加 1 點，若有多個能量抗力或者傷害減免，則選擇其中一個增加 1 點。盔甲本身的硬度與生命值都加倍，在判斷防禦的級數時，被“榮譽的光輝”所影響的鎧甲視爲支線提升一級。此外，在信仰的鼓舞下，穿着鎧甲的人物在對抗任何影響負面心靈的效果時獲得 +6DP 的士氣加值。</p>
+<p>被“榮譽的光輝”附着後，鎧甲的盔甲防禦會翻倍，無視 C 級以下的破甲，對於 B 級以上的破甲增加 2 點抵破甲（與其他類似效果疊加），盔甲增加 1 點<span class="tref" data-t="封閉" data-v="" role="button" tabindex="0">封閉</span>，增加 2 點<span class="tref" data-t="法術抗力" data-v="" role="button" tabindex="0">法術抗力</span>，若盔甲本身具備傷害減免特性，則傷害減免增加 1 點，若盔甲本身具備能量抗力，則能量抗力增加 1 點，若有多個能量抗力或者傷害減免，則選擇其中一個增加 1 點。盔甲本身的硬度與生命值都加倍，在判斷防禦的級數時，被“榮譽的光輝”所影響的鎧甲視爲支線提升一級。此外，在信仰的鼓舞下，穿着鎧甲的人物在對抗任何影響負面心靈的效果時獲得 +6DP 的士氣加值。</p>
 <h3 id="s20-榮譽紋章">榮譽紋章</h3>
 <p>選擇下列兩項能力獲得之：</p>
 <h3 id="s21-某種動物的紋章">某種動物的紋章</h3>
@@ -85,7 +94,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s22-某種植物的紋章">某種植物的紋章</h3>
 <p>選擇一項屬性，當使用該屬性進行檢定時，獲得該屬性附加成功數的 DP 表現加值。</p>
 <h3 id="s23-城堡或者塔樓的紋章">城堡或者塔樓的紋章</h3>
-<p>盔甲防禦再提升 2 點，再增加 1 點抵破甲，對抗心靈效果再獲得 +2 加值。並且哪怕盔甲防禦被減至 0 ，則盔甲上的【防彈】【防能量武器】以及傷害減免，能量抗力等如常生效。</p>
+<p>盔甲防禦再提升 2 點，再增加 1 點抵破甲，對抗心靈效果再獲得 +2 加值。並且哪怕盔甲防禦被減至 0 ，則盔甲上的<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>以及傷害減免，能量抗力等如常生效。</p>
 <h3 id="s24-荊棘的紋章">荊棘的紋章</h3>
 <p>選擇盔甲的一個傷害減免增加 4 點。</p>
 <h3 id="s25-火焰-閃電等元素相關的紋章">火焰，閃電等元素相關的紋章</h3>
@@ -154,7 +163,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>穿戴者發出耀眼的光芒，以自己爲中心，對敏感範圍內的所有目標造成 1 點不可避免的目眩點數，此點數在目標離開本範圍內自動消失。同時該範圍內視爲明亮區域，這會讓其潛行檢定受到 6 點環境減值。</p>
 <hr>
 <h2 id="s54-水晶觀音">水晶觀音</h2>
-<p>本質：魔幻本質<br>價格：B+4000<br>分類：概念武裝（輕甲）<br>描述：將靈力與虔心凝聚於法器，塑造出自我美德的法相化身覆蓋於全身，形成如水晶般閃耀剔透的甲冑並伸展出額外的臂膀。<br>盔甲基本屬性：盔甲防禦 10/10<br>盔甲特殊屬性：【防彈】【防能量武器】</p>
+<p>本質：魔幻本質<br>價格：B+4000<br>分類：概念武裝（輕甲）<br>描述：將靈力與虔心凝聚於法器，塑造出自我美德的法相化身覆蓋於全身，形成如水晶般閃耀剔透的甲冑並伸展出額外的臂膀。<br>盔甲基本屬性：盔甲防禦 10/10<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s55-神聖加持">神聖加持</h3>
 <p>穿戴者的力量獲得 4 點神聖加值，穿戴者的敏捷獲得 4 點神聖加值。</p>
 <h3 id="s56-力場護甲">力場護甲</h3>
@@ -166,11 +175,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s59-六式武器">六式武器</h3>
 <p>你的六隻手中分別持有念珠、金剛杵、矛，彎刀、弓和箭，他們皆屬於魔幻本質，數據如下，沒有特殊說明無法交給其他人使用：</p>
 <div class='table-wrap'><table><thead><tr><th>名稱</th><th>分類</th><th>武器基本屬性</th><th>武器特殊屬性</th><th>傷害類型</th></tr></thead><tbody>
-<tr><td>念珠</td><td>投擲武器</td><td>武器傷害 10L ，基礎射程 10 米</td><td>【回力】【魔法】【幽冥】</td><td>鈍擊傷害</td></tr>
-<tr><td>金剛杵</td><td>匕首</td><td>武器傷害 9L</td><td>【光明】【魔法】【幽冥】</td><td>穿刺傷害</td></tr>
-<tr><td>矛</td><td>長矛</td><td>武器傷害 11L ，破甲 3</td><td>【魔法】【幽冥】</td><td>穿刺傷害</td></tr>
-<tr><td>彎刀</td><td>彎刀</td><td>武器傷害 10L ，【 9 加骰】</td><td>【魔法】【幽冥】</td><td>穿刺 / 揮砍</td></tr>
-<tr><td>弓</td><td>長弓</td><td>武器傷害 12L ，基本射程 60 米，破甲 2</td><td>【光明】【魔法】【幽冥】</td><td>穿刺傷害</td></tr>
+<tr><td>念珠</td><td>投擲武器</td><td>武器傷害 10L ，基礎射程 10 米</td><td><span class="tref" data-t="回力" data-v="" role="button" tabindex="0">回力</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></td><td>鈍擊傷害</td></tr>
+<tr><td>金剛杵</td><td>匕首</td><td>武器傷害 9L</td><td>【光明】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></td><td>穿刺傷害</td></tr>
+<tr><td>矛</td><td>長矛</td><td>武器傷害 11L ，破甲 3</td><td><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></td><td>穿刺傷害</td></tr>
+<tr><td>彎刀</td><td>彎刀</td><td>武器傷害 10L ，【 9 加骰】</td><td><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></td><td>穿刺 / 揮砍</td></tr>
+<tr><td>弓</td><td>長弓</td><td>武器傷害 12L ，基本射程 60 米，破甲 2</td><td>【光明】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></td><td>穿刺傷害</td></tr>
 <tr><td>箭</td><td>箭矢</td><td>本武器爲消耗品箭矢，視爲 +5 附魔箭矢，一共 10 支，可以交由他人使用。</td><td></td><td></td></tr>
 </tbody></table></div>
 <h3 id="s60-特別">特別</h3>
@@ -181,7 +190,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s62-盾牌基本屬性">盾牌基本屬性</h3>
 <p>盾牌防禦 10/10</p>
 <h3 id="s63-盾牌特殊屬性">盾牌特殊屬性</h3>
-<p>【防彈】【防能量武器】【神兵】</p>
+<p><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <p>屬性增強：當你持有它時，你將再現埃阿斯的勇力和決心，穿戴者的力量獲得 4 點器械加值，敏捷獲得 4 點器械加值，感知獲得 3 點器械加值，決心獲得 3 點器械加值，沉着獲得 3 點器械加值。</p>
 <h3 id="s64-自動格擋">自動格擋</h3>
 <p>若穿戴者在沒有進行格擋時受到攻擊，穿戴者可以立即宣佈進行格擋，並獲得格擋所帶來的對應效果，這將失去穿戴者下輪的移動動作，若穿戴者下輪的移動動作已經失去，則無法發動本能力。</p>
@@ -191,7 +200,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>穿戴者使用本盾牌進行格擋時，獲得 7 點傷害抵消。</p>
 <hr>
 <h2 id="s67-概念武裝-碎裂之星">概念武裝-碎裂之星</h2>
-<p>本質：特異本質<br>價格：D+1000<br>需求：決心6，沉着6<br>前提：女性<br>分類：重甲、概念武裝<br>描述：麻陶受了巨大刺激痛苦而使黑巖潛伏的力量覺醒，成爲IBRS。覆蓋上詭異的黑色鎧甲，但是留出臉部、腹部和大腿的及三分之一都未被覆蓋。身軀部分僅有肩甲，臂甲手部呈現出巨大的利爪狀，手肘伸出突刺，足部的鋼鐵長靴向後長出尖刺，背後的部分伸出了一根鎖鏈接在右手小臂鎧甲處。<br>盔甲基本屬性：盔甲防禦6/6，盔甲減值2<br>盔甲特殊屬性：【防彈】<br>認主：此物品購買後獲得同名特性。</p>
+<p>本質：特異本質<br>價格：D+1000<br>需求：決心6，沉着6<br>前提：女性<br>分類：重甲、概念武裝<br>描述：麻陶受了巨大刺激痛苦而使黑巖潛伏的力量覺醒，成爲IBRS。覆蓋上詭異的黑色鎧甲，但是留出臉部、腹部和大腿的及三分之一都未被覆蓋。身軀部分僅有肩甲，臂甲手部呈現出巨大的利爪狀，手肘伸出突刺，足部的鋼鐵長靴向後長出尖刺，背後的部分伸出了一根鎖鏈接在右手小臂鎧甲處。<br>盔甲基本屬性：盔甲防禦6/6，盔甲減值2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><br>認主：此物品購買後獲得同名特性。</p>
 <h3 id="s68-狂亂之決意">狂亂之決意</h3>
 <p>此物品同時佔據盔甲位、手套位、鞋襪位。</p>
 <h3 id="s69-心意武裝">心意武裝</h3>
@@ -202,7 +211,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>只要意志力不爲0，擁有者獲得2點偏斜防禦。</p>
 <h3 id="s72-暴虐">暴虐</h3>
 <p>穿戴者在進行全力一擊時獲得的增強加值提升傳奇力量/點，上限爲傳奇決心與傳奇沉着取低。</p>
-<p>升級：DD+1000<br>需求：決心11，沉着11<br>盔甲基本屬性：盔甲防禦9/7，盔甲減值2<br>盔甲特殊屬性：【防彈】【防能量武器】<br>認主：此物品購買後獲得同名特性。</p>
+<p>升級：DD+1000<br>需求：決心11，沉着11<br>盔甲基本屬性：盔甲防禦9/7，盔甲減值2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><br>認主：此物品購買後獲得同名特性。</p>
 <h3 id="s73-狂亂之決意">狂亂之決意</h3>
 <p>此物品同時佔據盔甲位、手套位、鞋襪位。</p>
 <h3 id="s74-心意武裝">心意武裝</h3>
@@ -214,8 +223,8 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s77-暴虐">暴虐</h3>
 <p>穿戴者在進行全力一擊時獲得的增強加值提升力量值/點，上限爲傳奇決心與傳奇沉着取高。</p>
 <h3 id="s78-蹂躪">蹂躪</h3>
-<p>穿戴者無視【沉重】特性。</p>
-<p>升級：CC+2000<br>需求：決心16，沉着16<br>盔甲基本屬性：盔甲防禦15/13，盔甲減值2<br>盔甲特殊屬性：【防彈】【防能量武器】<br>認主：此物品購買後獲得同名特性。</p>
+<p>穿戴者無視<span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span>特性。</p>
+<p>升級：CC+2000<br>需求：決心16，沉着16<br>盔甲基本屬性：盔甲防禦15/13，盔甲減值2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><br>認主：此物品購買後獲得同名特性。</p>
 <h3 id="s79-狂亂之決意">狂亂之決意</h3>
 <p>此物品同時佔據盔甲位、手套位、鞋襪位。</p>
 <h3 id="s80-心意武裝">心意武裝</h3>
@@ -227,8 +236,8 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s83-暴虐">暴虐</h3>
 <p>穿戴者在進行全力一擊時獲得的增強加值提升力量/點，上限爲傳奇決心與傳奇沉着之和。</p>
 <h3 id="s84-蹂躪">蹂躪</h3>
-<p>穿戴者無視【沉重】特性。穿戴者進行近戰白刃攻擊時，攻擊檢定獲得手持的該白刃武器體積/點器械加值，若目標因你的近戰白刃攻擊受到傷害，則該目標需要進行一次力量+運動（平衡感）對抗，DC爲所受最終傷害，失敗則被擊退差值/米，若在移動途中撞到障礙物，則會停止移動並受到剩餘米數*1點暈眩點數與嚴重傷害，眩暈點數不可疊加，分別進行強韌豁免。</p>
-<p>升級：BB+4000<br>需求：決心21，沉着21<br>盔甲基本屬性：盔甲防禦27/25，盔甲減值2<br>盔甲特殊屬性：【防彈】【防能量武器】【神兵】【法術抗力6】：<br>認主：此物品購買後獲得同名特性。</p>
+<p>穿戴者無視<span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span>特性。穿戴者進行近戰白刃攻擊時，攻擊檢定獲得手持的該白刃武器體積/點器械加值，若目標因你的近戰白刃攻擊受到傷害，則該目標需要進行一次力量+運動（平衡感）對抗，DC爲所受最終傷害，失敗則被擊退差值/米，若在移動途中撞到障礙物，則會停止移動並受到剩餘米數*1點暈眩點數與嚴重傷害，眩暈點數不可疊加，分別進行強韌豁免。</p>
+<p>升級：BB+4000<br>需求：決心21，沉着21<br>盔甲基本屬性：盔甲防禦27/25，盔甲減值2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><span class="tref" data-t="法術抗力" data-v="6" role="button" tabindex="0">法術抗力 6</span>：<br>認主：此物品購買後獲得同名特性。</p>
 <h3 id="s85-狂亂之決意">狂亂之決意</h3>
 <p>此物品同時佔據盔甲位、手套位、鞋襪位。每當角色在使用意志力基礎用法時消耗了1點意志力，就在所有生理系技能檢定獲得2點無名加值，可以疊加，持續1個場景。</p>
 <h3 id="s86-心意武裝">心意武裝</h3>
@@ -240,19 +249,65 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s89-暴虐">暴虐</h3>
 <p>穿戴者在進行全力一擊時獲得的增強加值提升力量/點，上限爲傳奇決心與傳奇沉着之和，角色的近戰白刃攻擊視爲全力一擊。</p>
 <h3 id="s90-蹂躪">蹂躪</h3>
-<p>穿戴者無視【沉重】特性。穿戴者的近戰白刃攻擊獲得手持一把武器體積/點器械加值，受影響單位需要進行一次力量+運動（平衡感）對抗，DC爲所受最終傷害，失敗則被擊退差值/米，若在移動途中撞到障礙物，則會停止移動並受到剩餘米數*1點暈眩點數與嚴重傷害，眩暈點數可以疊加，分別進行強韌豁免。</p>
+<p>穿戴者無視<span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span>特性。穿戴者的近戰白刃攻擊獲得手持一把武器體積/點器械加值，受影響單位需要進行一次力量+運動（平衡感）對抗，DC爲所受最終傷害，失敗則被擊退差值/米，若在移動途中撞到障礙物，則會停止移動並受到剩餘米數*1點暈眩點數與嚴重傷害，眩暈點數可以疊加，分別進行強韌豁免。</p>
 <p>注：本物品源於黑巖射手中狂化黑巖的裝甲，在原著中表現爲勢大力沉的近戰攻擊以及面對物理傷害的抗性。</p>
 <hr>
 <h2 id="s91-烈陽鎧甲">烈陽鎧甲</h2>
-<p>本質：魔幻本質<br>價格：B+2000<br>分類：概念武裝 重甲<br>描述：這件黃色的鎧甲在中心部位鑲嵌了一顆藍色的寶石，不必穿在身上也可以發揮作用。<br>盔甲基本屬性：盔甲防禦12/12，重甲減值3<br>盔甲特殊屬性：【防彈】【防能量武器】</p>
+<p>本質：魔幻本質<br>價格：B+2000<br>分類：概念武裝 重甲<br>描述：這件黃色的鎧甲在中心部位鑲嵌了一顆藍色的寶石，不必穿在身上也可以發揮作用。<br>盔甲基本屬性：盔甲防禦12/12，重甲減值3<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s92-終極防禦">終極防禦</h3>
 <p>穿戴者免疫B級接觸攻擊。</p>
 <h3 id="s93-烈陽之速">烈陽之速</h3>
 <p>穿戴者的基礎移動速度增加20點</p>
 <h3 id="s94-烈陽之力">烈陽之力</h3>
 <p>穿戴者生命值上限增加12點，並且每輪行動開始時都會對以自身爲中心半徑5米範圍內的敵方目標造成穿戴者傳奇耐力/點純能量嚴重傷害。</p>
-<p>認主：本物品擁有【認主】特性。</p>
+<p>認主：本物品擁有<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

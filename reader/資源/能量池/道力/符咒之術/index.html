@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -55,7 +64,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>消耗：2<br>效果：此符每人只可佩帶一個，且最多保存 24 小時。當佩戴者將受到第一次傷害時，此符將作出報警，讓佩戴者的本次對抗檢定獲得 +5DP 加值。<br>無極符咒<br>D+1000 或 9XP</p>
 <h2 id="s6-繪製-DC">繪製 DC</h2>
 <p>10</p>
-<p>消耗：1<br>效果：將此符貼在武器上，大喊“天地無極，乾坤借法！”之後武器可以正常攻擊靈體。持續一個場景。<br>增幅：若你在神祕學上有 1 個成功，你可以使用此符咒時額外支付 3 點道力，使武器獲得【魔法】特性。<br>增幅：若你在神祕學上有 2 個成功，你可以使用此符咒時額外支付 5 點道力，使武器獲得【幽冥】特性。<br>神行符<br>D+1500 或 13XP</p>
+<p>消耗：1<br>效果：將此符貼在武器上，大喊“天地無極，乾坤借法！”之後武器可以正常攻擊靈體。持續一個場景。<br>增幅：若你在神祕學上有 1 個成功，你可以使用此符咒時額外支付 3 點道力，使武器獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性。<br>增幅：若你在神祕學上有 2 個成功，你可以使用此符咒時額外支付 5 點道力，使武器獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。<br>神行符<br>D+1500 或 13XP</p>
 <h2 id="s7-繪製-DC">繪製 DC</h2>
 <p>15</p>
 <p>消耗：5<br>效果：接觸命中後，擲 5DP ，每個成功數使目標的陸地移動速度獲得 +10 米的增強加值，持續時間爲 1 輪 / 神祕學等級。如果你在繪製時，將 DC 和消耗加倍，那麼持續時間改爲 1 分鐘 / 神祕學等級；如果將 DC 和消耗提升爲原本的五倍，那麼持續時間改爲 1 小時 / 神祕學等級。<br>增幅：你在神祕學上每有一個附加成功，你就能在使用此符咒時，額外支付 1 點道力，並且使受術者獲得 +2 閃避防禦。<br>增幅：你在感知上每有一個附加成功，你就能在使用此符咒時，額外支付 3 點道力，並且多選擇一個與第一目標相鄰的其他目標。如果你額外支付 5 點，那麼可以選擇距離第一目標不超過 5 米的一個目標。<br>兵解符<br>D+1500 或 15XP</p>
@@ -82,13 +91,59 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>消耗：5<br>效果：接觸命中後，擲 15DP ，每個成功數使目標受到一點麻痹效果的影響。這個效果不疊加，可豁免，每輪會自動減少一點。<br>增幅：你在神祕學上每有一個附加成功，你就能在使用此符咒時額外支付 3 點道力，並額外擲 5DP 。<br>天雷符<br>C+2500 或 25XP</p>
 <h2 id="s15-繪製-DC">繪製 DC</h2>
 <p>40</p>
-<p>消耗：5<br>效果：接觸攻擊命中後，投擲 15DP 的雷電嚴重傷害，本次攻擊帶有【神聖】【幽冥】特性。<br>增幅：你在神祕學上每有一個附加成功，你就可以在使用此符咒時，額外支付 5 道力，並且在命中之後額外 +10DP 。<br>增幅：你在感知上的每有一個附加成功，你在使用此符咒時，額外支付 3 道力，你可以多攻擊一個目標。<br>請神符<br>C+2500 或 25XP</p>
+<p>消耗：5<br>效果：接觸攻擊命中後，投擲 15DP 的雷電嚴重傷害，本次攻擊帶有<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。<br>增幅：你在神祕學上每有一個附加成功，你就可以在使用此符咒時，額外支付 5 道力，並且在命中之後額外 +10DP 。<br>增幅：你在感知上的每有一個附加成功，你在使用此符咒時，額外支付 3 道力，你可以多攻擊一個目標。<br>請神符<br>C+2500 或 25XP</p>
 <h2 id="s16-繪製-DC">繪製 DC</h2>
 <p>40</p>
 <p>消耗：7<br>天靈靈地靈靈太少老君來顯靈。<br>請神上身是一項很大的工程，但是此處只給出三張常用的請神符咒。<br>此符咒的生效目標必須是自願同意被神上身才有效。<br>此符咒生肖期間，被上神的目標每輪需花費 1 點意志維持，否則請神結束。<br>如果施術者的意志力低於 1 ，或者陷入昏迷等異常狀態，則術法也失去效果。<br>哪吒三太子<br>在敏捷屬性上額外獲得 3 點神聖加值，體質屬性上獲得 3 點神聖加值。並且在起效期間白刃技能固定視爲 8 ，如果已經超過 8 ，則額外獲得 1 點附加成功。在白刃上獲得長槍，長劍，長鞭，異形武器乾坤圈幾項專業。以及無視前提獲得槍術 1-5 專長。<br>齊天大聖孫悟空<br>在力量屬性上額外獲得 3 點神聖加值，體質屬性上獲得 3 點神聖加值。並且在起效期間白刃技能固定視爲 8 ，如果已經超過 8 ，則額外獲得 1 點附加成功。在白刃上獲得長棍專業，以及無視前提獲得棍術 1-5 專長。<br>呂洞賓<br>在智力屬性上額外獲得 3 點神聖加值，感知屬性上獲得 3 點神聖加值。並且起效期間白刃技能固定視爲 8 ，如果已經超過 8 ，則額外獲得 1 點附加成功，神祕學等級視爲 2 。在白刃上獲得劍，曲劍專業，以及無視前提獲得劍術 1-5 專長。<br>回魂咒<br>C+2500 或 25XP</p>
 <h2 id="s17-繪製-DC">繪製 DC</h2>
 <p>40</p>
 <p>消耗：5<br>效果：接觸命中後，擲 5DP ，每個成功數使目標獲得一點快速醫療，持續一輪時間。如果你在繪製時，將 DC 和消耗加倍，那麼持續時間改爲 1 分鐘 / 神祕學等級；如果將 DC 和消耗提升爲原本的五倍，那麼持續時間改爲 1 小時 / 神祕學等級。<br>增幅：你在神祕學上每有一個附加成功，你就能在使用此符咒時額外支付 3 點道力，並額外擲 5DP 。<br>進化：若你爲此符咒額外投入 28 點 XP ，那麼你可以將此符咒釋放在本場景死去的生物身上，你擲 1DP ，並且每增幅一次再額外擲 1DP ，只要獲得成功數就能使目標暫時復活，復活的目標全部生命槽都將被嚴重傷害填滿，能量池只有一半，復活的持續時間爲的成功數，並且你在神祕學上的每個附加成功數能使時間延長一輪，這種復活不視爲真正的復活，無法觸發某些效果，如魔女，除非你爲其支付B+7000，若這樣做，則目標視爲真正復活。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

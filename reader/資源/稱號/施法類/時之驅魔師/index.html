@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -44,7 +53,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>魔術師學徒</p>
 <p>能量池：魔力池<br>特性：飛刀戲法（雙特性），月記時（雙特性），魔術師<br>技能樹：無<br>特殊：無技能樹，額外獲得一個特性</p>
 <h3 id="s3-飛刀戲法">飛刀戲法</h3>
-<p>飛刀始終是時間魔術師最青睞的武器――帥氣、瀟灑，同時可以完美的配合時間魔術。所謂飛刀戲法，其實也不過是一種簡單的投擲技巧。然而，在時間魔術師的手中，卻是最華麗的殺戮奇術。現在人物可以在一隻手中同時握持五把任何體積不高於自身體積 -4 的【投擲武器】，最大不能超過 2 ，並且在投擲時可以自由選擇連射、長 / 短點射或者單發。你可以無需動作雙手各拔取 1 把符合條件的武器，或以一個自由動作各拔取 2 把，或以迅捷動作各拔取 3 把，或以移動動作各拔取 5 把。並且你每有 1 級即時備戰，則動作再下降 1 級。<br>本稱號下的所有投擲攻擊，不能使用【重投擲武器】。並且所有小刀的描述，指代本能力下符合條件的武器。</p>
+<p>飛刀始終是時間魔術師最青睞的武器――帥氣、瀟灑，同時可以完美的配合時間魔術。所謂飛刀戲法，其實也不過是一種簡單的投擲技巧。然而，在時間魔術師的手中，卻是最華麗的殺戮奇術。現在人物可以在一隻手中同時握持五把任何體積不高於自身體積 -4 的【投擲武器】，最大不能超過 2 ，並且在投擲時可以自由選擇連射、長 / 短點射或者單發。你可以無需動作雙手各拔取 1 把符合條件的武器，或以一個自由動作各拔取 2 把，或以迅捷動作各拔取 3 把，或以移動動作各拔取 5 把。並且你每有 1 級即時備戰，則動作再下降 1 級。<br>本稱號下的所有投擲攻擊，不能使用<span class="tref" data-t="重投擲武器" data-v="" role="button" tabindex="0">重投擲武器</span>。並且所有小刀的描述，指代本能力下符合條件的武器。</p>
 <h3 id="s4-魔術師">魔術師</h3>
 <p>你獲得相當於稱號等級的施法者等級。</p>
 <h3 id="s5-月時計">月時計</h3>
@@ -108,6 +117,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 </ul>
 <p><strong>The World</strong><br>價格：98XP<br>動作：整輪動作<br>能耗：7 點魔力<br>射程：無<br>目標：所有目標<br>範圍：無限大<br>持續：特殊<br>描述：你將時間軸的流動完全停止，意味着敵人在下一個瞬間就已倒在刀雨之下。<br>效果：你進行一次時間漫步檢定，將其成功數的一半作爲持續時間（最小 1 輪）。你將全影片的時間停止（此效果也會對你自身生效）。<br>時間停止則意味着，若目標沒有免疫時間能力，則其無法正常行動，並且在回合外失去基礎防禦，閃避防禦以及格擋防禦。<br>但是其他對抗性檢定以及其他防禦，或者能力如常繼續生效。<br>在持續時間內不能爲月時計補充魔力。每輪你要支付自己 7 點魔力來維持這個空間，期間你所造成的所有效果與傷害將在時間停止後生效。你的遠程則視爲使用離劍之見。此時離劍之見的效果變爲範圍攻擊，傷害爲你的攻擊檢定，反射檢定抵消。此技能結束後，你失去下一個回合。</p>
 <p><strong>夜霧下的幻影殺人鬼</strong><br>價格：98XP<br>動作：標準動作<br>能耗：7 點魔力<br>射程：投擲攻擊射程<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你將小刀全部丟出，敵人在嘲笑你的無能時，小刀便會將他的喉嚨刺穿。<br>效果：你最多扔出 24 把小刀。然後對目標造成相當於小刀武器傷害之和的物理傷害。目標反射豁免，並且目標可以選擇失去其下輪的動作來減小小刀的傷害，若其下輪失去迅捷動作，則最多可以無視總數 1/3 的小刀影響，向上取整。若其下輪失去移動動作，則最多可以無視總數 1/2 的小刀影響，向上取整。若其下輪失去標準動作，則最多可以無視總數 2/3 的小刀影響，向上取整。若其失去下一個整輪，則可以無視所有小刀造成的影響。<br>說明：由於小刀的傷害可以種類繁多，其中的無視總數 1/3 的小刀影響可以理解爲無視總和 1/3 的傷害。<br>小刀的傷害互相疊加，如 A 刀武器傷害爲 5L ， B 刀武器傷害爲 3A ，則總和爲 5L3A ，若減免 1/3 ，則無視 2 點嚴重和 1 點惡性傷害。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -53,7 +62,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s6-屠龍騎士-3">屠龍騎士（3）</h2>
 <p>前提：需求運動技能3級以上或閃避與格擋專長2級以上</p>
 <h3 id="s7-3級-迴避專家">3級：迴避專家</h3>
-<p>效果：你在反射檢定上獲得1個附加成功，在僅針對恐懼點數的豁免與對抗檢定中獲得2個附加成功。同時，當你使用具備【格擋】特性的武器進行格擋時，你在防禦和反射檢定上分別獲得等同於該武器體積的專長加值，但該加值分別最多爲4點。</p>
+<p>效果：你在反射檢定上獲得1個附加成功，在僅針對恐懼點數的豁免與對抗檢定中獲得2個附加成功。同時，當你使用具備<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性的武器進行格擋時，你在防禦和反射檢定上分別獲得等同於該武器體積的專長加值，但該加值分別最多爲4點。</p>
 <hr>
 <h2 id="s8-除魔獵人-3">除魔獵人（3）</h2>
 <p>前提：需求學識技能3級以上或鋼鐵意志專長3級以上</p>
@@ -151,18 +160,18 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s49-3級-破防">3級：破防</h3>
 <p>描述：你給自己的武器上灌注了致命的力量，你的發射給人感覺是可以穿透矮人的大理石。<br>效果：你的遠程攻擊能夠忽略目標總計不超過本專長等級-2點降低傷害的能力（包括但不限於全傷害吸收，傷害抵消等），具體忽略哪一項由你在進行該次攻擊前選擇。</p>
 <h3 id="s50-4級-穿刺箭">4級：穿刺箭</h3>
-<p>描述：你的技巧能將弩矢威力最大化，穿透射程距離內的所有敵人。<br>效果：你可以花費一個移動動作支付1點意志力，使你本回合內下一次遠程攻擊獲得【貫穿】特性，並且受到該次攻擊的單位必須通過一個DC爲該次攻擊傷害值的強韌檢定，否則其會承受差額的流血點數，該流血點數不可疊加。</p>
+<p>描述：你的技巧能將弩矢威力最大化，穿透射程距離內的所有敵人。<br>效果：你可以花費一個移動動作支付1點意志力，使你本回合內下一次遠程攻擊獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性，並且受到該次攻擊的單位必須通過一個DC爲該次攻擊傷害值的強韌檢定，否則其會承受差額的流血點數，該流血點數不可疊加。</p>
 <hr>
 <h2 id="s51-炮術-1-5">炮術（1~5）</h2>
 <p>前提：需求力量6以上，敏捷6以上，白刃或槍械技能3級以上<br>你必須持用體積不小於3的槍械武器才能獲得本專長提供的好處。</p>
 <h3 id="s52-1級-砸擊">1級：砸擊</h3>
-<p>效果：你可以將槍械武器作爲武器分類爲“短棍”並具備【格擋】特性的白刃武器使用，造成物理嚴重傷害，並且你不會因此承受使用臨時武器帶來的減值。</p>
+<p>效果：你可以將槍械武器作爲武器分類爲“短棍”並具備<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性的白刃武器使用，造成物理嚴重傷害，並且你不會因此承受使用臨時武器帶來的減值。</p>
 <h3 id="s53-2級-炮術師">2級：炮術師</h3>
-<p>效果：你能夠使用槍械技能代替白刃技能進行格擋，當你使用槍械武器進行近戰白刃攻擊時，你能夠以槍械技能代替白刃技能進行攻擊。此外，當你進行【炮擊】時，武器傷害提升1點。</p>
+<p>效果：你能夠使用槍械技能代替白刃技能進行格擋，當你使用槍械武器進行近戰白刃攻擊時，你能夠以槍械技能代替白刃技能進行攻擊。此外，當你進行<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span>時，武器傷害提升1點。</p>
 <h3 id="s54-3級-快速備戰">3級：快速備戰</h3>
-<p>效果：你裝填彈藥所需的動作（包括更換電池在內）降低1級，最低降至迅捷動作。此外，若你的武器具備【支架】特性，則你現在只需要一個移動動作便可以架起支架。</p>
+<p>效果：你裝填彈藥所需的動作（包括更換電池在內）降低1級，最低降至迅捷動作。此外，若你的武器具備<span class="tref" data-t="支架" data-v="" role="button" tabindex="0">支架</span>特性，則你現在只需要一個移動動作便可以架起支架。</p>
 <h3 id="s55-4級-全彈發射">4級：全彈發射</h3>
-<p>效果：當你進行【炮擊】時，你可以額外消耗該武器中最多不超過本專長等級+1發彈藥，每以此法消耗1枚彈藥，便可使該次【炮擊】的武器傷害提升1L。</p>
+<p>效果：當你進行<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span>時，你可以額外消耗該武器中最多不超過本專長等級+1發彈藥，每以此法消耗1枚彈藥，便可使該次<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span>的武器傷害提升1L。</p>
 <h3 id="s56-5級-炮術王">5級：炮術王</h3>
 <p>效果：你持用的槍械武器傷害額外提升等同於你傳奇力量與傳奇敏捷之和*1L。</p>
 <hr>
@@ -222,14 +231,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s81-重劍劍法-1-5">重劍劍法（1~5）</h2>
 <p>前提：需求力量6以上，耐力6以上，白刃技能6級以上並具備專業：重劍<br>你必須持用一把體積不低於3且武器分類具備“重劍”的近戰白刃武器才能獲得本專長帶來的所有效果。</p>
 <h3 id="s82-1級-堅若磐石">1級：堅若磐石</h3>
-<p>描述：“一個只會揮舞重劍的傢伙，只是一個莽夫！懂得利用厚大的重劍進行堅如盤石般的防禦，纔是真正的重劍劍客！”<br>效果：當你雙手持握一把武器分類包含“重劍”在內的近戰白刃武器時，該武器獲得【格擋】特性，若其已具備【格擋】特性，則該武器體積視作比原本要高等同於本專長等級*1點。</p>
+<p>描述：“一個只會揮舞重劍的傢伙，只是一個莽夫！懂得利用厚大的重劍進行堅如盤石般的防禦，纔是真正的重劍劍客！”<br>效果：當你雙手持握一把武器分類包含“重劍”在內的近戰白刃武器時，該武器獲得<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性，若其已具備<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性，則該武器體積視作比原本要高等同於本專長等級*1點。</p>
 <h3 id="s83-2級-踏步衝鋒">2級：踏步衝鋒</h3>
 <p>描述：“砰！”地面倏然留下一個大坑，人影已經彈出五米之外的空地，將面前的敵人砸成肉泥！一個踏步，就能快速的彈出數米之外，以達到衝鋒的效果！<br>效果：你能夠以一個標準動作進行衝鋒攻擊，但以此法進行的衝鋒距離至多爲你基礎移動速度的一半。</p>
 <h3 id="s84-3級-瘋狂前進">3級：瘋狂前進</h3>
 <p>描述：“前進！前進！再前進！揮砍！揮砍！再揮砍！”你的衝鋒猶如千軍萬馬一般，無人可擋！<br>效果：當你進行衝鋒攻擊時，你可以使用白刃技能代替運動技能進行闖越，若你在該次闖越對抗中勝出，還會對目標造成差值的物理嚴重傷害。此外，在計算由衝鋒攻擊帶來的增強加值上限時，你的力量視作比原本要高本專長等級+1點。</p>
 <h3 id="s85-4級-千鈞之力">4級：千鈞之力</h3>
 <p>描述：“沒有鋒利的劍刃，只有千鈞的重量，這就是重劍！”<br>重劍無鋒，大巧不工，這是一種與返璞歸真一樣的境界，沒有鋒利的劍刃，可是卻有厚重的本身。</p>
-<p>效果：當你雙手持握一把武器分類包含“重劍”在內的近戰白刃武器時，該武器獲得【威猛】特性，若該武器已具備【威猛】特性，則改爲在使用其進行攻擊時可以無視目標防禦上總計不超過該武器體積值*1點基礎防禦、閃避加值與格擋加值，優先無視哪一項加值由你決定。</p>
+<p>效果：當你雙手持握一把武器分類包含“重劍”在內的近戰白刃武器時，該武器獲得<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>特性，若該武器已具備<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>特性，則改爲在使用其進行攻擊時可以無視目標防禦上總計不超過該武器體積值*1點基礎防禦、閃避加值與格擋加值，優先無視哪一項加值由你決定。</p>
 <h3 id="s86-5級-勢壓羣雄">5級：勢壓羣雄</h3>
 <p>描述：“喝！”爆喝一聲，配合上重劍帶起的呼嘯劍風，讓所有人都爲此而驚恐！<br>效果：當你進行近戰白刃攻擊時，你可以額外支付1點意志力，之後該次攻擊會對你觸及範圍內所有單位造成等同於你該次攻擊傷害值的恐懼點數，受影響的單位以意志豁免，這是一個B級影響心靈的效果以及基於聲音施展的能力。</p>
 <hr>
@@ -314,11 +323,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s122-鐵砂掌-1-4">鐵砂掌（1~4）</h2>
 <p>前提：需求肉搏技能等級5級以上，並且手能夠造成嚴重傷害<br>你只有在以手作爲天生武器時纔可以獲得本專長帶來的效果。</p>
 <h3 id="s123-1級-氣貫掌心">1級：氣貫掌心</h3>
-<p>效果：你的雙手獲得【格擋】特性，並且其體積視作比原本要高1點。</p>
+<p>效果：你的雙手獲得<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性，並且其體積視作比原本要高1點。</p>
 <h3 id="s124-2級-勁由掌發">2級：勁由掌發</h3>
-<p>效果：你的雙手武器傷害提升1L，同時獲得【威猛】特性，並且其體積視作比原本要再高2點。</p>
+<p>效果：你的雙手武器傷害提升1L，同時獲得<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>特性，並且其體積視作比原本要再高2點。</p>
 <h3 id="s125-3級-勁達四梢">3級：勁達四梢</h3>
-<p>效果：你的近戰肉搏攻擊增加等同於你傳奇耐力與傳奇力量之和的【破甲】。</p>
+<p>效果：你的近戰肉搏攻擊增加等同於你傳奇耐力與傳奇力量之和的<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>。</p>
 <h3 id="s126-4級-開磚裂石">4級：開磚裂石</h3>
 <p>效果：在進行近戰肉搏攻擊時你可以支付1點意志力，之後你該次攻擊可無視目標防禦上的格擋加值。</p>
 <hr>
@@ -329,6 +338,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s129-3級-老子沒有智力">3級：老子沒有智力</h3>
 <p>效果：永久獲得1點智力丟失，你現在以智力進行對抗時，可以以全部的耐力值代替之。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

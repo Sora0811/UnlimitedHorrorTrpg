@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -45,7 +54,53 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <p>旋殺<br>習得龍家劍法後自動習得。<br>消耗 4 點內力，標準動作，對自身周圍劍體積 /2 範圍，造成劍體積 +2 的範圍內敵人造成武器傷害 + 白刃上自動成功 + 力量上自動成功的範圍傷害，且附帶武器效果。<br>你進行一個力量+白刃的檢定，在這次檢定中，你每獲得一個成功數，目標的反射檢定承受1DP的招式減值。<br>習得旋殺後，在沉着大於 9 ，力量大於 10 的時候，可支付 24xp ，可獲得進階招式。<br>蟠龍鬧海<br>消耗 5 點內力，整輪動作，對一條距離爲你的力量 x5 米，寬度等於你沉着的範圍上釋放一個不斷旋轉絞殺的劍氣磨盤，進入其中的敵人每次回合開始時都會受到等同你造成武器傷害 + 白刃上自動成功 + 力量上自動成功數的傷害，你進行一個力量+白刃的檢定，在這次檢定中，你每獲得一個成功數，目標的反射檢定承受1DP的無名減值。<br>該劍氣磨盤持續到你的下回合開始，你可以花費 1 點內力繼續保持這個劍氣磨盤。<br>同一時間可以存在無數劍氣磨盤，只要你能支付的起內力即可。</p>
 <hr>
-<p>黃金護體<br>學會至少一種進階招式後，支付 21XP 獲得。<br>消耗 4 點內力，移動動作釋放，以劍氣護體，一併殺敵。<br>你獲得 4/4 的力場防禦 , 獲得【防彈】特性，任何近戰攻擊你的敵人都會受到 5 點範圍傷害，如果敏捷或感知其中之一沒有 6 ，那麼閃避傷害的反射鑑定 -5DP 。持續你耐力 / 輪。<br>獲得黃金護體後，可以投入 27XP ，獲得進階招式。<br>黑洞護體<br>消耗 5 點內力，標準動作釋放，護體劍氣更強，且幾乎讓人無法進攻。<br>你獲得 6/6 的力場防禦， 3 點全能量抗性；<br>且啓動的回合內，重劍在你周身旋轉，免疫任何無支線武器的遠程攻擊。且在你周身 20 米內劍氣狂飆，進入該範圍的敵人都受到等同你白刃等級的範圍傷害。如果敏捷和感知其中之一沒有 6 ，那麼就無法閃避。<br>持續你內力 / 輪。<br>增幅時，每投入 1 點內力，則額外獲得 1/1 防禦，投入超過 4 點，則額外獲得 2 點全能量抗性。上限爲你沉着的附加成功。<br>獲得黑洞護體後，使用超過 15 次，且已獲得一個終極招式的前提下，可以投入 42XP ，獲得終極招式。<br>龍陣護擁<br>消耗 10 點內力，全回合動作，使內力瘋狂爆發，化爲龍形護擁你。<br>你獲得一個 30 點臨時生命。<br>你獲得 20 點臨時強化點數，可分配到你的助動攻擊或者力場防禦上。<br>當分配的防禦大於 15 點時，你額外獲得 4/4 的偏斜防禦。<br>當分配的攻擊大於 15 點時，你的基礎攻擊距離提升爲你的感知距離。<br>持續你的耐力 / 輪。</p>
+<p>黃金護體<br>學會至少一種進階招式後，支付 21XP 獲得。<br>消耗 4 點內力，移動動作釋放，以劍氣護體，一併殺敵。<br>你獲得 4/4 的力場防禦 , 獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性，任何近戰攻擊你的敵人都會受到 5 點範圍傷害，如果敏捷或感知其中之一沒有 6 ，那麼閃避傷害的反射鑑定 -5DP 。持續你耐力 / 輪。<br>獲得黃金護體後，可以投入 27XP ，獲得進階招式。<br>黑洞護體<br>消耗 5 點內力，標準動作釋放，護體劍氣更強，且幾乎讓人無法進攻。<br>你獲得 6/6 的力場防禦， 3 點全能量抗性；<br>且啓動的回合內，重劍在你周身旋轉，免疫任何無支線武器的遠程攻擊。且在你周身 20 米內劍氣狂飆，進入該範圍的敵人都受到等同你白刃等級的範圍傷害。如果敏捷和感知其中之一沒有 6 ，那麼就無法閃避。<br>持續你內力 / 輪。<br>增幅時，每投入 1 點內力，則額外獲得 1/1 防禦，投入超過 4 點，則額外獲得 2 點全能量抗性。上限爲你沉着的附加成功。<br>獲得黑洞護體後，使用超過 15 次，且已獲得一個終極招式的前提下，可以投入 42XP ，獲得終極招式。<br>龍陣護擁<br>消耗 10 點內力，全回合動作，使內力瘋狂爆發，化爲龍形護擁你。<br>你獲得一個 30 點臨時生命。<br>你獲得 20 點臨時強化點數，可分配到你的助動攻擊或者力場防禦上。<br>當分配的防禦大於 15 點時，你額外獲得 4/4 的偏斜防禦。<br>當分配的攻擊大於 15 點時，你的基礎攻擊距離提升爲你的感知距離。<br>持續你的耐力 / 輪。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

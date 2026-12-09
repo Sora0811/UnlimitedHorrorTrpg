@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -54,13 +63,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s8-特殊手法">特殊手法</h4>
 <p>你必須事先花費500分或2XP學習使用化屍水的手法後才能如常使用化屍水，否則“溶解”特性中的溶解速度將降低爲每10輪降低目標物品1體積，應用“危險投擲”特性投擲化屍水時還需要通過一個機運骰，若機運骰結果爲1則化屍水會視同投擲於自己腳下。</p>
 <h4 id="s9-短匕精通">短匕精通</h4>
-<p>價格：D+500<br>動作：被動<br>描述：“手裏拿着東西的人，當然就不會再去碰觸別的物品。減少各種可能性，會讓安全得到很大的提高。況且很多人沒意識到，兩寸長刀刃的小刀也是武器，照樣可以殺人。”<br>效果：當你持用分類包含“匕首”在內的武器時，該武器的【破甲】提升3點；此外你在手上功夫（盜竊）檢定上獲得3DP招式加值，在白刃技能相關檢定中獲得2DP招式加值。</p>
+<p>價格：D+500<br>動作：被動<br>描述：“手裏拿着東西的人，當然就不會再去碰觸別的物品。減少各種可能性，會讓安全得到很大的提高。況且很多人沒意識到，兩寸長刀刃的小刀也是武器，照樣可以殺人。”<br>效果：當你持用分類包含“匕首”在內的武器時，該武器的<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>提升3點；此外你在手上功夫（盜竊）檢定上獲得3DP招式加值，在白刃技能相關檢定中獲得2DP招式加值。</p>
 <h4 id="s10-輕身術">輕身術</h4>
 <p>價格：C+1000<br>動作：被動<br>描述：追白鳥，鳥踏千峯我踏檐上燈籠。<br>效果：你的基礎移動速度提升30米。<br>此外，只要你還能控制自己的身體，你便可以使你的身體重量視爲只有原本的十分之一，若你這麼做，你還會獲得以下幾項好處：<br>1.在你受到墜落傷害時，你可以使自身最終所需承受的墜落傷害降低你傳奇敏捷/點。<br>2.你在移動時不會發出任何聲音，這意味着他人無法通過聽覺鎖定你腳步聲的方式來在追蹤你的相關檢定中獲得好處。<br>3.僅在判斷你通過跳躍的方式所能移動的距離時，你的跳躍檢定視作自動取滿且可以精準控制自身跳躍的落點而無須進行相關檢定，這意味着你可以隨意調整自身跳躍檢定的結果來改變最終落點。<br>無論如何，本項效果帶來的好處僅對你通過基礎規則所提供的跳躍方式起效，並且無法影響以及掛鉤除跳躍距離以外的任何效果。<br>舉例而言，若有一項能力會使玩家獲得等同於跳躍檢定成功數或是一次跳躍距離米數的DP加值，那麼其需要額外進行一次跳躍檢定來決定其這項能力提供的數值。</p>
 <h4 id="s11-顱後刀">顱後刀</h4>
 <p>前提：需求白刃技能等級3以上<br>價格：D+500<br>動作：被動<br>描述：“吾爲汝開腦後，藏匕首而無所傷。用即抽之。”<br>效果：你可以將一把體積爲1，分類包括“匕首”在內的武器藏在自己後腦，在以此法收起和取出該武器時視同其屬於一件裝在便於取用的地方的小巧物品（這意味着收起和取出都只需要1個迅捷動作）。<br>你在取出該武器後，你使用該武器進行攻擊時，你該次攻擊增加5點【高速優勢】，並且目標針對該次攻擊會陷入D級措手不及狀態，持續1輪，本效果對於同一目標只能起效1次。</p>
 <h4 id="s12-暗器收取">暗器收取</h4>
-<p>前提：需求手上功夫技能等級4以上<br>價格：D+500<br>動作：反射動作<br>能耗：無<br>射程：見下<br>目標：見下<br>範圍：無<br>持續：立即<br>描述：韋生知其盜也，乃彈彈僧，正中其腦。僧初若不覺，凡五發中之，僧始捫中處，徐曰：“郎君莫惡作劇。”……乃舉手搦腦後，五丸墜焉。<br>效果：當你受到僅針對你一人的遠程實彈攻擊時（包括投擲攻擊在內），若該彈藥體積爲1以下，僅針對該次攻擊，你在防禦上獲得等同於你手上功夫技能等級的閃避加值，若該次攻擊沒有對你造成傷害，或造成的傷害低於你的天生防禦時。你會立刻獲得1份對方該次攻擊所使用的彈藥，除非該彈藥具備【認主】效果，否則即使其具備【回力】效果，該彈藥也不會在回合結束時回到攻擊者手中。</p>
+<p>前提：需求手上功夫技能等級4以上<br>價格：D+500<br>動作：反射動作<br>能耗：無<br>射程：見下<br>目標：見下<br>範圍：無<br>持續：立即<br>描述：韋生知其盜也，乃彈彈僧，正中其腦。僧初若不覺，凡五發中之，僧始捫中處，徐曰：“郎君莫惡作劇。”……乃舉手搦腦後，五丸墜焉。<br>效果：當你受到僅針對你一人的遠程實彈攻擊時（包括投擲攻擊在內），若該彈藥體積爲1以下，僅針對該次攻擊，你在防禦上獲得等同於你手上功夫技能等級的閃避加值，若該次攻擊沒有對你造成傷害，或造成的傷害低於你的天生防禦時。你會立刻獲得1份對方該次攻擊所使用的彈藥，除非該彈藥具備<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>效果，否則即使其具備<span class="tref" data-t="回力" data-v="" role="button" tabindex="0">回力</span>效果，該彈藥也不會在回合結束時回到攻擊者手中。</p>
 <h4 id="s13-密集閃避">密集閃避</h4>
 <p>價格：C+1000<br>動作：被動<br>描述：磨勒遂持匕首，飛出高垣，瞥若翅翎，疾同鷹隼，攢矢如雨，莫能中之。<br>效果：你忽略5點【高速優勢】，本能力可與其他忽略【高速優勢】的能力疊加計算；此外你在反射檢定中獲得3DP表現加值，並且只要你進行過移動，便能夠在防禦上增加7DP閃避加值，持續1個回合。</p>
 <h4 id="s14-踏月留香">踏月留香</h4>
@@ -71,6 +80,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+2000<br>動作：見下<br>能耗：無<br>射程：無<br>目標：自身<br>範圍：無<br>持續：見下<br>描述：梳烏蠻髻，攢金鳳釵，衣紫繡短袍，系青絲輕履。胸前佩龍文匕首，額上書太乙神名。再拜而倏忽不見。<br>效果：你可以花費10分鐘施展本能力，隨後立刻傳送至距離你不超過自身敏捷值*1公里的位置，你必須知道該位置大概的方位與其周邊環境特徵（如此處往北三公里的松林）或者該位置必須是你能夠精確指定且曾經去過的地方（如城西三十里外軍營中，牀頭有金盒的將軍大營外面），若你傳送的落點已被佔據，你會落在距離該點最近且可以容納你的空間中。<br>你可以延長本能力的施展時間增加可傳送的距離，你每將施展時間單位提升1級（10分鐘-1小時-1日-1周-1個月），即可將傳送距離提升1倍，最多提升4倍。在畫面效果與實際扮演中，你在施展本能力時需要進行一些準備，包括但不限於沐浴更衣、祭拜三清等，因此本能力的施展時間無法以任何方式縮短。</p>
 <h4 id="s17-白日殺人">白日殺人</h4>
 <p>價格：A+4000<br>動作：自由動作<br>能耗：無<br>射程：敏感範圍<br>目標：一個敵方目標<br>範圍：無<br>持續：一個場景<br>描述：是夜明燭，半宵之後，果有二幡子一紅一白，飄飄然如相擊於牀四隅。良久，見一人自空而踣，身首異處。<br>效果：每場景一次，你可以指定一個位於你敏感範圍內的敵方目標，之後在效果持續時間內，你與目標獲得“隱身”，這是一個等同於你與目標當前擁有的最高反偵測能力等級+1級（最高提升至A級）的反偵測能力；但是無論如何，你和目標都可以直接對對方精確定位，並且僅針對該目標，你在所有檢定上獲得【8加骰】，並在攻擊檢定上獲得24DP表現加值。<br>在畫面效果上，你們的戰鬥會表現爲兩個幡子飄然相撞、在空中聽到金鐵交擊之聲等。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

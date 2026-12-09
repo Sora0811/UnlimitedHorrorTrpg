@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -56,7 +65,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s8-梨花">梨花</h2>
 <p>價格：D+500<br>動作：標準動作<br>能耗：1點能量<br>射程：等同於弓箭的射程<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：向天發出數十支箭，如同風中的滿林梨花一般，在對手身旁四散飛舞，並使敵方在進入遲鈍狀態。<br>效果：你對目標進行一次遠程弓箭攻擊，若成功造成傷害，則額外對目標造成等同該次攻擊傷害值的不可疊加的暈眩點數，目標以強韌檢定豁免。<br>升級：支付DD+500將本招式提升至C級，本招式能耗也會提升至3點，並改爲以下對應效果：<br>選擇射程內的一點進行一次遠程弓箭攻擊檢定，隨後對以該點爲中心半徑等同於你敏捷*5米範圍內所有敵方目標造成等同於你該次檢定成功數的物理嚴重傷害與不可疊加的暈眩點數，目標分別以反射檢定豁免傷害，以強韌檢定豁免暈眩點數。</p>
 <h2 id="s9-芭蕉">芭蕉</h2>
-<p>價格：C+2000<br>動作：標準動作<br>能耗：3點能量<br>射程：等同於弓箭的射程<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：在自身周圍製造旋風輔助弓箭進行範圍攻擊。<br>效果：你對目標進行兩次遠程攻擊攻擊，這兩次攻擊不視爲一次攻擊，會使目標陷入B級措手不及狀態，並且每次攻擊會消耗你3支箭矢，具備【連射】特性，僅在判斷目標所需承受的多次攻擊減值時，你以此法進行的每次攻擊皆視爲對其攻擊了3次。</p>
+<p>價格：C+2000<br>動作：標準動作<br>能耗：3點能量<br>射程：等同於弓箭的射程<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：在自身周圍製造旋風輔助弓箭進行範圍攻擊。<br>效果：你對目標進行兩次遠程攻擊攻擊，這兩次攻擊不視爲一次攻擊，會使目標陷入B級措手不及狀態，並且每次攻擊會消耗你3支箭矢，具備<span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span>特性，僅在判斷目標所需承受的多次攻擊減值時，你以此法進行的每次攻擊皆視爲對其攻擊了3次。</p>
 <h2 id="s10-倦鳥">倦鳥</h2>
 <p>價格：B+2000<br>動作：標準動作<br>能耗：5點能量<br>射程：等同於弓箭的射程<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：“倦鳥思歸,覓半枝棲”<br>效果：你對目標進行一次遠程弓箭攻擊，該次攻擊具備A級接觸攻擊效果，若成功命中目標，則額外造成等同於你該次攻擊成功數的可疊加的疲乏點數與沮喪點數，目標分別以強韌檢定豁免疲乏點數，以意志檢定豁免沮喪點數。</p>
 <h2 id="s11-火蜥">火蜥</h2>
@@ -74,13 +83,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s17-A級">A級</h3>
 <p>效果持續期間，你的基礎移動速度提升80米，並在防禦和針對範圍傷害的對抗性檢定上獲得16點閃避加值。你的跳躍總是視爲已經助跑，獲得等同於自身基礎移動速度的攀爬速度，並且可以在液體上行走。此外，你每輪行動開始時額外獲得1個只能用於移動的移動動作。</p>
 <h2 id="s18-發勁篇">發勁篇</h2>
-<p>價格：D+500<br>動作：自由動作<br>能耗：1點能量<br>射程：無<br>目標：自身<br>範圍：無<br>持續：1輪<br>描述：“蓄勁如開弓，發勁如放箭，曲中求直”<br>效果：效果持續期間，你的遠程弓箭攻擊獲得【貫穿】特性，並增加2點【破甲】。<br>升級：支付DD+500/CC+1000/B+2000將本招式提升至C/B/A級，本招式的能耗也會提升至3/5/7點，隨後使招式改爲以下對應效果：</p>
+<p>價格：D+500<br>動作：自由動作<br>能耗：1點能量<br>射程：無<br>目標：自身<br>範圍：無<br>持續：1輪<br>描述：“蓄勁如開弓，發勁如放箭，曲中求直”<br>效果：效果持續期間，你的遠程弓箭攻擊獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性，並增加2點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>。<br>升級：支付DD+500/CC+1000/B+2000將本招式提升至C/B/A級，本招式的能耗也會提升至3/5/7點，隨後使招式改爲以下對應效果：</p>
 <h3 id="s19-C級">C級</h3>
-<p>效果持續期間，你的遠程弓箭攻擊獲得【貫穿】特性，並增加4點【破甲】與5點【高速優勢】。</p>
+<p>效果持續期間，你的遠程弓箭攻擊獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性，並增加4點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>與5點【高速優勢】。</p>
 <h3 id="s20-B級">B級</h3>
-<p>效果持續期間，你的遠程弓箭攻擊獲得【貫穿】【威猛】特性，並增加8點【破甲】與8點【高速優勢】，本效果持續時間提升至5輪。</p>
+<p>效果持續期間，你的遠程弓箭攻擊獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>特性，並增加8點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>與8點【高速優勢】，本效果持續時間提升至5輪。</p>
 <h3 id="s21-A級">A級</h3>
-<p>效果持續期間，你的遠程弓箭攻擊獲得【貫穿】【威猛】特性，並增加10點【破甲】【破魔】與【高速優勢】，本效果持續時間提升至5輪。此外，若你一次遠程弓箭攻擊在計算完對方防禦後，你的【高速優勢】、【破甲】與【破魔】仍有剩餘，則每剩餘1點便可以使你該次攻擊獲得1DP無名加值，每項可獲得的無名加值上限爲10點。</p>
+<p>效果持續期間，你的遠程弓箭攻擊獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>特性，並增加10點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span><span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>與【高速優勢】，本效果持續時間提升至5輪。此外，若你一次遠程弓箭攻擊在計算完對方防禦後，你的【高速優勢】、<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>與<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>仍有剩餘，則每剩餘1點便可以使你該次攻擊獲得1DP無名加值，每項可獲得的無名加值上限爲10點。</p>
 <h2 id="s22-馴鷹篇">馴鷹篇</h2>
 <p>價格：D+500<br>動作：自由動作<br>能耗：1點能量<br>射程：無<br>目標：自身<br>範圍：無<br>持續：10分鐘<br>描述：召喚出一隻神鷹精魂。<br>效果：施展本能力時，你的敏感範圍內的人都會聽到一聲清亮的鷹啼。<br>效果持續期間，你的視距翻倍，並且獲得範圍等同於你敏感範圍的D級魔幻本質偵測能力。</p>
 <p>升級：支付DD+500/CC+1000/B+2000將本招式提升至C/B/A級，本招式的能耗不會因此提升，隨後使招式改爲以下對應效果：</p>
@@ -91,9 +100,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s25-A級">A級</h3>
 <p>效果持續期間，你的視距提升4倍，並且獲得範圍等同於你敏感範圍的A級魔幻本質偵測能力。</p>
 <h2 id="s26-弓術篇">弓術篇</h2>
-<p>價格：C+1000<br>動作：標準動作<br>能耗：3點能量<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：使用弓進行近身戰鬥的技藝 。<br>效果：你使用當前持用的弓作爲武器對目標進行一次近戰白刃攻擊，該次攻擊中你能夠以敏捷代替力量，弓箭代替白刃進行檢定和計算傷害上限，造成的鈍擊嚴重傷害。此外，這次攻擊具備【眩暈】特性。</p>
+<p>價格：C+1000<br>動作：標準動作<br>能耗：3點能量<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：使用弓進行近身戰鬥的技藝 。<br>效果：你使用當前持用的弓作爲武器對目標進行一次近戰白刃攻擊，該次攻擊中你能夠以敏捷代替力量，弓箭代替白刃進行檢定和計算傷害上限，造成的鈍擊嚴重傷害。此外，這次攻擊具備<span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>特性。</p>
 <h3 id="s27-一次研發">一次研發</h3>
-<p>支付10XP進行研發，隨後你能夠使用弓作爲白刃武器進行白刃格擋，若你這麼做則該弓獲得【格擋】特性，並且你可以用弓箭代替白刃技能來計算你這次白刃格擋可獲得的格擋防禦，這是一個被動能力。</p>
+<p>支付10XP進行研發，隨後你能夠使用弓作爲白刃武器進行白刃格擋，若你這麼做則該弓獲得<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性，並且你可以用弓箭代替白刃技能來計算你這次白刃格擋可獲得的格擋防禦，這是一個被動能力。</p>
 <h3 id="s28-二次研發">二次研發</h3>
 <p>進行一次研發後，你可以支付31XP進行研發，隨後你能夠花費自由動作使用弓進行白刃格擋，這是一個被動能力。</p>
 <h2 id="s29-凝神篇">凝神篇</h2>
@@ -111,6 +120,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+2000<br>動作：標準動作<br>能耗：5點能量<br>射程：觸及<br>目標：無<br>範圍：無<br>持續：10分鐘<br>描述：以一整隻赤尾蠍研磨出來的毒藥，這裏是以道術臨時創造出來，劇毒。於腳下生成一份赤蠍粉，當有人進入陷阱的觸發範圍後，則立馬生效。<br>效果你進行一次感知+神祕學（道術）檢定，你這次檢定最多隻能獲得不超過你感知+神祕學等級/個成功數，記錄本成功數。若是有任意單位進入觸發陷阱，則使該單位承受等同於你該次檢定成功數的毒素嚴重傷害，目標以強韌檢定豁免，但其在該次強韌檢定中需要承受12DP無名減值，無論目標該次豁免檢定是否通過，其都會失去所有快速醫療與再生效果，持續1個場景，這是一個A級毒素效果。</p>
 <h2 id="s35-火油桐陷阱">火油桐陷阱</h2>
 <p>價格：A+4000<br>動作：標準動作<br>能耗：7點能量<br>射程：觸及<br>目標：無<br>範圍：無<br>持續：10分鐘<br>描述：究極陷阱，觸發後對周圍的敵人造成大量的火焰傷害。<br>效果：你進行一次感知+神祕學（道術）檢定，你這次檢定最多隻能獲得不超過你感知+神祕學等級/個成功數。若是有任意單位進入觸發陷阱，則以該陷阱爲中心半徑100米範圍內的所有單位承受等同於你該次檢定成功數的火焰惡性傷害與燃燒點數，目標以強韌檢定分別豁免，但其在該次強韌檢定中需要承受16DP無名減值，該燃燒點數可疊加。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

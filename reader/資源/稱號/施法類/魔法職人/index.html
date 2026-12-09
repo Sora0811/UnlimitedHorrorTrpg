@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -74,7 +83,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s17-聖殿演武">聖殿演武</h3>
 <p>你能夠花費迅捷動作使你本輪施展的第一個目標爲“一個目標”的法術能夠額外影響該法術射程範圍內等同於你傳奇感知 *1 個目標，同一個目標不能被多次選定。</p>
 <h3 id="s18-魔裝巨兵">魔裝巨兵</h3>
-<p>魔法師用自身的技藝引導武器。<br>你可以指定一把你正持用的武器並與其進行一小時的共鳴，之後該武器僅在被你持用時獲得【魔法】【威猛】【幽冥】特性，武器傷害提升 3L ，破甲與破魔增加 3 點，同時觸及範圍提升 10 米。每一件被該效果增幅的武器都會佔用你 3 點意志力與 7 點魔力池上限，解除該效果也需要進行一小時的共鳴。</p>
+<p>魔法師用自身的技藝引導武器。<br>你可以指定一把你正持用的武器並與其進行一小時的共鳴，之後該武器僅在被你持用時獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性，武器傷害提升 3L ，破甲與破魔增加 3 點，同時觸及範圍提升 10 米。每一件被該效果增幅的武器都會佔用你 3 點意志力與 7 點魔力池上限，解除該效果也需要進行一小時的共鳴。</p>
 <h2 id="s19-D-級魔法職人技能樹">D 級魔法職人技能樹</h2>
 <p>地元素</p>
 <p>關鍵字：【土】<br>價格：D+1000<br>動作：被動<br>描述：這是魔法的基礎，沒有掌握元素就無法掌握法術。<br>效果：你在力量上獲得 2 點能量加值，同時在施展關鍵字包含【土】的法術時獲得 4DP 能量加值。<br>水元素</p>
@@ -92,7 +101,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>關鍵字：【土】<br>前提：掌握“地元素”<br>專業：變化<br>威力值：4<br>價格：C+1000<br>動作：見下<br>能耗：3 點魔力<br>成分：語言，姿勢<br>射程：智力值 *10 米<br>目標：見下<br>範圍：無<br>持續：一個場景<br>描述：藉助大地的力量塑造其自身，可以製造巨像防禦，也可以用於架橋掘洞。<br>效果：本法術有三種使用方法，如無特殊說明，三種方法皆只能指定地面（地面泛指能夠讓人穩定站立的平面，具體可由 ST 裁定）上的位置作爲目標點：<br>1. 你可以花費整輪動作支付 3 點魔力選定射程範圍內不超過威力值 / 個地點並進行一次施法檢定，之後在這些地點分別召喚一個體積爲 10 ，結構值等同於你該次施法檢定成功數的巨型石像，若該地點的空間無法容納石像，則不會在該處生成石像，該石像無法行動，但所有友方目標與該石像鄰接時，其可以在防禦和反射檢定上獲得等同於威力值的掩蔽加值。<br>2. 你可以花費 1 分鐘支付 3 點魔力選定射程範圍內的一點，之後以該點爲源點，你可以製造出長度與寬度皆等同於你該次施法檢定成功數 * 威力值的石制橋樑，橋樑最多隻能同時容納總體積不超過 15 的物體在上面移動，若超過則會立刻消失不見。<br>3. 你可以花費 1 分鐘支付 3 點魔力選定射程範圍內的一點，之後以該點爲源點，在硬度不超過 7 的地底生成長度，寬度與高度皆等同於你該次施法檢定成功數 * 威力值的地道，若你指定的地道範圍內有任何硬度超過 7 的阻礙，則你無法生成地道，並且該次法術視作施展失敗。</p>
 <p>研發：當本稱號等級提升至 B 級時，你可以支付 16XP 進行研發，之後在使用本法術的第一種用法時你可以改爲選定射程範圍內不超過本法術威力值 *1 個友方目標，之後使用岩石形成盔甲懸浮在它們身邊。<br>治癒清波</p>
 <p>關鍵字：【水】<br>前提：掌握“水元素”<br>專業：變化<br>威力值：4<br>價格：C+1000<br>動作：標準動作<br>能耗：3 點魔力<br>成分：語言，姿勢<br>射程：智力 *10 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：變化出水元素的波動，激活目標的自我修復能力。但無法治癒過於嚴重的創傷。<br>效果：你進行一次施法檢定，記錄全部成功數，消耗 2 點成功數可恢復目標 1 點衝擊傷害，消耗 4 點成功數可恢復目標 1 點嚴重傷害，消耗 8 點成功數可以恢復目標 1 點惡性傷害，未消耗的成功數無法累計至下一次施展本法術時使用，並且你只能以衝擊 - 嚴重 - 惡性的順序進行治療。<br>熔斷衝擊</p>
-<p>關鍵字：【火】<br>前提：掌握“火元素”<br>專業：變化<br>威力值：4<br>價格：C+1000<br>動作：標準動作<br>能耗：3 點魔力<br>成分：語言，姿勢<br>射程：神祕學技能 <em>10 米 + 神祕學技能上的附加成功 </em>20 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：將體內的魔力與遊離的火元素融合變化爲穿甲彈的外形，隨後將其化作一道灼熱但短促的光線直擊目標，綻開凝於一點的爆破。<br>效果：你以施法檢定進行一次遠程攻擊，造成火焰嚴重傷害，你可以使該次攻擊獲得等同於本法術威力值的【破甲】或【破魔】，該次攻擊傷害上限等同於你的智力 + 神祕學 + 威力值。同時，你可以使目標在防禦上分別失去等同於該次攻擊傷害值 *1 點盔甲加值與力場加值，持續 1 個場景，該效果取高計算。若目標擁有抵破甲能力，則其每 1 點抵破甲能力便可以在防禦上分別少失去 1 點盔甲加值與力場加值。<br>增幅：施展本法術時，你可以額外支付不超過本法術等級的魔力進行增幅，每額外支付 1 點魔力，在效果持續期間，目標在防禦上便會分別多失去 1 點盔甲加值與力場加值。<br>疾風步伐</p>
+<p>關鍵字：【火】<br>前提：掌握“火元素”<br>專業：變化<br>威力值：4<br>價格：C+1000<br>動作：標準動作<br>能耗：3 點魔力<br>成分：語言，姿勢<br>射程：神祕學技能 <em>10 米 + 神祕學技能上的附加成功 </em>20 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：將體內的魔力與遊離的火元素融合變化爲穿甲彈的外形，隨後將其化作一道灼熱但短促的光線直擊目標，綻開凝於一點的爆破。<br>效果：你以施法檢定進行一次遠程攻擊，造成火焰嚴重傷害，你可以使該次攻擊獲得等同於本法術威力值的<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>或<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>，該次攻擊傷害上限等同於你的智力 + 神祕學 + 威力值。同時，你可以使目標在防禦上分別失去等同於該次攻擊傷害值 *1 點盔甲加值與力場加值，持續 1 個場景，該效果取高計算。若目標擁有抵破甲能力，則其每 1 點抵破甲能力便可以在防禦上分別少失去 1 點盔甲加值與力場加值。<br>增幅：施展本法術時，你可以額外支付不超過本法術等級的魔力進行增幅，每額外支付 1 點魔力，在效果持續期間，目標在防禦上便會分別多失去 1 點盔甲加值與力場加值。<br>疾風步伐</p>
 <p>關鍵字：【風】<br>前提：掌握“風元素”<br>專業：變化<br>威力值：4<br>價格：C+1000<br>動作：移動動作<br>能耗：3 點魔力<br>成分：語言，姿勢<br>射程：無<br>目標：以自己爲中心<br>範圍：半徑等同於智力 *10 米的球型範圍<br>持續：1 輪<br>描述：拋射疾風的瞬間衝刺。<br>效果：範圍內所有友方目標在效果持續期間進行第一次移動時可移動的距離提升本法術威力值 /2 倍，其移動結束後本效果會立刻結束。<br>增幅：你可以額外支付最多不超過本稱號等級的魔力進行增幅，每額外支付 1 點魔力，目標該次移動的可移動距離就會再提升 1 倍。<br>歸零</p>
 <p>關鍵字：【水】<br>前提：掌握“冰元素”<br>專業：變化<br>威力值：4<br>價格：C+1000<br>動作：標準動作<br>能耗：3 點魔力<br>成分：語言，姿勢<br>射程：智力 *10 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：知道冰敷吧？通過生理和能量上的凝凍、激發，這道魔法具有讓人神清氣爽的效果。<br>效果：你進行一次施法檢定並記錄成功數，消耗 3 點成功數可使範圍內身上任意 1 點不良狀態點數降低 1 點，具體如何分配由你決定，未消耗的成功數無法累計至下一次施展本法術時使用。<br>磁場</p>
 <p>關鍵字：【風】<br>前提：掌握“雷元素”<br>專業：變化<br>威力值：4<br>價格：C+1000<br>動作：整輪動作<br>能耗：3 點魔力<br>成分：語言，姿勢<br>射程：接觸<br>目標：一件物品<br>範圍：無<br>持續：威力值 *1 小時<br>描述：將電磁的波動附着於物，可以用場的振動傳導魔力。<br>效果：你能夠爲一件你正持用的物品施加祝福，之後在效果持續期間，只要你與該物品之間的距離不超過 100 米且你能夠看見該物品，你便能夠以該物品爲源點來施展法術，並且可以感知到以該物品爲中心半徑不超過你智力 *1 米範圍內的情況，如同你位於該物品所處的位置一般。</p>
@@ -112,6 +121,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>關鍵字：【火】<br>前提：掌握“火元素”<br>專業：變化<br>威力值：10<br>價格：A+6000<br>動作：標準動作<br>能耗：7 點魔力<br>成分：語言，姿勢<br>射程：無<br>目標：自身<br>範圍：無<br>持續：見下<br>描述：燃燒的烈焰在身周結成多個魔法陣，將法術折射出去。<br>效果：效果持續期間，你每輪施展的第一個關鍵字包含【火】的法術會立刻額外消耗 X 點意志力，之後額外施展 X 次，如同你自身施展了多次該法術一般，這意味着你需要如常爲此支付能耗、選擇目標或範圍等，本效果最多持續 Y 輪。<br>X 和 Y 之和最多等同於本法術威力值的三分之一，在施展本法術時，你可以自由分配 X 與 Y 的數額。<br>永恆凍土</p>
 <p>關鍵字：【水】<br>前提：掌握“冰元素”<br>專業：變化<br>威力值：10<br>價格：A+6000<br>動作：整輪動作<br>能耗：7 點魔力<br>成分：語言，姿勢<br>射程：智力 *100 米<br>目標：一個目標<br>範圍：無<br>持續：一個場景<br>描述：嚴寒積累，物質運動趨向靜止。靜止即是最強的防禦。<br>效果：你進行一次施法檢定，之後使目標在防禦上獲得等同於你該次檢定成功數的力場加值；當目標生命槽中沒有完好和衝擊生命值時，該加值會立刻翻倍計算；當目標生命槽中沒有完好和衝擊生命值，且其中三分之二爲惡性傷害時，目標會立即失去該力場加值，而是變爲等額的傷害忽略。<br>你可以額外支付 7 點意志力並以反射動作施展本法術。<br>雷分身</p>
 <p>關鍵字：【風】<br>前提：掌握“雷元素”<br>專業：咒法，變化，創造<br>威力值：10<br>價格：A+6000<br>動作：10 分鐘<br>能耗：7 點魔力<br>成分：語言，姿勢<br>射程：接觸<br>目標：無<br>範圍：無<br>持續：威力值 *1 小時<br>描述：電磁共振製造出禁忌的雙生之影。<br>效果：你在射程範圍內的一點製造出一個與你當前完全相同的分身（包括但不限於物品，屬性，能力等），但該分身與你不視作同一人，分身的所有物品無法交由除該分身以外的任何單位（包括你自己）使用，否則該物品會立刻消失。<br>分身在你每輪行動結束後行動，你可以如同操控自己一般操控分身行動，但其所受的所有影響（包括但不限於受到傷害，施展法術的能耗，使用或穿戴某些物品帶來的負面影響，能力或物品可使用的次數上限，召喚類能力可召喚的生物上限等）都會立刻反饋到你身上，這意味着你可能因爲一次範圍攻擊而承受兩次傷害，並且在你本身沒有足夠的能耗，某項能力沒有足夠的使用次數，召喚類能力已達到可召喚的上限時（如你的分身無法施展雷分身），該分身也無法施展該項能力。<br>你與該分身視作擁有心靈鏈接，效果等同於“傳心術”。你同一時間只能以此法召喚 1 個分身，主動消解分身是一個整輪動作。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

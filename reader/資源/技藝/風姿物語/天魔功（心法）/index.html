@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -53,7 +62,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <li>2. 天魔勁被視爲內力的通用能量，但無法被除了天魔功本身之外的任何強化能量池的方法強化；如果用其推動其他武學招式，那麼可以將天魔勁本身包含的特效一起算入招式的加成當中</li>
 <li>3. 本級別的天魔勁雖然不足以外放吸蝕，但是已經具備了初步的吸引效果，並且可以作用於體內。</li>
 </ul>
-<p>4. 有些能力雖然可以通過額外消耗天魔勁來獲得更多效果，但是連同增幅與搭載的進階在內，一次內所能消耗掉的天魔勁總和不能超出你的肉搏技能等級。每超出 1 點，會讓你獲得 1 點墮落值（見上文）。<br>5. 天魔功在 C 級時，消耗天魔勁發動的攻擊獲得【魔法】；在 B 級時獲得【幽冥】，在 A 級時獲得【神兵】。</p>
+<p>4. 有些能力雖然可以通過額外消耗天魔勁來獲得更多效果，但是連同增幅與搭載的進階在內，一次內所能消耗掉的天魔勁總和不能超出你的肉搏技能等級。每超出 1 點，會讓你獲得 1 點墮落值（見上文）。<br>5. 天魔功在 C 級時，消耗天魔勁發動的攻擊獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>；在 B 級時獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>，在 A 級時獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>。</p>
 <p>被動：</p>
 <h3 id="s5-吸納">吸納</h3>
 <p>在遭受攻擊時，可以以自由動作進行一次 DP 相當於你當前所剩天魔勁的檢定，然後將成功數按照 2 ： 1 的比例抵消掉等量傷害；每抵消一點傷害，你就需耗費一點天魔勁。</p>
@@ -167,6 +176,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>增幅：你在出招時每額外消耗 1 點天魔勁，最初雲渦的結構值 +1 。可投入的天魔勁上限爲爲你的肉搏技能 + 天魔功心法等級（ D1 ～ S5 ）</p>
 <h4 id="s30-魔龍幻化">【魔龍幻化】</h4>
 <p>前提：B 級天魔功，習得【傾天之勢】與【妖雷魔電】分支。<br>說明：與主攻的天魔大滅絕、轟雷赤帝衝不同，魔龍幻化是攻守合一的絕式，可以將整個身軀化爲純能量體，不但物理攻擊難傷，而且速度倍增，即使身中劇毒，也能藉着化爲純能量體的時候快速淨毒。<br>使用：消耗 1 個標準動作與 10 點天魔勁，你可以從以下元素中選定一種，然後轉變爲元素體，持續（ 1+ 體魄附加成功數） / 輪。持續時間結束時，你可以用自由動作支付天魔勁來延長變身時間。每 5 點可以延長 1 輪<br>――火焰（灼熱）<br>――雷電（電擊）<br>――冰霜（凍寒）<br>――音波（音波）<br>――黑暗（褻瀆）<br>――能量（光能）<br>每投入 7XP ，可以習得一種新的元素變化。<br>變成元素體後，具有以下效果<br>――你的身體免疫弱點攻擊<br>――免疫非魔法來源物理傷害類型的攻擊<br>――對於魔法來源的傷害你可以主動分散身體，並且憑着暴漲的速度進行迴避。以一個反射動作，你可以立刻在原地解體，並在最遠距離你耐力米的位置重組，你可以以此躲避單體和範圍攻擊。<br>――免疫對肉體生效的疾病或毒素<br>――免疫與所變身能量同類型的傷害。<br>――每場景一次，你可以使用一個標準動作，通過消耗同等於體魄值的天魔勁，將所有生命恢復至完好，但是會承受消耗天魔勁 /2 的疲乏點數，無法豁免。<br>――每次攻擊時附帶天魔功等級數 / 個所變化元素類型的附加成功，這是一個能量加值，可以與其他來源的同類加值疊加。<br>――任何使用天生武器攻擊接觸到你的敵人，每次攻擊都會受到天魔功等級數 L 的所變化元素傷害反傷，只能用能量抗力或者全傷害吸收減免。<br>――可以在空中正常移動，就如同在地面一般，同時基礎速度提升天魔功等級數× 20 米。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

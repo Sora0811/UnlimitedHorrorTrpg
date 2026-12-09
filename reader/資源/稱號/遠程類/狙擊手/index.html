@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -83,11 +92,57 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p><strong>決死一擊</strong><br>價格：A+ 4 000<br>動作：反射動作<br>能耗：5點意志力<br>射程：見下<br>目標：見下<br>範圍：見下<br>持續：立即<br>描述：距離就是狙擊手的生命，而這一手是以生命爲賭注的絕殺把戲。<br>效果：當有目標處於你5米範圍內時，你可以發動本能力。<br>發動本能力後，你立即獲得一個標準動作，本標準動作只能用來進行射擊。<br>你進行一個意志檢定，本次攻擊獲得相當於成功數的DP無名加值以及傷害上限的提升。<br>你捨棄瞄準，測量，計算甚至是思考，完全以本能發出這一擊。因此你不能在這一擊中獲得瞄準獎勵。</p>
 <p>特殊：由於本技能是反射動作啓動，所以在本技能的使用時間內，其他任何目標不得使用反射動作。<br>增幅：強烈的執念使得你在啓動決死一擊時，可以額外消耗意志力爲決死一擊附加額外的效果：</p>
 <p><strong>消耗意志力上限30%的意志力</strong></p>
-<p>決死一擊無視非【神兵】肉體的天生防禦，無視非【神兵】盔甲或者盾牌提供的盔甲防禦與盾牌防禦。</p>
+<p>決死一擊無視非<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>肉體的天生防禦，無視非<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>盔甲或者盾牌提供的盔甲防禦與盾牌防禦。</p>
 <p><strong>白色死神</strong><br>價格：A+ 4 000<br>動作：移動動作<br>能耗：5點意志力<br>射程：以自身爲中心<br>目標：所有目標<br>範圍：視距範圍<br>持續：一個場景/解消<br>描述：你的存在本身就是狙擊手最爲可怖的傳說之具現。你立足之處即爲雪原，你的呼吸就能奪走溫度――僅僅存在於戰場上，你就能夠侵蝕世界，散佈恐懼，惑亂和死亡。<br>效果：你啓動本能力，在範圍內開啓一個固有結界：<br>結界內部是風雪肆虐的凍土荒原，在結界內部你獲得以下優勢：<br>在結界中，你失去要害，任何針對要害生效的能力對你無效。<br>你的所有反偵測能力的支線等級在結界內部視爲比原本高一級。（最大爲S）<br>未能察覺到你的存在的敵人在應對你的攻擊時失去基於敏捷或感知的防禦。<br>在此結界內死亡的敵人，其身體將化爲凍土的一部分，靈魂則永恆迷失於風雪之中，無法轉生或者復活。除非目標進行一次DC爲你當前決心值的意志檢定才能使靈魂脫離束縛，否則只有當你死亡，超出上限或固有結界被擊破時纔會被釋放。<br>每一個被束縛的靈魂，將使你的意志檢定獲得1點附加成功。你最大束縛相當於你傳奇決心/個靈魂。</p>
 <p><strong>裁決宣告</strong><br>價格：A+ 4 000<br>動作：迅捷動作<br>能耗：5點意志力<br>射程：見下<br>目標：一個目標<br>範圍：無<br>持續：一場恐怖片<br>描述：你的狙殺超越了時間和空間的桎梏，你以決絕的語言宣告目標必然被毀滅的命運。莫名的扭曲波動自你向四周擴散，那是絕強的執念開始侵染世界的象徵。於此一擊，你的宣誓即世界的判決。<br>效果：你宣言一個你知曉名字或任何其它可以作爲識別標誌的代號的目標。<br>然後，在持續時間內，當你對目標進行不留手的攻擊時，你可以獲得以下效果：<br>當你進行攻擊時，若目標能以任何方式直接或間接觀測到，則你不會承受任何距離並忽略目標的掩蔽防禦。<br>同時，目標若企圖啓動某些能力應對你的本次攻擊（如反擊，離開攻擊範圍，削弱你的攻擊檢定DP等），則目標必須與你進行意志對抗。若其失敗，則對應的動作，能耗皆被消耗，但是不會產生任何效果。若其成功，則可以正常生效，但是你的本次攻擊將獲得你意志檢定結果的DP無名加值。<br>“宣言”對某一目標限定每場恐怖片一次。<br>你只能同時“宣言”一個目標。當你“宣言”新的目標後，將直接撤銷舊有目標。<br>當“宣言”的目標死亡時，“宣言”自動結束，之後哪怕目標重新復活，則你也無法再次“宣言”他。</p>
 <p><strong>絕命狂徒</strong><br>前提：習得“決死一擊”<br>價格：A+4000<br>動作：見下<br>能耗：5點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一個場景<br>描述：你愛上與死亡擦肩而過的體驗，你癡迷於凝視着生命和希望的火光從他人眼中消逝的瞬間，基於此類理由，你偶爾會放棄保持作爲狙擊手的自制和冷靜，選擇點燃並釋放內心的狂熱。<br>效果：決死一擊不再是一種迫不得已的選擇，而是你刻意追求並享受的戰鬥方式。<br>本技能可以在你即將發動一次決死一擊時直接開啓，你也可以主動消耗一個標準動作開啓。<br>啓動時，你進行一次DC爲15的沉着檢定，若成功，則你可以在使用“決死一擊”的同時如常獲得瞄準獎勵，若失敗，則持續時間內，你的任何攻擊都無法從瞄準中獲益。<br>當於自己的回合發動一次射擊攻擊時，你可以將這次射擊轉化爲決死一擊並獲得相關增益。<br>決死一擊的增幅消耗大幅度減少，從30%縮減爲10%。<br>當你殺死一名最高強化等級不低於你的敵人，你回覆意志池上限一半的意志力。<br>你也可以以一個整輪動作安定心神以退出該狀態。退出絕命模式後你將陷入持續時間爲一個場景的力竭狀態</p>
 <p><strong>決死-真實死亡</strong><br>前提：習得“決死一擊”<br>價格：A+4000<br>動作：被動<br>效果：當你於回合外，目標對你進行攻擊時，你以反射動作發動決死一擊時，你可以選擇先承受對方的攻擊，再發出決死一擊。<br>若如此做，則你在承受這一擊後沒有失去行動能力，你和目標的距離將變爲0，這無需消耗移動動作，表現爲你罔顧己身，於零距離發動射擊，並獲得以下優勢：<br>你的決死一擊忽略目標的閃避防禦，洞察和格擋防禦。<br>你發動決死一擊前承受的一擊的傷害，將爲你的決死一擊提供等值的DP完美加值。<br>你決死一擊造成傷害中不超過槍械技能等級的部分轉化爲惡性傷害。<br>如果你在承受這一擊後失去行動能力，則無法進行決死一擊，若因某些特殊情況即使你成功發動了決死一擊效果，則也無法縮短距離，也不能獲得上述增益。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

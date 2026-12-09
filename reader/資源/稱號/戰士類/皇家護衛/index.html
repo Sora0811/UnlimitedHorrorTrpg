@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -96,7 +105,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s21-蒼穹疾軀">蒼穹疾軀</h6>
 <p>價格：C+1000<br>動作：整輪動作<br>能耗：無<br>射程：無<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：在一瞬間，將自身的能量運用到身體各個部位，經常被用來奇襲。<br>效果：你進行一次衝鋒攻擊，在這次衝鋒攻擊中你額外獲得8點高速優勢，若你成功造成傷害，則目標還需要進行一次強韌檢定，DC爲目標受到的傷害，若強韌檢定未通過，則目標需承受差值的可疊加的暈眩點數。</p>
 <h6 id="s22-聖域之光">聖域之光</h6>
-<p>價格：C+1000<br>動作：移動動作<br>能耗：支付 3 點綁定能量<br>射程：以自身爲圓心<br>目標：所有敵對目標<br>範圍：半徑爲風度*10米的圓形範圍<br>持續：至解消<br>描述：高階聖騎士纔會使用的戰技，這是他們在不斷的戰鬥中領悟出來的，現在，是你的了。<br>效果：啓動後，每輪開始時對範圍內的所有敵方單位造成1點物理嚴重傷害。位於影響範圍內且非黑暗生物的友方單位在防禦上獲得6點神聖加值，並且非黑暗生物的友方單位所有攻擊附帶【神聖】特性。<br>維持本能力每輪需消耗3點綁定能量。</p>
+<p>價格：C+1000<br>動作：移動動作<br>能耗：支付 3 點綁定能量<br>射程：以自身爲圓心<br>目標：所有敵對目標<br>範圍：半徑爲風度*10米的圓形範圍<br>持續：至解消<br>描述：高階聖騎士纔會使用的戰技，這是他們在不斷的戰鬥中領悟出來的，現在，是你的了。<br>效果：啓動後，每輪開始時對範圍內的所有敵方單位造成1點物理嚴重傷害。位於影響範圍內且非黑暗生物的友方單位在防禦上獲得6點神聖加值，並且非黑暗生物的友方單位所有攻擊附帶<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span>特性。<br>維持本能力每輪需消耗3點綁定能量。</p>
 <h6 id="s23-契約印記">契約印記</h6>
 <p>價格：C+1000<br>動作：整輪動作<br>能耗：支付 3 點綁定能量<br>目標：契約雙方<br>射程：見下<br>範圍：見下<br>持續：直到離開鏈接範圍 /一場景<br>描述：一擊，一印，追隨主在敵人的身上留下的刻痕，主只要宣判就夠了……我們將爲成爲主的代行者。<br>被動：當契約雙方全部處於契約鏈接範圍內時 ，任意一方進行攻擊時，另外一方可以透支下輪自己的標準動作，立即獲得一個標準動作對同一目標進行攻擊。<br>連攜攻擊不能觸發連攜 。</p>
 <p>主動效果：啓動時 ， 主方必須同意 ，並且你處於契約鏈接範圍內時， 然後你纔可以啓動 。<br>啓動後 ，主方每次攻擊後 ， 無論是否命中 ， 都會對目標造成相當於其傳奇風度 + 稱號等級 /點印記，你的每次攻擊後，無論是否命中，都會對目標造成相當於你（傳奇風度+稱號等級）減半/點印記，印記可以疊加。<br>當目標身上有印記時，主方與你針對其的攻擊獲得相當於印次/點幸運DP加值。該印記每輪在目標輪結束時，自動降低一半（向上取整）。</p>
@@ -108,6 +117,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：C+1000<br>動作：整輪動作<br>能耗：支付 3 點綁定能量。<br>目標：契約雙方<br>射程：見下<br>範圍：見下<br>持續：直到離開鏈接範圍 /一場景<br>描述：一切皆在主的計劃之中！主的意志必須得到實行！<br>被動：當契約雙方全部處於契約鏈接範圍內時 ， 你獲得 1 點全傷害吸收 ，同時，當主方受到傷害時，你可以爲主方分攤相當於你傳奇風度/點傷害，該傷害不可避免。<br>主動：啓動時 ， 主方必須同意 ，並且你處於契約鏈接範圍內時， 然後你纔可以啓動 。<br>啓動後，你獲得一個計量槽。<br>你每受到一點衝擊傷害獲得一點計量槽充能， 你每收到一點 嚴重傷害則獲得兩點計量槽充能， 你每收到一點 惡性傷害則獲得三點計量槽充能 。<br>計量槽的上限爲你的傳奇風度+稱號等級。當計量槽滿時，立即對以你爲中心，風度值*10米半徑內的所有敵對目標造成等額的精神與神聖的混合嚴重傷害，目標意志豁免。此時，主方可以以一個反射動作進行一次風度+脅迫檢定，每有1點成功數，則目標的意志豁免失去1DP。</p>
 <h6 id="s27-聖恩">聖恩</h6>
 <p>價格：C+1000<br>動作：整輪動作<br>能耗：支付 3 點綁定能量。<br>目標：契約雙方<br>射程：見下<br>範圍：見下<br>持續：直到離開鏈接範圍 /一場景<br>描述：吾主聖恩，千秋萬代，光芒耀世，祈福蒼生！<br>被動：當契約雙方全部處於契約鏈接範圍內時 ，你 每輪獲得相當於自身傳奇風度 /點臨時生命，不可疊加。（一旦離開範圍則該臨時生命消失）<br>主動：啓動時 ， 主方必須同意 ，並且你處於契約鏈接範圍內時， 然後你纔可以啓動 。<br>啓動後，你本能力帶來的臨時生命可以與其他能力帶來的臨時生命疊加。<br>持續時間內，你可以以一個迅捷動作，消耗1點意志力，清空自己當前的所有的臨時生命，對以你爲中心，風度值*10米半徑內的所有敵對目標造成等額的精神與褻瀆的混合嚴重傷害，目標意志豁免。此時，主方可以以一個反射動作進行一次風度+脅迫檢定，每有1點成功數，則目標的意志豁免失去1DP。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

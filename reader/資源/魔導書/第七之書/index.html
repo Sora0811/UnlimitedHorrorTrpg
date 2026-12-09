@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -49,7 +58,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s5-A-級">A 級</h2>
 <p>持有者的形態被固定在當下，他不需要食物、飲水、空氣就可以生存，並且肉體也不會繼續成長或者老化。他免受任何老化效果的影響，同時一切因年齡而帶來的減值也會一併失去。<br>環繞在持有者身邊的威壓感更甚，以至於他在對抗所有對自己產生恐懼的生物所發動的任何攻擊和效果，以及對所有恐懼自己的目標發動任何攻擊和效果時，可以獲得額外的附加成功，其數值爲目標針對自己的戰慄點數的一半，最多不超過 5 個，當魔導書等級提升到 S 級時改爲最多不超過 10 個。另外，持有者的快速醫療提升 2 點，但每治療 1 點傷害就需要支付 2 點魔力，若不使用這個效果則不消耗魔力。</p>
 <h2 id="s6-S-級-鬼械神-伊甸">S 級：鬼械神『伊甸』</h2>
-<p>本質：魔幻本質<br>分類：長劍 / 刀<br>體積：6<br>前提：需求力量 11 ，需求敏捷 11<br>描述：沒有固定形體，會隨對手的體型而改變自身大小，即使是星辰也能擊碎的究級破壞兵器。完全解放時，天空會被從刀身釋放出的大量靈氣而染成血色。而隨着斬擊的揮出，天空亦彷彿同時被撕裂，即使在遙遠的彼方也能看到那無與倫比的威勢。<br>武器基本屬性：見下<br>武器特殊屬性：【魔法】【幽冥】【神兵】【格擋】</p>
+<p>本質：魔幻本質<br>分類：長劍 / 刀<br>體積：6<br>前提：需求力量 11 ，需求敏捷 11<br>描述：沒有固定形體，會隨對手的體型而改變自身大小，即使是星辰也能擊碎的究級破壞兵器。完全解放時，天空會被從刀身釋放出的大量靈氣而染成血色。而隨着斬擊的揮出，天空亦彷彿同時被撕裂，即使在遙遠的彼方也能看到那無與倫比的威勢。<br>武器基本屬性：見下<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span></p>
 <h3 id="s7-刀劍分類">刀劍分類</h3>
 <p>在武器分類上，伊甸同時被視爲是刀和劍，如果使用者同時擁有這兩個專業，那麼專業加值提升到 +3DP 並且再獲得一個額外的附加成功。</p>
 <h3 id="s8-終極神兵">終極神兵</h3>
@@ -101,6 +110,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>所有）、格鬥 15 （專業：所有）、運動 15 （專業：所有）、神祕學 15 （專業：所有）、其餘技能未提升到 10 的暫時提升到 10 ，並且臨時得到三個尚不具備的專業。</p>
 <h3 id="s29-除此之外-你還得到下列好處">除此之外，你還得到下列好處</h3>
 <p>・你在進行任何行動時，都在檢定上額外獲得 +10DP 和 +5 附加成功的褻瀆加值，並且你由於 A 級魔術甲冑效果得到的附加成功不再有上限 10 個的限制。<br>・你得到 10/ 光明且神兵和 5/- 的傷害減免，以及 6 點全能量抗力。<br>・如果此時你還沒有得到飛行能力的話，那麼你立刻得到相當於你陸地移動速度三倍的飛行能力，機動性爲良好。<br>・你在施展記載於《第七之書》上的魔法時，可以不需要語言和姿態的成分<br>・你免疫所有影響你心靈的不良效果<br>你在一個場景中，只能使用這道法術一次，並且每個星期（以主神空間計算）至多使用七次。<br>這是一個固有結界效果。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

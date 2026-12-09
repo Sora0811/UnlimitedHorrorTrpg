@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -80,6 +89,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>增幅：每個 B 以上的施法者等級，你可以多吸收一盎司月之石，使所有屬性額外 +1 ，至多在 S 級時吸收三盎司月之石，使所有屬性 +3 。<br>增幅：如果你使用的是日之石，這個效果的持續時間延長到一天，如果你使用的是白金之石，這個效果變爲立即生效的永久效果。</p>
 <h6 id="s21-永生之酒">永生之酒</h6>
 <p>專業：附魔<br>威力：6<br>價格：A+6000<br>動作：見說明<br>能耗：7<br>成份：材料<br>射程：接觸<br>範圍：目標物質<br>持續：立即<br>描述：經過對賢者之石長久的研究，鍊金術師最終接近了鍊金術的顛峯，通過將月之石精緻爲日之石，他掌握了製造黃金和煉製不死藥的方法。<br>效果：煉製日之石的過程需要投入 500 分的材料和一千克的月之石，接着進行一個週期爲天的施法延長判定， DC 爲 18 ，通過檢定之後即可獲得一千克的日之石（ 35 盎司）。<br>與月之石可以將金屬轉化爲銀類似，日之石可以將金屬轉化爲黃金，可轉化的金屬包括大部分價值在黃金之下的自然金屬。<br>日之石將金屬轉變爲黃金乃是永恆的象徵，鍊金術士希望這個結果也能出現在自己身上。在這研究的盡頭，可以稱爲全部凡人的夢想之物，便是永生之酒這種不死藥。<br>煉製永生之酒的過程需要投入 10 盎司的日之石，一劑聖水，一劑魔水和一個生物的一滴血，接着進行一個週期爲天的施法延長判定， DC 爲 30 ，通過檢定之後即可獲得一劑永生之酒。<br>飲下一劑永生之酒，視爲一個持續時間爲立即的效果。只有將血滴入酒中的生物飲下纔會有效。所有嚴重和衝擊傷害將被治癒，並獲得 1 點快速醫療，這個效果不會與生物原有的快速醫療疊加，但是它能以四分之一的速度恢復惡性傷害 , 並且生物從此無須呼吸，也不再需要食物和水。<br>生物身上所有的細胞都如同生物般瞭解自己應在的位置，只要他沒有死去，失去的器官都會分散着在 5 輪後以其的移動速度向本身靠攏，並最終重新出現在其應在的位置。<br>生物現在並不存在要害，除非生命值全部被惡性填滿，否則斬下其頭顱或刺穿其心臟並不意味着他一定會死亡，針對特殊部位的攻擊仍然有效，但是如果對特殊部位造成的傷害超過生物總生命值的一半，生物便會失去這個特殊部位，往往這同時也會終止其一部分機能 , 由 ST 判定。（例如頭顱被斬下的生物通常會處於昏迷狀態）<br>如果一個效果可以不對生命值造成傷害而直接令生物死亡，那麼除非這是一個範圍性效果，否則不會令生物直接死亡 , 而是令生物的生命槽全部變爲惡性傷害 ( 需要額外造成 1 點傷害才能致其於死地 ) 。<br>對於一個生物，永生之酒只有第一次服用時有效，之後不再生效</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

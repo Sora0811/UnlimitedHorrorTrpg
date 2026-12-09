@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -53,13 +62,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s7-C級-夜兔傭兵">C級：夜兔傭兵</h2>
 <p>屬性：力量+3，敏捷+1，耐力+2<br>技能樹：無<br>特性：百戰之身，戰鬥風格（雙特性）<br>特殊：由於沒有技能樹，額外獲得1個特性。<br>描述：長期的戰鬥之中你學會了如何控制自己的身體攝入更多的能量和如何降低體力的支出，身爲宇宙最強種族的夜兔無疑是殺戮的高手，而他們的嗜戰同樣積累了無數的戰鬥經驗。</p>
 <h3 id="s8-百戰之身">百戰之身</h3>
-<p>你的肉身獲得【防彈】特性，你的天生武器增加等同於本血統等級的【破甲】。</p>
+<p>你的肉身獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性，你的天生武器增加等同於本血統等級的<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>。</p>
 <h3 id="s9-戰鬥風格">戰鬥風格</h3>
 <p>在兌換本級血統時，你必須選擇一項生理系技能，選定後不可更改，之後你在通過自學能力規則自學基於該技能的專長或能力時，你所需支付的XP降低本血統等級*1點。</p>
 <h2 id="s10-B級-夜兔精英">B級：夜兔精英</h2>
 <p>屬性：力量+4，敏捷+2，耐力+2<br>技能樹：無<br>特性：提升――百戰之身（三特性）、君臨戰場之王<br>特殊：由於沒有技能樹，額外獲得1個特性。<br>描述：從殺戮之中走出，無窮無盡的殺戮技巧銘刻在你的記憶之中化爲了你的肌肉本能，自無數的戰場之中淬鍊而出的這一具身體，就是夜兔戰鬥之時的最強依仗。哪怕就是在飛船艦炮的星戰時代，夜兔也依然依靠自己的雙手進行着戰鬥。</p>
 <h3 id="s11-百戰之身">百戰之身</h3>
-<p>你的肉身獲得【防能量武器】特性，並獲得等同於本血統等級DR/-的傷害減免。</p>
+<p>你的肉身獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性，並獲得等同於本血統等級DR/-的傷害減免。</p>
 <h3 id="s12-君臨戰場之王">君臨戰場之王</h3>
 <p>當你受到目標包含你在內的攻擊時，若該次攻擊需要進行檢定，你可以花費反射動作進行一次力量+敏捷檢定，隨後使攻擊方在其該次攻擊檢定上承受等同於你這次檢定成功數的D無名減值。這表現爲你以精妙的技巧格擋攻擊、打出拳風擊爆法術等。</p>
 <h2 id="s13-A級-夜王">A級：夜王</h2>
@@ -68,6 +77,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你免疫A級以下影響心靈的負面效果。<br>此外，每部影片3次，你每次親自殺死一名當前最高支線等級不低於你的敵人時，你永久獲得1點屬性與1個技能點，該屬性與技能點僅能分配在生理系屬性與技能上。</p>
 <h3 id="s15-逐日者">逐日者</h3>
 <p>現在你不會再受到D級“厭光”特性影響。<br>但是，當你感知到陽光的存在時，你每輪行動開始時都需要通過一個DC爲15的意志檢定，該DC每輪都會增加2點，持續至你沒有再感知到陽光的存在爲止，而該DC只有在你花費30分鐘凝神靜氣後纔會重置。<br>若檢定未通過，你會不可避免地以自己最快的速度移動至當前正被陽光照射的範圍內，並且無法主動離開該範圍。當你位於被陽光照射的範圍內的輪數超過你當前最低的一項生理系屬性時，你會立刻死亡，該輪數會在你離開該範圍後重新計算。這在畫面效果上表現爲你帶着滿足的笑容化成灰燼。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -43,7 +52,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s2-變身">變身</h2>
 <p>使用“BugvisorⅡ”與“假面騎士編年史轉玩卡帶”變身而成的假面騎士，盔甲配色爲黑色與青色交織。這是傳說中被銘刻在歷史當中的勇者之力！飄揚的裙襬，在微風與陽光下顯得無比璀璨。<br>你能夠與ST協商決定盔甲的外形，但盔甲的配色必須爲黑色與青色交織，其具體屬性如下：</p>
 <h2 id="s3-假面騎士-Cronus-鎧甲">假面騎士（Cronus）鎧甲</h2>
-<p>本質：特異本質<br>分類：重甲<br>描述：黑色與青色交織。這是傳說中被銘刻在歷史當中的勇者之力！飄揚的裙襬，在微風與陽光下顯得無比璀璨。<br>盔甲基本屬性：盔甲防禦26/26，盔甲減值2<br>盔甲特殊屬性：【防彈】【防能量武器】【三防】【法術抗力4】【封閉4】</p>
+<p>本質：特異本質<br>分類：重甲<br>描述：黑色與青色交織。這是傳說中被銘刻在歷史當中的勇者之力！飄揚的裙襬，在微風與陽光下顯得無比璀璨。<br>盔甲基本屬性：盔甲防禦26/26，盔甲減值2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span><span class="tref" data-t="法術抗力" data-v="4" role="button" tabindex="0">法術抗力 4</span><span class="tref" data-t="封閉" data-v="4" role="button" tabindex="0">封閉 4</span></p>
 <h3 id="s4-能量湧動">能量湧動</h3>
 <p>你在力量與敏捷上分別獲得6點能量加值。</p>
 <h3 id="s5-強大防禦">強大防禦</h3>
@@ -54,12 +63,12 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>在變身後，你自動裝備一把長劍，該長劍會在解除變身後立刻消失，具體屬性如下：</p>
 <h2 id="s8-BugvisorⅡ-平板模式">BugvisorⅡ・平板模式</h2>
 <p>本質：特異本質<br>分類：長劍<br>體積：3<br>描述：Chronicle Gamer使用的可變型武器，Bugvisor的改良型，同時具有平板模式與光線槍模式與電鋸模式。後兩種模式之間手動進行切換，按A鍵或B鍵發動特殊攻擊。啓動音效爲“Gashacon Bugvisor Zwei！”，切換爲光線槍模式或電鋸模式時的音效爲“Gachan！”，切換爲平板模式（即拆卸）時的音效爲“Gachon！”<br>當BugvisorⅡ處於剛剛變身時是以平板模式使用，伴隨着“GACHHON!”的音效，你將腰間佩戴的BugvisorII摘下來放置到右手上。這時的BugvisorII具有長劍的效用。綠色的能量光輝帶着劇烈的風壓，一瞬間斬裂敵人的身軀。</p>
-<p>武器基本屬性：武器傷害12L，破甲4，破魔4，【8加骰】<br>武器特殊屬性：【幽冥】【神兵】</p>
+<p>武器基本屬性：武器傷害12L，破甲4，破魔4，【8加骰】<br>武器特殊屬性：<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s9-模式切換">模式切換</h3>
 <p>你能夠花費一個迅捷動作將本武器切換爲光線槍模式或電鋸模式，具體屬性如下：</p>
 <h2 id="s10-光線槍模式">光線槍模式</h2>
 <p>本質：特異本質<br>分類：手槍<br>體積：1<br>描述：“不懂事的孩子，我很討厭――”“GACHHAN!”“hit！”隨着一聲劇烈的爆炸，能量光束穿心而過。<br>旋轉BugvisorII可以將其轉換成光線槍模式，其彈藥屬於無限彈藥。</p>
-<p>武器基本屬性：武器傷害12L，破甲6，基本射程200米<br>武器特殊屬性：【能量武器】【無限彈藥】【長點射】【短點射】</p>
+<p>武器基本屬性：武器傷害12L，破甲6，基本射程200米<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="無限彈藥" data-v="" role="button" tabindex="0">無限彈藥</span><span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span><span class="tref" data-t="短點射" data-v="" role="button" tabindex="0">短點射</span></p>
 <h3 id="s11-對靈體武器">對靈體武器</h3>
 <p>本武器可以正常攻擊靈體與虛體。</p>
 <h3 id="s12-子彈獨佔">子彈獨佔</h3>
@@ -68,7 +77,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你能夠花費一個迅捷動作將本武器切換爲平板模式或電鋸模式。</p>
 <h2 id="s14-電鋸模式">電鋸模式</h2>
 <p>本質：特異本質<br>分類：特殊武器（電鋸）<br>體積：1<br>描述：“假面騎士編年史無法被攻略，所有的稀有角色都是遊戲內的bug！”“GACCHAN!”<br>綠色的能量刀片高速旋轉，以猛烈的姿態切斷敵人的身軀！</p>
-<p>武器基本屬性：武器傷害14L<br>武器特殊屬性：【幽冥】【神兵】</p>
+<p>武器基本屬性：武器傷害14L<br>武器特殊屬性：<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s15-切割">切割</h3>
 <p>本武器能夠無視B級以下的盔甲提供的一切效果，如同目標沒有裝備這件盔甲一般。</p>
 <h3 id="s16-排外">排外</h3>
@@ -84,7 +93,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s21-Critical-Sacrifice">Critical Sacrifice</h4>
 <p>價格：C+1000<br>動作：標準動作<br>能耗：無<br>射程：見下<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：在“BugvisorⅡ”電鋸光線槍模式插入卡帶的情況下按下A鍵後，再次按下B鍵發動。將巨大的迴旋刃形狀的綠色能量波射出斬裂敵人。或者是刀身纏繞綠色的能力直接將敵人斬裂。<br>效果：只有使用武器BugvisorⅡ的光線槍模式才能施展本能力。<br>你以BugvisorⅡ光線槍對目標進行一次遠程槍械攻擊，若成功造成傷害，則額外造成4點純能量嚴重傷害，同時還會對目標額外造成等同於該次傷害值的流血點數，可以疊加，目標以強韌豁免。</p>
 <h4 id="s22-Critical-Judgment">Critical Judgment</h4>
-<p>價格：C+1000<br>動作：標準動作<br>能耗：1點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：見下<br>描述：在“Gashacon缺陷護罩Ⅱ”光線槍模式插入卡帶的情況下按下B鍵後，再次按下A鍵發動。用綠色的光線向周圍橫向割開。或者是發射出綠色的能量彈。<br>效果：只有使用武器BugvisorⅡ的光線槍模式才能施展本能力。<br>效果持續期間，你的BugvisorⅡ光線槍模式獲得【火力壓制】【貫穿】特性，並且使用該武器進行的遠程槍械攻擊爲B級接觸攻擊，持續至切換模式或場景爲止。</p>
+<p>價格：C+1000<br>動作：標準動作<br>能耗：1點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：見下<br>描述：在“Gashacon缺陷護罩Ⅱ”光線槍模式插入卡帶的情況下按下B鍵後，再次按下A鍵發動。用綠色的光線向周圍橫向割開。或者是發射出綠色的能量彈。<br>效果：只有使用武器BugvisorⅡ的光線槍模式才能施展本能力。<br>效果持續期間，你的BugvisorⅡ光線槍模式獲得<span class="tref" data-t="火力壓制" data-v="" role="button" tabindex="0">火力壓制</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性，並且使用該武器進行的遠程槍械攻擊爲B級接觸攻擊，持續至切換模式或場景爲止。</p>
 <h4 id="s23-Critical-Crews-Aid">Critical Crews-Aid</h4>
 <p>價格：B+2000<br>動作：標準動作<br>能耗：無<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：按動“BugvisorⅡ”B鍵兩次後發動。左腳收束綠色的能量並在腳下投影出巨大的時鐘後，以逆時針迴旋釋出踢擊。<br>效果：你以標準動作進行一次衝鋒攻擊，該次衝鋒攻擊中你可移動的距離提升1倍，同時你在該次攻擊中獲得16DP能量加值。</p>
 <h4 id="s24-Gamedeus遊戲天神數據包-I">Gamedeus遊戲天神數據包・I</h4>
@@ -96,7 +105,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s27-Gamedeus遊戲天神數據包-II">Gamedeus遊戲天神數據包・II</h4>
 <p>價格：A+4000<br>動作：被動<br>描述：你會獲得聖劍DeuSlasher。<br>效果：現在你變身後，你會自動裝備一把聖劍“DeuSlasher”，具體屬性如下：</p>
 <h4 id="s28-聖劍DeuSlasher">聖劍DeuSlasher</h4>
-<p>本質：特異本質<br>分類：長劍<br>前提：擁有假面騎士Cronus改造<br>體積：4<br>描述：遊戲神力量的具現化。洋溢着金色傳說力量的聖劍可以斬斷一切。在它的斬擊下，就算是整個世界，也會被切成兩段。<br>武器基本屬性：武器傷害16L<br>武器特殊屬性：【幽冥】【神兵】【威猛】【格擋】【神聖】【認主】</p>
+<p>本質：特異本質<br>分類：長劍<br>前提：擁有假面騎士Cronus改造<br>體積：4<br>描述：遊戲神力量的具現化。洋溢着金色傳說力量的聖劍可以斬斷一切。在它的斬擊下，就算是整個世界，也會被切成兩段。<br>武器基本屬性：武器傷害16L<br>武器特殊屬性：<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span><span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h4 id="s29-破滅">破滅</h4>
 <p>使用本武器進行的近戰白刃攻擊可以無視目標的傷害減免和傷害抵消能力。<br>Gamedeus遊戲天神數據包・III</p>
 <p>價格：A+4000<br>動作：被動<br>描述：你會獲得聖劍Deus Rampart。<br>效果：現在你變身後，你會自動裝備一面聖盾“Deus Rampart”，具體屬性如下：</p>
@@ -105,13 +114,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s31-盾牌基本屬性">盾牌基本屬性</h4>
 <p>武器傷害3L</p>
 <h4 id="s32-盾牌特殊屬性">盾牌特殊屬性</h4>
-<p>【防彈】【防能量武器】【格擋】【神兵】【認主】</p>
+<p><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h4 id="s33-規則免疫">規則免疫</h4>
 <p>你免疫A級以下的因果律能力。</p>
 <h4 id="s34-狀態吸收">狀態吸收</h4>
 <p>當你持用本盾牌時，你每輪行動開始時可以消除自身合計不超過10點不良狀態點數，具體消除哪些由你自己決定。</p>
 <h4 id="s35-能量吸收">能量吸收</h4>
-<p>針對所有目標包含你在內且具備【能量武器】特性的攻擊，若該攻擊需要進行檢定，則該次檢定失去8個成功數。<br>假面騎士Cronus專屬能量道具系列：</p>
+<p>針對所有目標包含你在內且具備<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性的攻擊，若該攻擊需要進行檢定，則該次檢定失去8個成功數。<br>假面騎士Cronus專屬能量道具系列：</p>
 <p>描述：能量道具原本是在展開遊戲領域時隨機生成在地圖上的消耗品，但對於能夠直接控制地圖上所有能量道具掉落和生成的假面騎士Cronus來說，他可以在需要的時候隨時生成對應的能量道具給自己使用。<br>特殊：下列能力只有在位於自己或其他單位施展的“遊戲領域”範圍內才能使用。</p>
 <h4 id="s36-能量道具-高速化">能量道具・高速化</h4>
 <p>價格：D+1000<br>動作：迅捷動作<br>能耗：1點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一個場景<br>效果：效果持續期間，你的陸行速度翻倍，同時在所有檢定上獲得等同於你傳奇敏捷的速度加值。</p>
@@ -129,6 +138,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：C+1000<br>動作：迅捷動作<br>能耗：1點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>效果：效果持續期間，當你進行進行解開基因鎖檢定時，你可以進行三次，取較好的結果，同時你的解鎖結果增加2點。</p>
 <h4 id="s43-能量道具-終末">能量道具・終末</h4>
 <p>價格：C+1000<br>動作：結合在一次攻擊中<br>能耗：1點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>效果：該次攻擊可以無視目標一半的傷害抵消或傷害吸收能力，具體無視哪種由你在作出攻擊時選擇。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

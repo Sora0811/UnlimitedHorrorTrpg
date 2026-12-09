@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -74,7 +83,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s15-俯首之威">俯首之威</h2>
 <p>你的攻擊檢定獲得相當於你風度值/點DP褻瀆加值。</p>
 <h2 id="s16-純淨進化">純淨進化</h2>
-<p>你必須選擇一項購買，選定後不可改變。。<br>1. 你的血脈覺醒型態的變身和維持不再消耗動作、妖力。<br>2. 妳的血鍛武器獲得提升，破甲、破魔、武器傷害上各提高等於傳奇決心的數值，並獲得【神兵】特性。</p>
+<p>你必須選擇一項購買，選定後不可改變。。<br>1. 你的血脈覺醒型態的變身和維持不再消耗動作、妖力。<br>2. 妳的血鍛武器獲得提升，破甲、破魔、武器傷害上各提高等於傳奇決心的數值，並獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性。</p>
 <h2 id="s17-受身">受身</h2>
 <p>妳知道與妖魔們接觸的危險並從不會讓牠們碰觸到自己，在戰鬥中閃避攻擊的曼妙倩影正如同舞姿一般華麗。如果妳被作爲在擒抱、衝撞、絆摔、闖越、捆綁、壓制的目標，你在對抗上獲得 6 點無名加值。</p>
 <h2 id="s18-S級-暗夜暴君">S級：暗夜暴君</h2>
@@ -91,7 +100,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>特殊：五血溯源：若你購買齊全五種血鍛武器 ( 不需要技能 ) ，則因爲你掌握這了自身初步的血脈力量，血鍛武器被動效果帶來的所有數值翻倍。<br>戰鬥反應</p>
 <p>價格：C +1000<br>動作：反射動作<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：在遭受攻擊時，血脈帶來的優秀反應能力讓你得以對應敵人的攻勢。<br>效果：你可以立刻進行一次等於白刃技能/米的移動，表現的方式爲即是以一個翻滾移動並立刻起身。<br>血統達到 B 級時效果提高到白刃 * 2米。<br>血統達到A級時效果提高到白刃 * 3米。<br>血統達到S級時效果提高到白刃 * 5米。<br>血鍛武器 - 劍</p>
 <p>價格：C+ 1 000<br>動作：迅捷動作<br>能耗：3 點妖力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：15 分鐘或一個場景取高<br>被動：習得本技能後，你在 B 級技能變身時的所有攻擊檢定獲得兩點附加成功。<br>描述：拇指的指甲朝向中指輕柔一劃，血液爭相的從破口中湧出並在你的掌心中化爲一顆正在蠢蠢欲動的悽美血球，你輕易的操弄着翻騰的它將其化爲了一把擁有熊火般猙獰紋路的劍，劍是最基本的武器，擁有最平衡的能力，可以在任何場合中能夠以優雅的劍藝贈與敵人死亡。<br>效果：你召喚出一把劍，具體屬性如以下：<br>血鍛武器 - 劍</p>
-<p>本質：魔幻本質<br>分類：長劍<br>體積：5<br>武器基礎屬性：武器傷害 8L ，破甲 4 ，破魔 2 ，【 9 加骰】<br>武器特殊屬性：【幽冥】</p>
+<p>本質：魔幻本質<br>分類：長劍<br>體積：5<br>武器基礎屬性：武器傷害 8L ，破甲 4 ，破魔 2 ，【 9 加骰】<br>武器特殊屬性：<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></p>
 <h3 id="s24-切割者">切割者</h3>
 <p>使用本武器攻擊無甲目標時，本武器的武器傷害增加傳奇風度/點。</p>
 <h3 id="s25-庇護者">庇護者</h3>
@@ -102,7 +111,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h5 id="s27-血鍛武器-重劍">血鍛武器 - 重劍</h5>
 <p>價格：C+ 1 000<br>動作：迅捷動作<br>能耗：3 點妖力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：15 分鐘或一個場景取高<br>被動：習得本技能後，你在 B 級技能變身時獲得 6 點力場防禦。<br>描述：拇指的指甲朝向中指輕柔一劃，血液爭相的從破口中湧出並在你的掌心中化爲一顆正在蠢蠢欲動的悽美血球，你輕易的操弄着翻騰的它將其化爲了一把如十字架般肅穆卻又染上了邪魅血色的大型重劍。重劍可以以戰鬥之中吸收敵人之血，同時攻擊範圍也極具威脅性。<br>效果：你召喚出一把重劍，具體屬性如以下：</p>
 <h6 id="s28-血鍛武器-重劍">血鍛武器 - 重劍</h6>
-<p>本質：魔幻本質<br>分類：重劍<br>體積：10<br>武器基礎屬性：武器傷害 8L ，破甲 4 ，【 9 加骰】<br>武器特殊屬性：【幽冥】【格檔】【威猛】【雙手】</p>
+<p>本質：魔幻本質<br>分類：重劍<br>體積：10<br>武器基礎屬性：武器傷害 8L ，破甲 4 ，【 9 加骰】<br>武器特殊屬性：<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>【格檔】<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span></p>
 <h3 id="s29-長刃突進">長刃突進</h3>
 <p>妳的白刃觸及範圍提高 5 米，並在使用重劍攻擊時承受 4 點器械減值，並獲得 2 點附加成功。</p>
 <h3 id="s30-吸血劍刃">吸血劍刃</h3>
@@ -113,7 +122,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h5 id="s32-血鍛武器-短劍">血鍛武器 - 短劍</h5>
 <p>價格：C+ 1 000<br>動作：迅捷動作<br>能耗：3 點妖力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：15 分鐘或一個場景取高<br>描述：拇指的指甲朝向中指輕柔一劃，血液爭相的從破口中湧出並在你的掌心中化爲一顆正在蠢蠢欲動的悽美血球，你輕易的操弄着翻騰的它將其化爲了兩把如新月般彎曲的暗色短劍，短劍長於挑中敵人的縫隙並施以綿密不絕、難以應對的連續攻擊。<br>被動：習得本技能後，你在 B 級技能變身時獲得 6 點掩蔽防禦。<br>效果：你召喚出一把短劍，具體屬性如以下：</p>
 <h6 id="s33-血鍛武器-短劍">血鍛武器 - 短劍</h6>
-<p>本質：魔幻本質<br>分類：匕首<br>體積：3<br>武器基礎屬性：武器傷害 4L ，破甲 2 、破魔 2 、高速4，【 8 加骰】<br>武器特殊屬性：【幽冥】</p>
+<p>本質：魔幻本質<br>分類：匕首<br>體積：3<br>武器基礎屬性：武器傷害 4L ，破甲 2 、破魔 2 、高速4，【 8 加骰】<br>武器特殊屬性：<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></p>
 <h3 id="s34-雙持武器">雙持武器</h3>
 <p>你可以選擇透過兩倍消耗來一次召喚兩把短劍，同時你在持用兩把短劍攻擊敵人時，對方視爲已經受到額外受到相當於你傳奇風度/次攻擊。</p>
 <h3 id="s35-邪眼破勢">邪眼破勢</h3>
@@ -123,7 +132,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h5 id="s37-血鍛武器-槍">血鍛武器 - 槍</h5>
 <p>價格：C+ 1 000<br>動作：迅捷動作<br>能耗：3 點妖力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：15 分鐘或一個場景取高<br>描述：拇指的指甲朝向中指輕柔一劃，血液爭相的從破口中湧出並在你的掌心中化爲一顆正在蠢蠢欲動的悽美血球，你輕易的操弄着翻騰的它將其化爲了一把擁有漆黑爪紋的手槍，槍爲遠距離射擊武器，特殊攻擊爲射出具有回覆能力的漆黑光彈，是攻守俱佳的武器<br>被動：習得本技能後，你在 B 級技能變身時的攻擊獲得8點高速優勢。<br>效果：你召喚出一把手槍，具體屬性如以下：</p>
 <h6 id="s38-血鍛武器-槍">血鍛武器 - 槍</h6>
-<p>價格：C+ 1 000<br>分類：手槍<br>體積：2<br>武器基礎屬性：武器傷害 6L 、破甲 2 、破魔 2 、高速 8 ，基礎射程 50 米。【 9 加骰】<br>武器特殊屬性：【幽冥】【能量武器】</p>
+<p>價格：C+ 1 000<br>分類：手槍<br>體積：2<br>武器基礎屬性：武器傷害 6L 、破甲 2 、破魔 2 、高速 8 ，基礎射程 50 米。【 9 加骰】<br>武器特殊屬性：<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span></p>
 <h3 id="s39-妖力子彈">妖力子彈</h3>
 <p>使用本武器無須裝彈，而是在每次攻擊都將會消耗 1 點妖力。</p>
 <p>增幅：你每有1點傳奇風度，則你在使用本武器攻擊時，可以額外消耗1點妖力，使本次攻擊額外攻擊一個目標。</p>
@@ -132,7 +141,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h5 id="s41-血鍛武器-戰錘">血鍛武器 - 戰錘</h5>
 <p>價格：C+ 1 000<br>動作：迅捷動作<br>能耗：3 點妖力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：15 分鐘或一個場景取高<br>描述：拇指的指甲朝向中指輕柔一劃，血液爭相的從破口中湧出並在你的掌心中化爲一顆正在蠢蠢欲動的悽美血球，你輕易的操弄着翻騰的它將其化爲了一把流着駭人血紋的戰錘，輕易地揮舞似乎都能帶人雷霆萬鈞的駭人力量，戰錘將爲自身攻擊附加暈眩效果，且在對付大型敵人時有着毀滅性的絕對優勢。<br>被動：習得本技能後，你在 B 級技能變身時的攻擊分別增加4點破甲與4點破魔。<br>效果：你召喚出一把戰錘，具體屬性如以下：</p>
 <h6 id="s42-血鍛武器-戰錘">血鍛武器 - 戰錘</h6>
-<p>本質：魔幻本質<br>分類：戰錘<br>體積：5<br>武器基礎屬性：武器傷害 10L 、破甲 4<br>武器特殊屬性：【幽冥】【眩暈】【威猛】【擊飛】【雙手】</p>
+<p>本質：魔幻本質<br>分類：戰錘<br>體積：5<br>武器基礎屬性：武器傷害 10L 、破甲 4<br>武器特殊屬性：<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="擊飛" data-v="" role="button" tabindex="0">擊飛</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span></p>
 <h3 id="s43-怪物屠夫">怪物屠夫</h3>
 <p>每當戰錘的受害者的體積比你多出 3 點，則你增加 1 點武器傷害，如果該目標使用妖力則降低到 2 點體積就多出 1 點，武器傷害增加的上限爲傳奇風度 * 2。</p>
 <p>重武器：使用戰錘進行攻擊時，攻擊檢定承受 6 點器械減值，並獲得 4 點附加成功。</p>
@@ -142,15 +151,61 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s45-蒼血半妖B級技能樹">蒼血半妖B級技能樹</h3>
 <p>特殊：五血歸粹：若你購買齊全五種血脈型態，則你在變身時全屬性增加1點，同時，血鍛武器帶來的被動效果，在未變身時也能獲得。</p>
 <h4 id="s46-覺醒型態-惡魔">覺醒型態 - 惡魔</h4>
-<p>價格：B+ 2 000<br>動作：標準動作<br>能耗：5點妖力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：每輪消耗3點妖力，自由動作解消<br>描述：漆黑的妖力湧動並帶起熾熱燒灼的火焰，在變換結束的瞬間少女的肌膚色澤轉爲麥色，全身穿戴上了誘人的漆黑紋甲，流淌着岩漿般的紅色，身體則是增長出邪異色澤的兩段犄角，還有靈活擺動的惡魔之尾，舉手投足便能傾瀉焚天滅地的火焰。<br>被動：你的耐力獲得4點內在加值。<br>效果：變身後，你的雙爪變爲武器傷害8L，破甲6，破魔 6，具備【魔法】【幽冥】【褻瀆】特性的天生武器，同時還長出一條武器 12L 、破甲6、破魔6，具有【幽冥】【褻瀆】特性惡魔尾巴作爲天生武器。同時，你在變身狀態下的所有攻擊，若成功命中，則額外對目標造成 4點 火焰嚴重傷害，同時你獲得8點火焰抗力。</p>
+<p>價格：B+ 2 000<br>動作：標準動作<br>能耗：5點妖力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：每輪消耗3點妖力，自由動作解消<br>描述：漆黑的妖力湧動並帶起熾熱燒灼的火焰，在變換結束的瞬間少女的肌膚色澤轉爲麥色，全身穿戴上了誘人的漆黑紋甲，流淌着岩漿般的紅色，身體則是增長出邪異色澤的兩段犄角，還有靈活擺動的惡魔之尾，舉手投足便能傾瀉焚天滅地的火焰。<br>被動：你的耐力獲得4點內在加值。<br>效果：變身後，你的雙爪變爲武器傷害8L，破甲6，破魔 6，具備<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="褻瀆" data-v="" role="button" tabindex="0">褻瀆</span>特性的天生武器，同時還長出一條武器 12L 、破甲6、破魔6，具有<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="褻瀆" data-v="" role="button" tabindex="0">褻瀆</span>特性惡魔尾巴作爲天生武器。同時，你在變身狀態下的所有攻擊，若成功命中，則額外對目標造成 4點 火焰嚴重傷害，同時你獲得8點火焰抗力。</p>
 <h5 id="s47-覺醒型態-兔子">覺醒型態 - 兔子</h5>
-<p>價格：B+ 2 000<br>動作：標準動作<br>能耗：5點妖力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：每輪消耗3點妖力，自由動作解消<br>描述：漆黑的妖力湧動，少女的後頸開始增長出稠密的瑰麗白羽，這雲朵般綿密的羽毛包裹了頸部並以側耳爲中心漫長爲兩隻飄逸的長羽之尾。<br>被動：你的敏捷獲得4點內在加值。<br>效果：變身後，你的雙爪變爲武器傷害8L，破甲6，破魔 6，具備【魔法】【幽冥】【褻瀆】特性的天生武器。同時，你的敏感範圍翻倍，並同步增加你的模糊範圍。你的陸行速度增加80米，並且你的攻擊造成B級措手不及，同時你自身獲得B級免疫措手不及效果。</p>
+<p>價格：B+ 2 000<br>動作：標準動作<br>能耗：5點妖力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：每輪消耗3點妖力，自由動作解消<br>描述：漆黑的妖力湧動，少女的後頸開始增長出稠密的瑰麗白羽，這雲朵般綿密的羽毛包裹了頸部並以側耳爲中心漫長爲兩隻飄逸的長羽之尾。<br>被動：你的敏捷獲得4點內在加值。<br>效果：變身後，你的雙爪變爲武器傷害8L，破甲6，破魔 6，具備<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="褻瀆" data-v="" role="button" tabindex="0">褻瀆</span>特性的天生武器。同時，你的敏感範圍翻倍，並同步增加你的模糊範圍。你的陸行速度增加80米，並且你的攻擊造成B級措手不及，同時你自身獲得B級免疫措手不及效果。</p>
 <h6 id="s48-覺醒型態-幻影">覺醒型態 - 幻影</h6>
-<p>價格：B+ 2 000<br>動作：標準動作<br>能耗：5點妖力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：每輪消耗3點妖力，自由動作解消<br>描述：漆黑的妖力湧動，少女帶上了尖銳高挑的湛藍女巫帽和展現玲瓏身段的女巫長裙，側發上兩個萬聖節風格的南瓜墜飾隨風擺動，喇趴狀的長袖中則是藏着非人的紅爪。<br>被動：你的智力獲得4點內在加值。<br>效果：變身後，你的雙爪變爲武器傷害8L，破甲6，破魔 6，具備【魔法】【幽冥】【褻瀆】特性的天生武器。並且你可以用風度代替智力進行施法檢定，所有智力的關鍵詞都由風度取代，例如射程、法術效果、持續時間等等，並用風度代替智力決定施法上限，並且消耗的魔力改爲妖力，同時，你的法術威力值增加2點。<br>特殊：本能力並不能讓你獲得施法者職能。</p>
+<p>價格：B+ 2 000<br>動作：標準動作<br>能耗：5點妖力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：每輪消耗3點妖力，自由動作解消<br>描述：漆黑的妖力湧動，少女帶上了尖銳高挑的湛藍女巫帽和展現玲瓏身段的女巫長裙，側發上兩個萬聖節風格的南瓜墜飾隨風擺動，喇趴狀的長袖中則是藏着非人的紅爪。<br>被動：你的智力獲得4點內在加值。<br>效果：變身後，你的雙爪變爲武器傷害8L，破甲6，破魔 6，具備<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="褻瀆" data-v="" role="button" tabindex="0">褻瀆</span>特性的天生武器。並且你可以用風度代替智力進行施法檢定，所有智力的關鍵詞都由風度取代，例如射程、法術效果、持續時間等等，並用風度代替智力決定施法上限，並且消耗的魔力改爲妖力，同時，你的法術威力值增加2點。<br>特殊：本能力並不能讓你獲得施法者職能。</p>
 <h6 id="s49-覺醒型態-裝甲">覺醒型態 - 裝甲</h6>
-<p>價格：B+ 2 000<br>動作：標準動作<br>能耗：5點妖力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：每輪消耗3點妖力，自由動作解消<br>描述：漆黑的妖力湧動，野蠻的漆黑血管如同裝甲似的緊緊的拱衛住少女的嬌軀，半面讓人寒顫的面甲護住了少女的右眼，但最爲駭人的還是她已經扭曲變形化爲巨大的戰錘的左臂。<br>被動：你的力量獲得4點內在加值。<br>效果：變身後，你的肉體獲得【防彈】【防能量武器】特性並提高12點天生防禦，你的左臂視爲血鍛武器 - 戰錘，並提高8點武器傷害以及6點破甲與破魔，同時怪物屠夫帶來的特性不再具有上限。</p>
+<p>價格：B+ 2 000<br>動作：標準動作<br>能耗：5點妖力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：每輪消耗3點妖力，自由動作解消<br>描述：漆黑的妖力湧動，野蠻的漆黑血管如同裝甲似的緊緊的拱衛住少女的嬌軀，半面讓人寒顫的面甲護住了少女的右眼，但最爲駭人的還是她已經扭曲變形化爲巨大的戰錘的左臂。<br>被動：你的力量獲得4點內在加值。<br>效果：變身後，你的肉體獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性並提高12點天生防禦，你的左臂視爲血鍛武器 - 戰錘，並提高8點武器傷害以及6點破甲與破魔，同時怪物屠夫帶來的特性不再具有上限。</p>
 <h6 id="s50-覺醒型態-夢魘">覺醒型態 - 夢魘</h6>
-<p>價格：B+ 2 000<br>動作：標準動作<br>能耗：5點妖力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：每輪消耗3點妖力，自由動作解消<br>描述：漆黑的妖力湧動，少女穿戴上如同荊棘般的漆黑王冠，眼白黑化、眼眸赤血，背部展開雙翼，後肩的小翼漆黑深邃，腰際輕薄的半翼染上紅血如紅色玻片、另外的半翼素白如蜻蜓之翅。<br>被動：你的沉着獲得4點內在加值。<br>效果：變身後，你的雙爪變爲武器傷害8L，破甲6，破魔 6，具備【魔法】【幽冥】【褻瀆】特性的天生武器。此外，你的三豁免檢定、攻擊檢定以及防禦上獲得相當於傳奇風度/點DP褻瀆加值。此外，你每回合額外獲得一個反射動作，並獲得機動性爲完美的飛行能力，飛行速度爲你基礎移動速度。</p>
+<p>價格：B+ 2 000<br>動作：標準動作<br>能耗：5點妖力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：每輪消耗3點妖力，自由動作解消<br>描述：漆黑的妖力湧動，少女穿戴上如同荊棘般的漆黑王冠，眼白黑化、眼眸赤血，背部展開雙翼，後肩的小翼漆黑深邃，腰際輕薄的半翼染上紅血如紅色玻片、另外的半翼素白如蜻蜓之翅。<br>被動：你的沉着獲得4點內在加值。<br>效果：變身後，你的雙爪變爲武器傷害8L，破甲6，破魔 6，具備<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="褻瀆" data-v="" role="button" tabindex="0">褻瀆</span>特性的天生武器。此外，你的三豁免檢定、攻擊檢定以及防禦上獲得相當於傳奇風度/點DP褻瀆加值。此外，你每回合額外獲得一個反射動作，並獲得機動性爲完美的飛行能力，飛行速度爲你基礎移動速度。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

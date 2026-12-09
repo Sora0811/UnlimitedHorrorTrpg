@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -52,7 +61,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s6-焚城">焚城</h3>
 <p>消耗 1 點能量，發動焚城槍法（招式）進行攻擊。只要確切命中，在槍勁的推動下，一瞬間轟出的巨大傷口，會讓敵人血肉橫飛，這個效果可以附加在焚城槍法的任何招式中。<br>在你用焚城槍法命中敵人後<br>――若成功造成傷害時，你就在對方體內埋入了跟一層爆破槍勁<br>――這視爲一個內力造成的負面效果，在引爆後消失。<br>――爆破槍勁會立即引爆生效，無法疊加，每層可以將目標的一點完好生命值轉爲衝擊傷害，或者 1 點衝擊傷害轉爲嚴重傷害，或者 1 點嚴重傷害轉爲惡性傷害，無法豁免，無視傷害減免，吸收和抵消。<br>――爆破槍勁對非生命物體無效<br>除此以外，使用焚城槍法攻擊時可以將攻擊中的附加成功以 1 ： 3 的比例換成 DP ，轉化的附加成功數量不能超出你的白刃等級數。</p>
 <p>進化：消耗 6 經驗，槍法內的玄奧勁道會盤踞在對方體內，持續進行破壞。使用焚城槍時只要對敵人造成至少 1 點傷害，就會降低目標一點快速醫療，持續一輪，這個效果不會疊加。<br>強化：C+1600<br>――――――――<br>焚城槍法略有小成，每一擊都能打出繚亂放射的槍勁，在空氣裏留下一條條扭曲的真空通道，遠看猶如無數炎龍狂舞。</p>
-<p>被動：<br>1. 龍騰：在空中發招時獲得【連射】，並且加骰提升一級（上限 8 ）。如果已有 8 加骰則改成增加 3 點附加成功。<br>在地面發招的時候不會有減值。<br>2. 使用【焚城槍勁】催動主動招式時，耗費 3 點能量，可以把任意部分轉換成火焰傷害，並且獲得【 1+ 焚城槍法等級數（ D1 ～ A4 ）】 DP 的能量加值，這將取代初級效果。<br>3. 開啓 C 級焚城槍法技能樹</p>
+<p>被動：<br>1. 龍騰：在空中發招時獲得<span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span>，並且加骰提升一級（上限 8 ）。如果已有 8 加骰則改成增加 3 點附加成功。<br>在地面發招的時候不會有減值。<br>2. 使用【焚城槍勁】催動主動招式時，耗費 3 點能量，可以把任意部分轉換成火焰傷害，並且獲得【 1+ 焚城槍法等級數（ D1 ～ A4 ）】 DP 的能量加值，這將取代初級效果。<br>3. 開啓 C 級焚城槍法技能樹</p>
 <p>主動：<br>1. 焚城：出招時基礎消耗提升到 3 點，獲得以下提升<br>――現在爆破槍勁不會在引爆後消失，持續一個場景，之後自動消散。<br>――爆破槍勁現在可以疊加。<br>――每次命中目標且造成傷害時，目標體內的爆破槍勁會立即引爆。<br>可轉換的附加成功數量上限再加上你的槍法等級數（ D1A4 ）<br>2. 習得以下任意一種額外技巧，在主動使用焚城槍法時可以作爲增強效果加入其中。每種效果的消耗與增幅都獨立計算，沒選擇的技巧可以用 D+1000 購買後習得。<br>一次攻擊內只能搭載一種增強技巧。</p>
 <h3 id="s7-外放">――外放</h3>
 <p>基礎消耗 3 點能量，觸及距離額外增加 3 米×焚城槍法的等級數（ D1 ～ A4 ）。</p>
@@ -67,16 +76,16 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+3200<br>――――――――<br>焚城槍威力更增，並且剛柔並濟，將變化融入在槍法當中。</p>
 <p>被動：</p>
 <ul>
-<li>1. 龍騰：你的武器傷害上額外獲得 3L 的提升。現在即使不騰空，在地面攻擊時也會附帶【連射】，但是沒有觸及提升</li>
-<li>2. 催發【焚城槍勁】之後，獲得的能量加值改爲【焚城槍法等級數（ D1 ～ A4 ） + 本招式消耗能量等級數】，你使用的武器獲得【能量武器】，持續一輪。</li>
+<li>1. 龍騰：你的武器傷害上額外獲得 3L 的提升。現在即使不騰空，在地面攻擊時也會附帶<span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span>，但是沒有觸及提升</li>
+<li>2. 催發【焚城槍勁】之後，獲得的能量加值改爲【焚城槍法等級數（ D1 ～ A4 ） + 本招式消耗能量等級數】，你使用的武器獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>，持續一輪。</li>
 <li>3. 現在焚城槍勁不僅對活物生效，對非生命體也生效。</li>
 <li>4. 開啓 B 級焚城槍法技能樹</li>
 </ul>
 <p>主動：<br>1. 【焚城】：出招時基礎消耗提升到 5 點，獲得以下提升<br>――現在每層爆破槍勁會將目標身上的 1 點完好生命值轉爲嚴重傷害，或者 1 點嚴重傷害轉爲惡性傷害。<br>你的額外技巧獲得加強，基礎能耗全部上升爲 5 ：</p>
 <h3 id="s11-外放">――外放</h3>
-<p>觸及基礎單位從 3 米變成 5 米，並且獲得【貫穿】特性。</p>
+<p>觸及基礎單位從 3 米變成 5 米，並且獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性。</p>
 <h3 id="s12-爆裂">――爆裂</h3>
-<p>範圍傷害變爲火焰傷害，並獲得【能量武器】特性。擁有【高速 8 】特性。</p>
+<p>範圍傷害變爲火焰傷害，並獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性。擁有<span class="tref" data-t="高速" data-v="8" role="button" tabindex="0">高速 8</span>特性。</p>
 <h3 id="s13-龍噬">――龍噬</h3>
 <p>你可以無視對方盔甲或天生裝甲的防禦加值，以及基於格擋的防禦加值由 3 點改爲 6 點。</p>
 <p>進化：消耗 18 經驗，你現在降低快速醫療的效果可以疊加。<br>――――――――――――――――――――――――――――――――――――――――――――――――</p>
@@ -90,7 +99,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 </ul>
 <p>主動：<br>1. 【焚城】：出招時基礎消耗提升到 7 點。<br>――你的每一槍都會讓敵人體內的爆破槍勁產生共鳴，槍尖逼近之前，敵人的身體就像裂開的烘爐般噴出熾焰火流，然後在內外雙重爆破的槍勁下粉身碎骨。現在你在命中中計算目標體內的爆破槍勁，每有一層，則你可以額外造成 1 點火焰傷害，並且使你本次攻擊的傷害上限 +1.<br>你的額外技巧獲得加強，基礎能耗全部上升爲 7 ：</p>
 <h4 id="s16-外-放">――外 放</h4>
-<p>觸及基礎單位從 5 米變成 10 米，擁有【超級貫穿】特性。</p>
+<p>觸及基礎單位從 5 米變成 10 米，擁有<span class="tref" data-t="超級貫穿" data-v="" role="button" tabindex="0">超級貫穿</span>特性。</p>
 <h4 id="s17-爆裂">――爆裂</h4>
 <p>目標身上每有一層爆破槍勁，則在反射檢定上失去一個成功，你的範圍傷害增加你白刃等級的傷害。</p>
 <h4 id="s18-龍噬">――龍噬</h4>
@@ -103,6 +112,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+3000<br>招如其名，出招時槍身上炎勁繚繞，一旦轟中目標立刻引發威力絕倫的爆炸。如果位於大地，那麼地面會如同波浪似的抖了起來，巨大的波紋漣漪，迅速朝四面八方傳去。如果飛在空中，那麼威力強大的衝擊將會化作掀天動地的氣浪擴散。<br>你在使用焚城槍時，以一個標準動作，可以額外花費 9 點能量。一旦被你這招打中，除了命中目標造成的正常傷害之外，還會對目標身邊你力量附加成功 *3 米的範圍內造成等於傷害的範圍傷害，反射豁免，目標身上每有一層爆破槍勁，則範圍傷害提升 1 點，並且反射檢定失去 1 個成功，你自己不會受到範圍傷害的影響。</p>
 <h4 id="s22-烈火焚城-應用技">烈火焚城（應用技）</h4>
 <p>價格：A+4000<br>將所有的能量壓縮在一起，轟入敵人體內時瞬間引爆，威力極爲恐怖。<br>你可以花費一個標準動作蓄力，每輪你可以消耗上限爲你耐力附加成功數二倍的能量。你最多能壓縮等於你耐力二倍的能量，若蓄力滿了或者能量枯竭，你下一回合必須施展烈火焚城，若不施展則蓄力失敗，視爲主動打斷。<br>在蓄力完畢，進行攻擊時的那一擊中，你之前消耗的每 2 點能量，都視爲你的力量 +1 ，這會帶來新的附加成功 .<br>蓄力過程可以主動打斷，不會有任何效果，同時消耗的能量不返還。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

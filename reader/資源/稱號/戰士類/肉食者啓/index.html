@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -50,6 +59,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你將獲得不老不死的身軀，永恆不滅的美麗容貌，強壯的體魄，就像是金子一樣璀璨剔透的心靈。你可以輕而易舉的看穿所有人的心靈，你也可以坐擁着無數的美麗異性和同性開一個大大的水晶宮，你也可以坐在那黃金的王座中高呼自己是人間的王，享受着無邊的讚美與榮耀。但是一個王者總需要一個神明來加固信仰吧？空虛的心靈總需要一點慰藉吧？來吧……加入慈父的懷抱之中吧……一切只需要你的一念之間”<br>墮落只是心意的轉變，你可以以一個迅捷動作獲得邪神的祝福，啓動後你全屬性獲得 2 點褻瀆加值，以及 15 點臨時生命，同時你還可以選擇 3 項技能變爲 15 級，持續一場景。本效果可以重複開啓，獲得的褻瀆加值可以疊加，並且可以選擇另外 3 項技能。第一次開啓獲得 10 點墮落值，第二次開啓獲得 20 點墮落值，以此類推。一旦墮落值超過你的意志值，你將半邪神化，永久的變爲 NPC 。墮落值不會以任何方式消除，除非在主神空間以每點 100 份的價格清除。</p>
 <h3 id="s5-邪神的英靈殿">邪神的英靈殿</h3>
 <p>“我曾經親眼看到你指揮着大軍將一個個世界蹂躪，將所有的宇宙拖入一片深淵一般的戰火中。在失敗者的痛苦與尖叫之中，是你一馬當先的走在最前方。穿着青銅和赤鋼疊加的盔甲，手中持着一柄燃燒的根本無法描述的物體。面部被一副金光閃閃的神聖的面罩所覆蓋，如同毒品一樣吸食着那種尖叫與鮮血。而你的僕從在你的身邊爲你奉獻出鮮血和戰爭。因爲那對你而言就是絕對的正義，鮮血與榮耀，邪惡與正義，這些都是相輔相成的。我看到了你站在青銅與黃金的王座上把玩着敵人的身軀，我也看到了無窮的宇宙在你的意志下陷入了無邊的戰爭與征討之中。<br>你的一舉一動都將從虛空中招來你軍隊的虛影爲你加持，這是一個被動效果，你意志上每有一點附加成功就可以從虛空中招來兩個戰士的幻影，你每擁有 1 個幻影，則你的攻擊檢定獲得 2DP 無名加值，你獲得 2 點偏斜防禦，並且三豁免檢定獲得 1DP 無名加值。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -45,7 +54,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s3-盔甲改造">盔甲改造</h3>
 <p>你只能在科技本質的盔甲上外掛本裝置，伸出的機械臂與你的盔甲視爲一體。盔甲每有兩點體積（重甲的體積一般比穿戴者大 1 點，輕甲體積一般爲穿戴者體積的一半），便可以安插一根機械臂。</p>
 <h3 id="s4-射擊輔助">射擊輔助</h3>
-<p>當你使用槍械類武器時。機械臂會自動成爲該武器的支架，使該武器獲得【支架】特性並使其生效，並且在攻擊上獲得 1DP 器械加值。</p>
+<p>當你使用槍械類武器時。機械臂會自動成爲該武器的支架，使該武器獲得<span class="tref" data-t="支架" data-v="" role="button" tabindex="0">支架</span>特性並使其生效，並且在攻擊上獲得 1DP 器械加值。</p>
 <h3 id="s5-穩固支架">穩固支架</h3>
 <p>你可以將機械臂當成武器架使用，每隻機械臂可以搭載一件體積小於 5 的任意武器（包括盾牌），在你取出並裝備該武器時只需要迅捷動作。注意，你的機械臂搭載武器時，並不會回收，而是緊握該武器並停在半空中（並不會提供掩蔽效果），每隻搭載武器的機械臂都會導致你躲藏技能相關檢定遭受額外 10DP 環境減值（ 1 只 -10 ， 2 只 -20 依次類推）。</p>
 <hr>
@@ -187,7 +196,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s70-分工明確">分工明確</h3>
 <p>根據武器類別的不同，動力武器在啓動分解力場後還會具有以下不同特質。若一種武器同時具有兩個類別，則在購買時選擇獲得哪一種特質。</p>
 <h3 id="s71-錘">錘</h3>
-<p>分解力場如同電能一般震懾對手。武器獲得【眩暈】特性。</p>
+<p>分解力場如同電能一般震懾對手。武器獲得<span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>特性。</p>
 <h3 id="s72-劍">劍</h3>
 <p>輕快地揮舞令對手不敢貿然進攻。若使用此武器進行白刃格擋時，防禦獲得 1 個附加成功。</p>
 <h3 id="s73-斧">斧</h3>
@@ -215,7 +224,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>重量級</p>
 <p>本質：科技本質<br>價格：C+1000<br>前提：該版本武器必須在購買武器時一同購買。</p>
 <h3 id="s83-武器增強">武器增強</h3>
-<p>武器傷害增加3點，破甲增加2點，獲得【沉重】【威猛】特性，武器體積增加1-3點，由你選擇。</p>
+<p>武器傷害增加3點，破甲增加2點，獲得<span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>特性，武器體積增加1-3點，由你選擇。</p>
 <hr>
 <h2 id="s84-物品改造-EX系統">物品改造-EX系統</h2>
 <p>本質：科技本質<br>價格：C+1500<br>分類：物品改造<br>描述：“在武器上添加內燃機用以增大斬擊時的威力，喔哦，還真是個俗套的點子。你弄到了設計，放大馬力，不得不說第一眼看到這玩意兒我差點笑出聲來。” BY尼科萊特・戈爾多斯坦。<br>改造：在劍身體根部添加內燃機通過劍柄上的扳機控制點火增加斬擊威力。這個改造只能使用在科技本質中的近戰白刃武器。</p>
@@ -230,7 +239,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s88-基礎近戰冷兵器改造">基礎近戰冷兵器改造</h3>
 <p>動能武器使用能量發生器在原近戰武器的物質基座上產生能量場來增強殺傷力，這個改造只能使用在基礎近戰武器列表中的武器。</p>
 <h3 id="s89-改造內容">改造內容</h3>
-<p>改造後，對應武器獲得以下改變：<br>改造後的武器，再計算其支線時，用其原本的支線等級與本改造等級取高。<br>武器獲得破甲，數值等於武器的體積 +4.<br>獲得【功耗】特性，並且每次攻擊消耗的功耗爲體積 -1.<br>獲得【助力】特性。<br>獲得【爆破】特性。<br>獲得【輝光】特性。<br>獲得【能量武器】特性。<br>若武器的體積超過 4 點，並且可以造成鈍擊傷害，則獲得【眩暈】特性。<br>若武器的體積超過 5 點，並且可以造成鈍擊傷害，則獲得【擊飛】特性。</p>
+<p>改造後，對應武器獲得以下改變：<br>改造後的武器，再計算其支線時，用其原本的支線等級與本改造等級取高。<br>武器獲得破甲，數值等於武器的體積 +4.<br>獲得【功耗】特性，並且每次攻擊消耗的功耗爲體積 -1.<br>獲得【助力】特性。<br>獲得【爆破】特性。<br>獲得【輝光】特性。<br>獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性。<br>若武器的體積超過 4 點，並且可以造成鈍擊傷害，則獲得<span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>特性。<br>若武器的體積超過 5 點，並且可以造成鈍擊傷害，則獲得<span class="tref" data-t="擊飛" data-v="" role="button" tabindex="0">擊飛</span>特性。</p>
 <h3 id="s90-功耗">功耗</h3>
 <p>動能武器都需要使用大型能量電池供能，每一枚提供 30 點能量。每次攻擊時消耗 X 點能量，更換電池是一個類移動作。</p>
 <h3 id="s91-助力">助力</h3>
@@ -252,7 +261,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s98-槍械搭載">槍械搭載</h3>
 <p>本裝置可以加裝在任何科技本質的遠程能量武器。能加裝的裝置個數由武器的大小決定。<br>武器體積每有 5 ，則可以從“蟲洞發生裝置”“矢量波干擾裝置”“重力場發生器”三個中選擇一個搭載。</p>
 <h3 id="s99-矢量波">矢量波</h3>
-<p>矢量波干擾裝置能使你的槍械進行矢量波轉換，穿越對手的護甲實施打擊，用加裝了此裝置的武器攻擊時，視爲接觸攻擊，但是這並不視爲破甲，盔甲，盾牌，載具等帶來的【防彈】【防能量武器】如常生效。</p>
+<p>矢量波干擾裝置能使你的槍械進行矢量波轉換，穿越對手的護甲實施打擊，用加裝了此裝置的武器攻擊時，視爲接觸攻擊，但是這並不視爲破甲，盔甲，盾牌，載具等帶來的<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>如常生效。</p>
 <hr>
 <h2 id="s100-重力場發生器">重力場發生器</h2>
 <p>本質：科技本質<br>價格：C+2000<br>分類：物品改造（裝置）<br>描述：重力場兵器就是靠量子凝縮產生的重力場粉碎目標。</p>
@@ -280,7 +289,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>演算槍炮『 Smart Weapon 』</p>
 <p>本質：科技本質<br>價格：C+2000<br>分類：物品改造（槍械改造）<br>描述：演算槍炮是一種槍械改造，通過在槍械內置高性能分析器以及槍身上用於追蹤自身所射出子彈的攝像器與熱成像器所返回的數據，可以即時演算出對於目標最適宜的攻擊方式與位置。</p>
 <h3 id="s110-數值演算">數值演算</h3>
-<p>當你使用演算槍炮攻擊時，若成功造成傷害，則演算槍炮的分析器即可測算出被命中者盔甲值，盾牌防禦之和（如果有多重着甲的話，全部累計），被命中者的未被擊破的最高傷害減免點數（並不能瞭解具體的類型，而是知道最高的一種傷害減免所帶來的點數），以及目標是否具有【防彈】及【防能量武器】特性。每次攻擊時，如果被命中者的盔甲值與天生防禦值之和或者未被擊破的傷害減免數發生變化，那麼演算槍炮中會記錄一組新的分析結果。</p>
+<p>當你使用演算槍炮攻擊時，若成功造成傷害，則演算槍炮的分析器即可測算出被命中者盔甲值，盾牌防禦之和（如果有多重着甲的話，全部累計），被命中者的未被擊破的最高傷害減免點數（並不能瞭解具體的類型，而是知道最高的一種傷害減免所帶來的點數），以及目標是否具有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>及<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。每次攻擊時，如果被命中者的盔甲值與天生防禦值之和或者未被擊破的傷害減免數發生變化，那麼演算槍炮中會記錄一組新的分析結果。</p>
 <h3 id="s111-演算射擊">演算射擊</h3>
 <p>當你對一個已經被“數值演算”分析過的對手，再次使用演算槍炮攻擊時，可以獲得額外的的破甲值，相當於被命中者盔甲值與盾牌防禦之和與你槍械本身破甲值之差，但在命中上承受等額減值。並且，你的攻擊檢定上獲得額外的附加成功，相當於“數值演算”分析中得出的對手的傷害減免的一半。</p>
 <hr>
@@ -288,7 +297,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：科技本質<br>價格：B+4000<br>分類：物品改造<br>前提：需求敏捷 8<br>描述：經典科幻武器的改良模板。劍柄吸收能量並塑造成約束力場，可以瞬間將金屬蒸發掉的高溫等離子漿塊在力場中沸騰。然而這兩者不過是爲了包裹住最中心那幾納米厚的不連續相位面，這纔是相位武器真正可怕的地方，理論上連強互作用力物質都能一刀兩斷的終極兇刃。</p>
 <h3 id="s113-冷兵器加載">冷兵器加載</h3>
 <p>本改造可以加載到任何基礎冷兵器中的近戰冷兵器中。</p>
-<p>能耗：相位武器需要大型能量電池功能，一枚提供 50 點能量，更換電池是一個整輪動作。啓動時，你需要消耗 3 點能量和一個移動動作，之後每輪需要用自由動作支付 1 能量進行維持。不啓動時，視爲選擇的基礎冷兵器。<br>武器基本屬性：武器傷害提升 10L ，破甲增加 6 點。<br>武器特殊屬性：【能量武器】</p>
+<p>能耗：相位武器需要大型能量電池功能，一枚提供 50 點能量，更換電池是一個整輪動作。啓動時，你需要消耗 3 點能量和一個移動動作，之後每輪需要用自由動作支付 1 能量進行維持。不啓動時，視爲選擇的基礎冷兵器。<br>武器基本屬性：武器傷害提升 10L ，破甲增加 6 點。<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span></p>
 <h3 id="s114-可變式刃體">可變式刃體</h3>
 <p>你在攻擊時可以隨時調節武器的威力與觸及。攻擊時每額外消耗 1 點能量，則武器傷害增加 1 點，破甲增加 2 點，觸及增加 2 米，消耗的能量上限爲 6 點。</p>
 <h3 id="s115-超切割">超切割</h3>
@@ -346,7 +355,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s137-人工智能">人工智能</h2>
 <p>本質：科技本質<br>價格：C+2000<br>分類：物品改造（插件）<br>描述：鋼鐵鑄就裝甲，而人工智能則賦予它靈魂。具有強大計算能力的人工智能將動力裝甲與使用者融爲一體，並指引其行動，整個人機系統的戰鬥能力由此得到最大限度的發揮。</p>
 <h3 id="s138-盔甲裝載">盔甲裝載</h3>
-<p>人工智能只能改裝在科技本質的盔甲上，改裝後，該盔甲獲得【認主】特性。同時，人工智能的效果與盔甲本身的支線等級有關。</p>
+<p>人工智能只能改裝在科技本質的盔甲上，改裝後，該盔甲獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。同時，人工智能的效果與盔甲本身的支線等級有關。</p>
 <h3 id="s139-射擊">射擊</h3>
 <p>穿戴者基於槍械與駕駛的遠程攻擊檢定獲得 2<em> 盔甲支線等級的 DP 器械加值，火力壓制額外提升 1</em> 盔甲支線等級點傷害。</p>
 <h3 id="s140-近戰">近戰</h3>
@@ -377,6 +386,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s151-資訊刪除系統">“資訊刪除系統”</h3>
 <p>使用裝載着這個模塊攻擊的武器會附帶着資訊刪除的能力，這意味着被攻擊的目標附近的質量，體積，強度，位置，空間，歷史，概念，記憶……一切你能想到的信息都會被吸收。<br>這件武器造成的傷害會直接轉爲惡性傷害，原本就爲惡性傷害的部分將會變爲原來的兩倍（例如你使用能量武器對目標造成了 8L3A 的傷害，那麼最終計算時，目標將受到 8A+2*3A=14A 的傷害），由此帶來的額外的傷害不計入傷害上限。如果目標被殺死，還會因爲他的一切信息被抹消掉而無法復活，是這 S 級因果律效果。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

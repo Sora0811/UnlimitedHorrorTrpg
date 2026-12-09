@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -53,11 +62,57 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+2000<br>先決條件：至少3種C支線或更高的蟲族基因改造或強化<br>屬性：力量+2 耐力+2（增強加值）<br>部位：背部或臂部。在改造時你任選其中之一進行。<br>描述：你改造的部位膨脹、曲張，臂骨或肋骨伸出……化做兩把最致命的鋸齒彎刀。<br>技能樹：無<br>特性；狂雷（三特性）、加值類型改變</p>
 <p>特殊：由於沒有技能樹和缺少4點屬性，額外獲得2個特性。</p>
 <h3 id="s8-狂雷">狂雷</h3>
-<p>你的體積增加3點。你獲得兩把傷害10L，破甲6，9加骰的天生武器，具有【暈眩】和【威猛】（武器體積相當於你自身體積）的天生武器，在攻擊時承受5DP器械減值，獲得4點附加成功，你可以使用白刃或者肉搏技能作爲關鍵技能檢定以及傷害上限，造成傷害後，將等於技能等級部分的傷害轉化爲惡性傷害。此外，這兩把天生武器具有以下屬性：<br>你可以視爲雙手持用這些武器一般，使用“巨武戰士”系列專長。無論你是否具有，你都可以視爲具有“順勢斬”專長一般使用這兩把武器。若你原本就具有“順勢斬”專長，則該次攻擊不會因爲攻擊多個目標而承受減值。<br>你可以以一個標準動作，同時使用這兩把天生武器，分別進行一次攻擊。這是一個需要集中精力的事情，因此若你如此做，則你本回合不能使用任何其他天生武器，即使你仍然有足夠的動作；這些天生武器也不會觸發諸如反射防禦一類的效果。若你的兩次攻擊都命中同一個目標，則你可以立即以一個自由動作進行一次力量檢定，對該目標造成等同於成功數的惡性傷害，力量或耐力豁免。</p>
+<p>你的體積增加3點。你獲得兩把傷害10L，破甲6，9加骰的天生武器，具有【暈眩】和<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>（武器體積相當於你自身體積）的天生武器，在攻擊時承受5DP器械減值，獲得4點附加成功，你可以使用白刃或者肉搏技能作爲關鍵技能檢定以及傷害上限，造成傷害後，將等於技能等級部分的傷害轉化爲惡性傷害。此外，這兩把天生武器具有以下屬性：<br>你可以視爲雙手持用這些武器一般，使用“巨武戰士”系列專長。無論你是否具有，你都可以視爲具有“順勢斬”專長一般使用這兩把武器。若你原本就具有“順勢斬”專長，則該次攻擊不會因爲攻擊多個目標而承受減值。<br>你可以以一個標準動作，同時使用這兩把天生武器，分別進行一次攻擊。這是一個需要集中精力的事情，因此若你如此做，則你本回合不能使用任何其他天生武器，即使你仍然有足夠的動作；這些天生武器也不會觸發諸如反射防禦一類的效果。若你的兩次攻擊都命中同一個目標，則你可以立即以一個自由動作進行一次力量檢定，對該目標造成等同於成功數的惡性傷害，力量或耐力豁免。</p>
 <h2 id="s9-甲殼強化-撼雷裝甲">甲殼強化 撼雷裝甲</h2>
 <p>價格：B+2000<br>先決條件：甲殼；至少3種C支線或更高的蟲族基因改造或強化<br>屬性：力量+2 耐力+2（增強加值）<br>技能樹：無<br>特性：裝甲（三特性）、加值類型改變<br>特殊：由於沒有技能樹和缺少4點屬性，額外獲得2個特性。</p>
 <h3 id="s10-裝甲">裝甲</h3>
 <p>你的體積增加3點。你的外骨骼不斷地緻密化、壓縮，調整成更加強悍堅韌的表面。你的天生防禦額外獲得12點加值。同時若物理攻擊的破甲值無法完全抵消你因蟲族基因改造而獲得的天生防禦值，則你獲得/-的傷害減免，其數值爲4+你所具有的最高級蟲族基因改造等級。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

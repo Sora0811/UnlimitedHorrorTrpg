@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -71,7 +80,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s16-A級-太吾傳人">A級：太吾傳人</h2>
 <p>技能樹：開啓A級太吾傳人技能樹<br>特性：伏虞劍柄，太吾傳承（雙特性），太吾氏<br>特殊：無<br>描述：江湖中的你接過那劍柄後，你從主神空間的房間中醒來了，歷代太吾傳人的過去如潮水般犁過你的腦海，曾經灰不溜丟的小鐵片逐漸呈現出其本來的面貌――伏虞劍柄。</p>
 <h3 id="s17-伏虞劍柄">伏虞劍柄</h3>
-<p>在兌換本級稱號後，你會獲得一把“伏虞劍柄”，其大小約等同於你的手掌，體積視爲1且具備【認主】特性，該物品無法以任何方式摧毀，即便遺失或被奪走，也會在24小時內重新出現在你身上，其本身沒有任何作用，也無法視作武器使用，僅僅是你作爲太吾傳人身份的信物。<br>你可以花費一個標準動作向所有能感知到你的單位展示伏虞劍柄，這會使對方知道你擁有A級太吾傳人稱號強化，隨後若其當前對你的初始友善度不低於警惕，則提升至友好，若已爲友好則提升至親切，該效果對同一單位僅能起效一次，並且你依舊可能因爲交涉不當或其他行爲導致對方的友善度下降，在劇情上表現爲對方被伏虞劍柄中世代傳承、對抗相樞的偉大精神所影響，從而對你的印象大幅改善。</p>
+<p>在兌換本級稱號後，你會獲得一把“伏虞劍柄”，其大小約等同於你的手掌，體積視爲1且具備<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性，該物品無法以任何方式摧毀，即便遺失或被奪走，也會在24小時內重新出現在你身上，其本身沒有任何作用，也無法視作武器使用，僅僅是你作爲太吾傳人身份的信物。<br>你可以花費一個標準動作向所有能感知到你的單位展示伏虞劍柄，這會使對方知道你擁有A級太吾傳人稱號強化，隨後若其當前對你的初始友善度不低於警惕，則提升至友好，若已爲友好則提升至親切，該效果對同一單位僅能起效一次，並且你依舊可能因爲交涉不當或其他行爲導致對方的友善度下降，在劇情上表現爲對方被伏虞劍柄中世代傳承、對抗相樞的偉大精神所影響，從而對你的印象大幅改善。</p>
 <h3 id="s18-太吾傳承">太吾傳承</h3>
 <p>在你死亡時，你可以選擇將“伏虞劍柄”交給一名位於你模糊範圍內且自願接受它的單位，這無需動作，隨後該單位除血統、改造與瞳術以外的所有強化都會被洗去，而你能夠選擇讓對方繼承你除血統、改造、瞳術以外的所有強化，若對方當前強化與其繼承的強化有衝突，則對方不會繼承會發生衝突的強化和以該強化爲前提的後續兌換（例如已有黑暗生物血統的單位不能繼承聖武士稱號，擁有改造給予的魔力池則無法繼承混元劍經與其技能樹下的能力等）。特殊的，如果你擁有造人，則無論該造人是否位於你的模糊範圍內，你都能直接將“伏虞劍柄”轉交給對方，這會使造人不會隨你的死亡被抹殺，並且能夠立刻獲得輪迴隊員手錶並加入你死亡時所在的輪迴小隊。<br>在這之後你視作失去所有繼承給對方的強化，並且無法以任何方式復活。</p>
 <h3 id="s19-太吾氏">太吾氏</h3>
@@ -79,14 +88,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s20-D級太吾傳人技能樹">D級太吾傳人技能樹</h2>
 <p>三十六手易針法</p>
 <p>價格：D+500<br>動作：被動<br>效果：當你針對類人生物（具體由ST定義）進行特定部位攻擊時，你能夠使目標陷入D級措手不及狀態中，你每在醫學技能等級上擁有2個附加成功，便能使該措手不及狀態提升1級，並讓你該次特定攻擊攻擊所造成的不良點數等級提升1級。<br>刀槍不入法</p>
-<p>價格：D+500<br>動作：移動動作<br>能耗：1點內力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：3輪<br>效果：效果持續期間，你的肉身獲得【防彈】特性，並且在防禦上獲得4點盔甲加值；同時，當你進行格擋時，由格擋帶來的格擋加值類型改爲盾牌加值，並且可以與由【格擋】特性帶來的盾牌加值疊加計算。</p>
+<p>價格：D+500<br>動作：移動動作<br>能耗：1點內力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：3輪<br>效果：效果持續期間，你的肉身獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性，並且在防禦上獲得4點盔甲加值；同時，當你進行格擋時，由格擋帶來的格擋加值類型改爲盾牌加值，並且可以與由<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性帶來的盾牌加值疊加計算。</p>
 <h2 id="s21-C級太吾傳人技能樹">C級太吾傳人技能樹</h2>
 <p>臟腑剖切法</p>
 <p>價格：C+1000<br>價格：被動<br>效果：當你進行特定部位攻擊時，若攻擊的部位已有“破綻”層數，則該“破綻”層數視作比原本要高3層，這可以突破“破綻”層數上限；此外，你這次攻擊若成功造成傷害，可以選擇將該次傷害中不超過對應部位“破綻”層數*1點傷害提升至惡性傷害。<br>亂針錯穴</p>
 <p>價格：C+2000<br>動作：被動<br>效果：你可以使用醫學技能代替求生技能進行強韌檢定，同時免疫C級以下的毒素效果，你每在醫學技能等級上擁有2個附加成功，便能使該免疫能力提升1級。</p>
 <h2 id="s22-B級太吾傳人技能樹">B級太吾傳人技能樹</h2>
 <p>闢甲真鋼十四訣</p>
-<p>價格：B+2000<br>動作：被動<br>效果：當你進行攻擊時，只要該次攻擊中你武器的【破甲】不低於對方防具（包括防具類概念武裝在內）提供的防禦，則僅針對該次攻擊，對方視作沒有穿戴該防具。<br>百草雀啄灸</p>
+<p>價格：B+2000<br>動作：被動<br>效果：當你進行攻擊時，只要該次攻擊中你武器的<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>不低於對方防具（包括防具類概念武裝在內）提供的防禦，則僅針對該次攻擊，對方視作沒有穿戴該防具。<br>百草雀啄灸</p>
 <p>價格：B+2000<br>價格：被動<br>效果：當你針對敵方類人生物（具體由ST定義）進行特定部位攻擊時，若目標因你該次攻擊陷入了措手不及狀態，則你可以立刻選擇將自身不超過你醫學技能等級一半的傷害恢復至完好。該效果每回合最多隻能觸發不超過你醫學技能等級上的附加成功數+1次。</p>
 <h2 id="s23-A級太吾傳人技能樹">A級太吾傳人技能樹</h2>
 <p>無極勁</p>
@@ -94,6 +103,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：A+4000<br>價格：被動<br>效果：每回合開始時，你都可以獲得等同於自身醫學技能等級*2層“門”，“門”在每回合結束時會自動清空。<br>在你受到傷害時，在該次傷害結算完畢後，你每有1點生命值因此轉換爲嚴重傷害，你便可以消耗1層“門”，來使你身上1點衝擊傷害恢復至完好；你每有1點生命值因此轉換爲惡性傷害，你便可以消耗1層“門”，來使你身上1點嚴重傷害恢復至完好。</p>
 <h3 id="s24-例子">例子</h3>
 <p>玩家A擁有20點完好生命值，在受到21點嚴重傷害後他的生命值狀態變爲[19L1A]，此時他可以消耗1層“門”來將1點嚴重傷害恢復至完好，生命值狀態變爲[1完好18L1A]；隨後其再受到10點傷害，這使他的生命值狀態變爲[10L10A]，此時他可以消耗9層“門”來將9點嚴重傷害恢復至完好，使生命值狀態變爲[9完好1L10A]。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

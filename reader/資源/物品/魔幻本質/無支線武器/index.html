@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -43,11 +52,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s2-特別定製的太陽傘">特別定製的太陽傘</h2>
 <p>本質：魔幻本質<br>價格：200<br>分類：特殊武器（傘）<br>體積：體積 3<br>武器基本屬性：武器傷害 3L<br>武器特殊屬性：無<br>描述：這是斯卡雷特家族特別定製的太陽傘，用於讓她們得以在白天出去賞花。</p>
 <h3 id="s3-太陽傘">太陽傘</h3>
-<p>當你撐開它時，其體積變爲 5 ，並且獲得【格擋】特性，此時它無法用於攻擊，但是可以幫你擋住太陽光的直射，也可以用來遮雨。</p>
+<p>當你撐開它時，其體積變爲 5 ，並且獲得<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性，此時它無法用於攻擊，但是可以幫你擋住太陽光的直射，也可以用來遮雨。</p>
 <hr>
 <h2 id="s4-圓月扇刃">圓月扇刃</h2>
 <p>本質：魔幻本質<br>價格：2 00<br>分類：扇子<br>體積：閉合時體積 2 ，展開時體積 4<br>描述：如同圓月一般寒氣奪人有着完美圓形曲線的武器，仔細看，依然是如同扇子的紋路。<br>巫峽中宵動，滄江十月雷。</p>
-<p>武器基本屬性：武器傷害 3L<br>武器特殊屬性：【格擋】</p>
+<p>武器基本屬性：武器傷害 3L<br>武器特殊屬性：<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span></p>
 <h3 id="s5-回還">回還</h3>
 <p>每回合一次，如果你的一次攻擊沒有獲得任何成功數，你獲得重擲此攻擊的機會。</p>
 <p>特殊：扇子只有在展開時才具有武器基礎屬性，武器特殊屬性和特性。</p>
@@ -79,7 +88,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>當你持有它時，意志檢定有 1DP 器械加值。</p>
 <hr>
 <h2 id="s18-惡德戰斧">惡德戰斧</h2>
-<p>本質：魔幻本質<br>價格：200<br>分類：戰斧<br>體積：3<br>前提：需求力量 5<br>描述：這是一對構造特殊的鐘擺斧，筆直的斧刃掛一箇中空的圓環，中空的部份可供使用者握持。<br>武器基本屬性：武器傷害 5L ，基本射程 10 米。<br>武器特殊屬性：【雙手】【重投擲武器】【威猛】</p>
+<p>本質：魔幻本質<br>價格：200<br>分類：戰斧<br>體積：3<br>前提：需求力量 5<br>描述：這是一對構造特殊的鐘擺斧，筆直的斧刃掛一箇中空的圓環，中空的部份可供使用者握持。<br>武器基本屬性：武器傷害 5L ，基本射程 10 米。<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="重投擲武器" data-v="" role="button" tabindex="0">重投擲武器</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span></p>
 <h3 id="s19-旋轉飛舞">旋轉飛舞</h3>
 <p>你可以以一個移動動作來旋轉這把斧子， 慣性作用會讓戰斧更具威力，戰斧隨住轉動而伸展至體積 5 。每花費一個移動動作則本斧子的力量需求增加 1 點，同時若使用該斧子進行遠程投擲攻擊則傷害增加 1 點，基本射程增加 10 米，投擲後需要以一個迅捷動作將戰斧拉回來。<br>所有增加的數值在使用本斧子進行一次攻擊後全部清空，無論是遠程還是近戰。</p>
 <hr>
@@ -92,7 +101,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s23-護身">護身</h3>
 <p>當你使用戰闊劍進行格擋時，你的格擋防禦增加 2 點。當你使用戰闊劍時進行全防禦時，你的閃避防禦增加 2 點。</p>
 <h3 id="s24-格擋">格擋</h3>
-<p>本武器獲得【格擋】特性，並且在計算【格擋】特性時，武器體積上升 1 點。</p>
+<p>本武器獲得<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性，並且在計算<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性時，武器體積上升 1 點。</p>
 <h3 id="s25-猛烈攻擊">猛烈攻擊</h3>
 <p>使用本武器進行全力攻擊時，防禦受到的減值減少 2 點。</p>
 <hr>
@@ -100,7 +109,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>魔幻本質</p>
 <p>價格：200分<br>分類：匕首<br>前提：要求白刃 3<br>描述：這是一把近戰用的匕首。<br>武器基本屬性：武器傷害2 L</p>
 <h3 id="s27-高速">高速</h3>
-<p>若使用者在敏捷上至少有 1 點附加成功則該武器近戰攻擊時獲得【高速 2 】特性。</p>
+<p>若使用者在敏捷上至少有 1 點附加成功則該武器近戰攻擊時獲得<span class="tref" data-t="高速" data-v="2" role="button" tabindex="0">高速 2</span>特性。</p>
 <h3 id="s28-近戰">近戰</h3>
 <p>這把匕首在投擲時的基礎射程變爲10米。</p>
 <hr>
@@ -112,14 +121,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s31-勇士巨劍">勇士巨劍</h2>
 <p>本質：魔幻本質<br>價格：200分<br>分類：重劍<br>前提：要求力量 4 ，白刃 3 ，<br>體積：4<br>武器基本屬性：傷害 5L</p>
 <h3 id="s32-格擋">格擋</h3>
-<p>如果你在力量上有至少一個附加成功那麼你此劍擁有【格擋】特性。</p>
+<p>如果你在力量上有至少一個附加成功那麼你此劍擁有<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性。</p>
 <hr>
 <h2 id="s33-念珠">念珠</h2>
 <p>本質：魔幻本質<br>價格：200分<br>分類：無，應用專業：念珠<br>前提：專業：念珠<br>體積：1<br>武器基本屬性：傷害2B</p>
 <h3 id="s34-堅定">堅定</h3>
 <p>當你持有它時，意志檢定有 1DP 器械加值。</p>
 <h3 id="s35-退散">退散</h3>
-<p>當你使用念珠攻擊靈體時，其傷害變爲2L，並且獲得【幽冥】特性。</p>
+<p>當你使用念珠攻擊靈體時，其傷害變爲2L，並且獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
 <hr>
 <h2 id="s36-薙刀">薙刀</h2>
 <p>本質：魔幻本質<br>價格：200分<br>分類：彎刀<br>武器基本屬性：3L</p>
@@ -148,7 +157,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>使用本武器進行白刃攻擊檢定時獲得1個附加成功。</p>
 <hr>
 <h2 id="s47-桃木劍">桃木劍</h2>
-<p>本質：魔幻本質<br>價格：500<br>分類：長劍<br>體積：2<br>描述：完整一塊桃木做的木劍，上面的雕刻能對道術有加成，車間流水線制式工具，說實話，這種東西只是普通貨。<br>武器基本屬性：武器傷害 4L<br>武器特殊屬性：【魔法】</p>
+<p>本質：魔幻本質<br>價格：500<br>分類：長劍<br>體積：2<br>描述：完整一塊桃木做的木劍，上面的雕刻能對道術有加成，車間流水線制式工具，說實話，這種東西只是普通貨。<br>武器基本屬性：武器傷害 4L<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <h3 id="s48-木質">木質</h3>
 <p>桃木劍對非黑暗生物只造成衝擊傷害，並且無法進行材質改造。</p>
 <h3 id="s49-道術武器">道術武器</h3>
@@ -158,6 +167,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：魔幻本質<br>價格：500<br>分類：長劍<br>體積：2<br>描述：這是一把普通的長劍，上面刻有“執子之手，與子偕老”八個字。<br>當兩個人對着這把劍宣誓“執子之手，與子偕老”，並用此劍穿透兩人的心臟後只會對這兩個人造成 1 點不可減免的惡性傷害，若是兩人是真心相愛，則傷害會在 1 輪後自動復原，並且從此他們兩個人的壽命變爲二人的壽命總和除二，使得兩個人永遠擁有相同的壽命，並且一個人漸漸老去時，另一個人也會跟着老去（這不是衰老效果）。若是兩個人並不是真心相愛，那麼這 1A 的傷害他們永遠不會被治癒，這是一個 S 級的詛咒效果。</p>
 <p>特殊：當其中一個目標獲得永生效果時，另外一個目標也一同獲得。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

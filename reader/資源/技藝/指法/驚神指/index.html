@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -50,6 +59,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>冬雪雪冬小大寒，冰冷霸殺之招，招式殺氣橫溢，宛若冬日寒風，冰冷無情，使用標準動作，對敵人展開毫不留情的凌厲攻擊，消耗 5 點能量，使用者在肉搏攻擊上獲得 +8 招式加值和 +4 附加成功，無視 5 點 DR ，且由於寒氣四溢，你的附加成功在計算命中之前即可生效。</p>
 <h2 id="s6-三指彈天-四季合一">三指彈天・四季合一</h2>
 <p>價格：A+8000<br>前提：必須學會以上 4 式纔可以學習<br>破煞、驚夢、天敵，兼鬼神莫測之機而具駭退九天十地神魔之威，指風密如勁雨，如觀音揚技灑水，但非爲救人，而旨在殺人。此指法曾助白愁飛力敵關七、綿戰羣雄，名揚天下。縱然白愁飛最終爲雷媚所趁死於金風細雨樓，然而這路指法與他的想飛之心一起恐怕永遠不死不息。<br>驚神指之最終絕招，使用時威力之大難以想象，消耗本回合全部動作，花費 9 點能量，選定一個目標，最遠距離爲感知 X5 米，你對其進行一個肉搏攻擊，本次肉搏攻擊你獲得 +8 招式加值，以及 +4 附加成功加值，無視 5 點 DR ，並且針對本次攻擊你的所有附加成功可以在計算命中之前生效。同時該目標的基礎防禦減少你肉搏技能數，若因此減少爲 0 則還可以減少其格擋加值。然後以該點爲中心，範圍 10 米造成範圍傷害，以目標受到的傷害爲範圍傷害值，所有進行反射檢定的減少你肉搏技能樹，目標不會受到範圍傷害。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

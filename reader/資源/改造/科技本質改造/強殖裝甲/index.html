@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -47,7 +56,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：科技本質<br>分類：重型盔甲</p>
 <h4 id="s5-盔甲基礎屬性">盔甲基礎屬性</h4>
 <p>盔甲防禦12/12</p>
-<p>盔甲特殊屬性：【防彈】【防能量武器】【封閉3】【三防】</p>
+<p>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="3" role="button" tabindex="0">封閉 3</span><span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span></p>
 <h4 id="s6-呼喚殖裝">呼喚殖裝</h4>
 <p>接受改造者可以以一個自由動作呼喚強殖裝甲進行殖裝（穿戴）。殖裝和解除殖裝都是一個自由動作，平時凱普收藏在異空間之內。同時，在殖裝時，你以身體爲中心爆發出半徑2米的衝擊波，視爲傷害5L的範圍傷害，反射豁免。</p>
 <h4 id="s7-生物科技">生物科技</h4>
@@ -70,7 +79,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s16-切割">切割</h6>
 <p>當使用本武器攻擊沒有盔甲防禦的目標時，本武器的武器傷害提升4點，並且可以將該次攻擊中不超過本武器傷害一半的傷害提升1級。</p>
 <h6 id="s17-重壓炮">重壓炮</h6>
-<p>本質：科技本質<br>分類：能量彈<br>描述：通過腕部的瘤狀組織把從重力制御球中攝取的能量收蓄在五指之間，並形成極微小的黑洞，因黑洞蒸發產生衝擊波。<br>武器基本屬性：武器傷害6L<br>武器特殊屬性：【能量武器】</p>
+<p>本質：科技本質<br>分類：能量彈<br>描述：通過腕部的瘤狀組織把從重力制御球中攝取的能量收蓄在五指之間，並形成極微小的黑洞，因黑洞蒸發產生衝擊波。<br>武器基本屬性：武器傷害6L<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span></p>
 <h6 id="s18-聚能發射">聚能發射</h6>
 <p>使用本武器攻擊一次要消耗1點凱普能量。</p>
 <h6 id="s19-穩定射程">穩定射程</h6>
@@ -84,7 +93,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s23-音波轟鳴">音波轟鳴</h6>
 <p>本武器造成的傷害爲音波傷害，並且沒有聽覺的生物免疫本傷害。</p>
 <h6 id="s24-胸部粒子炮">胸部粒子炮</h6>
-<p>本質：科技本質<br>分類：炮<br>描述：藏在胸甲後的最強武器，肺部退化後重新形成的器官，需要充能才能發射。<br>武器基本屬性：武器傷害12L<br>武器特殊屬性：【能量武器】【貫穿】</p>
+<p>本質：科技本質<br>分類：炮<br>描述：藏在胸甲後的最強武器，肺部退化後重新形成的器官，需要充能才能發射。<br>武器基本屬性：武器傷害12L<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span></p>
 <h6 id="s25-聚能">聚能</h6>
 <p>使用本武器必須先以整輪動作蓄能，消耗5點凱普能量，然後在下一輪以標準動作纔可以發射。</p>
 <h6 id="s26-重炮">重炮</h6>
@@ -96,7 +105,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：科技本質<br>分類：重型盔甲</p>
 <h6 id="s29-盔甲基礎屬性">盔甲基礎屬性</h6>
 <p>盔甲防禦20/20</p>
-<p>盔甲特殊屬性：【防彈】【防能量武器】【神兵】【封閉4】【三防】</p>
+<p>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><span class="tref" data-t="封閉" data-v="4" role="button" tabindex="0">封閉 4</span><span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span></p>
 <h6 id="s30-呼喚殖裝">呼喚殖裝</h6>
 <p>接受改造者可以以一個自由動作呼喚強殖裝甲進行殖裝（穿戴）。殖裝和解除殖裝都是一個自由動作，平時凱普收藏在異空間之內。同時，在殖裝時，你以身體爲中心爆發出半徑2米的衝擊波，視爲傷害5L的範圍傷害，反射豁免。</p>
 <h6 id="s31-生物科技">生物科技</h6>
@@ -130,6 +139,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>任何被本裝置造成傷害的目標還會受到與相當於傷害值的耐力傷害。</p>
 <p><strong>千兆胸部粒子炮</strong></p>
 <p>如同胸部粒子炮，胸部粒子炮增加了新的重力控制球，能將全身能源循環增幅後射出。能耗提升至15點，武器傷害提升10點，爆炸範圍提升至100米，惡性傷害提升爲15點。同時不可單邊發射。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

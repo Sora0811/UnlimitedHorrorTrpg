@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -137,7 +146,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s38-儲能">儲能</h3>
 <p>在兌換本戒指時，你需要指定干涉力或一種通用能量，隨後本戒指只能接受這種能量。戒指可儲存的能量上限爲5點，你可以花費自由動作的爲其儲存任意點能量，在支付該能量時，可以直接支付戒指已儲存的能量。</p>
 <h3 id="s39-密修會的購物清單">密修會的購物清單</h3>
-<p>你可以購買不潔密修會的一些特產，即使在影片中也可以隨時兌換，每兌換一件物品便需要一個迅捷動作，如無特殊說明，使用購物清單中的消耗品需要一個標準動作，且每件物品皆爲消耗品，體積皆爲每10份算作1體積，無法以任何方式製造。<br>購物清單<br>名稱 價格 效果<br>不潔的鮮血 50 使用本物品後，你不會因傷勢嚴重而昏迷，持續一個場景。<br>蛤蟆的右腿 100 使用本物品後，你在反射檢定上獲得2DP環境加值，持續一個場景。<br>燈籠草 100 使用本物品後，你在意志檢定上獲得2DP環境加值，持續一個場景。<br>蠕動的肉 50 使用本物品後，你身上的嚴重傷害可當做衝擊傷害進行自然恢復，持續24小時。<br>人類的舌頭 250 你在進行一次操控相關檢定時，可以使用1件本物品並在該次檢定上獲得3DP褻瀆加值，這無需動作。<br>鏈接之物 250 你在受到不良狀態點數時，可以使用1件本物品並使該次需承受的不良狀態點數降低2點，這無需動作。<br>人類心臟 250 使用本物品後，之後你在意志檢定上獲得1個附加成功，持續一個場景。<br>人類肺 500 使用本物品後，你無須呼吸，持續一個場景。<br>人類頭蓋骨 500 每輪一次，你在施展法術時，可以使用1件本物品並使該法術的威力值增加1點，使用本物品無需動作。<br>人類肝臟 500 使用本物品後，你免疫D級以下的毒素與疾病效果，持續一個場景。<br>一寸長的指甲 500 當你進行攻擊時，可以使用1件本物品，隨後你該次攻擊獲得4點【破甲】，使用本物品無需動作。<br>大法師的書信 500 當你進行攻擊時，可以使用1件本物品，隨後你該次攻擊若成功造成傷害，你可以將該次傷害的傷害類型轉爲火焰、寒冰、腐蝕或雷電傷害，使用本物品無需動作。<br>寂靜角度的寶石 500 當你進行攻擊時，可以使用1件本物品，隨後你該次攻擊會使目標陷入C級措手不及狀態，使用本物品無需動作。<br>不可至之門的契約 D+500 當你進行攻擊時，可以使用1件本物品，隨後你該次攻擊獲得B級接觸攻擊效果，使用本物品無需動作。<br>永恆熾熱者的祝福 D+500 當你進行攻擊時，可以使用1件本物品，隨後你該次攻擊獲得12DP器械加值，使用本物品無需動作。<br>生命承載者的恩賜 D+500 使用本物品後，你獲得等同於你傳奇操控*3點臨時生命，持續一個場景。<br>人類大腦 D+500 使用本物品後，你的所有攻擊獲得【褻瀆】特性，持續一個場景。<br>虔誠者的靈魂 D+500 使用本物品後，你的所有攻擊獲得【神聖】特性，持續一個場景。<br>暗亡者的烙印 D+500 使用本物品後，你的所有攻擊獲得【幽冥】特性，持續一個場景。</p>
+<p>你可以購買不潔密修會的一些特產，即使在影片中也可以隨時兌換，每兌換一件物品便需要一個迅捷動作，如無特殊說明，使用購物清單中的消耗品需要一個標準動作，且每件物品皆爲消耗品，體積皆爲每10份算作1體積，無法以任何方式製造。<br>購物清單<br>名稱 價格 效果<br>不潔的鮮血 50 使用本物品後，你不會因傷勢嚴重而昏迷，持續一個場景。<br>蛤蟆的右腿 100 使用本物品後，你在反射檢定上獲得2DP環境加值，持續一個場景。<br>燈籠草 100 使用本物品後，你在意志檢定上獲得2DP環境加值，持續一個場景。<br>蠕動的肉 50 使用本物品後，你身上的嚴重傷害可當做衝擊傷害進行自然恢復，持續24小時。<br>人類的舌頭 250 你在進行一次操控相關檢定時，可以使用1件本物品並在該次檢定上獲得3DP褻瀆加值，這無需動作。<br>鏈接之物 250 你在受到不良狀態點數時，可以使用1件本物品並使該次需承受的不良狀態點數降低2點，這無需動作。<br>人類心臟 250 使用本物品後，之後你在意志檢定上獲得1個附加成功，持續一個場景。<br>人類肺 500 使用本物品後，你無須呼吸，持續一個場景。<br>人類頭蓋骨 500 每輪一次，你在施展法術時，可以使用1件本物品並使該法術的威力值增加1點，使用本物品無需動作。<br>人類肝臟 500 使用本物品後，你免疫D級以下的毒素與疾病效果，持續一個場景。<br>一寸長的指甲 500 當你進行攻擊時，可以使用1件本物品，隨後你該次攻擊獲得4點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>，使用本物品無需動作。<br>大法師的書信 500 當你進行攻擊時，可以使用1件本物品，隨後你該次攻擊若成功造成傷害，你可以將該次傷害的傷害類型轉爲火焰、寒冰、腐蝕或雷電傷害，使用本物品無需動作。<br>寂靜角度的寶石 500 當你進行攻擊時，可以使用1件本物品，隨後你該次攻擊會使目標陷入C級措手不及狀態，使用本物品無需動作。<br>不可至之門的契約 D+500 當你進行攻擊時，可以使用1件本物品，隨後你該次攻擊獲得B級接觸攻擊效果，使用本物品無需動作。<br>永恆熾熱者的祝福 D+500 當你進行攻擊時，可以使用1件本物品，隨後你該次攻擊獲得12DP器械加值，使用本物品無需動作。<br>生命承載者的恩賜 D+500 使用本物品後，你獲得等同於你傳奇操控*3點臨時生命，持續一個場景。<br>人類大腦 D+500 使用本物品後，你的所有攻擊獲得<span class="tref" data-t="褻瀆" data-v="" role="button" tabindex="0">褻瀆</span>特性，持續一個場景。<br>虔誠者的靈魂 D+500 使用本物品後，你的所有攻擊獲得<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span>特性，持續一個場景。<br>暗亡者的烙印 D+500 使用本物品後，你的所有攻擊獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性，持續一個場景。</p>
 <h4 id="s40-不潔密修會指環-達爾版">不潔密修會指環（達爾版）</h4>
 <p>本質：魔幻本質<br>價格：D+2000<br>分類：戒指<br>描述：密修會的成員的標誌具有多種不同功用。</p>
 <h3 id="s41-儲物">儲物</h3>
@@ -173,7 +182,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：C+1000<br>能耗：3點干涉力<br>動作：標準動作<br>射程：操控值*10米<br>目標：一個目標<br>範圍：無<br>持續：見下<br>描述：這種病菌並沒有什麼危害，他僅僅能借用被感染者的感官。<br>效果：你進行一次施法檢定，目標以偵查檢定進行對抗，若你在該次對抗中勝出，則你可以將“瀰漫病菌”植入對方體內，並且對方不會意識到你對其植入了“瀰漫病菌”，這是一個等同於本血統等級的疾病效果，持續時間爲永久。<br>若目標在該次對抗中勝出則你植入失敗，並且對方會得知你試圖將病菌植入他體內，但其無法透過此法得知病菌的具體效果，但透過主神修復或有任意單位在得知目標被你植入了該病菌後，可以在目標自願的情況下以一個週期爲1小時，DC等同於你該次施法檢定成功數的智力+醫學延長檢定來結束該效果的持續時間。<br>僅針對被你植入“瀰漫病菌”的目標，無論你對其是否具備效果線和視野線，你都可以花費1個標準動作進行一次DC爲目標的感知值+目標最高支線等級（D1C3B5A7S9）*1點的操控+耐力檢定，若檢定失敗則你該次行動無效，並且目標會立刻發現你該次行動並得知你在其體內植入了“瀰漫病菌”以及該病菌的具體效果。<br>若檢定成功，目標不會發現你該次行動，這也是一個附身效果，附身期間你無法感知你身邊的一切，並且你視爲無助狀態，但是目標身上一般得知對方所能看到、聽到、感知到的一切（即使對方使用心靈交流等方式你也能夠得知其心靈交流的內容，但這不意味着你能夠讀取對方的真實思想，也不代表你能得知目標的具體位置，具體可由ST裁定），持續至你主動花費一個標準動作脫離該狀態爲止。<br>你同一時間只能以此方法得知一個目標所能看到、聽到、感知到的一切，這無法使你對目標進行定位。<br>此外，你同一時間只能對不超過你傳奇操控*1名單位植入“瀰漫病菌”，但你可以花費一個自由動作結束一名被你植入“瀰漫病菌”的單位身上的病菌持續時間。</p>
 <h3 id="s51-萬物支配者專屬物品">萬物支配者專屬物品</h3>
 <h4 id="s52-能量武裝">能量武裝</h4>
-<p>本質：魔幻本質<br>價格：C+4000<br>分類：重甲<br>描述：由蒼白色的骨骼與血肉所集合成的鎧甲，不詳的氣息縈繞在周圍<br>盔甲基本屬性：盔甲防禦9/9，盔甲減值2<br>盔甲特殊屬性：【封閉2】【三防】</p>
+<p>本質：魔幻本質<br>價格：C+4000<br>分類：重甲<br>描述：由蒼白色的骨骼與血肉所集合成的鎧甲，不詳的氣息縈繞在周圍<br>盔甲基本屬性：盔甲防禦9/9，盔甲減值2<br>盔甲特殊屬性：<span class="tref" data-t="封閉" data-v="2" role="button" tabindex="0">封閉 2</span><span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span></p>
 <h4 id="s53-能量增益">能量增益</h4>
 <p>穿戴者在操控上獲得3點能量加值。</p>
 <h4 id="s54-傷害削弱">傷害削弱</h4>
@@ -201,7 +210,53 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s65-例子">例子</h4>
 <p>進行本項盔甲改造後，穿戴者處於解開一階基因鎖狀態時，其改爲可以將其傳奇風度和傳奇操控中較低者作爲完美加值加到其任何檢定上，而非傳奇感知和傳奇智力中較低者；在使用意志力的基礎用法時，其可以獲得等於自身風度和操控中較低者的額外加值，而不再是感知和智力。</p>
 <h5 id="s66-聖化寶石">聖化寶石</h5>
-<p>本質：魔幻本質<br>價格：C+1000<br>分類：消耗品<br>描述：這是一顆寫滿了隱祕咒文的寶石。<br>效果：你可以花費一個標準動作選定一把你當前擁有的近戰白刃武器並使用本物品，隨後該武器分類變爲長棍並失去所有基本屬性、特殊屬性、特性以及附魔和改造效果。<br>隨後，在持用該武器時，武器基本屬性在購買時每有1L武器傷害，持用者便可以在施法檢定上獲得1DP神聖加值；<br>該武器在購買時的支線等級每有1級（D1C2B3A4S5，雙支線視作單支線計算），持用者便在施法檢定上獲得1個附加成功；<br>其特殊屬性在購買時原本每有1點【破甲】，持用者在施展能夠造成傷害的法術時，該次法術便獲得1點【破甲】；<br>其特殊屬性在購買時原本每有1點【破魔】，持用者在施展能夠造成傷害的法術時，該次法術便獲得1點【破魔】。<br>這在畫面效果上表現爲你將寶石貼在一把武器上，隨後它融入這把武器，而武器的外形永久改爲一把權杖。</p>
+<p>本質：魔幻本質<br>價格：C+1000<br>分類：消耗品<br>描述：這是一顆寫滿了隱祕咒文的寶石。<br>效果：你可以花費一個標準動作選定一把你當前擁有的近戰白刃武器並使用本物品，隨後該武器分類變爲長棍並失去所有基本屬性、特殊屬性、特性以及附魔和改造效果。<br>隨後，在持用該武器時，武器基本屬性在購買時每有1L武器傷害，持用者便可以在施法檢定上獲得1DP神聖加值；<br>該武器在購買時的支線等級每有1級（D1C2B3A4S5，雙支線視作單支線計算），持用者便在施法檢定上獲得1個附加成功；<br>其特殊屬性在購買時原本每有1點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>，持用者在施展能夠造成傷害的法術時，該次法術便獲得1點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>；<br>其特殊屬性在購買時原本每有1點<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>，持用者在施展能夠造成傷害的法術時，該次法術便獲得1點<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>。<br>這在畫面效果上表現爲你將寶石貼在一把武器上，隨後它融入這把武器，而武器的外形永久改爲一把權杖。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

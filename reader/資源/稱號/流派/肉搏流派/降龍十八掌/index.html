@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -43,10 +52,10 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>降龍十八掌</p>
 <p>本質：特異本質<br>前提：需求 KungFu 專長 3 級，肉搏技能 5 級並擁有專業：手，習得“少陽神功”或“太極心經”<br>描述：每個中華男兒心中都有一個武俠夢，夢想着能夠行俠仗義仗劍四方。而提及他們最想學習的掌法，那麼其中絕對會有大俠蕭峯、郭靖、北丐洪七公他們的蓋世絕學 , 丐幫神功 ―― 降龍十八掌！<br>特殊：如無特殊說明，本流派下所有招式無需按照順序兌換，只要開啓技能樹後即可購買技能樹下任意等級的招式，這些招式皆帶有【陽性武學】關鍵字，但你必須以手作爲天生武器才能施展這些招式。<br>價格：D+1000<br>特性：剛柔並濟（五特性），英魂（負特性）<br>技能樹：開啓降龍十八掌技能樹<br>描述：降龍十八掌寄託了中華男兒熱血和各個世界的喬峯、郭靖、洪七公的英魂，已經自行誕生了一個奇妙靈魂，兌換降龍十八掌的人物必須做到爲國爲民，以天下爲己任，做一個頂天立地的漢子。</p>
 <h2 id="s3-剛柔並濟">剛柔並濟</h2>
-<p>當你以力量作爲關鍵屬性進行近戰肉搏攻擊時，你該次攻擊獲得等同於你傳奇敏捷的附加成功；當你以敏捷作爲關鍵屬性進行近戰肉搏攻擊時，你該次攻擊獲得等同於你傳奇力量的附加成功；你每有 1 點傳奇力量，你的近戰肉搏攻擊便增加 1 點【破甲】；你每有 1 點傳奇敏捷，你的近戰肉搏攻擊便增加 2 點【高速優勢】。<br>如果你願意的話，在施展降龍十八掌下的招式時可以打出龍型氣勁，這是一個純畫面效果。</p>
+<p>當你以力量作爲關鍵屬性進行近戰肉搏攻擊時，你該次攻擊獲得等同於你傳奇敏捷的附加成功；當你以敏捷作爲關鍵屬性進行近戰肉搏攻擊時，你該次攻擊獲得等同於你傳奇力量的附加成功；你每有 1 點傳奇力量，你的近戰肉搏攻擊便增加 1 點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>；你每有 1 點傳奇敏捷，你的近戰肉搏攻擊便增加 2 點【高速優勢】。<br>如果你願意的話，在施展降龍十八掌下的招式時可以打出龍型氣勁，這是一個純畫面效果。</p>
 <h2 id="s4-英魂">英魂</h2>
 <p>你行事必須堂堂正正，爲國爲民，以天下爲己任，這具體表現爲你無法對他人進行突襲，並且當你的國家（包括影片內）陷入覆滅的危機時，你必須儘可能地去拯救自己的國家，你不可蓄意傷及無辜（該無辜不包括只有你知曉其罪證的人、謀劃足以傷及他人且能夠確保實行但尚未實行之人。但你的攻擊只是爲了阻止他們作惡而非泄憤，你的攻擊不能逾越過度，譬如你顯然不能僅僅因爲對方偷看女性洗澡而打斷他的雙腿） ，若違背以上準則，你會失去降龍十八掌所有被動效果帶來的好處，並且在主動施展降龍十八掌招式的相關檢定中失去 4 個成功數，持續一部影片。</p>
-<p>選開：若你已強化葵花寶典，千年殺，飛龍探雲手或類似風格的能力，則你無法獲得和使用降龍十八掌下的所有能力，反之亦然。<br>升階：當你習得3招本流派技能樹下的招式，你在施展本流派技能樹下的招式時，可以獲得等同於你已經掌握的降龍十八掌招式數量 /3 個附加成功。<br>升階：當你習得6招本流派技能樹下的招式，你的天生武器獲得【擊飛】特性。<br>升階：當你習得9招本流派技能樹下的招式，你的天生武器獲得【幽冥】特性。<br>升階：當你習得18招本流派技能樹下的招式，你在施展本流派技能樹下的招式時，可以造成力場傷害。</p>
+<p>選開：若你已強化葵花寶典，千年殺，飛龍探雲手或類似風格的能力，則你無法獲得和使用降龍十八掌下的所有能力，反之亦然。<br>升階：當你習得3招本流派技能樹下的招式，你在施展本流派技能樹下的招式時，可以獲得等同於你已經掌握的降龍十八掌招式數量 /3 個附加成功。<br>升階：當你習得6招本流派技能樹下的招式，你的天生武器獲得<span class="tref" data-t="擊飛" data-v="" role="button" tabindex="0">擊飛</span>特性。<br>升階：當你習得9招本流派技能樹下的招式，你的天生武器獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。<br>升階：當你習得18招本流派技能樹下的招式，你在施展本流派技能樹下的招式時，可以造成力場傷害。</p>
 <h2 id="s5-降龍十八掌技能樹">降龍十八掌技能樹</h2>
 <h3 id="s6-第一式">第一式</h3>
 <p>亢龍有悔</p>
@@ -80,7 +89,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：C+1000<br>動作：標準動作<br>能耗：3 點內力<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：郭靖猛覺得勁風罩上身來，心知不妙，一招「震驚百里」，也是雙掌向前平推，這是降龍十八掌中威力極大的一招。<br>效果：你進行一次近戰肉搏攻擊，並且可以無視目標總計不超過你該次攻擊破甲值三分之一的傷害降低類能力（按傷害抵消→傷害忽略→傷害吸收→能量抗力→傷害減免的順序計算）。</p>
 <h3 id="s17-第九式">第九式</h3>
 <p>或躍在淵</p>
-<p>價格：D+ 5 00<br>動作：標準動作<br>能耗：1 點內力<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：這第二掌「或躍在淵」，卻再也不敢留力，吸一口氣，呼的一響，左掌前探，右掌倏地從左掌底下穿了出去，直擊他小腹。<br>效果：你進行一次近戰肉搏攻擊，在該次攻擊中，你的天生武器增加等同於你已習得的降龍十八掌招式數量/點【破甲】，同時具備【爆矢】特性。在畫面效果上表現爲你的掌勁放大數倍，而非手掌的真實體積變大。</p>
+<p>價格：D+ 5 00<br>動作：標準動作<br>能耗：1 點內力<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：這第二掌「或躍在淵」，卻再也不敢留力，吸一口氣，呼的一響，左掌前探，右掌倏地從左掌底下穿了出去，直擊他小腹。<br>效果：你進行一次近戰肉搏攻擊，在該次攻擊中，你的天生武器增加等同於你已習得的降龍十八掌招式數量/點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>，同時具備<span class="tref" data-t="爆矢" data-v="" role="button" tabindex="0">爆矢</span>特性。在畫面效果上表現爲你的掌勁放大數倍，而非手掌的真實體積變大。</p>
 <h3 id="s18-第十式">第十式</h3>
 <p>雙龍取水</p>
 <p>價格：C+1000<br>動作：標準動作<br>能耗：3 點內力<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：郭靖剛從小艇艇首爬上甲板，眼見勢急，已自不及搶上相救，雙掌齊發，一招「雙龍取水」，猛擊歐陽鋒後腰。<br>效果：你對目標進行兩次近戰肉搏攻擊，這是兩次攻擊，並且視作你施展了兩次降龍十八掌的招式。</p>
@@ -89,7 +98,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：D+500<br>動作：迅捷動作<br>能耗：1 點內力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>效果：在你施展一次降龍十八掌下的招式後，你可以花費迅捷動作支付 1 點內力，之後若你本回合移動的距離尚未超過你的基礎移動速度，則你可以再進行一次移動，該次移動的距離不得超過你的基礎移動速度減去你本回合已移動的距離 *1 米。</p>
 <h3 id="s20-第十二式">第十二式</h3>
 <p>時乘六龍</p>
-<p>價格：C+1000<br>動作：反射動作<br>能耗：3 點內力<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：1 輪<br>描述：易經：乾卦：文言：乾元者，始而亨者也……時乘六龍，以御天也。雲行雨施，天下平也。<br>效果：當你受到攻擊時，若目標位於你觸及範圍內，你可以花費反射動作支付 3 點內力對其進行一次近戰肉搏攻擊，該次攻擊可攀附一招施展動作爲標準動作或以下的降龍十八掌招式，並且在本回合內，你下一次近戰肉搏攻擊獲得【連射】特性。</p>
+<p>價格：C+1000<br>動作：反射動作<br>能耗：3 點內力<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：1 輪<br>描述：易經：乾卦：文言：乾元者，始而亨者也……時乘六龍，以御天也。雲行雨施，天下平也。<br>效果：當你受到攻擊時，若目標位於你觸及範圍內，你可以花費反射動作支付 3 點內力對其進行一次近戰肉搏攻擊，該次攻擊可攀附一招施展動作爲標準動作或以下的降龍十八掌招式，並且在本回合內，你下一次近戰肉搏攻擊獲得<span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span>特性。</p>
 <h3 id="s21-第十三式">第十三式</h3>
 <p>密雲不雨</p>
 <p>價格：C +1000<br>動作：整輪動作<br>能耗：3點內力<br>射程：接觸<br>目標：多個目標<br>範圍：等同於你的近戰肉搏觸及範圍<br>持續：立即<br>描述：郭靖使一招「密雲不雨」，雙掌交替連拍，擊向裘千仞頭頂，左臂格開篙頭，身子續向敵船落去。<br>效果：你對範圍內的目標分別進行一次近戰肉搏攻擊，若成功造成傷害，則受到傷害的目標還需要通過一個 DC 爲該次攻擊傷害值的反射檢定，若其檢定未通過則需承受差值的糾纏點數，不可疊加。</p>
@@ -108,6 +117,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s26-第十八式">第十八式</h3>
 <p>神龍擺尾</p>
 <p>價格：B+2000<br>動作：標準動作<br>能耗：5 點內力<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：黎生聽得背後風響，衣上也已微有所感，就在這一瞬之間，反手橫劈，仍是剛纔使過的“降龍十八掌”中那一招「神龍擺尾」。<br>被動效果：你的天生武器傷害增加等同於你已習得的降龍十八掌招式數量 *1 點。<br>效果：你對目標進行一次近戰肉搏攻擊，該次攻擊觸及範圍提升 20 米，並獲得等同於你本回合已施展過的降龍十八掌招式次數 *2 個附加成功，並且提升等額的傷害上限；此外，目標需要通過一個 DC 爲你該次攻擊傷害值的強韌檢定，若其檢定未通過，則該次攻擊中等同於你天生武器傷害值的傷害提升 1 級。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

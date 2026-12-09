@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -56,7 +65,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s8-土">土</h3>
 <p>人物的力量增加等同於威力值的增強加值。此外，人物獲得掘穴速度，數值等同於基礎移動速度的 1/4 ，會在身後留下通道，除非移動後花費一個迅捷動作掩埋通道 .</p>
 <h3 id="s9-金屬">金屬</h3>
-<p>人物的決心增加等同於威力值的增強加值，人物的天生武器傷害提升 2L ，以及 3 點破甲，並獲得【精金】材質特性。</p>
+<p>人物的決心增加等同於威力值的增強加值，人物的天生武器傷害提升 2L ，以及 3 點破甲，並獲得<span class="tref" data-t="精金" data-v="" role="button" tabindex="0">精金</span>材質特性。</p>
 <h2 id="s10-4-級-元素掌控">4 級：元素掌控</h2>
 <p>威力值：10<br>施展時間：標準動作<br>消耗：7 點魔力<br>成分：語言，姿勢<br>射程：視距<br>目標：無<br>範圍：見下<br>持續：專注，每 10 輪消耗 1 點魔力<br>描述：仙靈通過這個契約可以創造出大量來自自然界的元素，或者掌控元素的本質流動。<br>效果：使用此契約時，選擇一種風，火，水，土元素，你可以在射程內製造相當於你威力值 / 個體積 5 的該元素生物，一般不會造成攻擊效果。<br>然後，你還可以以一個移動動作指揮這些元素按照你的命令進行簡單的行動。<br>這些生物的生理系屬性和感知等於你的智力值一半，其他屬性視爲空，其對應的技能檢定與你相同，基礎移動速度等於你的基礎移動速度，先攻與你相同，擁有元素生物特性，並根據不同的元素獲得以下不同的能力：</p>
 <h3 id="s11-火元素">火元素</h3>
@@ -68,7 +77,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s14-土元素">土元素</h3>
 <p>攻擊造成腐蝕嚴重傷害，可以以基礎移動速度在地下移動，敏感範圍獲得顫動感知。<br>你與這些元素生物心靈鏈接，你可以如同控制自己一般控制他們，並且獲得他們的感知效果。</p>
 <h2 id="s15-5-級-元素聖者">5 級：元素聖者</h2>
-<p>威力值：16<br>施展時間：整輪動作<br>消耗：9 點魔力<br>成分：語言，姿勢<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一場景<br>描述：最強大的仙靈可以召喚元素界域的聖者與自己融爲一體，以自然的原始之力摧毀一切敵人。<br>效果：選擇一種地（腐蝕傷害），水（冰霜傷害），火（火焰傷害），風（雷電傷害），金屬（物理傷害），在契約完成時，該元素會充盈於人物全身――火焰會在人物的身上燃燒，岩石會代替人物的肌膚，雷電會通過人物的雙眼、髮梢和雙手向周圍發散，以此類推。<br>你進行施法檢定，每 1 點成功數可以使自己在天生防禦上增加 1 點；人物的任何攻擊檢定若成功命中，則對目標額外造成相當於施法成功數 / 點對應的元素嚴重傷害。<br>人物免疫不具備【魔法】特性和魔法類別來源造成的傷害。對應選擇的能量，人物同時免疫該能量傷害。</p>
+<p>威力值：16<br>施展時間：整輪動作<br>消耗：9 點魔力<br>成分：語言，姿勢<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一場景<br>描述：最強大的仙靈可以召喚元素界域的聖者與自己融爲一體，以自然的原始之力摧毀一切敵人。<br>效果：選擇一種地（腐蝕傷害），水（冰霜傷害），火（火焰傷害），風（雷電傷害），金屬（物理傷害），在契約完成時，該元素會充盈於人物全身――火焰會在人物的身上燃燒，岩石會代替人物的肌膚，雷電會通過人物的雙眼、髮梢和雙手向周圍發散，以此類推。<br>你進行施法檢定，每 1 點成功數可以使自己在天生防禦上增加 1 點；人物的任何攻擊檢定若成功命中，則對目標額外造成相當於施法成功數 / 點對應的元素嚴重傷害。<br>人物免疫不具備<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性和魔法類別來源造成的傷害。對應選擇的能量，人物同時免疫該能量傷害。</p>
 <h3 id="s16-虛榮">虛榮</h3>
 <h2 id="s17-1-級-貴族舞會的假面">1 級：貴族舞會的假面</h2>
 <p>威力值：2<br>施展時間：反射動作<br>消耗：1 點魔力<br>成分：語言，姿勢<br>射程：無<br>目標：一個目標<br>範圍：無<br>持續：一個場景，或直到仙靈的僞裝被他人揭露爲止。<br>描述：這個契約可以讓他人誤以爲仙靈地位顯赫，從而改變他們對仙靈的態度。這並不能真正改變目標的思想，但是可以讓仙靈的行動更少受質疑，或增加其說服力。<br>效果：你進行施法檢定，目標以意志豁免，若目標失敗，則會誤以爲仙靈身處高位，或者是值得尊敬的名流，再或者是某個知名人士。仙靈並不能控制目標眼中看到的具體形象和身份，只能讓他覺得這是“我工作地方的政要”或者“一位相當有名的人”。如果目標特別渴望與某個大人物溝通，他會誤以爲仙靈就是那個人物。<br>這在數據上會表現在仙靈針對該目標的交涉，脅迫，唬騙檢定上獲得相當於威力值的 DP 增強加值。<br>無論成功與否，此契約在一個場景內對同一個目標不能使用超過一次。</p>
@@ -104,6 +113,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s32-5-級-復仇狂怒">5 級：復仇狂怒</h2>
 <p>威力值：16<br>施展時間：自由動作<br>消耗：9 點魔力<br>成分：語言<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一個場景<br>描述：這個契約會使得仙靈進入狂熱的憤怒，並將這憤怒化爲絕無僅有的強大力量。<br>效果：你進行一個施法檢定，每有 1 點成功數，則你的生理系所有檢定獲得成功數的 DP 士氣加值。<br>此外，人物不會因爲傷勢而昏迷。在契約持續期間，人物可以免疫非自己帶來的任何影響心靈效果，這是一個 S 級效果。</p>
 <p>先決：人物所愛的人被殺、承受惡性傷害、受到威脅或者被嚴重侮辱，人物爲復仇或拯救所愛之人而作戰。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

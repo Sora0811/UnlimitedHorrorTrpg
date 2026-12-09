@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -52,13 +61,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s7-修煉">修煉</h3>
 <p>無需逐級修煉</p>
 <h2 id="s8-光速踢">光速踢</h2>
-<p>價格：18XP<br>描述：將光子積蓄於小腿上，將腿以光速踢出，也能射出一道激光，威力足以毀滅一顆巨大的紅樹。<br>以一個標準動作，你可以進行遠程肉搏攻擊，攻擊檢定爲你敏捷/力量取高+肉搏（踢擊）+天生武器傷害，本次攻擊的最大射程爲你的耐力值*5米，擁有【能量武器】【高速8】特性，造成光能傷害。</p>
+<p>價格：18XP<br>描述：將光子積蓄於小腿上，將腿以光速踢出，也能射出一道激光，威力足以毀滅一顆巨大的紅樹。<br>以一個標準動作，你可以進行遠程肉搏攻擊，攻擊檢定爲你敏捷/力量取高+肉搏（踢擊）+天生武器傷害，本次攻擊的最大射程爲你的耐力值*5米，擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="高速" data-v="8" role="button" tabindex="0">高速 8</span>特性，造成光能傷害。</p>
 <h2 id="s9-鐳射光線">鐳射光線</h2>
-<p>價格：24XP<br>描述：用手指發出的激光射穿敵人，同時能產生大範圍爆炸。<br>以一個標準動作，你可以進行遠程攻擊，攻擊檢定爲敏捷+運動（射線）+武器傷害，武器傷害爲你最高支線等級+耐力附加成功數。本次攻擊的最大射程爲你耐力值<em>20米，擁有【貫穿】【能量武器】【高速12】特性，造成光能傷害。計算貫穿後，在最後無法貫穿的目標處發生爆炸，爆炸範圍爲你耐力附加成功</em>10米，造成相當於武器傷害數的範圍光能嚴重傷害，反射豁免。</p>
+<p>價格：24XP<br>描述：用手指發出的激光射穿敵人，同時能產生大範圍爆炸。<br>以一個標準動作，你可以進行遠程攻擊，攻擊檢定爲敏捷+運動（射線）+武器傷害，武器傷害爲你最高支線等級+耐力附加成功數。本次攻擊的最大射程爲你耐力值<em>20米，擁有<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="高速" data-v="12" role="button" tabindex="0">高速 12</span>特性，造成光能傷害。計算貫穿後，在最後無法貫穿的目標處發生爆炸，爆炸範圍爲你耐力附加成功</em>10米，造成相當於武器傷害數的範圍光能嚴重傷害，反射豁免。</p>
 <h2 id="s10-天叢雲劍">天叢雲劍</h2>
 <p>價格：32XP<br>描述：將光子凝聚成劍狀，作爲武器使用。<br>以一個移動動作，製造一把光能天叢雲劍，光能天叢雲劍擁有以下屬性：</p>
 <h2 id="s11-光能天叢雲劍">光能天叢雲劍</h2>
-<p>本質：特異本質<br>分類：長劍<br>武器基本屬性：武器傷害18L，【8加骰】<br>武器特殊屬性：【能量武器】【神兵】</p>
+<p>本質：特異本質<br>分類：長劍<br>武器基本屬性：武器傷害18L，【8加骰】<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s12-光能武器">光能武器</h3>
 <p>本武器造成的傷害爲光能傷害。</p>
 <h3 id="s13-速度之兵">速度之兵</h3>
@@ -68,7 +77,53 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s15-八咫鏡">八咫鏡</h2>
 <p>價格：32XP<br>描述：將手中凝聚的光發射出去，形成折射的光之軌道，一瞬間便能到達目的地。<br>以一個迅捷動作，發射一道光，光最大可以延伸相當於你耐力值*100米，若想拐彎則必須有反射點。然後本回合你可以立即以一個移動動作，傳送到這道光的任何位置上。</p>
 <h2 id="s16-八咫瓊勾玉">八咫瓊勾玉</h2>
-<p>價格：32XP<br>描述：躍上空中發射無數耀眼光彈，密集程度能把人打成篩子。屬於大範圍攻擊招式。<br>以一個整輪動作，先進行一個跳躍檢定，記錄其成功數。然後進行一次火力壓制，火力壓制攻擊檢定中的屬性爲敏捷，技能爲運動（射線），武器傷害爲你最高支線等級+耐力附加成功數，本次攻擊造成光能傷害，擁有【能量武器】特性。火力壓制的最大射程爲你跳躍檢定成功數*10米120度角的錐形範圍。</p>
+<p>價格：32XP<br>描述：躍上空中發射無數耀眼光彈，密集程度能把人打成篩子。屬於大範圍攻擊招式。<br>以一個整輪動作，先進行一個跳躍檢定，記錄其成功數。然後進行一次火力壓制，火力壓制攻擊檢定中的屬性爲敏捷，技能爲運動（射線），武器傷害爲你最高支線等級+耐力附加成功數，本次攻擊造成光能傷害，擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性。火力壓制的最大射程爲你跳躍檢定成功數*10米120度角的錐形範圍。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

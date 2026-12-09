@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -65,15 +74,15 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>威力值：6<br>專業：精神 死靈<br>價格：B+3000<br>成分：語言、姿勢、材料（沙子與玫瑰花瓣）<br>動作：標準<br>能耗：5<br>射程：智力值*20米<br>目標：所有目標<br>範圍：神祕學*5米半徑<br>持續：1輪/威力值<br>描述：施法者藉助古老夢神的力量，強行進入別人的心中，用自己的凝視，使對方陷入深沉的睡眠。<br>效果：這個法術可以影響任何不免疫睡眠的生物，包括超自然生物在內。你進行施法檢定，你檢定的成功數如常受到法術上限影響。目標意志豁免，若你成功，則目標立即倒地沉睡。<br>這是一個相當於本法術等級+1級的心靈影響效果。（最大S）</p>
 <hr>
 <h2 id="s9-投影魔術">投影魔術</h2>
-<p>威力值：6<br>專業：幻象 創造<br>價格：B+3000<br>成分：語言、姿勢<br>動作：迅捷<br>能耗：5<br>射程：無<br>目標：自身<br>範圍：無<br>持續：1輪/智力值<br>描述：以自己的意志爲樞紐，模糊真實與幻想之間的界線，將處於自己幻想中的物體投影到現世。<br>效果：你進行一次施法檢定，你檢定的成功數不受到法術上限影響，選擇一個物品，對其進行投影。<br>該物品若爲無支線，則DC爲3。<br>該物品若爲D級物品DC爲9。<br>該物品若爲C級物品DC爲27。<br>該物品若爲B級物品DC爲81<br>該物品若爲A級物品DC爲243.<br>同時，你的施法檢定獲得以下調整：<br>非常瞭解，是你製造的，並且攜帶超過3場恐怖片以上 DP+4<br>相對了解，攜帶超過1場恐怖片以上 DP+0<br>時常接觸，隊友身上的物品 DP-4<br>只用過一次 DP-8<br>只是見過實物，沒有碰過 DP-16<br>沒見過實物，只是見過影像，可以準確描述該物品 DP-32<br>沒見過實物，只是聽說 DP-64<br>你所能投影的物品等級不得超過你本法術等級-1.你無法投影擁有【神兵】【認主】生物，人工智能，消耗品，特異本質的物品。<br>投影出來的物品只有你可以使用，你投影出來的槍械擁有【無限彈藥】特性，但是無法使用特殊子彈。<br>你投影出來的物品若你想使用，則必須滿足前提。<br>你無法投影擁有攜帶上限的物品。（如法寶等）<br>你無法投影劇情物品。<br>你最多隻能投影相當於你傳奇智力的物品。</p>
+<p>威力值：6<br>專業：幻象 創造<br>價格：B+3000<br>成分：語言、姿勢<br>動作：迅捷<br>能耗：5<br>射程：無<br>目標：自身<br>範圍：無<br>持續：1輪/智力值<br>描述：以自己的意志爲樞紐，模糊真實與幻想之間的界線，將處於自己幻想中的物體投影到現世。<br>效果：你進行一次施法檢定，你檢定的成功數不受到法術上限影響，選擇一個物品，對其進行投影。<br>該物品若爲無支線，則DC爲3。<br>該物品若爲D級物品DC爲9。<br>該物品若爲C級物品DC爲27。<br>該物品若爲B級物品DC爲81<br>該物品若爲A級物品DC爲243.<br>同時，你的施法檢定獲得以下調整：<br>非常瞭解，是你製造的，並且攜帶超過3場恐怖片以上 DP+4<br>相對了解，攜帶超過1場恐怖片以上 DP+0<br>時常接觸，隊友身上的物品 DP-4<br>只用過一次 DP-8<br>只是見過實物，沒有碰過 DP-16<br>沒見過實物，只是見過影像，可以準確描述該物品 DP-32<br>沒見過實物，只是聽說 DP-64<br>你所能投影的物品等級不得超過你本法術等級-1.你無法投影擁有<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>生物，人工智能，消耗品，特異本質的物品。<br>投影出來的物品只有你可以使用，你投影出來的槍械擁有<span class="tref" data-t="無限彈藥" data-v="" role="button" tabindex="0">無限彈藥</span>特性，但是無法使用特殊子彈。<br>你投影出來的物品若你想使用，則必須滿足前提。<br>你無法投影擁有攜帶上限的物品。（如法寶等）<br>你無法投影劇情物品。<br>你最多隻能投影相當於你傳奇智力的物品。</p>
 <hr>
 <h2 id="s10-戰鬥之歌">戰鬥之歌</h2>
 <p>威力值：6<br>專業：變化 防護<br>價格：B+3000<br>成分：語言、姿勢<br>動作：整輪<br>能耗：5<br>射程：無<br>目標：自身<br>範圍：無<br>持續：智力值/輪<br>描述：以如歌的吟唱喚醒太古的英靈，從無盡的冥河中吸取戰士的記憶。將武者的力量、戰士的技巧融合於己身，易弱軀爲強體。這道法術是魔戰士的最愛，據說傳奇魔法使史普林菲爾德父子均擅長這道法術。<br>效果：持續時間內，你的生理系屬性獲得相當於傳奇智力/點增強加值。<br>你獲得相當於威力值的天生防禦，你的攻擊檢定獲得相當於你神祕學技能等級的DP增強加值。</p>
-<p>升階：當本法術升階至A級時，動作下降爲標準動作，你的肉體獲得【防彈】特性。<br>升階：當本法術升階至S級時，你的天生防禦變爲增加，你的肉體獲得【防能量武器】特性。</p>
+<p>升階：當本法術升階至A級時，動作下降爲標準動作，你的肉體獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性。<br>升階：當本法術升階至S級時，你的天生防禦變爲增加，你的肉體獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。</p>
 <hr>
 <h2 id="s11-烈陽光束">烈陽光束</h2>
-<p>關鍵字：【光】<br>威力值：6<br>專業：塑能 咒法<br>價格：B+3000<br>成分：語言、姿勢<br>動作：標準<br>能耗：5<br>射程：智力值*20米<br>目標：見下<br>範圍：無<br>持續：立即<br>描述：你將魔力轉化爲有如太陽的光束，你以施法檢定進行一次遠程接觸攻擊檢定，本次攻擊造成光能傷害，擁有【能量武器】【高速12】【光明】特性，並且額外忽略格檔加值。<br>在成功命中第一個目標之後，光束會穿透它的身體，對之後以其爲起點，相反方向120度錐形相當於你智力值/米的範圍內的所有目標造成相當於該目標受到傷害的光能範圍傷害，反射豁免，被命中的目標不會受到2次傷害。</p>
-<p>增幅：你每有1級施法者等級，則你在施展本法術時可以額外支付3點魔力，每支付的1點魔力可以使本法術的武器傷害提升1點。<br>升階：當本法術升階至A級時，射程變爲智力值*50米。<br>升階：當本法術升階至S級時，本法術無視目標的【防能量武器】特性。</p>
+<p>關鍵字：【光】<br>威力值：6<br>專業：塑能 咒法<br>價格：B+3000<br>成分：語言、姿勢<br>動作：標準<br>能耗：5<br>射程：智力值*20米<br>目標：見下<br>範圍：無<br>持續：立即<br>描述：你將魔力轉化爲有如太陽的光束，你以施法檢定進行一次遠程接觸攻擊檢定，本次攻擊造成光能傷害，擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="高速" data-v="12" role="button" tabindex="0">高速 12</span>【光明】特性，並且額外忽略格檔加值。<br>在成功命中第一個目標之後，光束會穿透它的身體，對之後以其爲起點，相反方向120度錐形相當於你智力值/米的範圍內的所有目標造成相當於該目標受到傷害的光能範圍傷害，反射豁免，被命中的目標不會受到2次傷害。</p>
+<p>增幅：你每有1級施法者等級，則你在施展本法術時可以額外支付3點魔力，每支付的1點魔力可以使本法術的武器傷害提升1點。<br>升階：當本法術升階至A級時，射程變爲智力值*50米。<br>升階：當本法術升階至S級時，本法術無視目標的<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。</p>
 <hr>
 <h2 id="s12-幻化靈體">幻化靈體</h2>
 <p>威力值：6<br>專業：變化 死靈<br>價格：B+3000<br>成分：語言、姿勢<br>動作：標準<br>能耗：5<br>射程：無<br>目標：自身<br>範圍：無<br>持續：智力值/輪 可解消<br>效果：你連同裝備一起幻化成靈體或者虛體。<br>啓動本法術時，你可以選擇變爲靈體或者虛體，選擇後在持續時間內，你變爲對應生物，獲得對應的特性，但是不獲得生命值調整。<br>同時你變成靈體或者虛體後，你可以如常影響現實世界。<br>同時你不會失去自己的天生防禦，並且如常使用自己的物品。<br>同時還可以如常開啓基因鎖。<br>若你在法術結束，變回實體時正在穿越實質物體（如：一面牆），則會從最近的開縫中擠出，擠出時每經過1米則會受到1點不可避免的嚴重傷害。</p>
@@ -121,7 +130,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>化爲天地元氣。</p>
 <hr>
 <h2 id="s24-氣化形體">氣化形體</h2>
-<p>關鍵字：【風】<br>專業：變化<br>威力值：6<br>價格：B+3000<br>成分：姿勢、材料／法器<br>動作：1標準動作<br>能耗：5<br>射程：接觸<br>目標：有意願且被接觸到的實體生物<br>持續時間：1分鐘/神祕學（或解消）<br>效果：受術者與其裝備變成半透明、朦朧且模糊不清。他的盔甲防禦，盾牌防禦和天生防禦不在生效，但是其他防禦仍然有效。受術者獲得全能量抗力10點，免疫非【魔法】【神器】武器對其造成的物理傷害。氣化時不能攻擊，也不能施展需要言語、姿勢、材料或器材以及需要接觸的法術。<br>氣體生物不能奔跑，但能以基礎速度減半的速度飛行，機動性靈活。即使穿戴或持有物品，依舊可以穿過小洞、窄縫或裂口。他會被風吹動，且不能進入水中或其他液體。即使是帶在身上一起氣化的物品，他也不能操作或啓動任何物體。原本就已啓動的物品仍保持作用，但有時其效果有待商榷（例如會影響防具或天生防禦加值的物品）。</p>
+<p>關鍵字：【風】<br>專業：變化<br>威力值：6<br>價格：B+3000<br>成分：姿勢、材料／法器<br>動作：1標準動作<br>能耗：5<br>射程：接觸<br>目標：有意願且被接觸到的實體生物<br>持續時間：1分鐘/神祕學（或解消）<br>效果：受術者與其裝備變成半透明、朦朧且模糊不清。他的盔甲防禦，盾牌防禦和天生防禦不在生效，但是其他防禦仍然有效。受術者獲得全能量抗力10點，免疫非<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神器" data-v="" role="button" tabindex="0">神器</span>武器對其造成的物理傷害。氣化時不能攻擊，也不能施展需要言語、姿勢、材料或器材以及需要接觸的法術。<br>氣體生物不能奔跑，但能以基礎速度減半的速度飛行，機動性靈活。即使穿戴或持有物品，依舊可以穿過小洞、窄縫或裂口。他會被風吹動，且不能進入水中或其他液體。即使是帶在身上一起氣化的物品，他也不能操作或啓動任何物體。原本就已啓動的物品仍保持作用，但有時其效果有待商榷（例如會影響防具或天生防禦加值的物品）。</p>
 <hr>
 <h2 id="s25-力牆術">力牆術</h2>
 <p>專業：塑能<br>威力值：6<br>價格：B+3000<br>能耗：5<br>成分：言語、姿勢、材料<br>動作：1標準動作<br>射程：智力/米<br>範圍：平面力牆，面積爲每神祕學/平方米<br>持續時間：1輪／威力值<br>範圍：你可造出隱形力牆。力牆不能移動，同時免疫非力場傷害，若你與目標處於力牆兩端則你們之間只有視野線沒有效果線。如果牆面被物體或生物阻斷，則法術失效。<br>針對力場傷害，力場牆的裝甲值等於威力值 *神祕學附加成功，結構值等於你的智力。</p>
@@ -183,7 +192,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s43-音波">——音波</h3>
 <p>音波不會改變你的膚色和髮色，而使在你的舉手投足間在空氣中產生一圈圈向外擴散的透明波紋，但不會有實質性影響。你會獲得相當於法術等級的音波抗力，在對物品進行近戰攻擊時無視物品的硬度相當於法術等級點。</p>
 <h3 id="s44-光能">——光能</h3>
-<p>光能會使你的膚色和髮色變爲白色，身邊的亮度有所提高，但不會有實質性的影響。你會獲得相當於法術等級的光能抗力，你在近戰攻擊上額外獲【能量武器】特性。</p>
+<p>光能會使你的膚色和髮色變爲白色，身邊的亮度有所提高，但不會有實質性的影響。你會獲得相當於法術等級的光能抗力，你在近戰攻擊上額外獲<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性。</p>
 <h3 id="s45-進化-雙腕掌握">進化·雙腕掌握</h3>
 <p>爲這個法術支付28點XP，可以進化出這個用法，使你可以在體內同時融合有兩道法術，可以融合的法術和融合帶來的效果如同術式本身所述，兩道法術融合帶來的傷害，特殊效果和消耗簡單疊加，增強加值不會疊加，如果兩個被融合的法術都是可以用標準動作來施展的法術，你可以用一個整輪動作來融合這兩個法術，或者以一個整輪動作進行兩次近戰攻擊，分別傳遞兩道法術。</p>
 <hr>
@@ -208,8 +217,8 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>注：劇情物品不可以用任何方式帶入這個避難所中</p>
 <hr>
 <h2 id="s54-奧能脈衝">奧能脈衝</h2>
-<p>專業：塑能<br>威力：6<br>價格：B+3000<br>動作：標準動作<br>能耗：5<br>成份：姿勢<br>射程：智力值*50米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>效果：你對指定一個方向射出一條超距離的能量衝擊，你以施法檢定進行一次遠程攻擊，武器傷害爲法術的威力值。造成光能傷害，擁有【能量武器】【魔法】【貫穿】特性。<br>該法術的傷害上限爲你的施法主屬性+神祕學+威力值。</p>
-<p>增幅：施法者等級到達A級時，可以再支付3點魔力，對於能量抗力，其帶有相等於傳奇智力和神祕學技能等級附加成功與威力值之和能量抗力穿透。<br>增幅︰施法者等級達至S時候可以再支付5點魔力，使奧能脈衝的【貫穿】改爲【超級貫穿】，但是最多可以影響不超過你傳奇智力的目標。</p>
+<p>專業：塑能<br>威力：6<br>價格：B+3000<br>動作：標準動作<br>能耗：5<br>成份：姿勢<br>射程：智力值*50米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>效果：你對指定一個方向射出一條超距離的能量衝擊，你以施法檢定進行一次遠程攻擊，武器傷害爲法術的威力值。造成光能傷害，擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性。<br>該法術的傷害上限爲你的施法主屬性+神祕學+威力值。</p>
+<p>增幅：施法者等級到達A級時，可以再支付3點魔力，對於能量抗力，其帶有相等於傳奇智力和神祕學技能等級附加成功與威力值之和能量抗力穿透。<br>增幅︰施法者等級達至S時候可以再支付5點魔力，使奧能脈衝的<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>改爲<span class="tref" data-t="超級貫穿" data-v="" role="button" tabindex="0">超級貫穿</span>，但是最多可以影響不超過你傳奇智力的目標。</p>
 <hr>
 <h2 id="s55-能量之座">能量之座</h2>
 <p>關鍵字：【暗】<br>專業：附魔、變化、塑能<br>威力：6<br>價格：B+3000<br>動作：整輪動作<br>能耗：5<br>成份：姿勢<br>射程：無<br>目標：自己<br>範圍：無<br>持續：1輪/成功數或直到散發<br>描述：施法者自己當作爲魔力的核心，用以增強自己的施法能力。<br>效果：施法者的身邊出現三個魔力源和施法者連結起來，使施法者無法移動並且失去所有閃避防禦，但是再此狀態下，施法射程翻倍，同時魔力的消耗降低3點，最低爲1。並且在此狀態下施展法術，法術的威力值提升4點。<br>若維持本法術超過2輪，則在終止技能後還會獲得兩倍基礎移動速度提升，持續2輪。</p>
@@ -244,7 +253,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>威力值：6<br>價格：B+3000<br>專業：預言<br>成分：言語、姿勢、材料<br>動作：10分鐘<br>能耗：每2分鐘1點<br>射程：無限制<br>範圍：見下<br>持續時間：需引導，最大1分鐘/神祕學，可解消<br>效果：創造出一個隱形的魔法感測器，將偵測到的畫面傳送給你。你可以在肉眼所見的任何地方造出「祕法眼」，再讓它飛出視線之外。「祕法眼」的偵查範圍爲你的感知<em>10米，移動速度等於智力</em>10米，完美飛行能力。「祕法眼」看到的景象就有如你親臨該地。只要法術還有效，「祕法眼」可以往任何方向移動。祕法眼的體積爲1，其偵查等級視爲B級，生命值爲1。該祕法眼的反偵察等級視爲B級<br>增幅：你每有1級施法者等級，則可以花費1點魔力，使其持續時間增加1分鐘。<br>增幅：你施法者等級每比B高1級則可以花費3點魔力，使其單位偵查範圍擴大10米，或者單位速度提升10米。</p>
 <hr>
 <h2 id="s65-連環閃電">連環閃電</h2>
-<p>關鍵字：【光】<br>威力值：6<br>價格：B+3000<br>專業：塑能<br>成分：言語、姿勢、器材<br>動作：1標準動作<br>能耗：5<br>射程：智力*100米<br>目標：見下<br>持續時間：立即<br>此法術可以使你從指間放出電流。 你以施法判定進行一次遠程接觸攻擊。這次攻擊有【能量武器】特性，武器傷害等於本法術的威力值。<br>命中i的一個目標後，會立即進行彈跳，兩個目標之間的距離最遠不得超過你的智力值*10米，每彈跳一次都會降低施法DP，如同本法術具備【貫穿】效果，<br>每個目標只會彈跳一次，由你選擇。<br>這次攻擊視爲破甲22，破魔16，具備【幽冥】特性。</p>
+<p>關鍵字：【光】<br>威力值：6<br>價格：B+3000<br>專業：塑能<br>成分：言語、姿勢、器材<br>動作：1標準動作<br>能耗：5<br>射程：智力*100米<br>目標：見下<br>持續時間：立即<br>此法術可以使你從指間放出電流。 你以施法判定進行一次遠程接觸攻擊。這次攻擊有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，武器傷害等於本法術的威力值。<br>命中i的一個目標後，會立即進行彈跳，兩個目標之間的距離最遠不得超過你的智力值*10米，每彈跳一次都會降低施法DP，如同本法術具備<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>效果，<br>每個目標只會彈跳一次，由你選擇。<br>這次攻擊視爲破甲22，破魔16，具備<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
 <hr>
 <h2 id="s66-冰封法球">冰封法球</h2>
 <p>關鍵字：【水】<br>威力值：6<br>價格：B+3000<br>專業：塑能<br>成分：言語、姿勢、器材<br>動作：1標準動作<br>能耗：5<br>射程：智力*100米<br>範圍：一個目標<br>持續時間：見說明<br>冰封法球可以產生一團酷寒能量球從你手中飛向目標。以施法檢定作爲遠程接觸攻擊檢定，造成成功數的寒冰傷害，同時造成以目標爲中心，你智力*米的半徑範圍內所有目標（無視敵我）造成等於神祕學+威力值的寒冰傷害，被命中的目標無法反射豁免，針對命中目標，這是兩次傷害。<br>冰球若擊中水面則可以迅速造成凍結效果，面積爲你的智力值*平方米，厚度爲你的神祕學，持續威力值/輪。若有生物在範圍內則被冰封，破冰需要進行一個以輪爲單位的週期力量+運動的檢定，DC爲你的智力值。</p>
@@ -292,6 +301,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 </ul>
 <p>目標同一時間不會多次受到本法術影響。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

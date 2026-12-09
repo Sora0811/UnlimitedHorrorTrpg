@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -120,10 +129,56 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>移動動作宣言開啓格擋，不獲得防禦加成，下一回合如果被攻擊，則你使用不附加能量的普通攻擊對抗，將成功數抵消對方的傷害。</p>
 <p>標籤：【心】【被動技】【生】<br>無垢識 - 空之境界<br>死，別站在我面前！無垢識，開境！<br>再見了！只要是活着的話，就算神也給你殺掉！無垢識，開境！</p>
 <p>被動：脫出人類的概念，使用後你不再被認爲是人類。針對命運的效果對你毫無影響可言， B 級免疫。<br>主動：整輪動作使用，本場戰鬥中，在你敏感範圍內的所有敵人的快速醫療，再生，以及回覆生命值的道具，法術，技能都失去作用。<br>標籤：【心】【被動技】【死】<br>40XP 進化<br>幾千年的生命，幾萬年的進化，如果能目視到確切的死，那麼就不可能有無法切碎的肉體，以及靈魂。</p>
-<p>被動：你所造成的傷害治療難度同惡性，如果一次攻擊確實的殺死了敵人（打滿惡性傷害），那麼復活，假死等效果統統無效。<br>你現在可以自由的看到，觸碰靈體，並且攻擊獲得【幽冥】。</p>
+<p>被動：你所造成的傷害治療難度同惡性，如果一次攻擊確實的殺死了敵人（打滿惡性傷害），那麼復活，假死等效果統統無效。<br>你現在可以自由的看到，觸碰靈體，並且攻擊獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>。</p>
 <p>標籤：【心】【被動技】【死】<br>40xp 進化</p>
 <p>被動：確切的命中後，你可以選擇放棄本次攻擊的傷害，把對手 非完好 生命槽的1/3向上轉化一級（衝擊——嚴重——惡性）。<br>且你現在攻擊到外殼的話，隱藏在其中的本體也會受到損傷，這代表着：<br>攻擊高達，會對駕駛員造成等量傷害。<br>攻擊賢者之石的使用者，會對賢者之石造成等量傷害。<br>攻擊法術書，會對法術書本體造成等量傷害。<br>或者類似的效果，由 ST 判定。</p>
 <p>標籤：【心】【被動技】【死】</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -89,12 +98,12 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>被動：你增加血統等級*2點法術抗力。<br>效果：每天傳奇決心*1次，你可以對自己造成1點不可避免的嚴重傷害並製作一份聖血，聖血每20份視作1體積，在製作聖血時你需要在以下兩項效果中選定一項作爲該份聖血的效果，選定後不可更改：<br>1. 使目標恢復等同於你傳奇風度<em>1點嚴重傷害或傳奇風度</em>2點衝擊傷害。<br>2. 使目標受到等同於你傳奇風度*1點毒素傷害。<br>直接接觸到聖血的目標會立刻消耗該份聖血並受到對應的效果影響，同時你也可以如同爲武器塗毒一般將1份聖血塗抹在武器上，但淬毒檢定視作自動成功，並且塗抹聖血的武器只要命中目標就能夠觸發聖血的效果。<br>聖血無法對你自身起效，自身接觸聖血也不會消耗聖血，聖血最多保存24小時，之後會變爲普通的血液。<br>稀釋過或混合過的聖血是沒有效果的。<br>心靈崩潰</p>
 <p>價格：C+2000<br>動作：被動<br>描述：――爲何不賜予我你的愛和熱情？爲何不用愛和熱吻將我鎖住？<br>效果：當你造成傷害時，你可以發動本能力。<br>目標以意志豁免，DC爲你對其造成的傷害，若其失敗，則其在一個場景內其心智系屬性相關檢定承受差值的DP無名減值，可疊加。<br>這是一個C級影響心靈的能力。<br>褻瀆呼吸</p>
 <p>價格：C+1000<br>動作：標準動作<br>能耗：3點源能<br>射程：見下<br>目標：所有目標<br>範圍：見下<br>持續：立即<br>效果：你選擇一個方向並進行一次決心+運動（噴吐）檢定，你該次檢定最多隻能獲得不超過你決心+運動+血統等級<em>3個成功數，隨後對該方向所有距離你不超過你風度值</em>10米的目標造成相當於你風度值或者決心值取低者一半的腐蝕嚴重傷害，受影響的目標反射豁免，你檢定每有1點成功數，則目標該次反射豁免檢定失去1DP。<br>血腥閃電</p>
-<p>價格：C+2000<br>動作：標準動作<br>能耗：3點源能<br>射程：等同於你的視距<br>目標：傳奇風度/個目標<br>範圍：無<br>持續：立即<br>效果：你以力量+白刃（鞭）+武器傷害對目標分別進行一次遠程攻擊，武器傷害爲你血統等級*2+傳奇風度/L且擁有【能量武器】特性，傷害上限爲你的力量+白刃+武器傷害，傷害類型爲純能量傷害。<br>生命竊取</p>
+<p>價格：C+2000<br>動作：標準動作<br>能耗：3點源能<br>射程：等同於你的視距<br>目標：傳奇風度/個目標<br>範圍：無<br>持續：立即<br>效果：你以力量+白刃（鞭）+武器傷害對目標分別進行一次遠程攻擊，武器傷害爲你血統等級*2+傳奇風度/L且擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，傷害上限爲你的力量+白刃+武器傷害，傷害類型爲純能量傷害。<br>生命竊取</p>
 <p>價格：C+1000<br>動作：附加在一次近戰攻擊動作中<br>能耗：3點源能<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>效果：你本次使用近戰攻擊能力造成傷害時，每點傷害使你獲得1點治療點數，每1點治療點數可以恢復1點衝擊傷害，每3點治療點數可以恢復1點嚴重傷害，每9點治療點數可以恢復1點惡性傷害。<br>所有的治療點數必須立即使用，無法保存。<br>若本次近戰攻擊造成了複數傷害，則選擇對其中一個目標造成的傷害獲得治療點數。</p>
 <h2 id="s22-B級祈禱者教派技能樹">B級祈禱者教派技能樹</h2>
 <p>聖痕刻印</p>
 <p>前提：聖痕<br>價格：B+2000<br>動作：被動<br>描述：你的血液可以治癒凡人的病痛，只要有一口氣都可以救回來。<br>被動：你使用“聖痕”時不用再對自己造成嚴重傷害，但能耗提升至5點。<br>你免疫相當於你血統等級的毒素，疾病，衰老的效果。<br>你通過“聖痕”製作的血液時，第一項效果改爲使目標恢復等同你傳奇決心+傳奇風度/點嚴重傷害或者一半的惡性傷害。<br>無名的臂鎧</p>
-<p>價格：B+2000<br>動作：自由動作<br>能耗：5點源能<br>射程：無<br>目標：自身<br>範圍：無<br>持續：耐力值/輪<br>描述：巨型手臂外觀如同中古時期的蒸汽造物，手背上有儀表盤，肩膀處有蒸汽管道，整體造型粗獷而富有蒸汽奇幻的狂野風格，但在細節處又非常細膩。<br>效果：你可以用自由動作召喚一對漂浮在你身邊的巨型手臂，解除也是一個自由動作，單隻手臂的體積爲20。<br>這對手臂的力量值爲你的決心值，敏捷值爲你風度值的一半。<br>武器傷害爲你傳奇決心+傳奇風度/L。<br>擁有【格擋】【擊飛】【魔法】【幽冥】【威猛】【神兵】特性。<br>你可以如同操控自己的手臂一般操控它，使用它是一個標準動作，並且可以攻擊觸及範圍內的敵人，允許應用你的專長，但無法使用任何招式和技能。<br>你可以用它進行一些工作，對你來說它是沒有重量的。<br>鮮血新星</p>
+<p>價格：B+2000<br>動作：自由動作<br>能耗：5點源能<br>射程：無<br>目標：自身<br>範圍：無<br>持續：耐力值/輪<br>描述：巨型手臂外觀如同中古時期的蒸汽造物，手背上有儀表盤，肩膀處有蒸汽管道，整體造型粗獷而富有蒸汽奇幻的狂野風格，但在細節處又非常細膩。<br>效果：你可以用自由動作召喚一對漂浮在你身邊的巨型手臂，解除也是一個自由動作，單隻手臂的體積爲20。<br>這對手臂的力量值爲你的決心值，敏捷值爲你風度值的一半。<br>武器傷害爲你傳奇決心+傳奇風度/L。<br>擁有<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span><span class="tref" data-t="擊飛" data-v="" role="button" tabindex="0">擊飛</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性。<br>你可以如同操控自己的手臂一般操控它，使用它是一個標準動作，並且可以攻擊觸及範圍內的敵人，允許應用你的專長，但無法使用任何招式和技能。<br>你可以用它進行一些工作，對你來說它是沒有重量的。<br>鮮血新星</p>
 <p>前提：生命竊取<br>價格：B+4000<br>動作：標準動作<br>能耗：5點源能<br>射程：以你爲中心<br>目標：所有敵對目標<br>範圍：風度值*10米<br>持續：立即<br>效果：你爆發出血液組成的衝擊環，對範圍內受影響的目標造成等於同於你決心值的腐蝕/神聖/褻瀆嚴重傷害（選擇其中之一），目標反射豁免，但是你每有1點風度值，則目標的反射豁免檢定失去1DP。<br>你獲得相當於造成傷害數的治療點數，這些治療點數只能用來治療除你以外在範圍內的友方目標，每點治療點數可以恢復1點衝擊傷害，每3點治療點數可以恢復1點嚴重傷害，每9點治療點數可以恢復1點惡性傷害。<br>所有的治療點數必須立即使用，無法保存。<br>黑暗獻祭</p>
 <p>前提：生命竊取<br>價格：B+2000<br>動作：附加在一次近戰攻擊動作中<br>能耗：5點源能<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>效果：你本次近戰攻擊中的所有敵方目標每有1點非完好的生命值，你這次攻擊便會獲得1DP招式加值。<br>（如你本次攻擊同時可以攻擊A和B兩個目標，A目標3點非完好，B目標6點非完好，則你針對A和B的攻擊同時獲得9DP招式加值。）<br>如果你附加了“生命竊取”的效果，若你本次近戰攻擊造成了複數傷害，則你可以根據所有傷害的總和獲得治療點而非原本選擇一個。<br>並且目標若因本次攻擊而死，則你生命竊取的效果上升一級。（1治療點數恢復3衝擊/1嚴重，3治療點數恢復1惡性）。<br>第一刑罰・格林的瘟疫</p>
 <p>特殊：由於對平民殺傷力過大而被教義禁止使用且封存，主神未能找到典籍因此沒有收錄。<br>第二刑罰・德拉克佐爾的鐵處女</p>
@@ -132,6 +141,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s35-最終審判-死亡喪鐘">最終審判・死亡喪鐘</h6>
 <p>前提：習得從“第二刑罰”至“第九刑罰”<br>價格：A+4000<br>動作：整輪動作<br>能耗：全部源能（最少99點）<br>射程：以你爲中心<br>目標：所有你選擇的目標<br>範圍：風度*50米<br>持續：<br>描述：啓動後，在範圍內的時間的運轉速度降低到接近停止，但所有人的意識都處於正常狀態。<br>你宣告萬事萬物終結的到來。<br>我於此宣告<br>當鐘聲敲響之時，世界將迎來他的終結。<br>紛亂的色彩，污穢的靈魂，無果的祈禱，燃盡的希望<br>連毀滅本身也將消逝<br>總會失去 總會走向終點<br>永恆已失去其意義<br>所有的光都已經熄滅<br>讚美吧，歌頌吧，詠唱吧<br>呼喊吧，悲鳴吧，嘶吼吧<br>汝等命定之時已經來到<br>――無名</p>
 <p>效果：施展本能力後，巨大的中古機械掛鐘出現並懸浮在你的背後，用無數半破損半鏽蝕的齒輪拼合而成的巨大盤面上，三根長短不一的嶄新的刻針轉動着，三秒後即將重合於0點位置。<br>當時針，分針，秒針重合於0點之時，厚重凝實的鐘聲將會響起。（這是一個純畫面效果）<br>第一聲鐘響，範圍內所有你指定的最高支線不超過B的生物立即死去，這是一個S級即死效果，會風化成爲充滿血腥味的鐵鏽色砂礫。<br>第二聲鐘響，範圍內所有你指定生物（不包括你）開始跑走馬燈（瀕死回憶）。這些目標以強韌豁免，DC爲你的決心值，若其失敗，則受到相當於你風度值的精神嚴重傷害以及等額的恐懼點數和沮喪點數，不良點數分別以意志豁免，若因此次死亡，會風化成爲充滿血腥味的鐵鏽色砂礫。<br>第三聲鐘響，範圍內所有你指定的生物以強韌豁免，DC爲你的決心值+其非完好生命值，若其失敗，立即不可避免的死亡，這是一個S級即死效果，且會風化成爲充滿血腥味的鐵鏽色砂礫。<br>因本能力而死的單位不能通過任何方式復活，這是一個S級的因果律效果。<br>無論如何，技能判定結束後，掛鐘消失。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

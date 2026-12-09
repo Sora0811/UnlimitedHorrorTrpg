@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -52,14 +61,60 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>特殊：少林七十二藝皆有戾氣，人物最多隻能學習不超過自身沉着附加成功數*1門的少林七十二絕技。少林七十二藝無須按順序兌換，但每掌握一門少林七十二藝，人物便需要分別承受2點永久存在且不可豁免的亢奮點數與劇痛點數，由此帶來的不良狀態點數可與其他來源的不良狀態點數疊加、可進入毀滅性狀態，必須是A級或以上的免疫影響心靈能力才能無視因修行少林七十二藝帶來的亢奮點數。<br>若你在學識技能上擁有“佛法”專業，則學識技能每有1個附加成功，便能選擇移除1點因學習少林七十二藝帶來的亢奮或劇痛點數。<br>如無特殊說明，該分類下所有技藝皆帶有【少林七十二絕技】關鍵字，後面不再贅述。</p>
 <h2 id="s7-D級七十二絕技">D級七十二絕技</h2>
 <h3 id="s8-燃木刀法">燃木刀法</h3>
-<p>前提：白刃5級以上且具備專業：刀；或者肉搏5級以上且具備專業：手刀<br>關鍵字：【陽性武學】<br>價格：D+1000<br>動作：迅捷動作<br>能耗：1點內力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一輪<br>描述：爲少林七十二絕技之一，練成後在一根幹木旁快劈九九八十一刀，刀刃不損木材絲毫，刀上發出的熱力卻可將木材點燃生火，故得此名。<br>效果：在本輪內，你所有使用分類爲“刀”的武器或是雙手進行的近戰攻擊皆會獲得2點【高速優勢】和2點【破魔】，若你的攻擊成功命中，則該次攻擊還會額外附帶1點火焰嚴重傷害。</p>
+<p>前提：白刃5級以上且具備專業：刀；或者肉搏5級以上且具備專業：手刀<br>關鍵字：【陽性武學】<br>價格：D+1000<br>動作：迅捷動作<br>能耗：1點內力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一輪<br>描述：爲少林七十二絕技之一，練成後在一根幹木旁快劈九九八十一刀，刀刃不損木材絲毫，刀上發出的熱力卻可將木材點燃生火，故得此名。<br>效果：在本輪內，你所有使用分類爲“刀”的武器或是雙手進行的近戰攻擊皆會獲得2點【高速優勢】和2點<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>，若你的攻擊成功命中，則該次攻擊還會額外附帶1點火焰嚴重傷害。</p>
 <h2 id="s9-C級七十二絕技">C級七十二絕技</h2>
 <p>大韋陀杵</p>
 <p>關鍵字：【陽性武學】<br>價格：C+1000<br>動作：標準動作<br>能耗：3點內力<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：爲少林七十二絕技之一，其功夫乃武林的一絕。中人後對方肋骨根根斷折，究竟過於霸道。<br>效果：進行一次近戰肉搏攻擊檢定，該次攻擊檢定獲得8DP招式加值，附帶等同於該次攻擊造成的傷害數的劇痛點數，對方以強韌檢定豁免，可以疊加，並且造成毀滅後果。<br>增幅：在施展本招式時，你每額外支付1點內力，便能使該次攻擊獲得3點技藝加值，支付上限爲你在肉搏技能上的附加成功數+1點。<br>大力金剛指</p>
 <p>關鍵字：【陽性武學】<br>價格：C+1000<br>動作：標準動作<br>能耗：3點內力<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：少林寺積累千年的外功絕技，以血肉之軀練就碎金裂石的金剛指力，不同與一般的外功指力所能達到造詣。只要是純粹的手指功夫，無論是拿抓點戳、勾挖拂挑都可運用上金剛指力。<br>效果：當你擒抱一個目標時，你可以發動本能力，對被擒抱的目標發動一次肉搏攻擊檢定，該次攻擊檢定獲得8DP招式加值，此次攻擊可以如常造成傷害，並且若成功造成傷害，則附加等額的肢體妨礙點數，如常豁免，本肢體妨礙可以疊加，並且造成毀滅後果。<br>增幅：在施展本招式時，你每額外支付1點內力，便能使該次攻擊附加的肢體妨礙點數+1，支付上限爲你在肉搏技能上的附加成功數+1點。</p>
 <h2 id="s10-B級七十二絕技">B級七十二絕技</h2>
 <p>須彌山掌</p>
-<p>關鍵字：【陽性武學】<br>價格：B+4000<br>動作：標準動作<br>能耗：5點內力<br>射程：感知*100米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：須彌山掌門檻極高，極爲難練，縱能勉強練成，每次出掌也需坐馬運氣，凝神良久才能發掌。若一旦有所突破，便能遠近如意，不以距離遠而減弱掌力，能蓄力於虛，如掌藏須彌，威力極大。<br>效果：使用近戰肉搏攻擊檢定進行一次遠程攻擊，該次攻擊獲得等同於你感知或決心取高的表現加值，具備【能量武器】【眩暈】和【貫穿】特性，同時還會使敵人陷入措手不及，這是一個B級措手不及效果。<br>增幅：在施展本招式時，你每額外支付1點內力，便能使該次攻擊中的天生武器傷害提高1點，支付上限爲你在肉搏技能上的附加成功數+1點。</p>
+<p>關鍵字：【陽性武學】<br>價格：B+4000<br>動作：標準動作<br>能耗：5點內力<br>射程：感知*100米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：須彌山掌門檻極高，極爲難練，縱能勉強練成，每次出掌也需坐馬運氣，凝神良久才能發掌。若一旦有所突破，便能遠近如意，不以距離遠而減弱掌力，能蓄力於虛，如掌藏須彌，威力極大。<br>效果：使用近戰肉搏攻擊檢定進行一次遠程攻擊，該次攻擊獲得等同於你感知或決心取高的表現加值，具備<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>和<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性，同時還會使敵人陷入措手不及，這是一個B級措手不及效果。<br>增幅：在施展本招式時，你每額外支付1點內力，便能使該次攻擊中的天生武器傷害提高1點，支付上限爲你在肉搏技能上的附加成功數+1點。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

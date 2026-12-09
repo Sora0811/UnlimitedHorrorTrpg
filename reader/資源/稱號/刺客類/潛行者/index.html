@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -79,7 +88,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：C+1000<br>動作：被動<br>效果：當你處於潛行狀態下受到攻擊時，僅針對這次攻擊，你在防禦上獲得等同於你進入該次潛行狀態時所進行的潛行檢定成功數一半的環境加值。<br>盜賊的浪漫/刺客的宣言</p>
 <p>價格：C+1000<br>動作：整輪動作<br>射程：見下<br>目標：一個目標/物品<br>範圍：無<br>持續：見下<br>效果：首先你需要指定一件物品或者目標。（形容必須具體，不能是“敵方輪迴小隊最強武器”之類的籠統說法“）<br>之後，你要通知該物品或目標的擁有者，你將在某個時間點（如後天下午2點至3點間）取走/殺死/摧毀它，方法不拘，該時間點與你通知擁有者時的時間最多隻能相差48小時。<br>在你通知擁有者並經過至少24小時後，你在執行整個偷竊/刺殺相關行動的時候，針對目標（針對目標的偷竊，攻擊，隱藏，潛行，掩飾，調查檢定）你的所有檢定加骰上升1級，上限8加骰。<br>若你成功在你宣言的時間點達成目標，則你回覆全部意志力。<br>若你沒能在該時間點前達成目標，則你上述技能失去全部加骰，並且你投出10時也無法獲得加骰。持續一場影片。<br>這是一個標記能力。指定過程中不得指定其他目標，並且若你處於失敗的持續時間之內，你也無法指定其他目標。<br>風住塵香花已盡</p>
 <p>價格：C+1000<br>動作：反射動作<br>能耗：1點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：移形換影。<br>效果：當你受到攻擊後，無論你有沒有受到傷害，你都會進入隱形狀態，這是一個C級特異本質的反偵測能力，持續1輪；同時，你還可以移動不超過你傳奇敏捷*5米的距離。<br>湮甲</p>
-<p>價格：C+1000<br>動作：標準動作<br>能耗：1點意志力<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：護甲都是紙。<br>效果：你對目標進行一次近戰白刃攻擊，該次攻擊獲得B級接觸攻擊效果，並且獲得8DP招式加值，同時增加4點【破甲】。<br>研發：你可以支付21XP進行研發並獲得狼心：你在進行該次攻擊時可以對自身造成X點不可避免的嚴重傷害，並在這次攻擊中獲得X個附加成功，X最多爲你的傳奇沉着*3點。</p>
+<p>價格：C+1000<br>動作：標準動作<br>能耗：1點意志力<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：護甲都是紙。<br>效果：你對目標進行一次近戰白刃攻擊，該次攻擊獲得B級接觸攻擊效果，並且獲得8DP招式加值，同時增加4點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>。<br>研發：你可以支付21XP進行研發並獲得狼心：你在進行該次攻擊時可以對自身造成X點不可避免的嚴重傷害，並在這次攻擊中獲得X個附加成功，X最多爲你的傳奇沉着*3點。</p>
 <h2 id="s18-B級潛行者技能樹">B級潛行者技能樹</h2>
 <p>擾亂</p>
 <p>前提：奇襲<br>價格：B+2000<br>動作：被動<br>效果：現在若你發動“奇襲”，無論成功與否，目標的格擋防禦，閃避防禦，基礎防禦按順序減少相當於你該次敏捷+躲藏（潛行）檢定成功數的數值。若總和降低至0，則目標依然視爲措手不及，用於發動某些能力，本措手不及沒有對抗等級，只要達成目標即可。<br>本措手不及不會使目標獲得陷入措手不及的效果，只是爲了讓你發動某些能力。<br>窒息之刃</p>
@@ -92,6 +101,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>一擊</p>
 <p>價格：B+2000<br>動作：標準動作<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：刺客的極致就是一擊致命。<br>效果：每場景一次，當你針對目標的太陽穴進行特定部位攻擊時，目標需要通過一個DC爲你該次攻擊傷害值的強韌檢定，若其檢定未通過則立刻死亡，這是一個A級即死效果。<br>若目標免疫特定部位攻擊，則視作免疫本招式的即死效果影響。<br>瞬殺</p>
 <p>價格：B+2000<br>動作：標準動作<br>能耗：無<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你自信滿滿的發動了必殺的一擊，只有最強大的對手纔有可能在這種攻擊中倖免，對你來說，你的第一次攻擊往往也將是這場戰鬥的最後一擊。<br>效果：本能力僅能對無法定位你的目標施展。<br>每場景一次，你對目標進行一次近戰白刃攻擊，該次攻擊是一次致命攻擊。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -55,7 +64,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s7-天使">天使</h3>
 <p>刻刻帝：<br>召喚天使後，你獲得武器長針和短針，具體屬性如下：</p>
 <h4 id="s8-長針">長針</h4>
-<p>本質：魔幻本質<br>分類：步槍<br>體積：1<br>前提：需求力量2<br>武器基本屬性：武器傷害3L，基本射程30米<br>武器特殊屬性：【無限彈藥】【認主】</p>
+<p>本質：魔幻本質<br>分類：步槍<br>體積：1<br>前提：需求力量2<br>武器基本屬性：武器傷害3L，基本射程30米<br>武器特殊屬性：<span class="tref" data-t="無限彈藥" data-v="" role="button" tabindex="0">無限彈藥</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h3 id="s9-彈藥獨佔">彈藥獨佔</h3>
 <p>你無法使用任何非長針自動生成的子彈。</p>
 <h3 id="s10-武器升級">武器升級</h3>
@@ -63,7 +72,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s11-時間吸取">時間吸取</h3>
 <p>使用本武器進行攻擊生物時，若成功造成傷害，則額外獲得等同於該次傷害的時間值。此效果每場景對同一目標只能生效一次。</p>
 <h4 id="s12-短針">短針</h4>
-<p>本質：魔幻本質<br>分類：手槍<br>體積：1<br>前提：需求力量2<br>武器基本屬性：武器傷害3L，基本射程30米<br>武器特殊屬性：【無限彈藥】【認主】</p>
+<p>本質：魔幻本質<br>分類：手槍<br>體積：1<br>前提：需求力量2<br>武器基本屬性：武器傷害3L，基本射程30米<br>武器特殊屬性：<span class="tref" data-t="無限彈藥" data-v="" role="button" tabindex="0">無限彈藥</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h3 id="s13-彈藥獨佔">彈藥獨佔</h3>
 <p>你無法使用任何非短針自動生成的子彈。</p>
 <h3 id="s14-武器升級">武器升級</h3>
@@ -120,6 +129,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>分身的狀態爲你上一輪的狀態，分身的所有數值都與上一輪的你相同。分身沒有能量槽和時間值，亦無法使用招式。分身最多持續兩回合，之後立刻消失。<br>分身並非幻象，而是對過去的你的再現，因此當對該分身進行偵測時，該分身被視作與你本體完全相同的生命體，只有S級或以上的偵測能力才能分辨分身與你的本體。<br>你可以控制分身說話與作出任何行動，分身每輪擁有一個移動動作和一個標準動作。</p>
 <h3 id="s40-提升-食時之城-替換B級">提升-食時之城（替換B級）</h3>
 <p>你在原地展開一個半徑爲1000米的圓形區域，在此區域的每個敵方單位每回合開始時會獲得一層無法消除的“食時”狀態，持續一場景。<br>當一個單位獲得一層“食時”時，你必須進行一次 敏捷+槍械（手槍）+武器傷害（武器傷害爲長針與短針的傷害之和）檢定，目標以意志檢定進行對抗，若目標失敗，則目標該輪失去一個移動動作，無論目標對抗成功或失敗，都會清空所有“食時”層數。<br>特殊的，食時之城剛展開的回合不會爲目標疊加“食時”層數。<br>食時之城存在20輪，這是一個A級時間律的效果。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -66,7 +75,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s13-A-級-應龍之魂">A 級 應龍之魂</h2>
 <p>屬性：耐力 +2 ，感知 +2 ，決心 +5 風度 +5 ，沉着 +2<br>技能樹：無<br>特性：龍魂交融，龍魂威儀，龍氣充盈<br>特殊：由於沒有技能樹，額外獲得 4 點屬性</p>
 <h3 id="s14-龍魂交融">龍魂交融</h3>
-<p>寄宿於你體內的龍魂與你交融爲一體，此刻你即龍魂，龍魂即你。<br>你的肉體獲得【防彈】【防能量武器】特性，並且獲得 3 點全傷害吸收。</p>
+<p>寄宿於你體內的龍魂與你交融爲一體，此刻你即龍魂，龍魂即你。<br>你的肉體獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性，並且獲得 3 點全傷害吸收。</p>
 <h3 id="s15-龍魂威儀">龍魂威儀</h3>
 <p>你學會釋放龍魂的威儀，使附近感受到的這種龍威的生物惶惶不已，由於你並非真正的龍，散發的龍威也太過廣，所以必須對每一名生物慢慢積累。每輪一次，所有敏感範圍內有你的敵方目標獲得 1 點不可避免的恐懼點數，可疊加。該恐懼點數不會自然消除也不會與其他恐懼點數疊加，只能通過超自然的能力來減少。若沒有減少恐懼點數的能力，則這些恐懼點數可以持續一場恐怖片。</p>
 <h3 id="s16-龍氣充盈">龍氣充盈</h3>
@@ -89,6 +98,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+2000<br>動作：迅捷動作<br>能耗：5 點龍氣<br>射程：無<br>目標：自身<br>範圍：無<br>持續：決心 / 輪<br>描述：通過血統能量的勾連，你能令龍魂之眼與你的雙眼同位，使你能看穿虛妄與因果。<br>效果：你獲得 A 級特異本質偵察等級，並且無視幻象。<br>矯若驚龍</p>
 <p>價格：B+2000<br>動作：迅捷動作<br>能耗：5 點龍氣<br>射程：見下<br>目標：所有目標<br>範圍：無<br>持續：1/ 輪<br>描述：你學會如龍一般矯捷的移動，而且還能在移動時利用散逸的雲氣帶出層層真假難辨的殘象，使人難以捉摸。<br>效果：當你以一個移動動作進行移動之後纔可以發動本能力，你進行一次風度 + 運動（逃脫）的檢定，所有可以感知到你的敵方目標，進行一個感知 + 調查（偵查）對抗，若其失敗，則其下一輪的攻擊檢定受到差值的洞察減值，並且若其選擇攻擊你，則你的防禦再獲得等額的閃避加值，這是一個幻覺效果。<br>龍入雲深</p>
 <p>價格：B+2000<br>動作：整輪動作<br>能耗：5 點龍氣<br>射程：以自己爲中心<br>目標：見下<br>範圍：風度值 *10 米<br>持續：決心值 / 輪<br>描述：你操控雲氣變幻的手段已和真龍無異，你能隨心地使用雲氣架構一個幻象小方天地，遮蔽他人的感觀，限制他人的行動力。<br>效果：你生成一片雲霧，在雲霧內你選擇不超過你傳奇決心的目標。該目標被雲霧籠罩，對其他目標失去視野線，對目標發動的遠程攻擊，攻擊者可以視爲隱形。若目標擁有 A 級以上的偵查手段則可以無視本能力。<br>本能力是一個幻覺效果。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

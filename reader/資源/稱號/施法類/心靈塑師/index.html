@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -89,7 +98,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>專業：幻象<br>威力值：4<br>價格：C+1000<br>動作：反射動作<br>能耗：3點魔力<br>成分：姿勢<br>射程：智力*10米<br>目標：見下<br>範圍：無<br>持續：立即<br>描述：「我可將你力圖從以太那裏收集的東西散至風中。」<br>效果：若任意單位正在施展的某項技能（包括但不限於法術、技藝、血統技能樹下的技能等）需要消耗能量，則你可以以反射動作發動本法術，以你的施法檢定與對方的意志檢定進行對抗，若對方失敗，則其施展該項能力所需的能耗提升等同於差值的點數，若目標因此無法支付所需的能量或者不願支付額外的能量，則視作其該項技能施展失敗，已用的動作和能量會照常消耗。</p>
 <h2 id="s23-B級心靈法術">B級心靈法術</h2>
 <p>幻象鎧甲</p>
-<p>專業：幻象<br>威力值：6<br>價格：B+3000<br>動作：標準動作<br>能耗：5點魔力<br>成分：姿勢<br>射程：智力*10米<br>目標：一個目標<br>範圍：無<br>持續：成功數*1輪<br>描述：在目標身上創造一件幻象盔甲。<br>效果：進行一次施法檢定，在一個自願的目標身上創造一件幻象盔甲，你可以自定義這個盔甲的防禦和效果，如常計算法術上限：你的施法檢定每有1個成功數可以換取1點偏斜防禦，每有3個成功數可以換取1點全傷害吸收，花費2個成功可以獲得【防彈】特性，花費5個成功可以獲得【防能量武器】特性。<br>當其他單位攻擊被本法術效果影響的目標時，攻擊該目標的單位可以進行一次意志檢定，DC爲你施展該法術時的成功數，若其通過檢定，則在本次攻擊中忽略該幻象盔甲爲目標帶來的好處。此外，當盔甲本身成爲任何指向性效果（即“指定X個目標/指定範圍內X個目標”的效果或能力）的對象時，其會立刻消散。</p>
+<p>專業：幻象<br>威力值：6<br>價格：B+3000<br>動作：標準動作<br>能耗：5點魔力<br>成分：姿勢<br>射程：智力*10米<br>目標：一個目標<br>範圍：無<br>持續：成功數*1輪<br>描述：在目標身上創造一件幻象盔甲。<br>效果：進行一次施法檢定，在一個自願的目標身上創造一件幻象盔甲，你可以自定義這個盔甲的防禦和效果，如常計算法術上限：你的施法檢定每有1個成功數可以換取1點偏斜防禦，每有3個成功數可以換取1點全傷害吸收，花費2個成功可以獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性，花費5個成功可以獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。<br>當其他單位攻擊被本法術效果影響的目標時，攻擊該目標的單位可以進行一次意志檢定，DC爲你施展該法術時的成功數，若其通過檢定，則在本次攻擊中忽略該幻象盔甲爲目標帶來的好處。此外，當盔甲本身成爲任何指向性效果（即“指定X個目標/指定範圍內X個目標”的效果或能力）的對象時，其會立刻消散。</p>
 <h2 id="s24-A級心靈法術">A級心靈法術</h2>
 <p>地脈幽魅</p>
 <p>專業：幻象<br>威力值：10<br>價格：A+6000<br>動作：整輪動作<br>能耗：7點魔力<br>成分：姿勢<br>射程：無<br>目標：無<br>範圍：以你爲中心半徑等同於你智力*50米的範圍<br>持續：成功數*1小時<br>描述：「那迷宮本身就是一個幻象？還是如另一個迷宮般真實？也許我的心思和龍王一樣狂亂了。」<br>效果：進行一次施法檢定，以自身爲中心創造出一片幻象的迷宮，迷宮內的單位會全部被幻象之牆分隔開。這在效果上表現爲範圍內的友方單位獲得隱形效果，這是一個S級魔幻本質的反偵測能力。<br>同時範圍內的敵方單位所有偵測能力下降一級（S級偵測能力下降至A級，A級下降至B級，B級下降至C級，以此類推），這是一個A級影響心靈的效果，但受影響的單位必須同時具備免疫影響心靈效果的能力以及看破A級幻象效果的能力纔可以免疫本法術效果。<br>受影響的敵方單位每輪行動開始時可以進行一次意志檢定，成功數累計，DC爲你施展該法術時的成功數，若對方通過意志檢定，則免受該法術影響。<br>轉移</p>
@@ -98,6 +107,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s25-S級心靈法術">S級心靈法術</h2>
 <p>庫維城霧影</p>
 <p>專業：幻象<br>威力值：16<br>價格：S+10000<br>動作：整輪動作<br>能耗：7點魔力<br>成分：姿勢<br>射程：智力*100米<br>目標：無<br>範圍：半徑爲智力*80米的範圍<br>持續：成功數*1小時<br>描述：「肆虐庫維城之疫病所引致的惡夢，在混入了圓世咒的法術殘片之後，竟爾化爲實體。」<br>效果：進行一次施法檢定，對影響範圍造成等同於S級“雲霧術”的效果，同時影響範圍內的所有單位（除你以外）每輪受到等同於你該次施法檢定成功數*2點恐懼點數，該恐懼點數不可豁免，可疊加。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

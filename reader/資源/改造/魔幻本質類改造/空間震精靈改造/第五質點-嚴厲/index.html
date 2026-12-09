@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -54,7 +63,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>身着靈裝期間，若你的白刃攻擊造成對敵人至少一點傷害，則會額外造成1點火焰嚴重傷害。同時你的防禦獲得1點附加成功。</p>
 <h3 id="s7-天使">天使</h3>
 <p>灼爛殲鬼（Camael）：<br>這是一把巨大的戰斧，擁有以下數據：</p>
-<p>本質：魔幻本質<br>分類：戰斧<br>體積：6<br>前提：需求力量8<br>描述：呈現出戰斧的形態，威力強大。<br>武器基本屬性：武器傷害6L，破甲1破魔1<br>武器特殊屬性：【魔法】【雙手】【能量武器】【認主】<br>重武器：攻擊檢定承受6DP器械減值，增加2點附加成功</p>
+<p>本質：魔幻本質<br>分類：戰斧<br>體積：6<br>前提：需求力量8<br>描述：呈現出戰斧的形態，威力強大。<br>武器基本屬性：武器傷害6L，破甲1破魔1<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><br>重武器：攻擊檢定承受6DP器械減值，增加2點附加成功</p>
 <h3 id="s8-火焰之舞">火焰之舞</h3>
 <p>消耗一個整輪動作，進行一次白刃攻擊檢定，在半徑爲敏捷*1米的範圍內造成一次等同於成功數的範圍傷害，反射豁免。</p>
 <h2 id="s9-C級">C級</h2>
@@ -63,7 +72,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>靈裝爲主人在力量和敏捷上再提供3點增強加值。<br>“火焰咆哮”給予的額外火焰嚴重傷害再增加2點。</p>
 <h4 id="s11-提升-天使">提升-天使</h4>
 <p>灼爛殲鬼（Camael）：<br>這是一把巨大的戰斧，擁有以下數據（替換D級）：</p>
-<p>本質：魔幻本質<br>分類：戰斧<br>體積：6<br>前提：需求力量8<br>描述：呈現出戰斧的形態，威力強大。<br>武器基本屬性：武器傷害9L，破甲2破魔2<br>武器特殊屬性：【魔法】【雙手】【能量武器】【認主】<br>重武器：攻擊檢定承受6DP器械減值，增加2點附加成功</p>
+<p>本質：魔幻本質<br>分類：戰斧<br>體積：6<br>前提：需求力量8<br>描述：呈現出戰斧的形態，威力強大。<br>武器基本屬性：武器傷害9L，破甲2破魔2<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><br>重武器：攻擊檢定承受6DP器械減值，增加2點附加成功</p>
 <h4 id="s12-火焰之舞">火焰之舞</h4>
 <p>消耗一個整輪動作，進行一次白刃攻擊檢定，在半徑爲敏捷*1米的範圍內造成一次等同於成功數的範圍傷害，反射豁免。</p>
 <h4 id="s13-光燃">光燃</h4>
@@ -73,14 +82,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s15-炮型轉換">炮型轉換</h4>
 <p>本戰斧可以以一個移動動作轉化爲炮形態，擁有以下數據，轉換回來也是一個移動動作。</p>
 <h5 id="s16-灼爛殲鬼-炮-CamaelMegiddo">灼爛殲鬼-炮（CamaelMegiddo）</h5>
-<p>本質：魔幻本質<br>分類：炮<br>體積：5<br>前提：需求力量8<br>描述：較原形態而言擁有更爲強大的貫穿力，威力強大。<br>武器基本屬性：武器傷害10L，破甲2，破魔2，基本射程100米。<br>武器特殊屬性：【能量武器】【貫穿】【認主】<br>特殊：雖分類爲炮，但其不具備【炮擊】特性，在解鎖新特性前只能以槍械遠程攻擊檢定進行單體攻擊。</p>
+<p>本質：魔幻本質<br>分類：炮<br>體積：5<br>前提：需求力量8<br>描述：較原形態而言擁有更爲強大的貫穿力，威力強大。<br>武器基本屬性：武器傷害10L，破甲2，破魔2，基本射程100米。<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><br>特殊：雖分類爲炮，但其不具備<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span>特性，在解鎖新特性前只能以槍械遠程攻擊檢定進行單體攻擊。</p>
 <h2 id="s17-B級">B級</h2>
 <p>價格：B+4000<br>屬性：無<br>技能樹：無<br>特性：加值轉換，提升-神威靈裝五番，提升-天使：灼爛殲鬼（三特性）<br>特殊：由於沒有技能樹，額外獲得1個特性，由於分數翻倍，額外獲得1個特性</p>
 <h3 id="s18-提升-神威靈裝五番">提升-神威靈裝五番</h3>
 <p>靈裝爲主人在力量和敏捷上再提供4點增強加值。<br>“火焰咆哮”給予的額外火焰嚴重傷害再增加4點。</p>
 <h4 id="s19-提升-天使">提升-天使</h4>
 <p>灼爛殲鬼（Camael）：<br>這是一把巨大的戰斧，擁有以下數據（替換C級）：</p>
-<p>本質：魔幻本質<br>分類：戰斧<br>體積：6<br>描述：呈現出戰斧的形態，威力強大。<br>武器基本屬性：武器傷害12L，破甲3破魔3<br>武器特殊屬性：【魔法】【雙手】【能量武器】【神兵】【認主】<br>重武器：攻擊檢定承受6DP器械減值，增加2點附加成功</p>
+<p>本質：魔幻本質<br>分類：戰斧<br>體積：6<br>描述：呈現出戰斧的形態，威力強大。<br>武器基本屬性：武器傷害12L，破甲3破魔3<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><br>重武器：攻擊檢定承受6DP器械減值，增加2點附加成功</p>
 <h4 id="s20-火焰之舞">火焰之舞</h4>
 <p>消耗一個整輪動作，進行一次白刃攻擊檢定，在半徑爲敏捷*1米的範圍內造成一次等同於成功數的範圍傷害，反射豁免。</p>
 <h4 id="s21-光燃">光燃</h4>
@@ -92,9 +101,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s24-炮型轉換">炮型轉換</h4>
 <p>本戰斧可以以一個移動動作轉化爲炮形態，擁有以下數據，轉換回來也是一個移動動作。</p>
 <h5 id="s25-灼爛殲鬼-炮-CamaelMegiddo">灼爛殲鬼-炮（CamaelMegiddo）</h5>
-<p>本質：魔幻本質<br>分類：炮<br>體積：5<br>前提：需求力量8<br>描述：較原形態而言擁有更爲強大的貫穿力，威力強大。<br>武器基本屬性：武器傷害20L，破甲3，破魔3，基本射程200米<br>武器特殊屬性：【能量武器】【貫穿】【認主】</p>
+<p>本質：魔幻本質<br>分類：炮<br>體積：5<br>前提：需求力量8<br>描述：較原形態而言擁有更爲強大的貫穿力，威力強大。<br>武器基本屬性：武器傷害20L，破甲3，破魔3，基本射程200米<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h4 id="s26-灼爛炮擊">灼爛炮擊</h4>
-<p>你可以以一個自由動作將武器的【貫穿】特性更改爲【炮擊】特性，或是將【炮擊】特性更改爲【貫穿】特性，炮擊的範圍半徑爲20米，你能夠以力量代替智力作爲關鍵屬性進行炮擊檢定。</p>
+<p>你可以以一個自由動作將武器的<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性更改爲<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span>特性，或是將<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span>特性更改爲<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性，炮擊的範圍半徑爲20米，你能夠以力量代替智力作爲關鍵屬性進行炮擊檢定。</p>
 <h2 id="s27-A級">A級</h2>
 <p>價格：A+8000<br>屬性：無<br>技能樹：無<br>特性：加值轉換，提升-神威靈裝五番，提升-天使：灼爛殲鬼（三特性）<br>特殊：由於沒有技能樹，額外獲得1個特性，由於分數翻倍，額外獲得1個特性</p>
 <h3 id="s28-提升-神威靈裝五番">提升-神威靈裝五番</h3>
@@ -104,7 +113,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>例：當一個有20總生命值，當前爲16完好4A生命值的人受到一次4點嚴重+10點衝擊的傷害時，只會再受到4點嚴重和6點衝擊的傷害。</p>
 <h4 id="s30-提升-天使">提升-天使</h4>
 <p>灼爛殲鬼（Camael）：<br>這是一把巨大的戰斧，擁有以下數據（替換B級）：</p>
-<p>本質：魔幻本質<br>分類：戰斧<br>體積：6<br>描述：呈現出戰斧的形態，威力強大。<br>武器基本屬性：武器傷害15L，破甲5破魔5<br>武器特殊屬性：【魔法】【雙手】【能量武器】【神兵】【認主】<br>重武器：攻擊檢定承受6DP器械減值，增加2點附加成功</p>
+<p>本質：魔幻本質<br>分類：戰斧<br>體積：6<br>描述：呈現出戰斧的形態，威力強大。<br>武器基本屬性：武器傷害15L，破甲5破魔5<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><br>重武器：攻擊檢定承受6DP器械減值，增加2點附加成功</p>
 <h4 id="s31-火焰之舞">火焰之舞</h4>
 <p>消耗一個標準動作，進行一次白刃攻擊檢定，在半徑爲敏捷*1米的範圍內造成一次等同於成功數的範圍傷害，反射豁免。</p>
 <h4 id="s32-光燃">光燃</h4>
@@ -116,11 +125,57 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s35-炮型轉換">炮型轉換</h4>
 <p>本戰斧可以以一個移動動作轉化爲炮形態，擁有以下數據，轉換回來也是一個移動動作。</p>
 <h5 id="s36-灼爛殲鬼-炮-CamaelMegiddo">灼爛殲鬼-炮（CamaelMegiddo）</h5>
-<p>本質：魔幻本質<br>分類：炮<br>體積：5<br>前提：需求力量8<br>描述：較原形態而言擁有更爲強大的貫穿力，威力強大。<br>武器基本屬性：武器傷害20L，破甲10，破魔10，基本射程300米<br>武器特殊屬性：【能量武器】【貫穿】【認主】</p>
+<p>本質：魔幻本質<br>分類：炮<br>體積：5<br>前提：需求力量8<br>描述：較原形態而言擁有更爲強大的貫穿力，威力強大。<br>武器基本屬性：武器傷害20L，破甲10，破魔10，基本射程300米<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h4 id="s37-灼爛炮擊">灼爛炮擊</h4>
-<p>你可以以一個自由動作將武器的【貫穿】特性更改爲【炮擊】特性，或是將【炮擊】特性更改爲【貫穿】特性，炮擊的範圍半徑爲20米，你可以使用力量代替智力進行炮擊檢定以及計算炮擊傷害上限。</p>
+<p>你可以以一個自由動作將武器的<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性更改爲<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span>特性，或是將<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span>特性更改爲<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性，炮擊的範圍半徑爲20米，你可以使用力量代替智力進行炮擊檢定以及計算炮擊傷害上限。</p>
 <h4 id="s38-致命火焰">致命火焰</h4>
 <p>消耗一個整輪動作，投擲 敏捷+槍械（炮）+武器傷害，發射一道火焰射線，對直線上所有單位（包括建築和友方單位）造成等同於成功數的火焰嚴重傷害，極限射程等同於武器基本射程，射線的寬度和高度爲10米，反射豁免。<br>特殊的，目標防禦上的力場加值可以作爲傷害吸收生效。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

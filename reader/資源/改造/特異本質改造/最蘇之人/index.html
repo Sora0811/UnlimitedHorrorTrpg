@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -65,6 +74,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你的身份高貴無比，你的家世無與倫比，你的顯赫地位無人可以質疑。只需要一個電話，你就能叫來自家的直升飛機，從這架直升飛機上會下來十！！！萬！！！人！！！這些人一人一刀，就會把你的敵人剁！！！成！！！肉！！！醬！！！這十萬人都是你的私人保鏢，願意爲你肝腦塗地。每場恐怖片一次，你以一個標準動作打電話給家裏，一架超光速的直升飛機會立即來到你面前，從那架飛機裏會走下來十萬名穿着黑西裝，打着領帶，戴着墨鏡的提着砍刀的保鏢，並去砍殺你的敵人。你敏感範圍內全部非友方目標必須立即以你的風度值爲DC進行一次強韌檢定，若檢定失敗，則其立即死亡，這是一個A級的即死效果。</p>
 <h3 id="s13-傾國傾城">傾國傾城</h3>
 <p>任他凡事清濁，爲你一笑間輪迴甘墮.jpg。自古紅顏多禍水，每場恐怖片一次，你選定一個男性目標，你深情的凝望他，以標準動作對他說出：“你很出色，我十分欣賞你。”在場的所有能感知到你存在的雄性生物都會感覺自己的心就好像被一把鈍刀無比殘忍的割開，強烈的痛苦和悲傷、不甘和憤怒灑落，變得妒火中燒，對該單位的好感度下降2級，具備惡德“貪婪”“縱慾”“放縱”的雄性生物，對該單位的好感度直接下降爲敵對。對該單位的好感降低爲敵對的雄性生物，會暫時拋棄彼此的一切成見和敵對關係，不顧一切的試圖殺死該單位，持續一個場景或者10分鐘取低。這是一個A級的心靈影響效果。注意，受影響的雄性生物也包括你的隊友。特殊地，因爲本項特性較爲模糊並且容易引起不可估量之後果，故ST有權禁用本特性並替換爲如下特性——每場恐怖片一次，你選定一名自願的目標，以一個標準動作並消耗5點意志力，使該單位的生理系、心智系或者互動系屬性獲得你傳奇風度/點表現加值，持續一個場景或者10分鐘取低，你無法爲自己發動這一能力。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

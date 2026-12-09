@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -118,7 +127,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s37-隱藏">隱藏</h3>
 <p>埋入土豆雷的時候你可以進行一個智力+手藝-園丁的檢定，當有目標偵查時，需要對抗你的成功數，若其失敗，則無法發現土豆雷。</p>
 <h3 id="s38-爆炸">爆炸</h3>
-<p>土豆雷爆炸時只會對壓在上面的物體造成傷害，造成10L穿刺範圍傷害，破甲5點，反射豁免。 並且土豆雷的爆炸獲得【高速5】效果，這意味着反射檢定失去5DP。</p>
+<p>土豆雷爆炸時只會對壓在上面的物體造成傷害，造成10L穿刺範圍傷害，破甲5點，反射豁免。 並且土豆雷的爆炸獲得<span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span>效果，這意味着反射檢定失去5DP。</p>
 <h4 id="s39-燈籠草">燈籠草</h4>
 <p>價格：500<br>描述：燈籠草蔑視科學，他就這樣。其他植物吸收光能排出氧氣，燈籠草卻吸收黑暗發出燈光。燈籠草曾就此坦言：“我不說什麼‘巫術魔法’之類的東西，我只使用黑暗原力這個詞，我只是……我認爲我已經說得夠多的了。”</p>
 <h3 id="s40-召喚所消耗的陽光">召喚所消耗的陽光</h3>
@@ -140,7 +149,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：D+500<br>描述：豌豆射手可謂你的第一道防線，他們朝來犯的殭屍射擊豌豆。</p>
 <h3 id="s48-召喚所消耗的陽光">召喚所消耗的陽光</h3>
 <p>3</p>
-<p>攻擊：遠程實彈射擊攻擊檢定12DP+1附加成功，傷害上限12，基礎射程100米，【高速4】，敏感範圍100米，【無限子彈】<br>防禦：8<br>體積：4<br>生命值：8<br>特性：戰鬥植物</p>
+<p>攻擊：遠程實彈射擊攻擊檢定12DP+1附加成功，傷害上限12，基礎射程100米，<span class="tref" data-t="高速" data-v="4" role="button" tabindex="0">高速 4</span>，敏感範圍100米，【無限子彈】<br>防禦：8<br>體積：4<br>生命值：8<br>特性：戰鬥植物</p>
 <h3 id="s49-暴走">暴走</h3>
 <p>本輪可以攻擊4次。</p>
 <h4 id="s50-櫻桃炸彈">櫻桃炸彈</h4>
@@ -157,7 +166,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <li>4. 當其死亡時，自動引爆。</li>
 </ul>
 <h3 id="s53-爆炸">爆炸</h3>
-<p>爆炸時，爆炸半徑20米，在起爆範圍之內的一切物體（不分敵我），受到20點嚴重物理傷害。反射豁免。並且櫻桃炸彈的爆炸獲得【高速5】效果，這意味着反射檢定失去5DP。</p>
+<p>爆炸時，爆炸半徑20米，在起爆範圍之內的一切物體（不分敵我），受到20點嚴重物理傷害。反射豁免。並且櫻桃炸彈的爆炸獲得<span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span>效果，這意味着反射檢定失去5DP。</p>
 <h3 id="s54-瞬間爆炸">瞬間爆炸</h3>
 <p>若你以方法1引爆，則投擲者進行一個敏捷+運動（輕投擲武器）的檢定，每有一個成功數，則目標的反射檢定失去1DP。若你以方法3引爆，則碰觸櫻桃炸彈的目標無法進行反射豁免。</p>
 <h4 id="s55-堅果牆">堅果牆</h4>
@@ -168,7 +177,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s57-全掩蔽">全掩蔽</h3>
 <p>處於地上種植的堅果牆（持有植物或者抱着花盆等類似的行爲都不行）背後的植物，植物師和友方單位針對遠程實彈攻擊處於全掩蔽，並且針對實彈造成的範圍傷害其也受到全掩蔽效果。</p>
 <h3 id="s58-盾牌化">盾牌化</h3>
-<p>你可以持有堅果牆，此時如同盾牌一般，獲得【格擋】特性，並失去“全掩蔽”特性，並且獲得2點傷害吸收，每吸收1點傷害則自己受到1點傷害。</p>
+<p>你可以持有堅果牆，此時如同盾牌一般，獲得<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性，並失去“全掩蔽”特性，並且獲得2點傷害吸收，每吸收1點傷害則自己受到1點傷害。</p>
 <h4 id="s59-南瓜頭">南瓜頭</h4>
 <p>價格：D+500<br>描述：南瓜有一陣子沒有聽到侄子雷福德的消息了。顯然，他的侄子是個大明星，某種……叫什麼來着……體育英雄？幻幻球高手？南瓜不甚瞭解，他只是做好自己的事情。</p>
 <h3 id="s60-召喚所消耗的陽光">召喚所消耗的陽光</h3>
@@ -182,7 +191,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：D+1000<br>描述：雪花豌豆發射的冰凍豌豆不僅能夠傷害殭屍，還能夠放慢他們的步伐。</p>
 <h3 id="s64-召喚所消耗的陽光">召喚所消耗的陽光</h3>
 <p>5</p>
-<p>攻擊：遠程實彈射擊攻擊檢定12DP+1附加，傷害上限12，基礎射程100米，【高速4】，敏感範圍100米，【無限子彈】<br>防禦：8<br>體積：4<br>生命值：6<br>特性：戰鬥植物</p>
+<p>攻擊：遠程實彈射擊攻擊檢定12DP+1附加，傷害上限12，基礎射程100米，<span class="tref" data-t="高速" data-v="4" role="button" tabindex="0">高速 4</span>，敏感範圍100米，【無限子彈】<br>防禦：8<br>體積：4<br>生命值：6<br>特性：戰鬥植物</p>
 <h3 id="s65-冰霜">冰霜</h3>
 <p>寒冰射手若成功造成傷害，則對目標造成相當於傷害數的凍結點數，不可疊加。</p>
 <h3 id="s66-暴走">暴走</h3>
@@ -194,14 +203,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：C+1000<br>描述：經過了激光眼科手術後，他獲得了不可思議的能力。激光豆擁有了強大的能量，以及不眨眼遊戲中的壓倒性實力。</p>
 <h3 id="s68-召喚所消耗的陽光">召喚所消耗的陽光</h3>
 <p>5</p>
-<p>攻擊：遠程實彈射擊攻擊檢定20DP+2附加，傷害上限22，基礎射程100米，【能量武器】【貫穿】，敏感範圍100米，【無限子彈】<br>防禦：16<br>體積：4<br>生命值：12<br>特性：戰鬥植物</p>
+<p>攻擊：遠程實彈射擊攻擊檢定20DP+2附加，傷害上限22，基礎射程100米，<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>，敏感範圍100米，【無限子彈】<br>防禦：16<br>體積：4<br>生命值：12<br>特性：戰鬥植物</p>
 <h3 id="s69-暴走">暴走</h3>
 <p>本輪可以攻擊獲得B級接觸攻擊。</p>
 <h4 id="s70-雙槍射手">雙槍射手</h4>
 <p>價格：C+1000<br>描述：雙槍豌豆很好鬥。他來自街頭，任何人都不放在眼裏――無論是植物，還是殭屍。他通過射擊豌豆來保持與人們之間的距離。然而私底下，他仍然渴望愛情。</p>
 <h3 id="s71-召喚所消耗的陽光">召喚所消耗的陽光</h3>
 <p>5</p>
-<p>攻擊：遠程實彈射擊攻擊檢定20DP+2附加，傷害上限22，基礎射程100米，【高速5】，敏感範圍100米，【無限子彈】<br>防禦：16<br>體積：4<br>生命值：12<br>特性：戰鬥植物</p>
+<p>攻擊：遠程實彈射擊攻擊檢定20DP+2附加，傷害上限22，基礎射程100米，<span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span>，敏感範圍100米，【無限子彈】<br>防禦：16<br>體積：4<br>生命值：12<br>特性：戰鬥植物</p>
 <h3 id="s72-雙發">雙發</h3>
 <p>雙發射手每輪可以攻擊2次，這視爲2次攻擊。</p>
 <h3 id="s73-暴走">暴走</h3>
@@ -210,7 +219,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：C+1000<br>描述：三管豌豆喜歡讀書、下棋和靜思。三管豌豆也樂於參加演出活動，尤其是現代爵士。“我只是在期待特別的‘她’”，他說。三管豌豆最喜歡的數字是5。</p>
 <h3 id="s75-召喚所消耗的陽光">召喚所消耗的陽光</h3>
 <p>5</p>
-<p>攻擊：遠程實彈射擊攻擊檢定20DP+2附加，傷害上限22，基礎射程100米，【高速5】，敏感範圍100米，【無限子彈】<br>防禦：16<br>體積：4<br>生命值：12<br>特性：戰鬥植物</p>
+<p>攻擊：遠程實彈射擊攻擊檢定20DP+2附加，傷害上限22，基礎射程100米，<span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span>，敏感範圍100米，【無限子彈】<br>防禦：16<br>體積：4<br>生命值：12<br>特性：戰鬥植物</p>
 <h3 id="s76-三發">三發</h3>
 <p>三發射手每輪可以攻擊3次，但是同一個目標只能攻擊一次。</p>
 <h3 id="s77-暴走">暴走</h3>
@@ -223,7 +232,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s80-全掩蔽">全掩蔽</h3>
 <p>處於地上種植的高堅果（持有植物或者抱着花盆等類似的行爲都不行）背後的植物，植物師和友方單位針對遠程攻擊處於全掩蔽，並且針對範圍傷害其也受到全掩蔽效果。</p>
 <h3 id="s81-盾牌化">盾牌化</h3>
-<p>你可以持有堅果牆，此時如同盾牌一般，獲得【格擋】特性，並失去“全掩蔽”特性，並且獲得4點傷害吸收，每吸收1點傷害則自己受到1點傷害。</p>
+<p>你可以持有堅果牆，此時如同盾牌一般，獲得<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性，並失去“全掩蔽”特性，並且獲得4點傷害吸收，每吸收1點傷害則自己受到1點傷害。</p>
 <h4 id="s82-火爆辣椒">火爆辣椒</h4>
 <p>價格：C+1000<br>描述：“嗯嘎嘎嘎嘎啊啊啊啊啊！！”胡椒喊。他不會爆的，還不到時候。但是很快，很快地，他知道時候就要到了。他能夠感覺到，他的整個生命就指向了這一刻。</p>
 <h3 id="s83-召喚所消耗的陽光">召喚所消耗的陽光</h3>
@@ -238,15 +247,15 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <li>8. 當其死亡時，自動引爆。</li>
 </ul>
 <h3 id="s85-爆炸">爆炸</h3>
-<p>爆炸時，其沒有爆炸半徑，而且以其爲中心，選擇一個方向，然後沿着該方向正反方向各20米產生線型爆炸。在起爆範圍之內的一切物體（不分敵我），受到30點嚴重物理傷害。反射豁免。並且櫻桃炸彈的爆炸獲得【高速5】效果，這意味着反射檢定失去5DP。<br>同時爆炸後，所有冰面，雪面則立即融合變爲原本的地面。（若原本就是冰面，如冰山，冰川等，則不受本效果影響）</p>
+<p>爆炸時，其沒有爆炸半徑，而且以其爲中心，選擇一個方向，然後沿着該方向正反方向各20米產生線型爆炸。在起爆範圍之內的一切物體（不分敵我），受到30點嚴重物理傷害。反射豁免。並且櫻桃炸彈的爆炸獲得<span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span>效果，這意味着反射檢定失去5DP。<br>同時爆炸後，所有冰面，雪面則立即融合變爲原本的地面。（若原本就是冰面，如冰山，冰川等，則不受本效果影響）</p>
 <h3 id="s86-燃燒">燃燒</h3>
 <p>所有受到傷害的目標，則其受到相當於傷害數的燃燒點數。</p>
 <h3 id="s87-瞬間爆炸">瞬間爆炸</h3>
 <p>若你以方法1引爆，則投擲者進行一個敏捷+運動（輕投擲武器）的檢定，每有一個成功數，則目標的反射檢定失去1DP。若你以方法3引爆，則碰觸櫻桃炸彈的目標無法進行反射豁免。</p>
 <h4 id="s88-香蒲">香蒲</h4>
-<p>價格：C+1000<br>描述：“喔！”香蒲說，“喔喔喔！這讓你困惑了麼？你不會看到我的名字裏有貓，而且我也長得像貓咪，就期待我像貓兒一樣喵喵地叫吧？那種想法在這兒可不管用。我可不想被擅自歸類。”<br>攻擊：遠程實彈射擊攻擊檢定20DP+2附加，傷害上限22，基礎射程200米，【高速5】，敏感範圍200米，【無限子彈】<br>防禦：16<br>體積：4<br>生命值：12<br>特性：戰鬥植物</p>
+<p>價格：C+1000<br>描述：“喔！”香蒲說，“喔喔喔！這讓你困惑了麼？你不會看到我的名字裏有貓，而且我也長得像貓咪，就期待我像貓兒一樣喵喵地叫吧？那種想法在這兒可不管用。我可不想被擅自歸類。”<br>攻擊：遠程實彈射擊攻擊檢定20DP+2附加，傷害上限22，基礎射程200米，<span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span>，敏感範圍200米，【無限子彈】<br>防禦：16<br>體積：4<br>生命值：12<br>特性：戰鬥植物</p>
 <h3 id="s89-追蹤">追蹤</h3>
-<p>香蒲的攻擊獲得【追蹤】特性，並且無需制導。</p>
+<p>香蒲的攻擊獲得<span class="tref" data-t="追蹤" data-v="" role="button" tabindex="0">追蹤</span>特性，並且無需制導。</p>
 <h4 id="s90-捲心菜投手">捲心菜投手</h4>
 <p>價格：C+1000<br>描述：捲心菜投擲機對朝殭屍們投擲捲心菜一事看得很開，這畢竟是他的的工作，而且他也很擅長此事。只是他有點不明白：殭屍們是如何爬上屋頂的呢？</p>
 <h3 id="s91-召喚所消耗的陽光">召喚所消耗的陽光</h3>
@@ -284,14 +293,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <li>4. 當其死亡時，自動引爆。</li>
 </ul>
 <h3 id="s102-爆炸">爆炸</h3>
-<p>爆炸時，爆炸半徑50米，在起爆範圍之內的一切物體（不分敵我），受到40點嚴重物理傷害，擁有破甲20。反射豁免。並且末日菇的爆炸獲得【能量武器】效果，這意味其擁有高速8，使目標的反射檢定失去8DP，同時其造成的傷害中的一半轉爲惡性。</p>
+<p>爆炸時，爆炸半徑50米，在起爆範圍之內的一切物體（不分敵我），受到40點嚴重物理傷害，擁有破甲20。反射豁免。並且末日菇的爆炸獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>效果，這意味其擁有高速8，使目標的反射檢定失去8DP，同時其造成的傷害中的一半轉爲惡性。</p>
 <h3 id="s103-瞬間爆炸">瞬間爆炸</h3>
 <p>若你以方法1引爆，則投擲者進行一個敏捷+運動（輕投擲武器）的檢定，每有一個成功數，則目標的反射檢定失去1DP。若你以方法3引爆，則碰觸櫻桃炸彈的目標無法進行反射豁免。</p>
 <h4 id="s104-機槍射手">機槍射手</h4>
 <p>價格：B + 2 000<br>描述：聽說機槍豌豆打算參軍時，他的父母很是擔心，他們齊聲道：“孩子，這也太危險了！”機槍豌豆毫不妥協。“生命本身就充滿危險！”，他答道，雙眼閃耀着堅定的光芒。</p>
 <h3 id="s105-召喚所消耗的陽光">召喚所消耗的陽光</h3>
 <p>7</p>
-<p>攻擊：遠程實彈射擊攻擊檢定40DP+4附加，傷害上限32，基礎射程100米，【高速5】，敏感範圍100米，【無限子彈】<br>防禦：24<br>體積：4<br>生命值：18<br>特性：戰鬥植物</p>
+<p>攻擊：遠程實彈射擊攻擊檢定40DP+4附加，傷害上限32，基礎射程100米，<span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span>，敏感範圍100米，【無限子彈】<br>防禦：24<br>體積：4<br>生命值：18<br>特性：戰鬥植物</p>
 <h3 id="s106-機槍">機槍</h3>
 <p>機槍射手每輪可以攻擊4次，這視爲4次攻擊。</p>
 <h3 id="s107-暴走">暴走</h3>
@@ -329,9 +338,55 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>玉米大炮必須種植在玉米投手上，此時將玉米投手替換爲玉米大炮，若此時玉米大炮死亡，則該玉米投手一併死亡，若回收也是一同回收。</p>
 <h3 id="s122-大炮">大炮</h3>
 <p>你使用玉米大炮進行戰鬥，其屬性如下：</p>
-<p>分類：炮<br>武器基本屬性：武器傷害30L，破甲30，基本射程500米<br>武器特殊屬性：【炮擊】<br>能耗：每發射一次，消耗3點陽光。</p>
+<p>分類：炮<br>武器基本屬性：武器傷害30L，破甲30，基本射程500米<br>武器特殊屬性：<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span><br>能耗：每發射一次，消耗3點陽光。</p>
 <h3 id="s123-戰鬥植物">戰鬥植物</h3>
 <p>玉米大炮依然有戰鬥植物的一切特性，如不可移動。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

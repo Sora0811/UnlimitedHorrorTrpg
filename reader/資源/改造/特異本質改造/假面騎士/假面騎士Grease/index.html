@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -45,21 +54,67 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s3-變身">變身</h3>
 <p>你能夠與ST協商決定盔甲的外形，但盔甲的配色必須爲金色或黑色，其具體屬性如下：</p>
 <h3 id="s4-Grease盔甲">Grease盔甲</h3>
-<p>本質：特異本質<br>分類：重甲<br>前提：擁有假面騎士Grease改造<br>描述：配合“擠壓驅動器”，使用“機器人擠壓果凍”變身的基礎形態。<br>盔甲基本屬性：盔甲防禦16/16，盔甲減值2<br>盔甲特殊屬性：【防彈】【防能量武器】<br>Grease Enhancement Suits：你在進行豁免與對抗由範圍攻擊造成的傷害相關的檢定上獲得2個附加成功。<br>Grease Variable Chest Armor：你獲得4點傷害忽略能力。</p>
+<p>本質：特異本質<br>分類：重甲<br>前提：擁有假面騎士Grease改造<br>描述：配合“擠壓驅動器”，使用“機器人擠壓果凍”變身的基礎形態。<br>盔甲基本屬性：盔甲防禦16/16，盔甲減值2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><br>Grease Enhancement Suits：你在進行豁免與對抗由範圍攻擊造成的傷害相關的檢定上獲得2個附加成功。<br>Grease Variable Chest Armor：你獲得4點傷害忽略能力。</p>
 <h4 id="s5-雙重破壞者">雙重破壞者</h4>
 <p>在變身後，你自動裝備一件拳套，該拳套會在解除變身後立刻消失，具體屬性如下：</p>
 <h3 id="s6-雙重破壞者">雙重破壞者</h3>
-<p>本質：特異本質<br>分類：拳套<br>前提：擁有假面騎士Grease改造<br>體積：1<br>描述：假面騎士Grease的配套武器。<br>武器基本屬性：提升雙手天生武器傷害4L<br>武器特殊屬性：【肉搏武器】【貫穿】</p>
+<p>本質：特異本質<br>分類：拳套<br>前提：擁有假面騎士Grease改造<br>體積：1<br>描述：假面騎士Grease的配套武器。<br>武器基本屬性：提升雙手天生武器傷害4L<br>武器特殊屬性：<span class="tref" data-t="肉搏武器" data-v="" role="button" tabindex="0">肉搏武器</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span></p>
 <h4 id="s7-攻擊模式">攻擊模式</h4>
 <p>使用本武器進行近戰肉搏攻擊時，你所造成的傷害類型會混合穿刺傷害，因此只有同時對穿刺傷害與你造成的傷害類型起效的傷害降低能力才能夠降低你該次攻擊的傷害。</p>
 <h4 id="s8-Twin-Break">Twin Break！</h4>
-<p>你可以花費一個迅捷動作支付1點意志力，隨後使本武器獲得【能量武器】特性，並使你在使用本武器進行近戰肉搏攻擊時獲得4DP速度加值。</p>
+<p>你可以花費一個迅捷動作支付1點意志力，隨後使本武器獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，並使你在使用本武器進行近戰肉搏攻擊時獲得4DP速度加值。</p>
 <h2 id="s9-B級專屬變身形態購買權">B級專屬變身形態購買權</h2>
 <h3 id="s10-假面騎士Cross-Z">假面騎士Cross-Z</h3>
 <p>價格：B+2000<br>動作：被動<br>描述：使用“擠壓驅動器”，配合“龍擠壓果凍”變身的強化形態。以“雙重破壞者”爲武器的騎士，其名爲Kamen rider Cross-Z Charge！Cross-Z Charge能夠從戰鬥傷害中保護變身者的同時，能相應危險等級而進行身體強化，當穿戴者承受攻擊時其內部構造與密度平衡將會最適化、耐久度也會提高，戰服內部的伸縮性凝膠墊能輔助動作，並大幅度提升腕力與運動速度。<br>效果：現在當你“變身”時，自動裝備的盔甲更名爲Cross-Z Charge盔甲，這在畫面效果上表現爲購買本能力後你獲得了一枚“龍擠壓果凍”，而在變身時你改爲使用該果凍進行變身，你能夠與ST協商決定盔甲的外形，但盔甲的配色必須爲天藍色，此外你也可以選擇在變身時維持原來的盔甲造型和名字，這不會導致本能力提供的效果消失。</p>
 <h4 id="s11-你的盔甲獲得以下額外特性">你的盔甲獲得以下額外特性</h4>
 <p>Cross-Z Charge Enhance Mentos Suits：你在反射檢定上獲得12DP器械加值。<br>Cross-Z Charge Variable Chest Armour：你免疫B級以下的接觸攻擊。<br>Force Sclash Arm：每場景一次，你可以花費移動動作支付3點意志力，隨後在生理系屬性中選擇一項並使其獲得4點能量加值，持續至變身解除爲止。<br>Let's Break！</p>
 <p>前提：假面騎士Cross-Z<br>價格：B+2000<br>動作：標準動作<br>能耗：無<br>射程：力量*100米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：往“雙重破壞者”攻擊模式中裝填“Cross-Z Dragon”後伴隨着“Ready go！Let's Break！”的音效發動，放出模擬了龍的頭部的火焰彈對敵人進行攻擊。<br>效果：你必須在變身後，且使用“雙重破壞者”作爲武器才能施展本能力。<br>你對射程範圍內的一名單位進行一次近戰肉搏攻擊，該次攻擊爲B級接觸攻擊且傷害類型改爲火焰傷害，若成功造成傷害，則對以目標額外造成等同於你力量值的火焰嚴重傷害，目標以反射豁免。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

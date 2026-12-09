@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -42,7 +51,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s2-出自">出自</h2>
 <p>《天書奇譚》<br>“天下功法萬千，但凡直指金丹大道者，若論爭雄鬥勝，我爲第二，誰敢稱雄！”<br>靈霄火部正法（下列簡稱火部正法）乃是上界特別擅長鬥法，熱衷於斬妖除魔的鬥神們所創。但若是不能將胸中正氣怒氣燒成一股破魔驅邪的神火，那就絕無修成這門功法的可能。<br>這門功法並不複雜深奧，其原理就是先在體內點燃一縷神火，然後以這一縷神火爲基礎，外練骨肉，內煉真氣，乃至於溫養魂魄，三方面齊頭並進。<br>如果僅此而已，這門功法自然也不夠資格被定性爲直指金丹大道的無上妙法，它真正神奇之處在於，修煉者在人生經歷之中所產生的勇毅之氣、不平之氣、浩然之氣……各種各樣激烈的情緒，都會隨着功法的運轉被點燃，萃取精華，淘汰雜念，最後猶如百川歸海，加入到神火之中，令本命神火日漸壯大，修爲不斷精進。<br>尤其是在戰鬥中，這門功法能夠快速地汲取勇氣和怒氣，讓神火迅速成長。正因如此，天下功法雖多，能夠與之相提並論的卻很少。<br>修習火部正法之人，需懷有一顆嫉惡如仇之心。在一般修真或東方古代世界中，火部正法修行者被視爲正派。在一般普世魔法世界中，火部正法被視同爲同級的神聖系法術。這並不一定總會給使用者帶來優勢。<br>修習火部正法者，體內須有一股純陽神火。在主神空間中，視爲擁有陽性能量池（比如：蘇摩之酒、九陽神功內力）或者對身體造成永久性改變的火焰系強化（比如大蛇（命運火焰）、熔岩果實、火焰果實。熔岩護甲這種臨時 buff 則不算）纔可修行。</p>
 <h3 id="s3-D-級">D 級</h3>
-<p>靈霄火部正法?入道： D+1000<br>火力在魂魄中積累至滿溢。到這個時候，將魂魄沉入真火核心，藉助心神合一時候的力量，將魂魄中的真火之精轉化成神火的種子 , 練成煉魔神火，即爲入道。<br>你獲得真氣能量池，上限爲感知 + 決心。人物可以購買需要內力爲前提的強化，在使用該強化時消耗真氣。<br>特殊，你的真氣視爲陽屬性能量。<br>從此後，你不能修習黑暗或邪惡的招式，能量（比如邪王炎殺拳和黑暗原力）。你使用真氣推動的招式，技能來攻擊對陰邪、寒冷、黑暗、邪惡類的對象獲得 +2DP 有利。<br>你獲得基礎用法煉魔神火，你可以用風度 + 神祕學 + 武器傷害（火部正法等級× 2 ）進行一次遠程攻擊，射程爲你的風度× 10 米、這次的攻擊額外獲得【能量武器】【神聖】特性。</p>
+<p>靈霄火部正法?入道： D+1000<br>火力在魂魄中積累至滿溢。到這個時候，將魂魄沉入真火核心，藉助心神合一時候的力量，將魂魄中的真火之精轉化成神火的種子 , 練成煉魔神火，即爲入道。<br>你獲得真氣能量池，上限爲感知 + 決心。人物可以購買需要內力爲前提的強化，在使用該強化時消耗真氣。<br>特殊，你的真氣視爲陽屬性能量。<br>從此後，你不能修習黑暗或邪惡的招式，能量（比如邪王炎殺拳和黑暗原力）。你使用真氣推動的招式，技能來攻擊對陰邪、寒冷、黑暗、邪惡類的對象獲得 +2DP 有利。<br>你獲得基礎用法煉魔神火，你可以用風度 + 神祕學 + 武器傷害（火部正法等級× 2 ）進行一次遠程攻擊，射程爲你的風度× 10 米、這次的攻擊額外獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span>特性。</p>
 <h3 id="s4-C-級">C 級</h3>
 <p>靈霄火部正法?煉罡： C+2000<br>火分陰陽，取天地自然火之陰，激己身神火之陽。二火陰陽不相生，反仗克而生神風。三吹九回，一身凡胎洗淨，重得己心自然。自此享三百載黃庭靜誦，顏色如故，萬敵莫侵。</p>
 <h3 id="s5-火之化身">火之化身</h3>
@@ -64,16 +73,16 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s13-神火掌控">神火掌控</h3>
 <p>“火化爲形，翩若驚鴻，矯若遊龍。聚散無常，縹緲無定。”<br>對煉魔神火進一步掌控的你可以做到“入微”之境。你現在可以將煉魔神火外放，凝聚而不散。消耗 1 點真氣，你可以花費一個整輪動作凝聚武器，你最多凝練一把，武器體積最大爲 3 ，若凝練新的則舊的會消失。武器傷害相當於你的風度附加成功，破甲相當於你的感知、破魔相當於你的決心。最高不超過火部正法修行等級，武器持續你的風度 / 輪。</p>
 <h4 id="s14-進階-消耗-16XP-領悟">進階（消耗 16XP 領悟）</h4>
-<p>你可以將真氣纏繞在武器（包括天生武器）上，消耗 1 點真氣，正常對敵方進行一次近戰攻擊，該次攻擊額外增加你火法等級的能量 DP 加值。並且該次攻擊額外具備【能量武器】【神聖】特性。</p>
+<p>你可以將真氣纏繞在武器（包括天生武器）上，消耗 1 點真氣，正常對敵方進行一次近戰攻擊，該次攻擊額外增加你火法等級的能量 DP 加值。並且該次攻擊額外具備<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span>特性。</p>
 <h3 id="s15-神火分化">神火分化</h3>
 <p>傻子也知道兩個比一個更難躲<br>每消耗 1 點真氣，當你使用煉魔神火時，就可以額外製造 1 個煉魔神火進行遠程攻擊。消耗的真氣上限爲你的風度值。<br>這不會讓你的傷害或者其他能力有任何提升，但是對方如同受到多次攻擊一般，受到防禦減值。<br>追蹤神火<br>你以爲你躲過去了嗎？天真（ naive ！）<br>當你使用煉魔神火時，對攻擊結果不滿意或者未命中，則可以花費一個迅捷動作消耗 1 點煉魔神火重新攻擊一次，這次攻擊要承受 -5 不利。無論這次結果如何，你都要用這次結果代替之前的結果。</p>
 <h3 id="s16-爆破神火">爆破神火</h3>
-<p>侵掠如火。<br>你可以在進行煉魔神火時，消耗 1 點真氣，使這次攻擊附加【貫穿】特性。如果她在神祕學技能和風度上都各自至少擁有一個附加成功的話，那麼她可以再額外支付 1 點煉魔神火，使該次攻擊獲得 +2 破甲。她在神祕學和風度上的每個的附加成功，都能使這個破甲值再提高一點。</p>
+<p>侵掠如火。<br>你可以在進行煉魔神火時，消耗 1 點真氣，使這次攻擊附加<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性。如果她在神祕學技能和風度上都各自至少擁有一個附加成功的話，那麼她可以再額外支付 1 點煉魔神火，使該次攻擊獲得 +2 破甲。她在神祕學和風度上的每個的附加成功，都能使這個破甲值再提高一點。</p>
 <h4 id="s17-神火護盾">神火護盾</h4>
 <p>價格：DD+500<br>火，不僅是進攻的武器，也可以用來作爲防守的盾。<br>消耗 2 點真氣，以一個標準動作。進行一次風度 + 神祕學（專業：道術）的施法檢定。圍繞施術者，出現各種圍繞你的神祕文字的透明火焰護盾。護盾不會阻礙你的任何行動，但是可以自動吸收能量攻擊。爲你提供風度附加成功（不超過火部正法等級× 2 ）點全能量抗力。可以吸收除寒冰之外所有種類能量傷害。施法骰的成功數爲吸收的上限，當吸收的能量超過上限時則護盾消失。每吸收 2 能量傷害，神火護盾可以使施法者在下次使用煉魔神火時額外獲得一個附加成功加值。</p>
 <p>增幅：你可以額外支付 2 點意志以反射動作來施展這個技能，持續你的風度 / 輪。<br>增幅：當你的火部正法等級達到 C 級時，花費 20XP 進化，額外消耗 3 點真氣，獲得相當於你的火部正法等級× 3 的盔甲防禦，這視爲輕甲。相當於你的火部正法等級的物理傷害吸收。<br>增幅：當你的火部正法等級達到 C 級時，花費 20XP 進化，額外消耗 3 點真氣，獲得相當於你的風度附加 + 火部正法等級的盾牌防禦。</p>
 <h4 id="s18-神火沸血">神火沸血</h4>
-<p>價格：DD+500<br>熱血在身體流淌，充斥着硫磺味道般的血液能賜給你最大的力量。<br>消耗 2 點真氣，用一個標準動作發動。刺激你的肉體，放出更大的潛力。選擇一項生理屬性，此項屬性獲得 +2 能量加值，天生防禦 +2. 火部正法達到 C 級你的肉體獲得【防彈】特性， A 級獲得【防能量武器】特性，持續你的風度 / 輪。</p>
+<p>價格：DD+500<br>熱血在身體流淌，充斥着硫磺味道般的血液能賜給你最大的力量。<br>消耗 2 點真氣，用一個標準動作發動。刺激你的肉體，放出更大的潛力。選擇一項生理屬性，此項屬性獲得 +2 能量加值，天生防禦 +2. 火部正法達到 C 級你的肉體獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性， A 級獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性，持續你的風度 / 輪。</p>
 <p>增幅：你的火部正法每比 D 多一級都可以額外消耗 2 點真氣多選擇一項生理屬性增幅。<br>增幅：你的火部正法每比 D 多一級都可以額外消耗 2 點真氣使生理屬性加值與天生防禦 +1</p>
 <h3 id="s19-萬火之尊">萬火之尊</h3>
 <p>煉魔神火乃火中至尊，凡火皆須臣服。<br>這是一個被動效果，從此你處於高溫環境時，你真氣的回覆速度翻倍。</p>
@@ -87,7 +96,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>動作：標準動作<br>持續時間：五輪，之後每額外支付 1 點真氣可以延續 1 輪<br>消耗：3 點真氣<br>身法發動後速度獲得相當於你的火部正法等級× 10 米的增強加值，跳躍時永遠視爲已助跑。近戰攻擊獲得相當於你的風度附加 + 火部正法等級的高速，防禦上獲得等量閃避防禦。</p>
 <p>增幅：可以額外消耗 3 點煉魔神火，可以將風度附加計入防禦附加成功中。<br>進化：28XP ，敏捷和感知都達到 11 。<br>若是有武器 / 暗器 / 子彈攻來，你可以用反射動作進行一次煉魔神火，做一次攻擊檢定對抗對方這次攻擊檢定，成功則能擊落對方的武器 / 暗器 / 子彈，擊落後則對方此次攻擊無效。</p>
 <h4 id="s24-神火護甲">神火護甲</h4>
-<p>本質：魔幻本質<br>分類：輕甲<br>描述：一身紅色爲主要色調的道袍，道袍上有火焰飛舞不定，聲勢烜赫，氣勢驚人。<br>盔甲基本屬性：盔甲防禦 6/6<br>盔甲特殊屬性：【防能量武器】</p>
+<p>本質：魔幻本質<br>分類：輕甲<br>描述：一身紅色爲主要色調的道袍，道袍上有火焰飛舞不定，聲勢烜赫，氣勢驚人。<br>盔甲基本屬性：盔甲防禦 6/6<br>盔甲特殊屬性：<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h4 id="s25-真氣凝聚">真氣凝聚</h4>
 <p>以一個標準動作消耗 3 點真氣啓動，創造並穿戴本盔甲，創造後每回合消耗 1 點真氣維持。本盔甲不可轉交。</p>
 <h4 id="s26-威風凜凜">威風凜凜</h4>
@@ -114,7 +123,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>增幅：每一個 B 以上的火部正法等級（包括 B 級），都可以讓你額外支付 1 點真氣，使製造本武器的動作下降一級，並且使武器體積 +1 。（ B ：標準， A ：移動， S ：迅捷）<br>百萬神兵<br>“天羅地網，百萬神兵。”<br>以一個標準動作支付 5 點真氣和 1 點意志，你可以進行一個施法檢定， DP 爲你的風度 + 神祕學（道術），每一個成功都可以使你身邊出現 1D10+10 名神兵，神兵的外形類似你本人。這些神兵完全服從你的指揮，視爲身體屬性 4 ，相關戰鬥技能 3 ，免疫一切恐懼、魅惑、暗示、操縱和脅迫效果。神兵可以進行近戰攻擊，武器傷害視爲 3 ，具有破甲 6 和破魔 6 的魔法武器，也可以釋放能量彈進行遠程攻擊，射程 50 米，同樣武器傷害爲 3 ，具有 8 點高速優勢的魔法武器，若你在任何對抗恐懼的檢定中失敗，他們的行動就會承受 -4 減值；若你在能力維持期間失敗兩次，或者在 10 分鐘裏沒有發生任何戰鬥，他們就會立刻消失。維持此能力是一個迅捷動作，並且每輪消耗 1 點真氣。</p>
 <p>增幅：每一個 B 以上的火部正法等級（包括 B 級），都可以讓你額外支付 2 點真氣，額外消耗的每點真氣都會使你所召喚的神兵屬性技能以及武器傷害 +1</p>
 <h6 id="s36-斬魔不二神鋒">斬魔不二神鋒</h6>
-<p>本質：魔幻本質<br>價格：B+3000<br>分類：法寶（刀）<br>描述：『臨敵之際，不需二刀』這是一把金紅色的短刀，不二神鋒這件法寶，是火部正法祕典之中的異數。它和一般的法寶截然不同，每次出手都只能攻擊一下，一回之後，便要重新溫養許久，才能再次發動。但這一擊的威力卻驚天動地，號稱“臨敵之際，不需二刀”不二神鋒的名字，就是由此而來。按照祕典的記載，但凡不二神鋒揮出，必定會有敵人被一刀兩斷，絕無例外。<br>武器基本屬性：特殊【 8 加骰】<br>武器特殊屬性：【魔法】【幽冥】【神兵】<br>認主：本法寶獲得同名特性。</p>
+<p>本質：魔幻本質<br>價格：B+3000<br>分類：法寶（刀）<br>描述：『臨敵之際，不需二刀』這是一把金紅色的短刀，不二神鋒這件法寶，是火部正法祕典之中的異數。它和一般的法寶截然不同，每次出手都只能攻擊一下，一回之後，便要重新溫養許久，才能再次發動。但這一擊的威力卻驚天動地，號稱“臨敵之際，不需二刀”不二神鋒的名字，就是由此而來。按照祕典的記載，但凡不二神鋒揮出，必定會有敵人被一刀兩斷，絕無例外。<br>武器基本屬性：特殊【 8 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><br>認主：本法寶獲得同名特性。</p>
 <h6 id="s37-溫養">溫養</h6>
 <p>購買後，本武器將佔用主人相當於其風度值 1/3 的煉魔神火。</p>
 <h6 id="s38-接觸武器">接觸武器</h6>
@@ -123,6 +132,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本武器的武器傷害與破甲和破魔等於主人的風度值。無視所有無視所有等級不高於你火部正法等級的任何傷害減免以及魔幻防護作用，觸及範圍增加你的火部正法等級 + 風度上的附加成功 / 米。攻擊檢定時，你可以再額外消耗的每點煉魔神火都可以使這次攻擊的一個非成功的骰子自動變爲成功，但是不會獲得加骰。</p>
 <h6 id="s40-一擊皆斬">一擊皆斬</h6>
 <p>本法寶每場恐怖片只能使用一次。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

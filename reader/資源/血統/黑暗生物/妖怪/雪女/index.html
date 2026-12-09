@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -44,7 +53,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s3-D-級-雪童子言爲霜雹欲降">D 級 / 雪童子言爲霜雹欲降</h2>
 <p>屬性：風度 +2 ，耐力 +2<br>能量池：妖力<br>特性：使役雪山而有別人者（雙特性），雪之化身（雙特性），妖魔技能，黑暗生物（負特性），本土的古代妖怪（負特性）<br>技能樹：無<br>特殊：由於沒有技能，額外獲得 1 個特性</p>
 <h3 id="s4-使役雪山而有別人者">使役雪山而有別人者</h3>
-<p>“……善於操控風雪。”<br>花費 1 點妖力，雪女獲得一個新的天生武器，即是有如臂使的暴風雪。這個天生武器如同一般的任何天生武器那樣被使用，比如掌或者踢擊，這使得你可以使用該天生武器應用某些肉搏招式和武學，但是這個天生武器無法被其他增強天生武器類的能力加強，包括但不限於武器：拳套，戒指，專長： KONGFU ，稱號：武鬥家，能量池：氣操縱等。這個天生武器的傷害爲 2+ 傳奇風度/L，，並且視爲【能量武器】，造成寒冷傷害，使用這個天生武器攻擊時，只能以風度作爲這次攻擊的關鍵屬性。這是一個魔幻本質的長效類法術，因此會放出法術靈光以被某些能力偵測，這時這陣暴風雪的等級視爲 D 級；但在任何能夠抑制這陣暴風雪的能力前，這陣暴風雪的等級爲雪女的血統等級。雪女可以用一個迅捷動作來散去或者聚集暴風雪，來使用或者隱藏這個天生武器。</p>
+<p>“……善於操控風雪。”<br>花費 1 點妖力，雪女獲得一個新的天生武器，即是有如臂使的暴風雪。這個天生武器如同一般的任何天生武器那樣被使用，比如掌或者踢擊，這使得你可以使用該天生武器應用某些肉搏招式和武學，但是這個天生武器無法被其他增強天生武器類的能力加強，包括但不限於武器：拳套，戒指，專長： KONGFU ，稱號：武鬥家，能量池：氣操縱等。這個天生武器的傷害爲 2+ 傳奇風度/L，，並且視爲<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>，造成寒冷傷害，使用這個天生武器攻擊時，只能以風度作爲這次攻擊的關鍵屬性。這是一個魔幻本質的長效類法術，因此會放出法術靈光以被某些能力偵測，這時這陣暴風雪的等級視爲 D 級；但在任何能夠抑制這陣暴風雪的能力前，這陣暴風雪的等級爲雪女的血統等級。雪女可以用一個迅捷動作來散去或者聚集暴風雪，來使用或者隱藏這個天生武器。</p>
 <h3 id="s5-雪之化身">雪之化身</h3>
 <p>人物雪女的部分明朗起來，毛髮的色澤逐漸接近流銀般，而皮膚則華麗如同初雪，這使雪女獲得等同血統等級的傾城之貌專長。無論是否調用暴風雪，雪女的身周的溫度始終會比常溫更低，這讓雪女免疫低溫環境帶來的影響，同時高溫環境帶來的影響對雪女翻倍，並且雪女獲得 1 點寒冰抗力。</p>
 <h3 id="s6-妖魔技能">妖魔技能</h3>
@@ -74,6 +83,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>“……而作爲人類的她，會在融化的雪水中重生。”<br>一個場景一次，以一個反射動作將先攻順序安排至現在先攻序列任意一個新的位置，但是這不會實際改變你的先攻數值，並且透支下一次的回合中的所有動作，在此時立刻獲得一個回合的動作（由於你的迅捷動作已經被反射動作消耗，所以只有移動動作和標準動作），但這會使你下一個回合的先攻位置變回之前的位置，同時在提前的這一回合結束之後，並且在正常到達你被跳過的那個回合之前被視爲無助。<br>當雪女處於暴風雪中時，除火焰傷害之外受到的全部傷害下降一級。</p>
 <h4 id="s18-雪之化身">雪之化身</h4>
 <p>你現在免疫冰霜傷害。並且當你死亡時，若你處於有冰雪以及低溫環境中，在 1D10 天后你可以完全復活。（前提是在你復活之前，這些冰霜和低溫環境沒有消失）。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

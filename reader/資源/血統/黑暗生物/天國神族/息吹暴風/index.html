@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -89,6 +98,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>真葵花・青嵐晴</p>
 <p>關鍵字：無<br>前提：無<br>價格：88XP<br>動作：標準動作<br>能耗：5 點氣<br>射程：近戰<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：三回連續的切裂攻擊，能夠將敵人瞬間分屍的必殺技。<br>效果：你以爪向觸及範圍內的一個目標發動一次近戰攻擊。你進行一次近戰肉搏攻擊檢定，若命中，那麼你可以選擇消耗移動動作發動第二次攻擊，若繼續命中，則可以選擇預支下輪的標準動作發動第三次攻擊。這三次攻擊都可以使用完整的攻擊附加成功，這視爲三次攻擊。如果對方受到的傷害總和大於其體積，則目標失去下一個移動動作，並且因受到的每一點傷害而在防禦上承受 1 點無名減值，直到你下回合行動結束爲止。<br>增幅：如果你的血統等級達到 S ，那麼你可以額外支付 5 點氣，來使目標失去的是下一個標準動作而非移動動作。<br>升級：當你的血統等級達到 S 級時，你可以支付 44 點 XP ，本技能升級爲風神・伊吹，消耗變爲 9 點氣，並且有了如下改變：<br>你在發動擒抱之前可以立即移動不超過你基本速度一半的距離，並且對移動路徑上可觸及的一個目標發動真葵花・青嵐晴。並且若對方受到傷害，則你可以立刻追加一次夜之風。若夜之風造成的傷害大於目標的耐力值，則其還必須以自身的強韌豁免對抗受到的傷害，若失敗則震懾一輪，並且在下一輪你的行動開始時，你可以以自由動作對其追加一次夜之風・疾。<br>黑暗慟哭</p>
 <p>關鍵字：風<br>前提：夜之風<br>價格：88XP<br>動作：標準動作<br>能耗：7 點氣<br>射程：近戰<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：捉住對手之後，產生巨大的龍捲風將其包裹起來，能夠瞬間造成可怕的傷害。<br>效果：對觸及範圍內的一個目標發動一次擒抱對抗，若勝出，則對其發動一次夜之風，並且對方無法以反射檢定來減少傷害。若受到的傷害大於其耐力值，對方還必須以自身的強韌豁免對抗受到的傷害，若失敗則震懾一輪。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

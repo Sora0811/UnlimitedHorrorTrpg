@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -42,7 +51,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s2-輕裝甲">輕裝甲</h2>
 <p>比起重裝甲，輕裝甲的防禦能力較差，但一般更加容易掩飾，也不會影響行動。所有輕裝甲都佔用盔甲位。 ===========================================================================================================</p>
 <h2 id="s3-UNSC-陸戰隊護甲">UNSC 陸戰隊護甲</h2>
-<p>本質：科技本質<br>價格：500<br>分類：輕甲<br>描述：整套盔甲由帶有 HUD 的頭盔及身體主要軀幹部分的硬質裝甲組成。是 UNSC 主力部隊： UNSC 太空軍陸戰隊的標準制式裝備，<br>盔甲基本屬性：盔甲防禦 4/4<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：科技本質<br>價格：500<br>分類：輕甲<br>描述：整套盔甲由帶有 HUD 的頭盔及身體主要軀幹部分的硬質裝甲組成。是 UNSC 主力部隊： UNSC 太空軍陸戰隊的標準制式裝備，<br>盔甲基本屬性：盔甲防禦 4/4<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s4-火控系統搭載">火控系統搭載</h3>
 <p>本盔甲可以搭載火控系統。</p>
 <h3 id="s5-通訊器">通訊器</h3>
@@ -54,7 +63,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>耗能：每 24 小時消耗 1 枚標準能量電池。</p>
 <hr>
 <h2 id="s8-藤甲">藤甲</h2>
-<p>本質：科技本質<br>價格：D+500<br>分類：輕甲<br>盔甲基本屬性：盔甲防禦7/7<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：科技本質<br>價格：D+500<br>分類：輕甲<br>盔甲基本屬性：盔甲防禦7/7<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s9-火焰易損">火焰易損</h3>
 <p>當你受到能夠造成火焰傷害的攻擊或能力影響時，本盔甲的防禦降低爲0並且失去除本特性以外所有特性，同時只要該次攻擊或能力命中你，你就會立刻額外受到3點火焰嚴重傷害和3點不可避免可疊加的燃燒點數。</p>
 <h3 id="s10-輕便不沉">輕便不沉</h3>
@@ -65,7 +74,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>由於盔甲材質選用藤條，本盔甲獲得2點抵破甲，同時本盔甲無法進行材質改造。</p>
 <hr>
 <h2 id="s13-ODST-護甲">ODST 護甲</h2>
-<p>本質：科技本質<br>價格：D+1000<br>分類：輕甲<br>描述：這是給 UNSC 精銳部隊： 105 軌道空降突擊師所提供的高科技盔甲。地獄傘兵乘坐空降艙，直接軌道空降進入作戰區域，身上的盔甲由主要軀幹部分的防彈裝甲來提供保護，別的部分都使用輕量化的高性能軟性防彈材料。而在星盟長達數十年的戰爭中， ODST 的盔甲也能提供給地獄傘兵們防護能量武器的能力。這盔甲能給彪悍的地獄傘兵們提供最大防護和最大的機動力。<br>盔甲基本屬性：盔甲防禦 4/5<br>盔甲特殊屬性：【防彈】【防能量武器】</p>
+<p>本質：科技本質<br>價格：D+1000<br>分類：輕甲<br>描述：這是給 UNSC 精銳部隊： 105 軌道空降突擊師所提供的高科技盔甲。地獄傘兵乘坐空降艙，直接軌道空降進入作戰區域，身上的盔甲由主要軀幹部分的防彈裝甲來提供保護，別的部分都使用輕量化的高性能軟性防彈材料。而在星盟長達數十年的戰爭中， ODST 的盔甲也能提供給地獄傘兵們防護能量武器的能力。這盔甲能給彪悍的地獄傘兵們提供最大防護和最大的機動力。<br>盔甲基本屬性：盔甲防禦 4/5<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s14-未來火控模塊">未來火控模塊</h3>
 <p>獲得同名模塊系統。</p>
 <h3 id="s15-通訊器">通訊器</h3>
@@ -76,14 +85,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>可以探測以你爲中心，半徑 20 米範圍的平面地圖，這是一個無支線級別的科技本質偵查能力。</p>
 <hr>
 <h2 id="s18-GANTZ-戰鬥服">GANTZ 戰鬥服</h2>
-<p>本質：科技本質<br>價格：C+1500<br>分類：輕甲<br>盔甲基本屬性：盔甲防禦 6/6<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：科技本質<br>價格：C+1500<br>分類：輕甲<br>盔甲基本屬性：盔甲防禦 6/6<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s19-護盾">護盾</h3>
 <p>穿戴者獲得 10 點物理傷害吸收，總計可以吸收 100 點。每次充能需要在主神空間花費 200 分纔可以進行充能。</p>
 <h3 id="s20-意志強化">意志強化</h3>
 <p>穿戴者使用意志力的基礎用法時，若三項生理屬性不足 6 時會自動增加到 6 ，若全部超過 6 ，則額外全部 +1. 這些都是器械加值，效果持續一場景或十分鐘，取低。</p>
 <hr>
 <h2 id="s21-孤狼-超輕型動力裝甲">“孤狼”超輕型動力裝甲</h2>
-<p>本質：科技本質<br>價格：C+2000<br>分類：輕甲<br>盔甲基本屬性：盔甲防禦 5/5<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：科技本質<br>價格：C+2000<br>分類：輕甲<br>盔甲基本屬性：盔甲防禦 5/5<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s22-助動">助動</h3>
 <p>穿戴者在力量上獲得 1 點器械加值，敏捷上獲得 1 點器械加值。</p>
 <h3 id="s23-超級防禦">超級防禦</h3>
@@ -105,7 +114,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>對目標造成 8 點麻痹點數，強韌豁免， 100 分一發。</p>
 <hr>
 <h2 id="s31-夜影">夜影</h2>
-<p>本質：科技本質<br>價格：C+2000<br>分類：輕甲<br>描述：這套盔甲是某個科技發展到極致時代的特工專用深藍色的全身軟甲，由特殊的合金和材質製作。全甲上下沒有絲毫縫隙，只能將嘴部大力扯開鑽進去。在鑽進去以後口鼻部會有特殊的呼吸過濾系統。<br>盔甲基本屬性：7/7<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：科技本質<br>價格：C+2000<br>分類：輕甲<br>描述：這套盔甲是某個科技發展到極致時代的特工專用深藍色的全身軟甲，由特殊的合金和材質製作。全甲上下沒有絲毫縫隙，只能將嘴部大力扯開鑽進去。在鑽進去以後口鼻部會有特殊的呼吸過濾系統。<br>盔甲基本屬性：7/7<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s32-過濾器">過濾器</h3>
 <p>免疫毒氣效果。</p>
 <h3 id="s33-潛行">潛行</h3>
@@ -124,25 +133,25 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：科技本質<br>價格：20<br>分類：輕甲<br>描述：這僅僅是一件防護背心。<br>盔甲基本屬性：盔甲防禦 2/2</p>
 <hr>
 <h2 id="s39-標準防彈衣">標準防彈衣</h2>
-<p>本質：科技本質<br>價格：50<br>分類：輕甲<br>描述：這是一件厚實的防彈衣。<br>盔甲基本屬性：盔甲防禦 2/2<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：科技本質<br>價格：50<br>分類：輕甲<br>描述：這是一件厚實的防彈衣。<br>盔甲基本屬性：盔甲防禦 2/2<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <hr>
 <h2 id="s40-近未來戰鬥裝甲">近未來戰鬥裝甲</h2>
-<p>本質：科技本質<br>價格：200<br>分類：輕甲<br>描述：2142 年標準裝甲，主要針對子彈攻擊進行重新設計，使用納米材料和合成纖維。<br>盔甲基本屬性：盔甲防禦 2/4<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：科技本質<br>價格：200<br>分類：輕甲<br>描述：2142 年標準裝甲，主要針對子彈攻擊進行重新設計，使用納米材料和合成纖維。<br>盔甲基本屬性：盔甲防禦 2/4<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <hr>
 <h2 id="s41-SPI-半動力潛入甲">SPI 半動力潛入甲</h2>
-<p>本質：科技本質<br>價格：C+1500<br>分類：輕甲<br>描述：這是給對高價值目標執行幾乎自殺性任務的斯巴達 3 所準備的廉價半動力潛入盔甲。是爲了幫助斯巴達 3 戰士能更好的完成其使命，提高任務生還率所研發的盔甲。這盔甲看上去很像老式的 ODST 盔甲，但是這套盔甲能提供 ODST 盔甲所不能提供的環境迷彩，即變色龍迷彩。盔甲上有着無數傳感器來獲得周圍環境的數據，而盔甲表明的特殊變色迷彩層，也能將盔甲的顏色與周圍環境融爲一體。且這套盔甲能一定程度上提高使用者的力量和速度。<br>盔甲基本屬性：6/7<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：科技本質<br>價格：C+1500<br>分類：輕甲<br>描述：這是給對高價值目標執行幾乎自殺性任務的斯巴達 3 所準備的廉價半動力潛入盔甲。是爲了幫助斯巴達 3 戰士能更好的完成其使命，提高任務生還率所研發的盔甲。這盔甲看上去很像老式的 ODST 盔甲，但是這套盔甲能提供 ODST 盔甲所不能提供的環境迷彩，即變色龍迷彩。盔甲上有着無數傳感器來獲得周圍環境的數據，而盔甲表明的特殊變色迷彩層，也能將盔甲的顏色與周圍環境融爲一體。且這套盔甲能一定程度上提高使用者的力量和速度。<br>盔甲基本屬性：6/7<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s42-助動">助動</h3>
 <p>穿戴者敏捷獲得 +1 器械加值，基礎移動速度增加 10 米。</p>
 <h3 id="s43-光學迷彩">光學迷彩</h3>
 <p>獲得同名光學迷彩，但是反偵察等級提升至 C 級。</p>
 <h3 id="s44-三防">三防</h3>
-<p>獲得【三防】特性，可以在真空，水下等環境提供 2 小時的空氣，充滿需 15 分鐘。</p>
+<p>獲得<span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span>特性，可以在真空，水下等環境提供 2 小時的空氣，充滿需 15 分鐘。</p>
 <h3 id="s45-未來火控模塊">未來火控模塊</h3>
 <p>獲得同名模塊系統。</p>
 <p>耗能：每 24 小時消耗 1 枚標準能量電池。</p>
 <hr>
 <h2 id="s46-液體金屬裝甲">液體金屬裝甲</h2>
-<p>本質：科技本質<br>價格：C+1500<br>分類：輕甲<br>描述：利用液體金屬機器人制造技術所發展出的裝甲，不僅能提供相當不錯的防護性，同時也可隨使用者的心意自由改變爲各種形狀，各種樣式的衣着，也能夠自動隨着周圍的環境而改變顏色和外形。<br>盔甲基本屬性：6/7<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：科技本質<br>價格：C+1500<br>分類：輕甲<br>描述：利用液體金屬機器人制造技術所發展出的裝甲，不僅能提供相當不錯的防護性，同時也可隨使用者的心意自由改變爲各種形狀，各種樣式的衣着，也能夠自動隨着周圍的環境而改變顏色和外形。<br>盔甲基本屬性：6/7<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s47-助動">助動</h3>
 <p>穿戴者的力量獲得 +1 器械加值，敏捷獲得 +1 器械加值。</p>
 <h3 id="s48-強化防禦">強化防禦</h3>
@@ -154,7 +163,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>耗能：每 24 小時消耗 1 枚標準能量電池。</p>
 <hr>
 <h2 id="s51-全息服">全息服</h2>
-<p>本質：科技本質<br>價格：C+2000<br>分類：輕甲<br>描述：這件緊身的衣物（往往編織成帶有大量彩色格子的丑角裝樣式）上裝有一個偏斜力場，在穿戴者旁邊投射出穿戴者的全息影像，使敵人的攻擊只能無用地落在空處。<br>盔甲基本屬性：盔甲防禦 6/7<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：科技本質<br>價格：C+2000<br>分類：輕甲<br>描述：這件緊身的衣物（往往編織成帶有大量彩色格子的丑角裝樣式）上裝有一個偏斜力場，在穿戴者旁邊投射出穿戴者的全息影像，使敵人的攻擊只能無用地落在空處。<br>盔甲基本屬性：盔甲防禦 6/7<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s52-反重力">反重力</h3>
 <p>這件盔甲的反重力場的舞空腰帶使穿戴者在運動檢定上獲得 +2 附加成功，並且基礎移動速度提升 10 米。</p>
 <h3 id="s53-全息影像">全息影像</h3>
@@ -162,7 +171,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>耗能：每 24 小時消耗 1 枚大型能量電池。</p>
 <hr>
 <h2 id="s54-幽靈戰士特種作戰服">幽靈戰士特種作戰服</h2>
-<p>本質：科技本質<br>價格：C+3000<br>分類：輕甲<br>描述：緊身外穿全身防護服。<br>盔甲基本屬性：5/5<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：科技本質<br>價格：C+3000<br>分類：輕甲<br>描述：緊身外穿全身防護服。<br>盔甲基本屬性：5/5<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s55-未來火控模塊">未來火控模塊</h3>
 <p>獲得同名模塊系統。</p>
 <h3 id="s56-強化模擬視力">強化模擬視力</h3>
@@ -173,7 +182,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <h2 id="s58-蝙蝠戰衣">蝙蝠戰衣</h2>
 <p>本質：科技本質<br>價格：C+4000<br>前提：需求力量 6 （每比 6 小 1 ，則受到 2 點盔甲減值）<br>分類：輕甲<br>描述：斗篷之下，億萬富翁布魯斯・韋恩化身爲暗夜騎士，懲奸除惡，以一己之力向犯罪宣戰。其戰衣看似蝙蝠造型的普通緊身衣，實際卻暗藏多個高科技設備，以供身爲凡人的韋恩與橫行於世的惡黨、變異人、外星人、惡魔和怪物作戰。<br>蝙蝠戰衣的本體爲一件沉重的黑色緊身衣，雖然屬於輕型裝甲，但需要強壯的肉體才能穿着其作出完整的動作。</p>
-<p>盔甲基本屬性：盔甲防禦 8/8<br>盔甲特殊屬性：【防彈】</p>
+<p>盔甲基本屬性：盔甲防禦 8/8<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s59-強化防禦">強化防禦</h3>
 <p>穿戴者獲得 2 點物理傷害吸收。</p>
 <h3 id="s60-蝙蝠-LOGO">蝙蝠 LOGO</h3>
@@ -191,13 +200,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s66-蝙蝠爆炸凝膠噴射器-5-份">蝙蝠爆炸凝膠噴射器 5 份</h3>
 <p>視爲塑膠炸藥。</p>
 <h2 id="s67-對超人特戰用蝙蝠戰衣">對超人特戰用蝙蝠戰衣</h2>
-<p>本質：科技本質<br>價格：A+8000<br>前提：需求力量 6 （每比 6 小 1 ，則受到 2 點盔甲減值）<br>分類：重甲<br>描述：此戰衣爲蝙蝠俠在對超人作戰時使用，爲了防護住氪星人的強大威力，而進行了許多防禦上的增強，並且可以提供穿戴者極強的力量。<br>盔甲基本屬性：盔甲防禦 26/26<br>盔甲特殊屬性：【封閉 5 】</p>
+<p>本質：科技本質<br>價格：A+8000<br>前提：需求力量 6 （每比 6 小 1 ，則受到 2 點盔甲減值）<br>分類：重甲<br>描述：此戰衣爲蝙蝠俠在對超人作戰時使用，爲了防護住氪星人的強大威力，而進行了許多防禦上的增強，並且可以提供穿戴者極強的力量。<br>盔甲基本屬性：盔甲防禦 26/26<br>盔甲特殊屬性：<span class="tref" data-t="封閉" data-v="5" role="button" tabindex="0">封閉 5</span></p>
 <h3 id="s68-助動">助動</h3>
 <p>穿戴者在力量和耐力上獲得 5 點器械加值。</p>
 <h3 id="s69-蝙蝠戰衣">蝙蝠戰衣</h3>
 <p>獲得“蝙蝠戰衣”的所有特性。</p>
 <h3 id="s70-超級防護">超級防護</h3>
-<p>任何對穿戴者造成的傷害都降低一級，最低爲衝擊傷害，本能力無法與其他傷害降低的能力疊加。此效果類似於【防彈】，因此對破甲數值大於盔甲防禦的攻擊無效。</p>
+<p>任何對穿戴者造成的傷害都降低一級，最低爲衝擊傷害，本能力無法與其他傷害降低的能力疊加。此效果類似於<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>，因此對破甲數值大於盔甲防禦的攻擊無效。</p>
 <h3 id="s71-能量防護">能量防護</h3>
 <p>獲得全能量抗力 10 點。</p>
 <h3 id="s72-附贈-2-個科技本質武器">附贈 2 個科技本質武器</h3>
@@ -213,6 +222,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本武器造成接觸攻擊，若命中，則造成 30 點電擊嚴重傷害，強韌豁免，若成功造成傷害，則受到傷害的目標獲得等同於傷害值的麻痹點數，無豁免，無法疊加。</p>
 <p>耗能：一枚大型能量電池可以使用 3 次。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

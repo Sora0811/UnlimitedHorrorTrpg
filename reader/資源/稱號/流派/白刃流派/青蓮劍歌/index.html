@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -75,7 +84,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s19-筆落驚風雨">筆落驚風雨</h4>
 <p>價格：C+1000<br>動作：標準動作<br>能耗：3 點劍氣<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：以劍勢入書法，以書法入劍，詩成驚鬼神<br>被動效果：你能夠以白刃技能代替表達 - 書法技能進行相關檢定，若你在寫書法時這麼做，則觀賞該書法的名家（通常指在表達 - 書法技能上擁有 4 級以上的單位，具體可由 ST 裁定）會從你的作品中看到縱橫無雙的劍氣，這會使你在以其爲目標進行互動系技能相關檢定時獲得 2DP 士氣加值。<br>效果：你進行一次近戰白刃攻擊並在該次攻擊中獲得等同於你表達 - 書法技能等級的招式加值，只要該次攻擊成功造成傷害，便會在目標身上刻出詩句形狀的傷口，這會使包括目標在內的所有能夠看見到目標的單位，只要其是第一次看見你施展該招式，便需要進行一次 DC 等同於該次攻擊傷害值的意志豁免，若檢定未通過則會陷入震懾，持續 1 輪。</p>
 <h4 id="s20-飛流直下三千尺">飛流直下三千尺</h4>
-<p>價格：C+1000<br>動作：標準動作<br>能耗：3 點劍氣<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：從上往下劈落，如銀河直落九天。<br>效果：施展本招式時，你必須身處高處（包括但不限於在空中飛行，站在地勢較高的區域，從高處躍下，具體可由 ST 裁定）或者本回合進行了從高處向低處的移動，並且以位於低處的單位爲目標。<br>你進行一次近戰白刃攻擊，該次攻擊具備【威猛】特性與 10 點【高速優勢】，並獲得 8 點表現加值，同時可以無視目標防禦上的格擋加值。</p>
+<p>價格：C+1000<br>動作：標準動作<br>能耗：3 點劍氣<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：從上往下劈落，如銀河直落九天。<br>效果：施展本招式時，你必須身處高處（包括但不限於在空中飛行，站在地勢較高的區域，從高處躍下，具體可由 ST 裁定）或者本回合進行了從高處向低處的移動，並且以位於低處的單位爲目標。<br>你進行一次近戰白刃攻擊，該次攻擊具備<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>特性與 10 點【高速優勢】，並獲得 8 點表現加值，同時可以無視目標防禦上的格擋加值。</p>
 <h4 id="s21-孤帆遠影碧空盡">孤帆遠影碧空盡</h4>
 <p>價格：C+1000<br>動作：結合在一次白刃格擋中<br>能耗：3 點劍氣<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：1 輪<br>描述：無<br>被動效果：你能夠以白刃技能代替表達 - 繪畫技能進行相關檢定，若你在繪畫時這麼做，則觀賞該畫作的名家（通常指在表達 - 丹青技能上擁有 4 級以上的單位，具體可由 ST 裁定）會從你的作品中看到縱橫無雙的劍氣，這會使你在以其爲目標進行互動系技能相關檢定時獲得 2DP 士氣加值。<br>被動效果：你在防禦上獲得等同於自身傳奇風度 *2 點偏斜加值。<br>效果：你的本次格擋額外獲得相當於表達 - 丹青技能等級的格擋加值。</p>
 <h4 id="s22-劍氣蓮花">劍氣蓮花</h4>
@@ -102,6 +111,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s31-將進酒第五段">將進酒第五段</h6>
 <p>價格：B+2000<br>動作：全回合動作<br>能耗：5 點劍氣<br>射程：見下<br>目標：見下<br>範圍：見下<br>持續：立即<br>描述：陳王昔時宴平樂，斗酒十千恣歡謔。<br>主人何爲言少錢，徑須沽取對君酌。<br>五花馬、千金裘，呼兒將出換美酒，與爾同銷萬古愁！</p>
 <p>效果：每場景一次，當你在一個場景中總計施展過三次“將進酒”後才能夠施展本招式，之後你可以對觸及範圍內的所有敵人分別進行一次近戰白刃攻擊，並且這幾次攻擊中你可以選擇一項青蓮劍歌上半闕技能樹下任意一項你已掌握的主動招式並分別結合在這幾次近戰白刃攻擊中。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

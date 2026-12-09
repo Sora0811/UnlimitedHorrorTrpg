@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -51,7 +60,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s6-環境適應">環境適應</h3>
 <p>你不再畏懼正常人類無法生存的環境。在 -270.15 ℃到 5770 ℃環境下，你都可以存活。你免疫環境帶來的環境減值，並且你免疫真空，輻射，水壓以及溫度變化帶來的影響。你免疫自然本質的毒素。</p>
 <h3 id="s7-戰鬥形態">戰鬥形態</h3>
-<p>你可以嘗試以一個迅捷動作變身進入戰鬥狀態，變身最多持續一個場景。<br>此時巨量的硫化鐵將你的皮膚變成堅固帥氣的鎧甲，鎧甲外形總體類似緊身的特攝服裝，突顯肌肉的線條，以及遮蓋頭部的密閉頭盔（一般會有蜷曲的充滿科技風格的犄角）。全身佈滿了藍色和紅色的能量線條。具體樣式亦可根據 PC 個人喜好調整。<br>變身後，你獲得 8/8 的盔甲防禦，擁有【防彈】【封閉 2 】特性，這視爲重甲，但是沒有盔甲防禦減值。堅硬的材質包裹住你的拳頭，因此你的肉搏攻擊現在可以造成嚴重傷害。<br>因爲細胞融合的過程會將衣物一併融合，因此你的鎧甲和頭盔不再提供防禦效果。但是其他效果依然有效。不變身的時候，鎧甲和頭盔照常產生作用。<br>以下能力需要在購買了蒼色騎士基礎改造之後，分別依次購買：</p>
+<p>你可以嘗試以一個迅捷動作變身進入戰鬥狀態，變身最多持續一個場景。<br>此時巨量的硫化鐵將你的皮膚變成堅固帥氣的鎧甲，鎧甲外形總體類似緊身的特攝服裝，突顯肌肉的線條，以及遮蓋頭部的密閉頭盔（一般會有蜷曲的充滿科技風格的犄角）。全身佈滿了藍色和紅色的能量線條。具體樣式亦可根據 PC 個人喜好調整。<br>變身後，你獲得 8/8 的盔甲防禦，擁有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="封閉" data-v="2" role="button" tabindex="0">封閉 2</span>特性，這視爲重甲，但是沒有盔甲防禦減值。堅硬的材質包裹住你的拳頭，因此你的肉搏攻擊現在可以造成嚴重傷害。<br>因爲細胞融合的過程會將衣物一併融合，因此你的鎧甲和頭盔不再提供防禦效果。但是其他效果依然有效。不變身的時候，鎧甲和頭盔照常產生作用。<br>以下能力需要在購買了蒼色騎士基礎改造之後，分別依次購買：</p>
 <h3 id="s8-技能樹">技能樹</h3>
 <h4 id="s9-變身增強">變身增強</h4>
 <p>價格：C+2000<br>特性：變身增強（四特性）</p>
@@ -81,24 +90,24 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s22-噴射孔">噴射孔</h6>
 <p>價格：C+2000<br>蒼色騎士可以從手掌或者腳掌的噴射孔中射出數量驚人的能量，也可以將這些能量凝結成近戰用的武器，比起融合來的武器，大部分融合體更願意相信自己的雙手和雙腳。<br>你可以最多購買 4 枚噴射孔，你需要爲每一枚噴射孔支付支線和分數。<br>購買後，你的手掌，原本是罪痕的部分會形成高強度的能量陣。腳掌也如此。<br>當變身後，能量陣的部分會出現藍色或者紅色圓形。根據你的意念，可以自由選擇從內部發射能量彈或者高能劍或者能量鞭。</p>
 <h6 id="s23-高能劍">高能劍</h6>
-<p>本質：科技本質<br>分類：長劍<br>武器基本屬性：武器傷害 10L ，破甲 6 ，【 9 加骰】<br>武器特殊屬性：【能量武器】</p>
+<p>本質：科技本質<br>分類：長劍<br>武器基本屬性：武器傷害 10L ，破甲 6 ，【 9 加骰】<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span></p>
 <h6 id="s24-自身武器">自身武器</h6>
 <p>使用本武器進行攻擊檢定時可以選擇白刃或者肉搏作爲技能。同時免疫擊破武器和擊落武器。</p>
 <h6 id="s25-高能鞭">高能鞭</h6>
-<p>本質：科技本質<br>分類：鞭<br>武器基本屬性：武器傷害 7L ，破甲 6 ，【 9 加骰】<br>武器特殊屬性：【能量武器】【軟兵器】</p>
+<p>本質：科技本質<br>分類：鞭<br>武器基本屬性：武器傷害 7L ，破甲 6 ，【 9 加骰】<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="軟兵器" data-v="" role="button" tabindex="0">軟兵器</span></p>
 <h6 id="s26-自身武器">自身武器</h6>
 <p>使用本武器進行攻擊檢定時可以選擇白刃或者肉搏作爲技能。同時免疫擊破武器和擊落武器。</p>
 <h6 id="s27-順勢摔絆">順勢摔絆</h6>
 <p>使用本武器成功命中目標後，以自由動作對目標進行一次摔絆檢定，目標針對本次摔絆受到 4 點 DP 器械減值。</p>
 <h6 id="s28-能量彈">能量彈</h6>
-<p>本質：科技本質<br>分類：機槍<br>武器基本屬性：武器傷害 6L ，破甲 6 ，基本射程 300 米<br>武器特殊屬性：【能量武器】【連射】【無限彈藥】</p>
+<p>本質：科技本質<br>分類：機槍<br>武器基本屬性：武器傷害 6L ，破甲 6 ，基本射程 300 米<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span><span class="tref" data-t="無限彈藥" data-v="" role="button" tabindex="0">無限彈藥</span></p>
 <h6 id="s29-特殊槍械">特殊槍械</h6>
 <p>本武器的攻擊檢定並非使用槍械技能，而是運動技能。</p>
 <h6 id="s30-真空能量">真空能量</h6>
 <p>處於真空環境下時，本武器的基本射程翻倍。</p>
 <p>強化：D+1000<br>你可以強化噴射孔的威力。每一次強化會讓你所有武器的武器傷害增加 2 點，破甲增加 1 點，最多購買 4 次。</p>
 <h6 id="s31-特殊武器">特殊武器</h6>
-<p>本質：科技本質<br>價格：A+12000<br>分類：見說明<br>前提：擁有蒼色騎士改造<br>描述：每一位真正的蒼色騎士都有其得意的武器。如扎金的重劍，約瑟夫的長刀，赫爾曼的巨斧，蓋爾特的雙刀。<br>武器基本屬性：武器傷害 16A ，【 8 加骰】<br>武器特殊屬性：【魔法】【神兵】</p>
+<p>本質：科技本質<br>價格：A+12000<br>分類：見說明<br>前提：擁有蒼色騎士改造<br>描述：每一位真正的蒼色騎士都有其得意的武器。如扎金的重劍，約瑟夫的長刀，赫爾曼的巨斧，蓋爾特的雙刀。<br>武器基本屬性：武器傷害 16A ，【 8 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h6 id="s32-基礎冷兵器">基礎冷兵器</h6>
 <p>以基礎冷兵器模板爲藍本創造一柄武器，這把武器獲得基礎冷兵器的所有武器特殊屬性，特性和分類。</p>
 <h6 id="s33-收納自如">收納自如</h6>
@@ -117,7 +126,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s39-伸縮">伸縮</h6>
 <p>現在四肢可以替換爲伸縮義肢，本義肢視作觸及 0-10 米的長兵器，</p>
 <h6 id="s40-肉搏武器">肉搏武器</h6>
-<p>可使用肉搏能力，具有【魔法】特性</p>
+<p>可使用肉搏能力，具有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性</p>
 <h6 id="s41-強健義肢">強健義肢</h6>
 <p>價格：D+500<br>描述：義肢的力量只有通過這個方式才能增加，且不可以超過你本身的力量和敏捷值<br>特性：義肢增強（三特性）</p>
 <h6 id="s42-義肢增強">義肢增強</h6>
@@ -146,26 +155,72 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p><strong>移動增強</strong></p>
 <p>你的基礎移動速度 +10 米</p>
 <p><strong>高速攻擊</strong></p>
-<p>並且在進行近戰攻擊時獲得 【高速 2 】。</p>
+<p>並且在進行近戰攻擊時獲得 <span class="tref" data-t="高速" data-v="2" role="button" tabindex="0">高速 2</span>。</p>
 <p><strong>反射強化</strong></p>
 <p>反射檢定獲得 3DP 器械加值</p>
 <p><strong>第二級</strong><br>價格：C+1000<br>特性：移動增強（提升）、高速攻擊（提升）、急速閃避</p>
 <p><strong>移動增強</strong></p>
 <p>你的基礎移動速度再 +20 米</p>
 <p><strong>高速攻擊（提升）</strong></p>
-<p>並且在進行近戰攻擊時獲得【高速 5 】，</p>
+<p>並且在進行近戰攻擊時獲得<span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span>，</p>
 <p><strong>急速閃避</strong></p>
 <p>防禦上獲得 6 點速度加值。</p>
 <p><strong>第三級</strong><br>價格：B+4000<br>特性：移動增強（提升）、高速攻擊（提升）、急速閃避</p>
 <p><strong>移動增強（提升）</strong></p>
 <p>你的基礎移動速度再 +30 米</p>
 <p><strong>高速攻擊（提升）</strong></p>
-<p>在進行近戰攻擊時改爲獲得【高速 8 】並且增加 2 點附加成功。</p>
+<p>在進行近戰攻擊時改爲獲得<span class="tref" data-t="高速" data-v="8" role="button" tabindex="0">高速 8</span>並且增加 2 點附加成功。</p>
 <p><strong>急速閃避</strong></p>
 <p>防禦上改爲獲得 12 點速度加值。</p>
 <p><strong>懸浮</strong><br>價格：C+1000<br>特性：飛行<br>描述：獲得此能力後，騎士能夠駕馭引力。</p>
 <p><strong>飛行</strong></p>
 <p>獲得相當於基礎移動速度的空中速度，機動性完美。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

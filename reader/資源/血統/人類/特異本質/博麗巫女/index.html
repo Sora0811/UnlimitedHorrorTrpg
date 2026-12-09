@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -101,7 +110,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：C+1000<br>專業：結界</p>
 <h3 id="s28-意志-DC">意志 DC</h3>
 <p>6</p>
-<p>動作：標準<br>射程：決心 *10 米<br>描述：「最直接的直線勝負，老實也要有個度啊 ! 等等……好像有點不對……」 以強大的靈力將大量的博麗靈符托起，懸浮在身邊，隨即結印向前方擊出一條直線路徑的由靈符組成的流光彈幕。在本輪戰鬥輪的末尾，該目標會驚駭的發現……這些靈符還沒結束！原來之前的只是在試探攻擊和找破綻而已。<br>效果：你以決心 + 神祕學（結界）檢定進行攻擊，傷害類型爲純能量傷害，擁有【能量武器】特性，若你主動減少 5DP ，針對目標進行一次額外攻擊，或減少 10DP 則進行兩次額外攻擊，以此類推，這視爲一次攻擊。<br>若你下一輪仍使用此技能攻擊同一目標，則你將獲得你上一輪攻擊次數三分之一的額外攻擊次數，這不會減少你的攻擊 DP 。</p>
+<p>動作：標準<br>射程：決心 *10 米<br>描述：「最直接的直線勝負，老實也要有個度啊 ! 等等……好像有點不對……」 以強大的靈力將大量的博麗靈符托起，懸浮在身邊，隨即結印向前方擊出一條直線路徑的由靈符組成的流光彈幕。在本輪戰鬥輪的末尾，該目標會驚駭的發現……這些靈符還沒結束！原來之前的只是在試探攻擊和找破綻而已。<br>效果：你以決心 + 神祕學（結界）檢定進行攻擊，傷害類型爲純能量傷害，擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，若你主動減少 5DP ，針對目標進行一次額外攻擊，或減少 10DP 則進行兩次額外攻擊，以此類推，這視爲一次攻擊。<br>若你下一輪仍使用此技能攻擊同一目標，則你將獲得你上一輪攻擊次數三分之一的額外攻擊次數，這不會減少你的攻擊 DP 。</p>
 <h4 id="s29-夢想封印-寂">夢想封印 - 寂</h4>
 <p>價格：C+1000<br>專業：結界</p>
 <h3 id="s30-意志-DC">意志 DC</h3>
@@ -137,6 +146,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>動作：標準<br>持續：見下<br>描述：象徵着博麗巫女的始源的結界，是博麗巫女最後的一種力量，作爲引以爲豪的防禦型結界而被使用着，磅礴的靈壓將幻化爲可以隨着環境而變動的結界。<br>效果：博麗始源結界同一時間只能存在一個，結界開啓後在被觸發前不計算持續時間，觸發後最多維持 5 輪，可以以移動動作解除結界。</p>
 <h3 id="s41-結界被觸發條件">―結界被觸發條件</h3>
 <p>受到任意一種能量傷害。觸發後獲得以下效果：<br>①免疫與觸發結界相同種類的能量傷害（若同時有多種能量傷害類型，則由你選擇一項免疫）。<br>②再次受到相同種類的能量傷害時將轉換爲等量的治療點數，每 3 點治療點數可以治癒 1 點惡性傷害，每 1 點治療點數可以治癒 1 點嚴重或者衝擊傷害</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

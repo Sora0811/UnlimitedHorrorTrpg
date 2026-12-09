@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -105,10 +114,10 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s30-共鳴供能">共鳴供能</h2>
 <p>價格：移動動作<br>動作：D+500<br>能耗：X點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：1輪<br>描述：與自己的愛機產生精神共鳴，增幅能量，加強輸出。<br>效果：啓動後 ， 持續時間內 ， 你駕駛載具的所有武器的武器傷害提成 X點。<br>X爲你的傳奇決心與傳奇沉着之和。</p>
 <h2 id="s31-元素填充">元素填充</h2>
-<p>價格：D+500<br>動作：附加在一次攻擊中<br>能耗：無<br>射程：見下<br>目標：見下<br>範圍：見下<br>持續：立即<br>描述：將精靈之力寄宿於武裝中。<br>效果：當你駕駛載具 ， 使用載具的武器進行攻擊時 ， 若該武器擁有 【能量武器】特性，則你可以選擇其不造成純能量傷害，而是改爲造成、火焰、寒冰、雷電中的一種。</p>
+<p>價格：D+500<br>動作：附加在一次攻擊中<br>能耗：無<br>射程：見下<br>目標：見下<br>範圍：見下<br>持續：立即<br>描述：將精靈之力寄宿於武裝中。<br>效果：當你駕駛載具 ， 使用載具的武器進行攻擊時 ， 若該武器擁有 <span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，則你可以選擇其不造成純能量傷害，而是改爲造成、火焰、寒冰、雷電中的一種。</p>
 <h3 id="s32-C級皇牌機師ACE技能樹">C級皇牌機師ACE技能樹</h3>
 <h4 id="s33-光束射手">光束射手</h4>
-<p>價格：C+1000<br>動作：被動<br>效果：當你駕駛載具並且使用載具的遠程武器進行攻擊時，若該武器擁有【能量武器】特性，則你可以獲得本效果。<br>此時，現在你可以將你造成的能量傷害中，等同於武器傷害的傷害轉換爲惡性，而非能量武器通常的一半。<br>並且使用該武器若成功命中，則對目標額外造成相當於稱號等級/點純能量嚴重傷害。</p>
+<p>價格：C+1000<br>動作：被動<br>效果：當你駕駛載具並且使用載具的遠程武器進行攻擊時，若該武器擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，則你可以獲得本效果。<br>此時，現在你可以將你造成的能量傷害中，等同於武器傷害的傷害轉換爲惡性，而非能量武器通常的一半。<br>並且使用該武器若成功命中，則對目標額外造成相當於稱號等級/點純能量嚴重傷害。</p>
 <h4 id="s34-緊急閃避">緊急閃避</h4>
 <p>價格：C+1000<br>動作：反射動作<br>能耗：1點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>效果：當你駕駛載具受到攻擊時，你可以立即啓動本能力。<br>你立即以載具最大移動速度的一半進行一次移動。</p>
 <h4 id="s35-流星">流星</h4>
@@ -118,9 +127,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s37-元素電光">元素電光</h4>
 <p>前提：習得“元素填充”<br>價格：C+1000<br>動作：附加在一次攻擊中<br>能耗：1點意志力<br>射程：見下<br>目標：見下<br>範圍：見下<br>持續：立即<br>描述：將寄宿在武裝中精靈的力量一口氣爆發出來。<br>效果：若本次攻擊已經啓動了 “元素填充”，則你可以再發動“元素電光”。<br>此時，本次攻擊檢定獲得相當於武器傷害值的DP能量加值。</p>
 <h4 id="s38-力場干涉">力場干涉</h4>
-<p>價格：C+1000<br>動作：被動<br>描述：通過能量對力場進行干涉，使其他力場無效化。<br>效果：當你駕駛載具 ， 使用載具的武器進行攻擊時 ， 若該武器擁有 【能量武器】特性，則你可以選擇無視目標相當於武器傷害值的偏斜防禦或者力場防禦，由你選擇。</p>
+<p>價格：C+1000<br>動作：被動<br>描述：通過能量對力場進行干涉，使其他力場無效化。<br>效果：當你駕駛載具 ， 使用載具的武器進行攻擊時 ， 若該武器擁有 <span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，則你可以選擇無視目標相當於武器傷害值的偏斜防禦或者力場防禦，由你選擇。</p>
 <h4 id="s39-火力封鎖">火力封鎖</h4>
-<p>價格：C+1000<br>動作：標準動作<br>能耗：1點意志力<br>射程：見下<br>目標：所有目標<br>範圍：5*5方形區域<br>持續：專注<br>描述：用雨點般密集的子彈阻礙移動。<br>效果：當你駕駛載具，且可以進行遠程射擊攻擊，並且該遠程武器擁有【長點射】或者【火力壓制】特性，你可以 發動本能力 。<br>你可以使用該武器對該武器射程內的一個區域進行封鎖，你以該武器進行遠程射擊攻擊檢定，記錄該成功數。<br>當有目標打算突破該區域進行移動，或者穿越該區域，或者離開該區域，則必須進行一次反射豁免檢定，DC爲你的成功數。若其失敗，則動作浪費，停留在該區域的邊上。目標皆可承受相當於你成功數的傷害（如常計算傷害上限），來強行執行該移動，該傷害繼承你使用對應武器的所有特性。</p>
+<p>價格：C+1000<br>動作：標準動作<br>能耗：1點意志力<br>射程：見下<br>目標：所有目標<br>範圍：5*5方形區域<br>持續：專注<br>描述：用雨點般密集的子彈阻礙移動。<br>效果：當你駕駛載具，且可以進行遠程射擊攻擊，並且該遠程武器擁有<span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span>或者<span class="tref" data-t="火力壓制" data-v="" role="button" tabindex="0">火力壓制</span>特性，你可以 發動本能力 。<br>你可以使用該武器對該武器射程內的一個區域進行封鎖，你以該武器進行遠程射擊攻擊檢定，記錄該成功數。<br>當有目標打算突破該區域進行移動，或者穿越該區域，或者離開該區域，則必須進行一次反射豁免檢定，DC爲你的成功數。若其失敗，則動作浪費，停留在該區域的邊上。目標皆可承受相當於你成功數的傷害（如常計算傷害上限），來強行執行該移動，該傷害繼承你使用對應武器的所有特性。</p>
 <h5 id="s40-B級皇牌機師ACE技能樹">B級皇牌機師ACE技能樹</h5>
 <h6 id="s41-一心同體">一心同體</h6>
 <p>價格：B+2000<br>動作：被動<br>效果：現在你非戰鬥機器人載具時的基礎防禦值爲你的敏捷/感知取高，再加上你的駕駛技能等級的一半。<br>若你駕駛的是戰鬥機器人，則基礎防禦值爲敏捷/感知取高+駕駛技能等級。</p>
@@ -133,7 +142,53 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s45-A級皇牌機師ACE技能樹">A級皇牌機師ACE技能樹</h6>
 <p><strong>決然一擊</strong><br>價格：A+4000<br>動作：整輪動作<br>能耗：全部意志力<br>射程：見下<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：時兮，止哉，因爲汝是如此瑰麗！<br>效果：當你駕駛載具時，你可以發動本能力，<br>你駕駛着載具對目標發動一次近戰攻擊或者一次衝鋒攻擊，若發動的是衝鋒攻擊，則目標必須在你的衝鋒範圍內。<br>本次攻擊你支付的每點意志力會使你的攻擊檢定獲得3DP完美加值以及1點附加成功。<br>若本次攻擊成功造成傷害，則你回覆相當於目標受到最終傷害/點意志力，上線不得超過你本技能所消耗的意志力。<br>當你回覆意志力時 ， 目標可以選擇支付意志力 ， 每支付 1點， 你所能回覆的意志力減少 1點。</p>
 <p><strong>死神的嘲笑</strong><br>前提：習得“射擊截殺”<br>價格：A+4000<br>動作：被動<br>描述：你不會放過千載難逢的一瞬，能以絕妙的時機阻止對手的行動。這可謂是死神的眼神。<br>效果：若有目標因你 “射擊截殺”導致攻擊未命中，則可以立即觸發本能力。<br>你針對該目標立即獲得一個完整的行動輪，並且在這個行動輪中，該目標視爲陷入S級措手不及。</p>
-<p><strong>光子破壞射線</strong><br>價格：A+4000<br>動作：標準動作<br>能耗：5點意志力<br>射程：見下<br>目標：不分敵我，所有目標<br>範圍：見下<br>持續：立即<br>描述：將武器的全出力集中於一點，施展出如太陽本體一般的高出力能量攻擊。那正可謂是諸神之力。<br>效果：本能力只有當你駕駛載具時，使用帶有【能量武器】特性的遠程射擊武器才能發動。<br>你以該武器進行遠程攻擊，發射一道以你爲起點到該武器基本射程範圍，寬5米的的柱型射線。<br>你進行遠程攻擊射擊檢定，然後你對範圍內的所有受影響的目標造成相當於武器傷害*4點惡性傷害，繼承武器的所有特性，目標反射豁免，你的射擊檢定每點成功數使目標的反射豁免檢定失去1DP，目標反射豁免檢定的每點成功數可以將1點傷害下降1級（惡性――嚴重――衝擊――完好）。</p>
+<p><strong>光子破壞射線</strong><br>價格：A+4000<br>動作：標準動作<br>能耗：5點意志力<br>射程：見下<br>目標：不分敵我，所有目標<br>範圍：見下<br>持續：立即<br>描述：將武器的全出力集中於一點，施展出如太陽本體一般的高出力能量攻擊。那正可謂是諸神之力。<br>效果：本能力只有當你駕駛載具時，使用帶有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性的遠程射擊武器才能發動。<br>你以該武器進行遠程攻擊，發射一道以你爲起點到該武器基本射程範圍，寬5米的的柱型射線。<br>你進行遠程攻擊射擊檢定，然後你對範圍內的所有受影響的目標造成相當於武器傷害*4點惡性傷害，繼承武器的所有特性，目標反射豁免，你的射擊檢定每點成功數使目標的反射豁免檢定失去1DP，目標反射豁免檢定的每點成功數可以將1點傷害下降1級（惡性――嚴重――衝擊――完好）。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

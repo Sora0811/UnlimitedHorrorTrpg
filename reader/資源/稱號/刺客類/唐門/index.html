@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -50,7 +59,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s5-C級-無影堂主">C級：無影堂主</h2>
 <p>價格：C+2000<br>技能樹：開啓C級唐門技能樹<br>特性：投擲要旨-熟練（三特性），祕製解藥<br>特殊：無<br>描述：現在你的武器可以射入敵人最細微的破綻、攻擊敵人最脆弱的環節，同時你學會了唐門的解毒手法，畢竟用毒的人當然不能自己先中了毒，是吧？</p>
 <h3 id="s6-投擲要旨-熟練">投擲要旨-熟練</h3>
-<p>你的投擲攻擊傷害上限增加6點，獲得6DP修行加值，同時增加3點【破甲】並能夠忽略3點特定部位攻擊減值。</p>
+<p>你的投擲攻擊傷害上限增加6點，獲得6DP修行加值，同時增加3點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>並能夠忽略3點特定部位攻擊減值。</p>
 <h3 id="s7-祕製解藥">祕製解藥</h3>
 <p>你免疫C級以下的毒素與疾病效果，這在畫面效果上表現爲你在中毒的瞬間以唐門獨門解毒手法祛除病毒。</p>
 <h2 id="s8-B級-百毒長老">B級：百毒長老</h2>
@@ -78,15 +87,61 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：C+1000<br>動作：結合在一次投擲攻擊中<br>能耗：3點內力<br>射程：無<br>目標：無<br>範圍：無<br>持續：立即<br>描述：速度，纔是極致。你出手的瞬間攻擊已經抵達。<br>效果：受到你該次投擲攻擊影響的目標無法針對你該次攻擊使用反射動作，並且會陷入C級措手不及狀態中。</p>
 <h2 id="s16-B級唐門技能樹">B級唐門技能樹</h2>
 <p>追魂奪命閻王帖</p>
-<p>價格：B+2000<br>動作：被動<br>描述：用毒物煉成的純粹的毒針，是完全由形成循環的各種劇毒所形成的毒之精粹。<br>效果：你可以消耗三種你已擁有的毒藥並通過一個週期爲天，DC爲製作這三種毒藥所需的DC相加的智力+手藝-唐門製毒術檢定，隨後你可以將這三種毒藥混合爲一根武器傷害爲10L，基礎射程20米，武器分類爲暗器，具備【認主】特性的毒針。<br>當你使用該毒針作爲武器進行投擲攻擊時，該毒針會被消耗掉，但你該次投擲攻擊造成的傷害類型改爲毒素傷害，這是一個A級毒素效果，若該次攻擊成功命中目標，則還會使目標立刻受到你製作該毒針時所消耗的3種毒藥的效果所影響。<br>漫天花雨</p>
+<p>價格：B+2000<br>動作：被動<br>描述：用毒物煉成的純粹的毒針，是完全由形成循環的各種劇毒所形成的毒之精粹。<br>效果：你可以消耗三種你已擁有的毒藥並通過一個週期爲天，DC爲製作這三種毒藥所需的DC相加的智力+手藝-唐門製毒術檢定，隨後你可以將這三種毒藥混合爲一根武器傷害爲10L，基礎射程20米，武器分類爲暗器，具備<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性的毒針。<br>當你使用該毒針作爲武器進行投擲攻擊時，該毒針會被消耗掉，但你該次投擲攻擊造成的傷害類型改爲毒素傷害，這是一個A級毒素效果，若該次攻擊成功命中目標，則還會使目標立刻受到你製作該毒針時所消耗的3種毒藥的效果所影響。<br>漫天花雨</p>
 <p>價格：B+2000<br>動作：標準動作<br>能耗：5點內力<br>射程：以自身爲中心<br>目標：所有敵方目標<br>範圍：半徑等同於敏捷值*20米<br>持續：立即<br>描述：這是投擲的高級技藝，使用雙手，一次丟出128支武器造成鋪天蓋地的攻擊。<br>效果：施展本能力需要消耗128支武器分類包含“暗器”在內的武器，若消耗的武器不同，則在計算武器基本屬性時取最低者，在計算武器特殊屬性與特性時取支線等級最低者（若支線等級相同，則取價格最低者，若價格也相同，則由你取其中一種暗器）。<br>你進行一次投擲攻擊，你在該次攻擊檢定中獲得8個附加成功，隨後對所有受影響的單位造成等同於你該次檢定成功數的嚴重傷害，受傷害上限影響，傷害類型由該次攻擊所使用的武器決定，目標以反射檢定豁免，但其需要在該次豁免檢定上承受等同於你這次檢定成功數（不受傷害上限影響）的無名減值。</p>
 <h2 id="s17-A級唐門技能樹">A級唐門技能樹</h2>
 <p>一千零一夜</p>
 <p>價格：A+4000<br>動作：標準動作<br>能耗：7點內力<br>射程：等同於你該次投擲攻擊的射程<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：這是投擲的藝術，用強勁的內力推動雙手以極快的速度進行一擊接一擊的投擲，完全鎖定一個目標。<br>效果：你可以對目標進行最多X次投擲攻擊，X爲你的傳奇敏捷，這不視爲同一次攻擊。<br>門主附身</p>
 <p>價格：A+4000<br>動作：標準動作<br>能耗：5點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：見下<br>描述：唐門人行走江湖有時候難免遇到強敵，你可以請已故的唐門創始人唐天行附在你身上幫助你戰勝強敵。<br>效果：啓動後，你每輪行動開始時都需要支付2點意志力維持本效果，否則本效果會立刻結束。<br>效果持續期間，你在力量、敏捷、感知與決心上分別獲得6點無名加值，基礎移動速度提升80米，同時你視同擁有無限根“龍鬚針”，其會在本效果持續時間結束時立刻消失，具體屬性如下：<br>龍鬚針</p>
-<p>本質：特異本質<br>分類：暗器 消耗品<br>體積：1<br>描述：只要你不是一絲不掛，你能從身上各種可能的地方抽出龍鬚針。<br>武器基本屬性：武器傷害5L，破甲5<br>武器特殊屬性：【認主】【魔法】</p>
+<p>本質：特異本質<br>分類：暗器 消耗品<br>體積：1<br>描述：只要你不是一絲不掛，你能從身上各種可能的地方抽出龍鬚針。<br>武器基本屬性：武器傷害5L，破甲5<br>武器特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <h3 id="s18-龍鬚">龍鬚</h3>
 <p>你可以無須動作取出或收回任意根本武器，並且只要你並非一絲不掛且沒有任何毛髮，則當你收回該武器時，其他單位無法通過任何方式（包括但不限於機器檢測，肉眼觀察，X光掃描等）發現你藏起了該武器。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

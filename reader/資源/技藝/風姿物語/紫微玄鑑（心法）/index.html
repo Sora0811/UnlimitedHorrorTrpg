@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -76,6 +85,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 </ul>
 <h3 id="s9-６-增加一個新的主動能力">６、增加一個新的主動能力</h3>
 <p>六識輪轉，天心頓開。用一個整輪動作思考和蓄力之後，別人會看到氤氳白氣從你頭頂冒出，隨後你可以用一個標準動作一掌打在一個自願或無法反抗的目標的頂門，強行提升其武學智慧，讓其生平種種如走馬燈般一一重現，歷歷如在眼前，剎那間重複喜怒哀樂千百次，心靈劇震的同時，眼耳鼻舌身意，六種感知力均會不可思議地急速增長。這可以將對方的武學智慧推升至極高境界，不斷推演和思考自己的武學，強行擁有小天位的天心意識（視爲擁有天位訓練?小天位，但無法結合天地元氣，也用不了天源內力）。這個能力每部電影只能使用一次。目標如果在３年內無法真正靠自己的力量提升到天位，則會爆頭而死，無任何法子可救（如果對輪迴士，則是必須下一部電影開始之前，在主神處購買該訓練）。這個能力也可以對自己使用，是一個簡化版本：消耗一個標準動作進行思考和推演，在這個場景中，你所有具有【武學推演】關鍵字的判定，再獲得等同於智力或感知值（取低）的加成。<br>７、你現在可以嘗試用紫微玄鑑去改變和引導巨大的能量流，比如通天炮，死星的主炮或者宇宙大帝的能量，等等，只要你跟其主要能量管線有直接的接觸。這是一個需要多個整輪動作的劇情效果，ＳＴ有最終解釋權。一般情況下，你會受到巨大的反震傷害，但也可以改變能量流的一些細微運作，這體現在主炮射擊角度偏轉了微小的角度等等方面。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -47,18 +56,18 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s4-投擲專用">投擲專用</h3>
 <p>從袖裏絕殺拿出來的暗器僅能作爲投擲武器使用，若用其作爲近戰武器使用，則其武器傷害變爲 0B ，失去其他武器基本屬性，武器特殊屬性以及特性。</p>
 <h3 id="s5-暗器增強">暗器增強</h3>
-<p>從袖裏絕殺拿出來的暗器，其武器傷害增加 2L ，基礎射程變爲 50 米與暗器原本的單位射程取高，以及獲得【魔法】特性。</p>
+<p>從袖裏絕殺拿出來的暗器，其武器傷害增加 2L ，基礎射程變爲 50 米與暗器原本的單位射程取高，以及獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性。</p>
 <h3 id="s6-投擲增強">投擲增強</h3>
 <p>改裝過的袖子非常適合投擲，當你進行投擲攻擊檢定時，獲得 3DP 器械加值。</p>
 <hr>
 <h2 id="s7-靈能武器">靈能武器</h2>
-<p>本質：特異本質<br>價格：C+1000<br>分類：物品改造<br>描述：靈能武器，又叫力場武器，是特殊的動力武器，加裝有用於引導靈能者力量的晶體或儀器。（參見星際戰士強化邊欄：靈能的概念）<br>武器基本屬性：武器傷害提升 4 點，破甲提升 6 點。<br>武器特殊屬性：獲得【魔法】特性</p>
+<p>本質：特異本質<br>價格：C+1000<br>分類：物品改造<br>描述：靈能武器，又叫力場武器，是特殊的動力武器，加裝有用於引導靈能者力量的晶體或儀器。（參見星際戰士強化邊欄：靈能的概念）<br>武器基本屬性：武器傷害提升 4 點，破甲提升 6 點。<br>武器特殊屬性：獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性</p>
 <h3 id="s8-靈能灌注">靈能灌注</h3>
 <p>當你使用本武器進行攻擊時，每次攻擊需要消耗 1 點靈能。同時每額外消耗 1 點靈能，則攻擊獲得 1 點附加成功，上限爲你可以所能施展的最高級靈能等級 *2.</p>
 <h3 id="s9-分工明確">分工明確</h3>
 <p>根據武器類別的不同，動力武器在啓動分解力場後還會具有以下不同特質。若一種武器同時具有兩個類別，則在購買時選擇獲得哪一種特質。</p>
 <h3 id="s10-錘">錘</h3>
-<p>分解力場如同電能一般震懾對手。武器獲得【威猛】【眩暈】特性。</p>
+<p>分解力場如同電能一般震懾對手。武器獲得<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>特性。</p>
 <h3 id="s11-劍">劍</h3>
 <p>輕快地揮舞令對手不敢貿然進攻。若使用此武器進行白刃格擋時，防禦獲得 2 個附加成功。</p>
 <h3 id="s12-斧">斧</h3>
@@ -69,6 +78,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s14-死氣彈">死氣彈</h2>
 <p>本質：特異本質<br>分類：物品改造<br>效果：使用本子彈攻擊沒有死氣之火能量的目標時，如同常規子彈。攻擊擁有死氣之火能量池的目標時，若成功命中，進行一個DC爲1的決心檢定，若其失敗，則如常受到傷害，若其成功，則可以如常點燃（啓動）死氣之火，等級和硬度視爲D級。持續一場景或十分鐘取低。<br>價格：在手槍、步槍、機槍擁有這種類型，100分一發。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

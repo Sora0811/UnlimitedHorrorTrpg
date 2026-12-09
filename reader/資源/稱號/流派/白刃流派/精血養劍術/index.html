@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -44,13 +53,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s2-御使飛劍">御使飛劍</h2>
 <p>每回合一次，你可以花費一個移動動作，之後你在本輪內的第一次進行遠程投擲攻擊時，令你當前持握的任意把二十四節氣飛劍參與該次攻擊，這會使該次攻擊獲得下列效果：<br>你可以將參與這次攻擊的二十四節氣飛劍武器傷害相加再減半，加在該次攻擊的武器傷害上；之後，除武器傷害之外所有參與該次攻擊的二十四節氣飛劍的基本屬性、特殊屬性與特效全部疊加計入該次攻擊中。特殊的，二十四節氣飛劍造成的燃燒與凍結點數不會互相抵消。<br>你也可以以標準動作同時使用任意把你持握的二十四節氣飛劍進行一次白刃格擋，在這次格擋中你改爲獲得等同於你運動技能的格擋加值並額外獲得等同於參與這次格擋的二十四節氣飛劍數量 *1 點格擋加值。</p>
 <h3 id="s3-精血養劍">精血養劍</h3>
-<p>每購買一柄二十四氣節飛劍，你就會失去 2 點生命值上限，這視爲你以三寸心頭血澆灌餵養過飛劍，這會使你所有二十四節氣飛劍獲得【認主】【回力】【投擲武器】特性，同時其基本射程與極限射程皆等同於你的感知值 *10 米，並且可以透過一個標準動作將一柄二十四節氣飛劍收入體內或取出。</p>
+<p>每購買一柄二十四氣節飛劍，你就會失去 2 點生命值上限，這視爲你以三寸心頭血澆灌餵養過飛劍，這會使你所有二十四節氣飛劍獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><span class="tref" data-t="回力" data-v="" role="button" tabindex="0">回力</span>【投擲武器】特性，同時其基本射程與極限射程皆等同於你的感知值 *10 米，並且可以透過一個標準動作將一柄二十四節氣飛劍收入體內或取出。</p>
 <h3 id="s4-劍心通明">劍心通明</h3>
 <p>你可以選擇讓任意把二十四節氣飛劍自動懸停在你身側 1 米的位置，僅當你進行遠程投擲攻擊或以“御使飛劍”特性進行格擋時，可以視作你正在持握所有懸停於身側的二十四節氣飛劍。</p>
 <h3 id="s5-二十四節氣飛劍">二十四節氣飛劍</h3>
 <p>二十四節氣飛劍皆爲魔幻本質，每柄飛劍除非被摧毀，否則僅能購買一次，且無法透過造物規則製造。<br>每柄飛劍的使用前提爲精血養劍術。</p>
 <h4 id="s6-立春">立春</h4>
-<p>價格：D+500<br>分類：長劍<br>體積：2<br>描述：立春之日東風解凍，又五日蟄蟲始振，又五日魚上冰（魚陟負冰）。<br>武器基本屬性：武器傷害 3L ，破甲 4<br>武器特殊屬性：【貫穿】</p>
+<p>價格：D+500<br>分類：長劍<br>體積：2<br>描述：立春之日東風解凍，又五日蟄蟲始振，又五日魚上冰（魚陟負冰）。<br>武器基本屬性：武器傷害 3L ，破甲 4<br>武器特殊屬性：<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span></p>
 <h4 id="s7-雨水">雨水</h4>
 <p>價格：D+500<br>分類：短劍<br>體積：2<br>描述：雨水之日獺祭魚，又五日鴻雁來（候雁北），又五日草木萌動。<br>武器基本屬性：武器傷害 3L ，破魔 4</p>
 <h4 id="s8-春雨">春雨</h4>
@@ -58,7 +67,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s9-驚蟄">驚蟄</h4>
 <p>價格：D+500<br>分類：長劍<br>體積：2<br>描述：驚蟄之日桃始華，又五日倉庚鳴，又五日鷹化爲鳩。<br>武器基本屬性：武器傷害 6L</p>
 <h4 id="s10-春分">春分</h4>
-<p>價格：D+500<br>分類：重劍<br>體積：3<br>描述：春分之日玄鳥至，又五日 雷乃發聲，又五日使電。<br>武器基本屬性：武器傷害 4L ，破甲 4<br>武器特殊屬性：【威猛】</p>
+<p>價格：D+500<br>分類：重劍<br>體積：3<br>描述：春分之日玄鳥至，又五日 雷乃發聲，又五日使電。<br>武器基本屬性：武器傷害 4L ，破甲 4<br>武器特殊屬性：<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span></p>
 <h4 id="s11-清明">清明</h4>
 <p>價格：D+500<br>分類：重劍<br>體積：3<br>描述：清明之日桐始華，又五日田鼠化爲鴽，又五日虹始見。<br>武器基本屬性：武器傷害 4L ，破甲 2 ，破魔 2 ，高速 5</p>
 <h4 id="s12-穀雨">穀雨</h4>
@@ -66,7 +75,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s13-化雨">化雨</h4>
 <p>使用本武器進行攻擊時可以忽略目標防禦上 2 點附加成功與 3 點基礎防禦。</p>
 <h4 id="s14-立夏">立夏</h4>
-<p>價格：D+500<br>分類：短劍<br>體積：2<br>描述：立夏之日螻蟈鳴，又五日蚯蚓出，又五日王瓜生。<br>武器基本屬性：武器傷害 5L<br>武器特殊屬性：【貫穿】</p>
+<p>價格：D+500<br>分類：短劍<br>體積：2<br>描述：立夏之日螻蟈鳴，又五日蚯蚓出，又五日王瓜生。<br>武器基本屬性：武器傷害 5L<br>武器特殊屬性：<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span></p>
 <h4 id="s15-小滿">小滿</h4>
 <p>價格：D+500<br>分類：短劍<br>體積：2<br>描述：小滿之日苦菜秀，又五日靡草死，又五日小暑至（麥秋生）。<br>武器基本屬性：武器傷害 2L</p>
 <h4 id="s16-夏熟">夏熟</h4>
@@ -135,6 +144,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：D+500<br>分類：短劍<br>體積：2<br>描述：大寒之日雞使乳，又五日鷲鳥厲疾，又五日水澤腹堅。<br>武器基本屬性：武器傷害 5L</p>
 <h4 id="s48-寒潮">寒潮</h4>
 <p>使用本武器對目標成功造成傷害後，若目標有凍結點數，則可以將其凍結點數增加 2 點。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

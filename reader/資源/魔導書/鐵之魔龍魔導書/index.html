@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -69,30 +78,30 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s15-A-級-業魔-鐵神劍">A 級：業魔 - 鐵神劍</h2>
 <h2 id="s16-S-級">S 級</h2>
 <p>鐵龍之劍（ D+500 ）</p>
-<p>花費：1 魔力<br>威力值：2<br>成分：動作、語言<br>範圍：自己<br>專業：變化<br>對抗：無<br>持續時間：1 分鐘 / 每成功數，解消<br>動作：標準<br>描述：高喊“鐵龍劍！”手臂化作利刃一劍斬斷敵人，高喊“鐵龍棍”腿化作巨大的鋼棍擊碎敵人的防禦。將肢體化作鋼鐵進行白刃攻擊是鐵之滅龍魔法的基礎。鐵龍劍可以自由地將手、足等部位化作各種基礎武器戰鬥。<br>本質：魔幻本質<br>分類：見下<br>武器基本屬性：武器傷害爲原本武器傷害 + 威力值，破甲爲威力值，【 9 加骰】，觸及擴大 10 米。<br>武器特殊屬性：【魔法】</p>
+<p>花費：1 魔力<br>威力值：2<br>成分：動作、語言<br>範圍：自己<br>專業：變化<br>對抗：無<br>持續時間：1 分鐘 / 每成功數，解消<br>動作：標準<br>描述：高喊“鐵龍劍！”手臂化作利刃一劍斬斷敵人，高喊“鐵龍棍”腿化作巨大的鋼棍擊碎敵人的防禦。將肢體化作鋼鐵進行白刃攻擊是鐵之滅龍魔法的基礎。鐵龍劍可以自由地將手、足等部位化作各種基礎武器戰鬥。<br>本質：魔幻本質<br>分類：見下<br>武器基本屬性：武器傷害爲原本武器傷害 + 威力值，破甲爲威力值，【 9 加骰】，觸及擴大 10 米。<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <h3 id="s17-構築武器">構築武器</h3>
 <p>花費 1 點魔力，一個標準動作，你的手或腳可以好像液態金屬臂環一樣，變形爲普通冷兵器中的一種。形態可以根據施法者的需要作細微的改變，但是無論如何改變，整體外觀爲灰色，堅硬並且帶有鋼鐵質感的金屬武器。施法的同時，可以進行一次攻擊。你可以用一個自由動作使武器形態的手足變回原樣。</p>
 <h3 id="s18-變化武器">變化武器</h3>
 <p>鐵龍之劍變化出的武器根據原本的形態計算傷害和特性。原本只能造成衝擊傷害的武器，也可以造成嚴重傷害。</p>
 <h3 id="s19-自身武器">自身武器</h3>
 <p>鐵龍之劍變化的武器是施法者身體的一部分，所以鐵龍之劍變化的武器無法投擲，無法讓他人使用，也無法被卸除武器。如果鐵龍之劍變化出雙手特性的武器，你可以用另一隻手協助使用，便如同雙手握持該武器一般。法術的名稱隨變化的武器形態而更改，如“鐵龍戟”、“鐵龍臂鎧”等等。</p>
-<p>升階：你的法術等級達到 C 級時，鐵龍之劍可變化的武器形態可以進行投擲，並且可以變化爲基礎遠程武器，遠程武器形態時你必須自己準備彈藥，投擲武器形態的話，鐵龍之劍變化的武器就可以投擲，並且投擲出去的武器和你本身連接着一條粗壯堅硬的鐵鏈，這條鐵鏈可以爲你回收投擲武器，使投擲武器獲得【回力】特性。<br>升階：你的法術等級達到 B 級時，你可以花費 2 點意志，用反射動作施展這個法術。鐵龍之劍可變化的武器形態增加驅動型格鬥武器和不超過D級的未來遠程武器，驅動型格鬥武器無需消耗電池，未來遠程武器也不在需要彈藥。<br>增幅：你的施法者等級達到 C 級時，你可以額外花費 1 點魔力來增幅這個法術，爲你製造出的基礎近戰武器額外增加一個以下特性，長型武器、格擋、威猛、重投擲武器、軟武器。<br>鐵龍鋼牙（ D+500 ）</p>
+<p>升階：你的法術等級達到 C 級時，鐵龍之劍可變化的武器形態可以進行投擲，並且可以變化爲基礎遠程武器，遠程武器形態時你必須自己準備彈藥，投擲武器形態的話，鐵龍之劍變化的武器就可以投擲，並且投擲出去的武器和你本身連接着一條粗壯堅硬的鐵鏈，這條鐵鏈可以爲你回收投擲武器，使投擲武器獲得<span class="tref" data-t="回力" data-v="" role="button" tabindex="0">回力</span>特性。<br>升階：你的法術等級達到 B 級時，你可以花費 2 點意志，用反射動作施展這個法術。鐵龍之劍可變化的武器形態增加驅動型格鬥武器和不超過D級的未來遠程武器，驅動型格鬥武器無需消耗電池，未來遠程武器也不在需要彈藥。<br>增幅：你的施法者等級達到 C 級時，你可以額外花費 1 點魔力來增幅這個法術，爲你製造出的基礎近戰武器額外增加一個以下特性，長型武器、格擋、威猛、重投擲武器、軟武器。<br>鐵龍鋼牙（ D+500 ）</p>
 <p>威力值：2<br>花費：1 魔力<br>成分：動作<br>範圍：自己<br>專業：變化<br>對抗：無<br>持續時間：1 分鐘 / 每成功數<br>動作：迅捷<br>描述：“呦 ~ 鐵什麼的，好喫嗎？”如同愛喫火焰的火之滅龍魔導師一樣，鐵之滅龍魔導師嗜喫鋼鐵，並且同樣可以從美味的鋼鐵之中獲取魔力和力量的源泉。<br>效果：發動這個法術之後，你的牙齒視爲 3L 傷害的天生武器，並且你的牙齒對於任何鋼鐵物品擁有 5 點的破甲，並且忽略鋼鐵物品 5 點硬度。包括鋼鐵打造的武器、盔甲、機體、載具、道具等等。你用你的牙齒攻擊鋼鐵時，可以如同喫飯一般簡單地將鋼鐵吞噬，並且你的腸胃可以如同喫蛋糕一般簡單地消化它們，填飽你的肚子。用鐵龍的鋼牙破壞掉的鋼鐵物品的結構值，視爲被吞噬。沒有標明結構值的物品，結構值大多相當於它的體積。（連體積都沒有標明的物品，就去詢問你的 ST 吧。）你每喫掉結構值爲 3 的 D 支線強度的鋼鐵物品，就可以爲你恢復 1 點魔力，喫掉結構值爲 3 的 C 支線強度的鋼鐵物品，就可以爲你恢復 3 點魔力，喫掉結構值爲 3 的 B 級支線的鋼鐵物品，就可以爲你恢復 5 點魔力，以此類推。並且你使用的滅龍魔法的施法骰會獲得相當於回覆魔力值的士氣加值，這個士氣加值效果持續十分鐘或一場景，取低。鐵龍不能喫自己的法術製造出的鋼鐵。<br>特殊：當魔導書提升到 C 級時，你可以選擇永久性地減少 2 點魔力上限，恆定這個法術的效果在你自身上，永久得到鐵龍的天生武器鋼牙，並且保留這個法術其他的效果。<br>鐵龍咆哮（ C+1000 ）</p>
 <p>花費：3 魔力<br>威力值：4<br>成分：動作，語言<br>範圍：目標周圍 5X5 米範圍<br>專業：塑能<br>對抗：反射<br>射程：5 米 <em> 風度 </em> 威力值<br>持續時間：即時<br>動作：標準<br>描述：施法者深吸一大口氣，然後嘴邊出現銀色光芒文字構成的魔法陣，如同鐵龍噴吐一般噴出強大威力的銀白色氣團，席捲着鋼鐵的碎片轟殺對手。<br>效果：進行一個施法判定，成功數爲鐵龍的咆哮的傷害值，這個法術造成物理傷害，傷害上限爲威力值。然後作一次力量 + 運動的重型投擲武器遠程接觸攻擊判定，專業爲噴吐，具有高速 8 特性。鐵龍的咆哮無論是否命中都會以目標爲中心再發生一次範圍爲 5X5 米的範圍傷害，如同炸彈一般，這次範圍傷害依然是物理傷害，可以用敏捷 + 運動的反射檢定豁免其傷害，每 1 成功可以減免 1 點傷害。但是之前被鐵龍的咆哮擊中的目標不能進行這次反射豁免，必須直接承受該傷害值。<br>增幅：你所掌握的法術達到 B 級時，你可以額外支付 2 點魔力來增幅該法術，額外將神祕學上的附加成功數加在傷害值上。<br>增幅：你所掌握的法術達到 A 級時，你可以額外支付 4 點魔力來增幅該法術，額外將風度上的附加成功數加在傷害值上。<br>鐵龍鋼鱗（ C+1000 ）</p>
 <p>花費：3 魔力<br>威力值：4<br>成分：動作、語言<br>範圍：自己<br>專業：變化<br>對抗：無<br>持續時間：1 輪 / 每成功數<br>動作：反射<br>鋼鐵巨龍的鱗片不斷地浮現在施法者的身體和臉上，你的身體就好像套上了一層厚厚的鱗甲一般。無論是刀劍，還是子彈都無法穿透你的鱗片。<br>進行一個施法判定，鐵龍的鋼鱗爲你提升每 1 成功數 1 點的天生防禦，上限爲你的威力值。這些天生防禦可以和其他來源的天生防禦疊加。除此以外，你還如同物品一樣，可以獲得等同你因該法術獲得的天生防禦值的硬度。不過，當攻擊你的武器所帶有的破甲屬性每抵消你由該法術獲得的 1 點天生防禦時，你的硬度同時下降 1 點。</p>
-<p>增幅：你可以額外支付 2 點魔力來增幅該法術，獲得【防彈】特性。<br>增幅：你可以額外支付 2 點魔力來增幅該法術，獲得【防能量武器】特性。<br>鐵龍槍 - 鬼薪（ B+3000 ）</p>
-<p>花費：5 魔力<br>威力值：6<br>成分：動作、語言<br>範圍：自己<br>專業：變化<br>對抗：無<br>持續時間：1 分鐘 / 每成功數<br>動作：標準<br>描述：施法者將自己的慣用手化作一杆鋼鐵打造的長槍，高喊“鐵龍槍 - 鬼薪！”手臂化作無數的長槍投擲出去，貫穿所有的敵人。<br>效果：花費 5 點魔力，一個標準動作，投施法判定，將慣用手化作神兵“鐵龍槍 - 鬼薪”，其擁有以下數據：<br>本質：魔幻本質<br>分類：短矛<br>描述：這是一杆造型沉重古樸的鋼鐵長槍。<br>武器基本屬性：<br>武器特殊屬性：【重投擲武器】</p>
+<p>增幅：你可以額外支付 2 點魔力來增幅該法術，獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性。<br>增幅：你可以額外支付 2 點魔力來增幅該法術，獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。<br>鐵龍槍 - 鬼薪（ B+3000 ）</p>
+<p>花費：5 魔力<br>威力值：6<br>成分：動作、語言<br>範圍：自己<br>專業：變化<br>對抗：無<br>持續時間：1 分鐘 / 每成功數<br>動作：標準<br>描述：施法者將自己的慣用手化作一杆鋼鐵打造的長槍，高喊“鐵龍槍 - 鬼薪！”手臂化作無數的長槍投擲出去，貫穿所有的敵人。<br>效果：花費 5 點魔力，一個標準動作，投施法判定，將慣用手化作神兵“鐵龍槍 - 鬼薪”，其擁有以下數據：<br>本質：魔幻本質<br>分類：短矛<br>描述：這是一杆造型沉重古樸的鋼鐵長槍。<br>武器基本屬性：<br>武器特殊屬性：<span class="tref" data-t="重投擲武器" data-v="" role="button" tabindex="0">重投擲武器</span></p>
 <h3 id="s20-連動攻擊">連動攻擊</h3>
 <p>在創造本武器進行施法檢定時，就可以同時進行一次白刃攻擊，或者投擲攻擊。</p>
 <h3 id="s21-基本屬性">基本屬性</h3>
 <p>鐵龍槍 - 鬼薪擁有相當於施法骰成功數的傷害值、破甲和破魔值，自由分配，單個屬性的上限爲你的威力值。</p>
 <h3 id="s22-特殊屬性">特殊屬性</h3>
-<p>施法成功數達到 3 時獲得【魔法】特性，達到 6 時獲得 9 加骰，達到 9 時獲得【幽冥】特性，達到 12 時獲得 9 加骰，成功數超過 12 以後，每 3 點成功數都可以使它額外獲得一個新的武器特性，你可以在【光明】【黑暗】【眩暈】【長形武器】【威猛】【格擋】之中選擇。</p>
+<p>施法成功數達到 3 時獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，達到 6 時獲得 9 加骰，達到 9 時獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性，達到 12 時獲得 9 加骰，成功數超過 12 以後，每 3 點成功數都可以使它額外獲得一個新的武器特性，你可以在【光明】【黑暗】<span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>【長形武器】<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>之中選擇。</p>
 <h3 id="s23-分散攻擊">分散攻擊</h3>
-<p>當你用鐵龍槍 - 鬼薪進行投擲攻擊時，這時候它會化作無數枝長槍飛舞出去，實際上它的本體還依然留在你手上，此時擁有【貫穿】、【高速 8 】和【連射】特性，所有從鐵龍槍 - 鬼薪變化出的投擲長槍都會在攻擊過後消失。</p>
+<p>當你用鐵龍槍 - 鬼薪進行投擲攻擊時，這時候它會化作無數枝長槍飛舞出去，實際上它的本體還依然留在你手上，此時擁有<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>、<span class="tref" data-t="高速" data-v="8" role="button" tabindex="0">高速 8</span>和<span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span>特性，所有從鐵龍槍 - 鬼薪變化出的投擲長槍都會在攻擊過後消失。</p>
 <p>增幅：你的施法者等級達到 A 級時，你可以額外支付 2 點魔力來增幅該法術，額外將神祕學上的附加成功數加在武器傷害上。<br>增幅：你的施法者等級達到 A 級時，你可以額外支付 2 點魔力來增幅該法術，額外將風度上的附加成功數加在武器傷害上。<br>鐵龍鋼拳（ B+3000 ）</p>
-<p>花費：5 魔力<br>威力值：6<br>成分：動作、語言<br>範圍：自己<br>專業：變化<br>對抗：無<br>持續時間：1 分鐘 / 每成功數<br>動作：標準<br>描述：施法者將自己的身體化作鋼鐵打造的天生武器，拳頭和腳上全部都佈滿了堅硬如鋼的鱗片，渾身都是鋼筋鐵骨一般毫無破綻。<br>效果：花費 5 點魔力，一個標準動作，投施法判定，將自己的手、腳等肢體全都化作天生武器，在施法的同時進行一次肉搏攻擊。你的天生武器額外獲得相當於施法成功數的傷害值、破甲和破魔值，自由分配，這些數值的上限爲你的威力值。同時加骰提升一級，最大 8 加骰，並且擁有【魔法】、【幽冥】特性。鐵之滅龍魔導師可以使自己的手和腳長出刀刃或尖刺，所以施法時，你可以爲自己的天武選擇傷害類型：共有鈍擊、揮砍、穿刺三種類選擇。你也可以把自己的天生武器改變成適合衝撞 / 擒抱 / 攀爬的類型，這會使你在進行相關的判定上獲得相當於天生武器傷害值的 DP 加值，這些是器械加值。<br>增幅：你的施法者等級達到 A 級的時候，你可以額外花費 5 點魔力來增幅這個法術。除了傷害，破甲，破魔之外，還可以分配高速特性。同時，每到達 4 點成功數，則額外無視 1 點 DR 或全傷害吸收，這些數值的上限也是法術的威力值。法術名更改爲“滅龍奧義 - 業魔 - 鐵螺旋”。<br>業魔 - 鐵神劍（ A+6000 ）</p>
-<p>花費：7 魔力<br>威力值：10<br>成分：動作、語言<br>範圍：自己<br>專業：塑能<br>對抗：無<br>持續時間：即時<br>射程：1 米 / 每點風度<br>動作：標準<br>描述：施法者雙手高舉頭頂合十，當雙手一齊向前揮出的時候，巨大而無形的斬擊波將大地和射程範圍內所有的敵人斬斷。<br>效果：花費 7 點魔力和標準動作，投施法判定，用雙手創造出巨大而無形的武器業魔 - 鐵神劍，其擁有以下數據：<br>本質：魔幻本質<br>分類：重劍<br>體積：10<br>武器基本屬性：見說明，【 8 加骰】<br>武器特殊屬性：【魔法】【幽冥】【威猛】【神兵】</p>
+<p>花費：5 魔力<br>威力值：6<br>成分：動作、語言<br>範圍：自己<br>專業：變化<br>對抗：無<br>持續時間：1 分鐘 / 每成功數<br>動作：標準<br>描述：施法者將自己的身體化作鋼鐵打造的天生武器，拳頭和腳上全部都佈滿了堅硬如鋼的鱗片，渾身都是鋼筋鐵骨一般毫無破綻。<br>效果：花費 5 點魔力，一個標準動作，投施法判定，將自己的手、腳等肢體全都化作天生武器，在施法的同時進行一次肉搏攻擊。你的天生武器額外獲得相當於施法成功數的傷害值、破甲和破魔值，自由分配，這些數值的上限爲你的威力值。同時加骰提升一級，最大 8 加骰，並且擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>、<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。鐵之滅龍魔導師可以使自己的手和腳長出刀刃或尖刺，所以施法時，你可以爲自己的天武選擇傷害類型：共有鈍擊、揮砍、穿刺三種類選擇。你也可以把自己的天生武器改變成適合衝撞 / 擒抱 / 攀爬的類型，這會使你在進行相關的判定上獲得相當於天生武器傷害值的 DP 加值，這些是器械加值。<br>增幅：你的施法者等級達到 A 級的時候，你可以額外花費 5 點魔力來增幅這個法術。除了傷害，破甲，破魔之外，還可以分配高速特性。同時，每到達 4 點成功數，則額外無視 1 點 DR 或全傷害吸收，這些數值的上限也是法術的威力值。法術名更改爲“滅龍奧義 - 業魔 - 鐵螺旋”。<br>業魔 - 鐵神劍（ A+6000 ）</p>
+<p>花費：7 魔力<br>威力值：10<br>成分：動作、語言<br>範圍：自己<br>專業：塑能<br>對抗：無<br>持續時間：即時<br>射程：1 米 / 每點風度<br>動作：標準<br>描述：施法者雙手高舉頭頂合十，當雙手一齊向前揮出的時候，巨大而無形的斬擊波將大地和射程範圍內所有的敵人斬斷。<br>效果：花費 7 點魔力和標準動作，投施法判定，用雙手創造出巨大而無形的武器業魔 - 鐵神劍，其擁有以下數據：<br>本質：魔幻本質<br>分類：重劍<br>體積：10<br>武器基本屬性：見說明，【 8 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s24-連動攻擊">連動攻擊</h3>
 <p>在創造本武器進行施法檢定時，就可以同時進行一次白刃攻擊。</p>
 <h3 id="s25-基本屬性">基本屬性</h3>
@@ -104,6 +113,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s28-無形">無形</h3>
 <p>鐵神劍的攻擊是無形的斬擊波，難以防禦和閃避，所以當你使用鐵神劍進行攻擊時，你進行一個施法檢定，所有受到攻擊時的目標必須以感知 + 調查（搜索）對抗你施法骰的成功數，每失敗 1 點會使他在基礎防禦、閃避防禦、格擋防禦的總和上受到 1 點的洞察減值。</p>
 <p>增幅：你的施法者等級達到 S 級的時候，你可以額外花費 7 點魔力增幅該法術，業魔 - 鐵神劍可以無視任何 DR 、物理傷害吸收和全傷害吸收能力。法術名更改爲“滅龍奧義 - 業魔 - 鐵神劍”。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

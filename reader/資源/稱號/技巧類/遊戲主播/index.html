@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -84,14 +93,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>毒奶</p>
 <p>價格：D+500<br>動作：反射動作<br>能耗：1 點意志力<br>射程：50 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：“飛龍騎臉怎麼輸？”<br>效果：當你射程範圍內的一個目標進行了任意一次非機運，非基因鎖檢定時，你可以發動“毒奶”，你可以使其該次檢定獲得 X+6DP 的幸運加值或幸運減值。 X 爲你使用意志力基本用法時所能獲得的完美加值（不計算獲得的附加成功）。<br>幹不死</p>
 <p>價格：D+500<br>動作：反射動作<br>能耗：無<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：“散人幹不死！”<br>效果：每場景一次，當一次攻擊會導致你不再有完好的生命值時，你可以發動“幹不死”，隨後在計算本次傷害後立刻將生命槽中 1 點生命值恢復爲完好。若你生命槽中原本沒有完好生命值，則你在受到攻擊時無法發動本技能。<br>若風一指</p>
-<p>價格：D+500<br>動作：標準動作<br>能耗：1 點意志力<br>射程：操控 *10 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：“若風一指，送他昇天！”<br>效果：指定一個單位爲攻擊目標，之後進行操縱 + 表達 - 演講 + 武器傷害對目標進行一次遠程攻擊，此次攻擊中的武器傷害等同於你的稱號等級 <em>2 ，擁有【能量武器】特性。該次攻擊的傷害上限爲你的表達 - 演講技能 </em>2+ 武器傷害 *2 。<br>若指定目標身旁 5 米內有其他單位（包括但不限於友方輪迴者、障礙物），則你可以宣言你的攻擊目標爲該單位，但這不會改變你一開始指定的攻擊目標，之後進行一次操縱 + 掩飾（唬騙）與目標的感知 + 調查（偵查）檢定進行對抗，若你勝出，則對方對你這次攻擊視爲措手不及，這是一個 C 級措手不及效果。<br>苟苟我</p>
+<p>價格：D+500<br>動作：標準動作<br>能耗：1 點意志力<br>射程：操控 *10 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：“若風一指，送他昇天！”<br>效果：指定一個單位爲攻擊目標，之後進行操縱 + 表達 - 演講 + 武器傷害對目標進行一次遠程攻擊，此次攻擊中的武器傷害等同於你的稱號等級 <em>2 ，擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性。該次攻擊的傷害上限爲你的表達 - 演講技能 </em>2+ 武器傷害 *2 。<br>若指定目標身旁 5 米內有其他單位（包括但不限於友方輪迴者、障礙物），則你可以宣言你的攻擊目標爲該單位，但這不會改變你一開始指定的攻擊目標，之後進行一次操縱 + 掩飾（唬騙）與目標的感知 + 調查（偵查）檢定進行對抗，若你勝出，則對方對你這次攻擊視爲措手不及，這是一個 C 級措手不及效果。<br>苟苟我</p>
 <p>價格：D+500<br>動作：隨時<br>能耗：1 點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一個場景<br>描述：“苟苟我啊！”<br>效果：你可以無需動作大喊一聲“苟苟我！”並失去不超過本稱號等級 *4 點摸魚點數，之後獲得等同於你失去的摸魚點數四分之一的快速醫療。<br>XX 梆硬</p>
 <p>價格：D+500<br>動作：標準動作<br>能耗：1 點意志力<br>射程：操控 *10 米<br>目標：一個目標<br>範圍：無<br>持續：一個場景<br>描述：通過由衷的讚歎，增加被稱讚對象的堅硬程度。<br>效果：選擇射程範圍內一個目標，使其獲得等同於本稱號等級 *1 點硬度。<br>真雞兒丟人</p>
 <p>價格：D+500<br>動作：結合在一次攻擊中使用<br>能耗：無<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：敵人的弱小讓你產生了發自內心的蔑視，但是你的自大也會給你帶來嚴重的後果。<br>效果：你立刻失去 1 點摸魚點數，之後你在該次攻擊中獲得等同於你當前摸魚點數的褻瀆加值。同時，你在對抗性檢定上承受等額的褻瀆減值，持續 1 輪。<br>FNNDP ！</p>
 <p>價格：D+500<br>動作：反射動作<br>能耗：無<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：反駁時使用，在任何情況下，對別人的話可以用此方式打斷。<br>效果：當你受到任何基於語言的能力影響時，若該能力可以進行對抗，你可以花費反射動作發動本能力，你立刻失去 1 點摸魚點數，之後在該次對抗該能力的檢定上獲得等同於你當前摸魚點數的表現加值。<br>黑暗劍</p>
-<p>本質：特異本質<br>價格：D+1000<br>分類：長劍<br>體積：4<br>描述：【數據刪除】，【數據刪除】，【數據刪除】。<br>武器基本屬性：武器傷害 5L ，破甲 1 ，破魔 1<br>武器特殊屬性：【魔法】【沉重】</p>
+<p>本質：特異本質<br>價格：D+1000<br>分類：長劍<br>體積：4<br>描述：【數據刪除】，【數據刪除】，【數據刪除】。<br>武器基本屬性：武器傷害 5L ，破甲 1 ，破魔 1<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span></p>
 <h3 id="s20-不可認主">不可認主</h3>
-<p>本武器無法透過任何方式獲得【認主】特性。</p>
+<p>本武器無法透過任何方式獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s21-不存在的">不存在的</h3>
 <p>本武器永久獲得隱身效果，這是一個等同於你稱號等級的特異本質反偵測能力與因果律效果。</p>
 <h3 id="s22-黑暗劍爲啥-NB">黑暗劍爲啥 NB ？</h3>
@@ -102,9 +111,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：C+1000<br>動作：被動<br>描述：“遊戲只要足夠有趣玩家就會忽略那些 BUG 了――吧？”<br>效果：每場景一次，當你親手殺死一個單位時，該單位的屍體 / 殘骸會出現隨機的 BUG ，它可能會飛到天上然後掉下來，可能會在地上鬼畜翻滾，可能會忽然陷入地底（具體是什麼 BUG 由 ST 決定），你進行一次操控檢定，第一次感知或看到到該單位屍體 / 殘骸的目標需要進行一次沉着檢定與你的操控檢定對抗，若其失敗則會震懾一輪，這是不可避免的震懾效果。該能力對同一目標只能生效一次，若對方對抗成功則在之後的對抗中自動成功。<br>RUA ！</p>
 <p>價格：C+1000<br>動作：標準動作<br>能耗：無<br>射程：無<br>目標：自身<br>範圍：無<br>持續：見下<br>描述：在任意行動前大喊“ RUA ！”，感受那神祕的拋瓦！<br>效果：每場景一次，你可以花費標準動作並大喊一聲“ RUA ！”，之後你立刻失去 3 點摸魚點數並獲得等同你稱號等級的“丟人”層數，你可以在任意一次檢定中無需動作消耗一層“丟人”層數來使該次檢定獲得等同於你當前摸魚點數的表現加值，每次切換場景時“丟人”層數會自動清空。<br>Open the gay</p>
 <p>價格：C+1000<br>動作：結合在一次攻擊中使用<br>能耗：無<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：你對敵人的 ASS 狠狠地來一刀。<br>效果：你立刻失去 3 點摸魚點數，之後你這次攻擊可以使目標失去等同於你當前摸魚點數的基礎防禦，若其基礎防禦因此被降至 0 ，則目標還會陷入措手不及，這是一個 C 級措手不及效果。<br>黑暗劍 5</p>
-<p>本質：特異本質<br>價格：C+2000<br>分類：長劍<br>體積：4<br>描述：肯定有變化，但是你看不見啊 2333<br>武器基本屬性：武器傷害 8L ，破甲 1 ，破魔 1 ，【 9 加骰】<br>武器特殊屬性：【魔法】【沉重】</p>
+<p>本質：特異本質<br>價格：C+2000<br>分類：長劍<br>體積：4<br>描述：肯定有變化，但是你看不見啊 2333<br>武器基本屬性：武器傷害 8L ，破甲 1 ，破魔 1 ，【 9 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span></p>
 <h3 id="s24-不可認主">不可認主</h3>
-<p>本武器無法透過任何方式獲得【認主】特性。</p>
+<p>本武器無法透過任何方式獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s25-不存在的">不存在的</h3>
 <p>本武器永久獲得隱身效果，這是一個等同於你稱號等級的特異本質反偵測能力與因果律效果。</p>
 <h3 id="s26-黑暗劍爲啥-NB">黑暗劍爲啥 NB ？</h3>
@@ -124,9 +133,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s33-B-級遊戲主播技能樹">B 級遊戲主播技能樹</h2>
 <p>拋瓦</p>
 <p>價格：B+2000<br>動作：被動<br>描述：喫了香香雞，猛男就會爽到，從而充滿拋瓦。<br>效果：當你進入“爽到”狀態時，你可以選定你其中一項生理屬性並使其獲得等同於本稱號等級 *2 點能量加值。<br>黑暗劍 11</p>
-<p>本質：特異本質<br>價格：B+4000<br>分類：長劍<br>體積：4<br>描述：它變了，但是你還是看不見啊 2333<br>武器基本屬性：武器傷害 12L ，破甲 2 ，破魔 2 ，【 9 加骰】<br>武器特殊屬性：【魔法】【沉重】</p>
+<p>本質：特異本質<br>價格：B+4000<br>分類：長劍<br>體積：4<br>描述：它變了，但是你還是看不見啊 2333<br>武器基本屬性：武器傷害 12L ，破甲 2 ，破魔 2 ，【 9 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span></p>
 <h3 id="s34-不可認主">不可認主</h3>
-<p>本武器無法透過任何方式獲得【認主】特性。</p>
+<p>本武器無法透過任何方式獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s35-不存在的">不存在的</h3>
 <p>本武器永久獲得隱身效果，這是一個等同於你稱號等級的特異本質反偵測能力與因果律效果。</p>
 <h3 id="s36-黑暗劍爲啥-NB">黑暗劍爲啥 NB ？</h3>
@@ -157,9 +166,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>XX 還行</p>
 <p>價格：A+4000<br>動作：見下<br>能耗：無<br>射程：操控 *100 米<br>目標：見下<br>範圍：無<br>持續：立即<br>描述：當你看到別人強大炫酷吊炸天的招式，物品或者特效（劃重點）等，由衷的讚歎對方“ XX 還行”。<br>效果：你立刻失去 7 點摸魚點數，之後你可以指定當前射程範圍內任意一次針對你或者範圍內包括你的行動（包括但不限於攻擊和使用物品等）並免疫該次行動對你的影響（這不代表會使其他目標免疫該次影響），這無需動作。這是一個 A 級因果律效果。<br>停一下， pong 友！</p>
 <p>價格：A+4000<br>動作：反射動作<br>能耗：無<br>射程：操控 *100 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：一聲大吼，停滯對方目前正在做的事情。<br>效果：當你射程範圍內的一個目標在進行任意一次行動時，你可以花費反射動作施展本能力，你立刻失去 7 點摸魚點數，對方必須通過一個 DC 等同於你當前摸魚點數 *2 的意志檢定，若其檢定未通過，則其該次行動無效化，但除了對方進行該次行動所花費的動作外，對方進行該次行動所需的其他消耗（包括次數等）皆會返還。這是一個 A 級因果律效果。<br>黑暗劍 2 ―― 0</p>
-<p>本質：特異本質<br>價格：A+8000<br>分類：長劍<br>體積：4<br>描述：它變了，但是你還是看不見啊 2333<br>武器基本屬性：武器傷害 15L ，破甲 4 ，破魔 4 ，【 9 加骰】<br>武器特殊屬性：【魔法】【沉重】</p>
+<p>本質：特異本質<br>價格：A+8000<br>分類：長劍<br>體積：4<br>描述：它變了，但是你還是看不見啊 2333<br>武器基本屬性：武器傷害 15L ，破甲 4 ，破魔 4 ，【 9 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span></p>
 <h3 id="s49-不可認主">不可認主</h3>
-<p>本武器無法透過任何方式獲得【認主】特性。</p>
+<p>本武器無法透過任何方式獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s50-不存在的">不存在的</h3>
 <p>本武器永久獲得隱身效果，這是一個等同於你稱號等級的特異本質反偵測能力與因果律效果。</p>
 <h3 id="s51-黑暗劍爲啥-NB">黑暗劍爲啥 NB ？</h3>
@@ -186,6 +195,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>迅捷動作塗抹在本武器上，每次你用本武器命中目標時，會額外對目標造成 5 點力場嚴重傷害，本效果持續 1 個場景。</p>
 <h3 id="s62-人松脂">人松脂</h3>
 <p>迅捷動作塗抹在本武器上，每次你用本武器命中目標時，會額外對目標造成 5 點褻瀆嚴重傷害，本效果持續 1 個場景。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

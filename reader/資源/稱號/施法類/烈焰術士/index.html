@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -68,7 +77,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你的自然壽命變爲無限，你免疫時間和因果律來源的效果，你所造成的所有火焰傷害可以無視受影響單位的火焰免疫能力，其火焰免疫能力在針對你所造成的火焰傷害時視爲16點火焰能量抗力；若受影響的單位本身不具備火焰免疫能力，則其無法豁免你所造成的所有火焰傷害。</p>
 <h2 id="s15-D級烈焰法術技能樹">D級烈焰法術技能樹</h2>
 <p>惹事人烈焰</p>
-<p>關鍵字：【火】<br>專業：塑能<br>威力值：2<br>價格：D+500<br>動作：標準動作<br>能耗：1點魔力<br>成分：姿勢<br>射程：智力*1米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：「你走好運啦，我帶來的夠大家享用。」<br>效果：你以施法檢定進行一次遠程攻擊檢定，這次攻擊獲得4點能量加值且具備【能量武器】特性，造成等同於成功數的火焰嚴重傷害。<br>茜卓的怒火</p>
+<p>關鍵字：【火】<br>專業：塑能<br>威力值：2<br>價格：D+500<br>動作：標準動作<br>能耗：1點魔力<br>成分：姿勢<br>射程：智力*1米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：「你走好運啦，我帶來的夠大家享用。」<br>效果：你以施法檢定進行一次遠程攻擊檢定，這次攻擊獲得4點能量加值且具備<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，造成等同於成功數的火焰嚴重傷害。<br>茜卓的怒火</p>
 <p>專業：精神<br>威力值：2<br>價格：D+1000<br>動作：整輪動作<br>能耗：1點魔力<br>成分：姿勢<br>射程：智力*1米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：「我問過他們是否要用輕鬆方法處理，我是說對我而言的輕鬆。」 這道法術在向你的敵人傾瀉火力的同時，還是使你的怒火灼燒敵人的心靈。<br>效果：你以施法檢定進行遠程攻擊，目標意志豁免，若目標對抗失敗，則受到差值的精神衝擊傷害；同時還會對目標造成等同於傷害數的恐懼點數，目標以意志豁免。</p>
 <h2 id="s16-C級烈焰法術技能樹">C級烈焰法術技能樹</h2>
 <p>火焰圍圈</p>
@@ -79,12 +88,58 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>茜卓揚焰</p>
 <p>關鍵字：【火】<br>專業：塑能<br>威力值：6<br>價格：B+6000<br>動作：標準動作<br>能耗：5點魔力<br>成分：姿勢<br>射程：無<br>目標：自身<br>範圍：以自身爲中心半徑智力*10米的範圍<br>持續：一個場景<br>描述：「在她將被處決的那一刻，她才明白身爲烈焰術士的意義，活着的意義，以及身爲茜卓的意義。」<br>效果：進行一次施法檢定，對範圍內的所有單位造成等同於成功數的火焰嚴重傷害，對方以反射豁免，之後受到傷害的單位在所有攻擊檢定和三豁免檢定上承受等同於受到的傷害數的能量減值，該減值不可疊加。<br>茜卓的暴怒</p>
 <p>關鍵字：【火】<br>專業：塑能<br>威力值：6<br>價格：B+3000<br>動作：移動動作<br>能耗：5點魔力<br>成分：姿勢<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一個場景<br>描述：「她的心靈是情緒與力量的驚人混合，就算我能掌握住，也無法控制太久。」<br>你的怒火將點燃你的身軀，你的雙手會燃起情緒的火焰，它們是視爲你肢體延伸。</p>
-<p>效果：法術持續期間，你可以將你的雙手視作觸及10米，武器傷害爲你的智力附加成功數*2點的天生武器，你可以用其進行攻擊、擒抱和拾取物品等行動，這意味着你可以使用施法檢定代替近戰肉搏攻擊檢定，並且在你使用該天生武器進行攻擊時獲得【能量武器】和【接觸攻擊】特性以及12DP能量加值，造成火焰嚴重傷害。這不會改變你近戰肉搏攻擊的傷害上限。</p>
+<p>效果：法術持續期間，你可以將你的雙手視作觸及10米，武器傷害爲你的智力附加成功數*2點的天生武器，你可以用其進行攻擊、擒抱和拾取物品等行動，這意味着你可以使用施法檢定代替近戰肉搏攻擊檢定，並且在你使用該天生武器進行攻擊時獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>和<span class="tref" data-t="接觸攻擊" data-v="" role="button" tabindex="0">接觸攻擊</span>特性以及12DP能量加值，造成火焰嚴重傷害。這不會改變你近戰肉搏攻擊的傷害上限。</p>
 <h3 id="s18-A級烈焰術士技能樹">A級烈焰術士技能樹</h3>
 <p>化身隕坑</p>
 <p>關鍵字：【火】<br>專業：塑能<br>威力值：10<br>價格：A+6000<br>動作：標準動作<br>能耗：7點魔力<br>成分：姿勢<br>射程：智力*100米<br>目標：無<br>範圍：半徑爲智力*50米的球形範圍<br>持續：立即<br>描述：「徹底是我在消滅東西時最喜歡的方式。」<br>你召喚出巨大的天火隕石從天而降。</p>
 <p>效果：進行一次施法檢定，對範圍內的所有單位造成等同於成功數的嚴重傷害，反射豁免，該傷害同時具備火焰傷害與鈍擊傷害兩種傷害類型，只有同時具備能減免這兩種傷害類型的傷害減免能力才能生效，但全傷害吸收、傷害抵消和傷害忽略等能力可以照常減免該傷害；同時，該法術還會造成等同於傷害數的暈眩點數，不可豁免；若受影響單位因此承受的暈眩點數超過其體積，則會倒地。該法術對場景（包括但不限於建築物、山嶺、載具和物品）造成傷害時，可以忽略其硬度並造成雙倍傷害。<br>可選：在對建築物施展該法術時，如果該法術沒有被超自然來源的能力所保護，則可以無視其結構值，直接將其摧毀。<br>茜卓的噴火靈</p>
 <p>關鍵字：【火】<br>專業：召喚<br>威力值：10<br>價格：A+6000<br>動作：標準動作<br>能耗：1點魔力<br>成分：姿勢<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一個場景<br>描述：「什麼東西我幾乎都放火燒過了~樹，石頭，甚至是水，現在該來燒燒雲。」<br>效果：你以標準動作召喚出火靈的虛影，虛影會爲你在防禦上提供24點能量加值以及4點全傷害吸收；此外，每當你的回合結束時，你可以獲得一個額外的標準動作，該標準動作只能用來施展帶有【火】關鍵字的法術。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

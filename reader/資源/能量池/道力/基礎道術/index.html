@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -52,7 +61,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>根據五行生剋，還可以演化出指金 / 水 / 木 / 火生水 / 木 / 火 / 土，此時把指金生水中的硬度替換爲可影響的金屬物品硬度，把指木生火中的硬度替換爲範圍火焰傷害。</p>
 <h2 id="s7-御劍術">御劍術</h2>
 <p>消耗：1<br>射程：感知 *10 米<br>持續：立即<br>描述：雖然名爲御劍術，但這只是因爲多數道教徒用此術操劍而得名。<br>效果：用道力驅動的此術可以操縱任何近戰武器進行遠程攻擊，你將手中的一把近戰武器當作投擲武器進行一次攻擊檢定，用敏捷 + 白刃代替敏捷 + 運動來進行這次攻擊檢定，被投出的武器會在你行動結束時回到你手中，因此你無法進行多次攻擊。<br>如果你擁有劍氣，這個道術也可以用劍氣來驅動，此時只能作用於劍類武器。</p>
-<p>增幅：每有一個 C 級以上的施法者等級，你可以額外消耗 1 點道力，額外攻擊 1 個目標，在 S 級時到達 5 個。<br>升階：到達 C 級之後，你可以在使用的時候額外花費 1 點道力，使你的攻擊獲得【高速】特性，每花費 1 點道力，本輪所有的御劍術都獲得等額的【高速】。<br>可選：劍修可以購買此招式，購買後此道術可以以劍氣驅動，此時只對劍有效。</p>
+<p>增幅：每有一個 C 級以上的施法者等級，你可以額外消耗 1 點道力，額外攻擊 1 個目標，在 S 級時到達 5 個。<br>升階：到達 C 級之後，你可以在使用的時候額外花費 1 點道力，使你的攻擊獲得<span class="tref" data-t="高速" data-v="" role="button" tabindex="0">高速</span>特性，每花費 1 點道力，本輪所有的御劍術都獲得等額的<span class="tref" data-t="高速" data-v="" role="button" tabindex="0">高速</span>。<br>可選：劍修可以購買此招式，購買後此道術可以以劍氣驅動，此時只對劍有效。</p>
 <h2 id="s8-氣療術">氣療術</h2>
 <p>消耗：不定，見下<br>射程：接觸<br>動作：標準或迅捷<br>範圍：一個目標<br>持續：立即<br>描述：通過道力的凝聚使傷口恢復速度加快的道術。<br>效果：對他人使用時，動作爲標準，對自己使用時，花費的動作爲迅捷。<br>投入 1 點道力，獲得快速醫療 1 ，多投入 2 點則得到 2 ，再多投 3 點則得到 3 ，以此類推，至多到 5 ，持續 1 輪。</p>
 <p>增幅：你可以額外花費 1 點道力，在對自身使用氣療術時，動作下降爲自由。</p>
@@ -103,7 +112,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>前提：C 級及以上能量<br>招來五嶽投影，用於鎮壓那些力大無窮的龐然巨物。當面對大型及以上生物 / 物品時，目標體積每比 5 大 3 ，你可多消耗 2 點能量。比如目標體積爲 16 ，比 5 大 11 ，則你最多可以多支付 6 點能量。</p>
 <h3 id="s30-18XP-進化">18XP 進化</h3>
 <p>【泰山兵】</p>
-<p>前提：C 級及以上能量<br>現在你還可以用它來加持物品，令其更沉重而富有威力。經過加持的物品，若爲近戰武器，可令武器力量需求、武器傷害 + 消耗能量數，同時命中 - 能量消耗數，並獲得【眩暈】，當力量要求 +5 以上，獲得等值【威猛】，若力量不足，這可能會導致武器過重而無法運用。</p>
+<p>前提：C 級及以上能量<br>現在你還可以用它來加持物品，令其更沉重而富有威力。經過加持的物品，若爲近戰武器，可令武器力量需求、武器傷害 + 消耗能量數，同時命中 - 能量消耗數，並獲得<span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>，當力量要求 +5 以上，獲得等值<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>，若力量不足，這可能會導致武器過重而無法運用。</p>
 <h3 id="s31-18XP-進化">18XP 進化</h3>
 <p>【泰山紋】</p>
 <p>前提：C 級及以上能量<br>在確定效果後，消耗 2 倍能量，並支付一點意志，你可以將它化作咒文，附着在目標上，並設定一個簡單的觸發條件，比如命中敵人，或是接觸目標。可觸發次數等於你在神祕學上的附加成功數，但至少爲 1 。若未被觸發，可持續存在分鐘 / 決心 ，決心上有一個附加成功時變爲小時 / 決心 有 2 個附加成功變爲天 / 決心， 3 個時爲周 / 決心， 4 個時爲月 / 決心， 5 個時爲年 / 決心，最大爲 5 點。</p>
@@ -203,6 +212,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>生命值：200+ 操控者的風度<br>防禦：49 基礎 +49 力場 +49 幸運 =147<br>河圖洛書混元大陣被視爲死物，且沒有屬性，在需要進行反射、強韌、意志檢定時使用操控者的意志，但後果由河圖洛書混元大陣承受。</p>
 <h4 id="s75-天人合一">天人合一</h4>
 <p>消耗：10<br>範圍：自身<br>持續：一輪 / 每風度上的附加成功<br>描述：天地人本源於一氣，身與道合，反本溯源，重返先天一氣。<br>效果：以標準動作啓動，人物化身爲仙人。只要法術生效，人物就免疫所有不良狀態，也不會受到任何傷害（但傷害照常計算）；人物每輪獲得一個額外的標準動作，這個標準動作不能用來施法。<br>此外，人物獲得 15 點的屬性加值，這是環境加值，由人物自由分配。分配到某種屬性上的加值不得超過其原本的值，也不會超過神祕學的一半，這種屬性提升可以帶來新的附加成功。<br>人物每場景僅能使用一次該法術，每維持一輪該法術，人物就需額外消耗 5 點道力。在法術結束後，在法術生效期間人物所承受的所有傷害會全部返還在人物身上。人物可以隨時選擇終止該法術。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

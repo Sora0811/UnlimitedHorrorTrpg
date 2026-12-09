@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -58,24 +67,24 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s9-變身煙霧槍">變身煙霧槍</h3>
 <p>作爲變身之前的階段，你獲得變身煙霧系統變身的前置裝備-變身煙霧槍，這是通過主神改造的特製武器，不會給別人注入星雲氣體，同時也無法被除了本改造以外的人使用。它可以通過一些迅捷動作來切換模式來，它的默認形態是槍，屬性如下</p>
 <h4 id="s10-變身煙霧槍-槍形態">變身煙霧槍（槍形態）</h4>
-<p>分類：手槍<br>體積：1<br>武器基本屬性：武器傷害爲3L+危險等級/L，破甲爲危險等級/1，基礎射程爲危險等級*20米。<br>武器特殊屬性：【無限子彈】【認主】</p>
+<p>分類：手槍<br>體積：1<br>武器基本屬性：武器傷害爲3L+危險等級/L，破甲爲危險等級/1，基礎射程爲危險等級*20米。<br>武器特殊屬性：【無限子彈】<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h3 id="s11-獨佔">獨佔</h3>
 <p>本武器無法進行槍械改造，無法使用特殊子彈，無法掛載槍械附加插件。</p>
-<p>升級：本武器在本改造C級時獲得【能量武器】，B級時獲得【貫穿】，A級時獲得【神兵】</p>
+<p>升級：本武器在本改造C級時獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>，B級時獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>，A級時獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h4 id="s12-變身煙霧槍-劍形態">變身煙霧槍（劍形態）</h4>
-<p>分類：短劍<br>體積：2<br>武器基本屬性：武器傷害爲危險等級<em>3L，破甲爲危險等級</em>2<br>武器特殊屬性：【認主】</p>
+<p>分類：短劍<br>體積：2<br>武器基本屬性：武器傷害爲危險等級<em>3L，破甲爲危險等級</em>2<br>武器特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h3 id="s13-對靈體武器">對靈體武器</h3>
 <p>本武器可以正常傷害與影響靈體或虛體。</p>
 <h3 id="s14-獨佔">獨佔</h3>
 <p>本武器無法進行附魔，物品改造，材質改造。</p>
-<p>升級：本武器在本改造C級時獲得【魔法】，B級時獲得【幽冥】，A級時獲得【神兵】</p>
+<p>升級：本武器在本改造C級時獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>，B級時獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>，A級時獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s15-危險等級">危險等級</h3>
 <p>三</p>
 <p>價格：C+1000<br>屬性：力量+2敏捷+2耐力+2感知+2<br>特殊：由於沒有技能樹，額外獲得2點屬性。<br>特性：變身煙霧系統（雙特性）。<br>描述：現在你的身體強度超越了大多數人類，終於可以利用手上的變身煙霧槍進行變身成爲假面騎士了。</p>
 <h3 id="s16-變身煙霧系統">變身煙霧系統</h3>
 <p>現在你獲得一個眼鏡蛇滿裝瓶罐，你可以利用一個自由動作搖晃眼鏡蛇滿裝瓶罐，然後移動動作插入變身煙霧槍（及時備戰對此有效），標準動作扣下扳機對着面前的空氣一揮，進行變身。變身持續一個場景。你變身時，周圍會出現灰色的煙霧（這是一個視覺效果）。變身音效爲“Cobra！MistMatch！Co-Cobra…Cobra…Fire！”。變身之後你獲得了一個全身甲，它的屬性如下。</p>
 <h4 id="s17-BloodStalk全身甲">BloodStalk全身甲</h4>
-<p>分類：重甲<br>盔甲基本屬性：盔甲防禦10/10，盔甲減值3<br>盔甲特殊屬性：【認主】【防彈】【防能量武器】</p>
+<p>分類：重甲<br>盔甲基本屬性：盔甲防禦10/10，盔甲減值3<br>盔甲特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s18-超級防護">超級防護</h3>
 <p>穿戴者獲得1點全能量抗力，2DR/精金。</p>
 <h3 id="s19-騎士增強">騎士增強</h3>
@@ -93,7 +102,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s24-Evol變身">Evol變身</h3>
 <p>你獲得騎士進化瓶罐與Evol驅動器，它們都只有你能用。當你以自由動作晃動眼鏡蛇滿裝瓶罐與騎士進化瓶罐後，移動動作將兩個瓶罐放入Evol驅動器（及時備戰對此有效），以標準動作搖動Evol驅動器後，進行變身。變身持續一個場景。變身音效爲“Cobra！RiderSystem！Evolution！Areyouready？Cobra！Cobra！EvolCobra！Fuhhahhahhahhahha！”。變身之後你獲得了一個全身甲，它的屬性如下。</p>
 <h4 id="s25-Evol初階段全身甲">Evol初階段全身甲</h4>
-<p>分類：重甲<br>盔甲基本屬性：盔甲防禦15/15，盔甲減值3<br>盔甲特殊屬性：【認主】【防彈】【防能量武器】【法術抗力4】</p>
+<p>分類：重甲<br>盔甲基本屬性：盔甲防禦15/15，盔甲減值3<br>盔甲特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="法術抗力" data-v="4" role="button" tabindex="0">法術抗力 4</span></p>
 <h3 id="s26-超級防護">超級防護</h3>
 <p>穿戴者獲得2點全能量抗力，4DR/神兵的傷害減免。</p>
 <h3 id="s27-增大出力">增大出力</h3>
@@ -113,7 +122,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s33-黑洞進化">黑洞進化</h3>
 <p>與Evolto的力量融合之後，你捨棄了受制於變身器的力量，現在你不用變身器也可以變身，變身時間延長到永遠，隨着你的意念而解除和開啓變身，變身從此不需要動作。並且Evol驅動器的力量再次提升，你變身後的全身甲獲得以下變化。</p>
 <h4 id="s34-Evol完全體全身甲">Evol完全體全身甲</h4>
-<p>分類：重甲<br>盔甲基本屬性：盔甲防禦22/22，盔甲減值3<br>盔甲特殊屬性：【認主】【防彈】【防能量武器】【法術抗力8】</p>
+<p>分類：重甲<br>盔甲基本屬性：盔甲防禦22/22，盔甲減值3<br>盔甲特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="法術抗力" data-v="8" role="button" tabindex="0">法術抗力 8</span></p>
 <h3 id="s35-超級防護">超級防護</h3>
 <p>穿戴者獲得6點全能量抗力，6DR/-的傷害減免。</p>
 <h3 id="s36-增大出力">增大出力</h3>
@@ -155,6 +164,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 </ul>
 <h3 id="s49-7">7</h3>
 <p>創造一個衍生體，衍生體屬性如同造人，所有技能和你一樣，但是隻會保留本改造，衍生體受你控制，如同心靈連接一般，當你死亡時，從已有的衍生體中復活。衍生體數量沒有限制。<br>由於位面保護的原則，所以你無法對可以對劇情產生影響的星球施展本能力。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

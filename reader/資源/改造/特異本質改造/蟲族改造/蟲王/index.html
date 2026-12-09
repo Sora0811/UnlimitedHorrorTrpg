@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -72,9 +81,55 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s16-心靈感應">心靈感應</h3>
 <p>你能夠感覺到同一場景內所有的生物，以及每感知值1000米範圍內的所有生物，除非他們被超自然能力所屏蔽。你也能夠和他們自由的心靈對話。以一個迅捷動作，以你的智力+理解（洞察）對抗其中任意一個生物的意志檢定，你每勝出1點，就可以瞭解該生物的一段思想，包括他記得或記不得的記憶、潛意識，等等。此外，你每勝出1點，就在對該生物的攻擊檢定中獲得1點附加成功，持續1輪。</p>
 <h3 id="s17-無盡識海">無盡識海</h3>
-<p>通過與遙遠的種族羣體意識合一，你的靈魂永遠不會消散，肉體的毀滅對你來說不過是一個容器被打破然後再次重組的過程，你也免疫衰老。同時，你免疫因傷害，即死而造成的死亡效果（屬性傷害會讓你死去）。當你死亡時，你的惡性傷害填滿，但是不會死亡，此時你陷入昏迷。直到你的生命值回覆爲1點完好後你會立即醒來，但是，具有【神兵】屬性的武器會切斷你與種羣識海的鏈接，使你死亡，也就是說，造成你致死傷害或者效果帶有【神兵】特性，你將死亡。</p>
+<p>通過與遙遠的種族羣體意識合一，你的靈魂永遠不會消散，肉體的毀滅對你來說不過是一個容器被打破然後再次重組的過程，你也免疫衰老。同時，你免疫因傷害，即死而造成的死亡效果（屬性傷害會讓你死去）。當你死亡時，你的惡性傷害填滿，但是不會死亡，此時你陷入昏迷。直到你的生命值回覆爲1點完好後你會立即醒來，但是，具有<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>屬性的武器會切斷你與種羣識海的鏈接，使你死亡，也就是說，造成你致死傷害或者效果帶有<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，你將死亡。</p>
 <h3 id="s18-羣體意識">羣體意識</h3>
 <p>你可以將諸多生物的心靈緊緊的鏈接在一起，你們是一些個體，但你們又是一個羣體；你可以使用一個標準動作，將一個自願的生物加入自身的羣體意識網絡，或者同樣以一個標準動作將之逐出。該生物也可以選擇隨時中斷與此羣體意識網絡之間的聯繫。你最多可以在此羣體意識網絡中添加不超過你感知值數量的自願生物，這會帶來以下效果：<br>只要你們中任意一個生物針對某攻擊不是措手不及，那麼所有人都不是。<br>你們可以任意消耗網絡中其他生物的意志力。只要整個羣體意識網絡中有任意一個生物的意志力池不爲空，你們就全部視爲意志力槽未空。<br>羣體意識網絡中的所有生物視爲心靈鏈接。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

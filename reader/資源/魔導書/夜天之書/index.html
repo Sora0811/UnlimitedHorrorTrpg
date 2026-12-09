@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -80,7 +89,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>專業：塑能<br>威力值：2<br>價格：D+500<br>動作：標準動作<br>能耗：1<br>成分：語言、動作、器材<br>射程：10米<em>智力</em>威力值<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：與夜天之主爲敵之人，皆會在利刃的裁決下陷入血海。</p>
 <h4 id="s22-詠唱爲">詠唱爲</h4>
 <p>在利刃的裁決下陷入血海吧，去吧，嗜血飛刃！</p>
-<p>效果：你以施法檢定進行一次遠程攻擊檢定，向目標射出一發血紅色的飛刃，飛刃本身的武器傷害爲威力值，造成揮砍嚴重傷害，有着【能量武器】特性。<br>增幅：你每有1點傳奇智力，則你可以額外支付3點魔力來額外發動1次攻擊，並且你的施法檢定受到5*額外次數的DP無名減值。這些攻擊視爲一次攻擊。<br>研發：當本法術處於B級時，你可以花費23XP獲得血刃效果，你在施展嗜血飛刃時，會造成相當於該次法術總傷害值的流血效果，強韌豁免，可以疊加。<br>研發：當本法術處於A級時，你可以花費23XP使嗜血飛刃獲得穿透效果，你在施展嗜血飛刃時，額外消耗5點魔力，可以無視目標相當於你傳奇智力/點防禦效果，包括但不限於傷害吸收、傷害抵消等能力。<br>研發：當本法術處於S級時，你可以花費48XP使嗜血飛刃獲得多打效果，此時，你進行增幅時，獲得的額外攻擊不再視爲一次攻擊。<br>瞬間移動</p>
+<p>效果：你以施法檢定進行一次遠程攻擊檢定，向目標射出一發血紅色的飛刃，飛刃本身的武器傷害爲威力值，造成揮砍嚴重傷害，有着<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性。<br>增幅：你每有1點傳奇智力，則你可以額外支付3點魔力來額外發動1次攻擊，並且你的施法檢定受到5*額外次數的DP無名減值。這些攻擊視爲一次攻擊。<br>研發：當本法術處於B級時，你可以花費23XP獲得血刃效果，你在施展嗜血飛刃時，會造成相當於該次法術總傷害值的流血效果，強韌豁免，可以疊加。<br>研發：當本法術處於A級時，你可以花費23XP使嗜血飛刃獲得穿透效果，你在施展嗜血飛刃時，額外消耗5點魔力，可以無視目標相當於你傳奇智力/點防禦效果，包括但不限於傷害吸收、傷害抵消等能力。<br>研發：當本法術處於S級時，你可以花費48XP使嗜血飛刃獲得多打效果，此時，你進行增幅時，獲得的額外攻擊不再視爲一次攻擊。<br>瞬間移動</p>
 <p>關鍵詞：【空間】<br>專業：變化<br>威力：2<br>價格：D+500<br>動作：迅捷動作<br>能耗：1<br>成份：語言<br>射程：無<br>範圍：自身<br>持續：立即<br>描述：貝爾卡騎士們用以快速欺近對手或閃避攻擊的技巧。<br>效果：施法的同時，你立刻移動不超過你自身速度的距離。<br>若你立於穩固地面，你可以立刻進行一次跳躍，在總的跳躍距離中額外加上1米/（智力+神祕學+威力值）的距離，或此值一半的高度，但不超過你自身速度的一半。</p>
 <p>增幅：在你的魔導書等級達到B時，你可以消耗5點魔力，用反射動作來施展這個法術。</p>
 <h5 id="s23-紫電">紫電</h5>
@@ -90,7 +99,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>專業：變化<br>威力值：4<br>價格：C+1000<br>動作：標準<br>能耗：3<br>成分：語言、姿勢、器材<br>射程：智力值*10米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：遠隔型的炮擊魔法。<br>最多可同時生成7支光芒的長槍並貫穿對象。射程偏短，貫穿力也不是很高。最大特徵在於命中後發動的石化效果。凝結生命體細胞而造成的石化效果，對生命體有着致命的破壞力。</p>
 <h4 id="s26-詠唱爲">詠唱爲</h4>
 <p>遵從我的召喚，魔檞的枝藤，化作銀月之槍，擊穿萬物吧！石化的魔槍，銀檞之劍！</p>
-<p>效果：你以施法檢定進行一次遠程接觸攻擊檢定，這是B級接觸攻擊，武器傷害爲本法術的威力值。造成穿刺嚴重傷害，擁有【能量武器】特性。並使目標獲得等同於傷害數的晶化點數，強韌豁免，不可疊加。<br>增幅：你在C級以上每有1級施法者等級（B/A/S），則你在施展本法術時可以額外支付5點魔力，多釋放（1/2/3）發銀榭之劍。額外的銀榭之劍只能指定其他目標。<br>增幅：你每有1級施法者等級，則你在施展本法術時可以額外支付2點魔力，每支付的1點魔力可以使本法術的武器傷害提升1點。<br>研發：當本法術升階到B級時，你消耗14XP進行研發，使晶化點數可以疊加。</p>
+<p>效果：你以施法檢定進行一次遠程接觸攻擊檢定，這是B級接觸攻擊，武器傷害爲本法術的威力值。造成穿刺嚴重傷害，擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性。並使目標獲得等同於傷害數的晶化點數，強韌豁免，不可疊加。<br>增幅：你在C級以上每有1級施法者等級（B/A/S），則你在施展本法術時可以額外支付5點魔力，多釋放（1/2/3）發銀榭之劍。額外的銀榭之劍只能指定其他目標。<br>增幅：你每有1級施法者等級，則你在施展本法術時可以額外支付2點魔力，每支付的1點魔力可以使本法術的武器傷害提升1點。<br>研發：當本法術升階到B級時，你消耗14XP進行研發，使晶化點數可以疊加。</p>
 <h5 id="s27-凌風天鷲">凌風天鷲</h5>
 <p>專業：塑能<br>威力值：4<br>價格：C+1000<br>動作：全回合動作<br>能耗：3<br>成分：語言、姿勢、器材<br>射程：智力值*10米<br>目標：無<br>範圍：半徑爲智力值*5米的圓<br>持續：立即<br>描述：凌風天鷲，德語的拼寫是 “Hr?swelgr”或“Hr?swelg”。（“吞食死者的人”也被直譯爲Leichenschwelger）。<br>超遠距離的射擊廣域魔法。大輸出時可以將多數的魔力彈一齊發射，以着彈（目標）地點爲中心將周圍捲入爆炸，對一定範圍進行“壓制”。在輸出受限時，也可以進行遠距離精密射擊，但那種程度的連續射擊，對術者體力造成很大的負擔。因爲有遠距離廣域攻擊魔法的性質，存在着精密控制、遠距離瞄準、最終誘導等問題。<br>誘導中術者因爲無法移動，處於無防備的狀態。所以必須從對手勢力圈外進行大威力攻擊，以精密的射擊命中目標。</p>
 <h4 id="s28-詠唱爲">詠唱爲</h4>
@@ -124,11 +133,57 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>關鍵字：【暗】<br>專業：塑能<br>威力：10<br>價格：A+6000<br>動作：全回合動作<br>能耗：7<br>成份：語言，姿勢，書本<br>射程：智力值*50米<br>目標：所有敵對目標<br>範圍：射程方向半徑神祕學*5米的圓柱形範圍<br>持續：立即<br>描述：施展出六個小型法陣射出集束炮對敵人進行移動限制，在誘導之後，中央的大型法陣即將將地獄中的斷罪之血噴灑而出，殲滅目標方向的所有敵人。</p>
 <h4 id="s39-詠唱爲">詠唱爲</h4>
 <p>甦醒吧，沉睡於漆黑深淵之中的斷罪之血……深紅之殤</p>
-<p>效果：本法術施展時，首先使用小型法陣將攻擊範圍內的所有目標進行誘導及限制，你進行一次施法檢定，如常受到上限的影響，然後本次法術獲得等同於成功數的【高速】點數。<br>之後目標進行反射豁免，DC爲你施法檢定的成功數，若目標的成功數不超過DC的一半，則其被限制進入中央法陣的集束炮核心光束髮射方向，在接下來的反射豁免中失去等同於你檢定成功數的成功數；若目標的成功數超過DC的一半但未達到DC，則在反射豁免中失去等同於你檢定成功數的DP，若目標的成功數達到DC，則其成功脫離集束炮中心，不會受到接下來的傷害。<br>隨後中央法陣的集束炮將會發射。你再進行一次施法檢定，造成褻瀆火焰混合傷害，反射豁免。</p>
+<p>效果：本法術施展時，首先使用小型法陣將攻擊範圍內的所有目標進行誘導及限制，你進行一次施法檢定，如常受到上限的影響，然後本次法術獲得等同於成功數的<span class="tref" data-t="高速" data-v="" role="button" tabindex="0">高速</span>點數。<br>之後目標進行反射豁免，DC爲你施法檢定的成功數，若目標的成功數不超過DC的一半，則其被限制進入中央法陣的集束炮核心光束髮射方向，在接下來的反射豁免中失去等同於你檢定成功數的成功數；若目標的成功數超過DC的一半但未達到DC，則在反射豁免中失去等同於你檢定成功數的DP，若目標的成功數達到DC，則其成功脫離集束炮中心，不會受到接下來的傷害。<br>隨後中央法陣的集束炮將會發射。你再進行一次施法檢定，造成褻瀆火焰混合傷害，反射豁免。</p>
 <h3 id="s40-夜天之書S級專有法術">夜天之書S級專有法術</h3>
 <h4 id="s41-終世夕曲-Ragnar-k-ラグナロク">終世夕曲 （Ragnar?k / ラグナロク）</h4>
-<p>專業：塑能<br>威力：16<br>價格：S+10000<br>動作：全回合動作<br>能耗：9<br>成份：語言，姿勢，書本<br>射程：10米<em>智力</em>威力值<br>目標：一個目標<br>範圍：特殊<br>持續：立即<br>描述：直射型射擊魔法。原本的擴散性能很高，可用於廣域殲滅，根據需要可以收束成集束攻擊模式。在魔陣周圍形成3個發射體，並分別發射防禦干涉及命中效果各不相同的三連炮擊，將對象破壞。<br>注：「Ragnar?k」通常被稱作「衆神的黃昏」。<br>效果：你以施法判定進行三次遠程接觸攻擊，這是S級接觸攻擊，武器傷害視同法術威力值，命中後分別造成穿刺，純能量，力場嚴重傷害，這三次攻擊可以分別獲得無窮大【高速】【破甲】【破魔】的效果，每次攻擊只能獲得一個。並具有【魔法】【能量武器】【超級貫穿】特性。<br>你也可以放棄連續攻擊次數，而是變成擴散彈幕，依然需要你選擇一個方向，視爲對該方向以你爲頂點頂角爲120°的圓錐範圍內所有目標進行了一次攻擊，該次攻擊可以從三種傷害類型以及無窮大的【高速】【破甲】【破魔】中選擇一個生效。</p>
+<p>專業：塑能<br>威力：16<br>價格：S+10000<br>動作：全回合動作<br>能耗：9<br>成份：語言，姿勢，書本<br>射程：10米<em>智力</em>威力值<br>目標：一個目標<br>範圍：特殊<br>持續：立即<br>描述：直射型射擊魔法。原本的擴散性能很高，可用於廣域殲滅，根據需要可以收束成集束攻擊模式。在魔陣周圍形成3個發射體，並分別發射防禦干涉及命中效果各不相同的三連炮擊，將對象破壞。<br>注：「Ragnar?k」通常被稱作「衆神的黃昏」。<br>效果：你以施法判定進行三次遠程接觸攻擊，這是S級接觸攻擊，武器傷害視同法術威力值，命中後分別造成穿刺，純能量，力場嚴重傷害，這三次攻擊可以分別獲得無窮大<span class="tref" data-t="高速" data-v="" role="button" tabindex="0">高速</span><span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span><span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>的效果，每次攻擊只能獲得一個。並具有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="超級貫穿" data-v="" role="button" tabindex="0">超級貫穿</span>特性。<br>你也可以放棄連續攻擊次數，而是變成擴散彈幕，依然需要你選擇一個方向，視爲對該方向以你爲頂點頂角爲120°的圓錐範圍內所有目標進行了一次攻擊，該次攻擊可以從三種傷害類型以及無窮大的<span class="tref" data-t="高速" data-v="" role="button" tabindex="0">高速</span><span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span><span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>中選擇一個生效。</p>
 <p>選開：終世夕曲可以消耗自己全部的魔力以及意志力並進行三輪蓄能，此時的終世夕曲獲得【諸神的黃昏】效果，該次攻擊將不受傷害上限限制，且無視目標的所有防禦類型以及傷害降低能力，在受到該次攻擊時目標會不可避免地失去超凡神聖效果帶來的所有好處。在蓄能期間術者將不可避免的失去所有防禦，且受到的所有攻擊全部視爲致命攻擊。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

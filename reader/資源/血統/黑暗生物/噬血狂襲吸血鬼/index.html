@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -53,7 +62,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s6-不老不死">不老不死</h3>
 <p>你的自然壽命變爲無限並且不會因自然原因而衰老，可以使外貌一直保持在年輕狀態，這視爲一個D級別的免疫衰老效果。</p>
 <h3 id="s7-魔族之王">魔族之王</h3>
-<p>你的牙齒現在可做爲武器傷害1L的天生武器，當你使用牙齒以一次近戰肉搏攻擊對有血液的生物（具體由ST判定）造成傷害時，你可以吸取對方的血液，立刻將自己生命槽中1點嚴重傷害或2點衝擊傷害轉爲完好。此外你獲得兩點【法術抗力】。</p>
+<p>你的牙齒現在可做爲武器傷害1L的天生武器，當你使用牙齒以一次近戰肉搏攻擊對有血液的生物（具體由ST判定）造成傷害時，你可以吸取對方的血液，立刻將自己生命槽中1點嚴重傷害或2點衝擊傷害轉爲完好。此外你獲得兩點<span class="tref" data-t="法術抗力" data-v="" role="button" tabindex="0">法術抗力</span>。</p>
 <h3 id="s8-畏光">畏光</h3>
 <p>所謂吸血鬼，是自古以來公認怕陽光的物種，要是碰上早晨陽光就更加不妙，儘管不至於被曬成灰，但是倦怠感、乏力感，外加睡意及疲勞、食慾不振等諸般症狀都會令人頭痛。更麻煩之處在於，這些症狀根本和熬夜睡眠不足的普通人沒有兩樣。你被陽光直射或處於等同於陽光亮度的光源照射下時（具體可由ST裁定），你在所有檢定上承受1DP環境減值。</p>
 <h3 id="s9-吸血衝動">吸血衝動</h3>
@@ -133,19 +142,19 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s43-堅韌外殼">堅韌外殼</h3>
 <p>價格：4份歲月<br>動作：被動<br>效果：令眷獸的天生防禦永久增加3點</p>
 <h3 id="s44-銳利">銳利</h3>
-<p>價格：4份歲月<br>動作：被動<br>效果：令眷獸的天生武器或人造武器增加兩點【破甲】</p>
+<p>價格：4份歲月<br>動作：被動<br>效果：令眷獸的天生武器或人造武器增加兩點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span></p>
 <h3 id="s45-極速">極速</h3>
-<p>價格：4份歲月<br>動作：被動<br>效果：令眷獸的天生武器或人造武器增加兩點【高速】</p>
+<p>價格：4份歲月<br>動作：被動<br>效果：令眷獸的天生武器或人造武器增加兩點<span class="tref" data-t="高速" data-v="" role="button" tabindex="0">高速</span></p>
 <h3 id="s46-克魔">克魔</h3>
-<p>價格：4份歲月<br>動作：被動<br>效果：令眷獸的天生武器或人造武器增加兩點【破魔】</p>
+<p>價格：4份歲月<br>動作：被動<br>效果：令眷獸的天生武器或人造武器增加兩點<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span></p>
 <h3 id="s47-防彈身軀">防彈身軀</h3>
-<p>價格：4份歲月<br>動作：被動<br>效果：令眷獸獲得基於眷獸天生防禦的【防彈】</p>
+<p>價格：4份歲月<br>動作：被動<br>效果：令眷獸獲得基於眷獸天生防禦的<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s48-魔力凝結">魔力凝結</h3>
 <p>價格：4份歲月<br>動作：被動<br>效果：令眷獸的攻擊獲得2點能量加值</p>
 <h3 id="s49-增強觸及">增強觸及</h3>
 <p>價格：4份歲月<br>效果：令眷獸的天生武器或人造近戰武器觸及範圍增加5米，該強化可重複購買。</p>
 <h3 id="s50-巨力武裝">巨力武裝</h3>
-<p>價格：4份歲月<br>效果：令眷獸的天生武器或人造武器獲得【眩暈】<br>C級噬血狂襲吸血鬼的眷獸技能樹</p>
+<p>價格：4份歲月<br>效果：令眷獸的天生武器或人造武器獲得<span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span><br>C級噬血狂襲吸血鬼的眷獸技能樹</p>
 <h3 id="s51-屬性提升3點">屬性提升3點</h3>
 <p>價格：18份歲月<br>動作：被動<br>效果：使眷獸的某一項屬性提升3點可以疊加的內在加值。該強化可重複購買，但僅能爲相同屬性購買一次</p>
 <h3 id="s52-鋼化軀體">鋼化軀體</h3>
@@ -159,9 +168,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s56-急速飛馳">急速飛馳</h3>
 <p>價格：12份歲月<br>效果：令眷獸獲得等同於自身基礎移動速度的飛行速度，機動性爲普通。<br>該強化可重複購買，每次購買則機動性上升1級，或者速度增加一倍。</p>
 <h3 id="s57-高能利器">高能利器</h3>
-<p>價格：12份歲月<br>動作：被動<br>效果：令眷獸的天生武器獲得【能量武器】</p>
+<p>價格：12份歲月<br>動作：被動<br>效果：令眷獸的天生武器獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span></p>
 <h3 id="s58-防能身軀">防能身軀</h3>
-<p>價格：12份歲月<br>動作：被動<br>效果：令眷獸獲得基於眷獸天生防禦的【防能量武器】</p>
+<p>價格：12份歲月<br>動作：被動<br>效果：令眷獸獲得基於眷獸天生防禦的<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s59-減免傷害">減免傷害</h3>
 <p>價格：12份歲月<br>動作：被動<br>效果：令眷獸增加一點傷害抵消。該強化最多可購買你血統等級次。</p>
 <h3 id="s60-吸收傷害">吸收傷害</h3>
@@ -184,6 +193,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：59份歲月<br>動作：被動<br>效果：令眷獸造成的傷害無法通過自然恢復以外的方式進行恢復，這是一個A級的詛咒效果。</p>
 <h3 id="s69-境界跳躍">境界跳躍</h3>
 <p>價格：59份歲月<br>動作：被動<br>效果：令眷獸的所有移動方式變爲傳送。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

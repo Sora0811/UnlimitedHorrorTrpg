@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -72,7 +81,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>帶上這面鏡子，生命的光華縈繞在你身上。持有者獲得 1 點快速醫療。 魔術增強：這面鏡子每 24 小時會直接充入 6 點魔力，該鏡子的魔力上限也爲 6. 當你在使用任何消耗魔力的法術時，可以消耗本鏡子的魔力進行增幅效果。本鏡子的魔力只能用於增幅，並且持有本鏡子也不會讓你的增幅上限獲得任何提升。</p>
 <hr>
 <h2 id="s16-司幽">司幽</h2>
-<p>本質：魔幻本質<br>價格：C+1000<br>分類：法器（樂器）<br>認主：本物品獲得【認主】特性。<br>描述：無弦無絲，卻凝結天地之氣。樂聲悠遠綿長，潤萬物與無聲之中。</p>
+<p>本質：魔幻本質<br>價格：C+1000<br>分類：法器（樂器）<br>認主：本物品獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。<br>描述：無弦無絲，卻凝結天地之氣。樂聲悠遠綿長，潤萬物與無聲之中。</p>
 <h3 id="s17-萬物箜篌">萬物箜篌</h3>
 <p>你可以以其他某項表達 - 子類技能，代替表達 - 箜篌進行檢定，一旦確定不可更改。</p>
 <h3 id="s18-絕美樂師">絕美樂師</h3>
@@ -90,7 +99,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s23-追電">追電</h3>
 <p>使用這支箭進行弓箭射擊時，你的高速會提高 2 點。</p>
 <h3 id="s24-金烏啼">金烏啼</h3>
-<p>當你射出從這隻箭袋抽出的箭時，每一個能看到這隻箭的人可以通過一個 DC 爲 2 的感受檢定，成功者會“聽”到箭上傳來金烏的悲鳴聲。這隻箭袋提供的箭會附帶着【魔法】【神聖】【幽冥】特性</p>
+<p>當你射出從這隻箭袋抽出的箭時，每一個能看到這隻箭的人可以通過一個 DC 爲 2 的感受檢定，成功者會“聽”到箭上傳來金烏的悲鳴聲。這隻箭袋提供的箭會附帶着<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性</p>
 <hr>
 <h2 id="s25-地獄藍調">地獄藍調</h2>
 <p>本質：魔幻本質<br>價格：C+2000<br>分類：道具<br>描述：一張產自 20 世紀初的藍調唱片，錄製該唱片的黑人歌手曾君臨美國藍調的巔峯，但最終因這張唱片而死。傳說他向地獄出賣靈魂以換取無限的靈感，而這張他人生中最後一次錄製的地獄之歌則是他靈魂的終末。</p>
@@ -134,7 +143,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>“我眼眶中燃燒着的，是永不熄滅的復仇之火！”</p>
 <p>消耗：5 點魔力<br>動作：移動動作<br>持續時間：立即（召喚後主教會消失）</p>
 <h3 id="s43-龍捲突刺">龍捲突刺</h3>
-<p>主教進場的時候，帶來可怕的真空風暴，以主教召喚點爲中心，你感知 *1 米的所有敵人進行一次 DC 爲 8 的力量 + 運動（逃脫）檢定，失敗則被定身一輪。然後你選擇一個敵人，發動一次攻擊檢定爲 36DP+3 附加，破甲 10 ， 9 加骰，具有【精金】【魔法】特性的穿刺攻擊。<br>騎士 西格瑪</p>
+<p>主教進場的時候，帶來可怕的真空風暴，以主教召喚點爲中心，你感知 *1 米的所有敵人進行一次 DC 爲 8 的力量 + 運動（逃脫）檢定，失敗則被定身一輪。然後你選擇一個敵人，發動一次攻擊檢定爲 36DP+3 附加，破甲 10 ， 9 加骰，具有<span class="tref" data-t="精金" data-v="" role="button" tabindex="0">精金</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性的穿刺攻擊。<br>騎士 西格瑪</p>
 <h3 id="s44-棋子數量">棋子數量</h3>
 <p>2 個</p>
 <h3 id="s45-登場臺詞">登場臺詞</h3>
@@ -158,11 +167,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>王之財寶【 Gate of Babylon 】</p>
 <p>本質：魔幻本質<br>價格：C+3000<br>分類：法器（寶具）<br>描述：和黃金之都相連的鍵狀之劍。<br>接着空間 , 將寶物庫裏的道具自由取出。<br>不用說 , 這是使用者收集的財寶越多就越是強力的寶具。<br>之所以要以英文來命名 , 是因爲 Babylon 已是罪惡之都 , 黃金之都的代名詞。<br>在最遙遠的古代，當世界尚歸於一元，<br>曾有一昌繁大國，國王蒐集了天下的財寶。<br>既沒有得不到，也不曾有不充裕之物。<br>王建立起了完美無缺的寶庫，當中種種的武器不曾迎來使用的一日，就與王一共陷於長眠了”<br>“而之後纔是關鍵。<br>王死後，寶庫中之物散佈至世界各地，因爲名劍而無一不立下赫赫戰功，年月一過，終於昇華成爲寶具。<br>現在，打開黃金之都的鑰匙，已經掌握在你的手中。</p>
 <h3 id="s52-無所定型">無所定型</h3>
-<p>Gate of Babylon 沒有固定的形態，你可以理解爲獲得了一種特殊的儲物道具。當你購買了之後，它將於你綁定，獲得【認主】特性。</p>
+<p>Gate of Babylon 沒有固定的形態，你可以理解爲獲得了一種特殊的儲物道具。當你購買了之後，它將於你綁定，獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s53-儲物">儲物</h3>
 <p>只有 D 級的物品以及以上的魔幻本質的非消耗品，非投影，非召喚出來的物品和武器纔有資格被放入 Gate of Babylon 之中，這些東西被稱爲寶具，你的每點風度和決心可以儲存 1 件武器。</p>
 <h3 id="s54-寶具進攻">寶具進攻</h3>
-<p>你可以以一個標準動作下令，讓 Gate of Babylon 中的寶具進攻，這些武器和物品不會損毀，在投擲攻擊結束後自動返回 Gate of Babylon 之中，但是若目標針對投擲的寶具成功進行“抓取”等類似動作，該寶具若針對你沒有【認主】和【回力】特性，則該寶具會歸目標所有。<br>D 級的寶具造成 10L 範圍傷害，半徑 5 米。基礎投擲射程10米。<br>C 級的寶具造成 15L 範圍傷害，半徑 10 米 + 你感知附加成功數 * 米，基礎投擲射程20米。<br>B 級的寶具造成 25L 範圍傷害，半徑 20 米 + 你感知值/米，基礎投擲射程50米。<br>A 級的寶具造成 40L 範圍傷害，半徑 50 米 + 你感知值 *20 米，基礎投擲射程100米。<br>S 級寶具無法被投擲。<br>計算寶具的支線等級時，計算寶具的原本支線等級，臨時附魔，提升支線等級的能力不計入在內。<br>同時，寶具在投擲時，若原本爲武器，則同時擁有 該武器的武器基本屬性（不包括武器傷害和加骰）和武器特殊屬性，但不會附帶額外的特殊效果。針對範圍傷害，目標可以進行反射豁免。</p>
+<p>你可以以一個標準動作下令，讓 Gate of Babylon 中的寶具進攻，這些武器和物品不會損毀，在投擲攻擊結束後自動返回 Gate of Babylon 之中，但是若目標針對投擲的寶具成功進行“抓取”等類似動作，該寶具若針對你沒有<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>和<span class="tref" data-t="回力" data-v="" role="button" tabindex="0">回力</span>特性，則該寶具會歸目標所有。<br>D 級的寶具造成 10L 範圍傷害，半徑 5 米。基礎投擲射程10米。<br>C 級的寶具造成 15L 範圍傷害，半徑 10 米 + 你感知附加成功數 * 米，基礎投擲射程20米。<br>B 級的寶具造成 25L 範圍傷害，半徑 20 米 + 你感知值/米，基礎投擲射程50米。<br>A 級的寶具造成 40L 範圍傷害，半徑 50 米 + 你感知值 *20 米，基礎投擲射程100米。<br>S 級寶具無法被投擲。<br>計算寶具的支線等級時，計算寶具的原本支線等級，臨時附魔，提升支線等級的能力不計入在內。<br>同時，寶具在投擲時，若原本爲武器，則同時擁有 該武器的武器基本屬性（不包括武器傷害和加骰）和武器特殊屬性，但不會附帶額外的特殊效果。針對範圍傷害，目標可以進行反射豁免。</p>
 <h3 id="s55-寶具連射">寶具連射</h3>
 <p>消耗 3 點意志，你可以以一個標準動作展開寶具連射，以一件等級最高的寶具作爲基準範圍傷害，並且若基準範圍傷害的寶具爲武器，則則同時擁有該武器的武器基本屬性（不包括武器傷害和加骰）和武器特殊屬性，但不會附帶額外的特殊效果。然後計算額外的寶具，每多一件 D 級的寶具，則傷害提升 2L ， C 級 4L ， B 級 6L ， A 級 10L 。並且計算本次額外寶具的支線等級，每有 1 個 D, 則目標反射檢定的最終結果失去一個成功數。</p>
 <hr>
@@ -189,7 +198,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s64-銳鋒之鞘">銳鋒之鞘</h2>
 <p>本質：魔幻本質<br>價格：C+1000<br>分類：法器（鞘）<br>體積：？？<br>描述：由皮革和銀製成，可自由伸縮以配合小刀、匕首、劍或類似物品，甚至可以是門板大的巨劍。銳鋒之鞘會對其收入其內的劍刃施展使劍變得鋒利的魔法。</p>
 <h3 id="s65-預製">預製</h3>
-<p>對應你所持有的一把匕首，短劍，突刺劍，長劍，重劍，彎刀，刀分類的武器，銳鋒之鞘將變爲該武器的鞘，同時銳鋒之鞘的體積變爲與該武器相同。<br>套在銳鋒之鞘中的武器，其加骰提升 1 級，最高 8 加骰，獲得【銀】特性。</p>
+<p>對應你所持有的一把匕首，短劍，突刺劍，長劍，重劍，彎刀，刀分類的武器，銳鋒之鞘將變爲該武器的鞘，同時銳鋒之鞘的體積變爲與該武器相同。<br>套在銳鋒之鞘中的武器，其加骰提升 1 級，最高 8 加骰，獲得<span class="tref" data-t="銀" data-v="" role="button" tabindex="0">銀</span>特性。</p>
 <hr>
 <h2 id="s66-幽蘭-零式">幽蘭・零式</h2>
 <p>本質：魔幻本質<br>價格：C+1500<br>分類：戒指<br>前提：無<br>描述：這是以幽蘭星星魂爲主體改造而成的武器，可以隨宿主的心意自由的變幻成任意槍械。</p>
@@ -198,7 +207,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s68-D-級">D 級</h3>
 <p>1 ，</p>
 <h3 id="s69-C-級">C 級</h3>
-<p>2 ，以此類推）。<br>變化出的槍械自動擁有【無限彈藥】屬性和【魔法】屬性，以及該槍械的其他所有特性，幽蘭・零式無法發射特殊子彈，只能使用該槍械專用的彈藥。維持一輪，並且在回合結束時幽蘭會恢復爲扳指形態，一輪內不能再次使用，有冷卻時間的槍械不會影響下次幽蘭・零式的變化以及使用。（這意味着如高斯狙擊步槍，冷卻時間 2 輪，用幽蘭・零式則第一回合攻擊，然後變回戒指，第三回合可以繼續攻擊）</p>
+<p>2 ，以此類推）。<br>變化出的槍械自動擁有<span class="tref" data-t="無限彈藥" data-v="" role="button" tabindex="0">無限彈藥</span>屬性和<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>屬性，以及該槍械的其他所有特性，幽蘭・零式無法發射特殊子彈，只能使用該槍械專用的彈藥。維持一輪，並且在回合結束時幽蘭會恢復爲扳指形態，一輪內不能再次使用，有冷卻時間的槍械不會影響下次幽蘭・零式的變化以及使用。（這意味着如高斯狙擊步槍，冷卻時間 2 輪，用幽蘭・零式則第一回合攻擊，然後變回戒指，第三回合可以繼續攻擊）</p>
 <hr>
 <h2 id="s70-罪與罰之戒">罪與罰之戒</h2>
 <p>本質：魔幻本質<br>價格：C+4000<br>分類：戒指（兩隻）<br>描述：這是一對戒指，【罪】可以吸收一切傷害，【罰】則將傷害全數奉還。你必須分別兩手戴上罪與罰纔可以使用它的效果。</p>
@@ -336,16 +345,16 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你免疫針對咽喉部位以上的特定打擊造成額外效果（如咽喉的噁心，眼睛的目眩，太陽穴的轉化惡性等）。法術抗力：你獲得 4 點法術抗力。</p>
 <h3 id="s129-米爾伍德套裝">米爾伍德套裝</h3>
 <p>當你獲得 1 件米爾伍德式套裝中的一個部件後，你每再收集一件米爾伍德騎士套裝部件，則對你所穿戴的所有米爾伍德式套裝產生如下效果</p>
-<p>盔甲：盔甲防禦提升 1 點。每額外收集 2 套時，封閉提升 1 點，當收集到 3 套時，獲得【防彈】特性，當收集到 6 套時，獲得【防能量武器】特性。</p>
+<p>盔甲：盔甲防禦提升 1 點。每額外收集 2 套時，封閉提升 1 點，當收集到 3 套時，獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性，當收集到 6 套時，獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。</p>
 <h3 id="s130-手套">手套</h3>
 <p>若你持握任何盾牌，在進行格擋時視爲盾牌的體積再 +1 ，若你持握任何武器，在進行攻擊時視爲武器的體積再 +1 。</p>
 <h3 id="s131-長靴">長靴</h3>
 <p>你的基礎移動速度再增加 10 米。</p>
 <h3 id="s132-頭盔">頭盔</h3>
 <p>法術抗力提升 1 點。</p>
-<p>武器：武器傷害提升 1 點，破甲提升 1 點，破魔提升 1 點，當收集到 2 套時，獲得【魔法】特性，當收集到 4 套時，加骰提升 1 級，當收集到 6 套時，獲得【幽冥】特性。</p>
+<p>武器：武器傷害提升 1 點，破甲提升 1 點，破魔提升 1 點，當收集到 2 套時，獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，當收集到 4 套時，加骰提升 1 級，當收集到 6 套時，獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
 <h3 id="s133-盾牌">盾牌</h3>
-<p>抵破甲提升 1 點，當收集到 3 套時，獲得【防彈】特性，當收集到 6 套時，獲得【防能量武器】特性。</p>
+<p>抵破甲提升 1 點，當收集到 3 套時，獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性，當收集到 6 套時，獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。</p>
 <hr>
 <h2 id="s134-魄影">魄影</h2>
 <p>本質：魔幻本質<br>價格：C+1500<br>分類：護符<br>描述：魄影是妖靈的身魄精華凝鍊而成。</p>
@@ -397,6 +406,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s158-叢林祝福">叢林祝福</h4>
 <p>標準動作，消耗 3 點意志，指定一個在你敏感範圍內的目標，其免疫自然本質的困難地形，並且獲得自然本質的偵測能力，持續 24 小時，你最多指定的目標不得超過你力量附加成功數。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

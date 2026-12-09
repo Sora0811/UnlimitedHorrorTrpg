@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -91,6 +100,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：A+4000<br>動作：被動<br>描述：在狂戰士所景仰的神靈，歐丁的腳邊總是跟隨着兩條大狼。狂戰士們認爲，一個優秀的戰士除了要擁有巨熊的野性，還要擁有野狼的狡詐。<br>效果：當狂戰士進入狂暴狀態或暴走狀態時，他可以選擇同時激發體內的狼之狡詐。<br>在此狀態下，狂戰士的動作更加的靈巧，狂戰士的基礎移動速度翻倍。<br>狂戰士增加6點天生防禦，所有天生武器武器傷害額外增加6L。<br>力量增加2點能量加值、敏捷增加2點能量加值，耐力增加2點能量加值，感知增加2點能量加值。<br>狂戰士獲得靈敏嗅覺。<br>當狂戰士進行肉搏攻擊成功命中目標並造成傷害時，狂戰士可以立即以自由動作拌摔目標。<br>本狀態不能和“熊之野性”一起使用。<br>蠻戰莽夫</p>
 <p>價格：A+4000<br>動作：整輪動作<br>射程：見下<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：衝鋒！衝鋒！這就是狂戰士的戰鬥。<br>效果：這是一次衝鋒攻擊。<br>你本次衝鋒不再受到“必須沿直線移動”以及“必須有一條暢通無阻的清晰路徑”的限制，可以衝鋒任意一個你可以精確定位的敵人。並且在衝鋒過程中，你可以忽略所有體積小於你體積一半並且可能阻礙你進行衝鋒的物體，你甚至可以向天空中的目標衝鋒，在衝鋒結束後若你沒有滯留在天空中的能力，則會如常墜落。<br>本次衝鋒狂戰士的基礎移動速度翻倍，並且無視困難地形帶來的影響，同時可以水上移動。<br>本次衝鋒帶來的加值上限只計算力量，本次衝鋒可以將你的基礎防禦降低至0以下。<br>並且本次攻擊時，狂戰士可以選擇降低自己的攻擊檢定的DP，每下降2點DP，則本次攻擊檢定獲得1點附加成功或者提升1點傷害上限。<br>瘋狂暴怒</p>
 <p>價格：A+4000<br>動作：被動<br>描述：狂戰士能夠將所受的每一份傷痛轉化爲沸騰的狂怒，忍受極大的傷害和瑣碎可見的影響。<br>效果：當狂戰士處於狂暴狀態或暴走狀態下時，他可以選擇延緩傷害對自己造成的影響。<br>當狂戰士受到傷害或者不良狀態影響時，狂戰士可以消耗1點意志力，使該效果直到狂戰士下一輪行動結束時纔會正常受到該傷害或者不良狀態影響。<br>狂戰士甚至能憑藉此能力在時間停止中活動，但他不能將前一輪所壓制的效果再次壓制到下一輪。<br>每當狂戰士成功的壓制了一個效果，在壓制的效果正常生效前，狂戰士獲得20點點數，這些點數可以加到狂戰士接下來的任何行動上，包括防禦，每點點數獲得1DP無名加值或者1點無名防禦。<br>當狂戰士在1輪內壓制了多個效果時，則獲得的點數累計。<br>例如，一名狂戰士在戰鬥的第一輪受到了攻擊，但是要到第二輪他的行動結束時纔會正常受到傷害。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

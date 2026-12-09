@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -49,9 +58,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s5-數據裝甲基本屬性">數據裝甲基本屬性</h3>
 <p>若你原本沒有盔甲，則你獲得一個盔甲，屬性如下：</p>
 <h4 id="s6-數據裝甲">數據裝甲</h4>
-<p>本質：特異本質<br>分類：重甲<br>盔甲基本屬性：盔甲防禦 14/14<br>盔甲特殊屬性：【防彈】【防能量武器】【封閉4 】【三防】<br>認主：本盔甲獲得同名特性。</p>
+<p>本質：特異本質<br>分類：重甲<br>盔甲基本屬性：盔甲防禦 14/14<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="4" role="button" tabindex="0">封閉 4</span><span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span><br>認主：本盔甲獲得同名特性。</p>
 <h4 id="s7-自適應性裝甲模塊">自適應性裝甲模塊</h4>
-<p>此盔甲免疫B 級接觸攻擊。並且穿戴者獲得2 點快速醫療，同時當你受到傷害時，裝甲會自動計算受攻擊的方式並且將盔甲的防禦模式同步更新。你每受到 1 點任意傷害，盔甲在本回合接下來就會自動提升 1/1 點盔甲防禦，上限10點。在盔甲的防禦數值提升至2 0 時，【防彈】的效果範圍擴展至所有遠程實體攻擊。</p>
+<p>此盔甲免疫B 級接觸攻擊。並且穿戴者獲得2 點快速醫療，同時當你受到傷害時，裝甲會自動計算受攻擊的方式並且將盔甲的防禦模式同步更新。你每受到 1 點任意傷害，盔甲在本回合接下來就會自動提升 1/1 點盔甲防禦，上限10點。在盔甲的防禦數值提升至2 0 時，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>的效果範圍擴展至所有遠程實體攻擊。</p>
 <h4 id="s8-超感頭盔模塊">超感頭盔模塊</h4>
 <p>提供敏感範圍內的A 級科技本質偵查手段，同時搭載了通訊器， HUD 面甲和未來火控模組。<br>若你原本擁有盔甲，則獲得以下物品改造，若原本盔甲與本改造中的特性若爲同名特性，則獲得較高的效果，不同名則疊加，除非特殊說明。<br>本特性視爲盔甲改造，佔用對應的物品改造位。</p>
 <h4 id="s9-數據裝甲">數據裝甲</h4>
@@ -59,10 +68,10 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s10-本質修改">本質修改</h4>
 <p>改造後該盔甲的本質變爲特異本質，並且分類變爲重甲。</p>
 <h4 id="s11-盔甲增強">盔甲增強</h4>
-<p>改造後該盔甲的盔甲防禦提升 6/6 點，並且額外獲得【防彈】【防能量武器】【封閉4 】【三防】特性。</p>
+<p>改造後該盔甲的盔甲防禦提升 6/6 點，並且額外獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="4" role="button" tabindex="0">封閉 4</span><span class="tref" data-t="三防" data-v="" role="button" tabindex="0">三防</span>特性。</p>
 <p>認主：獲得本改造的盔甲獲得同名特性。</p>
 <h4 id="s12-自適應性裝甲模塊">自適應性裝甲模塊</h4>
-<p>此盔甲免疫B 級接觸攻擊。並且原本盔甲的快速醫療提升 2 點，同時當你受到傷害時，裝甲會自動計算受攻擊的方式並且將盔甲的防禦模式同步更新。你每受到 1 點任意傷害，盔甲在本回合接下來就會自動提升 1/1 點盔甲防禦，上限爲10。在盔甲的防禦數值提升至上限時，【防彈】的效果範圍擴展至所有遠程實體攻擊。</p>
+<p>此盔甲免疫B 級接觸攻擊。並且原本盔甲的快速醫療提升 2 點，同時當你受到傷害時，裝甲會自動計算受攻擊的方式並且將盔甲的防禦模式同步更新。你每受到 1 點任意傷害，盔甲在本回合接下來就會自動提升 1/1 點盔甲防禦，上限爲10。在盔甲的防禦數值提升至上限時，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>的效果範圍擴展至所有遠程實體攻擊。</p>
 <h4 id="s13-超感頭盔模塊">超感頭盔模塊</h4>
 <p>提供敏感範圍內的 S 級科技本質偵查手段，同時搭載了通訊器， HUD 面甲和未來火控模組。</p>
 <h5 id="s14-源計劃技能樹">源計劃技能樹</h5>
@@ -72,13 +81,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>動作：整輪動作<br>射程：無<br>目標：自身<br>範圍：無<br>持續：專注維持，最大爲傳奇耐力 +1/ 輪<br>效果：效果持續期間你失去且無法以任何方式獲得基礎防禦、閃避防禦與格擋防禦，但你獲得 2 點全傷害吸收，並且根據你當前的傷勢，你獲得以下對應效果：<br>當你生命槽中的完好生命值超過你當前生命值上限的一半時：每輪行動開始時，你可以選擇將自己身上 2 點惡性傷害轉換爲嚴重或 6 點嚴重傷害轉換爲完好或 12 點衝擊傷害轉換爲完好。<br>當你生命槽中的完好生命值低於你當前生命值上限的一半時：每輪行動開始時，你可以選擇將自己身上 3 點惡性傷害轉換爲嚴重或 9 點嚴重傷害轉換爲完好或 18 點衝擊傷害轉換爲完好。</p>
 <p>特殊：本能力每場景只能使用一次。</p>
 <h6 id="s17-離子火花護盾">離子火花護盾</h6>
-<p>動作：整輪動作<br>射程：無<br>目標：自身<br>範圍：見下<br>持續：3 輪<br>被動效果：你的盔甲防禦額外獲得 6 點。在該模塊處於冷卻時間時，此被動效果不生效。<br>效果：以整輪動作啓動後，離子火花護盾被動提供的盔甲防禦變爲 12 點。本效果在結束時以你爲中心釋放一道衝擊波，對耐力 *3 米內的所有單位不分敵我造成相當於你傳奇耐力 +10 點火焰嚴重傷害，擁有【高速 8 】特性，目標反射豁免。<br>特殊：持續時間結束後，本能力進入冷卻時間，在能力持續時間內，本能力也無法重複開啓，刷新持續時間。</p>
+<p>動作：整輪動作<br>射程：無<br>目標：自身<br>範圍：見下<br>持續：3 輪<br>被動效果：你的盔甲防禦額外獲得 6 點。在該模塊處於冷卻時間時，此被動效果不生效。<br>效果：以整輪動作啓動後，離子火花護盾被動提供的盔甲防禦變爲 12 點。本效果在結束時以你爲中心釋放一道衝擊波，對耐力 *3 米內的所有單位不分敵我造成相當於你傳奇耐力 +10 點火焰嚴重傷害，擁有<span class="tref" data-t="高速" data-v="8" role="button" tabindex="0">高速 8</span>特性，目標反射豁免。<br>特殊：持續時間結束後，本能力進入冷卻時間，在能力持續時間內，本能力也無法重複開啓，刷新持續時間。</p>
 <h6 id="s18-超脈衝驅動器">超脈衝驅動器</h6>
 <p>動作：包含在一次攻擊動作中<br>射程：接觸<br>目標：一把武器<br>範圍：無<br>持續：立即<br>效果：你爲你的武器上加載的脈衝驅動器充能，使你的本次攻擊在造成傷害的同時，還會在以命中的目標爲球心，半徑爲你的力量 / 米內所有單位造成相當於對目標造成傷害一半的眩暈點數，強韌豁免，可以疊加。</p>
 <h6 id="s19-MC-點火活塞">MC- 點火活塞</h6>
 <p>動作：整輪動作<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>效果：你可以立即進行一次移動，並且本次移動的距離翻倍，然後你如同有一個標準動作一般發動近戰攻擊。</p>
 <h6 id="s20-L-21-集羣槍膛">L-21 集羣槍膛</h6>
-<p>動作：包含在一次攻擊動作中<br>射程：接觸<br>目標：一把武器<br>範圍：無<br>持續：立即<br>效果：你爲你的遠程武器填充特種數據，使得該武器的下一次攻擊在命中目標或達到最大射程後會炸開，並且不承受射程減值。激發出半徑爲 10 米的十字型能量脈衝，造成等同於你武器傷害的範圍嚴重傷害，具有【能量武器】特性，反射豁免，你如常進行遠程攻擊檢定，每有 1 點成功數，則目標的反射檢定失去 1DP 。</p>
+<p>動作：包含在一次攻擊動作中<br>射程：接觸<br>目標：一把武器<br>範圍：無<br>持續：立即<br>效果：你爲你的遠程武器填充特種數據，使得該武器的下一次攻擊在命中目標或達到最大射程後會炸開，並且不承受射程減值。激發出半徑爲 10 米的十字型能量脈衝，造成等同於你武器傷害的範圍嚴重傷害，具有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，反射豁免，你如常進行遠程攻擊檢定，每有 1 點成功數，則目標的反射檢定失去 1DP 。</p>
 <h6 id="s21-固定能量光軌">固定能量光軌</h6>
 <p>動作：包含在一次攻擊動作中<br>射程：接觸<br>目標：一把武器<br>範圍：無<br>持續：立即<br>描述：槍口附近呈現大量數據流，構成槍口併發射出能量光炮。<br>效果：你爲你的遠程武器加載特殊傷害模式，使得該武器的下一次攻擊同時對敏捷 *10 米內，半徑 2 米的柱形空間中的所有目標造成傷害，分別進行攻擊檢定，同時本次攻擊檢定獲得 4DP 表現加值。</p>
 <h6 id="s22-零度脈衝穩固器">零度脈衝穩固器</h6>
@@ -91,7 +100,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s25-動力系統超限">動力系統超限</h6>
 <p>動作：自由動作<br>消耗：3 點意志力<br>射程：無<br>目標：自己<br>範圍：無<br>持續：3 輪<br>描述：你完全超載了自己的動力系統，渾身滿溢着絢麗的能量線條。<br>效果：持續時間內，你的基礎移動速度翻倍，每輪額外獲得一個整輪動作，你的所有移動速度不會因源自不良狀態和不良狀態點數的影響而降低，持續 3 輪。</p>
 <h6 id="s26-混沌數據轟炸">混沌數據轟炸</h6>
-<p>動作：標準動作<br>消耗：3 點意志力<br>射程：感知範圍內的一個點<br>目標：所有敵對目標<br>範圍：半徑耐力 *10 米的球形<br>持續：立即<br>描述：使用大量的無序數據轟炸目標區域，使得敵人的數據處理系統超載。<br>效果：你對範圍內造成等同你的耐力值的嚴重傷害，擁有【能量武器】特性，受影響的目標反射豁免， 受到傷害的目標其基礎移動速度減半，持續3 輪。並且受到相當於其所受傷害數的眩暈點數，強韌豁免，可以疊加。<br>本能力無需效果線和視野線。</p>
+<p>動作：標準動作<br>消耗：3 點意志力<br>射程：感知範圍內的一個點<br>目標：所有敵對目標<br>範圍：半徑耐力 *10 米的球形<br>持續：立即<br>描述：使用大量的無序數據轟炸目標區域，使得敵人的數據處理系統超載。<br>效果：你對範圍內造成等同你的耐力值的嚴重傷害，擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，受影響的目標反射豁免， 受到傷害的目標其基礎移動速度減半，持續3 輪。並且受到相當於其所受傷害數的眩暈點數，強韌豁免，可以疊加。<br>本能力無需效果線和視野線。</p>
 <h6 id="s27-武器數據超載">武器數據超載</h6>
 <p>動作：標準動作<br>消耗：3 點意志力<br>射程：見下<br>目標：見下<br>範圍：無<br>持續：維持，最大 3 輪<br>描述：超載遠程武器系統，使其在短時間內爆發出恐怖的子彈風暴。<br>效果：你選擇一個方向，然後接下來持續時間內對該方向射出大量子彈，不能改變方向，你自身可以移動，最大的射程爲你武器的基礎射程。<br>你每輪射出最大的子彈數量爲你的敏捷值（依然遵循裝彈量），你針對每發子彈分別進行遠程攻擊檢定，針對本效果，目標使用防禦上的附加成功針對每發子彈都生效，若命中則不正常造成傷害，而是改爲對目標造成相當於你武器傷害的嚴重傷害，每發子彈單獨計算傷害，保留你所有的武器特性。</p>
 <p>特殊：需要注意的是，本技能在進行攻擊時，若目標成功通過位移使自身離開了你的攻擊範圍，則其直接躲開了本次攻擊。</p>
@@ -101,6 +110,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>動作：自由動作<br>消耗：3 點意志力<br>射程：見下<br>目標：一個目標<br>範圍：無<br>持續：見下<br>被動：當你在攻擊時，若攻擊目標的特定部位併成功造成傷害，則可以額外對目標造成相當於你白刃技能等級附加成功數 / 點惡性傷害。</p>
 <h6 id="s30-無雙挑戰">無雙挑戰</h6>
 <p>若你在 2 輪內成功觸發 4 次本被動能力，或者在觸發本被動能力後目標死亡，則以目標當前的位置爲中心，半徑 30 米，你和你的友方單位每輪迴復 9 點嚴重傷害或者 3 點惡性傷害，持續 3 輪。<br>無雙挑戰每場景只能觸發一次。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

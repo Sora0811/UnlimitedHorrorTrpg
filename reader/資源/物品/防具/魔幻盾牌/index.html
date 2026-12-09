@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -40,10 +49,10 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <nav class="toc"><b>本頁目錄</b><a href="#s2-盾牌">盾牌</a><a href="#s3-硝焰盾牌">硝焰盾牌</a><a href="#s4-異常厚度">異常厚度</a><a href="#s5-硝煙">硝煙</a><a href="#s6-焰灼">焰灼</a><a href="#s7-騎士盾牌">騎士盾牌</a><a href="#s8-盾牌屬性">盾牌屬性</a><a href="#s9-防護箭矢">防護箭矢</a><a href="#s10-巫師盾牌">巫師盾牌</a><a href="#s11-魔力支撐">魔力支撐</a><a href="#s12-神祕護盾">神祕護盾</a><a href="#s13-波濤之盾">波濤之盾</a><a href="#s14-穩如大海">穩如大海</a><a href="#s15-波濤之怒">波濤之怒</a><a href="#s16-獅咬之盾">獅咬之盾</a><a href="#s17-盾牌屬性">盾牌屬性</a><a href="#s18-勇氣">勇氣</a><a href="#s19-不破">不破</a><a href="#s20-咆哮">咆哮</a><a href="#s21-玄冥">玄冥</a><a href="#s22-龜御">龜御</a><a href="#s23-潮汐之龜">潮汐之龜</a><a href="#s24-盾牌屬性">盾牌屬性</a><a href="#s25-潮汐之龜">潮汐之龜</a><a href="#s26-壽之龜">壽之龜</a><a href="#s27-盾牌屬性">盾牌屬性</a><a href="#s28-龜御">龜御</a><a href="#s29-潮汐之龜">潮汐之龜</a><a href="#s30-壽之龜">壽之龜</a><a href="#s31-玄冥守護">玄冥守護</a><a href="#s32-咒縛者大盾">咒縛者大盾</a><a href="#s33-盾牌屬性">盾牌屬性</a><a href="#s34-特大盾">特大盾</a><a href="#s35-重器">重器</a><a href="#s36-沉默敕令盾牌">沉默敕令盾牌</a><a href="#s37-盾牌特殊屬性">盾牌特殊屬性</a><a href="#s38-沉默敕令">沉默敕令</a><a href="#s39-先鋒之盾">先鋒之盾</a><a href="#s40-盾牌屬性">盾牌屬性</a><a href="#s41-死亡耐力">死亡耐力</a><a href="#s42-巨力格擋">巨力格擋</a><a href="#s43-光知將軍">光知將軍</a><a href="#s44-盾牌屬性">盾牌屬性</a><a href="#s45-龜甲防禦">龜甲防禦</a><a href="#s46-水族精氣">水族精氣</a><a href="#s47-上古神力">上古神力</a><a href="#s48-龜甲附體">龜甲附體</a><a href="#s49-龍咬之盾">龍咬之盾</a><a href="#s50-勇氣">勇氣</a><a href="#s51-不破">不破</a><a href="#s52-龍咬">龍咬</a><a href="#s53-龍息">龍息</a><a href="#s54-米爾伍德盾牌">米爾伍德盾牌</a><a href="#s55-盾牌屬性">盾牌屬性</a><a href="#s56-遮蔽範圍">遮蔽範圍</a><a href="#s57-勇猛之盾">勇猛之盾</a><a href="#s58-米爾伍德套裝">米爾伍德套裝</a><a href="#s63-黑薔薇之棺">黑薔薇之棺</a><a href="#s64-靈體盾牌">靈體盾牌</a><a href="#s65-靈體分身">靈體分身</a><a href="#s66-幽靈摯友">幽靈摯友</a><a href="#s67-靈化武器">靈化武器</a><a href="#s68-帕爾修斯之盾">帕爾修斯之盾</a><a href="#s69-盾牌屬性">盾牌屬性</a><a href="#s70-精緻盾牌">精緻盾牌</a><a href="#s71-視覺免疫">視覺免疫</a><a href="#s72-鏡面反射">鏡面反射</a><a href="#s73-哈維爾大盾">哈維爾大盾</a><a href="#s74-巨力格擋">巨力格擋</a><a href="#s75-自動格擋">自動格擋</a><a href="#s76-堅挺">堅挺</a><a href="#s77-不移">不移</a><a href="#s78-羊皮盾">羊皮盾</a><a href="#s79-盾牌屬性">盾牌屬性</a><a href="#s80-羊皮防禦">羊皮防禦</a><a href="#s81-敏捷防禦">敏捷防禦</a><a href="#s82-能量防禦">能量防禦</a><a href="#s83-宙斯之力">宙斯之力</a><a href="#s84-紅獅盾">紅獅盾</a><a href="#s85-盾牌屬性">盾牌屬性</a><a href="#s86-紅獅防禦">紅獅防禦</a><a href="#s87-能量防護">能量防護</a><a href="#s88-勝利象徵">勝利象徵</a></nav>
 <h1 id="s1-魔幻盾牌">魔幻盾牌</h1>
 <h2 id="s2-盾牌">盾牌</h2>
-<p>所有的盾牌都提供盾牌防禦，在計算破甲時如果沒有特殊說明，盾牌的盾牌防禦將優先於盔甲防禦和天生防禦被擊破，若盾牌的盾牌防禦被擊破，則對應的【防彈】【防能量武器】等特性不再生效，如同盔甲一般。<br>若沒有特殊說明，所有的盾牌都需要一手持握。</p>
+<p>所有的盾牌都提供盾牌防禦，在計算破甲時如果沒有特殊說明，盾牌的盾牌防禦將優先於盔甲防禦和天生防禦被擊破，若盾牌的盾牌防禦被擊破，則對應的<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>等特性不再生效，如同盔甲一般。<br>若沒有特殊說明，所有的盾牌都需要一手持握。</p>
 <hr>
 <h2 id="s3-硝焰盾牌">硝焰盾牌</h2>
-<p>本質：魔幻本質<br>價格：D+500<br>分類：重盾<br>體積：4<br>描述：這是一面灰黑色的石制方形重盾，厚度是普通木盾的兩倍，異常沉重。盾面有一個羊首的圖案，四周也有雕刻着火焰的紋路。<br>武器基礎屬性：武器傷害 4L<br>武器特殊屬性：【格擋】【沉重】【防彈】</p>
+<p>本質：魔幻本質<br>價格：D+500<br>分類：重盾<br>體積：4<br>描述：這是一面灰黑色的石制方形重盾，厚度是普通木盾的兩倍，異常沉重。盾面有一個羊首的圖案，四周也有雕刻着火焰的紋路。<br>武器基礎屬性：武器傷害 4L<br>武器特殊屬性：<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span><span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s4-異常厚度">異常厚度</h3>
 <p>你使用此盾牌進行格擋時，額外獲得 3 點盾牌防禦。</p>
 <h3 id="s5-硝煙">硝煙</h3>
@@ -54,19 +63,19 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s7-騎士盾牌">騎士盾牌</h2>
 <p>本質：魔幻本質<br>價格：D+500<br>分類：重盾<br>前提：需求力量 4<br>體積：4<br>描述：這面倒置淚滴形的盾牌長而厚重，明顯更適合騎馬時使用而非步戰，上面繪製有騎士的紋章，以及讚頌騎士功勳的圖案，並有神職人員的祝福，可以阻擋一切攻擊――無論是懦夫的箭矢、異教徒的刀劍還是巨龍的吐息。</p>
 <h3 id="s8-盾牌屬性">盾牌屬性</h3>
-<p>【防彈】</p>
+<p><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s9-防護箭矢">防護箭矢</h3>
 <p>持用此盾牌的人物<br>在對抗遠程攻擊的防禦上獲得額外的 +2 盾牌加值（與自身帶來的基礎盾牌加值疊加）同時，此盾牌帶來的盾牌加值，對任何遠程接觸攻擊同樣生效。（本效果無需格擋即可生效） 強效格擋：持盾者使用其進行格擋時，人物在防禦上獲得 +1 附加成功，並且在反射檢定上獲得 +2DP 器械加值與 1 點附加成功。</p>
 <hr>
 <h2 id="s10-巫師盾牌">巫師盾牌</h2>
-<p>本質：魔幻本質<br>價格：D+1000<br>分類：重盾<br>體積：4<br>描述：某個魔法背景世界中，巫師們爲了提高自己的自保能力而製造的魔法盾牌。<br>武器基礎屬性：武器傷害 2L<br>武器特殊屬性：【格擋】【沉重】</p>
+<p>本質：魔幻本質<br>價格：D+1000<br>分類：重盾<br>體積：4<br>描述：某個魔法背景世界中，巫師們爲了提高自己的自保能力而製造的魔法盾牌。<br>武器基礎屬性：武器傷害 2L<br>武器特殊屬性：<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span><span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span></p>
 <h3 id="s11-魔力支撐">魔力支撐</h3>
 <p>任何情況下，以自由動作支付 3 點魔力，你可以無視力量需求使用此盾牌。效力持續 24 小時。</p>
 <h3 id="s12-神祕護盾">神祕護盾</h3>
 <p>當你使用本盾牌進行格擋時，你可以消耗魔力使本盾牌展開一個魔力護盾。若你白刃技能等級高於神祕學技能等級，則展開護盾消耗 1 點魔力，該護盾額外爲你提供 3 點偏斜防禦。若你的神祕學技能等級高於白刃技能等級，則展開護盾需額外消耗你神祕與白刃的差值，這會使你的護盾除提供額外 3 點偏斜防禦外，還會在你在進行格擋時，使用神祕學替代白刃進行格擋，同時你神祕技能的附加成功也會在格擋中生效。</p>
 <hr>
 <h2 id="s13-波濤之盾">波濤之盾</h2>
-<p>本質：魔幻本質<br>價格：D+1000<br>分類：重盾<br>體積：4<br>描述：這面重鋼盾上附有大海波濤樣式的法術紋路（參考神奈川衝浪圖）。<br>武器基礎屬性：武器傷害 2L<br>武器特殊屬性：【格擋】【沉重】【防彈】</p>
+<p>本質：魔幻本質<br>價格：D+1000<br>分類：重盾<br>體積：4<br>描述：這面重鋼盾上附有大海波濤樣式的法術紋路（參考神奈川衝浪圖）。<br>武器基礎屬性：武器傷害 2L<br>武器特殊屬性：<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span><span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s14-穩如大海">穩如大海</h3>
 <p>你使用此盾牌進行格擋時，額外獲得 6 點盾牌防禦。</p>
 <h3 id="s15-波濤之怒">波濤之怒</h3>
@@ -75,7 +84,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s16-獅咬之盾">獅咬之盾</h2>
 <p>本質：魔幻本質<br>價格：D+1000<br>分類：大盾<br>前提：需求力量 4<br>體積：3<br>描述：這面盾牌的盾面上裝飾着一隻彷彿正在向盾外撲出的雄獅，惟妙惟肖。當握住這面盾牌時，一股勇氣油然而生，彷彿在鼓勵你前去衝鋒陷陣。</p>
 <h3 id="s17-盾牌屬性">盾牌屬性</h3>
-<p>【防彈】</p>
+<p><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s18-勇氣">勇氣</h3>
 <p>持盾者對抗恐懼的檢定中獲得 3DP 的士氣加值。</p>
 <h3 id="s19-不破">不破</h3>
@@ -91,14 +100,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>當你持有玄冥時，你獲得 2 點寒冰抗力，同時你可以在水下呼吸。</p>
 <p>升級：C+2000<br>介紹：烏龜在某種特定的情況下，會脫離凡品，人稱呼它爲玄龜，玄冥現在由綠變黑，材質也越來越堅硬，握着它彷彿有潮汐在你身邊流動。</p>
 <h3 id="s24-盾牌屬性">盾牌屬性</h3>
-<p>【防能量武器】</p>
+<p><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s25-潮汐之龜">潮汐之龜</h3>
 <p>你的寒冰抗力提升至 3 點，並且再獲得 3 點火焰抗力，同時防禦上獲得 6 點偏斜防禦。</p>
 <h3 id="s26-壽之龜">壽之龜</h3>
 <p>只要你持握玄冥，你便獲得了 1 點快速醫療，同時，若你在有活水（小溪，河流，江水，大海等活水處，很明顯自來水管等類似區域雖然也是活水，但是並不可）的地方浸泡自身體積一半以上，則本能力帶來的快速醫療翻倍</p>
 <p>升級：B+4000<br>介紹：龜殼已經開始從黑慢慢變爲土黃，這是玄武的象徵，也是它防禦力的體現，同時它也真正展現了自己，作爲玄武后代的龜殼的可靠防禦。</p>
 <h3 id="s27-盾牌屬性">盾牌屬性</h3>
-<p>【防能量武器】</p>
+<p><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s28-龜御">龜御</h3>
 <p>你計算本盾牌體積相關的能力和數值時，本盾牌視爲增加相當於你耐力附加成功數的體積。</p>
 <h3 id="s29-潮汐之龜">潮汐之龜</h3>
@@ -111,7 +120,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s32-咒縛者大盾">咒縛者大盾</h2>
 <p>本質：魔幻本質<br>價格：C+2000<br>分類：大盾<br>前提：力量 8<br>體積：6<br>描述：過去對抗詛咒者使用的大盾，異常的沉重，或許是希望藉此傳達於詛咒對抗有多麼困難的意義吧。</p>
 <h3 id="s33-盾牌屬性">盾牌屬性</h3>
-<p>【魔法】【擊飛】【威猛】</p>
+<p><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="擊飛" data-v="" role="button" tabindex="0">擊飛</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span></p>
 <h3 id="s34-特大盾">特大盾</h3>
 <p>咒縛者大盾用來格擋時，給予使用者的盾牌加值爲 12 而非 6. 持有者在強韌和意志檢定上獲得等同於自身傳奇力量的內在加值。</p>
 <h3 id="s35-重器">重器</h3>
@@ -120,14 +129,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s36-沉默敕令盾牌">沉默敕令盾牌</h2>
 <p>本質：魔幻本質<br>價格：C+2000<br>分類：大盾<br>前提：需求力量 7<br>體積：6<br>描述：最初的記憶中，諾崇的守護者就在不斷地訴說着幼兒所等待着的榮耀，還有他註定的飛昇之日每人希望得到的恩澤。但也是他們眼看他的技藝並無顯露，前途變得日漸迷茫，虔誠的照料也變成了惡意的怠慢。</p>
 <h3 id="s37-盾牌特殊屬性">盾牌特殊屬性</h3>
-<p>【防彈】【防能量武器】【法術抗力 6 】</p>
+<p><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="法術抗力" data-v="6" role="button" tabindex="0">法術抗力 6</span></p>
 <h3 id="s38-沉默敕令">沉默敕令</h3>
 <p>只要使用者持有這面盾牌，其近戰攻擊在成功命中並造成傷害時便可以與目標進行一次意志對抗，若使用者勝出，則可以使目標陷入“沉默”，持續 1 輪。</p>
 <hr>
 <h2 id="s39-先鋒之盾">先鋒之盾</h2>
 <p>本質：魔幻本質<br>價格：C+2000<br>分類：大盾<br>前提：力量需求 7<br>體積：2<br>描述：這面盾牌以寒鐵鑄成，盾面上刻有猙獰的骷髏浮雕。<br>據說這是諾森德的死亡騎士們衝鋒陷陣時慣用的盾牌，能夠輕鬆擋下任何有威脅的攻擊。</p>
 <h3 id="s40-盾牌屬性">盾牌屬性</h3>
-<p>【防彈】 【防能量武器】</p>
+<p><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span> <span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s41-死亡耐力">死亡耐力</h3>
 <p>持用者的生命上限獲得 2 點提升，並且只要不鬆開此盾，就能獲得 1 點快速醫療。</p>
 <h3 id="s42-巨力格擋">巨力格擋</h3>
@@ -136,7 +145,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s43-光知將軍">光知將軍</h2>
 <p>本質：魔幻本質<br>價格：C+2000<br>分類：大盾<br>前提：需求力量 8<br>體積：4<br>描述：洪荒未分之時，太古神民爲對抗天魔侵擾，曾集合十巫之力，上通神人，下達幽府，融合至上法力，取萬年神龜化龍褪去之背甲，表面有十七枚明珠鑲作北斗、南鬥及周天四柱之圖形。又以朱雀之羽爲火，採扶桑之湯加以淬鍊，成爲無鋒可摧的至堅之盾。</p>
 <h3 id="s44-盾牌屬性">盾牌屬性</h3>
-<p>【防彈】</p>
+<p><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s45-龜甲防禦">龜甲防禦</h3>
 <p>盾上所具的神力將其盾牌防禦提升到 6 ，這意味着，使用本盾牌來格檔時，它會提供 6 點盾牌防禦，而非 4 點盾牌防禦。</p>
 <h3 id="s46-水族精氣">水族精氣</h3>
@@ -161,29 +170,29 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s54-米爾伍德盾牌">米爾伍德盾牌</h2>
 <p>本質：魔幻本質<br>價格：C+2000<br>分類：重盾<br>前提：需求力量 8<br>體積：4<br>描述：米爾伍德騎士使用的寬闊盾牌。</p>
 <h3 id="s55-盾牌屬性">盾牌屬性</h3>
-<p>【防彈】</p>
+<p><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s56-遮蔽範圍">遮蔽範圍</h3>
 <p>當使用盾牌進行格擋時，則可以針對範圍傷害獲得 3DR/- 的傷害減免。</p>
 <h3 id="s57-勇猛之盾">勇猛之盾</h3>
 <p>持有者在持有盾牌時進行衝鋒時其力量和基礎防禦額外獲得其自身力量附加成功數的提升。</p>
 <h3 id="s58-米爾伍德套裝">米爾伍德套裝</h3>
 <p>信奉“靈樹”的米爾伍德騎士的盔甲，很久以前因爲森林的消逝他們進行大規模的遷徙，最終他們在一副寒冷的繪畫中找到了自己的歸屬。<br>當你獲得 1 件米爾伍德式套裝中的一個部件後，你每再收集一件米爾伍德騎士套裝部件，則對你所穿戴的所有米爾伍德式套裝產生如下效果</p>
-<p>盔甲：盔甲防禦提升 1 點。每額外收集 2 套時，封閉提升 1 點，當收集到 3 套時，獲得【防彈】特性，當收集到 6 套時，獲得【防能量武器】特性。</p>
+<p>盔甲：盔甲防禦提升 1 點。每額外收集 2 套時，封閉提升 1 點，當收集到 3 套時，獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性，當收集到 6 套時，獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。</p>
 <h4 id="s59-手套">手套</h4>
 <p>若你持握任何盾牌，在進行格擋時視爲盾牌的體積再 +1 ，若你持握任何武器，在進行攻擊時視爲武器的體積再 +1 。</p>
 <h4 id="s60-長靴">長靴</h4>
 <p>你的基礎移動速度再增加 10 米。</p>
 <h4 id="s61-頭盔">頭盔</h4>
 <p>法術抗力提升 1 點。</p>
-<p>武器：武器傷害提升 1 點，破甲提升 1 點，破魔提升 1 點，當收集到 2 套時，獲得【魔法】特性，當收集到 4 套時，加骰提升 1 級，當收集到 6 套時，獲得【幽冥】特性。</p>
+<p>武器：武器傷害提升 1 點，破甲提升 1 點，破魔提升 1 點，當收集到 2 套時，獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，當收集到 4 套時，加骰提升 1 級，當收集到 6 套時，獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
 <h4 id="s62-盾牌">盾牌</h4>
-<p>抵破甲提升 1 點，當收集到 3 套時，獲得【防彈】特性，當收集到 6 套時，獲得【防能量武器】特性。</p>
+<p>抵破甲提升 1 點，當收集到 3 套時，獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性，當收集到 6 套時，獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。</p>
 <hr>
 <h2 id="s63-黑薔薇之棺">黑薔薇之棺</h2>
 <p>本質：魔幻本質<br>價格：C+2000<br>分類：重盾<br>體積：4<br>描述：在遙遠的過去，賢者的一支在探尋不死之法的道路上走入了歧途。他們偏離了原本的初衷，被名爲“幽靈”的不穩定存在迷住了。<br>雖然有着種種的缺點，但由於沒有肉體，既不會因命盡而死，也很難受外界干涉，單純以物理（？）層面的生存來說，是非常優秀的存在――他們如此認爲。<br>因此，爲了追求以人類之身實現專屬於幽靈的種種長處……“它”誕生了。<br>這是一口一人多高的純黑色棺材，呈琺琅質的偏六邊形，正面銘刻着浪花與荊棘包圍下的薔薇……那份異質的精緻，就好像只爲說明這件物品並非出自人類之手而存在似的。</p>
-<p>武器特殊屬性：【魔法】</p>
+<p>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <h3 id="s64-靈體盾牌">靈體盾牌</h3>
-<p>黑薔薇之棺針對任何形式的接觸都視爲虛體，只有持主能夠正常地觸碰、攜帶與裝備它，它沒有重量，而且提供的盾牌防禦對虛體或靈體同樣有效。黑薔薇之棺可以正常碰觸和影響靈體，虛體，靈體和虛體也可以正常碰觸和影響它，但是這並不視爲黑薔薇之棺擁有【幽冥】特性。</p>
+<p>黑薔薇之棺針對任何形式的接觸都視爲虛體，只有持主能夠正常地觸碰、攜帶與裝備它，它沒有重量，而且提供的盾牌防禦對虛體或靈體同樣有效。黑薔薇之棺可以正常碰觸和影響靈體，虛體，靈體和虛體也可以正常碰觸和影響它，但是這並不視爲黑薔薇之棺擁有<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
 <h3 id="s65-靈體分身">靈體分身</h3>
 <p>持有者在與黑薔薇之棺有所接觸的情況下，可以花費 2 點意志，以一個整輪動作，持有者可以在 10 米 / 風度值內的指定地點創造出自己的虛體分身，持主可以通過虛體分身來看、聽、聞、使用社交技能或基於社交技能的能力，如同本人在場一般。虛體分身視爲具有 5 點 HP ， 5 點防禦的虛體，但不能移動，同時只能存在一個，最長可以持續到本體失去意識爲止或者一場景。</p>
 <h3 id="s66-幽靈摯友">幽靈摯友</h3>
@@ -194,7 +203,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s68-帕爾修斯之盾">帕爾修斯之盾</h2>
 <p>本質：魔幻本質<br>價格：B+4000<br>分類：大盾<br>體積：3<br>描述：此盾由青銅製成，明亮如鏡，英雄帕爾修斯藉助此盾，殺死了可以讓看到其面容者石化的美杜莎。</p>
 <h3 id="s69-盾牌屬性">盾牌屬性</h3>
-<p>【防彈】 【防能量武器】</p>
+<p><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span> <span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s70-精緻盾牌">精緻盾牌</h3>
 <p>盾上所具的魔力以及精妙的打造技術使其盾牌防禦額外提升 6 點，這意味着，使用本盾牌來格檔時，它會提供 9 點盾牌防禦，而非 3 點盾牌防禦。並且，當使用其進行格擋時，人物在防禦上獲得 +3 附加成功。並且在反射檢定中獲得 +3 附加成功。</p>
 <h3 id="s71-視覺免疫">視覺免疫</h3>
@@ -216,7 +225,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s78-羊皮盾">羊皮盾</h2>
 <p>本質：魔幻本質<br>價格：A+6000<br>分類：重盾<br>體積：4<br>描述：此盾由一頭神聖的母羊的羊皮經赫菲斯托斯打造製成 , 是世界上最堅固的盾牌。</p>
 <h3 id="s79-盾牌屬性">盾牌屬性</h3>
-<p>【防彈】【防能量武器】【神兵】</p>
+<p><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s80-羊皮防禦">羊皮防禦</h3>
 <p>盾上所具的魔力使其防禦值額外提升 +11 （亦即，用於格擋時，其提供 +15 盾牌加值而不是 +4 ）。並且當使用其進行格擋時，人物在防禦上獲得 +5 附加成功。</p>
 <h3 id="s81-敏捷防禦">敏捷防禦</h3>
@@ -224,12 +233,12 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s82-能量防禦">能量防禦</h3>
 <p>持用者每輪可以吸收 25 點能量傷害。</p>
 <h3 id="s83-宙斯之力">宙斯之力</h3>
-<p>使用 1 點意志力，以一個標準動作將此盾牌擲向空中，盾牌會化爲烏雲遮住天空，使半徑 100 公里範圍內的天空雷雲密佈。若空氣中含有足夠的水分，則會開始降下雨水。在此範圍內，人物每回合可以以一個迅捷動作，召喚一道傷害 20L 的閃電，打擊你視距範圍內的一個目標，目標反射豁免，本次攻擊擁有【能量武器】特性，使用你的智力 / 風度 + 神祕學（塑能）進行施法檢定，每有一個成功數，目標的反射豁免減少 1DP 。雷雲會一直持續，直到持用者以一個迅捷動作喚回盾牌，或持用者死亡爲止。當盾牌被收回時，天空立即迴歸正常。</p>
+<p>使用 1 點意志力，以一個標準動作將此盾牌擲向空中，盾牌會化爲烏雲遮住天空，使半徑 100 公里範圍內的天空雷雲密佈。若空氣中含有足夠的水分，則會開始降下雨水。在此範圍內，人物每回合可以以一個迅捷動作，召喚一道傷害 20L 的閃電，打擊你視距範圍內的一個目標，目標反射豁免，本次攻擊擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，使用你的智力 / 風度 + 神祕學（塑能）進行施法檢定，每有一個成功數，目標的反射豁免減少 1DP 。雷雲會一直持續，直到持用者以一個迅捷動作喚回盾牌，或持用者死亡爲止。當盾牌被收回時，天空立即迴歸正常。</p>
 <hr>
 <h2 id="s84-紅獅盾">紅獅盾</h2>
 <p>本質：魔幻本質<br>價格：A+6000<br>分類：重盾<br>描述：此盾乃聖誕老人贈予至高王彼得之物，堅不可摧。</p>
 <h3 id="s85-盾牌屬性">盾牌屬性</h3>
-<p>【防彈】【防能量武器】【神兵】</p>
+<p><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s86-紅獅防禦">紅獅防禦</h3>
 <p>盾上所具的魔力使其防禦值額外提升 +16 （亦即，用於格擋時，其提供 +20 盾牌加值而不是 +4 ）。並且當使用其進行格擋時，人物在防禦上獲得 +5 附加成功。</p>
 <h3 id="s87-能量防護">能量防護</h3>
@@ -237,6 +246,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s88-勝利象徵">勝利象徵</h3>
 <p>只要持用者驕傲地將此盾展示在外，任何可以感知到盾牌的、位於同一場景的盟友，就在所有主動進行的檢定上獲得 +10DP 士氣加值。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

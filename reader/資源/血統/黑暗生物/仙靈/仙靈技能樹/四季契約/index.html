@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -132,6 +141,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>威力值：10<br>施展時間：標準動作<br>消耗：7 點魔力<br>成分：語言，姿勢<br>射程：以自身爲中心<br>目標：所有目標<br>範圍：風度值 *50 米半徑<br>持續：一個場景<br>描述：冰雪會潔淨大地，洗滌萬物的傷痛；冰雪也會肆虐大地，摧殘萬物的生命。冬之教徒在歌聲中詠唱冰雪的聖潔，詠唱冰雪的嚴厲。<br>效果：在你的盟友眼中，雪花伴着空靈的歌聲緩緩飄下，輕柔地滌淨身上的血污和瘀青。你進行施法檢定，每 1 個成功都可以移除範圍內所有友方目標的 1 點嚴重傷害或衝擊傷害，並使範圍內的所有盟友在持續內每輪進行的一個檢定時獲得 1DP 士氣加值；<br>在敵人眼中，風雪夾雜着冰渣吹打着他們，劃破他們的血肉、讓他們痛苦難忍。你進行施法檢定，持續時間內，範圍內除你以外所有敵對目標受到成功數的麻痹點數與疲乏點數，耐力或決心（取高）豁免。由於此契約是利用寒冷的力量凍結對方，因此受影響者的每 1 點寒冷抗力可以抵消 1 點麻痹與疲乏減值。</p>
 <h2 id="s50-5-級-嚴寒的國度">5 級：嚴寒的國度</h2>
 <p>威力值：16<br>施展時間：標準動作<br>消耗：9 點魔力<br>成分：語言，姿勢<br>射程：以自身爲中心<br>目標：所有目標<br>範圍：風度值 *100 米半徑<br>持續：一場恐怖片<br>描述：在北風吹拂下，長冬籠罩大地，萬物蕭瑟。契約檢定的每 1 個成功數都可以使區域內的氣溫下降 5 攝氏度，最低下降到零下 50 攝氏度。只要氣溫下降到零攝氏度以下，暴風雪就會開始在區域內肆虐，令區域內增加 3 英尺厚的積雪。在此區域內，所有對寒冷沒有抗力的生物都會變得脆弱，最大生命值上限減少等同於仙靈風度值一半的數量，可能會因此而死；此外，在此區域內仙靈所使用的任何其他冬教契約獲得相當於威力值的附加成功。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

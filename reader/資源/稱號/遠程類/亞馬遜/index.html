@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -52,9 +61,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s6-C級">C級</h2>
 <p>價格：C+2000<br>技能樹：開啓亞馬遜C級技能樹<br>特性：穿透（雙特性）、致命打擊（雙特性）</p>
 <h3 id="s7-穿透">穿透</h3>
-<p>：當你使用弓箭或弩進行遠程攻擊，或使用具備【長柄武器】特性的武器進行攻擊時，該次攻擊獲得【貫穿】特性，若已具備【貫穿】特性，則改爲獲得2個附加成功。</p>
+<p>：當你使用弓箭或弩進行遠程攻擊，或使用具備<span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span>特性的武器進行攻擊時，該次攻擊獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性，若已具備<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性，則改爲獲得2個附加成功。</p>
 <h3 id="s8-致命打擊">致命打擊</h3>
-<p>當你使用弓箭或弩進行遠程攻擊，或使用具備【長柄武器】特性的武器進行攻擊時，若該次攻擊成功造成傷害，則你可以進行一次1D10檢定，若結果爲10，則本次傷害在計算目標的傷害減免等能力後，傷害翻倍，這個檢定不是機運檢定，也無法被重投或任何其他能力影響。</p>
+<p>當你使用弓箭或弩進行遠程攻擊，或使用具備<span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span>特性的武器進行攻擊時，若該次攻擊成功造成傷害，則你可以進行一次1D10檢定，若結果爲10，則本次傷害在計算目標的傷害減免等能力後，傷害翻倍，這個檢定不是機運檢定，也無法被重投或任何其他能力影響。</p>
 <h3 id="s9-D級亞馬遜技能樹">D級亞馬遜技能樹</h3>
 <h4 id="s10-魔法箭">魔法箭</h4>
 <p>價格：D+500<br>動作：標準動作<br>能耗：1點魔力<br>射程：射擊射程<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：射出一束魔力束，對目標造成額外傷害，不會消耗箭矢。<br>效果：你進行一次遠程攻擊檢定，本次攻擊不會消耗箭矢或者弩矢，但是你依然要使用弓箭或者弩纔可以進行攻擊。<br>本次攻擊檢定獲得4DP招式加值與2個附加成功，若成功命中，則額外對目標造成相當於稱號等級*2點純能量嚴重傷害。</p>
@@ -63,28 +72,74 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s12-寒冰箭">寒冰箭</h6>
 <p>價格：D+500<br>動作：標準動作<br>能耗：1點魔力<br>射程：射擊射程<br>目標：一個目標<br>範圍：無<br>持續：傳奇決心與傳奇沉着之和/輪<br>描述：在箭矢或者弩矢上附加了冰凍傷害和減速效果。<br>效果：你以弓箭或者弩進行一次遠程攻擊檢定，你可以將本次攻擊造成的傷害轉爲寒冰傷害。若成功造成傷害，則對目標造成相當於傷害值一半的凍結點數，不可疊加，強韌豁免。<br>研發：你花費12XP獲得極凍箭：你在使用寒冰箭時，造成的凍結點數可以疊加。<br>研發：你花費12XP獲得凍結箭：你在使用寒冰箭時，若成功對目標造成凍結點數，則對以目標爲中心，其體積/米半徑範圍內的所有目標造成相當於你造成凍結點數的凍結點數，強韌豁免。</p>
 <h6 id="s13-內導箭">內導箭</h6>
-<p>價格：D+500<br>動作：標準動作<br>能耗：無<br>射程：射擊射程<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：自動追蹤目標，一定命中。<br>效果：你使用弓箭或者弩進行一次遠程射擊攻擊，本次攻擊獲得【自動制導】和【追蹤】特性。<br>增幅：若你花費1點意志力，則無需動作，包含在其他的弓箭攻擊動作中。</p>
+<p>價格：D+500<br>動作：標準動作<br>能耗：無<br>射程：射擊射程<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：自動追蹤目標，一定命中。<br>效果：你使用弓箭或者弩進行一次遠程射擊攻擊，本次攻擊獲得<span class="tref" data-t="自動制導" data-v="" role="button" tabindex="0">自動制導</span>和<span class="tref" data-t="追蹤" data-v="" role="button" tabindex="0">追蹤</span>特性。<br>增幅：若你花費1點意志力，則無需動作，包含在其他的弓箭攻擊動作中。</p>
 <h6 id="s14-多重箭">多重箭</h6>
 <p>價格：D+500<br>動作：標準動作<br>價格：X點魔力<br>射程：射擊射程<br>目標：見下<br>範圍：無<br>持續：立即<br>描述：一支分成多支射出的魔法般的箭矢或者弩矢。<br>效果：你使用弓箭或者弩進行一次遠程射擊攻擊，該次攻擊可以同時攻擊相當於你弓箭技能等級/個目標，不可對同一個目標發動多次攻擊，同一個目標也無法多次受到能夠造成範圍傷害的能力（如連射）所波及。<br>X爲你攻擊的目標數。</p>
 <p>增幅：若你花費1點意志力，則無需動作，包含在其他的弓箭攻擊動作中。</p>
 <h6 id="s15-戮刺">戮刺</h6>
-<p>價格：D+500<br>動作：標準動作<br>能耗：1點魔力<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：用標槍和長矛類武器多次連續攻擊敵人。<br>效果：你只有使用擁有【長柄武器】特性的武器纔可以發動本技能。<br>你進行一次近戰攻擊，本次攻擊檢定你可以降低最多X點傷害上限，每以此法降低1點傷害上限，你該次攻擊便獲得3DP增強加值。<br>X等同於你的（傳奇力量+傳奇敏捷+本稱號等級）*2。</p>
+<p>價格：D+500<br>動作：標準動作<br>能耗：1點魔力<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：用標槍和長矛類武器多次連續攻擊敵人。<br>效果：你只有使用擁有<span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span>特性的武器纔可以發動本技能。<br>你進行一次近戰攻擊，本次攻擊檢定你可以降低最多X點傷害上限，每以此法降低1點傷害上限，你該次攻擊便獲得3DP增強加值。<br>X等同於你的（傳奇力量+傳奇敏捷+本稱號等級）*2。</p>
 <p>研發：你花費9XP獲得刺爆：若ST開放物品破壞規則，則你每使用本能力對目標造成2點傷害，便可以對目標當前持握的所有武器分別造成1點不可避免的結構值傷害。</p>
 <h6 id="s16-擊退">擊退</h6>
-<p>價格：D+500<br>動作：標準動作<br>射程：觸及<br>目標：見下<br>範圍：無<br>持續：立即<br>描述：同時攻擊所有的附近目標。<br>效果：你只有使用擁有【長柄武器】特性的武器纔可以發動本技能。<br>你對你觸及範圍內的所有你選擇的目標分別發動一次近戰攻擊。</p>
+<p>價格：D+500<br>動作：標準動作<br>射程：觸及<br>目標：見下<br>範圍：無<br>持續：立即<br>描述：同時攻擊所有的附近目標。<br>效果：你只有使用擁有<span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span>特性的武器纔可以發動本技能。<br>你對你觸及範圍內的所有你選擇的目標分別發動一次近戰攻擊。</p>
 <h6 id="s17-威力一擊">威力一擊</h6>
-<p>價格：D+500<br>動作：標準動作<br>能耗：1點魔力<br>射程：觸及<br>目標：見下<br>範圍：無<br>持續：立即<br>描述：使用標槍或者長矛武器時附加雷電傷害。<br>效果：你只有使用擁有【長柄武器】特性的武器纔可以發動本技能。<br>你進行一次近戰攻擊檢定，你可以將本次攻擊造成的傷害轉爲雷電傷害。若如此做，則你若成功命中，額外對目標造成相當於你稱號等級*2點雷電嚴重傷害。</p>
+<p>價格：D+500<br>動作：標準動作<br>能耗：1點魔力<br>射程：觸及<br>目標：見下<br>範圍：無<br>持續：立即<br>描述：使用標槍或者長矛武器時附加雷電傷害。<br>效果：你只有使用擁有<span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span>特性的武器纔可以發動本技能。<br>你進行一次近戰攻擊檢定，你可以將本次攻擊造成的傷害轉爲雷電傷害。若如此做，則你若成功命中，額外對目標造成相當於你稱號等級*2點雷電嚴重傷害。</p>
 <p>研發：你花費11XP獲得充能一擊：你在使用威力一擊時，若你命中，則你可以對目標額外發射相當於你傳奇力量/個雷電球，每個雷電球對目標造成相當於你稱號等級/點雷電嚴重傷害。<br>研發：你花費11XP獲得閃電攻擊：你在使用威力一擊時，若你成功造成雷電傷害，則對以目標爲中心，其體積/米半徑範圍內除目標以外的所有敵人造成相當於你造成的雷電傷害/點範圍雷電嚴重傷害，反射豁免。</p>
 <h6 id="s18-閃電球">閃電球</h6>
-<p>價格：D+500<br>動作：標準動作<br>能耗：1點魔力<br>射程：觸及<br>目標：見下<br>範圍：無<br>持續：立即<br>描述：擲出的標槍變爲閃電球。<br>被動：你所持有的具【長柄武器】特性的武器獲得【重投擲武器】特性。<br>效果：你只有使用擁有【長柄武器】特性的武器纔可以發動本技能。<br>你進行一次投擲攻擊，你可以將本次攻擊造成的傷害轉爲雷電傷害，若如此做，則你若成功命中，額外對目標造成相當於你稱號等級/點雷電嚴重傷害。</p>
+<p>價格：D+500<br>動作：標準動作<br>能耗：1點魔力<br>射程：觸及<br>目標：見下<br>範圍：無<br>持續：立即<br>描述：擲出的標槍變爲閃電球。<br>被動：你所持有的具<span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span>特性的武器獲得<span class="tref" data-t="重投擲武器" data-v="" role="button" tabindex="0">重投擲武器</span>特性。<br>效果：你只有使用擁有<span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span>特性的武器纔可以發動本技能。<br>你進行一次投擲攻擊，你可以將本次攻擊造成的傷害轉爲雷電傷害，若如此做，則你若成功命中，額外對目標造成相當於你稱號等級/點雷電嚴重傷害。</p>
 <h6 id="s19-毒槍">毒槍</h6>
-<p>價格：D+500<br>動作：標準動作<br>能耗：1點魔力<br>射程：見下<br>目標：見下<br>範圍：見下<br>持續：神祕學等級/輪<br>描述：標槍會魔法般地留下毒氣雲霧。<br>效果：你只有使用擁有【長柄武器】特性的武器纔可以發動本技能。<br>你進行一次近戰攻擊，無論命中與否，則你立即在以目標爲中心，半徑20米的範圍內召喚一片毒雲，你自己不受毒雲影響。所有處於毒雲中的目標，每輪行動開始時受到相當於你稱號等級*3點嚴重傷害，這是一個D級毒素效果。</p>
+<p>價格：D+500<br>動作：標準動作<br>能耗：1點魔力<br>射程：見下<br>目標：見下<br>範圍：見下<br>持續：神祕學等級/輪<br>描述：標槍會魔法般地留下毒氣雲霧。<br>效果：你只有使用擁有<span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span>特性的武器纔可以發動本技能。<br>你進行一次近戰攻擊，無論命中與否，則你立即在以目標爲中心，半徑20米的範圍內召喚一片毒雲，你自己不受毒雲影響。所有處於毒雲中的目標，每輪行動開始時受到相當於你稱號等級*3點嚴重傷害，這是一個D級毒素效果。</p>
 <p>研發：你花費11XP獲得瘟疫標槍：此時“毒槍”效果中的“你進行一次近戰攻擊”改爲“你進行一次近戰攻擊或者遠程投擲攻擊”。</p>
 <h3 id="s20-C級亞馬遜技能樹">C級亞馬遜技能樹</h3>
 <h4 id="s21-誘餌">誘餌</h4>
 <p>價格：C+1000<br>動作：標準動作<br>能耗：3點魔力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：傳奇決心與傳奇沉着之和/輪<br>效果：你召喚出來一個分身。<br>你的分身擁有本體的所有能力，由你控制，分身召喚時的狀態與你自身相同（生命值等，只計算角色身上的惡性部分），若你身上擁有有持續時間的效果，分身不繼承這些效果，若分身消耗任何能量池，則消耗的爲本體的。<br>針對有消耗次數的能力，分身與本體共佔次數上限，同時分身的裝備都是通過精神力投影的，這些物品的被動效果已經在分身上體現，無法穿脫，所有消耗點數或者消耗能量無法使用，由於消耗品無法被投影，所以召喚出的分身無法繼承，持有，使用和複製消耗品，分身無法使用主神手錶的任何功能（包括插件），同時分身也無法啓動任何主動消耗動作的技能（招式，技藝，法術等）。<br>分身在召喚出來後可以立即獲得一個標準動作，分身只有一條惡性生命槽，若生命值被打滿直接死亡，對分身造成的任何傷害皆爲惡性傷害。分身有自己的迅捷動作，移動動作與標準動作。當分身施展任何擁有持續時間的能力時，當分身消失時，這些能力立即結束。當分身攻擊時，分身無法造成任何意義上的傷害，分身施展的任何能力，也無法造成任何影響。<br>分身死亡，消失，驅散等情況下，不會觸發任何死亡才能觸發的能力，哪怕該能力爲被動能力。</p>
 <h5 id="s22-慢速箭">慢速箭</h5>
 <p>價格：C+1000<br>動作：標準動作<br>能耗：3點魔力<br>射程：射擊射程<br>目標：一個目標<br>範圍：無<br>持續：傳奇決心與傳奇沉着之和/輪<br>描述：使附近對手高亮，並降低他們射擊攻擊速度。<br>效果：你使用弓箭或者弩進行一次遠程射擊攻擊，若成功命中，不造成傷害，改爲以下效果：<br>接下來持續時間內，目標始終處於高亮狀態。這意味着，在黑暗中目標會持續發光，照亮其體積/米周圍的環境，並且若其處於隱形或者類似效果時，該位置依然會發光，可以使任何目標對其模糊定位。<br>同時，目標在持續時間內，其進行遠程攻擊時所需的動作提升1級（迅捷――移動――標準――整輪），整輪動作纔可以施展的遠程攻擊不受影響。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

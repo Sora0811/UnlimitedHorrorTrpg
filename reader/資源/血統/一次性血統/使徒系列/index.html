@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -66,11 +75,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s12-使徒之軀">使徒之軀</h3>
 <p>破損的身軀會長出綠色的組織，你獲得 2 點再生。並且從手心和肘部伸出閃爍的光束矛，從頭上的面具發射出的粒子炮，在命中目標後會爆發出十字型的光。</p>
 <h2 id="s13-光束矛">光束矛</h2>
-<p>分類：長矛<br>武器基本屬性：武器傷害 11L ，破甲 4 ，破魔 4<br>武器特殊屬性：【魔法】【長柄武器】</p>
+<p>分類：長矛<br>武器基本屬性：武器傷害 11L ，破甲 4 ，破魔 4<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span></p>
 <h3 id="s14-物品剋星">物品剋星</h3>
 <p>使用本武器進行攻擊時，額外忽略 8 點硬度。</p>
 <h2 id="s15-粒子炮">粒子炮</h2>
-<p>分類：步槍<br>武器基本屬性：武器傷害 13L ，破甲 4 ，【 9 加骰】，基本射程 100 米<br>武器特殊屬性：【能量武器】</p>
+<p>分類：步槍<br>武器基本屬性：武器傷害 13L ，破甲 4 ，【 9 加骰】，基本射程 100 米<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span></p>
 <h3 id="s16-射擊間隔">射擊間隔</h3>
 <p>使用本武器進行攻擊一次後，必須間隔 2 輪後才能繼續攻擊。</p>
 <p>重武器：攻擊的 目標體積每比 10 小 1 ，則減少 1DP 。</p>
@@ -82,7 +91,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s19-水母體">水母體</h3>
 <p>你的水母頭可以產生懸浮場，你獲得在平面上 5 米永久懸浮的能力，你的基礎移動速度翻倍。<br>同時你獲得兩條粉紅色的小觸手，名叫高速震鞭，戰鬥狀態會瞬間進行高頻震動。</p>
 <h2 id="s20-高速震鞭">高速震鞭</h2>
-<p>分類：鞭<br>武器基本屬性：武器傷害 12L ，破甲 8 ，【 8 加骰】<br>武器特殊屬性：【魔法】</p>
+<p>分類：鞭<br>武器基本屬性：武器傷害 12L ，破甲 8 ，【 8 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <h3 id="s21-觸手">觸手</h3>
 <p>使用本武器攻擊時，你的觸及增加 10 米。</p>
 <h3 id="s22-高速震動">高速震動</h3>
@@ -97,13 +106,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s26-加粒子炮">加粒子炮</h3>
 <p>小衛星變爲五角星形狀，能射出最強的加粒子炮。</p>
 <h2 id="s27-鑽頭">鑽頭</h2>
-<p>分類：無<br>武器基本屬性：武器傷害 15L ，破甲 15 ，【 8 加骰】<br>武器特殊屬性：【魔法】</p>
+<p>分類：無<br>武器基本屬性：武器傷害 15L ，破甲 15 ，【 8 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <h3 id="s28-物品剋星">物品剋星</h3>
 <p>使用本武器進行攻擊時，額外忽略 10 點硬度。</p>
 <h3 id="s29-肉搏武器">肉搏武器</h3>
 <p>使用本武器進行的攻擊檢定使用肉搏技能。但是由於其位置不適合攻擊，所以攻擊檢定承受失去 2 個成功。</p>
 <h2 id="s30-加粒子炮">加粒子炮</h2>
-<p>分類：步槍<br>武器基本屬性：武器傷害 30L ，破甲 8 ，【 9 加骰】，基本射程 2000 米<br>武器特殊屬性：【能量武器】<br>重武器：攻擊的 目標體積每比 10 小 1 ，則減少 1DP 。</p>
+<p>分類：步槍<br>武器基本屬性：武器傷害 30L ，破甲 8 ，【 9 加骰】，基本射程 2000 米<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><br>重武器：攻擊的 目標體積每比 10 小 1 ，則減少 1DP 。</p>
 <h3 id="s31-無限能源">無限能源</h3>
 <p>由於 S2 機關的存在，本武器視爲無限能源，無需供能。</p>
 <h3 id="s32-自主防禦">自主防禦</h3>
@@ -121,7 +130,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s37-粒子炮">粒子炮</h3>
 <p>從頭上的面具發射出的粒子炮，在命中目標後會爆發出十字型的光。</p>
 <h2 id="s38-粒子炮">粒子炮</h2>
-<p>分類：步槍<br>武器基本屬性：武器傷害 15L ，破甲 6 ，【 9 加骰】，基本射程 200 米<br>武器特殊屬性：【能量武器】</p>
+<p>分類：步槍<br>武器基本屬性：武器傷害 15L ，破甲 6 ，【 9 加骰】，基本射程 200 米<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span></p>
 <h3 id="s39-射擊間隔">射擊間隔</h3>
 <p>使用本武器進行攻擊一次後，必須間隔 2 輪後才能繼續攻擊。</p>
 <p>重武器：攻擊的 目標體積每比 10 小 1 ，則減少 1DP 。</p>
@@ -195,7 +204,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s62-天生裝甲">天生裝甲</h3>
 <p>你擁有結實的外套</p>
 <h2 id="s63-力天使外衣">力天使外衣</h2>
-<p>分類：輕甲<br>盔甲基本屬性：盔甲防禦 18/18<br>盔甲特殊屬性：【防彈】【防能量武器】</p>
+<p>分類：輕甲<br>盔甲基本屬性：盔甲防禦 18/18<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s64-超級防護">超級防護</h3>
 <p>穿戴者獲得 4 點全能量抗力。</p>
 <h3 id="s65-範圍抵消">範圍抵消</h3>
@@ -205,11 +214,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s67-使徒武裝">使徒武裝</h3>
 <p>你可以從雙眼發射的強化粒子炮，雖然射程不如雷天使，但傷害卻足可媲美。你還可以從翅膀快速彈射出硬化的繃帶，在敵人沒反應時就將其切斷。</p>
 <h2 id="s68-強化粒子炮">強化粒子炮</h2>
-<p>分類：步槍<br>武器基本屬性：武器傷害 18L ，破甲 4 ，破魔 4 ，【 9 加骰】，基本射程 500 米<br>武器特殊屬性：【能量武器】【貫穿】</p>
+<p>分類：步槍<br>武器基本屬性：武器傷害 18L ，破甲 4 ，破魔 4 ，【 9 加骰】，基本射程 500 米<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span></p>
 <h3 id="s69-無限能源">無限能源</h3>
 <p>由於 S2 機關的存在，本武器視爲無限能源，無需供能。</p>
 <h2 id="s70-繃帶">繃帶</h2>
-<p>分類：鞭<br>武器基本屬性：武器傷害 15L ，破甲 6 ，觸及 10 米<br>武器特殊屬性：【魔法】</p>
+<p>分類：鞭<br>武器基本屬性：武器傷害 15L ，破甲 6 ，觸及 10 米<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <h3 id="s71-高速">高速</h3>
 <p>使用本武器進行攻擊時，獲得 8 點高速。</p>
 <hr>
@@ -226,6 +235,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：A+7200<br>屬性：敏捷 +3 感知 +3 決心 +3 沉着 +3<br>特性：AT 力場（雙特性）， S2 機關，自由意志（三特性）<br>技能樹：無<br>描述：植入後後外型會稍微改變，頭髮變白，外型更加俊美。擁有自由意識的使徒。渚薰被捏着時說過，自由就是不能選擇如何生，但能選擇如何死。羅傑 ·史密斯在最終談判時說過，自由，就是一個人在下雨的時候選擇不打傘，在雨中漫步。頭翅無數次說過，自由，就是等你一萬兩千年，再過八千年也不改變。<br>特殊：一次性血統，額外獲得 2 個特性，由於沒有技能樹額外獲得 1 個特性。</p>
 <h3 id="s76-自由天使">自由天使</h3>
 <p>你代表了自由。你免疫環境效果，環境減值和環境影響。糾纏，疲勞等會降低你基礎移動速度的不良狀態或者類似效果你全部免疫。你獲得與基礎移動速度相同的飛行能力，機動性完美；除非你願意，沒有東西可以擒抱到你，你免疫擒抱，摔絆，失速；你免疫任何心靈效果，這個免疫在對抗上視爲 A 級；你可以自由的喜歡任何人，連沒有人都不能阻止。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

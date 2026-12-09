@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -74,12 +83,12 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：D+500<br>動作：見下<br>能耗：無<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一個場景<br>描述：你，閃亮登場。<br>效果：每場景一次，當開始投擲先攻時，你可以透支你第一輪的移動動作，之後擺出一個屬於你的獨特姿勢（比如抖動斗篷，摘下墨鏡等，具體由你自己決定，但這一行爲本身不可以帶來任何實際效果。），之後你在所有檢定上獲得等同於本血統等級的表現加值，持續一個場景。<br>鑽頭是你的靈魂！</p>
 <p>價格：D+500<br>動作：迅捷動作<br>能耗：1 點螺旋力<br>射程：無<br>目標：你正在駕駛的戰鬥機器人<br>範圍：無<br>持續：一個場景<br>描述：無<br>效果：本招式可以且僅能在你駕駛戰鬥機器人時施展。<br>你選定目標其中一條四肢或頭部，之後根據你的選擇，目標的手、腳或額頭會長出一個鑽頭，鑽頭視爲近戰白刃武器，但免疫武器擊落，持續一個場景，其具體屬性如下：</p>
 <h4 id="s17-鑽頭">鑽頭</h4>
-<p>分類：異種武器（鑽頭）<br>體積：等同於你的傳奇決心 *2<br>描述：無<br>武器基本屬性：武器傷害等同於你的傳奇決心 *2L+2L<br>武器特殊屬性：【貫穿】</p>
+<p>分類：異種武器（鑽頭）<br>體積：等同於你的傳奇決心 *2<br>描述：無<br>武器基本屬性：武器傷害等同於你的傳奇決心 *2L+2L<br>武器特殊屬性：<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span></p>
 <h4 id="s18-這是鑽頭">這是鑽頭</h4>
 <p>該武器獲得等同於你傳奇決心的破甲與破魔。</p>
 <h4 id="s19-螺旋認證">螺旋認證</h4>
 <p>當駕駛者沒有螺旋族血統時，本鑽頭會立刻消失。<br>突破天際！</p>
-<p>價格：D+500<br>動作：自由動作<br>能耗：1 點螺旋力<br>射程：無<br>目標：你當前駕駛的機械類載具<br>範圍：無<br>持續：立即<br>描述：無<br>效果：本招式可以且僅能在你駕駛機械類載具時施展。<br>每輪一次，當你駕駛機械類載具進行近戰攻擊時，可以花費自由動作支付 1 點螺旋力，使該次攻擊增加等同於你傳奇決心 *2 點【破甲】，並獲得【貫穿】特性，若該次攻擊已具備【貫穿】特性，則改爲獲得 4DP 招式加值。</p>
+<p>價格：D+500<br>動作：自由動作<br>能耗：1 點螺旋力<br>射程：無<br>目標：你當前駕駛的機械類載具<br>範圍：無<br>持續：立即<br>描述：無<br>效果：本招式可以且僅能在你駕駛機械類載具時施展。<br>每輪一次，當你駕駛機械類載具進行近戰攻擊時，可以花費自由動作支付 1 點螺旋力，使該次攻擊增加等同於你傳奇決心 *2 點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>，並獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性，若該次攻擊已具備<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性，則改爲獲得 4DP 招式加值。</p>
 <p>增幅：在施展本招式時，你可以額外支付不超過本血統等級 *2 點螺旋力，每額外支付 1 點螺旋力，你該次攻擊便可忽略目標 1 點硬度。</p>
 <h5 id="s20-螺旋增強">螺旋增強</h5>
 <p>價格：D+500<br>動作：自由動作<br>能耗：見下<br>射程：無<br>目標：見下<br>範圍：無<br>持續：立即<br>描述：無<br>效果：每輪一次，當你操控機械類載具進行近戰攻擊時，可以花費自由動作支付不超過本血統等級 *1 點螺旋力，每支付 1 點螺旋力便可使該次攻擊的武器傷害提升 2L</p>
@@ -89,6 +98,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：C+1000<br>動作：被動<br>效果：你主動打開基因鎖所需要的 XP 減半，同時當你駕駛機械類載具進行近戰攻擊之前或之後，你可以花費迅捷動作移動不超過你決心值的距離，並且該次攻擊獲得【 9 加骰】。<br>螺旋維修</p>
 <p>價格：C+1000<br>動作：移動動作<br>能耗：見下<br>射程：無<br>目標：你當前駕駛的機械類載具<br>範圍：無<br>持續：立即<br>描述：無<br>效果：每輪一次，你可以花費移動動作支付不超過本血統等級 *1 點螺旋力，每支付 1 點螺旋力便可爲你當前正在駕駛的機械類載具恢復 5 點結構值。<br>增幅：你每有 1 點傳奇決心，便可以在施展本能力時額外支付 1 點螺旋力，這不會記入該次可支付的螺旋力上限。<br>螺旋強化</p>
 <p>價格：C+1000<br>動作：迅捷動作<br>能耗：3 點螺旋力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一個場景<br>描述：無<br>效果：你可以花費迅捷動作支付 3 點螺旋力，之後在效果持續期間你可以在生理系屬性上皆獲得 2 點內在加值。<br>增幅：你每有 1 個傳奇決心，便可以在施展本能力時額外支付 3 點螺旋力，之後效果持續期間你可以在生理系屬性上再獲得 1 點內在加值。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

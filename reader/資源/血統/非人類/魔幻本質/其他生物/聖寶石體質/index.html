@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -49,7 +58,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s5-C-級-聖寶石移植">C 級：聖寶石移植</h2>
 <p>屬性：智力 +3 ，風度 +2 ，感知 +1<br>特性：聖寶石顯現，聖寶石護身，音波敏感（正負特性），提升 - 魔力提升<br>技能樹：無<br>描述：聖寶石的細碎晶體植入你的體內，取代了你的少量血肉。這進一步強化了你的變化。你可以用晶化的部位攻擊敵人，也可以將傷口處的血肉寶石化，從而使從傷口進入體內的異物質被凝固在寶石中。你可以選擇讓這些寶石化作折射七彩光芒的煙塵而崩碎，令毒質無法浸染你的身體。<br>特殊：由於沒有技能樹，額外獲得 1 個特性。</p>
 <h3 id="s6-聖寶石顯現">聖寶石顯現</h3>
-<p>你能夠發射聖寶石光線，花費一個標準動作，使用智力 + 神祕學（塑能）進行一次遠程攻擊檢定，這次攻擊射程等同於你的風度值 *1 米，擁有【能量武器】特性，造成光能嚴重傷害，傷害上限爲你的智力 + 神祕學技能。</p>
+<p>你能夠發射聖寶石光線，花費一個標準動作，使用智力 + 神祕學（塑能）進行一次遠程攻擊檢定，這次攻擊射程等同於你的風度值 *1 米，擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，造成光能嚴重傷害，傷害上限爲你的智力 + 神祕學技能。</p>
 <h3 id="s7-聖寶石護身">聖寶石護身</h3>
 <p>你免疫 C 級以下的疾病與毒素效果。</p>
 <h3 id="s8-音波敏感">音波敏感</h3>
@@ -63,7 +72,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s12-提升-聖寶石護身">提升 - 聖寶石護身</h3>
 <p>當你受到任何毒素與疾病效果或是試圖侵入你體內的寄生體（如異形幼崽等，具體可由 ST 裁定）影響時，你可以對自己造成等同於該效果的支線等級之和（ D1C3B5A7S9 ） *2 點惡性傷害，之後免受該效果影響，這無需動作。這在視覺效果上表現爲你以將細胞晶化並崩碎的方式來祛除侵入你體內的病毒與寄生物。</p>
 <h3 id="s13-提升-聖寶石顯現">提升 - 聖寶石顯現</h3>
-<p>你能夠發射聖寶石光線，花費一個標準動作，使用智力 + 神祕學 + 武器傷害進行一次遠程攻擊檢定，武器傷害等同於本血統等級 <em>2L ，這次攻擊射程等同於你的風度值 </em>10 米，擁有【能量武器】特性，造成光能嚴重傷害，傷害上限爲你的智力 + 神祕學 + 武器傷害。你可以額外支付魔力值強化這次攻擊，每額外支付 1 點魔力值，便可以使該次攻擊的武器傷害提升 1 點，你爲此支付的魔力值上限等同於你的血統等級。本特性代替 C 級同名特性。</p>
+<p>你能夠發射聖寶石光線，花費一個標準動作，使用智力 + 神祕學 + 武器傷害進行一次遠程攻擊檢定，武器傷害等同於本血統等級 <em>2L ，這次攻擊射程等同於你的風度值 </em>10 米，擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，造成光能嚴重傷害，傷害上限爲你的智力 + 神祕學 + 武器傷害。你可以額外支付魔力值強化這次攻擊，每額外支付 1 點魔力值，便可以使該次攻擊的武器傷害提升 1 點，你爲此支付的魔力值上限等同於你的血統等級。本特性代替 C 級同名特性。</p>
 <h3 id="s14-提升-魔力提升">提升 - 魔力提升</h3>
 <p>你的魔力池上限再增加2 0 點。</p>
 <h2 id="s15-A-級-聖寶石身軀">A 級：聖寶石身軀</h2>
@@ -84,6 +93,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你獲得 16 點全傷害吸收。</p>
 <h3 id="s23-提升-片刻預知">提升 - 片刻預知</h3>
 <p>你在防禦上增加等同於你感知值的洞察加值。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

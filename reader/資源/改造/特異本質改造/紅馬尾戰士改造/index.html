@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -50,7 +59,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你消耗1點屬性力並以一個移動動作大喊“TAIL ON！” 通過和適格者自身的雙馬尾屬性同步後啓動，生成空想裝甲Tail Gear，並在一瞬間完成穿戴，變身持續一個場景或者10分鐘取低。空想裝甲會具限到你的身上，你獲得這樣一件盔甲：</p>
 <h4 id="s6-空想裝甲">空想裝甲</h4>
 <p>分類：輕甲<br>描述：由有着強大雙馬尾屬性的適格者啓動空想手環後生成的戰鬥用裝甲，能夠與穿戴着的心靈相呼應實現強化是其最大的優點。爲了和總數不明的屬性異型進行長期戰鬥，而在低負荷高戰鬥力的設計思想下誕生的產物，是一項禁忌的技術。<br>空想裝甲在形態轉換前是一個圓形的體積爲1的手環，戴在你的右手腕上，具備改造等級*5點硬度，支線等級等同改造等級，若其在着裝前被擊破，則可以通過造物規則下的維修物品或者在主神處一次性支付五百分的方式進行修理。</p>
-<p>盔甲基本屬性：盔甲防禦4/4<br>盔甲特殊屬性：【認主】【防彈】</p>
+<p>盔甲基本屬性：盔甲防禦4/4<br>盔甲特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s7-唯想願景">唯想願景</h3>
 <p>你的風度屬性和決心屬性分別獲得1點器械加值。</p>
 <h3 id="s8-雙馬尾的女神">雙馬尾的女神</h3>
@@ -60,7 +69,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s10-爆炎聖劍">爆炎聖劍</h3>
 <p>空想裝甲Tail Gear擁有一把專屬武器，炎之劍――爆炎，當你變身成爲紅馬尾戰士時，爆炎聖劍同樣會出現在你的手中。</p>
 <h4 id="s11-爆炎聖劍">爆炎聖劍</h4>
-<p>分類：重劍<br>體積：5<br>武器基本屬性：武器傷害3L<br>武器特殊屬性：【魔法】【威猛】【雙手】【認主】</p>
+<p>分類：重劍<br>體積：5<br>武器基本屬性：武器傷害3L<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h3 id="s12-灼炎聖刃">灼炎聖刃</h3>
 <p>使用此劍進行白刃攻擊時，你可以以風度屬性代替力量屬性進行攻擊檢定；以此劍攻擊並且成功命中敵人時，會額外造成1點火焰嚴重傷害。</p>
 <h3 id="s13-裝備位佔據">裝備位佔據</h3>
@@ -70,7 +79,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s15-空想具現">空想具現</h3>
 <p>你消耗3點屬性力並以一個移動動作大喊“TAIL ON！” 通過和適格者自身的雙馬尾屬性同步後啓動，生成空想裝甲Tail Gear，並在一瞬間完成穿戴，變身持續一個場景或者10分鐘取低。空想裝甲會具限到你的身上，你獲得這樣一件盔甲：</p>
 <h4 id="s16-空想裝甲">空想裝甲</h4>
-<p>分類：輕甲<br>盔甲基本屬性：盔甲防禦6/6<br>盔甲特殊屬性：【認主】【防彈】【防能量武器】</p>
+<p>分類：輕甲<br>盔甲基本屬性：盔甲防禦6/6<br>盔甲特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s17-唯想願景">唯想願景</h3>
 <p>你的風度屬性和決心屬性分別獲得2點器械加值。</p>
 <h3 id="s18-雙馬尾的女神">雙馬尾的女神</h3>
@@ -80,7 +89,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s20-爆炎聖劍">爆炎聖劍</h3>
 <p>空想裝甲Tail Gear擁有一把專屬武器，炎之劍――爆炎，隨着屬性力的進一步增強，爆炎聖劍也獲得了極大的提升。</p>
 <h4 id="s21-爆炎聖劍">爆炎聖劍</h4>
-<p>分類：重劍<br>體積：5<br>武器基本屬性：武器傷害6L，破甲2，破魔2，【9加骰】<br>武器特殊屬性：【魔法】【威猛】【雙手】【認主】</p>
+<p>分類：重劍<br>體積：5<br>武器基本屬性：武器傷害6L，破甲2，破魔2，【9加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h3 id="s22-灼炎聖刃">灼炎聖刃</h3>
 <p>使用此劍進行白刃攻擊時，你可以以風度屬性代替力量屬性進行攻擊檢定；以此劍攻擊並且成功命中敵人時，額外造成的火焰嚴重傷害現在提高到傳奇風度/點。</p>
 <h3 id="s23-B級">B級</h3>
@@ -89,7 +98,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s24-空想具限">空想具限</h3>
 <p>你消耗5點屬性力並以一個移動動作大喊“TAIL ON！” 通過和適格者自身的雙馬尾屬性同步後啓動，生成空想裝甲Tail Gear，並在一瞬間完成穿戴，變身期間，每輪都會消耗5點屬性力。空想裝甲會具限到你的身上，你獲得這樣一件盔甲：</p>
 <h4 id="s25-空想裝甲">空想裝甲</h4>
-<p>分類：輕甲<br>盔甲基本屬性：盔甲防禦12/12<br>盔甲特殊屬性：【認主】【防彈】【防能量武器】</p>
+<p>分類：輕甲<br>盔甲基本屬性：盔甲防禦12/12<br>盔甲特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s26-唯想願景">唯想願景</h3>
 <p>你的風度屬性和決心屬性分別獲得4點器械加值。</p>
 <h3 id="s27-Tail-Gear">Tail Gear</h3>
@@ -101,7 +110,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s30-爆炎聖劍">爆炎聖劍</h3>
 <p>空想裝甲Tail Gear擁有一把專屬武器，炎之劍――爆炎，在戰鬥中被逼到絕境時，Tail Red也發現了最後的王牌。</p>
 <h4 id="s31-爆炎聖劍">爆炎聖劍</h4>
-<p>分類：重劍<br>體積：5<br>武器基本屬性：武器傷害12L，破甲4，破魔4，【8加骰】<br>武器特殊屬性：【魔法】【威猛】【雙手】【認主】</p>
+<p>分類：重劍<br>體積：5<br>武器基本屬性：武器傷害12L，破甲4，破魔4，【8加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h3 id="s32-灼炎聖刃">灼炎聖刃</h3>
 <p>使用此劍進行白刃攻擊時，你可以以風度屬性代替力量屬性進行攻擊檢定並且同時以風度屬性代替力量屬性計算傷害上限；使用此劍造成傷害時可以改爲造成火焰嚴重傷害。並且以此劍攻擊並且成功命中敵人時，額外造成的火焰嚴重傷害現在提高到傳奇風度/點。</p>
 <h3 id="s33-A級">A級</h3>
@@ -110,7 +119,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s34-空想具限">空想具限</h3>
 <p>你消耗7點屬性力並以一個移動動作大喊“TAIL ON！” 通過和適格者自身的雙馬尾屬性同步後啓動，生成空想裝甲Tail Gear，並在一瞬間完成穿戴，變身期間，每輪都會消耗7點屬性力。空想裝甲會具限到你的身上，你獲得這樣一件盔甲：</p>
 <h4 id="s35-空想裝甲">空想裝甲</h4>
-<p>分類：輕甲<br>盔甲基本屬性：盔甲防禦24/24<br>盔甲特殊屬性：【認主】【防彈】【防能量武器】</p>
+<p>分類：輕甲<br>盔甲基本屬性：盔甲防禦24/24<br>盔甲特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s36-唯想願景">唯想願景</h3>
 <p>你的風度屬性和決心屬性分別再獲得6點器械加值。</p>
 <h3 id="s37-Tail-Gear">Tail Gear</h3>
@@ -122,7 +131,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s40-爆炎聖劍">爆炎聖劍</h3>
 <p>隨着紅馬尾戰士的進化，炎之劍――爆炎，也在戰鬥中得到了最終的進化。</p>
 <h4 id="s41-空想聖劍">空想聖劍</h4>
-<p>分類：重劍<br>體積：5<br>武器基本屬性：武器傷害24L，破甲8，破魔8，【8加骰】<br>武器特殊屬性：【魔法】【威猛】【雙手】【認主】【神兵】</p>
+<p>分類：重劍<br>體積：5<br>武器基本屬性：武器傷害24L，破甲8，破魔8，【8加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s42-灼炎聖刃">灼炎聖刃</h3>
 <p>使用此劍進行白刃攻擊時，你可以以風度屬性代替力量屬性進行攻擊檢定並且同時以風度屬性代替力量屬性計算傷害上限；以此劍攻擊並且成功命中敵人時，你可以選擇將造成的傷害轉化爲火焰嚴重傷害；並且若敵人受到傷害，會使敵人的基本防禦下降你風度屬性/點（這不會把敵人的基本防禦降低爲負值），持續一輪。<br>屬性力<br>屬性力是一個特殊能量池。<br>屬性力的關鍵屬性是決心+風度。</p>
 <h3 id="s43-屬性力的基本用法">屬性力的基本用法</h3>
@@ -140,6 +149,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>動作：標準動作<br>能耗：7點屬性力<br>射程：觸及<br>目標：一個<br>範圍：無<br>持續：立即<br>效果：你使用爆炎聖劍對目標進行一次近戰白刃攻擊，這次攻擊你獲得等同自身風度值/點招式加值，並且額外獲得16點附加成功。同時可以忽略目標4點傷害減免，或者傷害吸收。若本次攻擊造成火焰傷害，則會對目標造成其所受火焰傷害等額的不可豁免可以疊加的燃燒點數。<br>增幅：你可以消耗更多的屬性力使此次攻擊獲得增強，額外投入不超過你傳奇風度/點屬性力，你每投入1點屬性力，則可以再無視目標1點傷害減免或者傷害吸收。<br>專屬物品<br>強裝髮飾<br>高雙馬尾強攻型態</p>
 <p>本質：特異本質<br>價格：C+1000<br>分類：道具<br>描述：高雙馬尾型態是爲了強化攻擊力而生的強化型態，攻擊力比基本型態高出數倍以上；但由於這個型態會將原本用在維持裝甲與光子防衛力場的力量挪用一部分到攻擊上，所以會導致防禦力激減，讓你的身體暴露在比平時更危險的環境中，可謂是一把雙面劍。<br>效果：將這個強裝髮飾綁在自己的雙馬尾髮辮上（這不佔用裝備位），你可以選擇降低自身的盔甲防禦以換取更爲強大的攻擊力，失去本改造帶來的“空想裝甲”的盔甲防禦，每失去1點盔甲防禦，你在攻擊檢定上就獲得2DP器械加值，這可以與改造本身帶來的同類別加值疊加；並且每場景一次，你可以使自己的當前一次攻擊檢定額外再獲得相當於失去本改造帶來的“空想裝甲”的盔甲防禦/點DP器械加值。<br>低雙馬尾超速型態</p>
 <p>本質：特異本質<br>價格：C+1000<br>分類：道具<br>描述：高速戰鬥專用型態，能夠用迅雷不及掩耳的速度剷除大量敵人。只不過這個型態同時也有許多弱點，例如會爲身體帶來劇烈負擔、以及一停下來雙馬尾就會拖到地面上等等。除此之外，高雙馬尾、低雙馬尾兩種強化型態要是維持超過二十二秒的話，就會導致空想裝甲因爲負荷過度而失控。風險雖高，不過其壓倒性的速度在一對多的時候十分有利。<br>效果：將這個強裝髮飾綁在自己的雙馬尾髮辮上（這不佔用裝備位），你的基礎移動速度增加20米；你的先攻增加6點，並且你的防禦會獲得6點速度加值。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

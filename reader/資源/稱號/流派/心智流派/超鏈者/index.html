@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -80,7 +89,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s20-保護">保護</h4>
 <p>效果等同於你對自己的文檔施加“保護”。</p>
 <h5 id="s21-人偶操師-Puppereer">人偶操師（ Puppereer ）</h5>
-<p>價格：D+500<br>動作：整輪動作<br>能耗：無<br>射程：敏感範圍<br>目標：見下<br>範圍：見下<br>持續：見下<br>描述：你將共鳴能量編製成的指令輸入一臺設備，強制它去執行一項它客觀上能做到的動作。<br>效果：當你成功進行一次“黑客入侵”後，你可以花費整輪動作進行一次沉着 + 電腦（黑客）檢定與該設備當前操控者的智力 + 電腦（防火牆）檢定進行對抗，如果該設備無人操控，則你需要通過一個 DC 等同於該電子設備支線等級（無支線算作 0.5 ，雙支線算作單支線） *5 的沉着 + 電腦檢定，若你勝出或檢定通過，只要該電子設備不具備【認主】特性且處於開啓狀態，你就可以奪取這臺電子設備的控制權，根據該電子設備的支線等級不同，你可奪取其控制權的時間也不同，具體如下：</p>
+<p>價格：D+500<br>動作：整輪動作<br>能耗：無<br>射程：敏感範圍<br>目標：見下<br>範圍：見下<br>持續：見下<br>描述：你將共鳴能量編製成的指令輸入一臺設備，強制它去執行一項它客觀上能做到的動作。<br>效果：當你成功進行一次“黑客入侵”後，你可以花費整輪動作進行一次沉着 + 電腦（黑客）檢定與該設備當前操控者的智力 + 電腦（防火牆）檢定進行對抗，如果該設備無人操控，則你需要通過一個 DC 等同於該電子設備支線等級（無支線算作 0.5 ，雙支線算作單支線） *5 的沉着 + 電腦檢定，若你勝出或檢定通過，只要該電子設備不具備<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性且處於開啓狀態，你就可以奪取這臺電子設備的控制權，根據該電子設備的支線等級不同，你可奪取其控制權的時間也不同，具體如下：</p>
 <h4 id="s22-無支線">無支線</h4>
 <p>永久</p>
 <h4 id="s23-D-級">D 級</h4>
@@ -94,6 +103,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s27-S-級-無法奪取控制權">S 級：無法奪取控制權</h2>
 <p>在奪取該電子設備控制權後，若該設備位於你敏感範圍內且處於開啓狀態，你可以立刻得知其具體位置並如同這臺電子設備的擁有者一般遠程操控它。若該設備之後離開了你的敏感範圍內，則本效果立即結束。<br>告密行爲（ TATTLETALE ）</p>
 <p>價格：D+500<br>動作：標準動作<br>能耗：無<br>射程：見下<br>目標：見下<br>範圍：見下<br>持續：立即<br>描述：這項共鳴能力可以用於模仿網絡中非法行動引起警報的那一部分，用於使你的目標惹上麻煩。<br>效果：當你成功進行一次“黑客入侵”後，若該設備當前正與任意能夠引起警報的監控裝置（如軍事基地的報警器）所鏈接，你可以花費標準動作進行一次沉着 + 電腦（黑客）檢定與該監控裝置當前操控者的智力 + 電腦（防火牆）檢定進行對抗，如果該設備無人操控，則你需要通過一個 DC 等同於該電子設備支線等級（無支線算作 0.5 ，雙支線算作單支線） *5 的沉着 + 電腦檢定，若你勝出或檢定通過，則你可以立刻使該監控裝置以及與該監控裝置相連的所有裝置一起響起警報，當任意單位試圖尋找引起警報的原因時，其需要先通過一個 DC 等同於你該次檢定成功數的智力 + 電腦（黑客）檢定，若其檢定未通過則無法發現原因，即使其檢定通過，也只能發現這次警報是被你成功“黑客入侵”的設備所引起，無法追溯到你使用的電子設備處。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -54,6 +63,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>流風迴雪 B+3000<br>範圍攻擊招式，整輪動作使用，消耗 2 點內力，對 10*10 的範圍內的所有目標造成 1L 的寒冷傷害和 1 點凍結點數，無豁免。<br>寒冷免疫會使該技能造成的傷害下降爲衝擊傷害，並且不受到凍結點數。每點寒冷抗力可以使 1點 傷害下降1個級別。如本身擁有陽性能量（九陽，蘇摩等），則可以自由動作每消耗 1 點能量減少受到的 1L 傷害和1點凍結點數。</p>
 <h2 id="s8-第七式">第七式</h2>
 <p>曉風霜度 A+5000<br>一次性自由動作消耗任意點內力，增強其中的某招式。所有額外消耗的內力上限爲你的感知和耐力的附加成功數之和。<br>對於風馳電掣，每額外消耗 2 點內力，則移動速度再提升 1 倍，防禦上再獲得 1 點速度加值。當至少消耗 5 點內力時，固定維持 7 輪。<br>對於迎風待月，每額外消耗 5 點內力，跳躍高度提升 1 倍，機動性提升 1 級。當至少消耗 5 點內力時，固定維持 7 輪。<br>對於風捲雲殘，每額外消耗1點內力，則傷害提升1級，或者突破1點傷害抵消，減免和吸收能力。<br>對於捕風捉影，每額外消耗 1 點內力，該輪對抗判定時獲得 1附加成功 加值。<br>對於追風逐日，每額外消耗 1 點內力，獲得 1 點高速，攻擊上獲得 1DP 加值。當高速超過目標敏捷或感知較高者時，目標視爲措手不及。<br>對於流風迴雪，動作下降爲標準動作，每次額外消耗2點內力，可以使範圍擴大一倍，或者使傷害和凍結點數提升1點。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

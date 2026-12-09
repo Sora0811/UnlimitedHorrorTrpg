@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -89,19 +98,19 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>通過1個8小時的長休息可以恢復所有源能，或一個15分鐘的能量汲取，進行一個力量+耐力判定，恢復成功數的源能，能量汲取每天最多使用傳奇耐力/次。</p>
 <h4 id="s26-D級源能技能樹">D級源能技能樹</h4>
 <p>本技能樹中的技能可以用靈能或源能釋放，但不能混雜釋放（例如2點靈能和1點源能）<br>帶有星印前綴的技能不是靈能技能，而帶有源刻前綴的技能是靈能技能。<br>星印― 細胞湮滅炮</p>
-<p>類別：巫火<br>價格：D+500<br>動作：標準動作<br>能耗：1點源能<br>射程：耐力*10米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：基礎的能量運用方法，將能量轉換爲熱能匯聚於掌心釋放。<br>效果：你進行一個耐力+運動（射線）+武器傷害的遠程攻擊檢定，武器傷害爲你血統等級<em>2，本攻擊的傷害上限爲光束傷害</em>2+運動，本次攻擊獲得【能量武器】特性。<br>進化：13XP 脈衝波<br>效果：你可以額外消耗2點源能，額外獲得以下效果：<br>該效果對你本次攻擊的目標以及你耐力/米範圍內的所有目標生效。所有目標反射豁免，DC爲你細胞湮滅炮造成的傷害，目標每失敗1，則被擊退1米，若因爲障礙物無法後退，則每少退1米，則受到1點衝擊傷害。</p>
+<p>類別：巫火<br>價格：D+500<br>動作：標準動作<br>能耗：1點源能<br>射程：耐力*10米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：基礎的能量運用方法，將能量轉換爲熱能匯聚於掌心釋放。<br>效果：你進行一個耐力+運動（射線）+武器傷害的遠程攻擊檢定，武器傷害爲你血統等級<em>2，本攻擊的傷害上限爲光束傷害</em>2+運動，本次攻擊獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性。<br>進化：13XP 脈衝波<br>效果：你可以額外消耗2點源能，額外獲得以下效果：<br>該效果對你本次攻擊的目標以及你耐力/米範圍內的所有目標生效。所有目標反射豁免，DC爲你細胞湮滅炮造成的傷害，目標每失敗1，則被擊退1米，若因爲障礙物無法後退，則每少退1米，則受到1點衝擊傷害。</p>
 <h5 id="s27-引力透鏡">引力透鏡</h5>
 <p>價格：D+500<br>動作：被動<br>效果：你連細微引力變化都會被你感知到，獲得相當於耐力*10米範圍內的盲感能力。</p>
 <h6 id="s28-C級源能技能樹">C級源能技能樹</h6>
 <p>星印― 輝 光</p>
 <p>類別：祝福<br>價格：C+1000<br>動作：整輪動作<br>能耗：見下<br>射程：視野內<br>目標：一個目標<br>範圍：無<br>持續：見下<br>描述：你引導身體內的源能，將其化爲溫暖的光照射在視野內的一個目標身上。<br>效果：你每消耗1點源能則目標就獲得1點再生，上限爲血統等級，持續消耗源能/輪，但受到攻擊立即停止。由於這是純粹的生命能量，因此可以無副作用的加速動植物的生長，動物會變得更有活力而植物會在幾分鐘內快速生長至成年狀態。<br>星印― 星流橫溢</p>
 <p>類別：祝福<br>價格：C+1000<br>動作：標準動作<br>能耗：3點源能<br>射程：無<br>目標：自身<br>範圍：無<br>持續：見下<br>效果：你躍向空中，進入旅行姿態。你獲得相當於你基礎移動速度*5的飛行速度，機動性爲笨拙，一旦受到傷害，則你立即退出旅行模式。<br>源刻―力場盾</p>
-<p>類別：巫火<br>價格：C+1000<br>動作：標準動作<br>能耗：3<br>射程：無<br>目標：自身<br>範圍：無<br>持續：沉着/輪<br>你在面前製造出半透明的力場盾，漂浮在你面前，爲你提供掩護。<br>你進行一次靈能檢定，獲得等同檢定成功數的格擋防禦，但最多不超過你的力量/白刃取低，最少4，每有1點傳奇力量則上限額外+1。<br>在力場盾維持期間，你受到的遠程實體傷害下降一級，如同【防彈】特性一般。<br>源刻―念動壁壘</p>
+<p>類別：巫火<br>價格：C+1000<br>動作：標準動作<br>能耗：3<br>射程：無<br>目標：自身<br>範圍：無<br>持續：沉着/輪<br>你在面前製造出半透明的力場盾，漂浮在你面前，爲你提供掩護。<br>你進行一次靈能檢定，獲得等同檢定成功數的格擋防禦，但最多不超過你的力量/白刃取低，最少4，每有1點傳奇力量則上限額外+1。<br>在力場盾維持期間，你受到的遠程實體傷害下降一級，如同<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性一般。<br>源刻―念動壁壘</p>
 <p>類別：祝福<br>價格：C+1000<br>動作：標準動作<br>消耗：3點靈能<br>射程：無<br>目標：自身<br>範圍：無<br>持續時間：最多意志值/輪<br>效果：你進入防禦姿態，此狀態下你無法使用基於肢體的動作，無法移動，並且需要每輪以一個迅捷動作維持念動壁壘，但你提升12點力場防禦，視爲已經進行過肉搏格擋，並且在對抗擊退，擊飛，浮空等效果時獲得2點附加成功。<br>源刻―抗法術 反應網</p>
 <p>類別：祝福<br>價格：C+1000<br>動作：迅捷動作<br>消耗：3點靈能<br>射程：無<br>目標：自身<br>範圍：無<br>持續時間：最多意志值/輪<br>效果：你在身體周圍佈下密集的反應網，你進行一次靈能檢定，在持續時間內，你獲得等額的法術抗力，但不超過血統等級<em>4+傳奇耐力</em>2點，且只能生效（你傳奇沉着/耐力取低）次，每生效一次法術抗力減半，之後反應網消散，需要重新佈置。</p>
 <h6 id="s29-B級源能技能樹">B級源能技能樹</h6>
 <p>星印― 星弦高落</p>
-<p>類別：巫火<br>價格：B+2000<br>動作：標準動作<br>能耗：5點源能<br>射程：以自己爲起點<br>目標：所有目標<br>範圍：長10米<em>耐力值，寬1米</em>耐力值<br>持續：立即<br>描述：你毫無保留的釋放靈能，並由黑洞核心轉換爲純粹的光能，造成毀滅性的破壞。<br>效果：你對範圍內造成相當於耐力值的光能嚴重傷害，擁有【能量武器】特性，目標反射豁免。你進行耐力+運動（射線）的遠程攻擊檢定，每有1個成功數，目標的反射豁免失去1DP。<br>進化：64XP 崩星咆哮炮</p>
+<p>類別：巫火<br>價格：B+2000<br>動作：標準動作<br>能耗：5點源能<br>射程：以自己爲起點<br>目標：所有目標<br>範圍：長10米<em>耐力值，寬1米</em>耐力值<br>持續：立即<br>描述：你毫無保留的釋放靈能，並由黑洞核心轉換爲純粹的光能，造成毀滅性的破壞。<br>效果：你對範圍內造成相當於耐力值的光能嚴重傷害，擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，目標反射豁免。你進行耐力+運動（射線）的遠程攻擊檢定，每有1個成功數，目標的反射豁免失去1DP。<br>進化：64XP 崩星咆哮炮</p>
 <h6 id="s30-獲得以下修改">獲得以下修改</h6>
 <p>消耗：7+X點源能<br>範圍：長1公里<em>耐力值，寬300米</em>耐力值<br>你造成的傷害變爲火焰與光能的混合傷害 ，並額外造成X點嚴重傷害，X不能超過你的傳奇耐力*2。 。只有同時擁有兩種抗力的目標纔可以減免。<br>星印― 星閃天淵</p>
 <p>類別：巫火<br>價格：B+2000<br>動作：被動<br>射程：無<br>範圍：1公里*耐力值<br>目標：所有目標<br>持續：立即<br>效果：當你死亡時，你蜷縮成一個球形，並且開始吸收周圍的能量。當到達你的輪時，你會立即產生巨大的爆炸。對範圍內造成相當於你生命值+意志值之和的光能與火焰的混合嚴重傷害。只有同時擁有兩種抗力的目標纔可以減免。目標反射豁免，反射豁免受到相當於你力量值的環境減值。<br>星印―強重力場</p>
@@ -120,11 +129,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>類別：祝福<br>價格：B+2000<br>動作：標準動作<br>消耗：5點靈能<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一個場景<br>描述：你激活刻印於黑洞核心之中的印記，使其與你的靈魂和靈能協調。<br>效果：你進行一次靈能檢定，在持續時間內，你的背後浮現出一個模糊的乳白色多層光暈環，你只要沒有死亡，失去意識，苟且偷生，退縮不前，那麼你造成的傷害中等同你靈能檢定一半的部分提升一級，並且無視不超過你（傳奇決心+傳奇沉着）點傷害降低能力，與此同時，你面對的敵人每有3點來自於你的恐懼點數，靈能檢定的值就視爲比原來高1點，在切換敵人時重新計算。<br>如果你失去意識或苟且偷生，退縮不前，那麼你立即結束我已無畏的效果，並且在接下來的24小時內無法再獲得。<br>釋放我已無畏的接下來的【靈能檢定成功數/1】小時內（包括釋放我已無畏的場景內）你將無法恢復任何傷害，無論是自然恢復，藥劑還是治療，你只能看着鮮紅的血不斷的滴落，作爲無畏的代價，但是這不包括復活。<br>源刻―我必嗤笑</p>
 <p>類別：祝福<br>價格：B+2000<br>動作：移動動作<br>消耗：5點靈能<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一個場景<br>效果：你進行一次靈能檢定，在持續時間內，你的背後浮現出一個模糊的乳白色多層光暈環，你只要一直站在隊伍的前線對抗敵人，那麼你就在非意志的豁免檢定（強韌和反射）或者防禦上獲得等同檢定成功數的能量加值，並提升等同你傳奇決心與傳奇沉着取高的全傷害吸收，與此同時，你嘲笑你敵人的懦弱和無力，攻擊你的敵人每有3點來自於你的恐懼點數，靈能檢定的值就視爲比原來高1點，在切換敵人時重新計算。<br>如果你失去意識或苟且偷生，退縮不前，那麼你立即結束我必嗤笑的效果，並且在接下來的24小時內無法再獲得。<br>源刻―磁軌力場炮</p>
 <p>類別：巫火<br>價格：B+2000<br>動作：移動動作<br>能耗：5<br>射程：無<br>目標：自身<br>範圍：無<br>持續：沉着/輪<br>描述：你在你的其中一隻手臂上凝聚出力場組成的半透明槍械臂鎧，不同的是它的動力來源是你產生的磁。<br>效果：你獲得一個磁軌力場炮：</p>
-<p><strong>磁軌力場炮</strong><br>分類：炮<br>體積：5<br>武器基本屬性：武器傷害10+（你傳奇決心）L，破甲8，基礎射程200米。<br>武器特殊屬性：【能量武器】【炮擊】</p>
+<p><strong>磁軌力場炮</strong><br>分類：炮<br>體積：5<br>武器基本屬性：武器傷害10+（你傳奇決心）L，破甲8，基礎射程200米。<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span></p>
 <p><strong>力場武器</strong></p>
 <p>該武器造成力場傷害。</p>
 <p><strong>磁軌加速</strong></p>
-<p>如果你用一個整輪動作並額外消耗3點靈能開火，那麼武器的射程翻倍，並且你進行一次靈能檢定，在應用武器的【炮擊】特性時，目標的反射檢定減少你靈能檢定一半的值。</p>
+<p>如果你用一個整輪動作並額外消耗3點靈能開火，那麼武器的射程翻倍，並且你進行一次靈能檢定，在應用武器的<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span>特性時，目標的反射檢定減少你靈能檢定一半的值。</p>
 <p><strong>炮擊</strong></p>
 <p>磁軌力場炮只能進行半徑（你傳奇沉着）米的炮擊，不分敵我。</p>
 <p><strong>電磁充能</strong></p>
@@ -159,6 +168,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>類別：祝福<br>價格：A+4000<br>動作：標準<br>消耗：7點靈能<br>射程：5米*意志值<br>範圍：無<br>目標：自身<br>持續時間：一個場景/意志分鐘取高<br>描述：揭開第四印的時候，我聽見第四個人說，你來。<br>我就看見，我自己。<br>卻是到時候了。<br>你死了，然後又活，活着就是爲了將死亡帶向人間。</p>
 <p>效果：你在持續時間內在風度上獲得6點能量加值，你所造成的任何傷害都會使目標更近的走向死亡，你造成了傷害時，目標必須進行一次強韌豁免，DC爲你造成的傷害，若失敗，立即死亡且無法復活，這是一個A級的因果律/詛咒/即死效果。<br>持續時間內，你身周半徑1000米內所有D級及以下的生物立即死亡，除非你給予其憐憫，或者其是天啓祝福者。<br>源刻/星印―終末天災</p>
 <p>類別：祝福<br>價格：SS+32000<br>動作：標準<br>消耗：27點靈能+27點意志力<br>射程：見下<br>目標：自身<br>範圍：見下<br>描述：你成爲一顆半徑爲耐力米的無法識別顏色但是看上去是黑色的球體，纏繞着也許是白色的光暈。<br>效果：每部影片一次，啓動後，你無法使用基於肢體的動作，但你仍然可以通過飛行等方式移動，並且在你模糊感知範圍外的目標無法以任何方式感知到你模糊感知範圍內的任何東西，而所有目標都無法通過空間能力和飛行能力進行移動，向外移動的實際距離只有原來的十分之一，並且能感受到軀體在被拉長――連光和思維都無法逃脫的事件視界。<br>範圍內的所有目標都會聽到無意識的恐怖呢喃和感受到來自你的絕對冷漠，如果它們有幸活下來，那麼有幾率覺醒靈能。<br>在你的回合結束時，所有模糊感知範圍內的目標，包括無生命物體，甚至是房屋，隊友，地面等都會向你所處的位置進行移動，移動距離爲你的耐力值*5米，目標進行力量檢定，每有1個成功數，則減少1米，無生命且無操控者的物體自動失敗，除非其體積大於你耐力值的兩倍。<br>範圍內的所有目標必須進行一次意志豁免檢定，DC爲你的意志值，若失敗則靈魂逐漸掙脫軀體，若失敗，則累積失敗數，若失敗數超過目標的意志值+耐力值，則靈魂透體而出，被你拉扯進奇點，在持續時間結束前每輪受到等同你意志值的無法避免的惡性力場傷害。若因此而死，則無法復活。<br>當任何物質接觸到你時，等同你耐力*2的體積被你拉扯進奇點，立刻湮滅，純耐力豁免，無耐力/空耐力自動失敗，若因此而失去所有體積，立即死亡，靈魂被你捕獲，無法復活。<br>終末天災最多持續你耐力/分鐘，你無法提前終止。<br>如果你在終末天災狀態下死亡，終末天災將永久持續，變爲一種自然環境，並且逐漸膨脹。<br>只要通過一個DC爲3的智力+科學/學識/神祕學檢定，就可以辨認出你是一顆黑洞。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -40,19 +49,19 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <nav class="toc"><b>本頁目錄</b><a href="#s2-盾牌">盾牌</a><a href="#s3-堅石盾">堅石盾</a><a href="#s4-盾牌特殊屬性">盾牌特殊屬性</a><a href="#s5-堅石">堅石</a><a href="#s6-裝甲板">裝甲板</a><a href="#s7-盾牌屬性">盾牌屬性</a><a href="#s8-大巧不工">大巧不工</a><a href="#s9-掩蔽">掩蔽</a><a href="#s10-無法擊破的失落">無法擊破的失落</a><a href="#s11-力場盾">力場盾</a><a href="#s12-盾牌屬性">盾牌屬性</a><a href="#s13-無重">無重</a><a href="#s14-力場">力場</a><a href="#s15-超載">超載</a><a href="#s16-單兵防禦護盾">單兵防禦護盾</a><a href="#s17-盾牌屬性">盾牌屬性</a><a href="#s18-能量護盾">能量護盾</a><a href="#s19-力場護盾">力場護盾</a><a href="#s20-能量剋星">能量剋星</a></nav>
 <h1 id="s1-科技盾牌">科技盾牌</h1>
 <h2 id="s2-盾牌">盾牌</h2>
-<p>所有的盾牌都提供盾牌防禦，在計算破甲時如果沒有特殊說明，盾牌的盾牌防禦將優先於盔甲防禦和天生防禦被擊破，若盾牌的盾牌防禦被擊破，則對應的【防彈】【防能量武器】等特性不再生效，如同盔甲一般。<br>若沒有特殊說明，所有的盾牌都需要一手持握。</p>
+<p>所有的盾牌都提供盾牌防禦，在計算破甲時如果沒有特殊說明，盾牌的盾牌防禦將優先於盔甲防禦和天生防禦被擊破，若盾牌的盾牌防禦被擊破，則對應的<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>等特性不再生效，如同盔甲一般。<br>若沒有特殊說明，所有的盾牌都需要一手持握。</p>
 <hr>
 <h2 id="s3-堅石盾">堅石盾</h2>
 <p>本質：科技本質<br>價格：200<br>分類：大盾<br>前提：需求力量 3<br>體積：4<br>描述：這面巨大並厚重的盾牌上面佈滿彈痕，單用手撫摸你會發現只是掉漆。（來自彩虹 6 號）</p>
 <h3 id="s4-盾牌特殊屬性">盾牌特殊屬性</h3>
-<p>【防彈】</p>
+<p><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s5-堅石">堅石</h3>
 <p>在白刃格擋的基礎上，持有者可以以一個標準動作來維持格擋，維持格擋直至人物下次行動前，這面盾牌提供盾牌加值時盾牌的體積視爲比原本高 2 ，並且在面對遠程實彈武器時提供的盾牌防禦翻倍。</p>
 <hr>
 <h2 id="s6-裝甲板">裝甲板</h2>
 <p>本質：科技本質<br>價格：D+500<br>分類：重盾<br>前提：需求力量 6<br>體積：4<br>描述：這是一面盾牌，恩相信我，雖然它有着很明顯是被強行切開的外緣和不規則的造型，還有那一看就是粗製濫造匆匆焊上去的把手，但是它真的是一面盾牌――好吧，起碼它能起到盾牌的作用。</p>
 <h3 id="s7-盾牌屬性">盾牌屬性</h3>
-<p>【沉重】【防彈】</p>
+<p><span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s8-大巧不工">大巧不工</h3>
 <p>這面盾牌額外再提供給你 4 點盾牌防禦。</p>
 <h3 id="s9-掩蔽">掩蔽</h3>
@@ -63,7 +72,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s11-力場盾">力場盾</h2>
 <p>本質：科技本質<br>價格：D+500<br>分類：重盾<br>前提：液態金屬萬能武器臂環<br>描述：由液態金屬萬能無敵臂環發射的力場構成的盾牌</p>
 <h3 id="s12-盾牌屬性">盾牌屬性</h3>
-<p>【防彈】【防能量武器】</p>
+<p><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s13-無重">無重</h3>
 <p>本盾牌沒有重量因此不具有武器傷害。使用者無需用手握持力場盾，因此可以在使用力場盾的同時進行需要用雙手進行的動作而不受到任何減值（當然還是要消耗移動動作來獲得格擋的效果）。</p>
 <h3 id="s14-力場">力場</h3>
@@ -74,14 +83,60 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s16-單兵防禦護盾">單兵防禦護盾</h2>
 <p>本質：科技本質<br>價格：C+1000<br>分類：輕盾<br>描述：摺疊式裝備，書本大小。</p>
 <h3 id="s17-盾牌屬性">盾牌屬性</h3>
-<p>【防能量武器】</p>
+<p><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s18-能量護盾">能量護盾</h3>
 <p>持有者獲得 2 點全能量抗力。</p>
 <h3 id="s19-力場護盾">力場護盾</h3>
-<p>持有者在獲得本盾牌提供的盾牌防禦時，再獲得 6 點力場防禦。力場防禦若不能被擊破則本盾牌的【防能量武器】不會因爲盾牌防禦被擊破而失去。</p>
+<p>持有者在獲得本盾牌提供的盾牌防禦時，再獲得 6 點力場防禦。力場防禦若不能被擊破則本盾牌的<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>不會因爲盾牌防禦被擊破而失去。</p>
 <h3 id="s20-能量剋星">能量剋星</h3>
-<p>當使用本盾牌進行格擋時，免疫武器傷害在 6 以下的【能量武器】特性的攻擊。</p>
+<p>當使用本盾牌進行格擋時，免疫武器傷害在 6 以下的<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性的攻擊。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

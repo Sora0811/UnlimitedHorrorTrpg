@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -62,7 +71,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s11-狂暴戰">狂暴戰</h4>
 <p>能量池：怒火<br>技能樹：開啓 D 級和 C 級狂暴戰技能樹， D 級戰士通用技能樹<br>特性：雙持武器（雙特性），狂野姿態（雙特性）<br>描述：狂暴戰士是狂野的兇徒，揮舞的兩件武器的他們在戰場上是死亡的旋風。狂暴戰士的劣勢技能是防護。</p>
 <h3 id="s12-雙持武器">雙持武器</h3>
-<p>狂暴戰無視【雙手】特性，同時其雙武器戰鬥專長提升 1 級。</p>
+<p>狂暴戰無視<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span>特性，同時其雙武器戰鬥專長提升 1 級。</p>
 <h3 id="s13-狂野姿態">狂野姿態</h3>
 <p>狂暴戰以一個自由動作，指定視野範圍內的一個敵人成爲目標，該目標必須本場景內對戰士造成過傷害，或者戰士對該目標造成過傷害。之後，戰士對該目標的攻擊，防禦和對抗檢定獲得 3DP 士氣加值，成功殺死目標可以使人物額外獲得一點怒火。狂暴戰可以選擇放棄該目標，但宣佈放棄則會失去 1 點怒火。戰士同時只能與一個目標進入狂野姿態。</p>
 <h3 id="s14-C-級">C 級</h3>
@@ -104,7 +113,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s33-振奮怒吼">振奮怒吼</h3>
 <p>價格：D+500<br>動作：標準動作<br>能耗：1 點怒火<br>射程：以自己爲中心<br>目標：友方目標<br>範圍：敏感範圍<br>持續：一個場景<br>描述：戰士們狂暴的怒吼總是能激勵隊友們<br>效果：你進行一次怒吼，所有聽到你怒吼的友方單位就可以在攻擊檢定和防禦上獲得相當於戰士傳奇決心 / 點士氣加值。</p>
 <h3 id="s34-風暴之錘">風暴之錘</h3>
-<p>價格：D+500<br>動作：標準動作<br>能耗：1 點怒火<br>射程：見下<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你呼喚狂暴的雷霆化爲你手中的戰錘<br>效果：你凝結一把風暴之錘，然後立即使用風暴之錘進行投擲攻擊，風暴之錘視爲武器傷害 5L ，破甲 2 ，基本射程 20 米，擁有【魔法】【眩暈】【重投擲武器】特性。在計算眩暈特性時，額外增加等同於你力量附加成功的眩暈點數。</p>
+<p>價格：D+500<br>動作：標準動作<br>能耗：1 點怒火<br>射程：見下<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你呼喚狂暴的雷霆化爲你手中的戰錘<br>效果：你凝結一把風暴之錘，然後立即使用風暴之錘進行投擲攻擊，風暴之錘視爲武器傷害 5L ，破甲 2 ，基本射程 20 米，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span><span class="tref" data-t="重投擲武器" data-v="" role="button" tabindex="0">重投擲武器</span>特性。在計算眩暈特性時，額外增加等同於你力量附加成功的眩暈點數。</p>
 <h2 id="s35-C-級">C 級</h2>
 <h3 id="s36-破甲打擊">破甲打擊</h3>
 <p>價格：C+1000<br>動作：標準動作<br>能耗：3 點怒火<br>射程：無<br>目標：一個目標<br>範圍：無<br>持續：一個場景<br>描述：敵羞！吾去脫她衣！<br>效果：你進行一次近戰攻擊，若成功造成傷害，則每有 1 點傷害，目標的盾牌防禦、盔甲防禦、天生防禦減少 1 點，優先級爲盾牌防禦，盔甲防禦，天生防禦。若因此降低爲 0 ，則如同破甲將其降低爲 0 一般。該減值無法疊加。</p>
@@ -119,10 +128,10 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s42-劍盾猛攻">劍盾猛攻</h3>
 <p>價格：D+500<br>動作：被動<br>描述：連防帶打！連打帶防！<br>效果：若你以盾牌進行了一次格擋，那麼你下次用近戰武器進行攻擊時可以獲得 4DP 招式加值和 1 點附加成功。<br>若你用近戰武器進行了一次攻擊，則你下次用盾牌進行格擋時可以額外獲得 4 點格擋加值和 1 點防禦附加成功。</p>
 <h3 id="s43-盾牌格擋">盾牌格擋</h3>
-<p>價格：D+500<br>動作：被動<br>效果：戰士在使用具有【格擋】特性的武器進行白刃格擋時，如果武器體積小於戰士體積的一半，則戰士獲得少許掩蔽。若達到或超過戰士體積的一半，則戰士獲得部分遮蔽，若超過戰士的體積，則獲得大量掩蔽。</p>
+<p>價格：D+500<br>動作：被動<br>效果：戰士在使用具有<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性的武器進行白刃格擋時，如果武器體積小於戰士體積的一半，則戰士獲得少許掩蔽。若達到或超過戰士體積的一半，則戰士獲得部分遮蔽，若超過戰士的體積，則獲得大量掩蔽。</p>
 <h2 id="s44-C-級">C 級</h2>
 <h3 id="s45-戰爭壁壘">戰爭壁壘</h3>
-<p>價格：C+1000<br>動作：被動<br>效果：當戰士進行白刃格擋時，戰士身後一條線上的隊友獲得全遮蔽，任何攻擊這些目標攻擊改爲攻擊戰士，若爲線性或者扇形的範圍攻擊，則戰士身後的隊友不受到影響，並且【貫穿】不會生效。</p>
+<p>價格：C+1000<br>動作：被動<br>效果：當戰士進行白刃格擋時，戰士身後一條線上的隊友獲得全遮蔽，任何攻擊這些目標攻擊改爲攻擊戰士，若爲線性或者扇形的範圍攻擊，則戰士身後的隊友不受到影響，並且<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>不會生效。</p>
 <h3 id="s46-剛烈">剛烈</h3>
 <p>價格：C+1000<br>動作：反射動作<br>能耗：3 點怒氣<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：鼠輩！竟敢傷我！<br>效果：當戰士受到一個目標的攻擊後，無論是否命中，若該目標在戰士的近戰攻擊觸及範圍內，則戰士可以立即對目標發動一次近戰攻擊。</p>
 <h2 id="s47-B-級">B 級</h2>
@@ -164,6 +173,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s69-B-級">B 級</h2>
 <h3 id="s70-無畏狂怒">無畏狂怒</h3>
 <p>價格：B+2000<br>動作：自由動作<br>能耗：X 點怒氣<br>射程：無<br>目標：自身<br>範圍：無<br>持續：見下<br>效果：啓動後，你免疫基於生理系屬性作爲關鍵屬性的不良狀態點數，這視爲 B 級免疫，並且你免疫 B 級的心靈影響能力。持續時間爲 X 輪。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -44,6 +53,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>偵探智慧。<br>在進行與一個特定案件有關的判定時，名偵探可用 [ 偵探智慧 ] 來代替搜索、政治外的所有精神系技能。<br>線索發現<br>名偵探的武器就是 [ 線索 ] ！你對與案件有關的事物特別在意，如果你忽略了某些地方，使用本技能後可得到 ST 小窗提示。每個場景可用 1 次。<br>邏輯和推理<br>使用武器的方法就是 [ 邏輯 ] 和 [ 推理 ] ！你可將得到的線索以邏輯的方法聯繫在一起，再輔以嚴密的推理。<br>進行一次智力 + 偵探智慧判定，每個成功可將一條相關線索融合（ [ 邏輯 ] ），或以該線索爲起點得到另一條 ST 給予的提示（ [ 推理 ] ）。如果成功數可將所有線索融合並完成推理， ST 給直接給予其最終結果――犯人爲誰。<br>兇手就在我們當中<br>名偵探的當家法寶。在發現犯罪人就在身邊後，你虎軀一震高聲斷喝並用手點指兇手，兇手將被你的氣勢震懾，直到你向衆人解釋犯人的手法和動機完畢爲止。如果你的證據足夠充分，他會震懾一輪，並受到 5 點無法減免的精神束縛。或者你也可先揍犯人一頓，然後再講解，這樣他會受到 20 點精神束縛。<br>災星降世<br>名偵探心靈的一角永遠是孤獨的，因爲他們會在不自覺間呼喚出身邊人的死兆星。<br>與你同處一場景內的角色機運骰自動失敗。如果在非戰鬥狀態下可能引出 [ 案件 ] ，則該判定 +2 自動成功。</p>
 <h2 id="s3-例子">例子</h2>
 <p>一名小偷要偷竊你隊友的物品，則盜竊判定 +2 自動成功；一個殺手以狙擊槍射擊被你們保護的劇情人物，該次攻擊 +2 自動成功。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

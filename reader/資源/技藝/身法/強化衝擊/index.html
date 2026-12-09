@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -46,13 +55,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s3-強化衝擊第二級">強化衝擊第二級</h2>
 <p>價格：DD+900<br>運起“強化衝擊”的力量，持續你的耐力 / 輪。<br>在持續時間內，在上一級的基礎上，你會獲得以下好處。<br>·感知 +1 、敏捷 +1 ，這是一個增強加值，可以帶來新的自動成功。<br>· DR/ 神兵提高到 2 點。<br>當你主動使用“強化衝擊”力量攻擊時，可以選擇將不超出“強化衝擊級數”的強化衝擊力量附在肉搏或者白刃的攻擊骰上。<br>例如當你運起“強化衝擊第二級”時，可以自由選使用“強化衝擊第一級”還是“強化衝擊第二級”來進行攻擊，提高的 DP 值 = 強化衝擊級數 <em>3 ，提高的傷害上限 = 強化衝擊級數 </em>1</p>
 <h2 id="s4-強化衝擊第三級">強化衝擊第三級</h2>
-<p>價格：C+1200<br>運起“強化衝擊”的力量，持續你的耐力 / 輪。<br>·力量、耐力再 +1 ，這是一個增強加值，可以帶來新的自動成功。<br>· DR/ 神兵提高到 3 點。<br>·肉體獲得【防彈】特性。<br>當你主動使用用“強化衝擊”力量攻擊時，可以選擇附帶上【眩暈】特性，不過該眩暈造成你攻擊時使用的強化衝擊等級的眩暈點數，無豁免，無法疊加，持續1輪。</p>
+<p>價格：C+1200<br>運起“強化衝擊”的力量，持續你的耐力 / 輪。<br>·力量、耐力再 +1 ，這是一個增強加值，可以帶來新的自動成功。<br>· DR/ 神兵提高到 3 點。<br>·肉體獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性。<br>當你主動使用用“強化衝擊”力量攻擊時，可以選擇附帶上<span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>特性，不過該眩暈造成你攻擊時使用的強化衝擊等級的眩暈點數，無豁免，無法疊加，持續1輪。</p>
 <h2 id="s5-強化衝擊第四級">強化衝擊第四級</h2>
 <p>價格：CC+1800<br>運起“強化衝擊”的力量，持續你的耐力 / 輪。<br>·感知、敏捷再 +1 ，這是一個增強加值，可以帶來新的自動成功。<br>· DR/ 神兵提高到 4 點<br>·獲得快速醫療 1<br>當你主動使用“強化衝擊”力量攻擊時，變爲 9 加骰。當你強化衝擊到達第六級時，變爲 8 加骰。</p>
 <h2 id="s6-強化衝擊第五級">強化衝擊第五級</h2>
-<p>價格：B+3600<br>運起“強化衝擊”的力量，持續耐力 / 輪。<br>·力量、耐力再 +1 ，這是一個增強加值，可以帶來新的自動成功。<br>·肉體獲得【防能量武器】特性<br>·獲得快速醫療 2 （覆蓋低級效果）<br>當你主動使用“強化衝擊”力量攻擊時，若成功造成傷害時，目標必須做一次力量 + 傳奇力量 + 運動的檢定， DC= 他所受的傷害，不過他的體積值每有 1 點就能在這個檢定上得到一個附加成功。若其對抗失敗，則被你打飛每失敗數一米的距離並摔倒在地。擊飛的路線必須是直線，。如果有障礙擋在對手被擊飛的路線中，則對手和障礙各自受到等於剩餘移動距離的衝擊傷害，且對手將停在障礙臨近的區域。</p>
+<p>價格：B+3600<br>運起“強化衝擊”的力量，持續耐力 / 輪。<br>·力量、耐力再 +1 ，這是一個增強加值，可以帶來新的自動成功。<br>·肉體獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性<br>·獲得快速醫療 2 （覆蓋低級效果）<br>當你主動使用“強化衝擊”力量攻擊時，若成功造成傷害時，目標必須做一次力量 + 傳奇力量 + 運動的檢定， DC= 他所受的傷害，不過他的體積值每有 1 點就能在這個檢定上得到一個附加成功。若其對抗失敗，則被你打飛每失敗數一米的距離並摔倒在地。擊飛的路線必須是直線，。如果有障礙擋在對手被擊飛的路線中，則對手和障礙各自受到等於剩餘移動距離的衝擊傷害，且對手將停在障礙臨近的區域。</p>
 <h2 id="s7-強化衝擊第六級">強化衝擊第六級</h2>
-<p>價格：BB+5400<br>運起“強化衝擊”的力量，持續耐力 / 輪。<br>·感知、敏捷再 +1 ，這是一個增強加值，可以帶來新的自動成功。<br>·肉體獲得【全能量抗力 4 】<br>·獲得快速醫療 3 （覆蓋低級效果）<br>當你主動使用“強化衝擊”力量攻擊時，你的破甲和高速提升你使用的強化衝擊級數。</p>
+<p>價格：BB+5400<br>運起“強化衝擊”的力量，持續耐力 / 輪。<br>·感知、敏捷再 +1 ，這是一個增強加值，可以帶來新的自動成功。<br>·肉體獲得<span class="tref" data-t="全能量抗力" data-v="4" role="button" tabindex="0">全能量抗力 4</span><br>·獲得快速醫療 3 （覆蓋低級效果）<br>當你主動使用“強化衝擊”力量攻擊時，你的破甲和高速提升你使用的強化衝擊級數。</p>
 <h2 id="s8-強化衝擊第七級">強化衝擊第七級</h2>
 <p>價格：A+11000<br>運起“強化衝擊”的力量，持續耐力 / 輪。<br>·力量，耐力，感知，敏捷再 +1 ，這是一個增強加值，可以帶來新的自動成功。<br>·在持續時間內可以在宇宙空間中散步或者馬裏亞納海溝裏游泳，並且無視這之下惡劣環境所帶來的減值。<br>當你主動使用“強化衝擊”力量攻擊時，你命中後額外造成等於你使用的強化衝擊級數的傷害。</p>
 <h2 id="s9-強化衝擊第八級">強化衝擊第八級</h2>
@@ -72,9 +81,55 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s16-PS">PS</h3>
 <p>如果你有在空中可以自由移動的能力，那麼在空中移動時這項身法亦會有效，將本技巧所帶來的速度加入到該飛行能力所帶來的速度中。若該飛行能力的速度是基於你的基礎移動速度，則無法獲得速度提升。</p>
 <h2 id="s17-軍道殺拳-夜空火花">軍道殺拳 . 夜空火花</h2>
-<p>前提：強化衝擊第三級<br>拳勁如同夜空中的火花，產生爆裂。你在運起強化衝擊第三級以上的能力時，天生武器得到【爆矢】特性。</p>
+<p>前提：強化衝擊第三級<br>拳勁如同夜空中的火花，產生爆裂。你在運起強化衝擊第三級以上的能力時，天生武器得到<span class="tref" data-t="爆矢" data-v="" role="button" tabindex="0">爆矢</span>特性。</p>
 <h2 id="s18-軍道殺拳-機關鎗炮">軍道殺拳 . 機關鎗炮</h2>
-<p>前提：強化衝擊第二級。<br>當運起“強化衝擊第二級”或更高時，你的天生武器獲得 1 點提升。<br>當運起“強化衝擊第三級”或更高時，你的天生武器獲得【短點射】特性。只要你的肉搏等級到達彈藥的消耗，則獲得短點射帶來的好處。<br>當運起“強化衝擊第五級”或更高時，你的天生武器獲得【長點射】特性。只要你的肉搏等級到達彈藥的消耗，則獲得長點射帶來的好處。<br>當運起“強化衝擊第七級”或更高時，你的天生武器獲得【連射】特性。只要你的肉搏等級到達彈藥的消耗，則獲得連射帶來的好處。</p>
+<p>前提：強化衝擊第二級。<br>當運起“強化衝擊第二級”或更高時，你的天生武器獲得 1 點提升。<br>當運起“強化衝擊第三級”或更高時，你的天生武器獲得<span class="tref" data-t="短點射" data-v="" role="button" tabindex="0">短點射</span>特性。只要你的肉搏等級到達彈藥的消耗，則獲得短點射帶來的好處。<br>當運起“強化衝擊第五級”或更高時，你的天生武器獲得<span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span>特性。只要你的肉搏等級到達彈藥的消耗，則獲得長點射帶來的好處。<br>當運起“強化衝擊第七級”或更高時，你的天生武器獲得<span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span>特性。只要你的肉搏等級到達彈藥的消耗，則獲得連射帶來的好處。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

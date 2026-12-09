@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -62,7 +71,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s11-風速">風速</h3>
 <p>最基礎的特點，啓動後，在 THE FLASH 狀態下，你的基礎速度再增加傳奇敏捷 *5 米。</p>
 <h3 id="s12-光閃">光閃</h3>
-<p>你的肉搏攻擊檢定獲得等同於你傳奇敏捷的【高速】，並且你無視相當於你傳奇敏捷的【高速】。</p>
+<p>你的肉搏攻擊檢定獲得等同於你傳奇敏捷的<span class="tref" data-t="高速" data-v="" role="button" tabindex="0">高速</span>，並且你無視相當於你傳奇敏捷的<span class="tref" data-t="高速" data-v="" role="button" tabindex="0">高速</span>。</p>
 <h3 id="s13-脈衝">脈衝</h3>
 <p>你的攻擊、反射豁免和防禦獲得相當於傳奇敏捷的速度加值。</p>
 <h3 id="s14-狂追">狂追</h3>
@@ -88,7 +97,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s24-A-級">A 級</h2>
 <p>屬性：敏捷 +6 ，決心 +6<br>特性：英勇無畏，赤色蔭陽，人間霆雷<br>技能樹：開啓閃電俠 A 級技能樹</p>
 <h3 id="s25-英勇無畏">英勇無畏</h3>
-<p>Ek=1/2mv2 ！身爲極速者，憑藉着高速移動協助攻擊是最熟悉不過的能力。現在你的衝鋒攻擊（或是本血統內帶有【衝鋒】關鍵字的技能）可以在一次純位移的移動動作後，以一個標準動作使用。衝鋒的距離視爲移動動作所移動的距離並且並非是直線，但是其他方面仍然遵循衝鋒規則。同時，如果你在攻擊前移動了至少 50 米的話，那麼你可以支付傳奇敏捷和傳奇決心和的神速力，來藉助這股速度加強你的攻擊，每 20 米可以爲你的本次攻擊提升 1 點【破甲】值。</p>
+<p>Ek=1/2mv2 ！身爲極速者，憑藉着高速移動協助攻擊是最熟悉不過的能力。現在你的衝鋒攻擊（或是本血統內帶有【衝鋒】關鍵字的技能）可以在一次純位移的移動動作後，以一個標準動作使用。衝鋒的距離視爲移動動作所移動的距離並且並非是直線，但是其他方面仍然遵循衝鋒規則。同時，如果你在攻擊前移動了至少 50 米的話，那麼你可以支付傳奇敏捷和傳奇決心和的神速力，來藉助這股速度加強你的攻擊，每 20 米可以爲你的本次攻擊提升 1 點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>值。</p>
 <h3 id="s26-赤色蔭陽">赤色蔭陽</h3>
 <p>極速者在於神速力高度鏈接時，神速力會加速他們身體的恢復速度以保護他們，但事實上這需要至少是潛意識的參與。一回合一次，在該回合使用過純位移的移動動作後方可使用。消耗 X 點神速力，將最多等於你傳奇敏捷和傳奇決心之和的非完好生命槽的傷勢降低一級（惡性→嚴重→衝擊→完好），視爲結合在移動動作內的行爲。你支付的神速力點數爲【你降低傷勢的生命槽】數量，你治療的每點惡性傷害需要額外支付 2 點神速力。</p>
 <h3 id="s27-人間霆雷">人間霆雷</h3>
@@ -113,16 +122,16 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h5 id="s37-微風-自掌心掠過">微風，自掌心掠過</h5>
 <p>價格：D+500<br>能耗：1 點神速力<br>動作：標準動作<br>射程：敏捷 *2 米<br>目標：單體<br>範圍：無<br>持續：立即<br>描述：與超人或是綠燈俠不同，極速者並不具有飛行的能力，但是他們並不會如同普通人一樣因爲高空墜落而受傷，極速者可以以高速揮舞手臂，產生足以緩衝衝力的螺旋氣流。<br>被動：當你墜落時，你直接忽視的相當於你敏捷 *10 米的高度。<br>效果：你能用螺旋氣流阻礙敵人的行動，目標需進行一次力量 / 敏捷 + 運動檢定與你對抗，如果成功數小於（你的基礎速度 /10 ），那麼將受到差值的糾纏點數，該點數每輪下降 1 點，並且無法疊加。該技能只能在“ FLASH ”或“ THE FLASH ”狀態下使用。</p>
 <h6 id="s38-疾馳的深紅流星">疾馳的深紅流星</h6>
-<p>價格：D+500<br>能耗：1 點神速力<br>動作：自由動作<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一輪<br>描述：極速者最大的特點就在於其讓人應接不暇的速度，在極致的高速之下，他人甚至連反應的時間也沒有。<br>效果：你可以無視（你的基礎速度值 /10 ）點【高速】。該技能只能在“ FLASH ”或“ THE FLASH ”狀態下使用。</p>
+<p>價格：D+500<br>能耗：1 點神速力<br>動作：自由動作<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一輪<br>描述：極速者最大的特點就在於其讓人應接不暇的速度，在極致的高速之下，他人甚至連反應的時間也沒有。<br>效果：你可以無視（你的基礎速度值 /10 ）點<span class="tref" data-t="高速" data-v="" role="button" tabindex="0">高速</span>。該技能只能在“ FLASH ”或“ THE FLASH ”狀態下使用。</p>
 <h3 id="s39-C-級閃電俠技能樹">C 級閃電俠技能樹</h3>
 <h4 id="s40-FLASH-強化">FLASH 強化</h4>
-<p>價格：33XP<br>動作：被動<br>效果：你可以通過這個強化技能，將“ FLASH “增加的移動速度提升爲每輪血統等級 *10 米，額外獲得 3 點在 FLASH 狀態內的常駐【高速】。並且只要你可以在水面、流沙、沼澤等液態表面正常移動；或者在崎嶇的惡劣地形，以及與地面垂直的牆面上半速移動，比如踩着牆面直接跑上 10 樓（但結束移動時必須找到支撐點）。非戰鬥狀態下，在旗杆、電線杆頂端和鋼絲繩等狹小的地方站立行走時，無需進行運動檢定。你可以將自己的移動動作拆分爲兩部分使用（這兩次移動只能用於移動），中間可以夾雜標準動作，但是若這樣做，兩次移動動作的效果減半。你也可以每場景一次，於一回合獲得一個額外的移動動作（不可轉化爲其他動作，且只能用於移動）。</p>
+<p>價格：33XP<br>動作：被動<br>效果：你可以通過這個強化技能，將“ FLASH “增加的移動速度提升爲每輪血統等級 *10 米，額外獲得 3 點在 FLASH 狀態內的常駐<span class="tref" data-t="高速" data-v="" role="button" tabindex="0">高速</span>。並且只要你可以在水面、流沙、沼澤等液態表面正常移動；或者在崎嶇的惡劣地形，以及與地面垂直的牆面上半速移動，比如踩着牆面直接跑上 10 樓（但結束移動時必須找到支撐點）。非戰鬥狀態下，在旗杆、電線杆頂端和鋼絲繩等狹小的地方站立行走時，無需進行運動檢定。你可以將自己的移動動作拆分爲兩部分使用（這兩次移動只能用於移動），中間可以夾雜標準動作，但是若這樣做，兩次移動動作的效果減半。你也可以每場景一次，於一回合獲得一個額外的移動動作（不可轉化爲其他動作，且只能用於移動）。</p>
 <h5 id="s41-分子震盪">分子震盪</h5>
 <p>前提：鐵壁下的幽魂之音<br>價格：C+1000<br>能耗：3 點神速力<br>動作：反射動作<br>射程：無<br>目標：特殊<br>範圍：無<br>持續：立即<br>描述：一般的超能力者對於飛行道具或者閃避，或者憑藉自身的防禦硬接，而然，爲了速度而生的極速者不會使用這些會影響自身速度的行爲。而是――穿過它們！<br>效果：對於“鐵壁下的幽魂之音”生效的攻擊，你針對一次攻擊進行一次反射動作，減免等同於你成功數的傷害。對於可以穿過的實體物質，你可以進行一次 DC 爲物體體積的敏捷檢定，若成功則可以使用一個標準動作來穿過該物質。若你失敗，則會受到等同於 DC 的傷害。該技能只能在“ FLASH ”或“ THE FLASH ”狀態下使用。</p>
 <h6 id="s42-隕星螺旋">隕星螺旋</h6>
 <p>前提：微風，自掌心掠過<br>價格：C+1000<br>動作：被動<br>描述：與超人或是綠燈俠不同，極速者並不具有飛行的能力，但是他們並不會如同普通人一樣因爲高空墜落而受傷，極速者可以以高速揮舞手臂，產生足以緩衝衝力的螺旋氣流。<br>被動：你無視墜落傷害。<br>效果：當你發動“微風，自掌心掠過”時，你可以螺旋氣流的高速旋轉使他人暈眩，你進行敏捷 + 決心檢定，目標進行一次強韌豁免。你的每一個勝出數都會帶來 1 點暈眩點數，可以疊加，最大爲你的敏捷值。該技能只能在“ FLASH ”或“ THE FLASH ”狀態下使用。</p>
 <h6 id="s43-中城閃光">中城閃光</h6>
-<p>前提：疾馳的深紅流星<br>價格：C+1000<br>能耗：3 點神速力<br>動作：自由動作<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一輪<br>描述：極速者最大的特點就在於其讓人應接不暇的速度，在極致的高速之下，他人甚至連反應的時間也沒有。<br>效果：你可以無視（你的基礎速度值 /10 ） + 你的血統等級點的【高速】（小數點後捨去），並且獲得相當於（你的基礎速度值 /10 ）點的閃避防禦（小數點後捨去）。該技能只能在“ FLASH ”或“ THE FLASH ”狀態下使用 。</p>
+<p>前提：疾馳的深紅流星<br>價格：C+1000<br>能耗：3 點神速力<br>動作：自由動作<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一輪<br>描述：極速者最大的特點就在於其讓人應接不暇的速度，在極致的高速之下，他人甚至連反應的時間也沒有。<br>效果：你可以無視（你的基礎速度值 /10 ） + 你的血統等級點的<span class="tref" data-t="高速" data-v="" role="button" tabindex="0">高速</span>（小數點後捨去），並且獲得相當於（你的基礎速度值 /10 ）點的閃避防禦（小數點後捨去）。該技能只能在“ FLASH ”或“ THE FLASH ”狀態下使用 。</p>
 <h3 id="s44-B-級閃電俠技能樹">B 級閃電俠技能樹</h3>
 <h4 id="s45-完美級分子震盪">完美級分子震盪</h4>
 <p>價格：B+2000<br>能耗：5 點神速力<br>動作：反射動作 / 移動動作<br>目標：特殊<br>範圍：無<br>持續：立即<br>描述：一般的超能力者對於飛行道具或者閃避，或者憑藉自身的防禦硬接，而然，爲了速度而生的極速者不會使用這些會影響自身速度的行爲。而是――穿過它們！<br>效果：你以反射動作針對某個對你的攻擊發動本能力，你的防禦獲得相當於基礎防禦與閃避防禦之和的偏移防禦，這在視覺效果上視爲對方的攻擊徑直穿過了你。你同樣可以以此來逃脫束縛着你的事物，消耗一個移動動作進行一次敏捷 + 決心檢定，計算被束縛的支線等級（無支線 1 ， D3 ， C9 ， B27 以此類推），若你的成功數超過其支線等級，則你可以立即擺脫。（包括但不限於被擒抱、被枷鎖束縛、被黏住等等）。<br>進化：你可以額外支付 16XP 讓該技能進化，你能夠在被附身時以一個反射動作振動自身分子，與附體者進行一次意志對抗，若你成功，則你無視這次附身的負面效果，並且以自身爲囚牢，困住附體者的精神，你可以在任意時刻將其放出，每維持囚禁一輪都消耗你 1 點神速力。</p>
@@ -138,17 +147,63 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+2000<br>能耗：5 點神速力<br>動作：移動動作<br>射程：觸及範圍<br>目標：單體<br>持續：立即<br>描述：極速者們的基礎能力之一就是振動自身的分子，通過調整自身的分子振動頻率，他們能夠如若無物般穿過阻礙。不過，比起死物來，生物因爲大部分由在分子層面上更加複雜的有機物構成，且內部常時處於複雜的運動中，所以需要更加集中精神來穿過，並且，在戰鬥中保持高精度的分子震盪同時也是個難點，因此這招即使對於大部分極速者來說也是難事。<br>效果：你本輪接下來的近戰攻擊變爲接觸攻擊，並且，可以無視最多等於你傳奇敏捷與攻擊關鍵技能上附加成功之和的任意傷害減免，傷害吸收和傷害抵消。</p>
 <h3 id="s51-配套裝備">配套裝備</h3>
 <h4 id="s52-閃點碧盔">閃點碧盔</h4>
-<p>本質：本物品正常情況下爲科技本質，注入神速力後變爲特異本質<br>價格：B+4000<br>分類：輕甲<br>描述：這是未來的巴里・艾倫爲了彌補神速力空間的裂痕而爲此研發的。大概是爲了懷念至黑之夜時短暫的加入，巴里將其製作爲象徵希望的藍色。這套盔甲的主要目的是爲了監測神速力，但是同時它也是一副堅不可摧的護甲，擁有着驚人的效能。<br>盔甲基本屬性：盔甲防禦 6/6<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：本物品正常情況下爲科技本質，注入神速力後變爲特異本質<br>價格：B+4000<br>分類：輕甲<br>描述：這是未來的巴里・艾倫爲了彌補神速力空間的裂痕而爲此研發的。大概是爲了懷念至黑之夜時短暫的加入，巴里將其製作爲象徵希望的藍色。這套盔甲的主要目的是爲了監測神速力，但是同時它也是一副堅不可摧的護甲，擁有着驚人的效能。<br>盔甲基本屬性：盔甲防禦 6/6<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h4 id="s53-神速力注入">神速力注入</h4>
 <p>根據情況不同，盔甲的激發方式分爲如下二種，在兩個模式間互相轉化需要一個移動動作。。</p>
 <h4 id="s54-1-戰鬥模式">1. 戰鬥模式</h4>
-<p>該模式可以在戰鬥發生後自動激活，因爲盔甲本身裝載了高智能電腦在內，所以即使是本人沒有察覺到的偷襲也可以自動激活神速力。這種模式下盔甲防禦爲 12/12 ，具有【防彈】【防能量武器】和【封閉 5 】特性。神速力會自動外放改變周圍的環境，你在敏捷上獲得 4 點環境加值，以及 3 點全能量抗性和 2 點 DR/ 穿刺。該模式每回合會消耗你 1 點神速力，直至你取消它或者無法維持。</p>
+<p>該模式可以在戰鬥發生後自動激活，因爲盔甲本身裝載了高智能電腦在內，所以即使是本人沒有察覺到的偷襲也可以自動激活神速力。這種模式下盔甲防禦爲 12/12 ，具有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>和<span class="tref" data-t="封閉" data-v="5" role="button" tabindex="0">封閉 5</span>特性。神速力會自動外放改變周圍的環境，你在敏捷上獲得 4 點環境加值，以及 3 點全能量抗性和 2 點 DR/ 穿刺。該模式每回合會消耗你 1 點神速力，直至你取消它或者無法維持。</p>
 <h4 id="s55-2-長途模式">2. 長途模式</h4>
 <p>非戰鬥模式下，該模式可以自動激活，你可以在該模式下一直保持“ FLASH ”或者“ THE FLASH ”的狀態而不消耗神速力。但是若你每輪增加速度，則需要如常消耗神速力，並且只要你的神速力槽不空，你就可以維持該模式。</p>
 <h3 id="s56-A-級閃電俠技能樹">A 級閃電俠技能樹</h3>
 <h4 id="s57-無限質量的一擊">無限質量的一擊</h4>
 <p>價格：A+4000<br>能耗：7 點神速力<br>動作：整輪動作<br>射程：兩倍移動距離<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：雖然速度能增強攻擊的強度這點人盡皆知，但是若非經過充分訓練，大部分人助跑的攻擊甚至連近在咫尺的目標都無法觸及。擁有高速度的極速者更是如此，他們需要花費大量的時間去熟悉，去練習，讓自己能夠藉助這超越一切的極速進攻，哪怕只是普通的揮拳一樣如此，而將接近極限的速度搭配上那瞬間的一擊之力，即使一個星體的撞擊亦不過如此。此所謂，無限質量的一擊。<br>效果：每個場景一次，你進行一次衝鋒，這次攻擊可以發動“英勇無畏”。（在 C （裝） G （逼）效果上，然後你獲得以下效果：<br>本次攻擊獲得相當於傳奇決心與傳奇敏捷之和的附加成功。<br>本次攻擊中由於衝鋒帶來的上限變爲敏捷與力量之和，並且等額增加傷害上限。<br>本次攻擊不會降低你的防禦。<br>本次攻擊的傷害上限的關鍵屬性變爲敏捷與力量之和。<br>你進行一次運動技能檢定，並將成功數作爲額外的增強 DP 加入衝鋒攻擊中。<br>本次攻擊你無視目標的特定部位減值。</p>
 <p>增幅：你每有 1 點傳奇敏捷，你可以多支付 1 神速力，增加等同於你基礎移動速度的距離。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

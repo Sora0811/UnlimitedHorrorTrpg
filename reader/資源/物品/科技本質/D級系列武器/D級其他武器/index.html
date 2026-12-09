@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -41,7 +50,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h1 id="s1-D級其他武器">D級其他武器</h1>
 <hr>
 <h2 id="s2-Gerbera-噴射拳">Gerbera（噴射拳）</h2>
-<p>本質：科技本質<br>價格：D+1000<br>前提：需求力量6<br>分類：拳套<br>體積：1<br>武器基本屬性：提升雙手天生武器傷害0L<br>武器基本屬性：【格擋】</p>
+<p>本質：科技本質<br>價格：D+1000<br>前提：需求力量6<br>分類：拳套<br>體積：1<br>武器基本屬性：提升雙手天生武器傷害0L<br>武器基本屬性：<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span></p>
 <h3 id="s3-噴射">噴射</h3>
 <p>以一個迅捷動作，向任意方向移動5米。之後角色獲得速度爲自身體積的飛行能力（如常需要移動動作），機動性爲笨拙，持續1輪。</p>
 <h3 id="s4-蓄力光束">蓄力光束</h3>
@@ -51,7 +60,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>耗能：一枚標準電池可以噴射10次，更換電池是一個整輪動作。</p>
 <hr>
 <h2 id="s6-OverTure-雷掌">OverTure（雷掌）</h2>
-<p>本質：科技本質<br>價格：D+1000<br>前提：需求力量3<br>分類：拳套<br>體積：1<br>武器基本屬性：提升雙手天生武器傷害0L<br>武器基本屬性：【格擋】</p>
+<p>本質：科技本質<br>價格：D+1000<br>前提：需求力量3<br>分類：拳套<br>體積：1<br>武器基本屬性：提升雙手天生武器傷害0L<br>武器基本屬性：<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span></p>
 <h3 id="s7-雷掌">雷掌</h3>
 <p>以一個標準動作，選擇觸及範圍內一個目標，然後以其爲中心範圍1米的所有其他單位（不包括你自己）造成3點雷電嚴重傷害。</p>
 <h3 id="s8-爆破">爆破</h3>
@@ -61,7 +70,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>耗能：一枚標準電池可以釋放雷掌10次，更換電池是一個整輪動作。</p>
 <hr>
 <h2 id="s10-PunchLine-火箭拳">PunchLine（火箭拳）</h2>
-<p>本質：科技本質<br>價格：D+500<br>前提：需求力量3<br>分類：拳套<br>體積：1<br>武器基本屬性：提升雙手天生武器傷害0L<br>武器基本屬性：【格擋】</p>
+<p>本質：科技本質<br>價格：D+500<br>前提：需求力量3<br>分類：拳套<br>體積：1<br>武器基本屬性：提升雙手天生武器傷害0L<br>武器基本屬性：<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span></p>
 <h3 id="s11-Flyaway">Flyaway</h3>
 <p>選擇20米內一個目標，以一個移動動作將拳套擊出，之後你失去本物品，然後該單位每輪結束時受到1點物理衝擊傷害，PunchLine飛行持續7輪。畫面上表現爲PunchLine不斷圍繞該單位盤旋並試圖撞擊。特殊的，如果在飛行結束前沒有收回，有可能會造成本武器遺失或被敵人獲得。</p>
 <h3 id="s12-Takethis">Takethis</h3>
@@ -69,11 +78,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>耗能：一枚標準電池可以維持PunchLine10輪飛行，更換電池是一個整輪動作。</p>
 <hr>
 <h2 id="s13-Tomboy-充能手">Tomboy（充能手）</h2>
-<p>本質：科技本質<br>價格：D+500<br>前提：需求力量6<br>分類：拳套<br>體積：1<br>武器基本屬性：提升雙手天生武器傷害0L<br>武器基本屬性：【格擋】<br>描述：“我一直在思考怎麼搞一件與你的槍和劍增加威力的東西，但是這傢伙，輸出減值堪稱荒謬。甚至你也會難以駕馭。”BY尼科萊特・戈爾多斯坦。</p>
+<p>本質：科技本質<br>價格：D+500<br>前提：需求力量6<br>分類：拳套<br>體積：1<br>武器基本屬性：提升雙手天生武器傷害0L<br>武器基本屬性：<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span><br>描述：“我一直在思考怎麼搞一件與你的槍和劍增加威力的東西，但是這傢伙，輸出減值堪稱荒謬。甚至你也會難以駕馭。”BY尼科萊特・戈爾多斯坦。</p>
 <h3 id="s14-充能形態">充能形態</h3>
 <p>以一個移動動作啓動，之後手持的所有具有能耗的科技本質物品能耗變爲十倍，之後若該物品具有充能、蓄力、瞄準等類似能力則將直接進入該狀態，持續到以一個移動動作關閉本能力，本效果持續期間，角色每此攻擊需要額外消耗1個移動動作。</p>
 <h3 id="s15-爆矢">爆矢</h3>
-<p>當充能形態特性啓動時，角色手持科技本質的槍械武器傷害提升2點，破甲提升3點，獲得【爆矢】【貫穿】特性。</p>
+<p>當充能形態特性啓動時，角色手持科技本質的槍械武器傷害提升2點，破甲提升3點，獲得<span class="tref" data-t="爆矢" data-v="" role="button" tabindex="0">爆矢</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性。</p>
 <h3 id="s16-脆弱的藝術品">脆弱的藝術品</h3>
 <p>此物品可以被攻擊，視爲生命值10L的物體。攻擊拳套需要承受5點特定部位減值，如果被擊碎，則角色直接失去本物品。</p>
 <p>注：這個系列源於鬼泣5尼祿的義肢，大部分爲科技本質，少部分魔幻本質未收錄，在結局尼祿的手臂長回來後也可以如同拳套一般使用。可以酌情刪除部分。</p>
@@ -85,20 +94,20 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>注：本物品來自合金裝備復仇崛起，在原著中具有極高的破甲能量，擊穿了納米改造後議員的身軀。</p>
 <hr>
 <h2 id="s19-記憶金屬線">記憶金屬線</h2>
-<p>本質：科技本質<br>價格：D+500<br>分類：鞭<br>體積：4<br>描述：在自己手裏時是細線，而離開身體就變成銳利無比的殺人利器，通過輸入自身的 DNA 編碼使其絕對不會傷到自身。<br>武器基本屬性：武器傷害 6L ，【 8 加骰】，觸及 10 米<br>武器特殊屬性：【軟兵器】</p>
+<p>本質：科技本質<br>價格：D+500<br>分類：鞭<br>體積：4<br>描述：在自己手裏時是細線，而離開身體就變成銳利無比的殺人利器，通過輸入自身的 DNA 編碼使其絕對不會傷到自身。<br>武器基本屬性：武器傷害 6L ，【 8 加骰】，觸及 10 米<br>武器特殊屬性：<span class="tref" data-t="軟兵器" data-v="" role="button" tabindex="0">軟兵器</span></p>
 <h3 id="s20-隱藏武器">隱藏武器</h3>
 <p>本武器收起後體積只有 1 ，可以僞裝成金絲戒指、髮卡、手環等正常飾物，因此在試圖將之隱藏的檢定上獲得 3DP 的器械加值。</p>
 <h3 id="s21-緊勒">緊勒</h3>
 <p>當使用這把武器擒抱一個目標時，每回合可對該目標造成 2 點嚴重傷害。</p>
-<p>認主：本武器獲得【認主】特性，之後只有該人物或者 DNA 與之完全相同的人纔可以正常的使用此物品，且記憶金屬線無論如何都不會對其造成傷害。</p>
+<p>認主：本武器獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性，之後只有該人物或者 DNA 與之完全相同的人纔可以正常的使用此物品，且記憶金屬線無論如何都不會對其造成傷害。</p>
 <hr>
 <h2 id="s22-激光匕首">激光匕首</h2>
-<p>本質：科技本質<br>價格：D+500<br>分類：匕首<br>體積：1<br>描述：這把匕首有着光子束的刀刃，可以輕易切開物理的甲冑。不啓動時看起來只是一根自來水筆大小的短棍。<br>武器基本屬性：武器傷害5L，破甲6，【9加骰】<br>武器特殊屬性：【能量武器】<br>耗能：一枚標準能量電池可開啓5分鐘，啓動是一個自由動作。更換電池是一個整輪動作。不開啓時，本武器視爲武器傷害2B的短棍，失去所有武器基本屬性，武器特殊屬性以及“刺穿”特性。</p>
+<p>本質：科技本質<br>價格：D+500<br>分類：匕首<br>體積：1<br>描述：這把匕首有着光子束的刀刃，可以輕易切開物理的甲冑。不啓動時看起來只是一根自來水筆大小的短棍。<br>武器基本屬性：武器傷害5L，破甲6，【9加骰】<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><br>耗能：一枚標準能量電池可開啓5分鐘，啓動是一個自由動作。更換電池是一個整輪動作。不開啓時，本武器視爲武器傷害2B的短棍，失去所有武器基本屬性，武器特殊屬性以及“刺穿”特性。</p>
 <h3 id="s23-刺穿">刺穿</h3>
-<p>使用本武器進行攻擊時，無視其盔甲帶來的【防能量武器】特性。</p>
+<p>使用本武器進行攻擊時，無視其盔甲帶來的<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。</p>
 <hr>
 <h2 id="s24-星際陸戰軍動力拳套">星際陸戰軍動力拳套</h2>
-<p>本質：科技本質<br>價格：D+500<br>分類：拳套<br>體積：3<br>武器基本屬性：提升雙手天生武器傷害 1L ，提升雙手天生武器破甲 2 點<br>武器特殊屬性：【肉搏武器】</p>
+<p>本質：科技本質<br>價格：D+500<br>分類：拳套<br>體積：3<br>武器基本屬性：提升雙手天生武器傷害 1L ，提升雙手天生武器破甲 2 點<br>武器特殊屬性：<span class="tref" data-t="肉搏武器" data-v="" role="button" tabindex="0">肉搏武器</span></p>
 <h3 id="s25-重擊">重擊</h3>
 <p>使用本武器進行攻擊時，攻擊檢定獲得 3 點附加成功。若目標穿着重甲，則再增加 1 點附加成功。若目標的體積超過 15 ，則再增加 1 點附加成功。</p>
 <h3 id="s26-拳爪">拳爪</h3>
@@ -109,17 +118,17 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你可以花費 500 分，在動力拳套上加裝風暴爆矢，數據視爲爆矢步槍但是射程變爲 150 米。</p>
 <hr>
 <h2 id="s29-榮耀之矛">榮耀之矛</h2>
-<p>本質：科技本質<br>價格：D+500<br>分類：長矛<br>體積：4<br>前提：需求白刃技能 4<br>描述：這是一種加強版的鐵血雙頭矛，使用了特殊的動能武器技術以及防酸塗層，只有成功獵殺了一隻異形母皇的勇士才能獲得的特殊雙頭矛，上面有特殊骨鏈做成的裝飾。<br>武器基本屬性：武器傷害 10L ，破甲 4 ，【 9 加骰】<br>武器特殊屬性：【雙手】【長柄武器】【重投擲武器】</p>
+<p>本質：科技本質<br>價格：D+500<br>分類：長矛<br>體積：4<br>前提：需求白刃技能 4<br>描述：這是一種加強版的鐵血雙頭矛，使用了特殊的動能武器技術以及防酸塗層，只有成功獵殺了一隻異形母皇的勇士才能獲得的特殊雙頭矛，上面有特殊骨鏈做成的裝飾。<br>武器基本屬性：武器傷害 10L ，破甲 4 ，【 9 加骰】<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span><span class="tref" data-t="重投擲武器" data-v="" role="button" tabindex="0">重投擲武器</span></p>
 <h3 id="s30-衝鋒投擲">衝鋒投擲</h3>
 <p>當使用本武器進行衝鋒攻擊或者投擲攻擊時，該攻擊檢定獲得 1 點附加成功。</p>
 <h3 id="s31-特殊材質">特殊材質</h3>
-<p>本武器獲得【精金】特性。</p>
+<p>本武器獲得<span class="tref" data-t="精金" data-v="" role="button" tabindex="0">精金</span>特性。</p>
 <hr>
 <h2 id="s32-高週波刀">高週波刀</h2>
 <p>本質：科技本質<br>價格：D+1000<br>分類：刀<br>體積：3<br>描述：以那些怪物級的傢伙手中的特製武器進行量產化得到的結果，雖然有一定的缺陷，不過使用起來的效果依然良好。<br>武器基本屬性：武器傷害 6L ，破甲 2 ，【 9 加骰】<br>武器特殊屬性：無</p>
 <h3 id="s33-過載">過載</h3>
 <p>使用該武器攻擊時，可以用自由動作發動過載。該次攻擊中，該武器的武器傷害提升 3L ，且破甲提升 2 點。這種過載最多使用 50 次，發動 50 次後該武器損毀。<br>=========================================================================================================== 機械權杖</p>
-<p>本質：科技本質<br>價格：D+2000<br>分類：權杖<br>體積：4<br>前提：需求力量 6 ，需求敏捷 6<br>描述：機械神教的技術神甫們所使用的工具，集成了幾乎所有的機械工具和輔助器械於一體，同時也是一件強力的“臨時”武器。<br>武器基本屬性：見下<br>武器特殊屬性：【雙手】【威猛】【格擋】【長柄武器】【沉重】</p>
+<p>本質：科技本質<br>價格：D+2000<br>分類：權杖<br>體積：4<br>前提：需求力量 6 ，需求敏捷 6<br>描述：機械神教的技術神甫們所使用的工具，集成了幾乎所有的機械工具和輔助器械於一體，同時也是一件強力的“臨時”武器。<br>武器基本屬性：見下<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span><span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span><span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span></p>
 <h3 id="s34-多種配件">多種配件</h3>
 <p>按照使用的部位不同，機械權杖作爲武器使用時能夠使用以下幾種攻擊模式：</p>
 <h3 id="s35-電鋸">電鋸</h3>
@@ -142,7 +151,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s43-推進攻擊">推進攻擊</h3>
 <p>消耗 2 點能量，使用本武器進行攻擊時，攻擊檢定獲得 2 點附加成功，同時若持有者的屬性未到達前提，則每有 1 點差值，受到 1 點衝擊傷害。</p>
 <h3 id="s44-切割光束">切割光束</h3>
-<p>武器傷害 1L ，分類步槍，造成光能嚴重傷害，只能單發，基本射程 5 米，【能量武器】。獲得“高能攻擊”特性。</p>
+<p>武器傷害 1L ，分類步槍，造成光能嚴重傷害，只能單發，基本射程 5 米，<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>。獲得“高能攻擊”特性。</p>
 <h3 id="s45-高能攻擊">高能攻擊</h3>
 <p>每消耗 1 點能量，則武器傷害增加 1 點，最多消耗 5 點。</p>
 <h3 id="s46-機牀">機牀</h3>
@@ -150,7 +159,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>耗能：機械權杖每持續工作一小時需要消耗 1 點能量，使用武器的特殊攻擊或是加大工作能量也需要消耗額外的能量，視情況而定。它使用大型能量電池充能，每一塊提供 100 點能量。</p>
 <hr>
 <h2 id="s47-液態金屬萬能武器臂環">液態金屬萬能武器臂環</h2>
-<p>本質：科技本質<br>價格：D+1000<br>分類：見下<br>描述：銀色的金屬護臂，厚重卻柔軟。表面的顏色和式樣可以隨意變換，也可以跟個人數據中心連接，變成顯示屏。<br>認主：使用者第一次佩戴之後，會與其建立心靈聯繫，本物品獲得【認主】特性。</p>
+<p>本質：科技本質<br>價格：D+1000<br>分類：見下<br>描述：銀色的金屬護臂，厚重卻柔軟。表面的顏色和式樣可以隨意變換，也可以跟個人數據中心連接，變成顯示屏。<br>認主：使用者第一次佩戴之後，會與其建立心靈聯繫，本物品獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s48-武器變換">武器變換</h3>
 <p>平時本物品爲一個體積 1 的臂環，也可以按使用者的意願，它的護臂形態最大可以變化到一件衣服的大小，最小可以變化到戒指首飾的大小，顏色款式可以由你決定。在使用時，使用者可以以一個移動動作，讓其變爲幾種基礎武器形態，從基礎冷兵器列表中選擇一個，變成對應的武器，獲得對應的分類，武器基本屬性，武器特殊屬性，以及特性。形態可根據使用者的想象而有些微的修改，但無論形態爲何，外表都會看起來都會是閃亮，流動的銀色金屬武器。</p>
 <h3 id="s49-武器增強">武器增強</h3>
@@ -181,7 +190,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>AI 也能爲你的武器環提供語音，表情，理解，分析等多種服務，這使得你進行社交相關檢定時獲得 3DP 器械加值。同時它還儲存了想當程度的戰術信息，在戰鬥中提醒你相關情況。並能通過武器環與持有者間的心靈連接，利用你的探知手段來分析你遇到的敵人的行動模式和戰鬥能力，使你戰鬥中的所有非社交系檢定獲得 6DP 的器械加值。</p>
 <hr>
 <p>「 S ・ A ・ B ・ B 」超高壓乙炔氣體劍</p>
-<p>本質：科技本質<br>價格：D+500<br>分類：重劍 / 長劍 / 突刺劍<br>體積：1<br>描述：這把劍的刃部是藉由經過高度壓縮的氧氣配合乙炔輔助燃燒而成的光焰，其溫度高達四千度以上，是能將包括劍手在內的一切焚燒殆盡的危險武器。<br>武器基本屬性：武器傷害 7L ，破甲 3 ，【 9 加骰】<br>武器特殊屬性：【能量武器】</p>
+<p>本質：科技本質<br>價格：D+500<br>分類：重劍 / 長劍 / 突刺劍<br>體積：1<br>描述：這把劍的刃部是藉由經過高度壓縮的氧氣配合乙炔輔助燃燒而成的光焰，其溫度高達四千度以上，是能將包括劍手在內的一切焚燒殆盡的危險武器。<br>武器基本屬性：武器傷害 7L ，破甲 3 ，【 9 加骰】<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span></p>
 <h5 id="s62-啓動武器">啓動武器</h5>
 <p>本武器不啓動時，視爲握柄部分體積爲 1 。啓動需要一個迅捷動作，不過一個迅捷動作就可以啓動所有已經握持在手中的 S ・ A ・ B ・ B 。</p>
 <p>耗能：耗能：本武器使用標準能量電池供能，一枚標準電池可以啓動本武器 5 分鐘。並且每使用該武器一輪，需要消耗 1 格 /2 格 /4 格（分別對應突刺劍、長劍和重劍）高壓縮乙炔燃料。主神處可以兌換兩種乙炔燃料盒，分別是價值 10 分的普通版（內存燃料 50 格）和價值 100 分的高壓縮版（內存燃料 600 格），更換乙炔燃料盒需要兩個整輪動作。<br>啓動之後，根據出力的不同可以分別視爲短劍、長劍或重劍。</p>
@@ -189,7 +198,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本武器造成的傷害爲火焰傷害。並且在使用本武器時，只要維持開啓狀態，每輪使用者就會受到 1 點火焰衝擊傷害，並且在基於身體屬性的檢定上承受 -1DP 由高溫帶來的環境減值，如果攻擊沒有得到任何成功數，那麼會對自己造成 2 點火焰嚴重傷害。</p>
 <hr>
 <h2 id="s64-試用型武器第-001-號-打樁機">試用型武器第 001 號―打樁機</h2>
-<p>本質：科技本質<br>價格：D+1000<br>分類：特殊武器（打樁機）<br>體積：2<br>前提：需求力量 6<br>武器基本屬性：武器傷害 5L ，破甲 5 ，【 9 加骰】，裝彈量 6<br>武器特殊屬性：【貫穿】【爆矢】</p>
+<p>本質：科技本質<br>價格：D+1000<br>分類：特殊武器（打樁機）<br>體積：2<br>前提：需求力量 6<br>武器基本屬性：武器傷害 5L ，破甲 5 ，【 9 加骰】，裝彈量 6<br>武器特殊屬性：<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span><span class="tref" data-t="爆矢" data-v="" role="button" tabindex="0">爆矢</span></p>
 <h3 id="s65-特殊彈藥">特殊彈藥</h3>
 <p>打樁機採用的是一種特殊的彈藥，價格 10 分一發。每當 6 發射擊完後，需要花費一個整輪動作進行填裝。</p>
 <h3 id="s66-打樁機-刺穿炸裂">打樁機―刺穿炸裂！</h3>
@@ -198,7 +207,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>持有者使用本武器進行衝鋒時，可以消耗 1 點意志力，然後效果改變爲衝鋒時每減少 2 點基礎防禦即可在進行近戰攻擊時獲得 1 點自動成功。</p>
 <hr>
 <h2 id="s68-超電磁散彈槍">超電磁散彈槍</h2>
-<p>本質：科技本質<br>價格：D+500<br>分類：散彈槍<br>前提：需求力量 2<br>體積：3<br>武器基本屬性：武器傷害 6L 破甲 5 基本射程 50 米 裝彈量 30+1<br>武器特殊屬性：【能量武器】</p>
+<p>本質：科技本質<br>價格：D+500<br>分類：散彈槍<br>前提：需求力量 2<br>體積：3<br>武器基本屬性：武器傷害 6L 破甲 5 基本射程 50 米 裝彈量 30+1<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span></p>
 <h3 id="s69-超電磁彈藥">超電磁彈藥</h3>
 <p>彈藥使用超電磁彈藥</p>
 <h3 id="s70-電磁麻痹">電磁麻痹</h3>
@@ -209,7 +218,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>超電磁彈藥的價格爲對應的標準彈藥的 100 倍，不可進行改造。</p>
 <hr>
 <p>0 式斬艦刀</p>
-<p>本質：科技本質<br>價格：D+1000<br>分類：重劍<br>體積：見下<br>描述：這是一把尺寸巨大的實體戰刀，以同名的特機用武器爲原形，主神可以爲輪迴者提供適合單人使用的版本，其刀身溶入了具有延展性的強化合金，刀柄和各部位裝備了姿勢制御用噴口。但是，過於沉重的構造和龐大的體積也讓一般人根本無法使用。<br>武器基本屬性：武器傷害 8L ，破甲 3 ，可以造成揮砍或者鈍擊傷害。<br>武器特殊屬性：【雙手】</p>
+<p>本質：科技本質<br>價格：D+1000<br>分類：重劍<br>體積：見下<br>描述：這是一把尺寸巨大的實體戰刀，以同名的特機用武器爲原形，主神可以爲輪迴者提供適合單人使用的版本，其刀身溶入了具有延展性的強化合金，刀柄和各部位裝備了姿勢制御用噴口。但是，過於沉重的構造和龐大的體積也讓一般人根本無法使用。<br>武器基本屬性：武器傷害 8L ，破甲 3 ，可以造成揮砍或者鈍擊傷害。<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span></p>
 <h3 id="s73-體積增強">體積增強</h3>
 <p>本武器由購買者決定其體積，其體積等於購買者在購買時的體積 +1. 計算購買者體積時，只計算其平時體積（如魔龍變，蟲族改造帶來的永久體積改變），任何可以臨時改變其體積的能力（如毒液，變巨術，雲朵果實等臨時體積改變）改變後的體積不做計算。</p>
 <h3 id="s74-姿勢制御">姿勢制御</h3>
@@ -223,7 +232,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s78-改良">改良</h3>
 <p>三式斬艦刀，以液態金屬技術改良之後的新型斬艦刀，攜帶更方便，性能更優異，<br>在 0 式的基礎上，變更如下，你必須先擁有 0 式，再投入追加價格獲得全新的三式斬艦刀。</p>
 <h2 id="s79-三式斬艦刀">三式斬艦刀</h2>
-<p>本質：科技本質<br>價格：C+1500<br>分類：重劍<br>體積：與 0 式斬艦刀相同<br>武器基本屬性：武器傷害 10L ，破甲 6 ，【 9 加骰】<br>武器特殊屬性：【雙手】</p>
+<p>本質：科技本質<br>價格：C+1500<br>分類：重劍<br>體積：與 0 式斬艦刀相同<br>武器基本屬性：武器傷害 10L ，破甲 6 ，【 9 加骰】<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span></p>
 <h3 id="s80-液態金屬">液態金屬</h3>
 <p>使用者可以以一個移動動作在體積 1 和原始體積間切換。</p>
 <h3 id="s81-對艦兵裝">對艦兵裝</h3>
@@ -234,7 +243,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>攻擊任何體積比斬艦刀小的目標時，每點體積差爲攻擊檢定帶來 2DP 器械減值，增加一點附加成功。</p>
 <hr>
 <h2 id="s84-高敏銳導向性不可視同調光鏡片">高敏銳導向性不可視同調光鏡片</h2>
-<p>本質：科技本質<br>價格：D+1000<br>分類：特殊武器（鏡片）<br>描述：可以聚焦空氣中離散的等離子能量，形成威力很強的切割光束。<br>武器基本屬性：武器傷害 2L ，破甲 2 ，基本射程 15 米。<br>武器特殊屬性：【能量武器】</p>
+<p>本質：科技本質<br>價格：D+1000<br>分類：特殊武器（鏡片）<br>描述：可以聚焦空氣中離散的等離子能量，形成威力很強的切割光束。<br>武器基本屬性：武器傷害 2L ，破甲 2 ，基本射程 15 米。<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span></p>
 <h3 id="s85-遙控">遙控</h3>
 <p>在購買時需要輸入自身的 DNA 編碼，之後只要鏡片在 10 米以內就能以精神操控發射。</p>
 <h3 id="s86-發射">發射</h3>
@@ -248,12 +257,12 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>鏡片本身可以製成隱型眼鏡，或者任何框架眼鏡的鏡片，方便掩飾。此時在僞裝鏡片的檢定上獲得 6DP 環境加值。</p>
 <hr>
 <h2 id="s90-機械弩">機械弩</h2>
-<p>本質：科技本質<br>價格：D+1000<br>分類：弩<br>體積：2<br>描述：錫拉星地底獸族皇家衛隊所使用的強力武器，具有一發擊殺的巨大威力。<br>武器基本屬性：武器傷害 6L ，【 9 加骰】，基本射程 300 米。<br>武器特殊屬性：【爆矢】</p>
+<p>本質：科技本質<br>價格：D+1000<br>分類：弩<br>體積：2<br>描述：錫拉星地底獸族皇家衛隊所使用的強力武器，具有一發擊殺的巨大威力。<br>武器基本屬性：武器傷害 6L ，【 9 加骰】，基本射程 300 米。<br>武器特殊屬性：<span class="tref" data-t="爆矢" data-v="" role="button" tabindex="0">爆矢</span></p>
 <h3 id="s91-蓄力攻擊">蓄力攻擊</h3>
 <p>機械弩自動上緊弓弦。這需要至少一輪的蓄力才能發射，蓄力是一個整輪動作並且可以同時進行瞄準。每蓄力一輪，破甲增加 3 點，高速增加 1 點 . 最多蓄力 4 輪（破甲最高 12 ，高速 6 ）。當機械弓的蓄力裝置達到極限，安全保險激活，會自行將上面的箭矢射出。即你蓄力 4 輪後，不管你想不想發射，機械弓都自動給你射出。而且蓄力一旦開始，就無法暫停，除非射出去。</p>
 <hr>
 <h2 id="s92-反重力移動炮臺">反重力移動炮臺</h2>
-<p>本質：科技本質<br>價格：D+1000<br>分類：裝置（炮臺）<br>體積：2<br>前提：需求智力 6 ，需求技能電腦 4<br>描述：從外表看來，這只是半個足球大小的一個圓形鐵球，一半灰一半白。但是啓動後，球體從中間分成 4 瓣，反重力移動炮臺裝備有無限彈藥的強化型突擊步槍，從前端伸出一根槍管，反重力引擎讓炮臺懸浮在空中。可以分辨敵我的進行攻擊。<br>武器基本屬性：武器傷害 10L ，破甲 6 ，基本射程 300 米。<br>武器特殊屬性：【火力壓制】【無限彈藥】</p>
+<p>本質：科技本質<br>價格：D+1000<br>分類：裝置（炮臺）<br>體積：2<br>前提：需求智力 6 ，需求技能電腦 4<br>描述：從外表看來，這只是半個足球大小的一個圓形鐵球，一半灰一半白。但是啓動後，球體從中間分成 4 瓣，反重力移動炮臺裝備有無限彈藥的強化型突擊步槍，從前端伸出一根槍管，反重力引擎讓炮臺懸浮在空中。可以分辨敵我的進行攻擊。<br>武器基本屬性：武器傷害 10L ，破甲 6 ，基本射程 300 米。<br>武器特殊屬性：<span class="tref" data-t="火力壓制" data-v="" role="button" tabindex="0">火力壓制</span><span class="tref" data-t="無限彈藥" data-v="" role="button" tabindex="0">無限彈藥</span></p>
 <h3 id="s93-自動-AI">自動 AI</h3>
 <p>反重力炮臺擁有獨立 AI ，其在使用者的回合後行動，使用使用者的先攻，攻擊是一個整輪動作，炮臺只能進行火力壓制。對炮臺下令是一個整輪動作，炮臺每回合若沒有新命令則默認執行上一個命令。藉助智能識別系統，狼蛛炮臺可以掃描 360 度 300 米以內的範圍，並且可以分辨敵我，不過它仍然只能對 180 度範圍內進行火力壓制。</p>
 <h3 id="s94-炮臺屬性">炮臺屬性</h3>
@@ -261,6 +270,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s95-炮臺輸出">炮臺輸出</h3>
 <p>炮臺的基本攻擊骰爲 20DP ，（這意味着炮臺攻擊時，每有一個成功數，則目標豁免火力壓制的反射檢定失去 1DP ），任何人不得使用炮臺的武器，炮臺只有自動攻擊這一種攻擊方式。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

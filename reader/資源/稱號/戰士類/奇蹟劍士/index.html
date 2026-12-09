@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -59,7 +68,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h5 id="s9-劍即吾命">劍即吾命</h5>
 <p>從一開始劍就對他們是非常之重要的！甚至傳聞說生在勇者大陸的劍士死都不會離開劍！你的白刃技能提升一級（上限 8 ）。</p>
 <h5 id="s10-戰鬥直覺">戰鬥直覺</h5>
-<p>身經百戰的劍士都有一種出乎本能的戰鬥直覺，往往這些直覺都能在關鍵的時候幫助劍士躲過戰場上的流失！你忽視最多 8 點【高速】。</p>
+<p>身經百戰的劍士都有一種出乎本能的戰鬥直覺，往往這些直覺都能在關鍵的時候幫助劍士躲過戰場上的流失！你忽視最多 8 點<span class="tref" data-t="高速" data-v="" role="button" tabindex="0">高速</span>。</p>
 <h5 id="s11-本能閃避">本能閃避</h5>
 <p>多年的戰場使得劍士懂得如何躲避戰場的流矢和大範圍的攻擊。你可以以一個反射動作，移動不超過你體積 / 米的距離。</p>
 <h5 id="s12-B">B</h5>
@@ -93,6 +102,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s26-襲風刺-前置">襲風刺 前置</h4>
 <p>牙突刺</p>
 <p>價格：B+2000<br>動作：被動<br>描述：利用風的速度刺穿敵人身體，給予極大傷害。<br>效果：你的牙突刺可以同時對觸及內任意數量的單位分別進行一次攻擊，“牙突刺”提供的加值翻倍。本次攻擊不超過武器傷害部分的傷害提升 1 級，並且可以忽略不超過生理屬性上傳奇屬性之和的任意傷害減免。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

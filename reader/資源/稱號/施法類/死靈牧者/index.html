@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -49,7 +58,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s5-C級-面紗">C級：面紗</h2>
 <p>特性：暗法小試（雙特性）<br>技能樹：開啓C級死靈法術技能樹<br>描述：「莉蓮娜將天使現身挑戰視爲自己力量的證明。但即使如此，她們也頗惹人心煩。」</p>
 <h3 id="s6-暗法小試">暗法小試</h3>
-<p>你在施展專業爲“死靈”的法術時，在施法檢定上獲得2個附加成功，若該法術能夠造成傷害，則再使其獲得【幽冥】特性。</p>
+<p>你在施展專業爲“死靈”的法術時，在施法檢定上獲得2個附加成功，若該法術能夠造成傷害，則再使其獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
 <h2 id="s7-B級-召亡">B級：召亡</h2>
 <p>特性：邪氣飢渴，殘酷得勝<br>技能樹：開啓B級死靈法術技能樹<br>描述：「我見過比你更美的屍體，野獸法師。」</p>
 <h3 id="s8-邪氣飢渴">邪氣飢渴</h3>
@@ -77,14 +86,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>5（天生武器-爪）</p>
 <h3 id="s18-求生">求生</h3>
 <p>3</p>
-<p>專長：輕靈戰士2<br>攻擊：屍體具有武器傷害2L，【破甲】2的天生武器（爪），以及3點天生防禦和DR1/揮砍。</p>
+<p>專長：輕靈戰士2<br>攻擊：屍體具有武器傷害2L，<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>2的天生武器（爪），以及3點天生防禦和DR1/揮砍。</p>
 <h3 id="s19-控屍">控屍</h3>
 <p>你與被喚醒的屍體共享視野並具有“心靈鏈接”，喚醒的屍體再次死亡後會化作飛灰，無法再被本法術喚醒，且無法透過D級以下的復活能力復活，在同一時間內你所能喚醒的屍體數量爲你的操控上的附加成功+1具，被喚醒的屍體持續時間爲永久。<br>屍體與你本體的最大距離爲你的操控值*1米，若超出該具體，屍體會立刻化作飛灰並死亡，你能夠以一個自由動作消解屍體，使其死亡。</p>
 <h3 id="s20-黑暗生物">黑暗生物</h3>
 <p>被喚醒的屍體爲不死生物。</p>
 <h3 id="s21-屬性缺失">屬性缺失</h3>
 <p>由於沒有心智屬性，所以屍體免疫心智系效果，以及心靈類效果，以及針對意志的效果，同時，屍體雖然擁有感知，但是沒有基礎防禦，閃避防禦和洞察防禦。</p>
-<p>升級：當你的死靈牧者稱號提升至C/B/A級時，你可以支付D+500/C+1000/B+2000來將本法術提升至C/B/A級。<br>當提升到C級的時候，屍體的力量提升2點，天生武器傷害與【破甲】提升2點，天生防禦提升3點，屍體與你本體的最大距離提升至你的操控值*5米；<br>當提升到B級的時候，屍體生理屬性提升2點，天生武器傷害提升3點，【破甲】提升2點，及天生防禦提升6點，屍體與你本體的最大距離提升至你的操控值*50米；<br>當提升到A級的時候，屍體生理屬性提升3點，天生武器傷害提升3點，【破甲】提升6點，及天生防禦提升12點，屍體與你本體的最大距離提升至你的操控值*100米。</p>
+<p>升級：當你的死靈牧者稱號提升至C/B/A級時，你可以支付D+500/C+1000/B+2000來將本法術提升至C/B/A級。<br>當提升到C級的時候，屍體的力量提升2點，天生武器傷害與<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>提升2點，天生防禦提升3點，屍體與你本體的最大距離提升至你的操控值*5米；<br>當提升到B級的時候，屍體生理屬性提升2點，天生武器傷害提升3點，<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>提升2點，及天生防禦提升6點，屍體與你本體的最大距離提升至你的操控值*50米；<br>當提升到A級的時候，屍體生理屬性提升3點，天生武器傷害提升3點，<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>提升6點，及天生防禦提升12點，屍體與你本體的最大距離提升至你的操控值*100米。</p>
 <h2 id="s22-C級死靈法術技能樹">C級死靈法術技能樹</h2>
 <p>心之衰</p>
 <p>專業：死靈<br>威力值：4<br>價格：C+2000<br>動作：標準動作<br>能耗：3點魔力<br>成分：姿勢<br>射程：智力*10米<br>目標：一個目標<br>範圍：無<br>持續：一個場景<br>描述：「真可惜啊，你應該把它寫下來的。」<br>效果：你以施法檢定對抗目標的意志檢定，若目標失敗，則你每勝出5點，便能使目標“遺忘”一個不高於本法術等級的主動技能（包括但不限於技藝、法術、血統技能樹下的技能等），你最多能使目標“遺忘”你的智力附加成功數*1個主動能力。<br>這個方式只是使對方忘記使用這個技能的方式（即本場景內目標無法施展該技能），而非真正使對方失去該技能，因此對被動生效的技能無效，已生效的持續性技能也不會因此被抹消（但對方會無法再次施放，也不能主動維持）。</p>
@@ -127,7 +136,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s34-急襲">急襲</h3>
 <p>僕幽靈的飛行速度等同基礎速度翻倍，而非普通靈體的一半。</p>
 <h3 id="s35-幽靈騎槍">幽靈騎槍</h3>
-<p>這是一柄傷害18L，具有破魔10、【9加骰】【長柄武器】【魔法】【幽冥】【黑暗】【神兵】、體積4的騎槍。</p>
+<p>這是一柄傷害18L，具有破魔10、【9加骰】<span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>【黑暗】<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>、體積4的騎槍。</p>
 <h3 id="s36-亡者">亡者</h3>
 <p>僕幽靈在攻擊，防禦以及三豁免檢定上獲得16點褻瀆加值。</p>
 <h3 id="s37-立即行動">立即行動</h3>
@@ -138,6 +147,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你與僕幽靈視爲擁有心靈鏈接。</p>
 <h4 id="s40-肉身化塵">肉身化塵</h4>
 <p>專業：死靈<br>威力值：10<br>價格：A+6000<br>動作：標準動作<br>能耗：7點魔力<br>成分：姿勢，語言<br>射程：智力*100米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：「又是一天，又來一個天使要復仇，又多一團羽毛得扔掉。」<br>效果：你進行一次施法檢定與目標的強韌檢定對抗，若目標對抗失敗則立刻死亡，這是一個即死效果。<br>若目標對抗成功，則承受等同於你該次施法檢定成功數的褻瀆惡性傷害，意志豁免。<br>特殊的，若目標爲光明生物，在針對本法術進行強韌檢定和意志檢定對抗時會失去等同於其最高支線等級（D1C3B5A7S9）+你死靈牧者稱號等級（D1C2B3A4S5）點成功數。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

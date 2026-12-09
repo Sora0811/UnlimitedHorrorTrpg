@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -40,16 +49,62 @@ ul{padding-left:22px} ul li{margin:4px 0}
 
 <h1 id="s1-佈雷格利德流血鬥術">佈雷格利德流血鬥術</h1>
 <p>本質：魔幻本質<br>描述：克勞斯使用的格鬥技。基本戰術是用手握拳套進行的拳擊、用血製作巨大的劍與盾進行攻擊和防禦。擁有唯一可以封印血界眷屬的技能。<br>特殊：如無特殊說明，下述所有需要對自身造成不可避免的傷害後才能發動的能力，必須使用佈雷格利德流血十字拳套纔可發動。你也可以花費 500 分爲一件武器分類爲拳套的武器安裝抽血裝置，之後你在使用該武器時亦可如常發動下述所有招式，但是該武器不會獲得“佈雷格利德流血十字拳套”的任何特性。<br>佈雷格利德流血十字拳套</p>
-<p>本質：魔幻本質<br>價格：D+ 5 00<br>分類：拳套<br>體積：等同於你的雙手體積<br>描述：這是一件對血族單位專用的拳套，外形上面向敵人的那一側是一個橫向的十字，中間有一個孔，內置抽血裝置，你可以利用它對自己造成任意數量不可減免的嚴重傷害來滿足發動佈雷格利德流血鬥術的條件。<br>武器基本屬性：提升雙手武器傷害2 L<br>武器特殊屬性：【魔法】</p>
+<p>本質：魔幻本質<br>價格：D+ 5 00<br>分類：拳套<br>體積：等同於你的雙手體積<br>描述：這是一件對血族單位專用的拳套，外形上面向敵人的那一側是一個橫向的十字，中間有一個孔，內置抽血裝置，你可以利用它對自己造成任意數量不可減免的嚴重傷害來滿足發動佈雷格利德流血鬥術的條件。<br>武器基本屬性：提升雙手武器傷害2 L<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <h2 id="s2-對血族專用武裝">對血族專用武裝</h2>
-<p>以本武器對黑暗生物進行肉搏攻擊時，該次攻擊增加 1 點【破甲】與【破魔】</p>
+<p>以本武器對黑暗生物進行肉搏攻擊時，該次攻擊增加 1 點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>與<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span></p>
 <h2 id="s3-特製武裝">特製武裝</h2>
-<p>使用本武器施展布雷格利德流血鬥術下的招式進行攻擊時，該次攻擊增加 2 點【破甲】或【破魔】，具體由你選擇。<br>11 式 旋迴式連突</p>
+<p>使用本武器施展布雷格利德流血鬥術下的招式進行攻擊時，該次攻擊增加 2 點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>或<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>，具體由你選擇。<br>11 式 旋迴式連突</p>
 <p>價格：D+500<br>動作：標準動作<br>能耗：無<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你轉動身體，就像一陣狂嵐。血流湧出，爲這陣狂風染上鮮紅。<br>效果：你進行一次近戰肉搏攻擊，該次攻擊獲得 4 點招式加值，之後目標需要通過一個 DC 等同於你該次攻擊造成的傷害值的敏捷 + 運動（平衡感）檢定，若檢定未通過則目標會立刻倒地，並且必須到其下一回合行動開始時纔可以主動爬起，同時目標還會被擊退差值的米數，若中途撞到障礙物則承受剩餘米數的鈍擊衝擊傷害。<br>增幅：在施展本招式時，你可以同時對自己造成不超過你已掌握的佈雷格利德流血鬥術招式的 D 級支線之和（ D1C3B 9 A 27） *1 點不可避免的嚴重傷害，每以此法對自己造成 1 點嚴重傷害，便可使目標該次檢定的 DC 提高 2 點。<br>13 式 破滅式重突</p>
 <p>價格：D+500<br>動作：整輪動作<br>能耗：無<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你向前突進，高高跳起，對地上那個敵人一個狠狠的重錘，血光撕裂了大地 ......<br>效果：你進行一次衝鋒攻擊，該次攻擊必須使用近戰肉搏攻擊，之後目標需要通過一個 DC 等同於你該次攻擊造成的傷害值的敏捷 + 運動（平衡感）檢定，若檢定未通過則目標在你下回合行動開始前，其在防禦上需要承受等同於差值的無名減值。<br>增幅：在施展本招式時，你可以同時對自己造成不超過你已掌握的佈雷格利德流血鬥術招式的 D 級支線之和（ D1C3B 9 A 27） *1 點不可避免的嚴重傷害，每以此法對自己造成 1 點嚴重傷害，便可使目標該次檢定的 DC 提高 2 點。<br>02 式 散彈式連突</p>
 <p>前提：需求敏捷與力量中較高者至少爲 6 ，較低者至少爲 3 ，肉搏技能 4 級以上<br>價格：C+1000<br>動作：標準動作<br>能耗：無<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你如同疾風暴雨一樣出拳，你面前的敵人躲閃不及，都紛紛中拳。<br>效果：你進行一次近戰肉搏攻擊，同時你還可以對與目標鄰接的總數不超過你肉搏技能等級 *1 名單位分別進行一次近戰肉搏攻擊，這幾次攻擊不視作同一次攻擊，並且皆獲得 8 點【高速優勢】。<br>增幅：在施展本招式時，你可以同時對自己造成不超過你已掌握的佈雷格利德流血鬥術招式的 D 級支線之和（ D1C3B 9 A 27） *1 點不可避免的嚴重傷害，使這幾次攻擊皆獲得等額的附加成功。<br>39 式 血楔防壁陣</p>
 <p>價格：C+1000<br>動作：反射動作<br>能耗：無<br>射程：無<br>目標：自身<br>範圍：無<br>持續：見下<br>描述：重拳格下，鮮血組成的荊棘之壁具現。<br>效果：本招式有兩種用法：<br>1. 當你受到針對你的攻擊時，你可以花費反射動作對自己造成 3 點不可避免的嚴重傷害，之後僅針對該次攻擊，你失去所有基礎防禦和閃避防禦，但你可以進行一次肉搏攻擊檢定，之後在防禦上獲得等同於該次檢定成功數的盾牌防禦。<br>2. 當你受到範圍攻擊影響時，若該次範圍攻擊所造成的傷害可以豁免，你可以花費反射動作對自己造成 3 點不可避免的嚴重傷害，之後僅針對該次攻擊所造成的傷害，你可以選擇不進行豁免，而是改爲進行一次肉搏攻擊檢定，之後抵消等同於你該次檢定成功數的傷害，這視爲傷害抵消能力。<br>95 式 血環圍殺陣</p>
 <p>價格：B + 2 000<br>動作：標準動作<br>能耗：無<br>射程：以自身爲中心<br>目標：多個目標<br>範圍：見下<br>持續：一個場景<br>描述：當鮮血之環組成的這一刻，敵人已經無處可逃。<br>效果：花費一個標準動作對自己造成5點不可避免的嚴重傷害並進行一次肉搏攻擊檢定，並記錄該次檢定的成功數，之後你可以製造一個以你爲中心，寬度與厚度分別爲 1 米的浮空圓環，圓環會跟隨你移動，並且始終懸浮於和你腰部持平的高度，其外環與你之間的距離等同於你該次檢定成功數 *5 米，你可以花費一個迅捷動作縮小或擴大圓環，但外環與你之間的距離最少必須爲 10 米。<br>當位於圓環外部的單位對圓環內部的單位進行攻擊時（包括法術和範圍攻擊在內），攻擊者在進行該次攻擊時需要額外進行一次對應的攻擊檢定，該次檢定無須計算目標的防禦，若該次檢定的成功數大於你製造圓環時的肉搏攻擊檢定的成功數，則其該次攻擊照常進行，否則其該次攻擊需要承受差值的無名減值。<br>此外，若一名單位的移動路徑會穿過圓環本體，則其需要通過一個 DC 等同於你製造圓環時的肉搏攻擊檢定的成功數的意志檢定，若檢定成功則可以自由進出圓環，持續一個場景，否則其該次移動視作無效，並且會如常消耗對應的動作。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -54,11 +63,57 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>消耗：支付２點內力。<br>移動或反射使出。立即退開自身體積距離，如果當前一輪移動沒有超出雷電神腿增幅過後的距離，那麼這些未用距離可以在使出蛇行電步時計入退避距離。<br>使用後反射檢定和基礎防禦＋ 2 附加成功。<br>蛇行電步需要進行過移動才能得到加值。<br>沒有相關腿法使出的話，其消耗爲原來數值的兩倍。<br>２１ＸＰ進化―雷電分飛（招式）：人物身法瞬間提升至一個極快的地步，一分爲二產生出兩道身影。<br>消耗３點內力。<br>上述加值再＋２附加成功。使用蛇行電步時反射使出，進行一次虛招判定，成功會讓受到攻擊有５０％失手。<br>――或者主動此招掠陣，迅捷動作虛招對手，對方格擋還會得到你判定成功骰的減值。<br>擁有氣機感應、武學推演或真氣探知等能力者可以通過一個感知＋相關技能對抗你的敏捷 + 肉搏，勝出會無視這個技能影響。<br>春雷乍響（招式） Ｃ＋２０００<br>腿勁瞬間爆發，產生亟震，令人難以抵卸。</p>
 <p>消耗：３點內力。<br>進行一次肉搏踢擊，命中後額外造成 2 點傷害，這 2 點傷害無視傷害吸收和傷害減免效果。傷害抵消能力只能將該傷害下降 1 級。<br>本招式具有【爆破武學】特性。<br>若成功造成傷害，則能夠進行衝撞判定，造成的每點傷害可以減去對方 1 點 DP 。</p>
 <p>增幅：人物內力等級每比Ｃ要高一等級即能夠增幅一次，每次額外消耗 1 點內力額外造成 2 點傷害。<br>雷霆萬鈞（招式） Ｂ＋３０００<br>一力化作萬千勁，腿招如雷霆風暴壓制對方。</p>
-<p>消耗：５點內力。<br>使用時肉搏＋６ＤＰ招式加值，得到【連射】特性。<br>命中後，給目標身體內加入埋勁，上限最多等於雷霆萬鈞的招式加值。直至你的下一輪開始目標在力量和敏捷相關判定－１ＤＰ，基礎防禦也會因而減少１點。這些餘勁自然恢復視同衝擊傷害，但是以快速醫療治癒，其效果減半（快速醫療 1 不會恢復這種傷害）。<br>對象可以支付內力消除，每點內力消除 1 點埋勁。</p>
+<p>消耗：５點內力。<br>使用時肉搏＋６ＤＰ招式加值，得到<span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span>特性。<br>命中後，給目標身體內加入埋勁，上限最多等於雷霆萬鈞的招式加值。直至你的下一輪開始目標在力量和敏捷相關判定－１ＤＰ，基礎防禦也會因而減少１點。這些餘勁自然恢復視同衝擊傷害，但是以快速醫療治癒，其效果減半（快速醫療 1 不會恢復這種傷害）。<br>對象可以支付內力消除，每點內力消除 1 點埋勁。</p>
 <p>增幅：人物內力等級每比Ｃ要高一等級即能夠增幅一次，每次額外消耗 1 點內力額外增加 2 點招式加值。</p>
 <h4 id="s7-連招">連招</h4>
 <p>若下一回合再度使用本招數則消耗減半。<br>電光毒龍鑽（招式） Ａ＋４０００<br>集腿勁真氣於一點旋轉踢出，一擊貫入對方體內攪碎。</p>
 <p>消耗：１０點內力。<br>以一個整輪動作使用，人物進行一次＋８附加成功的肉搏攻擊，本次攻擊破甲提升 8 點，命中後以成功骰作爲 DP 再進行檢定，然後再把二次判定中的成功骰作爲ＤＰ進行判定，直至沒有成功爲止。<br>第二擊會追加１個附加成功，第三擊是２個，第四擊是３個，如此類推。<br>該武學無法與任何降低附加成功增加 DP 的技能和必中類技能一同使用。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

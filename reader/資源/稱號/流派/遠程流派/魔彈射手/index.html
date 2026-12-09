@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -49,11 +58,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>當你進行遠程槍械攻擊時，可以額外支付1點魔力，隨後你該次攻擊發射的彈藥視爲+4彈藥，並且在該次攻擊中你每應用了1個本流派技能樹下的能力，該彈藥的附魔等級便提升1級，最高提升至6級。應用了本流派技能樹下能力的攻擊所發射的彈藥被稱爲“魔彈”。<br>你每天最多隻能發射6發“魔彈”，若你當天發射的魔彈超過6發，則每一發的魔彈都會在你該次攻擊結束後以相同的攻擊效果與DP對你進行攻擊，如果你這次攻擊同時將目標與自己作爲攻擊目標一般。“魔彈”的使用次數會在每天0點時重置爲0。<br>使用“魔彈”時，你只能選擇單發，並且只能以實體彈藥爲彈藥的槍械纔可以發射“魔彈”。</p>
 <h3 id="s5-魔彈射手技能樹">魔彈射手技能樹</h3>
 <h4 id="s6-穿刺魔彈">穿刺魔彈</h4>
-<p>價格：D+500<br>動作：結合在一次遠程槍械攻擊中<br>能耗：1點魔力<br>射程：等同於武器的射程<br>目標：無<br>範圍：無<br>持續：立即<br>描述：無<br>效果：你該次攻擊獲得【貫穿】特性並增加3點【破甲】。<br>增幅：你每有1點傳奇智力，便可以額外支付1點魔力並使該次攻擊增加1點【破甲】。<br>研發：支付12XP進行研發，隨後你該次攻擊因【貫穿】特性所需減去的DP數值減半。</p>
+<p>價格：D+500<br>動作：結合在一次遠程槍械攻擊中<br>能耗：1點魔力<br>射程：等同於武器的射程<br>目標：無<br>範圍：無<br>持續：立即<br>描述：無<br>效果：你該次攻擊獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性並增加3點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>。<br>增幅：你每有1點傳奇智力，便可以額外支付1點魔力並使該次攻擊增加1點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>。<br>研發：支付12XP進行研發，隨後你該次攻擊因<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性所需減去的DP數值減半。</p>
 <h4 id="s7-追蹤魔彈">追蹤魔彈</h4>
 <p>價格：D+500<br>動作：結合在一次遠程槍械攻擊中<br>能耗：1點魔力<br>射程：等同於武器的射程<br>目標：無<br>範圍：無<br>持續：立即<br>描述：無<br>效果：你本次攻擊已經瞄準了2輪，並且你該次攻擊如果沒有在本輪命中目標，則下一輪會承受遞減的5DP無名減值並繼續對目標進行攻擊，直到目標離開該次攻擊的極限射程或沒有骰數爲止。<br>增幅：你每有1點傳奇智力，便可以額外支付1點魔力並使該次攻擊額外再瞄準1輪。</p>
 <h4 id="s8-變軌魔彈">變軌魔彈</h4>
-<p>前提：掌握“穿刺魔彈”<br>價格：D+1000<br>動作：結合在一次遠程槍械攻擊中<br>能耗：1點魔力<br>射程：等同於武器的射程<br>目標：無<br>範圍：無<br>持續：立即<br>描述：無<br>效果：你必須在該次攻擊中應用了“穿刺魔彈”才能於這次攻擊裏應用本招式。<br>你該次攻擊命中目標後，可以不直線貫穿目標，而是任意選擇射程範圍內的另一個敵人作爲目標。除了所有的目標並不需要在一條直線上，這與普通的【貫穿】效果相同，但你不能重複選擇同一個目標。<br>此外，你該次攻擊可以無視除完全掩蔽以外的掩蔽效果。</p>
+<p>前提：掌握“穿刺魔彈”<br>價格：D+1000<br>動作：結合在一次遠程槍械攻擊中<br>能耗：1點魔力<br>射程：等同於武器的射程<br>目標：無<br>範圍：無<br>持續：立即<br>描述：無<br>效果：你必須在該次攻擊中應用了“穿刺魔彈”才能於這次攻擊裏應用本招式。<br>你該次攻擊命中目標後，可以不直線貫穿目標，而是任意選擇射程範圍內的另一個敵人作爲目標。除了所有的目標並不需要在一條直線上，這與普通的<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>效果相同，但你不能重複選擇同一個目標。<br>此外，你該次攻擊可以無視除完全掩蔽以外的掩蔽效果。</p>
 <h4 id="s9-分裂魔彈">分裂魔彈</h4>
 <p>價格：D+1000<br>動作：結合在一次遠程槍械攻擊中<br>能耗：1點魔力<br>射程：等同於武器的射程<br>目標：無<br>範圍：無<br>持續：立即<br>描述：無<br>效果：你該次攻擊可以分別對射程範圍內的所有敵方目標進行一次遠程槍械攻擊，但只會消耗1發彈藥。</p>
 <h4 id="s10-詛咒魔彈">詛咒魔彈</h4>
@@ -62,6 +71,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：C+2000<br>動作：結合在一次遠程槍械攻擊中<br>能耗：3點魔力<br>射程：等同於武器的射程<br>目標：無<br>範圍：無<br>持續：立即<br>描述：無<br>效果：你該次攻擊獲得B級接觸攻擊效果，並且無視目標防禦上的力場加值。<br>研發：支付59XP進行研發，當你該次攻擊的目標爲物品或機械類載具時，則你可以投擲一個D10，若結果大於5，則可以無視目標的硬度。<br>研發：支付59XP進行研發，你該次攻擊可以無視力場性質的傷害吸收效果，如Protoss的精神護盾，科技造物的電磁防護盾等，具體可以忽略哪些由ST裁定。</p>
 <h4 id="s12-死亡魔彈">死亡魔彈</h4>
 <p>價格：C+2000<br>動作：結合在一次遠程槍械攻擊中<br>能耗：15點魔力<br>射程：等同於武器的射程<br>目標：無<br>範圍：無<br>持續：立即<br>描述：無<br>效果：你該次攻擊若成功命中目標，則目標需要通過一個DC爲5的意志檢定，若其意志檢定通過則需要通過一個DC爲10的強韌檢定，若其意志檢定未通過則該強韌檢定的DC提升5點。<br>若目標沒有通過該次強韌檢定且強韌檢定成功數不低於DC的一半，則該次攻擊造成的傷害提升1級；若目標沒有通過該次強韌檢定且強韌檢定成功數低於DC的一半，則會立刻死亡，這是一個B級即死效果。<br>施展本能力後，你當天可使用的魔彈發數會直接歸零，此前每有1發未使用的魔彈次數，上述DC便全部提升1點。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

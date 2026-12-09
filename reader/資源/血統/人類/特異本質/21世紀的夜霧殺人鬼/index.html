@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -95,11 +104,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h5 id="s30-重置">重置</h5>
 <p>本手套離開你之後將自動消散，別人無法使用，你可以隨時消耗 1 點意志力在你手上立即生成本手套，這是一個移動動作。</p>
 <h5 id="s31-巴黎街頭的飛刀把戲">巴黎街頭的飛刀把戲</h5>
-<p>價格：D+500<br>動作：標準動作<br>能耗：1 點 “最高罪犯的榮耀感”計數<br>射程：投擲攻擊射程<br>目標：單體<br>持續：立即<br>效果：你進行一次投擲攻擊，本次攻擊失去所有【高速】。若這次攻擊造成了傷害，則你立即獲得相當於血統等級特異本質的反偵測能力，持續一個場景。</p>
+<p>價格：D+500<br>動作：標準動作<br>能耗：1 點 “最高罪犯的榮耀感”計數<br>射程：投擲攻擊射程<br>目標：單體<br>持續：立即<br>效果：你進行一次投擲攻擊，本次攻擊失去所有<span class="tref" data-t="高速" data-v="" role="button" tabindex="0">高速</span>。若這次攻擊造成了傷害，則你立即獲得相當於血統等級特異本質的反偵測能力，持續一個場景。</p>
 <h5 id="s32-月中的紅斑和同族的異類">月中的紅斑和同族的異類</h5>
 <p>價格：D+500<br>動作：特殊<br>效果：在你肢解屍體時，你可以以一個小時的時間進行一次 DC20 ，每十分鐘一次的（敏捷 + 手藝）延長檢定，若成功，則做出十六枚血肉撲克，這些血肉撲克在 12 小時後腐壞並失效。</p>
 <h5 id="s33-血肉撲克">血肉撲克</h5>
-<p>本質：自然本質<br>分類：暗器<br>體積：1 （十六枚）<br>描述：由“二十一世紀的夜霧殺人鬼”的特性製作的撲克牌，在常溫（ 30~37 攝氏度）下會在十二小時內腐爛，並散發出腐爛的血肉味道 - 這個效果在不同的溫度下和不同的細菌環境下會有不同的表現 - 諸如在無菌環境下這個特性根本不會生效。<br>武器基本屬性：武器傷害 6L ，破甲 4 ，基本射程 20 米。<br>武器特殊屬性：【輕投擲武器】</p>
+<p>本質：自然本質<br>分類：暗器<br>體積：1 （十六枚）<br>描述：由“二十一世紀的夜霧殺人鬼”的特性製作的撲克牌，在常溫（ 30~37 攝氏度）下會在十二小時內腐爛，並散發出腐爛的血肉味道 - 這個效果在不同的溫度下和不同的細菌環境下會有不同的表現 - 諸如在無菌環境下這個特性根本不會生效。<br>武器基本屬性：武器傷害 6L ，破甲 4 ，基本射程 20 米。<br>武器特殊屬性：<span class="tref" data-t="輕投擲武器" data-v="" role="button" tabindex="0">輕投擲武器</span></p>
 <h5 id="s34-血肉製品">血肉製品</h5>
 <p>血肉撲克本質上是人類的血肉，可以人肉製品來使用，也可以當做血饅頭使用。</p>
 <h5 id="s35-恐懼加深">恐懼加深</h5>
@@ -110,9 +119,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h5 id="s38-當你死去如花凋落">當你死去如花凋落</h5>
 <p>價格：C+1000<br>動作：被動<br>效果：如果你沒有貪慾惡德，那麼你將獲得這個惡德，這之後，你任意的惡德被達成時，你還可以獲得一點“最高罪犯的榮耀感”。當你的敏感範圍內有一具由你親手製造的屍體旁時，你的全檢定獲得 1 點士氣加值。並且當你殺掉可以獲得支線的生物時，也能達成你的貪慾惡德。</p>
 <h5 id="s39-賭場的騙手">賭場的騙手</h5>
-<p>價格：C+1000<br>動作：被動<br>效果：當你用一個體積爲 2 以下，分類爲【暗器】或者爲【紙牌】【骰子】的物品進行投擲攻擊時，你本次投擲攻擊的【高速】提升 6 點，同時你的基礎投擲距離增加你的（敏捷 + 運動技能等級） *5 米的距離。</p>
+<p>價格：C+1000<br>動作：被動<br>效果：當你用一個體積爲 2 以下，分類爲<span class="tref" data-t="暗器" data-v="" role="button" tabindex="0">暗器</span>或者爲【紙牌】【骰子】的物品進行投擲攻擊時，你本次投擲攻擊的<span class="tref" data-t="高速" data-v="" role="button" tabindex="0">高速</span>提升 6 點，同時你的基礎投擲距離增加你的（敏捷 + 運動技能等級） *5 米的距離。</p>
 <h5 id="s40-黑色撲克牌魔術">黑色撲克牌魔術</h5>
-<p>價格：C+1000<br>動作：被動<br>效果：你現在可以將所有的體積 1 的物品視爲【暗器】分類的武器。該物品的基本屬性爲武器傷害 6L ，【破甲 4 】，和原屬性取高，特殊武器屬性爲【輕投擲武器】。特殊，如果你以這個方式投擲【紙牌】，則無論是否命中，還會對目標造成相當於血統等級 + 傳奇風度的恐懼點數，意志豁免。</p>
+<p>價格：C+1000<br>動作：被動<br>效果：你現在可以將所有的體積 1 的物品視爲<span class="tref" data-t="暗器" data-v="" role="button" tabindex="0">暗器</span>分類的武器。該物品的基本屬性爲武器傷害 6L ，<span class="tref" data-t="破甲" data-v="4" role="button" tabindex="0">破甲 4</span>，和原屬性取高，特殊武器屬性爲<span class="tref" data-t="輕投擲武器" data-v="" role="button" tabindex="0">輕投擲武器</span>。特殊，如果你以這個方式投擲【紙牌】，則無論是否命中，還會對目標造成相當於血統等級 + 傳奇風度的恐懼點數，意志豁免。</p>
 <h4 id="s41-B-級殺人鬼技能樹">B 級殺人鬼技能樹</h4>
 <h5 id="s42-黑色淚珠的小丑小姐">黑色淚珠的小丑小姐</h5>
 <p>本質：特異本質<br>價格：B+3000<br>分類：頭盔<br>前提：擁有“夜幕下的殺人鬼”血統</p>
@@ -145,7 +154,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+2000<br>動作：被動<br>描述：“殺人者如何成爲最好的醫療者”，你下一本醫學著作的名字我已經幫你想好了。<br>效果：當你每次用體積不超過 1 的武器對敵人造成傷害，你可以選擇聲明這是“外科手術”，你可以放棄這次傷害，而是治療等同於這個傷害數的嚴重傷害。當你以這個方式治療了一個目標時，你可以宣佈一次“醫療事故”，一回合後，他會受到相同數值的劇痛效果，強韌豁免；並且在完成每分鐘一次、 DC 等同於當時治療量的醫療延長檢定前，每分鐘都有一個完好 / 嚴重 / 衝擊的生命槽轉爲惡性，按照嚴重、衝擊、完好的順序進行轉化。</p>
 <h4 id="s55-A-級殺人鬼技能樹">A 級殺人鬼技能樹</h4>
 <h5 id="s56-黯淡的明亮之光">黯淡的明亮之光</h5>
-<p>本質：特異本質<br>價格：A+4000<br>分類：輕型盔甲<br>前提：擁有“夜幕下的殺人鬼”血統<br>盔甲基本屬性：盔甲防禦 14/14<br>盔甲特殊屬性：【防彈】</p>
+<p>本質：特異本質<br>價格：A+4000<br>分類：輕型盔甲<br>前提：擁有“夜幕下的殺人鬼”血統<br>盔甲基本屬性：盔甲防禦 14/14<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h5 id="s57-黯淡之光">黯淡之光</h5>
 <p>佩戴者在進行隱藏（躲藏或者潛行）以及盜竊（偷竊或者開鎖）相關檢定時，獲得 9DP 器械加值。該加值可以與“黑皇的左手套”“黑色淚珠的小丑小姐 ”帶來的器械加值疊加。</p>
 <h5 id="s58-不滅">不滅</h5>
@@ -161,7 +170,53 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h5 id="s63-巫毒送葬曲">巫毒送葬曲</h5>
 <p>價格：A+4000<br>動作：被動<br>效果：在你製造學血肉撲克的時候，選擇支出一點“最高罪犯的榮耀感”，你可以製造出三十二個特殊的血肉撲克，這些血肉撲克在製造出來之後，武器傷害提升 7L ，破甲提升 6 點，獲得【 9 加骰】特性，你可以讓其獲得以下效果中的一個 :<br>1. 這些血肉撲克造成的傷害不超過武器傷害的部分可以轉化爲惡性傷害。<br>2. 這些血肉撲克在造成傷害的同時，還會造成相當於傷害數的噁心點數，強韌豁免，可以疊加。<br>3. 你可以在一次攻擊中額外拋出更多的這種血肉撲克，並如同連射規則般得到對應的加值。短點射額外 2 張、長點射額外 4 張、連射額外 6 張、火力壓制（攻擊檢定變爲敏捷 + 運動）額外 8 張或以上，火力壓制的傷害爲（武器傷害 + 你本次扔出的血肉撲克數量 -8 ） *1L ，一次性扔出的數量上限爲 32 枚。</p>
 <h5 id="s64-完美瀟灑的殺人姬">完美瀟灑的殺人姬</h5>
-<p>價格：A+4000<br>動作：被動 效果：此技藝只有在你裝備任意披風時才能生效。你裝備的披風變爲黑色，獲得【認主】並且無法被任何效果解除（包括但不限於特殊的盜竊、裝備破壞效果）。裝備此披風時，你在對處於措手不及的敵人進行攻擊時，可以將該攻擊視爲致命攻擊。</p>
+<p>價格：A+4000<br>動作：被動 效果：此技藝只有在你裝備任意披風時才能生效。你裝備的披風變爲黑色，獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>並且無法被任何效果解除（包括但不限於特殊的盜竊、裝備破壞效果）。裝備此披風時，你在對處於措手不及的敵人進行攻擊時，可以將該攻擊視爲致命攻擊。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

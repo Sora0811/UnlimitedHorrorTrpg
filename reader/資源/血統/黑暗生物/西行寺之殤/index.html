@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -99,7 +108,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>射程：無<br>目標：自身<br>範圍：無<br>持續：啓動靈力檢定成功數/輪<br>描述：“又到了賞花的季節。”<br>效果：你揮舞冥界摺扇，進行沉着+手藝檢定，每有1點成功數則塑造出的漫天飛舞的櫻花花瓣數圍繞着你，由此能力你最多隻能製造相當於你意志值的櫻花數量，這些花瓣將跟隨你移動，每三片花瓣能提供1點掩蔽加值。<br>特殊的，一旦使用本能力製造櫻花，那麼之前的櫻花將全部消失。<br>西行寺之殤 C 級技能樹</p>
 <h3 id="s26-預設武器">預設武器</h3>
 <h4 id="s27-摯友的贈禮-地獄繪卷">摯友的贈禮·地獄繪卷</h4>
-<p>價格：CC +2000<br>本質：魔幻本質<br>分類：扇<br>體積：合攏時體積1，打開後體積3<br>描述：一面繪有牛車，七寶，菊，松以及櫻花，另一面繪有一棵燦爛綻放的櫻樹 。<br>武器基本屬性：武器傷害 6 L， 6 破魔<br>武器特殊屬性：【魔法】 【幽冥】</p>
+<p>價格：CC +2000<br>本質：魔幻本質<br>分類：扇<br>體積：合攏時體積1，打開後體積3<br>描述：一面繪有牛車，七寶，菊，松以及櫻花，另一面繪有一棵燦爛綻放的櫻樹 。<br>武器基本屬性：武器傷害 6 L， 6 破魔<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span> <span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></p>
 <h4 id="s28-前世漫舞">前世漫舞</h4>
 <p>你每因 表達 - 舞蹈 技能等級獲得1點附加成功， 則 本武器的武器傷害提升1 點。</p>
 <h4 id="s29-舞具-武具">舞具（武具）</h4>
@@ -112,14 +121,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：C+1 000<br>本質：魔幻本質<br>分類：輕甲<br>描述：整體淡藍色的洋裝，在邊緣處有大量花邊裝飾。比起洋裝，其實更應該說是壽衣纔對。</p>
 <h4 id="s33-盔甲-基本屬性">盔甲 基本屬性</h4>
 <p>盔甲 防禦 6/6</p>
-<p>盔甲特殊屬性：【魔法】【幽冥】【防彈】【防能量武器】</p>
+<p>盔甲特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h4 id="s34-前世漫舞">前世漫舞</h4>
 <p>你每因 表達 - 舞蹈 技能等級獲得1點附加成功， 則 本盔甲的盔甲防禦提升3 點。</p>
 <h5 id="s35-風華圓舞陣">風華圓舞陣</h5>
 <p>前提：亂花漸欲迷人眼<br>價格：C+1000<br>動作：標準動作</p>
 <h4 id="s36-靈力DC">靈力DC</h4>
 <p>8</p>
-<p>射程：風度*5米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：“美麗的幻想，是你的埋屍之所。”<br>效果：如果你身邊有自己製造的櫻花，那麼你可以指揮它們把一個目標圍繞起來進行引爆，每引爆一片櫻花將會使目標受到1點嚴重傷害，具有【幽冥】特性，參與攻擊的櫻花在使用後會消失。這傷害的上限等同於你的風度。</p>
+<p>射程：風度*5米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：“美麗的幻想，是你的埋屍之所。”<br>效果：如果你身邊有自己製造的櫻花，那麼你可以指揮它們把一個目標圍繞起來進行引爆，每引爆一片櫻花將會使目標受到1點嚴重傷害，具有<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性，參與攻擊的櫻花在使用後會消失。這傷害的上限等同於你的風度。</p>
 <h5 id="s37-蝶符-鳳蝶紋的死槍">蝶符·鳳蝶紋的死槍</h5>
 <p>價格：C+1000<br>動作：標準 動作</p>
 <h4 id="s38-靈力DC">靈力DC</h4>
@@ -206,6 +215,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s69-類型">類型</h4>
 <p>被動</p>
 <p>效果：當你死亡時，你可以立即再原地復活，復活後，你的 生命值一半被 惡性傷害填滿，所有通用能量池只有一半，意志力 同樣只有一半。<br>如果有其他復活能力（不限於重生十字架等物品和其他改造等能力），則優先發動其他能力。<br>本能力 一次影片可以使用傳奇風度/5次（最低爲1）。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

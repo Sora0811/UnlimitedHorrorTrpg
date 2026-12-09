@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -52,11 +61,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s6-D級">D級</h2>
 <p>價格：D+1000<br>能量池：無<br>特性：例無虛發、投擲武器製造、暗器精通（雙特性）、精準投擲<br>技能樹：你選擇一個流派，開啓暗器使對應流派D級技能樹<br>特殊：由於沒有能量池，額外獲得一個特性。<br>描述：小李飛刀，例無虛發。</p>
 <h3 id="s7-例無虛發">例無虛發</h3>
-<p>你使用的武器若包含【輕投擲武器】或者【重投擲武器】特性，則你在使用其進行投擲攻擊時，高速增加3點，每次購買本稱號時，本能力疊加。</p>
+<p>你使用的武器若包含<span class="tref" data-t="輕投擲武器" data-v="" role="button" tabindex="0">輕投擲武器</span>或者<span class="tref" data-t="重投擲武器" data-v="" role="button" tabindex="0">重投擲武器</span>特性，則你在使用其進行投擲攻擊時，高速增加3點，每次購買本稱號時，本能力疊加。</p>
 <h3 id="s8-投擲武器製造">投擲武器製造</h3>
 <p>暗器使在製造爆炸物、輕投擲武器和重投擲武器時，製造週期改爲分鐘而非一天，同時製造的DC*10，而對於無支線且DC不到1的物品DC直接計算爲10.同時，該能力不受到任何降低製造物品DC和加速物品製造能力的影響。</p>
 <h3 id="s9-暗器精通">暗器精通</h3>
-<p>當你在使用暗器大師的能力時不再侷限於【暗器】，任何擁有【輕投擲武器】分類的物品都可以使用暗器大師的能力。<br>當你使用【輕投擲武器】進行投擲攻擊時，若你使用的是敏捷進行投擲，則你每擁有1點傳奇力量，則你的投擲攻擊增加1點破甲，每次額外購買本能力一次，則該破甲額外計算一次。</p>
+<p>當你在使用暗器大師的能力時不再侷限於<span class="tref" data-t="暗器" data-v="" role="button" tabindex="0">暗器</span>，任何擁有<span class="tref" data-t="輕投擲武器" data-v="" role="button" tabindex="0">輕投擲武器</span>分類的物品都可以使用暗器大師的能力。<br>當你使用<span class="tref" data-t="輕投擲武器" data-v="" role="button" tabindex="0">輕投擲武器</span>進行投擲攻擊時，若你使用的是敏捷進行投擲，則你每擁有1點傳奇力量，則你的投擲攻擊增加1點破甲，每次額外購買本能力一次，則該破甲額外計算一次。</p>
 <h3 id="s10-精準投擲">精準投擲</h3>
 <p>當你進行投擲攻擊特定部位的減值降低1*稱號等級，每次額外購買本能力一次，則額外計算一次。</p>
 <h2 id="s11-C級">C級</h2>
@@ -64,7 +73,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s12-暗器精通">暗器精通</h3>
 <p>你的暗器大師能力提升2級，多次購買本能力。</p>
 <h3 id="s13-巨形投擲">巨形投擲</h3>
-<p>此時你可以製造更大型號的投擲武器。<br>在力量滿足的條件下，投擲道具的體積每增加1點，力量需求增加1點，威猛增加1點，傷害增加1L，價格提升100點，投擲道具的體積上限爲使用者的體積。<br>但是...因爲不能熟練操控，沒有暗器使稱號的人使用這些武器有10DP的器械減值。<br>這種更大（起碼體積增加1點）的【輕投擲武器】獲得【威猛】特性。<br>比如一個1體積的小型標槍，價格爲10點，傷害爲2L。6力量6體型的器流的暗器使可以製造6體積的巨形標槍，價格爲510點，傷害爲7L，擁有6威猛。飛鏢則變成風魔手裏劍等等。<br>爆炸物品無法用此方式增強。</p>
+<p>此時你可以製造更大型號的投擲武器。<br>在力量滿足的條件下，投擲道具的體積每增加1點，力量需求增加1點，威猛增加1點，傷害增加1L，價格提升100點，投擲道具的體積上限爲使用者的體積。<br>但是...因爲不能熟練操控，沒有暗器使稱號的人使用這些武器有10DP的器械減值。<br>這種更大（起碼體積增加1點）的<span class="tref" data-t="輕投擲武器" data-v="" role="button" tabindex="0">輕投擲武器</span>獲得<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>特性。<br>比如一個1體積的小型標槍，價格爲10點，傷害爲2L。6力量6體型的器流的暗器使可以製造6體積的巨形標槍，價格爲510點，傷害爲7L，擁有6威猛。飛鏢則變成風魔手裏劍等等。<br>爆炸物品無法用此方式增強。</p>
 <h2 id="s14-B級">B級</h2>
 <p>價格：B+4000<br>技能樹：你選擇一個流派，開啓暗器使對應流派B級技能樹<br>特性：霧夜的殺人鬼（雙特性）、投擲訓練、飛行道具增強<br>描述：天下的暗器共有三百六十餘種，但其中最成功、最可怕的就是孔雀翎。<br>從外表看來，孔雀翎是個由純金鑄成、閃閃發光的圓筒，上面有兩道樞紐，按下樞紐，筒裏的暗器便飛射而出，據說這些暗器發出來時，美麗得就像孔雀開屏一樣，輝煌燦爛，然而，就在你被這種驚人的生靈感動得目瞪神迷時，它已經要了你的性命。——《孔雀翎》</p>
 <h3 id="s15-霧夜的殺人鬼">霧夜的殺人鬼</h3>
@@ -88,7 +97,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：D+500<br>動作：整輪動作<br>消耗：無<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：我呢，喜歡你背對我的樣子，如果你不願意，那隻好讓我來幫你。<br>效果：你對目標發動一次拌摔，若你拌摔成功後，你可以選擇不是擊倒而是向上擊飛你的敵人你對抗勝出數*1米。<br>若如此做，且目標處於空中，則你可以理解對其一次一次遠程投擲攻擊，若成功造成傷害，則目標進入浮空狀態，持續1輪。</p>
 <h6 id="s25-黃道十二宮">黃道十二宮</h6>
 <p>價格：D+500<br>動作：標準動作<br>消耗：1點內力或鬥氣<br>射程：投擲射程<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：多麼美麗的星星啊，多麼美麗的你，或許應該知道，沒有什麼能阻擋我。<br>向前方丟出十二把小刀，貫穿一切的彈幕。</p>
-<p>效果：你進行一次遠程投擲攻擊。本次攻擊視爲連射，額外增加4點破甲，並獲得【貫穿】特性。</p>
+<p>效果：你進行一次遠程投擲攻擊。本次攻擊視爲連射，額外增加4點破甲，並獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性。</p>
 <h3 id="s26-開啓暗器師體流C級技能樹">開啓暗器師體流C級技能樹</h3>
 <p>驅逐之風，迴轉之剎。</p>
 <p>價格：C+1000<br>動作：被動<br>描述：靠近我的話，會死，我們兩個其中之一，所以，暫時遠離。<br>在對方接近的時候，射出投擲道具將其擊退。</p>
@@ -115,7 +124,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s33-時符-Private-Vision-個人幻影">時符「Private Vision」（個人幻影）</h4>
 <p>價格：D+500<br>動作：結合在一次投擲攻擊中<br>消耗：1點魔力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：飛刀幻影中。<br>效果：當你投擲攻擊的時候，會分出兩個幻影同時攻擊。<br>對方需從3個幻影中選擇一個哪個爲真身，若選擇錯誤，則目標的基礎防禦，閃避防禦與格擋防禦失去三分之二，向下取整。<br>這是D級的幻覺效果。</p>
 <h5 id="s34-光速-C-ricochet-光速躍遷">光速「C.ricochet」（光速躍遷）</h5>
-<p>價格：D+500<br>動作：結合在一次投擲攻擊中<br>消耗：1點魔力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：閃光投擲中 。<br>效果：啓動本能力後，你的本次投擲攻擊獲得【能量武器】特性，並因此獲得8點高速優勢。</p>
+<p>價格：D+500<br>動作：結合在一次投擲攻擊中<br>消耗：1點魔力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：閃光投擲中 。<br>效果：啓動本能力後，你的本次投擲攻擊獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，並因此獲得8點高速優勢。</p>
 <h6 id="s35-奇術-Eternal-Meek-永恆的溫柔">奇術「Eternal Meek」（永恆的溫柔）</h6>
 <p>價格：D+500<br>動作：標準動作<br>消耗：1點魔力<br>射程：投擲射程<br>目標：一個目標<br>範圍：無<br>持續：見下<br>描述：完美瀟灑的女僕<br>效果：你進行投擲攻擊，若本次攻擊造成傷害，則不造成傷害改爲對目標造成等額的可疊加的魅惑點數，意志豁免。</p>
 <h3 id="s36-開啓暗器師技流C級技能樹">開啓暗器師技流C級技能樹</h3>
@@ -149,7 +158,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>特殊：若無投擲過程，比如安放在一個位置進行引爆，則無法進行敏捷+運動（輕武器投擲）檢定。</p>
 <h4 id="s50-武器附着">武器附着</h4>
 <p>你可以將起爆符附着在人造武器上，此時使用該武器進行攻擊，若成功命中，則你可以以反射動作或者迅捷動作引爆起爆符，對目標額外造成5點火焰傷害。</p>
-<p>特殊：不可將起爆符附着在任何彈藥，子彈，導彈，箭矢等類似發射類彈藥上。也不可附着在任何【能量武器】上。</p>
+<p>特殊：不可將起爆符附着在任何彈藥，子彈，導彈，箭矢等類似發射類彈藥上。也不可附着在任何<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>上。</p>
 <h5 id="s51-操具-芭蕉扇">操具-芭蕉扇</h5>
 <p>本質：魔幻本質<br>價格：300點<br>分類：暗器，消耗品<br>描述：這是一個扇形的投擲道具。<br>武器基本屬性：武器傷害0L，基礎射程單位爲40米。<br>武器特殊屬性：無<br>能量：每次使用本武器進行投擲攻擊時，你可以選擇如下類型中的一種：火焰或寒冰或腐蝕或音波或雷電，將造成的傷害改爲對應類型的能量嚴重傷害。</p>
 <h4 id="s52-暗器使專用">暗器使專用</h4>
@@ -159,11 +168,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s54-操具-卷軸">操具-卷軸</h6>
 <p>本質：魔幻本質<br>價格：D+500<br>分類：法器（卷軸，空間儲存道具）</p>
 <h4 id="s55-儲存道具">儲存道具</h4>
-<p>你獲得100立方米空間（體積300）的卷軸，用於裝下你的所有投擲道具，這些道具包括自身帶有【輕投擲武器】特性或者【重武器投擲】特性，以及分類爲暗器或者同時擁有爆炸物和消耗品的物品。<br>將這些物品具現在手裏是一個移動動作，一次可以具現的數量不限，若超過你負重上限，則其將在你身邊出現。<br>卷軸被毀壞需要重新找一張兩米長，半米寬的白紙，兩個小時畫上專屬符印。<br>只有購買了本卷軸的人纔可以使用本卷軸。<br>手裏劍影分身之術。</p>
+<p>你獲得100立方米空間（體積300）的卷軸，用於裝下你的所有投擲道具，這些道具包括自身帶有<span class="tref" data-t="輕投擲武器" data-v="" role="button" tabindex="0">輕投擲武器</span>特性或者【重武器投擲】特性，以及分類爲暗器或者同時擁有爆炸物和消耗品的物品。<br>將這些物品具現在手裏是一個移動動作，一次可以具現的數量不限，若超過你負重上限，則其將在你身邊出現。<br>卷軸被毀壞需要重新找一張兩米長，半米寬的白紙，兩個小時畫上專屬符印。<br>只有購買了本卷軸的人纔可以使用本卷軸。<br>手裏劍影分身之術。</p>
 <p>價格：D+500<br>動作：附加在一次攻擊動作中<br>消耗：1點魔力<br>射程：見下<br>目標：見下<br>範圍：見下<br>持續：立即<br>效果：當你進行投擲攻擊時，你複製你手中的投擲武器變成漫天飛花進行攻擊，你進行一次感知+科學（物理）檢定， 每1成功數可以將無支線的物體複製1個，每2成功數可以將D支線的物體複製一個，每4成功數可以將C支線的物體複製一個，以此類推。<br>若你在同時複製和射出的物體在3個以上，獲得“短點射”效果；在5個以上時，獲得“長點射”效果；在10個以上時，獲得連射效果。<br>這些複製出來的武器當攻擊結束後，立即消失。</p>
 <h3 id="s56-開啓暗器師器流C級技能樹">開啓暗器師器流C級技能樹</h3>
 <h4 id="s57-操具-極大鐵球">操具-極大鐵球</h4>
-<p>本質：魔幻本質<br>價格：C+1000<br>分類：暗器<br>體積：10<br>武器基本屬性：武器傷害16L，破甲16，【9加骰】，基本射程20米<br>武器特殊屬性：【威猛】【眩暈】【重投擲武器】</p>
+<p>本質：魔幻本質<br>價格：C+1000<br>分類：暗器<br>體積：10<br>武器基本屬性：武器傷害16L，破甲16，【9加骰】，基本射程20米<br>武器特殊屬性：<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span><span class="tref" data-t="重投擲武器" data-v="" role="button" tabindex="0">重投擲武器</span></p>
 <h4 id="s58-整輪迴旋">整輪迴旋</h4>
 <p>若你的力量不滿足需求，則你可以以一個整輪動作旋轉鐵球，在下一輪以標準動作攻擊，此時不承受力量不足的減值。</p>
 <h4 id="s59-暗器使專用">暗器使專用</h4>
@@ -176,13 +185,59 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h5 id="s63-天鎖災">天鎖災</h5>
 <p>價格：B+2000<br>動作：移動動作<br>消耗：無<br>射程：見下<br>目標：見下<br>範圍：無<br>持續：對抗失敗或主動解除<br>效果：你必須使用帶有繩索或者可以承受你或者目標重量的絲線的投擲武器纔可以施展本能力。<br>當你以該武器進行投擲攻擊並且成功命中目標，則你可以啓動本能力。<br>你立即對其展開擒抱，若命中多個目標，則你最多擒抱相當於你傳奇敏捷/個目標。對方只能以力量+肉搏對抗你的擒抱檢定。<br>這是遠程擒抱，若你擒抱成功，則目標針對你失去一切掩蔽、閃避、基礎和格擋防禦，並陷入擒抱狀態。特殊地，你並不視爲處於擒抱狀態中，也無法對對方進一步進行壓制。</p>
 <h6 id="s64-操具-地團太">操具-地團太</h6>
-<p>本質：魔幻本質<br>價格：B+2000<br>分類：暗器<br>體積：25<br>描述：威猛的帶刺鐵球<br>武器基本屬性：武器傷害24L，破甲24<br>武器特殊屬性：【威猛】【眩暈】【神兵】</p>
+<p>本質：魔幻本質<br>價格：B+2000<br>分類：暗器<br>體積：25<br>描述：威猛的帶刺鐵球<br>武器基本屬性：武器傷害24L，破甲24<br>武器特殊屬性：<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h4 id="s65-爆炸投擲">爆炸投擲</h4>
 <p>若你的力量不滿足需求，你可以使用10張起爆符引爆才能將其投擲成功，沒有減值，引爆是包含在你投擲動作中的。</p>
 <h4 id="s66-超重鐵球">超重鐵球</h4>
 <p>在投擲本鐵球時，你可以選擇造成範圍傷害，造成相當於其武器傷害的範圍傷害，半徑爲其體積*1米，範圍內所有目標反射豁免。你進行投擲攻擊檢定，每有一個成功數，則目標反射豁免受到1DP減值。</p>
 <h4 id="s67-暗器使專用">暗器使專用</h4>
 <p>沒有暗器師稱號以及器流流派也可使用（但這不代表其可以購買），若如此做，該投擲檢定承受10DP器械減值。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

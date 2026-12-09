@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -60,7 +69,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>能量池：修煉渾天寶鑑之後，你首先會獲得能量池：罡氣，罡氣是一個東方通用能量池<br>・罡氣的關鍵屬性是感知 + 耐力，可以通過能量強化來擴大容量。<br>・罡氣可以與龍氣池兼容。<br>・罡氣雖然爲東方能量池，但是無法被真元力融合。同時任何能量無法代替罡氣進行消耗，哪怕是真元力也不行。<br>・罡氣的恢復方式和內力一樣。只要你的罡氣沒有一次耗光，那麼每天可以打坐恢復的次數爲你傳奇耐力/次，否則只有一次。</p>
 <h3 id="s11-基本使用方法">基本使用方法</h3>
 <p>罡氣可以如同內力，鬥氣，氣一般推動內力，鬥氣，氣的招式，若你使用罡氣推動招式，則必須該次消耗全部變爲罡氣。</p>
-<p>例：一個能力需要 3 點內力消耗，你可以使用 3 點罡氣代替消耗。但是你無法使用 1 點內力 2 點罡氣發動該能力。<br>罡氣同時可以作爲前提爲內力，鬥氣，氣的能力的前提。但是罡氣並不獲得它們的基礎用法。<br>同時，消耗罡氣推動的招式可以正常攻擊或影響到虛體或者靈體，但是這並不視爲你擁有【幽冥】特性。</p>
+<p>例：一個能力需要 3 點內力消耗，你可以使用 3 點罡氣代替消耗。但是你無法使用 1 點內力 2 點罡氣發動該能力。<br>罡氣同時可以作爲前提爲內力，鬥氣，氣的能力的前提。但是罡氣並不獲得它們的基礎用法。<br>同時，消耗罡氣推動的招式可以正常攻擊或影響到虛體或者靈體，但是這並不視爲你擁有<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
 <h2 id="s12-第一層-白雲煙">第一層：白雲煙</h2>
 <p>價格：D+500<br>能量池：罡氣<br>屬性：無<br>特性：白雲煙、輕靈、圓融（雙特性）、靈感視覺<br>特殊：由於沒有屬性和技能樹，額外獲得三個特性<br>描述：蒸煙灼熱沸騰，瀰漫如瘴，蔽人眼目，擾亂敵人。</p>
 <h3 id="s13-白雲煙">白雲煙</h3>
@@ -109,7 +118,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s29-紫星河">紫星河</h3>
 <p>你可以花費一個迅捷動作運功，將任意數量的罡氣變成“紫星河罡氣”“罡氣”“土崑崙罡氣”“白雲煙罡氣”“碧雪冰罡氣” ” 玫霞蕩罡氣 ” 進行相互轉化。 - 每次最多同時轉換 3 種罡氣。<br>當你消耗“紫星河罡氣”推動招式時，每點“紫星河罡氣”爲本次攻擊提供 2 點破甲，最多不超過已習得渾天寶鑑層數。<br>當你體內存在“紫星河罡氣”時，額外獲得同等於“紫星河罡氣”的盔甲防禦，最多不超過已習得渾天寶鑑層數 *2 。</p>
 <h3 id="s30-星河倒卷">星河倒卷</h3>
-<p>“紫星河”能將物理或能量傷害轉移。在受到傷害後，你可以立刻用反射動作進行一次強韌豁免，然後將所受傷害轉移到虛空中或者腳下的大地――甚至是敵人身上！每有 1 點成功數則可以轉移 1 點傷害，每轉移 2 點傷害則消耗 1 點“紫星河罡氣”。<br>如果敵人是用近戰攻擊你，那麼他會立刻相當於你轉移傷害數的傷害，這是傷害抵消類能力。傷害類型，傷害級別，傷害特性與原本相同。<br>如果敵人是用遠程攻擊你，那麼你可以將其化作激射的氣勁反射給你敏感範圍內任何一個目標，攻擊檢定爲敏捷 + 運動（能量射擊），這是一次接觸攻擊，具備【高速 8 】，若成功命中，則目標會立刻相當於你轉移傷害數的傷害，這是傷害抵消類能力。傷害類型，傷害級別，傷害特性與原本相同。</p>
+<p>“紫星河”能將物理或能量傷害轉移。在受到傷害後，你可以立刻用反射動作進行一次強韌豁免，然後將所受傷害轉移到虛空中或者腳下的大地――甚至是敵人身上！每有 1 點成功數則可以轉移 1 點傷害，每轉移 2 點傷害則消耗 1 點“紫星河罡氣”。<br>如果敵人是用近戰攻擊你，那麼他會立刻相當於你轉移傷害數的傷害，這是傷害抵消類能力。傷害類型，傷害級別，傷害特性與原本相同。<br>如果敵人是用遠程攻擊你，那麼你可以將其化作激射的氣勁反射給你敏感範圍內任何一個目標，攻擊檢定爲敏捷 + 運動（能量射擊），這是一次接觸攻擊，具備<span class="tref" data-t="高速" data-v="8" role="button" tabindex="0">高速 8</span>，若成功命中，則目標會立刻相當於你轉移傷害數的傷害，這是傷害抵消類能力。傷害類型，傷害級別，傷害特性與原本相同。</p>
 <h3 id="s31-超凡感知">超凡感知</h3>
 <p>你獲得敏感範圍內的盲視。</p>
 <h2 id="s32-第六層-暗混沌">第六層：暗混沌</h2>
@@ -131,7 +140,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s40-第八層-金晨曦">第八層：金晨曦</h2>
 <p>價格：A+8000<br>屬性：力量 +6 耐力 +6<br>特性：金晨曦（三特性）、太陽真火<br>特殊：由於分數翻倍以及沒有技能樹，額外獲得兩個特性<br>氣芒若金鳥綻放，奪目傷人，金光護體防身，刀槍不入。</p>
 <h3 id="s41-金晨曦">金晨曦</h3>
-<p>你可以用一個反射動作，隨意對體內罡氣的類型和數量進行調整與轉化。<br>當你消耗“金晨曦罡氣”推動招式時，每點“金晨曦罡氣”爲本次攻擊提供 2 點高速，並且附帶【魔法】【幽冥】【神聖】特性，同時加骰提升 1 級，最高 8 加骰。<br>當你體內存在“金晨曦罡氣”時，額外獲得同等於“金晨曦罡氣”的力場防禦，並且生理系的相關檢定獲得 1DP 內在加值，最多不超過已習得渾天寶鑑層數 *2 。<br>同時你獲得不超過已習得渾天寶鑑層數的 DR/ 神兵的傷害減免。</p>
+<p>你可以用一個反射動作，隨意對體內罡氣的類型和數量進行調整與轉化。<br>當你消耗“金晨曦罡氣”推動招式時，每點“金晨曦罡氣”爲本次攻擊提供 2 點高速，並且附帶<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span>特性，同時加骰提升 1 級，最高 8 加骰。<br>當你體內存在“金晨曦罡氣”時，額外獲得同等於“金晨曦罡氣”的力場防禦，並且生理系的相關檢定獲得 1DP 內在加值，最多不超過已習得渾天寶鑑層數 *2 。<br>同時你獲得不超過已習得渾天寶鑑層數的 DR/ 神兵的傷害減免。</p>
 <h3 id="s42-太陽真火">太陽真火</h3>
 <p>消耗一個迅捷動作，每消耗 1 點【金晨曦罡氣】，你可以以你爲中心放出在半徑 10 米內製造耀眼強光， 進行一次力量 / 敏捷 + 肉搏 / 白刃（自由組合）的檢定，每有 1 點成功數，對範圍內的所有敵方目標造成相當於成功數的神聖嚴重傷害，反射豁免，若目標受到傷害，則每點傷害受到 1 點目眩不良點數，強韌豁免。</p>
 <h2 id="s43-第九層-天晶-血蒼穹">第九層：天晶・血蒼穹</h2>
@@ -142,6 +151,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>可以通過元氣轉化直接補充生命能量，雖然不能起死回生，但卻能令枯萎的草木再次煥發活力、衰老生物的肉體恢復青春。另外只要天地元氣不竭，你自身的氣血無盡，壽元無限，並且無需進食、睡眠，體內自成一界，可以不靠從外界吸收能量與養分，只靠內循環便自給自足，並且無視一切環境效果，現在的你免疫針對衰老，變形，附身，石化的能力。</p>
 <h3 id="s46-元氣轉化">元氣轉化</h3>
 <p>你可以將天地元氣直接轉化爲生命力，這需要消耗一個標準動作。每使用 1 點【血蒼穹罡氣】可以修復 4 點衝擊傷害或 2 點嚴重傷害，每使用 2 點【血蒼穹罡氣】可以修復 1 點惡性傷害，每使用 4 點【血蒼穹罡氣】可以修復 1 點屬性傷害，消耗的最大上限爲渾天寶鑑層數 *2 。<br>同時，在進行生理相關判定時，可以用自由動作消耗【血蒼穹罡氣】獲得肉體上的強化與加持。每消耗 1 點【血蒼穹罡氣】可以在判定上獲得 1 附加成功或者 4DP ，這是一個無名加值。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -62,9 +71,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s10-彈珠本體">彈珠本體</h4>
 <p>在未經過塑形前，這是一個硬度 9 ，傷害 0B ，分類爲暗器的投擲武器。第一次獲得本物品的時候，可以注入 10 點道力，真氣，真元力，佛力或者劍氣，獲得一次塑形機會。</p>
 <h4 id="s11-兵器塑性">兵器塑性</h4>
-<p>塑形時，選擇一種近戰冷兵器裏的列表武器作爲模板，投擲一個 D20 ，點數越高則代表你塑形越成功，外表越像你心中所想的樣子，若是出1，形象完全崩壞，物品損毀。<br>若不是 1 則成功塑形，塑形後獲得對應近戰冷兵器裏的基礎武器傷害和武器特性。<br>然後你可以消耗投骰結果的點數強化這把武器。<br>每 2 點可以增加 1 點武器傷害。<br>每 1 點可以選擇增加【威猛】【破甲】【破魔】其中 1 點。<br>消耗 6 點可以獲得魔法特性。<br>消耗 12 點可以獲得幽冥特性。<br>消耗 12 點可以提升 1 級加骰。</p>
-<h4 id="s12-當武器已經獲得-魔法-特性時">當武器已經獲得【魔法】特性時</h4>
-<p>消耗 4 點可以再獲得【光明】或者【黑暗】特性。<br>若武器原本具備【格擋】特性，則消耗 1 點可以提升 1 點格擋。</p>
+<p>塑形時，選擇一種近戰冷兵器裏的列表武器作爲模板，投擲一個 D20 ，點數越高則代表你塑形越成功，外表越像你心中所想的樣子，若是出1，形象完全崩壞，物品損毀。<br>若不是 1 則成功塑形，塑形後獲得對應近戰冷兵器裏的基礎武器傷害和武器特性。<br>然後你可以消耗投骰結果的點數強化這把武器。<br>每 2 點可以增加 1 點武器傷害。<br>每 1 點可以選擇增加<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span><span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>其中 1 點。<br>消耗 6 點可以獲得魔法特性。<br>消耗 12 點可以獲得幽冥特性。<br>消耗 12 點可以提升 1 級加骰。</p>
+<h4 id="s12-當武器已經獲得-魔法-特性時">當武器已經獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性時</h4>
+<p>消耗 4 點可以再獲得【光明】或者【黑暗】特性。<br>若武器原本具備<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性，則消耗 1 點可以提升 1 點格擋。</p>
 <p>特殊：由龍涎珠變成的武器無法在進行任何意義上的附魔，包括但不限於材質改造，特殊附魔，物品改造，基礎附魔等。</p>
 <hr>
 <h3 id="s13-八卦石">八卦石</h3>
@@ -96,9 +105,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s25-隱藏本體">隱藏本體</h4>
 <p>此物的外形如一錠黃金。 這是幻術，視爲D級的反偵測效果，識破需要通過一個DC20的感知+調查（偵查）或智力+神祕（幻象）檢定。</p>
 <h4 id="s26-祭煉">祭煉</h4>
-<p>你需要給其灌注1點妖力、道力、真氣、生氣、怨念力或者真元力上限對其進行祭煉，此後該法寶針對你獲得【認主】特性。</p>
+<p>你需要給其灌注1點妖力、道力、真氣、生氣、怨念力或者真元力上限對其進行祭煉，此後該法寶針對你獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h4 id="s27-黑暗探查">黑暗探查</h4>
-<p>本法寶與你【認主】之後，若你持有羅剎鬼骨，則你可以感受到你敏感範圍內生物的生存狀態（參考氣操控），這是爲一個A級的魔幻本質的偵查效果。這意味着你可能看不到目標，但是可以感受到目標就在附近。這不會讓你獲得任何定位能力，但是你可以確切的知道身邊是否有其它目標。</p>
+<p>本法寶與你<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>之後，若你持有羅剎鬼骨，則你可以感受到你敏感範圍內生物的生存狀態（參考氣操控），這是爲一個A級的魔幻本質的偵查效果。這意味着你可能看不到目標，但是可以感受到目標就在附近。這不會讓你獲得任何定位能力，但是你可以確切的知道身邊是否有其它目標。</p>
 <h4 id="s28-即死攻擊">即死攻擊</h4>
 <p>若在羅剎鬼骨觀測範圍內有生物處於昏迷、睡眠等無助狀態（石化除外），則你可以支付5點祭煉用的對應能量以整輪動作發動致死攻擊，掏出目標的心肝。<br>這次攻擊不再進行任何檢定，而是被視爲對其進行一次支線等級爲A，類型爲詛咒的即死攻擊，若不具備免疫則直接死亡。<br>對於具備免疫者，這視爲一次致命攻擊，祭煉者以智力+神祕學（死靈）進行攻擊判定。</p>
 <p>特殊：對於心臟並非要害的目標（靈體，某些不死生物，構裝體等）來說，“即死攻擊”無法生效。</p>
@@ -135,21 +144,21 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s42-劍芒的基本屬性爲">劍芒的基本屬性爲</h4>
 <p>武器傷害 10L ，破甲 5 ，破魔 5 ，高速 5 ， 9 加骰，基礎射程和極限射程皆爲你的敏感範圍，造成穿刺傷害。</p>
 <h4 id="s43-劍芒的特殊屬性爲">劍芒的特殊屬性爲</h4>
-<p>【魔法】【幽冥】<br>你也可花費 3 點能量，以一個整輪動作使用劍芒爆射：你進行一次範圍攻擊，你以敏捷 / 智力取高 + 白刃 / 神祕學取高進行範圍傷害檢定，傷害上限爲劍芒的武器傷害 *3 ，以你爲中心，你敏感範圍內的所有敵人進行反射豁免。</p>
+<p><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><br>你也可花費 3 點能量，以一個整輪動作使用劍芒爆射：你進行一次範圍攻擊，你以敏捷 / 智力取高 + 白刃 / 神祕學取高進行範圍傷害檢定，傷害上限爲劍芒的武器傷害 *3 ，以你爲中心，你敏感範圍內的所有敵人進行反射豁免。</p>
 <hr>
 <h3 id="s44-鐵葫蘆">鐵葫蘆</h3>
-<p>本質：魔幻本質<br>價格：C+3000<br>分類：法寶（特殊武器 葫蘆）<br>體積：2<br>前提：力量需求 4<br>描述：現階斷的鐵葫蘆遠遠稱不上仙家寶貝，只是方士之物，能顯小神通，雖在大法力面前不值一提，卻是凡人的至寶。 這是一只可以掛在腰間的黑色空心葫蘆，看似黑鐵鑄成，烏黑光亮，但不具備任何金屬的特性。<br>武器基本屬性：武器傷害 5L ，破甲 4 ，造成鈍擊傷害。<br>武器特殊屬性：【魔法】【沉重】</p>
+<p>本質：魔幻本質<br>價格：C+3000<br>分類：法寶（特殊武器 葫蘆）<br>體積：2<br>前提：力量需求 4<br>描述：現階斷的鐵葫蘆遠遠稱不上仙家寶貝，只是方士之物，能顯小神通，雖在大法力面前不值一提，卻是凡人的至寶。 這是一只可以掛在腰間的黑色空心葫蘆，看似黑鐵鑄成，烏黑光亮，但不具備任何金屬的特性。<br>武器基本屬性：武器傷害 5L ，破甲 4 ，造成鈍擊傷害。<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span></p>
 <h4 id="s45-對靈體武器">對靈體武器</h4>
-<p>雖然沒有【幽冥】特性，但是這把武器可以如常攻擊靈體。</p>
+<p>雖然沒有<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性，但是這把武器可以如常攻擊靈體。</p>
 <h4 id="s46-釀酒">釀酒</h4>
 <p>鐵葫蘆的容積爲 5 升，每十分鐘一次，可以用迅捷動作下令讓它裝滿酒。它可以創造任何酒或酒精類飲料，但是不能複製特定條件的酒（比如，它可以創造出十年陳釀的桂花酒，但不能複製“我三年前在故鄉喝到的奶奶親手釀的酒”）。如果裏面沒有裝酒，則你可以用它來盛裝任何非魔法本質的液體，在鐵葫蘆內的液體只受百分之一的時間影響（正常一天變質的液體可在鐵葫蘆內盛一百天）。如果葫蘆裏裝的是酒，你可以讓它受一百倍時間影響而非一百天，但上限是酒液所能達到的窯藏極限。這一效果不會使酒腐壞。</p>
 <h4 id="s47-酒壯慫人膽">酒壯慫人膽</h4>
 <p>持有者的意志檢定獲得 2DP 器械加值，若持有者喝下鐵葫蘆的酒，則十分鐘之內該加值變爲 5 點。</p>
 <h4 id="s48-煉丹">煉丹</h4>
 <p>你可以在葫蘆內裝滿清水時念動一句神咒，煉化出一粒黑色丹藥。這粒丹藥若用於內服，可以使服下的目標立即獲得一次對抗疾病、毒素或詛咒的機會，並獲得相當於你意志值的 DP 能量加值。若用於外敷，則將目標身上相當於你意志值的嚴重或衝擊的傷害轉爲完好，並且將相當於你決心值附加成功數的惡性傷害轉爲完好。鐵葫蘆每 24 小時才能凝結出一顆黑色丹藥，黑色丹藥必須在一小時內服用，否則會化爲輕煙消失。內服是一個移動動作，外敷需要 5 分鐘。<br>你也可以將一張三清符燒成灰，混入水中摻入葫蘆，並支付 2 意志，用 1 分鐘念動刻在葫蘆上的真言。這會在葫蘆中煉出兩枚紅色丹藥，每一枚擁有等同於三清符的治療效果。紅色丹藥可以在葫蘆中保存任意長的時間，或者在正常環境中保存 49 天。</p>
-<p>升級：花費 A+8000<br>分類：法寶（特殊武器 葫蘆）<br>體積：2<br>前提：力量需求 7 ，感知需求 7 ，決心需求 7<br>武器基本屬性：武器傷害 15L ，破甲 6 ，破魔 6 ，造成鈍擊傷害。<br>武器特殊屬性：【魔法】【幽冥】【光明】【神兵】【沉重】</p>
+<p>升級：花費 A+8000<br>分類：法寶（特殊武器 葫蘆）<br>體積：2<br>前提：力量需求 7 ，感知需求 7 ，決心需求 7<br>武器基本屬性：武器傷害 15L ，破甲 6 ，破魔 6 ，造成鈍擊傷害。<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>【光明】<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span></p>
 <h4 id="s49-特殊材質">特殊材質</h4>
-<p>本武器獲得【精金】特性。</p>
+<p>本武器獲得<span class="tref" data-t="精金" data-v="" role="button" tabindex="0">精金</span>特性。</p>
 <h4 id="s50-釀酒">釀酒</h4>
 <p>鐵葫蘆的容積爲 5 升，每十分鐘一次，可以用迅捷動作下令讓它裝滿酒。它可以創造任何酒或酒精類飲料，但是不能複製特定條件的酒（比如，它可以創造出十年陳釀的桂花酒，但不能複製“我三年前在故鄉喝到的奶奶親手釀的酒”）。如果裏面沒有裝酒，則你可以用它來盛裝任何非魔法本質的液體，在鐵葫蘆內的液體只受百分之一的時間影響（正常一天變質的液體可在鐵葫蘆內盛一百天）。如果葫蘆裏裝的是酒，你可以讓它受一百倍時間影響而非一百天，但上限是酒液所能達到的窯藏極限。這一效果不會使酒腐壞。</p>
 <h4 id="s51-酒壯慫人膽">酒壯慫人膽</h4>
@@ -179,7 +188,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <h3 id="s62-定海珠">定海珠</h3>
 <p>本質：魔幻本質<br>價格：C+1000/ 顆<br>分類：法寶<br>體積：1/ 顆<br>描述：先天靈寶。有二十四顆，攢成一串。散發五色毫光、眩敵靈識五感、威力巨大猶如四海之力。<br>可收攝人、物，亦可衍化世界，在封神演義世界也屬於頂級的寶物。</p>
-<p>武器基本屬性：武器傷害 3L ，基礎射程 20 米<br>武器特殊屬性：【魔法】【回力】<br>認主：擁有東方系能量池才能令定海珠認主並使用。</p>
+<p>武器基本屬性：武器傷害 3L ，基礎射程 20 米<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="回力" data-v="" role="button" tabindex="0">回力</span><br>認主：擁有東方系能量池才能令定海珠認主並使用。</p>
 <h4 id="s63-二十四顆">二十四顆</h4>
 <p>你擁有的每三顆定海珠可讓你解封一項定海珠的能力，達到二十四顆時，定海珠視爲 S 級物品並且你無法再度購買。 海波之力：每顆定海珠每小時可產出 1 點能量，但你必須起碼灌入 1 點能量作引才能產出對應能量，每顆定海珠最多存儲 24 點能量，在需要的情況下你可直接使用定海珠的能量支付能力的損耗，也可以一個迅捷動作將能量渡給在接觸範圍內有需要的對象。你可以支付一個 C 支線令一顆定海珠的儲能和產能速度增加一倍，每顆定海珠只能倍增一次。 海洋源頭：定海珠散發着海洋的氣息，可以憑空生成水，可視爲無需安裝的萬用水龍頭，生成的水並不一定是海水，也能生成可直接飲用的淡水。 定海珠的封印能力：</p>
 <h4 id="s64-攝物">攝物</h4>
@@ -222,7 +231,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s81-收劍">收劍</h4>
 <p>如果一把屬於你的劍，距離你不超過 1 公里 / 每感知值，那麼你就可以以一個自由動作將藏劍瞬間收回劍匣中。</p>
 <h4 id="s82-七劍合一">七劍合一</h4>
-<p>當劍匣中的劍必須爲 7 把時纔可以發動，你可以將 7 把劍以一個整輪動作合七爲一，也可以以一個整輪動作分一化七，劍匣中的所有劍的武器傷害取最高，同時將其他劍的武器傷害相加變爲器械加值，任選其中一把劍的體積作爲7劍合一的體積，武器分類同時視爲：長劍，短劍，突刺劍。然後所有的破甲，破魔，高速等特性取高。然後獲得最高級別的加骰，若超過 1 個 9 加骰，則每超過一個額外獲得 1 點附加成功。若超過 1 個 8 加骰，則每超過一個額外獲得 3 個附加成功。只要其中有一把劍擁有【魔法】【幽冥】【神聖】【黑暗】【格擋】【威猛】【雙手】【神器】等類似特性，則製造這把合體劍也擁有該特性，並且這把合體劍可以選擇啓動所有劍中的任何一把劍的全部特性，切換哪把劍的全部特性是一個迅捷動作。</p>
+<p>當劍匣中的劍必須爲 7 把時纔可以發動，你可以將 7 把劍以一個整輪動作合七爲一，也可以以一個整輪動作分一化七，劍匣中的所有劍的武器傷害取最高，同時將其他劍的武器傷害相加變爲器械加值，任選其中一把劍的體積作爲7劍合一的體積，武器分類同時視爲：長劍，短劍，突刺劍。然後所有的破甲，破魔，高速等特性取高。然後獲得最高級別的加骰，若超過 1 個 9 加骰，則每超過一個額外獲得 1 點附加成功。若超過 1 個 8 加骰，則每超過一個額外獲得 3 個附加成功。只要其中有一把劍擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span>【黑暗】<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="神器" data-v="" role="button" tabindex="0">神器</span>等類似特性，則製造這把合體劍也擁有該特性，並且這把合體劍可以選擇啓動所有劍中的任何一把劍的全部特性，切換哪把劍的全部特性是一個迅捷動作。</p>
 <hr>
 <h3 id="s83-咫尺天涯">咫尺天涯</h3>
 <p>價格：B+2000<br>分類：法寶（繩索）<br>體積：1<br>描述：“仙凡有路 , 全憑着足底一雙鳧 , 翱翔天地 , 放浪江湖 . 東方丹丘西太華 , 朝遊北海暮蒼梧。”</p>
@@ -236,7 +245,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你可以選擇乘着小舟順流而下而不是散步，時間不變，即可帶着小舟一塊移動。</p>
 <hr>
 <h3 id="s88-七星劍">七星劍</h3>
-<p>本質：魔幻本質<br>價格：B+6000<br>分類：法寶（長劍）<br>描述：七星劍又名龍泉寶劍，這並非一把劍而是一種鑄劍流程，對非修真者而言七星劍只是一把普通的利器，而對修真者而言卻是一件優秀的法器，劍身一側呈五色龍紋，另一側呈七星斗象，。<br>武器基本屬性：武器傷害 12L ，破甲 3 ，破魔 3<br>武器特殊屬性：【魔法】【幽冥】</p>
+<p>本質：魔幻本質<br>價格：B+6000<br>分類：法寶（長劍）<br>描述：七星劍又名龍泉寶劍，這並非一把劍而是一種鑄劍流程，對非修真者而言七星劍只是一把普通的利器，而對修真者而言卻是一件優秀的法器，劍身一側呈五色龍紋，另一側呈七星斗象，。<br>武器基本屬性：武器傷害 12L ，破甲 3 ，破魔 3<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></p>
 <h4 id="s89-武器法寶">武器法寶</h4>
 <p>本法寶是一件人造白刃武器，所以擁有武器相關屬性。</p>
 <h4 id="s90-懸浮法寶">懸浮法寶</h4>
@@ -257,9 +266,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s97-淬鍊內息">淬鍊內息</h4>
 <p>將太陽真精納入丹田，以此爲火種淬鍊一種內息。你獲得決心附加成功數的光能抗力和火焰抗力。</p>
 <h4 id="s98-加持武具">加持武具</h4>
-<p>迅捷動作將太陽真精附着在接觸到的武器（人造武器，天生武器）上，被附着的武器表面會出現繁複華麗的金色花紋，被附着的武器武器傷害 +3L ，獲得【能量武器】特性，造成光能且火焰傷害。</p>
+<p>迅捷動作將太陽真精附着在接觸到的武器（人造武器，天生武器）上，被附着的武器表面會出現繁複華麗的金色花紋，被附着的武器武器傷害 +3L ，獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，造成光能且火焰傷害。</p>
 <h4 id="s99-散化火海">散化火海</h4>
-<p>你可以視太陽真精爲一件武器傷害 12L ，分類爲暗器，破甲 2+ 決心附加成功、破魔 2+ 決心附加成功數，接觸射程單位決心 <em>10 米的輕投擲武器。擁有【魔法】【回力】特性。若其命中目標，則會以目標爲中心，決心 </em>1 米的範圍內化作一片火海，不分敵我每輪造成投擲檢定成功數減半的光能且火焰傷害，持有者免疫該範圍傷害。火海最大持續時間爲決心 / 輪。</p>
+<p>你可以視太陽真精爲一件武器傷害 12L ，分類爲暗器，破甲 2+ 決心附加成功、破魔 2+ 決心附加成功數，接觸射程單位決心 <em>10 米的輕投擲武器。擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="回力" data-v="" role="button" tabindex="0">回力</span>特性。若其命中目標，則會以目標爲中心，決心 </em>1 米的範圍內化作一片火海，不分敵我每輪造成投擲檢定成功數減半的光能且火焰傷害，持有者免疫該範圍傷害。火海最大持續時間爲決心 / 輪。</p>
 <hr>
 <h3 id="s100-神寶-耀眼的龍玉">神寶·耀眼的龍玉</h3>
 <p>本質：魔幻本質<br>價格：B+4000<br>分類：法寶<br>體積：1<br>描述：這是傳說中的輝夜姬所持有的神寶之一，是存在於龍首的寶玉，具體形態是手掌大小的金色珠玉</p>
@@ -271,7 +280,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s103-神寶-佛體的舍利子">神寶·佛體的舍利子</h3>
 <p>本質：魔幻本質<br>價格：B+4000<br>分類：法寶<br>體積：1<br>描述：這是傳說中的輝夜姬所持有的神寶之一，是天竺高僧佛體所化的舍利子，具體形態是黑色的石鉢<br>認主：獲得同名特性。</p>
 <h4 id="s104-佛光普照">佛光普照</h4>
-<p>持有者可以以一個標準動作，消耗 1 點通用能量激發本神寶的力量。被激發的佛體舍利子會從鉢內會向着敏感範圍內的一個敵人射出一道紅色激光，這是一個射線（但不是魔法射線），武器傷害爲 15L ，具有【魔法】【幽冥】【貫穿】【能量武器】特性，使用智力 + 神祕學（塑能）進行攻擊判定，這可以視爲遠程攻擊檢定或者施法檢定，取決於何種對你有利。傷害上限爲武器傷害 *2+ 神祕學等級。增幅：激光的武器傷害會因爲你注入的能量數量而提高，每注入相當於已經注入能量總和的能量，武器傷害會再提升 2L （初始 1 ，第二次 1 ，第三場 2 ，第四次 4, 第五次 8 ，以此類推）。</p>
+<p>持有者可以以一個標準動作，消耗 1 點通用能量激發本神寶的力量。被激發的佛體舍利子會從鉢內會向着敏感範圍內的一個敵人射出一道紅色激光，這是一個射線（但不是魔法射線），武器傷害爲 15L ，具有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，使用智力 + 神祕學（塑能）進行攻擊判定，這可以視爲遠程攻擊檢定或者施法檢定，取決於何種對你有利。傷害上限爲武器傷害 *2+ 神祕學等級。增幅：激光的武器傷害會因爲你注入的能量數量而提高，每注入相當於已經注入能量總和的能量，武器傷害會再提升 2L （初始 1 ，第二次 1 ，第三場 2 ，第四次 4, 第五次 8 ，以此類推）。</p>
 <h4 id="s105-天人合一">天人合一</h4>
 <p>你可以以一個移動動作將佛體的舍利子融入體內，這個狀態中你全屬性獲得 3 點增強加值，同時你可以使用“佛光普照”能力，但是無法增幅。</p>
 <hr>
@@ -391,6 +400,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>陰陽鏡<br>混元金斗<br>金蛟剪<br>雷公鞭<br>斬仙飛刀</p>
 <h2 id="s156-S-級法寶">S 級法寶</h2>
 <p>七寶妙樹<br>戊己杏黃旗<br>打神鞭</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

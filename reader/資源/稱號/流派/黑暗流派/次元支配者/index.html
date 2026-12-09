@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -53,7 +62,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s8-反射">反射</h4>
 <p>價格：C+1000<br>動作：被動<br>效果：此時，你可以使用反射動作施展“次元支配”。</p>
 <h4 id="s9-次元震">次元震</h4>
-<p>價格：D+500<br>動作：標準動作<br>能耗：1點妖力<br>射程：風度*10米<br>目標：見下<br>範圍：見下<br>持續：立即<br>描述：將該處異界次元收縮產生震盪波及當前次元<br>效果：你可以用以下兩種方法使用本能力：<br>你對射程內的一個目標使用本能力，你進行風度+神祕學（空間）+武器傷害進行攻擊檢定，武器傷害爲你的傳奇耐力/點，造成嚴重物理傷害，擁有【魔法】特性，傷害上限爲風度+神祕學+武器傷害。<br>你對射程內的一個點爲中心，感知/米爲半徑的範圍內的所有目標造成相當於你傳奇耐力/點範圍嚴重物理傷害，目標反射豁免，你進行風度+神祕學（空間）檢定，每有1點成功數，目標的反射豁免失去1DP。</p>
+<p>價格：D+500<br>動作：標準動作<br>能耗：1點妖力<br>射程：風度*10米<br>目標：見下<br>範圍：見下<br>持續：立即<br>描述：將該處異界次元收縮產生震盪波及當前次元<br>效果：你可以用以下兩種方法使用本能力：<br>你對射程內的一個目標使用本能力，你進行風度+神祕學（空間）+武器傷害進行攻擊檢定，武器傷害爲你的傳奇耐力/點，造成嚴重物理傷害，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，傷害上限爲風度+神祕學+武器傷害。<br>你對射程內的一個點爲中心，感知/米爲半徑的範圍內的所有目標造成相當於你傳奇耐力/點範圍嚴重物理傷害，目標反射豁免，你進行風度+神祕學（空間）檢定，每有1點成功數，目標的反射豁免失去1DP。</p>
 <h4 id="s10-無間之道">無間之道</h4>
 <p>價格：D+500<br>動作：移動動作<br>能耗：1點妖力<br>射程：敏感範圍中的一個點<br>目標：所有目標<br>範圍：邊長爲風度值/米的正方形<br>持續：耐力值/輪<br>描述：操作次元變異，使實際距離拉長或縮短的能力<br>效果：你進行一次智力+神祕學（空間）檢定，並選擇拉長或縮短的效果，所有範圍內生物的移動速度都會下降或提升相當於你判定結果/米，效果必須在施展時確定，之後不可改變。這不會增加該生物的基礎移動速度，而且增加當前該生物移動方式的移動速度。<br>若該空間的中心點處於你的敏感範圍內，則你可以花費1個移動動作來改變該空間的位置。<br>你同時可以製造相當於你傳奇耐力/個“無間之道”。</p>
 <h4 id="s11-幽影手">幽影手</h4>
@@ -73,6 +82,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s17-次元凍結">次元凍結</h4>
 <p>價格：B+2000<br>動作：全回合動作<br>能耗：5點妖力<br>射程：以自己爲中心<br>目標：除自己以外所有目標<br>範圍：敏感範圍<br>持續：1輪<br>效果：啓動後，範圍內的所有空間和時間遭遇凍結。<br>只有你能夠如常行動。<br>任何單位（包括你自己）不能做出任何需要選定此次元中目標（如單體攻擊）或選定目標地點（如範圍攻擊）的行動，除非目標爲你自身或目標地點爲你所在位置。但由於次元的凍結你即使做出以自身爲範圍的範圍攻擊，除了對你自身的結果之外，對其他人的結果要到解凍之後才計算，次元凍結的輪數中所有其他效果都不計算持續時間。<br>這是一個B級空間和時間（時間停止）的效果。只要有一個免疫即可無視本能力。</p>
 <p>增幅：你每同時擁有1點傳奇耐力和傳奇風度，則施展本能力時，可以額外花費1點意志力，每額外花費1點意志力，則施展本能力的動作下降1級（全回合動作――整輪動作――標準動作――移動動作――迅捷動作――自由動作）。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

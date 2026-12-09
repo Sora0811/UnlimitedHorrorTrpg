@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -42,7 +51,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s2-D-級炮類武器系列">D 級炮類武器系列</h2>
 <hr>
 <h3 id="s3-等離子小炮">等離子小炮</h3>
-<p>本質：科技本質<br>價格：D+500<br>分類：炮<br>體積：4<br>前提：需求力量 7<br>武器基本屬性：武器傷害 8L ，破甲 2 ，【 9 加骰】，基本射程 50 米<br>武器特殊屬性：【雙手】【支架】【能量武器】【炮擊】</p>
+<p>本質：科技本質<br>價格：D+500<br>分類：炮<br>體積：4<br>前提：需求力量 7<br>武器基本屬性：武器傷害 8L ，破甲 2 ，【 9 加骰】，基本射程 50 米<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="支架" data-v="" role="button" tabindex="0">支架</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span></p>
 <h4 id="s4-功能">功能</h4>
 <p>一枚標準能量電池可以發射 6 發。</p>
 <p>重武器：攻擊單體目標時，若目標體積每比 10 小 1 ，則攻擊檢定受到 1DP 器械減值。</p>
@@ -51,14 +60,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：科技本質<br>價格：D+1000</p>
 <h4 id="s6-種類">種類</h4>
 <p>炮</p>
-<p>前提：力量 5<br>體積：4<br>描述：廢土生活，總是伴隨物資匱乏。睿智的廢土居民便研發了這門炮。<br>武器基本屬性：武器傷害 0B 高速 3 基本射程 50 米 裝彈量 1<br>武器特殊屬性：【雙手】</p>
+<p>前提：力量 5<br>體積：4<br>描述：廢土生活，總是伴隨物資匱乏。睿智的廢土居民便研發了這門炮。<br>武器基本屬性：武器傷害 0B 高速 3 基本射程 50 米 裝彈量 1<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span></p>
 <h4 id="s7-垃圾噴射">垃圾噴射</h4>
 <p>當噴射物本身具有武器傷害時，可以用該物品的傷害、破甲、破魔替代噴射炮的傷害、破甲、破魔，並垃圾噴射炮的原本的武器傷害在攻擊時變爲等額 DP 的器械加值。</p>
 <h4 id="s8-超特種彈藥">超特種彈藥</h4>
 <p>任何體積小於炮身體積的物品，將物品塞進去當做炮彈需要一個標準動作。發射後該彈藥立即損毀（當然如果是垃圾，損毀後還是垃圾。）</p>
 <hr>
 <h3 id="s9-無限彈藥機關炮">無限彈藥機關炮</h3>
-<p>本質：科技本質<br>價格：D+1500<br>分類：炮<br>體積：4<br>前提：需求力量 7<br>描述：巨大的肩炮，由裝在雙肩上的揹帶，以及可俯仰 / 伸縮的雙炮管機構和供彈系統組成，發射 40MM 無後坐力榴彈。<br>武器基本屬性：武器傷害 8L ，破甲 2 ，基本射程 100 米<br>武器特殊屬性：【雙手】【無限彈藥】</p>
+<p>本質：科技本質<br>價格：D+1500<br>分類：炮<br>體積：4<br>前提：需求力量 7<br>描述：巨大的肩炮，由裝在雙肩上的揹帶，以及可俯仰 / 伸縮的雙炮管機構和供彈系統組成，發射 40MM 無後坐力榴彈。<br>武器基本屬性：武器傷害 8L ，破甲 2 ，基本射程 100 米<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="無限彈藥" data-v="" role="button" tabindex="0">無限彈藥</span></p>
 <h4 id="s10-使用支架">使用支架</h4>
 <p>使用時必須花費一個移動動作架起炮架纔可以使用。</p>
 <h4 id="s11-雙面炮擊">雙面炮擊</h4>
@@ -66,7 +75,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>重武器：攻擊單體目標時，若目標體積每比 10 小 1 ，則攻擊檢定受到 1DP 器械減值。</p>
 <hr>
 <h3 id="s12-PK74-AR-火箭彈">PK74-AR 火箭彈</h3>
-<p>本質：科技本質<br>價格：200<br>分類：炮<br>前提：需求力量 6<br>體積：5<br>武器基本屬性：武器傷害 3L ，基本射程 50 米，裝彈量 3+1<br>武器特殊屬性：【炮擊】</p>
+<p>本質：科技本質<br>價格：200<br>分類：炮<br>前提：需求力量 6<br>體積：5<br>武器基本屬性：武器傷害 3L ，基本射程 50 米，裝彈量 3+1<br>武器特殊屬性：<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span></p>
 <h4 id="s13-彈藥">彈藥</h4>
 <p>彈藥需要導彈。</p>
 <p>重武器：攻擊單體目標時，若目標體積每比 10 小 1 ，則攻擊檢定受到 1DP 器械減值。</p>
@@ -79,20 +88,66 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>更換彈藥是一個整輪動作，彈藥使用榴彈。</p>
 <p>重武器：攻擊單體目標時，若目標體積每比 10 小 1 ，則攻擊檢定受到 1DP 器械減值。</p>
 <h4 id="s17-炮擊">炮擊</h4>
-<p>獲得【炮擊】特性，但是其炮擊的範圍直徑爲 10 米。其餘與【炮擊】特性相同。並且本武器無法進行單體攻擊。</p>
+<p>獲得<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span>特性，但是其炮擊的範圍直徑爲 10 米。其餘與<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span>特性相同。並且本武器無法進行單體攻擊。</p>
 <h4 id="s18-特殊連射">特殊連射</h4>
 <p>發動炮擊時，可以消耗多發彈藥，每額外消耗 1 發彈藥，武器傷害 +1L ，且範圍擴大 5 米，上限3發。</p>
 <h4 id="s19-後坐力">後坐力</h4>
 <p>發射後使用者需要進行一個力量鑑定來對抗發射時的武器傷害，並被擊退差值的米數，若被擊退超過使用者力量 \ 體積取低的米數，則視爲倒地且武器脫手，若中途撞到障礙物，則承受未移動距離的眩暈，特殊的，如果使用者通過了力量對抗，那麼可以自由選擇被擊退的米數，最多不超過武器當時的攻擊力，且撞到障礙物不會受到任何影響。</p>
 <hr>
 <p>HALCONNEN II 30MM 半自動加農炮</p>
-<p>本質：科技本質<br>價格：D+2000<br>分類：炮<br>體積：4<br>前提：力量需求 8<br>描述：這是一個經過改造的重型武器系統，原本是用作據點防禦的長程武器，全重 345 千克，包含兩件 30 毫米自動炮，兩隻滿載彈藥箱以及爲單人設計的搭載裝置。<br>武器基本屬性：武器傷害 8L ，破甲 4 ，基本射程 100 米<br>武器特殊屬性：【短點射】【長點射】【連射】【雙手】【支架】</p>
+<p>本質：科技本質<br>價格：D+2000<br>分類：炮<br>體積：4<br>前提：力量需求 8<br>描述：這是一個經過改造的重型武器系統，原本是用作據點防禦的長程武器，全重 345 千克，包含兩件 30 毫米自動炮，兩隻滿載彈藥箱以及爲單人設計的搭載裝置。<br>武器基本屬性：武器傷害 8L ，破甲 4 ，基本射程 100 米<br>武器特殊屬性：<span class="tref" data-t="短點射" data-v="" role="button" tabindex="0">短點射</span><span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span><span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="支架" data-v="" role="button" tabindex="0">支架</span></p>
 <h4 id="s20-彈藥箱">彈藥箱</h4>
 <p>此武器系統最爲顯眼的部分就是兩個體積 5 的巨大彈藥箱，每個能夠儲存 1000 發彈藥，使用彈鏈爲武器供彈。彈藥箱使用輕量合金製造，生命值爲 5 ，硬度 10 ，使用本人的防禦，損壞會導致供彈中斷，攻擊彈藥箱也不會受到特定部位減值。更換一隻彈藥箱需要三個整輪動作，一個滿載彈藥箱的單價爲 150 分。當裝備此彈藥箱時，每一個彈藥箱會爲使用者帶來 2 點盔甲減值，並額外降低 5 米基本速度。</p>
 <h4 id="s21-爆炸">爆炸</h4>
-<p>本武器獲得【炮擊】特性，爆炸範圍爲半徑 3 米。同時使用本武器進行【短點射】和【長點射】進行攻擊時，不使用原先的規則，而是改爲射程內連續爆破，此時任何爆炸範圍的重合部分視爲傷害 +1 （不管有多少爆炸範圍在一處重合都只 +1 ）。</p>
+<p>本武器獲得<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span>特性，爆炸範圍爲半徑 3 米。同時使用本武器進行<span class="tref" data-t="短點射" data-v="" role="button" tabindex="0">短點射</span>和<span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span>進行攻擊時，不使用原先的規則，而是改爲射程內連續爆破，此時任何爆炸範圍的重合部分視爲傷害 +1 （不管有多少爆炸範圍在一處重合都只 +1 ）。</p>
 <p>重武器：攻擊單體目標時，若目標體積每比 10 小 1 ，則攻擊檢定受到2 DP 器械減值。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

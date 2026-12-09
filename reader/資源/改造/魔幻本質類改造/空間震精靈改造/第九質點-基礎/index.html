@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -91,6 +100,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>獨奏（Solo）。</p>
 <h5 id="s26-獨奏-Solo">獨奏（Solo）</h5>
 <p>動作：整輪動作<br>能耗：無<br>射程：無<br>目標：操控附加成功值+1個目標<br>範圍：以自身爲中心半徑爲操控*10米的範圍<br>持續：啓動後每輪花費一個整輪動作維持演奏，持續至停止演奏。<br>描述：能夠通過音樂來控制聽衆的思想，並控制他們。<br>效果：<br>投擲一次風度+表演（演奏）檢定，選擇範圍內最多不超過傳奇操控+1個目標，對方投意志檢定進行對抗。若目標失敗則會在你的控制下行動，直到你的演奏停止，這是一個A級影響心靈的效果。<br>你每輪可以以自由動作控制所有受影響的單位，受到影響的單位每輪只剩下一個標準動作，同時移動速度和所有檢定的成功數減半（若爲造成傷害的能力，則傷害在計算傷害減免等能力前減半）。<br>你不可以發出類似自殺的命令，也不可以發出直接對目標不利的命令（例如：讓目標跳入岩漿），但你可以令受控制的單位攻擊對你有敵意的其他單位，但如果目標不具備攻擊對方的能力（如動作不足，能量不足等），則如常消耗動作，但不產生任何效果。<br>每次輪到目標行動前目標都可以進行一次意志檢定，DC爲你發動該技能時投擲的演奏檢定成功數，該DC每回合都會下降2點，若目標意志檢定成功或是你的演奏因任何原因中斷，目標會立刻擺脫“獨奏”的影響，且不會失去當前輪的動作。<br>此外，受影響的目標每次受傷，他們都會立刻得到一次與你成功數對抗的機會，每次對抗都會使DC降低2點。<br>特殊的，在你停止維持本技能後，你必須隔一個回合才能再次啓動本技能。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

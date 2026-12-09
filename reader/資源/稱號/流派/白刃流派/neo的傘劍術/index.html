@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -51,20 +60,20 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>只要角色在一輪內張開或合起過一個分類爲“傘”的物品，則可以使用一個迅捷動作，用這把傘來進行白刃格擋。</p>
 <h3 id="s7-專屬物品">專屬物品</h3>
 <h4 id="s8-neo的洋傘">neo的洋傘</h4>
-<p>本質：特異本質<br>價格：500<br>分類：特殊武器（傘）<br>體積：3（閉合）/6（張開）<br>描述：neo的半透明洋傘，帶有特殊的機關可以迅速打開收起，同時裝上了劍刃。<br>武器基本屬性：關閉時武器傷害4L，破甲1，打開時武器傷害1L<br>武器特殊屬性：【認主】</p>
+<p>本質：特異本質<br>價格：500<br>分類：特殊武器（傘）<br>體積：3（閉合）/6（張開）<br>描述：neo的半透明洋傘，帶有特殊的機關可以迅速打開收起，同時裝上了劍刃。<br>武器基本屬性：關閉時武器傷害4L，破甲1，打開時武器傷害1L<br>武器特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h4 id="s9-啓動機關">啓動機關</h4>
 <p>本物品具備多個形態，在不同形態間切換需要使用一個迅捷動作。</p>
 <h4 id="s10-閉合形態">閉合形態</h4>
 <p>將傘閉合時，使用本武器進行白刃攻擊時，攻擊檢定中獲得1個額外的附加成功。</p>
 <h4 id="s11-張開形態">張開形態</h4>
-<p>將傘張開時，本武器打開時擁有【格擋】特性。</p>
-<p>升級：支付D+500升級<br>分類：特殊武器（傘）<br>體積：3（閉合）/6（張開）<br>武器基本屬性：關閉時武器傷害7L，破甲3，打開時武器傷害2L<br>武器特殊屬性：【認主】【魔法】</p>
+<p>將傘張開時，本武器打開時擁有<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性。</p>
+<p>升級：支付D+500升級<br>分類：特殊武器（傘）<br>體積：3（閉合）/6（張開）<br>武器基本屬性：關閉時武器傷害7L，破甲3，打開時武器傷害2L<br>武器特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <h4 id="s12-啓動機關">啓動機關</h4>
 <p>本物品具備多個形態，在不同形態間切換需要使用一個自由動作來切換形態。特別的，開傘和關傘視爲不同類的自由動作。</p>
 <h4 id="s13-閉合形態">閉合形態</h4>
 <p>將傘閉合時，使用本武器進行白刃攻擊時，攻擊檢定中獲得2個額外的附加成功。此時在持有本武器時，運動技能相關檢定獲得3DP的器械加值。</p>
 <h4 id="s14-張開形態">張開形態</h4>
-<p>將傘張開時，本武器打開時擁有【格擋】特性。此時持有本武器受到遠程攻擊時，獲得1個額外的防禦附加成功。</p>
+<p>將傘張開時，本武器打開時擁有<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性。此時持有本武器受到遠程攻擊時，獲得1個額外的防禦附加成功。</p>
 <h5 id="s15-傘劍術技能樹">傘劍術技能樹</h5>
 <h6 id="s16-鉤取">鉤取</h6>
 <p>價格：D+500<br>動作：移動動作<br>能耗：無<br>射程：接觸<br>目標：一個持有武器的目標<br>範圍：無<br>持續：立即<br>描述：用傘柄鉤住了對方的武器，一個巧勁將其甩開。<br>效果：本技能必須在傘處於閉合狀態下使用。向目標發起一次擊落武器的攻擊，並且在攻擊檢定中提升傘的武器傷害/DP的修行加值。如果成功擊落武器，則對方自動奪取到你的手中。如果在奪取武器後該武器的體積不超過你的力量值，則可以選擇一個方向，以一個自由動作將這把武器丟出你的力量值/米。</p>
@@ -77,6 +86,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：D+1000<br>動作：標準動作<br>能耗：無<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你用傘和對手或者地面作爲支撐，輕巧的翻越到了另一個位置發起攻擊，使得對手難以招架。<br>效果：你以一個標準動作進行一次垂直跳躍，本次跳躍視爲已經經過助跑。只要在這次跳躍檢定中跳起的成功數大於目標體積，你就可以移動到目標周圍一米球形空間的任意位置，但該位置不可被阻擋。而後你可以無需動作，對目標進行一次不附帶任何招式的普通攻擊。在進行這次攻擊時，你無視目標8點基礎防禦。本技能每輪只能發動一次。<br>研發：支付14XP。現在角色可以將跳躍檢定的成功數中，超出目標體積後的剩餘成功數部分作爲等額的速度加值加入攻擊檢定中，因此產生的速度加值不能超過角色的運動技能等級。</p>
 <h6 id="s20-戰鬥節奏">戰鬥節奏</h6>
 <p>價格：C+1000<br>動作：標準動作<br>能耗：1點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：一個場景<br>描述：你無時不刻都掌握着戰鬥的節奏。<br>效果：在持續時間內，每個行動輪開始時都進行一次力量/敏捷（兩者取高）+白刃/運動（兩者取高）的檢定。在這個檢定中每獲得1個成功數，就獲得1點“節奏點”。角色可以無需動作按照如下方式自由分配這些節奏點，未經分配的節奏點會在下一輪開始時失去。<br>消耗1點節奏點，在防禦上獲得2點士氣加值，最多獲得8點士氣防禦；<br>消耗1點節奏點，使基礎速度提升2米，最多提升10米；<br>消耗1點節奏點，在意志豁免中獲得2DP的士氣加值，最多獲得8DP的士氣加值；<br>消耗1點節奏點，在反射豁免中獲得2DP的士氣加值，最多獲得8DP的士氣加值；<br>消耗1點節奏點，在強韌豁免中獲得2DP的士氣加值，最多獲得8DP的士氣加值。<br>經由消耗節奏點獲得的好處都只能持續1輪。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

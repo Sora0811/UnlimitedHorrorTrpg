@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -53,7 +62,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>專業：咒法<br>威力值：6<br>價格：B + 3 000<br>動作：標準動作<br>能耗：5點查克拉<br>成分：姿勢<br>射程：無<br>目標：自身<br>範圍：無<br>持續：成功數/輪<br>描述：強化自身肉體，披上雷電之衣，提高防禦力的術，四代雷影甚至可以提高速度。<br>效果：進行一次施法檢定，效果持續期間你在防禦、強韌和反射檢定上獲得等同於本忍術威力值*2的DP能量加值，同時基礎移動速度翻倍。<br>升階：當本法術升階至A級時，持續時間改爲成功數/分鐘。<br>升階：當本法術升階至S級時，持續時間改爲成功數/小時。</p>
 <hr>
 <h2 id="s6-雷遁-千鳥">雷遁 - 千鳥</h2>
-<p>關鍵字：【光】<br>專業：塑能<br>威力值：10<br>價格：A+6000<br>動作：標準動作<br>能耗：7 點查克拉<br>成分：姿勢<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：將大量的查克拉集中在手上形成高強度電流，然後向前衝刺並刺穿敵人，具有極強的貫穿力和麻痹效果。因爲使用時會發出咔咔咔的聲音，像有一千隻鳥在鳴叫的特殊攻擊聲，因此得名千鳥。<br>效果：你以施法檢定進行一次近戰肉搏接觸攻擊，這次攻擊檢定獲得 24DP 能量加值，觸及範圍增加 20 米並增加 10 點【破魔】，擁有【能量武器】特性，造成雷電嚴重傷害，若成功造成傷害，則對目標造成等同於傷害數的麻痹點數，該麻痹點數不可豁免，可疊加，這次攻擊的傷害上限爲感知 + 神祕學 + 天生武器傷害。<br>增幅：你每有1級施法者等級，則你在施展本忍術時可以額外支付2點查克拉，每支付的1點查克拉可以使本法術威力值提升1點。</p>
+<p>關鍵字：【光】<br>專業：塑能<br>威力值：10<br>價格：A+6000<br>動作：標準動作<br>能耗：7 點查克拉<br>成分：姿勢<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：將大量的查克拉集中在手上形成高強度電流，然後向前衝刺並刺穿敵人，具有極強的貫穿力和麻痹效果。因爲使用時會發出咔咔咔的聲音，像有一千隻鳥在鳴叫的特殊攻擊聲，因此得名千鳥。<br>效果：你以施法檢定進行一次近戰肉搏接觸攻擊，這次攻擊檢定獲得 24DP 能量加值，觸及範圍增加 20 米並增加 10 點<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>，擁有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，造成雷電嚴重傷害，若成功造成傷害，則對目標造成等同於傷害數的麻痹點數，該麻痹點數不可豁免，可疊加，這次攻擊的傷害上限爲感知 + 神祕學 + 天生武器傷害。<br>增幅：你每有1級施法者等級，則你在施展本忍術時可以額外支付2點查克拉，每支付的1點查克拉可以使本法術威力值提升1點。</p>
 <hr>
 <h2 id="s7-雷遁-千鳥流">雷遁·千鳥流</h2>
 <p>關鍵字：【光】<br>專業：變化<br>威力值：10<br>價格：A+6000<br>動作：移動動作<br>能耗：7點查克拉<br>成分：姿勢，語言<br>射程：無<br>目標：自身<br>範圍：無<br>持續：神祕學技能等級*1輪<br>描述：以千鳥爲基礎創出的忍術，在只能用手使出的千鳥的基礎上，創出了可以讓千鳥覆蓋全身的術，名爲千鳥流。<br>效果：你進行一次施法檢定，隨後在效果持續期間，所有針對你的攻擊都需要承受等同於你該次檢定成功數的能量減值。此外，當你受到近戰攻擊時，你可以花費反射動作立刻結束本忍術的持續時間，並以施法檢定對攻擊者進行一次近戰肉搏接觸攻擊，造成雷電嚴重傷害，若目標受到傷害，則 對目標造成等同於傷害數的麻痹點數，該麻痹點數強韌豁免，可以疊加，這次攻擊的傷害上限爲感知 + 神祕學 + 天生武器傷害。若目標因此而死亡或者無法對你展開攻擊，則目標的攻擊失效，且動作不返還。<br>增幅：你每有1級施法者等級，則你在施展本忍術時可以額外支付4點查克拉，每支付的1點查克拉可以使本法術檢定的DP提升1點。<br>升階：當本法術升階至S級時，你可以以反射動作啓動本法術。</p>
@@ -63,6 +72,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>效果：本忍術只有你與目標皆處於戶外環境（泛指你與目標上方即爲天空，中間沒有被任何障礙物所遮蔽的環境下，具體可由 ST 裁定），同時當前環境處於雨天，風力等級在“暴風”或以上（具體可參照環境規則）時纔可施展。<br>你以施法檢定對目標進行一次遠程接觸攻擊，該次攻擊獲得等同於本忍術威力值*2的環境加值，具備 16 點【高速優勢】，並且會使目標陷入相當於本忍術等級的措手不及狀態中，造成雷電嚴重傷害，若成功命中目標，則還會對目標造成等同於該次檢定成功數的麻痹點數，該點數不可豁免，可疊加。<br>該次攻擊的傷害上限爲感知 + 神祕學 + 威力值，特殊的，你與目標若正處於“雷暴”環境下，則該次攻擊的法術上限與傷害上限皆提升 1 倍。</p>
 <p>增幅：你每有1級施法者等級，則你在施展本忍術時可以額外支付2點查克拉，每支付的1點查克拉可以使本法術威力值提升1點。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -46,6 +55,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+4000<br>山至黃河渡<br>這個招式只能接在鶴翼欠落不之後。如果你沒有製造第二對雙武器，你可以用一個迅捷動作製造。由於手上雙武器磁性的吸引，你第一回合投擲的雙武器從目標身後再度攻擊，這個攻擊視爲即時動作。因爲失去了你投擲的力度角度控制，這個攻擊視爲你只投擲一把武器（如果你的兩把武器特性不同，你可以選擇其中一個進行檢定），同時受到 -2DP 的減值。<br>雙武器留在目標身上，並在持續時間結束前無法取下，除了能偵測到魔法的靈光外無其他效果。<br>唯名別天納<br>這個招式只能接在山至黃河渡之後。在目標受到返回的雙刀攻擊後，你用標準動作將第二對雙刀丟向受到攻擊的那個目標。投擲的要求和效果都和原本武器或者法術相同，但是你只能兩武器投擲同一個目標，由於你奮力一投，這個攻擊不會造成距離減值，並獲得破甲 +1 。由於目標身上雙武器的吸引，你這次每個武器都得到 2 個自動成功。<br>在你投擲後，你的下回合前當你受到攻擊時，你可以以反射動作立刻製造出第三對雙武器，並對這個攻擊進行白刃格擋。你在這次格擋獲得 +2 閃避加值，如果對手是近戰攻擊，你還可以獲得並立刻使用一個自動成功。但是你的下個回合失去移動動作。如果是你攻擊的對象對你發動攻擊，你再獲得 +2 的閃避加值。</p>
 <h2 id="s4-鶴翼三連總共">鶴翼三連總共</h2>
 <p>價格：A+6000<br>唯名別天納・強化<br>在 B 級的基礎上，當這個招式擊中目標後， 4 把刀會產生強烈的共鳴。目標在你下個回合結束前不能移動和進行肢體相關的動作，但能使用意念或者使用只有言語的魔法等動作。他在你下回合結束前視爲措手不及狀態。在你投擲之後，你可以用一個即時動作進行一個你最大速度以內的移動，但是這個移動必須是靠近你所攻擊的目標。<br>兩雄共命別<br>這個招式只能接在唯名別天納之後。如果你沒有製造第三對雙武器，你可以用一個迅捷動作製造。你以一個全回合動作進行衝鋒，並可以在最多水平距離被攻擊的目標 3 米的位置起跳進行跳躍交叉斬。你進行白刃攻擊檢定，檢定爲 [ 力量 + 白刃 + 武器 1 的傷害 + 武器 2 的傷害 ]- 目標 [ 護甲 ] ，獲得 1 個自動成功和額外的 +1 破甲，特性只記其中 1 件。在攻擊完畢後，你反推刀使你空手跳回你起跳的地方。而 6 把刀的強烈共鳴爆炸使被攻擊目標爲中心擴散 1 格內的所有對象受到 6L 的範圍物理傷害。中心的目標全數承受，周圍的所有對象可以用 [ 敏捷 + 運動 ] 進行躲避，每成功 1 個減少 1 點傷害。<br>在衝鋒時額外支出 2 點魔力，你用魔力強化你的攻擊。你可以用你的智力代替原本關鍵屬性進行雙武器的攻擊檢定。額外支出 2 點魔力，你用你的魔力強化你的運動。你可以用你的神祕學代替原本關鍵技能進行雙武器的攻擊檢定。<br>在你攻擊後，你的下回合前當你受到攻擊時，你可以以反射動作立刻製造出第四對雙武器，並對這個攻擊進行白刃格擋。你在這次格擋獲得 +2 閃避加值，如果對手是近戰攻擊，你還可以獲得並立刻使用一個自動成功。但是你的下個回合失去移動動作。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

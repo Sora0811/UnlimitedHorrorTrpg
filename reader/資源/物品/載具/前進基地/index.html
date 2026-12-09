@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -57,7 +66,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s8-能量盾">能量盾</h3>
 <p>從第六等級開始，基地獲得該能力。使用者可以消耗價值 200 分的能量，展開一個標準護盾，它擁有 20 點生命值，沒有任何防禦能力，會以每輪 10 點的速度補充。每補充 1 點能量需要 10 分。基地每提升 1 級，護盾的生命值就增加 20 點，恢復速度增加每輪 10 點。</p>
 <h3 id="s9-能量炮">能量炮</h3>
-<p>從第七等級開始，基地獲得該能力。使用方式跟以電能進行的遠程攻擊類似，但傷害大大提升了。這種能力在使用時，在使用者指尖會出現不可見的純能量射線，向目標迸發。能量炮的單位是“熱磅”， 1 熱磅相當於 420 萬焦耳（或者 1.8 萬噸 TNT ，差不多是一顆小男孩的當量）的能量，寬度從 1CM 到 1 米可控，射程單位是 10 公里。在規則上視爲一次用傷害 20L 的武器進行的遠程攻擊，並額外附加 20 個成功， 2 破甲，具有【超級貫穿】特性，傷害類型爲光能。每增加一個熱磅，就增加 20L ， 20 附加， 2 破甲。每熱磅的能量炮發射 1 次，基礎消耗爲價值 1000 分的能量。之後基地每提升 1 級，能量炮的熱磅上限就 +2 ，在 1 級時達到最高的 33 磅。從 30 磅開始，每提升 1 磅，能量消耗和效果就翻倍， 31 磅等於 2 個 30 磅， 32 磅等於 2 個 31 磅，以此類推。在計算攻擊的等級時， 30 磅和以下的能量炮均視爲 D 級， 31 爲 C ， 32 爲 B ， 33 爲 A 。</p>
+<p>從第七等級開始，基地獲得該能力。使用方式跟以電能進行的遠程攻擊類似，但傷害大大提升了。這種能力在使用時，在使用者指尖會出現不可見的純能量射線，向目標迸發。能量炮的單位是“熱磅”， 1 熱磅相當於 420 萬焦耳（或者 1.8 萬噸 TNT ，差不多是一顆小男孩的當量）的能量，寬度從 1CM 到 1 米可控，射程單位是 10 公里。在規則上視爲一次用傷害 20L 的武器進行的遠程攻擊，並額外附加 20 個成功， 2 破甲，具有<span class="tref" data-t="超級貫穿" data-v="" role="button" tabindex="0">超級貫穿</span>特性，傷害類型爲光能。每增加一個熱磅，就增加 20L ， 20 附加， 2 破甲。每熱磅的能量炮發射 1 次，基礎消耗爲價值 1000 分的能量。之後基地每提升 1 級，能量炮的熱磅上限就 +2 ，在 1 級時達到最高的 33 磅。從 30 磅開始，每提升 1 磅，能量消耗和效果就翻倍， 31 磅等於 2 個 30 磅， 32 磅等於 2 個 31 磅，以此類推。在計算攻擊的等級時， 30 磅和以下的能量炮均視爲 D 級， 31 爲 C ， 32 爲 B ， 33 爲 A 。</p>
 <h2 id="s10-擴展組件">擴展組件</h2>
 <p>――――――<br>以下都是在主神空間爲基地購買的額外控制組件，每個組件都將其基地額外房間的形式出現。</p>
 <h3 id="s11-生活區">生活區</h3>
@@ -73,6 +82,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s16-附註">附註</h2>
 <p>我推算了一下， 2010 年全人類的發電量約爲 213251 億千瓦時，換算爲分數是價值 10 億分左右的能量，可以把基地提升到 20 級；而要升到 24 級僅需 16 年時間，嗯嗯</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

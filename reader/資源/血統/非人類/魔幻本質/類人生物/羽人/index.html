@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -43,7 +52,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s2-D-級-羽人之體">D 級：羽人之體</h2>
 <p>屬性：敏捷 +2 ，感知 +2<br>能量池：無<br>特性：遠程大師（雙特性），輕身如羽，自然親和<br>技能樹：無<br>特殊：由於沒有技能樹和能量池，額外獲得 2 個特性。<br>描述：羽人身體輕盈，可以在水面、草尖、雪地、流沙上行走，他們總是可以觀察到敵人最細微的破綻，找到敵人最脆弱的環節。</p>
 <h3 id="s3-遠程大師">遠程大師</h3>
-<p>羽人進行遠程攻擊時，獲得 2 點【破甲】並忽略 3 點針對特定部位減值。</p>
+<p>羽人進行遠程攻擊時，獲得 2 點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>並忽略 3 點針對特定部位減值。</p>
 <h3 id="s4-輕身如羽">輕身如羽</h3>
 <p>羽人免疫困難地形帶來的影響。</p>
 <h3 id="s5-自然親和">自然親和</h3>
@@ -52,7 +61,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s6-C-級-青木之靈">C 級：青木之靈</h2>
 <p>屬性：敏捷 +3 ，感知 +2 ，沉着 +1<br>特性：提升 - 遠程大師，提升 - 輕身如羽，雙月<br>技能樹：無<br>特殊：由於沒有技能樹，額外獲得 1 個特性。<br>描述：羽人能感應月之力，明月和暗月凝結成羽人的雙瞳，羽人免疫墜落傷害。永遠不會受到自然墜落傷害，而且只要羽人願意，他們在墜落後永遠處於站立狀態。</p>
 <h3 id="s7-提升-遠程大師">提升 - 遠程大師</h3>
-<p>羽人在進行遠程攻擊時額外再增加 2 點【破甲】並忽略 5 點特定部位減值。</p>
+<p>羽人在進行遠程攻擊時額外再增加 2 點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>並忽略 5 點特定部位減值。</p>
 <h3 id="s8-提升-輕身如羽">提升 - 輕身如羽</h3>
 <p>羽人免疫墜落傷害。</p>
 <h3 id="s9-雙月">雙月</h3>
@@ -76,6 +85,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>羽人在防禦上獲得等同於自身敏捷值的閃避加值。</p>
 <h3 id="s18-散羽">散羽</h3>
 <p>羽人能夠以一個反射動作支付 5 點意志力，將自己轉化爲爲無數由體積小於 1 的羽毛所組成的集羣生物，最多持續自身傳奇沉着 *1 輪，主動將自己由集羣生物轉化回原本的生物類型是一個迅捷動作。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

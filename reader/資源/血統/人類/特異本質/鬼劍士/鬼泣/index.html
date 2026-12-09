@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -49,7 +58,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s5-B-級">B 級</h2>
 <p>屬性：智力 +4 ，耐力 +4<br>特性：入邪之人（雙特性），智戰<br>技能樹：開啓 B 級鬼泣技能樹<br>特殊：無</p>
 <h3 id="s6-入邪之人">入邪之人</h3>
-<p>你的所有攻擊均具備【褻瀆】特性。你獲得傳奇智力 *1 點的褻瀆能量抗力和 DR/ 光明。</p>
+<p>你的所有攻擊均具備<span class="tref" data-t="褻瀆" data-v="" role="button" tabindex="0">褻瀆</span>特性。你獲得傳奇智力 *1 點的褻瀆能量抗力和 DR/ 光明。</p>
 <h3 id="s7-智戰">智戰</h3>
 <p>當你以智力代替力量進行近戰白刃攻擊檢定時，你可以以智力代替力量計算你近戰白刃攻擊的傷害上限。</p>
 <h2 id="s8-A-級">A 級</h2>
@@ -88,6 +97,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s23-S-級鬼泣技能樹">S 級鬼泣技能樹</h4>
 <p>第七鬼神・邪神怖拉修</p>
 <p>威力值：16<br>價格：S+10000<br>動作：全回合動作<br>能耗：9 點魔力<br>射程：你的敏感範圍<br>目標：所有敵人<br>範圍：無<br>持續：立即<br>描述：鬼泣覺醒後變爲操縱鬼神的力量達到極致的弒魂，弒魂可操縱鬼神中最難使喚的邪神之怖拉修，怖拉修爲極其狂暴並貪婪的鬼神，會吞噬生物的靈魂。<br>效果：你召喚邪神怖拉修之對你的敏感範圍內的所有敵人造成等同於你智力值三倍的褻瀆惡性傷害，反射豁免，你進行一次白刃近戰攻擊檢定，每有 1 點成功數，則目標的反射豁免失去 1DP 。同時接下來目標在所有檢定和防禦上承受等同於該次攻擊傷害值的褻瀆減值，不可疊加，持續一場景。<br>這是一個法術。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -113,7 +122,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s33-野外獵者">野外獵者</h4>
 <p>技能樹：開啓C級薩滿祭司通用技能樹，開啓B級增強系技能樹，開啓D級恢復系技能樹<br>特性：祝福武器（雙特性）<br>描述：合格的戰場生存者，近戰最爲擅長操縱着元素的力量進行對方很難應付的特殊效果攻擊，同時稍稍的會一些治療法術和遠程法術。不過說到這個流派最爲擅長的就是你可以給自己和盟友的武器附上元素之力！</p>
 <h3 id="s34-祝福武器">祝福武器</h3>
-<p>當你溝通元素並建立起聯繫之後，你可以消耗3點魔力，以一個標準動作爲自己敏感範圍內友方單位的一件近戰武器附上該元素的祝福。<br>同一件武器只能受到一種祝福，持續時間爲一個場景。<br>同一時間最大祝福數量爲稱號等級/個。<br>受到祝福的武器獲得【魔法】【幽冥】特性，除此之外根據不同的祝福還獲得以下效果：</p>
+<p>當你溝通元素並建立起聯繫之後，你可以消耗3點魔力，以一個標準動作爲自己敏感範圍內友方單位的一件近戰武器附上該元素的祝福。<br>同一件武器只能受到一種祝福，持續時間爲一個場景。<br>同一時間最大祝福數量爲稱號等級/個。<br>受到祝福的武器獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性，除此之外根據不同的祝福還獲得以下效果：</p>
 <h3 id="s35-石齒">石齒</h3>
 <p>該武器增加6點破甲。</p>
 <h3 id="s36-霜凍">霜凍</h3>
@@ -176,7 +185,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>關鍵詞：【火】<br>專業：塑能<br>威力值：4<br>價格：C+1000<br>動作：標準<br>能耗：3<br>成分：語言，姿勢<br>射程：智力值/米<br>目標：一個圖騰<br>範圍：無<br>持續：智力值/輪<br>效果：向一個安置好的圖騰進行激活，使其成爲一個灼熱圖騰。<br>激活後，以圖騰爲中心，半徑50米所有友方目標獲得4點火焰抗力，敵方目標每輪受到相當於你威力值減半/點火焰嚴重傷害。</p>
 <h2 id="s54-B級元素系技能樹">B級元素系技能樹</h2>
 <p>熔岩爆裂</p>
-<p>關鍵詞：【火】<br>專業：塑能<br>威力值：6<br>價格：B+3000<br>動作：標準動作<br>能耗：5<br>成份：語言、姿勢<br>射程：智力值*50米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：巨大的熔岩流從手中噴發精準的飛向了敵人而沒有轟擊到隊友。<br>效果：你以施法檢定進行一次遠程接觸攻擊檢定，武器傷害爲本法術威力值，接觸攻擊爲A級，造成火焰嚴重傷害，並且獲得【能量武器】特性。<br>同時，若命中的目標身上有燃燒點數，則每有1點燃燒點數，本法術的武器傷害再提升1點。<br>地震術</p>
+<p>關鍵詞：【火】<br>專業：塑能<br>威力值：6<br>價格：B+3000<br>動作：標準動作<br>能耗：5<br>成份：語言、姿勢<br>射程：智力值*50米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：巨大的熔岩流從手中噴發精準的飛向了敵人而沒有轟擊到隊友。<br>效果：你以施法檢定進行一次遠程接觸攻擊檢定，武器傷害爲本法術威力值，接觸攻擊爲A級，造成火焰嚴重傷害，並且獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性。<br>同時，若命中的目標身上有燃燒點數，則每有1點燃燒點數，本法術的武器傷害再提升1點。<br>地震術</p>
 <p>關鍵詞：【土】<br>專業：變化<br>威力值：6<br>價格：B+3000<br>動作：標準動作<br>能耗：5<br>成份：語言、姿勢<br>射程：智力*20米的一個點，必須爲地面<br>目標：見下<br>範圍：神祕學*10米爲半徑<br>持續：5輪<br>描述：在薩滿的指揮下大地之靈少許的進行了一些起牀活動。<br>效果：持續時間內，對所有處於該範圍內地面上的所有物體和生物每輪造成20L物理嚴重傷害以及可疊加眩暈不良點數，傷害進行反射豁免，眩暈進行強韌豁免。你進行施法檢定，每有1點成功數，則目標的豁免檢定失去1DP。<br>處於範圍內的建築物每輪受到40L傷害，並且本傷害無視硬度。<br>雷霆風暴</p>
 <p>關鍵字：【光】<br>專業：塑能<br>威力值：6<br>價格：B+3000<br>動作：標準動作<br>能耗：5<br>射程：以自己爲中心<br>目標：所有目標<br>範圍：感知*5米的半徑<br>持續：立即<br>描述：感受雷電！<br>效果：你進行施法檢定，對範圍內受影響的目標造成相當於成功數的雷電嚴重傷害。所有目標反射豁免，若目標身上擁有麻痹點數，則每點麻痹點數使目標的反射豁免檢定失去1點成功數。<br>若目標因此受到傷害，則目標向遠離自身的方法擊退最終傷害數*10米。<br>岩漿圖騰</p>
 <p>關鍵字：【火】<br>前提：習得“熔岩爆裂”<br>專業：塑能<br>威力值：6<br>價格：B+3000<br>動作：標準動作<br>能耗：5<br>射程：智力值/米<br>目標：一個圖騰<br>範圍：無<br>持續：神祕學/輪<br>效果：向一個安置好的圖騰進行激活，使其成爲一個岩漿圖騰。<br>激活後，每輪一次，以圖騰爲中心，200米半徑範圍內，對圖騰最近的敵方單位發動一次熔岩爆裂，使用你的屬性。<br>靜態風暴</p>
@@ -195,7 +204,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s56-C級增強系技能樹">C級增強系技能樹</h2>
 <p>風怒圖騰</p>
 <p>關鍵字：【風】<br>前提：習得“風怒武器”<br>專業：咒法、附魔<br>威力值：4<br>價格：C+1000<br>動作：標準動作<br>能耗：3<br>射程：智力值/米<br>目標：一個圖騰<br>範圍：無<br>持續：神祕學/輪<br>效果：向一個安置好的圖騰進行激活，使其成爲一個風怒圖騰。<br>激活後，以圖騰爲中心，50米半徑範圍內，所有友方目標的武器獲得“風怒武器”效果。<br>並且使用其武器進行攻擊時，攻擊檢定獲得相當於本法術威力值/點能量加值，本能量加值可以與“風怒武器”的能量加值疊加。<br>風暴之鞭</p>
-<p>關鍵字：【風】<br>專業：附魔<br>威力值：4<br>價格：C+1000<br>動作：迅捷動作<br>能耗：3<br>射程：觸及<br>目標：一把武器<br>範圍：無<br>持續：一個場景<br>效果：持續時間內，該武器獲得【能量武器】特性，並且可以造成雷電傷害。該武器的觸及範圍增加威力值*2米。<br>熔岩猛擊</p>
+<p>關鍵字：【風】<br>專業：附魔<br>威力值：4<br>價格：C+1000<br>動作：迅捷動作<br>能耗：3<br>射程：觸及<br>目標：一把武器<br>範圍：無<br>持續：一個場景<br>效果：持續時間內，該武器獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，並且可以造成雷電傷害。該武器的觸及範圍增加威力值*2米。<br>熔岩猛擊</p>
 <p>關鍵詞：【火】<br>專業：塑能、附魔<br>威力值：4<br>價格：C+1000<br>動作：整輪動作<br>能耗：3<br>成份：姿勢<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：直接應用於戰鬥的法術！看誰不順眼直接拿着錘子掛着熔岩就衝了上去！<br>效果：你使用手中的武器進行一次近戰攻擊，該次攻擊的武器傷害獲得相當於威力值減半/點提升，同時造成的傷害改爲火焰和腐蝕傷害的混合傷害。<br>風暴打擊</p>
 <p>關鍵詞：【光】<br>專業：塑能、附魔<br>威力值：4<br>價格：C+1000<br>動作：整輪動作<br>能耗：3<br>成份：姿勢<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：增強系中需要老手纔會被傳授的技能，可有不少傻子新人直接拿着鐵質的武器使用這個把自己給電的噼裏啪啦的。<br>效果：你使用手中的武器進行一次近戰攻擊，若成功造成傷害，則額外對目標造成相當於威力值減半的雷電嚴重傷害。若目標因此受到雷電傷害，則每受到1點雷電傷害則承受2點可疊加的麻痹點數，強韌豁免。<br>幽靈狼魂</p>
 <p>專業：召喚<br>威力值：4<br>價格：C+1000<br>動作：標準動作<br>能耗：3<br>成份：姿勢<br>射程：觸及<br>目標：無<br>範圍：無<br>持續：施法檢定成功數/輪<br>描述：從野性之靈中召喚而來的薩滿的狩獵同伴，這些狼是靈體的存在同時也是好夥伴唯一的缺點就是他們的靈魂與你相連對他們造成的痛苦就會對你造成痛苦。<br>效果：你召喚一匹幽魂狼，其屬性如下：<br>力量11 敏捷11 耐力- 智力2 感知6 決心4 風度6操縱1 沉着4<br>技能<br>求生8（野外求生 自我保護）<br>運動8（自我保護 平衡感）<br>肉搏8（噬咬 爪抓）</p>
@@ -207,8 +216,8 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>20</p>
 <p>速度：50</p>
 <h3 id="s59-天生武器">天生武器</h3>
-<p>牙齒視爲6L，破甲6，爪子視爲4L，破甲4，天生武器獲得【魔法】【幽冥】【褻瀆】特性。</p>
-<p>防禦：天生防禦6，擁有【防彈】特性<br>熔岩圖騰</p>
+<p>牙齒視爲6L，破甲6，爪子視爲4L，破甲4，天生武器獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="褻瀆" data-v="" role="button" tabindex="0">褻瀆</span>特性。</p>
+<p>防禦：天生防禦6，擁有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性<br>熔岩圖騰</p>
 <p>關鍵詞：【火】<br>專業：附魔、咒法<br>威力值：4<br>價格：C+1000<br>動作：標準<br>能耗：3<br>成分：姿勢<br>射程：智力值/米<br>目標：一個圖騰<br>範圍：無<br>持續：立即<br>描述：老手才能被傳授的中級圖騰因爲從這裏開始的圖騰都有些兇暴而且不會因爲誰是誰的隊友而留手因此得到了一定的傳授限制。<br>效果：向安置好的圖騰進行激活，使其成爲一個熔岩圖騰。<br>激活後，以圖騰爲中心，半徑50米所有的敵對目標當受到20點火焰嚴重傷害，目標反射豁免，目標的反射豁免檢定結果失去相當於本法術威力值/點成功數。<br>本法術施展後，圖騰會因爲熔岩的噴湧而被燒成灰燼。</p>
 <h4 id="s60-根基圖騰">根基圖騰</h4>
 <p>專業：附魔、咒法<br>威力值：4<br>價格：C+1000<br>動作：標準<br>能耗：3<br>成分：姿勢<br>射程：智力值/米<br>目標：一個圖騰<br>範圍：無<br>持續：智力值/輪<br>描述：增強系中的較爲溫和的中級圖騰由於本來效果挺好的而得到廣泛傳授。<br>效果：向安置好的圖騰進行激活，使其成爲一個根基圖騰。<br>激活後，以圖騰爲中心，半徑50米所有的友方目標當受到不良狀態點數時，先減少相當於威力值/點之後再進行豁免檢定。</p>
@@ -229,10 +238,10 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>20</p>
 <p>速度：80米<br>攻擊：</p>
 <h3 id="s65-天生武器">天生武器</h3>
-<p>8L石拳，擁有【魔法】【破甲6】【威猛】特性</p>
+<p>8L石拳，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="破甲" data-v="6" role="button" tabindex="0">破甲 6</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>特性</p>
 <p>防禦：</p>
 <h3 id="s66-天生防禦">天生防禦</h3>
-<p>12點，【防彈】【防能量武器】【法術抗力2】【物理傷害吸收2】DR5/精金、DR10/魔法<br>特性</p>
+<p>12點，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="法術抗力" data-v="2" role="button" tabindex="0">法術抗力 2</span><span class="tref" data-t="物理傷害吸收" data-v="2" role="button" tabindex="0">物理傷害吸收 2</span>DR5/精金、DR10/魔法<br>特性</p>
 <h3 id="s67-圖騰招來之物">圖騰招來之物</h3>
 <p>土元素無法離開以圖騰位置爲中心，200米半徑範圍內，不然他就會被取消召喚回到土元素世界當中。</p>
 <h3 id="s68-巨石拋投">巨石拋投</h3>
@@ -251,9 +260,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>40</p>
 <p>速度：120米<br>攻擊：</p>
 <h3 id="s73-天生武器">天生武器</h3>
-<p>6L火爪，擁有【魔法】【幽冥】【破甲8】【破魔2】特性，造成火焰嚴重傷害。</p>
+<p>6L火爪，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="破甲" data-v="8" role="button" tabindex="0">破甲 8</span><span class="tref" data-t="破魔" data-v="2" role="button" tabindex="0">破魔 2</span>特性，造成火焰嚴重傷害。</p>
 <h3 id="s74-天生防禦">天生防禦</h3>
-<p>6點，【防彈】【防能量武器】【法術抗力4】DR10/魔法<br>特性</p>
+<p>6點，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="法術抗力" data-v="4" role="button" tabindex="0">法術抗力 4</span>DR10/魔法<br>特性</p>
 <h3 id="s75-圖騰招來之物">圖騰招來之物</h3>
 <p>火元素無法離開以圖騰位置爲中心，200米半徑範圍內，不然他就會被取消召喚回到火元素世界當中。</p>
 <h3 id="s76-焚身爆">焚身爆！</h3>
@@ -261,7 +270,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s77-火焰鏢">火焰鏢</h3>
 <p>火元素可以以一個迅捷動作，以智力+神祕學（塑能）進行檢定，每有1個成功數，則可以製造一枚火焰飛鏢。</p>
 <h4 id="s78-火焰飛鏢">火焰飛鏢</h4>
-<p>分類：暗器<br>武器基礎屬性：武器傷害6L，破魔2<br>武器特殊屬性：【魔法】【短點射】</p>
+<p>分類：暗器<br>武器基礎屬性：武器傷害6L，破魔2<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="短點射" data-v="" role="button" tabindex="0">短點射</span></p>
 <h3 id="s79-火焰飛鏢">火焰飛鏢</h3>
 <p>使用本飛鏢將造成火焰傷害。</p>
 <h3 id="s80-用後摧毀">用後摧毀</h3>
@@ -289,6 +298,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>增幅：每有1點傳奇智力，則你在施展本能力時，可以額外花費1點魔力，圖騰再獲得1點硬度和3點結構值。<br>增幅：每有1點神祕學等級帶來的附加成功，則你在施展本能力，可以額外花費2點魔力，每點魔力使DC再提升1點。<br>治療波圖騰</p>
 <p>前提：習得“治療波”<br>專業：咒法<br>威力值：6<br>價格：B+3000<br>動作：標準<br>能耗：5<br>成分：語言，姿勢<br>射程：智力值/米<br>目標：一個圖騰<br>範圍：無<br>持續：威力值減半/輪<br>效果：向一個安置好的圖騰進行激活，使其成爲一個治療波圖騰。<br>激活後，治療波圖騰每輪對以其爲中心，半徑50米的一個友方目標施展一次治療波。<br>這個治療波的目標由你選擇，並且治療波的檢定使用你的檢定。<br>靈魂鏈接圖騰</p>
 <p>專業：咒法<br>威力值：6<br>價格：B+3000<br>動作：標準<br>能耗：5<br>成分：語言，姿勢<br>射程：智力值*10米<br>目標：X個自願目標<br>範圍：無<br>持續：威力值/輪<br>描述：恢復系薩滿的奧義！靈魂的相連一榮共榮一損同損！<br>效果：雖然名爲圖騰，但是本能力並非圖騰能力。<br>你選擇所有處於你射程範圍內符合要求的目標，你將所有目標的靈魂鏈接起來。<br>鏈接起來之後，當其中一個目標受到傷害時，將傷害平分爲X份，每個目標受到不可避免的對應傷害。如果無法平分，則多出來的部分由直接受到該傷害的目標承擔。<br>X爲神祕學等級帶來個附加成功數。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

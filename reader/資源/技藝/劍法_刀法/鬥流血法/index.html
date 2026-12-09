@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -51,9 +60,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s6-自制兵刃">自制兵刃</h3>
 <p>在第一次使用這個能力的時候，你需要從基礎冷兵器中選擇一個，你獲得該基礎冷兵器的分類，體積以及基本武器屬性和特殊武器屬性，你需要花費一個移動動作以及受到等同武器體積的不可避免的嚴重傷害來製作出武器，一次只能存在一把，只能由你使用，所有【鬥流血法】的招式只能使用這個武器發動。被製作出來的武器持續一個場景。</p>
 <h3 id="s7-武器增強">武器增強</h3>
-<p>武器傷害提升 3 點。獲得【魔法】特性。</p>
+<p>武器傷害提升 3 點。獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性。</p>
 <h3 id="s8-三大傷害">三大傷害</h3>
-<p>如果選擇的武器可以造成穿刺傷害，則獲得武器體積的破甲，如果選擇的武器可以造成鈍擊類傷害，則獲得【威猛】特性，如果選擇的武器可以造成揮砍傷害，則獲得武器體積的高速。同時可以造成多種類型傷害的武器選擇其中一種獲得。</p>
+<p>如果選擇的武器可以造成穿刺傷害，則獲得武器體積的破甲，如果選擇的武器可以造成鈍擊類傷害，則獲得<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>特性，如果選擇的武器可以造成揮砍傷害，則獲得武器體積的高速。同時可以造成多種類型傷害的武器選擇其中一種獲得。</p>
 <h2 id="s9-刃身之貳-空斬絲-龍捲">刃身之貳·空斬絲·龍捲</h2>
 <p>價格：C+1500<br>先決：敏捷 5 白刃 6 操控 3<br>加成：焰丸攻擊造成的傷害中有等同於武器傷害的點數轉化爲灼熱能量傷害。<br>以一個標準動作，你使用【焰丸】產生一道火焰龍捲，立刻進行一次你力量或敏捷 + 白刃的判定，對方以力量或敏捷 + 運動對抗，你每勝出一點，對方受到 1 點灼熱傷害，可以將對方向天空擊飛等同傷害，然後向你指定的方向擊飛至多同樣米數，若擊飛過程中或落點有其他單位或物體，則會對對方額外造成等同於其體積的衝擊傷害。</p>
 <h2 id="s10-刃身之貳-空斬絲-赫綰縛">刃身之貳·空斬絲·赫綰縛</h2>
@@ -61,13 +70,59 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s11-刃身之貳-空斬絲-龍捲-天羽風箱">刃身之貳·空斬絲·龍捲·天羽風箱</h2>
 <p>價格：C+2000<br>先決：學會刃身之貳·空斬絲·龍捲<br>你在使用龍捲後可以接上這個招式，消耗一個移動動作並花費 1/ 範圍內目標數的意志，在目標落點周圍 3m 範圍內形成一個火焰風箱，風箱內外不可互相施加影響，突出或突入風箱都是一個標準動作，且需要過一個 DC 等同於你白刃上附加成功的強韌判定，每失敗一點受到一點灼熱傷害，即使失敗依舊可以突破。風箱持續 1+ 你白刃上附加成功輪。</p>
 <h2 id="s12-刃身之三-死嵐">刃身之三·死嵐</h2>
-<p>價格：C+1500<br>先決：力量 5 敏捷 6 白刃 6 學會刃身之貳中至少一個招式<br>加成：焰丸獲得【幽冥】<br>你手握【焰丸】，鮮血構成的刀刃上燃起熊熊烈焰，以標準動作進行一次迴旋斬擊，對周圍白刃 / 米範圍內的單位進行一次攻擊，攻擊涵蓋的單位每比 4 少 1 ，本次攻擊 +1DP ，每比 3 多 1 ，本次攻擊 -1DP ， DP 增減上限爲 3 。<br>此外，每個受到你這次攻擊至少 1 點傷害的單位，會額外受到等同你白刃上附加成功的灼熱傷害。這個傷害不可以裝備帶來的能量抗性等抵消。</p>
+<p>價格：C+1500<br>先決：力量 5 敏捷 6 白刃 6 學會刃身之貳中至少一個招式<br>加成：焰丸獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><br>你手握【焰丸】，鮮血構成的刀刃上燃起熊熊烈焰，以標準動作進行一次迴旋斬擊，對周圍白刃 / 米範圍內的單位進行一次攻擊，攻擊涵蓋的單位每比 4 少 1 ，本次攻擊 +1DP ，每比 3 多 1 ，本次攻擊 -1DP ， DP 增減上限爲 3 。<br>此外，每個受到你這次攻擊至少 1 點傷害的單位，會額外受到等同你白刃上附加成功的灼熱傷害。這個傷害不可以裝備帶來的能量抗性等抵消。</p>
 <h2 id="s13-刃身之四-紅蓮骨喰">刃身之四·紅蓮骨喰</h2>
 <p>價格：B+2000<br>先決：力量 6 敏捷 6 白刃 8 習得刃身之三·死嵐<br>加成：焰丸攻擊附帶造成傷害數的燃燒，反射減免。<br>你手握【焰丸】，鮮血構成的刀刃上燃起熊熊烈焰，以標準動作進行一次攻擊，攻擊路徑中會形成一個龍形的火焰，你以敏捷 + 白刃對抗對方反射，若在這次對抗中你獲得至少 5 個勝出，視爲擊中目標；擊中後，龍口合攏，你無視對方基礎防禦和閃避防禦進行攻擊判定，並且額外造成你白刃上附加成功的灼熱傷害。</p>
 <h2 id="s14-刃身之五-突龍槍">刃身之五·突龍槍</h2>
 <p>價格：A+4000<br>先決：力量 7 敏捷 8 白刃 9 習得刃身之四·紅蓮骨喰<br>加成：焰丸獲得 9 加骰<br>你手握【焰丸】，鮮血構成的刀刃上燃起熊熊烈焰，以整輪動作進行一次衝鋒攻擊，攻擊路徑中會形成一道長龍形的火焰，本次攻擊視爲穿刺攻擊，附帶你衝鋒增加 DP 數的破甲，高速和威猛。並且，擊中目標後，如果你衝鋒距離沒有到極限的話你可以帶着他繼續進行衝鋒，對方視爲衝鋒了這麼多米來獲得下一輪防禦減值。</p>
 <h2 id="s15-刃身之百壹-七獄五劫">刃身之百壹·七獄五劫</h2>
 <p>價格：A+6000<br>先決：習得鬥流血法中所有招式<br>加成：焰丸傷害提升 2L ，獲得 [ 神兵 ] 特性<br>你再次抽出大量的鮮血灌注刀刃，刃尖向前，身邊火焰圍繞，隨後出擊，刃出如火神。<br>消耗 7 點意志並對自己造成 5 點不可豁免的嚴重傷害，手握焰丸發動這個招式，使用一個移動 + 標準動作，對自己感知範圍內一個單位進行一次突擊。在這次攻擊中，目標失去 7 點基防和閃避，這視爲連續攻擊帶來的防禦減值。失去 5 點護甲，這視爲對盔甲本身的減值。這次攻擊中，你造成至少 1 點傷害後，可進行一次 DP 爲傷害數的判定，對方再受到不可用裝備吸收或豁免的成功數 + 你白刃上附加成功的灼熱傷害。再進行一次 DP 等於你在本次攻擊中造成的灼熱傷害的判定，對方受到檢定成功數的纏繞，反射減免。纏繞將持續到這場戰鬥結束。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

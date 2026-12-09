@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -75,6 +84,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>前提：C 級情報員，智力 6+ ，在科技上至少擁有 3 個高科技的專業，開啓 1 階基因鎖，在主神空間消耗整 8 天進行研究。<br>基拉能戰勝 L ，關鍵的條件之一就是他在 DEATH NOTE 上增加了幾個新的“要求”。主神向你許諾你能對它的一部分內容進行增添，但是不負責後果。可以對與你同在一個影片任意一隊輪迴小隊使用。你在腦海內描述一個信息，這個信息的範圍可大可小，可真可假。接着你在腦海內描述一個獎勵或懲罰。使用這個能力後，該輪迴小隊的全部手錶都在任務中增添這一個內容，完成或觸犯這個內容會得到或受到描述的獎勵或懲罰。主神在進行任務提示時不會提示這個內容，向主神提問這個內容也不會得到任何回答。但是必然會保留在手錶中。即使完成或觸犯這個內容也不會造成任何結果，除非與任務相關。你每個影片只能對一個小隊使用一次。稱號達到 B 級後，你的心智屬性每有 1 個自動成功，就可以多增加一次上限。<br>B 級，倒計時的壞彈（ 6 ）</p>
 <p>前提：B 級情報員，智力 9+ ，科技至少爲 5 ，開啓 2 階基因鎖，在主神空間消耗整 15 天進行研究<br>現在你可以通過主神進行對其他輪迴小隊進行小部分的干涉。可以對與你同在一個影片任意一隊輪迴小隊使用。你在腦海內描述一個時間和一個內容，範圍可大可小，可真可假。接着你在腦海內描述一個獎勵或懲罰。使用這個能力後，該輪迴小隊全部隊員會聽到主神的提示，告訴他們要在倒計時內進行這個內容，超過時間就會得到或受到描述的獎勵或懲罰。同時手錶上會出現對應的內容與倒計時。倒計時結束後這個內容會消失，無論完成還是觸犯這個內容都不會造成任何結果，除非與任務相關，在倒計時結束時，主神會提示你是否使用“無用的條目”來增加可信度。你每個影片只能對一個小隊使用一次，稱號到達 A 級後，你的心智屬性每有 1 個自動成功，就可以多增加一次上限。<br>A 級，至高的欺騙（ 7 ）</p>
 <p>前提：B 級情報員，智力 12+ ，開啓 3 階基因鎖<br>現在主神願意幫你“圓謊”。每影片可以使用一次，一直持續到進入下一個影片爲止。對象爲全部輪迴隊員。你在腦海內描述一個信息，這個信息的範圍可大可小，可真可假。接着你在腦海內描述一個說出信息的後果。使用這個能力後，當任何輪迴小隊的隊員腦海裏出現這個與這個信息密切相關的信息（由 ST 決定）時，主神會在他腦內提示說出這個信息會造成什麼後果。如果他未思考便說出，那麼 ST 必須無效這個行動，並告訴他在說出之前主神在他腦海裏進行了提示。實際這個信息即使說出也不會造成任何後果，除非與任務相關。只有兌換到 A 級該訓練的輪迴隊員才能知道這個訓練擁有這個特性。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

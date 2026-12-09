@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -97,7 +106,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s28-鬼霧傳令">鬼霧傳令</h6>
 <p>價格：D+500<br>能耗：1點精氣<br>動作：自由動作<br>目標：一個<br>射程：決心值*1000米<br>範圍：無<br>持續：見下<br>描述：大門發出“吱呀”的一聲，隨後電光閃過，我的桌面上多了一封信，而門窗卻根本不曾打開。<br>效果：一個傳令將從虛空之中出現，以1000米一輪的速度朝目標的方向飛去，當傳令到達時，目標將聽見一個低沉的聲音（也可以是你的聲音）向他傳達這個信息，隨後傳令會消失無蹤。傳令只有你可見，也不受任何其他影響。<br>你只能以此能力對你曾經見過並且接觸過不少於1小時的單位傳信。</p>
 <h6 id="s29-提燈女神">提燈女神</h6>
-<p>本質：魔幻<br>價格：D+1000<br>分類：特殊物品（提燈）<br>體積：1<br>前提：擁有“ 幽靈/精怪”血統<br>描述：這是一盞老舊的青黑色提燈，把手的位置是一條細長的鎖鏈，裏面不是蠟燭，而是一團顫顫悠悠的鬼火。<br>武器基本屬性：武器傷害0L，破魔2<br>武器特殊屬性：【認主】</p>
+<p>本質：魔幻<br>價格：D+1000<br>分類：特殊物品（提燈）<br>體積：1<br>前提：擁有“ 幽靈/精怪”血統<br>描述：這是一盞老舊的青黑色提燈，把手的位置是一條細長的鎖鏈，裏面不是蠟燭，而是一團顫顫悠悠的鬼火。<br>武器基本屬性：武器傷害0L，破魔2<br>武器特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h4 id="s30-光明">光明</h4>
 <p>這盞燈可以驅散20米範圍的黑暗，且能夠隨着你隱身而隱身，這是一個無支線級別的照明效果。</p>
 <h4 id="s31-同化">同化</h4>
@@ -120,7 +129,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s40-霧中靈">霧中靈</h4>
 <p>價格：C+1000<br>能耗：3點精氣<br>動作：標準動作<br>目標：見下<br>射程：決心*20米<br>範圍：決心值*5米的半徑<br>持續：傳奇決心/輪<br>描述：濃霧瀰漫的窗外，有人在默默觀察。<br>效果：你釋放出或濃或淡的霧氣充斥四周，所有身處外面的目標也無法看見霧氣內部，這意味着霧氣外部與霧氣內部的目標之間互相失去視野線，而霧氣內部的目標也互相失去視線線。</p>
 <h5 id="s41-幽靈披風">幽靈披風</h5>
-<p>價格：C+1000<br>描述：看起來就是一塊普通的破布拖着幾根鎖鏈，其上透露着一絲燒焦的味道。<br>本質：魔幻本質<br>分類：輕甲<br>盔甲基本屬性：盔甲防禦6/6<br>盔甲特殊屬性：【魔法】【防能量武器】【認主】</p>
+<p>價格：C+1000<br>描述：看起來就是一塊普通的破布拖着幾根鎖鏈，其上透露着一絲燒焦的味道。<br>本質：魔幻本質<br>分類：輕甲<br>盔甲基本屬性：盔甲防禦6/6<br>盔甲特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h4 id="s42-無形鬼魅">無形鬼魅</h4>
 <p>他人的能力對若隱若現的你似乎完全沒有影響。你獲得2DR/-，在面對範圍傷害時，你的反射豁免獲得6DP速度加值。</p>
 <h4 id="s43-馭霆">馭霆</h4>
@@ -128,7 +137,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h5 id="s44-百戰幻靈">百戰幻靈</h5>
 <p>前提：習得“幻靈本影”<br>價格：C+1000<br>能耗：3點精氣<br>動作：標準動作<br>目標：一個自願目標<br>射程：決心值*10米<br>範圍：無<br>持續：決心值/輪<br>描述：兩軍戰場上總能見到的身影。<br>效果：爲目標裝備一件盔甲，若目標已經穿着同類盔甲則無法使用。盔甲的屬性如下：</p>
 <h6 id="s45-百戰靈鎧">百戰靈鎧</h6>
-<p>本質：魔幻本質<br>分類：輕甲/重甲（由你選擇）<br>描述：一件款式任意，但總是淡銀色的鎧甲。<br>盔甲基本屬性：6/6<br>盔甲特殊屬性：【魔法】【防彈】【防能量武器】</p>
+<p>本質：魔幻本質<br>分類：輕甲/重甲（由你選擇）<br>描述：一件款式任意，但總是淡銀色的鎧甲。<br>盔甲基本屬性：6/6<br>盔甲特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h4 id="s46-戰鬥之魂">戰鬥之魂</h4>
 <p>穿戴者的力量屬性和敏捷屬性分別獲得1點器械加值。</p>
 <h4 id="s47-神界光輝">神界光輝</h4>
@@ -158,7 +167,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s60-復仇之怒">復仇之怒</h4>
 <p>當你的生命值被惡性傷害填滿，你的變身狀態立刻結束。此時你進行一次意志檢定，本次意志檢定成功數的上限爲你的決心值+沉着值。你的全身散發出強烈的金色光芒，在你決心值*1000米範圍內的所有敵人立刻進行一次意志檢定，DC爲你本次受到的傷害+你此次意志檢定成功數。若目標意志檢定失敗，則下一個回合只能進行格擋或移動；你得知目標身上的所有BUFF，並且根據你的意願選擇其中任意數量的BUFF進行驅散；同時目標的快速醫療、再生等類似效果全部失效，持續一輪，這是一個S級詛咒效果。<br>變身結束後你會立即將不超過傳奇耐力/點生命值轉化爲完好。</p>
 <h5 id="s61-玄龍黑瘴-KoKusho-the-Evening">玄龍黑瘴（KoKusho，the Evening Star）</h5>
-<p>價格：S+8000<br>能耗：9點精氣<br>動作：整輪動作<br>目標：自身<br>射程：見下<br>範圍：無<br>持續：決心值/輪<br>描述：黑瘴降暮，玄陰籠罩，來日無寧 。<br>效果：每場景一次，通過整輪動作的祈禱與呼喚，你將自身變身成爲一條深黑色巨龍。<br>持續時間內，你的體積增加16點，這會改變你的生命值和力量相關檢定等其他的與體積相關的調整值；你免疫褻瀆傷害並且基礎移動速度翻倍，你的近戰攻擊檢定獲得等同於你體積值/點表現加值，並且獲得【褻瀆】特性。</p>
+<p>價格：S+8000<br>能耗：9點精氣<br>動作：整輪動作<br>目標：自身<br>射程：見下<br>範圍：無<br>持續：決心值/輪<br>描述：黑瘴降暮，玄陰籠罩，來日無寧 。<br>效果：每場景一次，通過整輪動作的祈禱與呼喚，你將自身變身成爲一條深黑色巨龍。<br>持續時間內，你的體積增加16點，這會改變你的生命值和力量相關檢定等其他的與體積相關的調整值；你免疫褻瀆傷害並且基礎移動速度翻倍，你的近戰攻擊檢定獲得等同於你體積值/點表現加值，並且獲得<span class="tref" data-t="褻瀆" data-v="" role="button" tabindex="0">褻瀆</span>特性。</p>
 <h4 id="s62-復仇之怒">復仇之怒</h4>
 <p>當你的生命值被惡性傷害填滿，你的變身狀態立刻結束。此時你進行一次意志檢定，本次意志檢定成功數的上限爲你的決心值+沉着值。你的身側環繞着亡魂的哀嚎，對決心*1000米範圍內所有敵人造成等同於你最大生命值+此次意志檢定成功數點/褻瀆傷害，受影響的目標以強韌豁免。<br>變身結束後你會立即將不超過傳奇耐力/點生命值轉化爲完好。</p>
 <h5 id="s63-赤龍流星-Ryusei-the-Falling-">赤龍流星（Ryusei,the Falling Star）</h5>
@@ -177,6 +186,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>當你的生命值被惡性傷害填滿，你的變身狀態立刻結束。在你變身時所有對你造成影響（包括但不限於範圍傷害，威嚇，給你上DEBUFF等）最爲嚴重的一個敵方目標需要進行一次DC爲（對你造成的傷害數+不良點數）之和的反射豁免檢定，若失敗則承受檢定差值/點力場惡性傷害，並被永久放逐至異空間。除非對方有S級空間傳送的能力，否則再也無法從亞空間回到現世。這是一個S級的空間效果。</p>
 <h5 id="s70-無暇靈魂">無暇靈魂</h5>
 <p>價格：S+8000<br>能耗：9點精氣<br>動作：即時動作<br>目標：自身<br>射程：無<br>範圍：見下<br>持續：一輪<br>描述：你將你的虔誠、慈憫或是別的什麼，展露在世人面前。“那純淨眼神比空無形體更加恐怖，我不敢出手”――波羅斯軍團兵克拉提。<br>效果：每場景一次，你可以施展本能力。你失去所有隱身類效果直到能力結束，所有能感知到你的角色，以及你能感知到的角色，他們的行動都只能以你爲目標且只能影響到你（使用範圍性能力時不能影響到除你以外的其他人，否則發動失敗，動作和消耗等也不返還）。<br>在目標行動完畢後（消耗動作、進行檢定、支付消耗等），若目標的行動最終對你產生了不良影響（由你決定），你不會受到任何影響，你承受的任何效果改爲由攻擊者承受；若目標對你進行治療，BUFF等善意、正面的行動，則你可以讓目標自身也得到同樣的效果。（如目標對你造成傷害/不良點數，則對方受到由自己造成的等量傷害/不良點數。目標對你進行BUFF，則自身也可以獲得一次BUFF效果，若該能力有不同用法可以自行選擇，但原本無法疊加的效果依舊無法疊加。擒抱你的角色失去下一輪的標準動作。具體請與ST商議）<br>該能力是一個S級的心靈影響效果。該能力不會影響“撿拾屬於自己的物品”等不影響、不針對其他人的行動，但你發動本能力時你身處的大橋、建築等甚至周圍的空間等也視爲“其他人”而受到庇護。<br>你可以選擇哪些目標不受影響。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

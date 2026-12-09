@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -50,7 +59,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>成爲初級的決鬥者，獲得召喚八星以下的決鬥怪獸權限。<br>開啓決鬥者技能樹 A 級，免費獲得兩張 A 級決鬥怪獸卡片。額外購買一張 A 級決鬥怪獸卡片需要支付 A+4000 。<br>獲得魔法卡光之護封劍，每場景一次，最多選擇你決心附加成功數+1的目標，雙方進行意志對抗，若你成功，則目標3輪內無法進行攻擊動作（包括但不限於攻擊，招式，施法）和防禦動作（包括但不限於全防，格擋）。</p>
 <h2 id="s6-S-級-決鬥王">S 級：決鬥王</h2>
 <p>成爲初級的決鬥者，獲得召喚包括神之卡在內的所有決鬥怪獸權限。<br>開啓決鬥者技能樹 S 級，免費獲得一張 S 級決鬥怪獸卡片。額外購買一張 S 級決鬥怪獸卡片需要支付 S+8000 。<br>獲得魔法卡融合，沒場景一次，最多選擇你場上的數量的怪獸，你將其進行融合，融合後的怪物每個屬性取素材中的最高屬性，並且每融合一隻怪物，全屬性再+1（融合2只就是+2），並且技能也取素材中的最高技能。同時獲得素材怪獸的全部專業與專長以及特性。但是某些值需要重新計算，如魔力池。<br>決鬥者專用裝備<br>決鬥盤</p>
-<p>本質：特異本質<br>價格：50<br>分類：盾牌<br>體積：2<br>描述：蝠翼狀金屬構造的決鬥盤，擁有摺疊變形功能，你可以將其戴在你的非慣用手的手臂上。<br>武器基本屬性：武器傷害 1L<br>武器特殊屬性：【格擋】</p>
+<p>本質：特異本質<br>價格：50<br>分類：盾牌<br>體積：2<br>描述：蝠翼狀金屬構造的決鬥盤，擁有摺疊變形功能，你可以將其戴在你的非慣用手的手臂上。<br>武器基本屬性：武器傷害 1L<br>武器特殊屬性：<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span></p>
 <h3 id="s7-決鬥場地">決鬥場地</h3>
 <p>決鬥盤有一個卡組格，一個墓地格，五個怪獸格，五個魔法陷阱格，一個場地魔法格。戰鬥開始時，你只需花費自由動作說“ DUEL ！”決鬥盤就會自動進入決鬥模式，你在決鬥怪獸收集冊中收藏的卡片會自動形成卡組並出現在決鬥盤的卡組格中。</p>
 <h3 id="s8-決鬥索引">決鬥索引</h3>
@@ -67,7 +76,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：D+1000<br>載具本質：特異本質<br>載具類型：輕型載具<br>體積：5 生命： 15</p>
 <h3 id="s14-裝甲值">裝甲值</h3>
 <p>6 硬度： 2</p>
-<p>速度：200 米，麻吉克速度 50 米。<br>載員：體積小於等於 6 駕駛員 1 ，此外可以再搭載 1 名體積小於等於 6 的乘員<br>出力：5 機動： 5<br>特性：<br>非封閉：機車不是封閉結構，不具備【封閉】特性，駕駛員和乘客可以直接受到攻擊<br>懸浮移動，可以登上最多 60 度的斜坡，無視大部分困難地形。</p>
+<p>速度：200 米，麻吉克速度 50 米。<br>載員：體積小於等於 6 駕駛員 1 ，此外可以再搭載 1 名體積小於等於 6 的乘員<br>出力：5 機動： 5<br>特性：<br>非封閉：機車不是封閉結構，不具備<span class="tref" data-t="封閉" data-v="" role="button" tabindex="0">封閉</span>特性，駕駛員和乘客可以直接受到攻擊<br>懸浮移動，可以登上最多 60 度的斜坡，無視大部分困難地形。</p>
 <h3 id="s15-探照燈">探照燈</h3>
 <p>可明亮地照亮 50 米錐狀範圍。</p>
 <h3 id="s16-安裝決鬥盤">安裝決鬥盤</h3>
@@ -205,7 +214,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>消耗 7 點魔力，星塵龍可以犧牲自己，爲感知米半徑內所有友方目標加上一層力場阻隔。星塵龍投智力 + 神祕學 +10DP （專業：防護）作施法判定，範圍內所有人獲得每2成功 1 點 DR/- ，每3成功 1 點全傷害吸收，同時獲得相當於星塵龍剩餘生命值的護盾。當此力場阻隔被打破時，受術者不會受到該次攻擊的剩餘傷害。決鬥者花費1點意志力，星塵龍消耗 7 點魔力，可以用反射動作抽卡召喚星塵龍，並發動此技能。<br>S 級決鬥怪獸每張 S+8000 ，召喚時消耗 9 點精神力。<br>S 級決鬥怪獸，奧西里斯天空龍<br>智力 11 、感知 26 、風度 11<br>力量 11 、敏捷 31 、體魄 31<br>體積20，生命6 3 ，防禦 26 、天生防禦24（防彈、防能量武器）、閃避防禦6、洞察防禦5、移動速度150</p>
 <h4 id="s70-神祕學-15-專業">神祕學 15 （專業</h4>
 <p>雷電）、運動15（專業：能量射擊）、生存 15</p>
-<p>特性：D 級魔力池強化， C 級魔力池強化， B 級魔力池強化， A 級能量池強化，警覺3，精通先攻3<br>武器：天生武器 11L ，破甲 6 ，破魔 6，8加骰，【神器】</p>
+<p>特性：D 級魔力池強化， C 級魔力池強化， B 級魔力池強化， A 級能量池強化，警覺3，精通先攻3<br>武器：天生武器 11L ，破甲 6 ，破魔 6，8加骰，<span class="tref" data-t="神器" data-v="" role="button" tabindex="0">神器</span></p>
 <h4 id="s71-魔力池">魔力池</h4>
 <p>107<br>最大可搭載最大二十人，以陸地速度的十倍飛行，機動性完美</p>
 <p>特性：你所擁有的每一隻決鬥怪獸都會爲天空龍帶來 DP+6 的神聖加值。<br>技能：超電導波，召雷彈</p>
@@ -218,14 +227,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>特性：D 級魔力池強化， C 級魔力池強化， B 級魔力池強化，警覺3，精通先攻，功夫5</p>
 <h4 id="s75-魔力池">魔力池</h4>
 <p>62</p>
-<p>武器：天生武器 11L ，破甲 6 ，破魔 6，8加骰，【神器】<br>技能：神之粉碎拳，靈魂能量 MAX</p>
+<p>武器：天生武器 11L ，破甲 6 ，破魔 6，8加骰，<span class="tref" data-t="神器" data-v="" role="button" tabindex="0">神器</span><br>技能：神之粉碎拳，靈魂能量 MAX</p>
 <h4 id="s76-神之粉碎拳">神之粉碎拳</h4>
 <p>巨神兵可以花費 1 點魔力換取2點力量上的增強加值，效果持續每點魔力 / 輪，增幅上限不可超過決鬥者訓練等級 *5 。（ D1-AA5 ）受到神之粉碎拳傷害的人，用耐力 + 生存抵抗傷害數，每失敗 1 點傷害就會造成 2 點眩暈點數效果，可造成嚴重後果。</p>
 <h4 id="s77-靈魂能量-MAX">靈魂能量 MAX</h4>
 <p>以一個自由動作，將已經召喚出的兩體決鬥怪獸犧牲，巨神兵可以獲得30點力量神聖加值，可以疊加，效果持續十輪。<br>S 級決鬥怪獸，拉的翼神龍<br>智力 31 、感知 21 、風度 6<br>力量 6 、敏捷 21 、體魄 31<br>體積 10 ，生命 53 ，防禦 21 、天生防禦18（防彈、防能量武器）、閃避防禦4、洞察防禦4、免疫火焰傷害，能量抗力4，全傷害吸收6，快速醫療4、移動速度150</p>
 <h4 id="s78-神祕學-20-專業">神祕學 20 （專業</h4>
 <p>火焰）、運動 15 、生存 15</p>
-<p>特性：D 級魔力池強化， C 級魔力池強化， B 級魔力池強化， A 級能量池強化，警覺3，精通先攻<br>武器：天生武器 11L ，破甲 6 ，破魔 6，8加骰，【神器】</p>
+<p>特性：D 級魔力池強化， C 級魔力池強化， B 級魔力池強化， A 級能量池強化，警覺3，精通先攻<br>武器：天生武器 11L ，破甲 6 ，破魔 6，8加骰，<span class="tref" data-t="神器" data-v="" role="button" tabindex="0">神器</span></p>
 <h4 id="s79-魔力池">魔力池</h4>
 <p>127<br>最大可搭載最大二十人，以陸地速度的十倍飛行，機動性完美</p>
 <p>特性：假如決鬥者召喚拉的翼神龍時，主動犧牲三隻已經召喚的決鬥怪獸，每一隻決鬥怪獸，都會爲拉的翼神龍的攻擊提供相當於支線等級四倍 DP 的神聖加值。（ D1-AA5 ）<br>技能：神之火焰加農炮，神魂一體，炎之不死鳥</p>
@@ -235,6 +244,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>決鬥者花費 5 點意志力，翼神龍花費 9 點魔力，決鬥者的身軀會逐漸消失並且以半身靈體的形態出現在翼神龍的頭上，此時翼神龍和決鬥者合體，並視爲一個角色，效果一直持續到戰鬥結束。決心、沉着和操縱屬性以決鬥者的屬性爲準，除此以外的屬性以翼神龍的屬性爲準。同時擁有兩者的能力、特性以及裝備。假如合體狀態下翼神龍死亡，決鬥者也會一同死亡，如同一般情況下決鬥者死亡時一樣，可以發動護命玉佩以及獲得一次基因鎖判定等機會。合體狀態下，翼神龍的攻擊和施法判定會加上相當於決鬥者耐力的 DP 神聖加值。決鬥者可以以一個自由動作接觸合體狀態。</p>
 <h4 id="s82-炎之不死鳥">炎之不死鳥</h4>
 <p>當拉的翼神龍置於墓地中時，決鬥者可以消耗兩倍的精神力，將拉的翼神龍復活，並召喚回到場上。此時拉的翼神龍呈現不死鳥形態，此狀態持續一輪，此狀態下的翼神龍可以消耗 9 點魔力，釋放一個 30L 的火焰能量範圍傷害，造成精神傷害。敏捷 + 運動小於 27 的人無法靠反射豁免傷害，敏捷 + 運動大於 27 的人進行反射豁免時 DP-27 。炎之不死鳥忽略對手的能量抗力和傷害吸收。受到傷害者需要用意志對抗傷害值，每失敗 1 點就會造成 1 點劇痛點數效果和 1 點精神束縛點數效果，可造成嚴重後果，甚至毀滅性後果。每 1 點魔力可以爲炎之不死鳥增幅3 L 傷害，增幅的魔力點數最大不可超過決鬥者訓練等級。（ D1-AA5 ）</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

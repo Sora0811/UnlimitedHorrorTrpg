@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -80,7 +89,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <li>3、走獸：你獲得傳奇耐力值*1L的天生武器爪和牙。</li>
 <li>4、山精：你獲得傳奇耐力/點硬度。</li>
 <li>5、草木：你獲得1點再生。</li>
-<li>6、神像：你的攻擊帶有【神聖】【魔法】特性，當你以天生武器攻擊時，可以以白刃代替肉搏，兵器可以使用你本體兵器所對應的相關招式。</li>
+<li>6、神像：你的攻擊帶有<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，當你以天生武器攻擊時，可以以白刃代替肉搏，兵器可以使用你本體兵器所對應的相關招式。</li>
 </ul>
 <h2 id="s19-A級-妖王">A級：妖王</h2>
 <p>屬性：耐力+6<br>能量池：無<br>特性：族類（三特性）<br>技能樹：開啓A級妖類技能樹<br>特殊：無<br>描述：你是這妖族中的王者。</p>
@@ -118,6 +127,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：A+4000<br>前提：習得“神魔神”<br>動作：反射動作<br>能耗：5點意志力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：這頭生物並不擁有眼睛，因爲在它的外圍已經沒有任何需要觀望的東西存在；它亦沒有耳朵，因爲外圍沒有任何需要聆聽的事物；外圍沒有任何的氣息，所以它不用呼吸；它沒有任何的器官，因爲在它身邊沒有任何東西會被它吸進或由它排泄，所以不需要進行任何消化。<br>在它被生育出來的時候，它的排泄物就安排成爲它的食糧，它的行爲及其行爲之影響都源於它，亦受之於它。</p>
 <p>效果：你只有開啓神魔身時，纔可以啓動本能力。<br>啓動後，你自身的狀態返回到上一輪，在判定上如同三秒輪迴。<br>本能力每場景可以使用相當於你傳奇風度/次。<br>這是一個A級因果律能力。<br>點化</p>
 <p>價格：A+4000<br>動作：標準<br>能耗：見下<br>射程：接觸<br>目標：見下<br>範圍：無<br>持續：永久<br>目標：動物（不包括智慧種族）或植物。<br>效果：你可以永久支付10點妖力值上限，點化一個無支線的動物或者植物，他的身體將變爲半人半獸（半植物），並且可以口吐人言，原有屬性保留，若有缺失的屬性則提升爲2點。<br>特殊的若智力值低於你的傳奇風度則提升至等同於你傳奇風度點，並且他對你的友善度變爲崇敬。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

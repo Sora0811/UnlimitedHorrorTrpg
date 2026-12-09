@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -58,7 +67,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>穿戴者的攻擊，防禦以及對抗性檢定獲得 3DP 士氣加值。</p>
 <hr>
 <h2 id="s9-祕銀鎖子甲">祕銀鎖子甲</h2>
-<p>本質：魔幻本質<br>價格：D+500<br>分類：輕甲<br>描述：這件鍊甲由祕銀製成，並以魔法進行強化，穿在身上幾乎感覺不到一絲重量，而其防禦力可以與厚重的全身鎧甲相媲美。<br>盔甲防禦：4/4<br>盔甲屬性：【防彈】</p>
+<p>本質：魔幻本質<br>價格：D+500<br>分類：輕甲<br>描述：這件鍊甲由祕銀製成，並以魔法進行強化，穿在身上幾乎感覺不到一絲重量，而其防禦力可以與厚重的全身鎧甲相媲美。<br>盔甲防禦：4/4<br>盔甲屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s10-無重">無重</h3>
 <p>穿戴者在潛行檢定與防禦上獲得 +1 附加成功加值。</p>
 <h3 id="s11-祕銀">祕銀</h3>
@@ -67,7 +76,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s12-放翁袍">放翁袍</h2>
 <p>本質：魔幻本質<br>價格：D+500<br>分類：輕甲<br>前提：非黑暗生物，學識專業：儒學<br>描述：這是一件潔淨如雪的儒生白袍，看上去平凡無奇，但被適合的人穿着時，自有一股正氣逼人。不需要洗掃，而自行保持乾淨整潔，不染塵埃。<br>盔甲防禦：見下<br>盔甲屬性：見下</p>
 <h3 id="s13-內聖外王">內聖外王</h3>
-<p>凜然正氣以袍爲介，化爲實質，形成逼人銳氣。獲得與風度值相等的盔甲防禦，最高 6 點，並且當風度上的附加成功數達到 2 時，盔甲防禦轉變爲力場防禦。當風度高於 4 時，獲得【防彈】特性，當風度高於 8 時，獲得【防能量武器】特性。</p>
+<p>凜然正氣以袍爲介，化爲實質，形成逼人銳氣。獲得與風度值相等的盔甲防禦，最高 6 點，並且當風度上的附加成功數達到 2 時，盔甲防禦轉變爲力場防禦。當風度高於 4 時，獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性，當風度高於 8 時，獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。</p>
 <h3 id="s14-精神">精神</h3>
 <p>此袍因任何原因受到損毀時，在非戰鬥情況下，原所有者可以通過支付 3 意志，花費 1 個小時重新凝結此袍。</p>
 <h3 id="s15-止殺">止殺</h3>
@@ -104,25 +113,25 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>穿戴者在對抗範圍傷害進行豁免檢定時，獲得 6DP 器械加值。</p>
 <hr>
 <h2 id="s28-青雲杳夢甲">青雲杳夢甲</h2>
-<p>本質：魔幻本質<br>價格：C+1000<br>分類：輕甲<br>前提：男性<br>描述：“ 遺君遺我，白頭不負 ”<br>盔甲基本屬性：盔甲防禦 7/7<br>盔甲特殊屬性：【防彈】【防能量武器】</p>
+<p>本質：魔幻本質<br>價格：C+1000<br>分類：輕甲<br>前提：男性<br>描述：“ 遺君遺我，白頭不負 ”<br>盔甲基本屬性：盔甲防禦 7/7<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s29-黑暗行者">黑暗行者</h3>
 <p>穿戴者獲得黑暗視覺，並且其意志檢定獲得 6DP 器械加值。</p>
 <h3 id="s30-守護之心">守護之心</h3>
 <p>當你的敏感範圍內有目標受到傷害時，你可以以一個反射動作，改爲替代其成爲傷害的承受者。若你擁有傷害減免類能力時，該能力可以如常生效。由於本能力爲直接承受傷害，所以 AT 力場類能力無法起效。<br>=========================================================================================================== 詩歌鎖子甲</p>
-<p>本質：魔幻本質<br>價格：C+1500<br>分類：輕甲<br>描述：這件鍊甲同樣出自精靈的手工，其中蘊含着取自萬物歌聲的魔力。<br>盔甲防禦：7/7<br>盔甲屬性：【防彈】</p>
+<p>本質：魔幻本質<br>價格：C+1500<br>分類：輕甲<br>描述：這件鍊甲同樣出自精靈的手工，其中蘊含着取自萬物歌聲的魔力。<br>盔甲防禦：7/7<br>盔甲屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s31-不可方物">不可方物</h3>
 <p>穿戴者在潛行檢定、表達檢定與防禦上獲得 +2 點附加成功加值。</p>
 <h3 id="s32-祕銀">祕銀</h3>
 <p>獲得 2 點能量抗力以及 2 點物理傷害吸收。</p>
 <hr>
 <h2 id="s33-亞瓦騎士套裝">亞瓦騎士套裝</h2>
-<p>本質：魔幻本質<br>價格：C+2000<br>分類：輕甲<br>描述：探索禁忌的騎士亞瓦所穿的盔甲，雖然輕但卻擁有極高的防禦力，亞瓦爲了拯救自己的聖女不惜使用禁忌的祕法，他也因此失去了騎士的身份和存在的意義，諷刺的是，最後他卻在一直阻礙干擾他的魔女身上找到了自身存在的意義。<br>盔甲基本屬性：盔甲防禦 8/8<br>盔甲特殊屬性：【防彈】【防能量武器】</p>
+<p>本質：魔幻本質<br>價格：C+2000<br>分類：輕甲<br>描述：探索禁忌的騎士亞瓦所穿的盔甲，雖然輕但卻擁有極高的防禦力，亞瓦爲了拯救自己的聖女不惜使用禁忌的祕法，他也因此失去了騎士的身份和存在的意義，諷刺的是，最後他卻在一直阻礙干擾他的魔女身上找到了自身存在的意義。<br>盔甲基本屬性：盔甲防禦 8/8<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s34-輕型裝甲">輕型裝甲</h3>
 <p>因爲極輕，穿戴者的先攻增加 4 點，在對抗範圍傷害的反射豁免檢定時獲得 6DP 環境加值。<br>特殊的，亞瓦的經歷使得這件盔甲的主人永遠找不到真愛！這會讓相關能力失效（圓桌騎士，死亡騎士等）。</p>
 <hr>
 <h2 id="s35-死寒鎖甲">死寒鎖甲</h2>
 <p>本質：魔幻本質<br>價格：C+3000<br>分類：液態盔甲<br>描述：這件鎖甲並非以俗世的金屬作爲材料而製成的。傳說，製造死寒鎖甲的材料，必須等到極夜，北極最寒冷的時刻。將冬夜的精華萃取，並注入純淨的十六面水晶體中。接着在長達一年的時間中，不斷的用魔法對水晶加以強化，穩定其形態，並將其雕琢成宛若霧氣的絲狀。而要製作一件死寒鎖甲，需要豈止成千上萬條這樣的絲線。<br>最終成型的死寒鎖甲看上去彷彿是一件輕薄的絲衣，摸上去彷彿並不存在一般。然而即使是再尖銳的刃器也難以穿透這層若有若無的防禦。</p>
-<p>盔甲防禦：6/6<br>盔甲屬性：【防彈】</p>
+<p>盔甲防禦：6/6<br>盔甲屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s36-防能量武器-僞">防能量武器 僞</h3>
 <p>減少 2 點能量武器轉化的惡性傷害。</p>
 <h3 id="s37-寒冰">寒冰</h3>
@@ -131,7 +140,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>另外，每場戰鬥一次，死寒鎖甲的穿戴者可以消耗一個標準動作並支付一點意志，在瞬間抽取空氣中的熱量，對 30/15 米範圍造成 6/12 點寒冷嚴重傷害，受影響的生物可以進行一次耐力檢定，每個成功可以減少 1 點傷害。生物每受到 1 點傷害，就會獲得 1 點凍結點數，凍結點數在常溫下每輪自動降低 1 點。</p>
 <hr>
 <h2 id="s39-秋葉鎖子甲">秋葉鎖子甲</h2>
-<p>本質：魔幻本質<br>價格：B+4000<br>分類：輕甲<br>描述：這件鱗甲看起來是黃綠色的，就如同秋天飄落的樹葉。仔細看去，你發現這件甲冑真的由落葉所織成。<br>盔甲防禦：10/10<br>盔甲屬性：【防彈】</p>
+<p>本質：魔幻本質<br>價格：B+4000<br>分類：輕甲<br>描述：這件鱗甲看起來是黃綠色的，就如同秋天飄落的樹葉。仔細看去，你發現這件甲冑真的由落葉所織成。<br>盔甲防禦：10/10<br>盔甲屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s40-自然僞裝">自然僞裝</h3>
 <p>穿戴者在防禦上獲得 +3 點附加成功。若穿戴者處於任何有大量闊葉樹的場景中，則再多獲得 +2 點附加成功。若人物處於秋天的闊葉林中，則還可以在潛行檢定上獲得 +5 附加成功加值。</p>
 <h3 id="s41-自然饋贈">自然饋贈</h3>
@@ -140,7 +149,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>穿戴者獲得 5 點寒冷抗力和 5 點雷電抗力。</p>
 <hr>
 <h2 id="s43-月銀盔甲">月銀盔甲</h2>
-<p>價格：B+2000<br>本質：魔幻本質<br>分類：輕甲<br>描述：這份盔甲與你貼身合體，猶如貼身打造一般，精緻的銀環編織成的鍊甲襯衫，披掛着精金細工的護板。<br>盔甲基本屬性：盔甲防禦12/12<br>盔甲特殊屬性：【認主】【防彈】【防能量武器】</p>
+<p>價格：B+2000<br>本質：魔幻本質<br>分類：輕甲<br>描述：這份盔甲與你貼身合體，猶如貼身打造一般，精緻的銀環編織成的鍊甲襯衫，披掛着精金細工的護板。<br>盔甲基本屬性：盔甲防禦12/12<br>盔甲特殊屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span><span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s44-防禦增強">防禦增強</h3>
 <p>本盔甲獲得12點抵破甲值</p>
 <h3 id="s45-出力增強">出力增強</h3>
@@ -149,7 +158,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>穿戴者獲得3DR/-。</p>
 <hr>
 <h2 id="s47-無神祭司胸衣">無神祭司胸衣</h2>
-<p>本質：魔幻本質<br>價格：B+4000<br>分類：輕甲<br>描述：這件胸衣的樣式與批評求知慾妓院的失寵女士所穿的樣式非常相似，有着整潔漂亮的外觀，並且可以完美地展現穿戴者的性感身材――如果穿戴者的身材確實如失寵女士一般性感的話。印記城裁縫岡爾卡夫在爲這件獨特衣服的編織施以魔法時花了很大心思。它不僅可以清潔自己，用自己的織物修補小裂口，還可以使穿戴者的心智更加昌明。<br>盔甲防禦：10/10<br>盔甲屬性：【防彈】</p>
+<p>本質：魔幻本質<br>價格：B+4000<br>分類：輕甲<br>描述：這件胸衣的樣式與批評求知慾妓院的失寵女士所穿的樣式非常相似，有着整潔漂亮的外觀，並且可以完美地展現穿戴者的性感身材――如果穿戴者的身材確實如失寵女士一般性感的話。印記城裁縫岡爾卡夫在爲這件獨特衣服的編織施以魔法時花了很大心思。它不僅可以清潔自己，用自己的織物修補小裂口，還可以使穿戴者的心智更加昌明。<br>盔甲防禦：10/10<br>盔甲屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s48-無損">無損</h3>
 <p>穿戴者在防禦上獲得 +3 附加成功加值，同時獲得 6 點火焰抗力， 6 點凍寒抗力與 6 點腐蝕抗力。</p>
 <h3 id="s49-感官">感官</h3>
@@ -161,7 +170,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <h2 id="s52-桃花華裳-出自-江湖-X">桃花華裳（出自 江湖 X ）</h2>
 <p>本質：魔幻本質<br>價格：B+4000<br>分類：輕甲<br>前置：專長 - 傾城之貌 2 或 2 以上 風度 6<br>描述：桃花塢中花不敗，普天之下皆難尋<br>亂世之人皆嚮往，誰人能知桃花憂<br>落英繽紛襯佳人，何人端坐塢之中<br>江湖險惡需早退，清風月影琴聲伴<br>歷代桃花舞者穿着的華服，是傳說中桃花塢塢主的象徵，整件衣服美而不華，香而不厭，可禦寒，可祛熱，衣服瀰漫的香味可回覆周圍人的精，氣，神。</p>
-<p>盔甲基本屬性：盔甲防禦 10/10<br>盔甲特殊屬性：【防能量武器】</p>
+<p>盔甲基本屬性：盔甲防禦 10/10<br>盔甲特殊屬性：<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
 <h3 id="s53-華服">華服</h3>
 <p>穿戴者獲得 3 點火焰能量抗力和 3 點冰凍能量抗力。該盔甲給予穿戴者的盔甲防禦變爲偏斜防禦。</p>
 <h3 id="s54-凝神靜氣">凝神靜氣</h3>
@@ -173,7 +182,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <h2 id="s57-處女之泣">處女之泣</h2>
 <p>本質：魔幻本質<br>價格：B+4000<br>分類：輕甲<br>描述：這件薄長袍乍看之下似乎已經磨損，但是仔細察看，會發現岔出的線頭其實是人類的頭髮，這也即織這件衣服的材料。這件長袍在火光下會扭曲，每一束頭髮時隱時現，好像有一道微風在吹動這件長袍。<br>這件長袍是用被送到埋葬之島與其去世的蠻族君主同寢的處女的頭髮織成。先知的責任就是要安撫這些女人，撫平她們的痛苦－爲了達成這個目地，她從每個人的頭上取下一根髮辮，將這些頭髮織成一件長袍，可以將恐懼從這些女孩的心裏除去，穩定她們的心情。結果便造就了一件因罪惡而沉重的長袍，卻無法抵禦北方的寒冷。</p>
-<p>盔甲防禦：11/9<br>盔甲屬性：【防彈】</p>
+<p>盔甲防禦：11/9<br>盔甲屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s58-纏繞">纏繞</h3>
 <p>穿上時，這件長袍的頭髮會繞在穿戴者的身上，長髮織在一起，就像織布機上的線一樣，使人無法脫下這件長袍。這視爲一個 B 級的詛咒效果。</p>
 <h3 id="s59-沉重">沉重</h3>
@@ -186,7 +195,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>此外，每天 1 次，以一個標準動作，穿戴者可以讓死去處女的形象與自己重疊，帶來驚悚與恐怖。任何 10 米 / 穿戴者操控值範圍內可以感知到穿戴者的敵人，都會立刻獲得 15 點恐懼點數，意志豁免。穿戴者在決心和感知上的每 1 個附加成功可以使此戰慄效果提升 1 。</p>
 <hr>
 <h2 id="s63-達肯的瑟斯甲">達肯的瑟斯甲</h2>
-<p>本質：魔幻本質<br>價格：C+1500<br>分類：輕甲<br>盔甲防禦：6/6<br>盔甲屬性：【認主】</p>
+<p>本質：魔幻本質<br>價格：C+1500<br>分類：輕甲<br>盔甲防禦：6/6<br>盔甲屬性：<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h3 id="s64-防護">防護</h3>
 <p>穿戴者在防禦上獲得 2 點附加成功加值。若穿戴者同時持有達肯的瑟斯劍，則改爲在防禦上獲得 4 點附加成功加值。</p>
 <h3 id="s65-瑟西蒙的無缺圓">瑟西蒙的無缺圓</h3>
@@ -207,7 +216,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>效果：盔甲防禦 +1 ，達肯的瑟斯甲使穿戴者面對同一個影響心靈的能力，每個場景只能對其生效一次。這意味着每個影響心靈的效果對你每個場景只有第一次施展時會正常發揮效果，若第二次之後使用則你直接免疫。</p>
 <hr>
 <h2 id="s71-大法師之袍">大法師之袍</h2>
-<p>本質：魔幻本質<br>價格：D+1000<br>分類：輕甲<br>前提：擁有魔力，精神力，真氣，道力其中之一。<br>描述：大法師之袍的優點在於它外形和普通的袍子沒有什麼區別，但實際卻能提供相當的防護力，並且具有隨穿戴者形體改變自動匹配其合適體形的能力。<br>盔甲防禦：4/4<br>認主：獲得【認主】特性。</p>
+<p>本質：魔幻本質<br>價格：D+1000<br>分類：輕甲<br>前提：擁有魔力，精神力，真氣，道力其中之一。<br>描述：大法師之袍的優點在於它外形和普通的袍子沒有什麼區別，但實際卻能提供相當的防護力，並且具有隨穿戴者形體改變自動匹配其合適體形的能力。<br>盔甲防禦：4/4<br>認主：獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s72-逐級">逐級</h3>
 <p>此法袍必須從 D 級開始購買，且中途不得更換使用者。否則不能升到 A 級，並且你升級後如果沒有特殊說明，則你依然可以使用之前的效果。</p>
 <h3 id="s73-防禦加強">防禦加強</h3>
@@ -234,7 +243,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>使用者以一個自由動作消耗 5 點能量，基於心智屬性的檢定獲得 2 個附加成功。</p>
 <p>升級：花費 A+8000</p>
 <h2 id="s83-盔甲防禦變爲-16-16">盔甲防禦變爲 16/16</h2>
-<p>盔甲屬性：【神兵】</p>
+<p>盔甲屬性：<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s84-防禦加強">防禦加強</h3>
 <p>現在本特性所需動作從移動動作變爲迅捷動作。並且上限變爲你消耗能量的關鍵屬性中較高者。</p>
 <h3 id="s85-法袍之心">法袍之心</h3>
@@ -246,20 +255,20 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s88-灰色">灰色</h3>
 <p>你觸發美德的次數限制放寬到每場景一次，你觸發惡德時恢復的意志力額外加上你的大法師之袍等級。</p>
 <h3 id="s89-祕法之魂">祕法之魂</h3>
-<p>使用者花費一個整輪動作，消耗 9 點能量啓動祕法之魂，此時若攻擊無法擊穿法袍的盔甲防禦，則法袍可以使受到的傷害下降一級，最低爲衝擊傷害。本效果如同【防彈】【防能量武器】持續 1 分鐘。</p>
+<p>使用者花費一個整輪動作，消耗 9 點能量啓動祕法之魂，此時若攻擊無法擊穿法袍的盔甲防禦，則法袍可以使受到的傷害下降一級，最低爲衝擊傷害。本效果如同<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>持續 1 分鐘。</p>
 <hr>
 <h2 id="s90-魔滅之服-物品">魔滅之服 物品</h2>
-<p>本質：魔幻本質<br>價格：D+500<br>分類：輕甲<br>描述：顧名思義，這是一件可以消除魔法的服裝，但只有在角色穿上這件服裝後，纔會發揮出全部的效果，特別的這件衣服穿起來非常舒適，具有會更具外界溫度適當改變舒適度的能力。<br>盔甲防禦：3/3<br>盔甲屬性：【法術抗力 3 】</p>
+<p>本質：魔幻本質<br>價格：D+500<br>分類：輕甲<br>描述：顧名思義，這是一件可以消除魔法的服裝，但只有在角色穿上這件服裝後，纔會發揮出全部的效果，特別的這件衣服穿起來非常舒適，具有會更具外界溫度適當改變舒適度的能力。<br>盔甲防禦：3/3<br>盔甲屬性：<span class="tref" data-t="法術抗力" data-v="3" role="button" tabindex="0">法術抗力 3</span></p>
 <h3 id="s91-靈感視覺">靈感視覺</h3>
 <p>在你敏感範圍內的全部靈體，對你來說並非是隱形狀態，如同你獲得靈感視覺一般，並且你可以如常影響他們。</p>
 <h3 id="s92-能量反饋">能量反饋</h3>
 <p>當你受到心智系能量池效果的影響後，施展技能的目標需要再額外損失等於該能量的能量。即其花費 3 點魔力使用火球術攻擊你，無論其是否造成傷害，在火球術結算完畢後，其要再損失 3 點魔力。</p>
-<p>升級：花費 C+1000<br>盔甲防禦：5/5<br>盔甲屬性：【法術抗力 6 】</p>
+<p>升級：花費 C+1000<br>盔甲防禦：5/5<br>盔甲屬性：<span class="tref" data-t="法術抗力" data-v="6" role="button" tabindex="0">法術抗力 6</span></p>
 <h3 id="s93-能量吸收">能量吸收</h3>
 <p>當你受到心智系能量池效果影響時，其消耗的能量池每有 3 點，則你可以選擇你的 1 點通用能量池回覆 1 點能量。</p>
 <h3 id="s94-法術免疫">法術免疫</h3>
 <p>每場景一次，你可以選擇目標施展的一個 C 級以下以你爲目標或者範圍內包含你以心智系能量驅動的能力，技能，招式，該能力，招式，技能對你無效，持續一場景，這意味着你在該場景，針對該能力，技能，招式一直免疫。</p>
-<p>升級：花費 B+2000<br>盔甲防禦：7/7<br>盔甲屬性：【法術抗力 9 】</p>
+<p>升級：花費 B+2000<br>盔甲防禦：7/7<br>盔甲屬性：<span class="tref" data-t="法術抗力" data-v="9" role="button" tabindex="0">法術抗力 9</span></p>
 <h3 id="s95-能量反擊">能量反擊</h3>
 <p>當你受到心智系能量池效果的影響時，你可以以一個反射動作對施展技能的目標造成等於其消耗能量的無法避免的嚴重傷害。</p>
 <h3 id="s96-法術免疫">法術免疫</h3>
@@ -285,7 +294,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <p>維京勇士套裝<br>這是一套傳奇維京時代的勇士套裝，其再裝備上體現了非常明顯的時代特色，盔甲的要點則是簡捷輕便，並且其盔甲上的花紋和紋路明顯是要表達自己的強盜本色。<br>維京勇士套裝分爲 2 個部件，分別是佔據身體位的盔甲和佔據頭盔位的頭盔。</p>
 <h2 id="s105-維京勇士盔甲">維京勇士盔甲</h2>
-<p>本質：魔幻本質<br>價格：C+3000<br>分類：輕甲<br>描述：鎖鏈的上衣，綁腿，鎖鏈短褲，以及兩條交叉的皮帶。女性不要忘記經典的鎖甲乳罩。<br>盔甲防禦：8/7<br>盔甲屬性：【防彈】</p>
+<p>本質：魔幻本質<br>價格：C+3000<br>分類：輕甲<br>描述：鎖鏈的上衣，綁腿，鎖鏈短褲，以及兩條交叉的皮帶。女性不要忘記經典的鎖甲乳罩。<br>盔甲防禦：8/7<br>盔甲屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
 <h3 id="s106-維京戰士">維京戰士</h3>
 <p>穿戴者在防禦上獲得 2 點附加成功。由於其完美展示身體肌肉的獨特造型，穿戴者在風度上每有 1 個附加成功，就在防禦上獲得 +1 偏斜加值。</p>
 <h3 id="s107-殊死">殊死</h3>
@@ -303,7 +312,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <p>屠魔衛士套裝<br>這是一套用於傳承了野蠻人時代的戰甲與頭盔，其樣式和感覺完全一脈相承，但是其效果和作用卻已經遠遠增強。隨着戰爭的進行，野蠻人意識到邪惡的巫師纔是他們最終敵人，所以這套甲冑完全加強了這些能力。<br>屠魔衛士套裝分爲 2 個部件，分別是佔據身體位的盔甲和佔據頭盔位的頭盔。</p>
 <h2 id="s113-屠魔衛士盔甲">屠魔衛士盔甲</h2>
-<p>本質：魔幻本質<br>價格：B+5000<br>分類：輕甲<br>描述：盔甲多了鋼製的護甲片――以及在鎖甲乳罩上多了一塊小一圈的鋼乳罩。<br>盔甲防禦：11/10<br>盔甲屬性：【防能量武器】【法術抗力 6 】</p>
+<p>本質：魔幻本質<br>價格：B+5000<br>分類：輕甲<br>描述：盔甲多了鋼製的護甲片――以及在鎖甲乳罩上多了一塊小一圈的鋼乳罩。<br>盔甲防禦：11/10<br>盔甲屬性：<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="法術抗力" data-v="6" role="button" tabindex="0">法術抗力 6</span></p>
 <h3 id="s114-防護甲冑">防護甲冑</h3>
 <p>穿戴者在防禦上獲得 3 點附加成功。以及獲得 4 點全能量抗力。</p>
 <h3 id="s115-破軍">破軍</h3>
@@ -328,7 +337,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>如果穿戴屠魔衛士頭盔的勇士也同時穿戴屠魔衛士盔甲，穿戴者在每次攻擊時，可以選擇在防禦上承受減值，最多不超過盔甲防禦值，持續 1 輪，並在本次攻擊上獲得等量的 DP 加值，（如同衝鋒，可以與衝鋒疊加）</p>
 <hr>
 <h2 id="s125-天國鎧甲">天國鎧甲</h2>
-<p>本質：魔幻本質<br>價格：A+7000<br>分類：輕型鎧甲<br>描述：這件鍊甲是如此的光輝耀眼，以至於最深的黑夜都無法掩蓋它的光芒；同時它是如此的質地精良和輕便，以至於你將它穿在衣服下面時甚至也不會察覺其存在。<br>盔甲基本屬性：盔甲防禦 16/16<br>盔甲特殊屬性：【防彈】【防能量武器】【神兵】</p>
+<p>本質：魔幻本質<br>價格：A+7000<br>分類：輕型鎧甲<br>描述：這件鍊甲是如此的光輝耀眼，以至於最深的黑夜都無法掩蓋它的光芒；同時它是如此的質地精良和輕便，以至於你將它穿在衣服下面時甚至也不會察覺其存在。<br>盔甲基本屬性：盔甲防禦 16/16<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s126-光芒永耀">光芒永耀</h3>
 <p>天國鎧甲會均勻的照亮 60 米半徑的一切事物，並壓制此範圍內的一切黑暗效果。這會使得範圍內的任何潛行檢定承受 7 點成功數的減值。人物也可以以一個自由動作壓制此效果。</p>
 <h3 id="s127-輕甲守護">輕甲守護</h3>
@@ -345,7 +354,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>天國鎧甲的防禦在需要的時候可以視同爲偏斜防禦，這會使得其與其他偏斜防禦相覆蓋，但會免受破甲或某些無視盔甲的攻擊影響。</p>
 <hr>
 <h2 id="s133-維克納之袍">維克納之袍</h2>
-<p>本質：魔幻本質<br>價格：A+12000<br>分類：輕甲<br>描述：這件法袍雖然看起來是普通的亞麻布織物，但是爲巫妖之神維克納時所穿，浸透了史上最強法師之一的強大魔力。<br>盔甲基本屬性：無<br>盔甲特殊屬性：【防彈】【防能量武器】【神兵】</p>
+<p>本質：魔幻本質<br>價格：A+12000<br>分類：輕甲<br>描述：這件法袍雖然看起來是普通的亞麻布織物，但是爲巫妖之神維克納時所穿，浸透了史上最強法師之一的強大魔力。<br>盔甲基本屬性：無<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s134-魔法之袍">魔法之袍</h3>
 <p>這件盔甲不會爲穿戴者提供盔甲防禦，但是爲穿戴者提供 12 點力場防禦。</p>
 <h3 id="s135-魔抗之力">魔抗之力</h3>
@@ -368,7 +377,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>沒有影響。</p>
 <hr>
 <h2 id="s144-泰瑞爾的力量">泰瑞爾的力量</h2>
-<p>本質：魔幻本質<br>價格：AB+12000<br>分類：輕型鎧甲<br>前提：穿戴者道德值爲 8 以上<br>描述：這件甲冑屬於正義天使泰瑞爾，儘管看上去是一件威武雄壯的全身鎧甲，但是薄如蟬翼，輕如光明，完全沒有任何重量，穿戴者無論任何體格的人都可以穿戴這套甲冑而不會影響任何動作。<br>盔甲基本屬性：盔甲防禦爲 18/18<br>盔甲特殊屬性：【防彈】【防能量傷害】【神器】</p>
+<p>本質：魔幻本質<br>價格：AB+12000<br>分類：輕型鎧甲<br>前提：穿戴者道德值爲 8 以上<br>描述：這件甲冑屬於正義天使泰瑞爾，儘管看上去是一件威武雄壯的全身鎧甲，但是薄如蟬翼，輕如光明，完全沒有任何重量，穿戴者無論任何體格的人都可以穿戴這套甲冑而不會影響任何動作。<br>盔甲基本屬性：盔甲防禦爲 18/18<br>盔甲特殊屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>【防能量傷害】<span class="tref" data-t="神器" data-v="" role="button" tabindex="0">神器</span></p>
 <h3 id="s145-天使之力">天使之力</h3>
 <p>穿戴者可以以一個自由動作，將其中任意數量的部分轉換爲力場加值，持續到穿戴者的下一輪結束時。</p>
 <h3 id="s146-天國祝福">天國祝福</h3>
@@ -386,6 +395,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s152-光明之甲">光明之甲</h3>
 <p>穿戴者的所有攻擊獲得【光明】特性，若原本該攻擊就具備【光明】特性，則該攻擊檢定獲得 5 點附加成功加值。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

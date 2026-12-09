@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -56,6 +65,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：A+6000<br>動作：自由動作<br>能耗：7點查克拉<br>射程：無<br>目標：自身<br>範圍：無<br>持續：耐力/輪<br>描述：驚門，開！身上開始散發着黑紅色的霧氣。<br>效果：你只有處於景門的狀態下，纔可以開啓，開啓時，由於持續時間相同，沿用第六門開啓後剩餘的持續時間，開啓後，第六門的效果改爲如下：<br>啓動後，你的力量獲得16點速度加值，敏捷獲得16點速度加值。<br>你的基礎移動速度增加160米，並且你的先攻增加15點。<br>你的攻擊檢定獲得15DP速度加值，你的防禦獲得15點速度加值，對抗範圍傷害的反射豁免檢定獲得15DP速度加值。<br>你的近戰攻擊獲得相當於你傳奇力量*2的破甲。<br>你的近戰攻擊獲得等同於你傳奇敏捷的高速點數，並且你忽略相當於你傳奇敏捷的高速優勢。<br>你的近戰攻擊獲得A級措手不及能力。<br>你現在每輪額外獲得一個移動動作。<br>你免疫多次攻擊減值。<br>免疫擒抱，糾纏等任何影響你移動的效果，這視爲A級免疫效果。<br>你敏捷帶來的防禦附加成功不會被消耗，而是改爲每次受到攻擊時自動使用。<br>你的查克拉能量池現在每輪開始時自動回覆1點。<br>你現在可以在任何平面上移動，但是移動結束後必須站在可站立的物體上（例：牆面，樹幹，樹枝，水面），可以在移動時攻擊，攻擊後在移動。<br>此時，當你狀態結束時，你不可避免的受到開啓輪數的疲乏點數。並且當你處於狀態下時，你每輪受到5點不可避免的惡性傷害。</p>
 <h2 id="s9-第八門">第八門</h2>
 <p>價格：AA+8000<br>動作：自由動作<br>能耗：8點查克拉<br>射程：無<br>目標：自身<br>範圍：無<br>持續：耐力/輪<br>描述：死門，開！身上開始散發着綠色的霧氣。<br>效果：你只有處於景門的狀態下，纔可以開啓，開啓時，由於持續時間相同，沿用第六門開啓後剩餘的持續時間，開啓後，第六門的效果改爲如下：<br>啓動後，你的力量獲得20點速度加值，敏捷獲得20點速度加值。<br>你的基礎移動速度增加240米，並且你的先攻增加30點。<br>你的攻擊檢定獲得18DP速度加值，你的防禦獲得18點速度加值，對抗範圍傷害的反射豁免檢定獲得18DP速度加值。<br>你的近戰攻擊獲得相當於你傳奇力量*2的破甲。<br>你的近戰攻擊獲得等同於你傳奇敏捷的高速點數，並且你忽略相當於你傳奇敏捷的高速優勢。<br>你的近戰攻擊獲得S級措手不及能力。<br>你現在每輪額外獲得一個標準動作。<br>你免疫多次攻擊減值。<br>免疫擒抱，糾纏等任何影響你移動的效果，這視爲S級免疫效果。<br>你現在的防禦附加成功不會被消耗，而是改爲每次受到攻擊時自動使用。<br>你的查克拉能量池現在每輪開始時自動回覆1點。<br>你現在可以在任何平面上移動，但是移動結束後必須站在可站立的物體上（例：牆面，樹幹，樹枝，水面），可以在移動時攻擊，攻擊後在移動。<br>你現在當你衝鋒時，你可以將你的基礎防禦降低至0以下。<br>你現在的移動視爲傳送。<br>此時，當你狀態結束時，你不可避免的受到開啓輪數的疲乏點數並且不可避免的受到相當於你最大生命值的惡性傷害。並且當你處於狀態下時，你每輪受到5點不可避免的惡性傷害。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -70,7 +79,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s15-強化-天使降臨">強化 - 天使降臨</h3>
 <p>人物的血統更加適應天使的力量，他已經可以把更多的天使之力運用到戰鬥中去了。<br>但是純粹的強大力量反而讓人感覺不堪重負。現在，你在召喚天使降臨時，需要再消耗 1 點意志力，並且在天使降臨結束後，你受到的衝擊傷害變爲嚴重傷害。<br>在降臨時，人物的智力改爲增加 3 點內在加值，感知增加 2 點內在加值。<br>此時，人物可以使用邪眼，這使得人物可以看透靈魂，確定對方是否有罪。在人物的視野中，有罪者的頭頂會散發出紅色的光芒，罪行越大這種光芒就越強。消耗 1 點意志力啓動本能力，選擇視野內的一個目標，該目標受到不可避免的相當於沙利爾傳奇沉着 / 點精神束縛，直至人物切換目標或者結束本能力爲止。當人物結束變身時，邪眼當然地失去作用。</p>
 <h3 id="s16-天使祝福">天使祝福</h3>
-<p>每場景一次，當人物進行 雖然有違自己的立場甚至會造成威脅但是仍然堅持自己原則的行爲（比如一個以慈愛爲美德的人堅持放走可能對自己造成威脅敵人的孩子）時，你可以選擇以下 3 個效果中的一個：<br>1. 獲得 2 倍於血統等級的偏斜防禦直到場景結束。如果人物穿着盔甲，則盔甲特殊屬性額外獲得【防彈】【防能量武器】的特性，直至場景結束。<br>2. 你的攻擊額外獲得【神聖】屬性，並且如果你的攻擊已經具備【神聖】屬性，則其命中後，對目標額外造成相當於你血統等級的神聖傷害。同時你的武器傷害增加相當於血統等級的數值，直至場景結束。<br>3. 回覆等同於耐力值的衝擊傷害，或者一半的嚴重傷害，或者傳奇耐力點 / 惡性傷害。<br>而當人物進行任何意義上的不公正行爲時，沙利爾會剝奪天使降臨帶來的一切好處。直到他進行了一次持續 1 個小時以上的懺悔。</p>
+<p>每場景一次，當人物進行 雖然有違自己的立場甚至會造成威脅但是仍然堅持自己原則的行爲（比如一個以慈愛爲美德的人堅持放走可能對自己造成威脅敵人的孩子）時，你可以選擇以下 3 個效果中的一個：<br>1. 獲得 2 倍於血統等級的偏斜防禦直到場景結束。如果人物穿着盔甲，則盔甲特殊屬性額外獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>的特性，直至場景結束。<br>2. 你的攻擊額外獲得<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span>屬性，並且如果你的攻擊已經具備<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span>屬性，則其命中後，對目標額外造成相當於你血統等級的神聖傷害。同時你的武器傷害增加相當於血統等級的數值，直至場景結束。<br>3. 回覆等同於耐力值的衝擊傷害，或者一半的嚴重傷害，或者傳奇耐力點 / 惡性傷害。<br>而當人物進行任何意義上的不公正行爲時，沙利爾會剝奪天使降臨帶來的一切好處。直到他進行了一次持續 1 個小時以上的懺悔。</p>
 <h4 id="s17-默然">默然</h4>
 <p>人物從此不再受到士氣加值和士氣減值的影響。</p>
 <h4 id="s18-邪眼之力">邪眼之力</h4>
@@ -99,6 +108,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>在這個階段，一道明顯且無法去除的疤痕會從人物頭頂一直向下，將人物的身體分爲兩半。平時，雖然從外表上無法看出不同，但是稍微有些感知力的人都會明顯地感到分別。人物的左側無時不刻地散發出狂暴陰暗的混亂氣息，而右側則永遠是平靜安詳。<br>你在召喚天使降臨時，改爲消耗 7 點意志力。<br>在降臨時，人物兩側的區別變得異常明顯起來，左側的身軀會迸發出火焰和電光，如同翻騰的岩漿一般令人恐懼。而右側則散發出柔和的聖光，修復着被左側身軀破壞的世界。<br>人物獲得了來自月亮的全部知識。人物的智力改爲增加 8 點內在加值，感知改爲增加 8 點內在加值，沉着改爲增加 8 點內在加值。<br>任何以碰觸沙利爾的目標都會受到 7 點嚴重傷害，本傷害同時爲神聖傷害和褻瀆傷害，只有同時具備兩種抗力的方式纔可以減免本傷害。同時，人物使用天生武器進行的攻擊時，若成功命中，也必然會造成上述傷害。<br>由於人物的左右兩側身體是截然相反的兩種物質，所以人物可以以一個整輪動作，將雙手接觸到因爲物質湮滅而引發一場爆炸。範圍爲以人物爲中心，半徑爲耐力 / 公里，對範圍內的所有目標造成 77 點嚴重傷害，本傷害同時爲神聖傷害和褻瀆傷害，只有同時具備兩種抗力的方式纔可以減免本傷害，反射豁免，人物本身免疫本傷害，每次天使降臨只能使用一次。</p>
 <h3 id="s30-特別">特別</h3>
 <p>沙利爾是打開地獄大門的鑰匙，在某些涉及到天堂地獄的劇情中。散發出沙利爾氣息的 S 級人物有可能成爲兩個陣營的捕獲目標。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

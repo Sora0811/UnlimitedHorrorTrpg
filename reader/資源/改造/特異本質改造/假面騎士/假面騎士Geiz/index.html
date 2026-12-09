@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -43,7 +52,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s2-騎士武裝">騎士武裝</h2>
 <p>你獲得一個時空驅動器和Geiz駕馭表頭以作變身之用。變身時將Geiz駕馭表頭運轉到正面插在時空驅動器上，背後會浮現一個巨大的鐘表。此時將時空驅動器轉動180度，背後鐘錶會變四分五裂成騎士武裝呈現在使用者身上。這是一個移動動作。解除變身是個標準動作<br>變身音效爲“Rider Time！Kamen Rider Geiz！！”<br>在變身爲假面騎士時，你獲得3點全傷害吸收，並且你自動穿上一件鎧甲，屬性如下：</p>
 <h2 id="s3-假面騎士鎧甲">假面騎士鎧甲</h2>
-<p>分類：重甲<br>描述：變身後基本色調爲紅色，複眼的顏色爲金色日文字體蓋茨。<br>盔甲防禦：盔甲防禦12/12<br>盔甲屬性：【防彈】【防能量武器】【封閉3】【認主】</p>
+<p>分類：重甲<br>描述：變身後基本色調爲紅色，複眼的顏色爲金色日文字體蓋茨。<br>盔甲防禦：盔甲防禦12/12<br>盔甲屬性：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="3" role="button" tabindex="0">封閉 3</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h3 id="s4-喫癟">喫癟</h3>
 <p>每場景一次，當你在變身狀態下任一攻擊或即死效果將會把你的生命值嚴重打滿時，或者直接殺死你時，你可以免疫該次攻擊的傷害及其附帶的所有效果，之後你會從變身狀態解除被打飛並且在地上滾兩圈，仰面朝天表現顏藝。<br>假面騎士專屬裝備</p>
 <h2 id="s5-時間嚴斧-斧形態">時間嚴斧（斧形態）</h2>
@@ -55,7 +64,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s8-變形武器">變形武器</h3>
 <p>可以花費C+2000解鎖弓形態<br>解鎖後，可以切換爲弓模式（原文：ゆみモード/Yumi Mode）時的音效爲“You！Me！花費一個迅捷動作切換成切換爲弓形態：</p>
 <h2 id="s9-時間嚴斧-弓形態">時間嚴斧（弓形態）</h2>
-<p>分類：弓<br>前提：需求力量6<br>武器基本屬性：武器傷害6L，破甲6，破魔6，【9加骰】，基本射程300米。<br>武器特殊屬性：【能量武器】</p>
+<p>分類：弓<br>前提：需求力量6<br>武器基本屬性：武器傷害6L，破甲6，破魔6，【9加骰】，基本射程300米。<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span></p>
 <h3 id="s10-破靈">破靈</h3>
 <p>該可正常攻擊靈體/虛體。</p>
 <h3 id="s11-無箭弓">無箭弓</h3>
@@ -65,7 +74,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s13-變形武器">變形武器</h3>
 <p>在本狀態下，你可以花費一個迅捷動作切換成切換爲斧形態。切換成斧模式時的音效爲“Oh！No！”</p>
 <h2 id="s14-Faiz手機X">Faiz手機X</h2>
-<p>價格：C+1000<br>前提：需求力量6<br>分類：手槍<br>描述：從“電話駕馭表頭”變形爲手機與槍的可變多功能設備。<br>武器基本屬性：武器傷害6L，3破甲，3破魔，【9加骰】，基本射程200米<br>武器特殊屬性：【能量武器】【無限彈藥】【認主】</p>
+<p>價格：C+1000<br>前提：需求力量6<br>分類：手槍<br>描述：從“電話駕馭表頭”變形爲手機與槍的可變多功能設備。<br>武器基本屬性：武器傷害6L，3破甲，3破魔，【9加骰】，基本射程200米<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><span class="tref" data-t="無限彈藥" data-v="" role="button" tabindex="0">無限彈藥</span><span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span></p>
 <h3 id="s15-破靈手槍">破靈手槍</h3>
 <p>該手槍可正常攻擊靈體/虛體。</p>
 <h3 id="s16-子彈獨佔">子彈獨佔</h3>
@@ -137,7 +146,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s44-鋸片切斬">鋸片切斬</h3>
 <p>你獲得時間摺疊爪，鋸形態，這是一把武器，屬性如下：</p>
 <h2 id="s45-時間摺疊爪">時間摺疊爪</h2>
-<p>分類：重劍<br>武器基本屬性：武器傷害爲改造等級*4L，破魔12，【8加骰】，造成揮砍嚴重傷害。<br>武器特殊屬性：【魔法】【神兵】</p>
+<p>分類：重劍<br>武器基本屬性：武器傷害爲改造等級*4L，破魔12，【8加骰】，造成揮砍嚴重傷害。<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s46-接觸攻擊">接觸攻擊</h3>
 <p>使用這把武器進行攻擊時，本次攻擊獲得B級接觸攻擊特性。</p>
 <p>研發：你可以通過多鍛鍊來免受時間負荷帶來的壓力，花費59點XP，從此你不再收到時間負荷的影響。若你已經研發了“復活者沙漏疾風形態”的本效果，則本效果一同研發完成。</p>
@@ -153,7 +162,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s51-時間摺疊爪">時間摺疊爪</h3>
 <p>你獲得時間摺疊爪，拳套形態，這是一把武器，屬性如下：</p>
 <h2 id="s52-時間摺疊爪">時間摺疊爪</h2>
-<p>分類：拳套<br>武器基本屬性：提升你雙手天生武器傷害4L，提升破魔8點，【8加骰】<br>武器特殊屬性：【魔法】【神兵】</p>
+<p>分類：拳套<br>武器基本屬性：提升你雙手天生武器傷害4L，提升破魔8點，【8加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s53-接觸攻擊">接觸攻擊</h3>
 <p>使用這把武器使用雙手進行肉搏攻擊時，本次攻擊獲得B級接觸攻擊特性。</p>
 <p>研發：你可以通過多鍛鍊來免受時間負荷帶來的壓力，花費59點XP，從此你不再收到時間負荷的影響。若你已經研發了“復活者沙漏剛烈形態”的本效果，則本效果一同研發完成。</p>
@@ -165,7 +174,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>當你使用時間嚴斧（斧形態）時，你用力量+白刃+武器傷害進行一次白刃攻擊檢定，對觸及內所有敵對目標造成成功數點範圍揮砍嚴重傷害，目標反射豁免。並且可以進行一次白刃檢定，每有一點成功數使得受影響的目標的反射豁免失去1DP。</p>
 <h4 id="s57-時間嚴斧-弓形態">時間嚴斧（弓形態）</h4>
 <p>當你使用時間嚴斧（弓形態）時，你用力量+弓箭+武器傷害進行一次弓箭攻擊檢定，本次攻擊的射程改爲力量*10米，對一個目標造成成功數點傷害，並且本次攻擊的攻擊檢定獲得12DP能量加值，同時增加12點傷害上限。<br>Ghost Zakkuri Cutting</p>
-<p>價格：C+1000<br>前提：擁有時間嚴斧（斧形態）和Ghost駕馭表<br>動作：標準動作<br>能耗：無<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：將“Ghost駕馭表頭”裝填於“時間嚴斧”斧模式的插槽中並按動扳機後在“Finish Time！”的音效響起後伴隨着“Ghost！Zakkuri Cutting！”發動。浮現出Ghost的紋章的影像並纏繞橙色的火焰斬擊。<br>效果：你對目標用時間嚴斧（斧形態）進行一次近戰白刃攻擊，本次攻擊獲得【幽冥】特性，並且攻擊檢定獲得16DP招式加值，並且造成火焰嚴重傷害。</p>
+<p>價格：C+1000<br>前提：擁有時間嚴斧（斧形態）和Ghost駕馭表<br>動作：標準動作<br>能耗：無<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：將“Ghost駕馭表頭”裝填於“時間嚴斧”斧模式的插槽中並按動扳機後在“Finish Time！”的音效響起後伴隨着“Ghost！Zakkuri Cutting！”發動。浮現出Ghost的紋章的影像並纏繞橙色的火焰斬擊。<br>效果：你對目標用時間嚴斧（斧形態）進行一次近戰白刃攻擊，本次攻擊獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性，並且攻擊檢定獲得16DP招式加值，並且造成火焰嚴重傷害。</p>
 <h4 id="s58-Vortex-Time-Burst">Vortex Time Burst</h4>
 <p>前提：處於build裝甲變身狀態下<br>價格：C+1000<br>動作：標準動作<br>能耗：無<br>射程：力量*10米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：按動駕馭表頭上方的按鈕“Active Push”，再按下驅動器頂部按鈕“Ride On Ruser”，再次順時針360度轉動，在“Finish Time！”的音效響起後伴隨着“Vortex！Time Burst！”發動。以一次函數的圖表將對手束縛，以鑽頭將其打倒。<br>效果：你對目標進行一次敏捷+白刃檢定，本次檢定的成功數上限爲敏捷+白刃。然後對目標造成相當於成功數的糾纏點數，可以疊加，強韌豁免。<br>隨後，跳起來跳到函數的圖表上移動到敵對目標身邊使用鑽頭粉碎者對目標進行一次近戰白刃攻擊，造成鈍擊嚴重傷害。在技能結束後你回到技能開始前的位置。</p>
 <h4 id="s59-輝耀斧擊">輝耀斧擊</h4>
@@ -178,6 +187,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>前提：習得“復活者疾風形態”<br>價格：B+2000<br>動作：標準動作<br>能耗：3點意志力<br>射程：以你爲中心<br>目標：所有敵對目標<br>範圍：敏捷*10米爲半徑<br>持續：立即<br>描述：按壓“時間摺疊爪”爪模式後方的按鍵蓄能後再按壓“Jaclaw Trigger”伴隨着“利爪連斬！”的音效發動。高速運動並利用利爪的共鳴振動將敵人斬擊。 對範圍內所有敵人射出藍色光彈<br>效果：你用時間摺疊爪進行一次白刃攻擊檢定，對範圍內的目標造成成功數的穿刺嚴重傷害，本次攻擊的傷害上限增加12點，目標反射豁免。同時你進行一次白刃檢定，該次檢定每有一點成功數同時使目標的反射豁免失去1DP。<br>這兩次檢定你分別獲得12DP招式加值。</p>
 <h4 id="s63-百烈Time-Burst">百烈Time Burst</h4>
 <p>前提：習得“復活者疾風形態”<br>價格：C+2000<br>動作：標準動作<br>能耗：3點意志力<br>射程：敏捷*10米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：按動駕馭表頭上方的按鈕“Ride On Starter”，再按下驅動器頂部按鈕“Ride On Ruser”，再次順時針360度轉動，在“Finish Time！”的音效響起後伴隨着“百烈！Time Burst！”發動。放出飛踢；<br>效果：你對目標進行一次肉搏攻擊檢定，本次攻擊你可以用敏捷取代力量進行檢定和作爲傷害上限，同時本次攻擊無視目標12點防禦，由你選擇。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

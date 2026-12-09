@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -69,9 +78,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+2000<br>消耗：5 點念力<br>動作：整輪動作<br>射程：念力有效距離內<br>目標：所有目標<br>範圍：有效敏捷值 *5 米半徑<br>持續：專注，每輪消耗 5 點念力<br>描述：念力在空氣中劇烈地旋轉，引發巨大的旋渦，吞噬所有捲入其中的人。<br>效果：你對範圍內的目標造成相當於你有效力量值 *4 的範圍力場嚴重傷害，目標反射豁免。你進行智力 + 神祕學（塑能）檢定，每有 1 點成功數，則目標的反射檢定失去 1DP 。並且目標被龍捲風捲起，每輪開始時進行一次力量 + 運動（逃脫）檢定， DC 爲你檢定的成功數，若其失敗，則本輪無法移動，並在結束時再次受到龍捲風帶來的傷害。</p>
 <h3 id="s14-三眼族科技造物">三眼族科技造物</h3>
 <h4 id="s15-紅色神鷹">紅色神鷹</h4>
-<p>本質：魔幻本質<br>價格：C+1000<br>分類：長矛<br>前提：擁有三眼族血統。<br>體積：3<br>描述：這把長矛放出紅色光芒，一般人根本無法使用。<br>武器基本屬性：武器傷害 4L<em> 血統等級，破甲 2</em> 血統等級，破魔 2* 血統等級<br>武器特殊屬性：【魔法】【長柄武器】</p>
+<p>本質：魔幻本質<br>價格：C+1000<br>分類：長矛<br>前提：擁有三眼族血統。<br>體積：3<br>描述：這把長矛放出紅色光芒，一般人根本無法使用。<br>武器基本屬性：武器傷害 4L<em> 血統等級，破甲 2</em> 血統等級，破魔 2* 血統等級<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span></p>
 <h4 id="s16-增強">增強</h4>
-<p>血統爲 C 級時，武器特殊屬性獲得【幽冥】特性，血統爲 B 時，武器特殊屬性獲得【神兵】特性。</p>
+<p>血統爲 C 級時，武器特殊屬性獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性，血統爲 B 時，武器特殊屬性獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性。</p>
 <h4 id="s17-天空載具">天空載具</h4>
 <p>紅色神鷹可以如同載具一般載人在天空中自由飛行。紅色神鷹的飛行速度 300 米 * 血統等級 / 輪，視爲輕型載具，最大搭載兩個體積不超過 6 的單位。在駕駛紅色神鷹時，按照一般載具規則來判斷，紅色神鷹爲非封閉載具，可以直接攻擊駕駛員和乘客。</p>
 <h4 id="s18-念力投擲">念力投擲</h4>
@@ -98,7 +107,53 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s29-人工智能">人工智能</h4>
 <p>卡隆自我行動的時候擁有 6 點智力值， 6 點感知，相當於出力的力量值，相當於限界的敏捷值，肉搏、運動、槍械、調查爲 15 級，擁有戰鬥時需要的所有專業，只認識三眼族文字和語言。<br>形狀記憶陶瓷，卡隆擁有針對自己的特殊再生 10 ，每輪會恢復 10 點生命，被破壞的部分也會由打破後的碎片重新拼接恢復。<br>不死之軀的巨人，卡隆最可怕的武器並不是熱射線，而是不死之軀。卡隆由形狀記憶陶瓷打造，即便被打碎至數萬顆小石塊也不會輕易被破壞，這些石塊碎片會漂浮在空中等待恢復。當卡隆結構值被打到 0 的時候會破壞成無數的體積 1 以下的小石塊，這些石塊會以正常的再生速度進行再生，當卡隆的結構值恢復到滿的時候，纔可以重新投入戰鬥。只有數萬顆小石塊全部化爲灰燼纔可以徹底消滅卡隆。</p>
 <h3 id="s30-武器裝備">武器裝備</h3>
-<p>熱射線武器，卡隆每一根手指都可以放出可怕的熱射線武器，這是可怕的熱射線切割武器，可以輕鬆地切開大地。熱射線使用槍械技能，傷害 10L+3 附加成功，破甲 10 ， 9 加骰，額外忽略 10 點硬度，能量武器特性，基礎射程 3000 米，視爲無限彈藥。由於卡隆有十根手指，所以可以一齊發射，擁有【連射】【火力壓制】特性，對體型 10 以下的目標，每減少 1 體型攻擊減少 1DP 。被卡隆的熱射線消滅的物體會呈現高溫融化的效果。<br>天生武器，卡隆的手腳、頭、身體都可以當做天生武器進行戰鬥。天生武器傷害 10L ，破甲 10 ， 9 加骰，攻擊距離 10 米。對體型 10 以下的目標，每減少 1 體型攻擊減少 1DP 。卡隆用腳踩踏體積小於自己一半的目標時，除了造成正常傷害以外，還附帶一次碾壓效果。</p>
+<p>熱射線武器，卡隆每一根手指都可以放出可怕的熱射線武器，這是可怕的熱射線切割武器，可以輕鬆地切開大地。熱射線使用槍械技能，傷害 10L+3 附加成功，破甲 10 ， 9 加骰，額外忽略 10 點硬度，能量武器特性，基礎射程 3000 米，視爲無限彈藥。由於卡隆有十根手指，所以可以一齊發射，擁有<span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span><span class="tref" data-t="火力壓制" data-v="" role="button" tabindex="0">火力壓制</span>特性，對體型 10 以下的目標，每減少 1 體型攻擊減少 1DP 。被卡隆的熱射線消滅的物體會呈現高溫融化的效果。<br>天生武器，卡隆的手腳、頭、身體都可以當做天生武器進行戰鬥。天生武器傷害 10L ，破甲 10 ， 9 加骰，攻擊距離 10 米。對體型 10 以下的目標，每減少 1 體型攻擊減少 1DP 。卡隆用腳踩踏體積小於自己一半的目標時，除了造成正常傷害以外，還附帶一次碾壓效果。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

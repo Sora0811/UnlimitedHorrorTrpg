@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -56,11 +65,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>無論如何，現在你的集中值最少爲5點；並且你在本稱號D級選擇的技能再提升1級（最高提升至9級）。<br>當你處於“剋制狀態”下受到僅針對你一人的近戰攻擊後，若攻擊者位於你觸及範圍內，你可以花費一個反射動作以施法檢定或近戰白刃攻擊檢定來對攻擊者進行一次近戰攻擊，這稱之爲一次“反擊”，該次攻擊不會造成任何傷害，但若你的成功數高於目標該次攻擊的成功數，則攻擊者會陷入無助狀態，持續至其下輪行動開始前或受到1次攻擊爲止，取低者計算。</p>
 <h2 id="s9-D級黑暗殺手技能樹">D級黑暗殺手技能樹</h2>
 <p>居合</p>
-<p>價格：D+1000<br>動作：標準動作<br>能耗：無<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你揮刀疾斬，爆發出凌厲的劍氣襲向敵人。<br>效果：當你位於剋制狀態下時，你能夠花費標準動作進行一次近戰白刃攻擊，該次攻擊獲得【威猛】特性，觸及範圍提升等同於你當前集中值/2米，並且你每有5點集中值，你的武器體積便視作比原本要高1點，這不會影響你使用該武器（即你不會因該次攻擊中武器體積增加而承受器械減值，或是無法持用該武器。），該次攻擊結束後，你可以無需動作再次進入剋制狀態。<br>研發：你可以支付12XP進行研發，之後在該次攻擊命中後，目標需要通過一個DC爲你該次攻擊傷害值的力量+運動（平衡感）檢定，若其檢定未通過則會被垂直朝空中擊退差值*1米，若其因此被擊退的距離不低於其體積值且對方不具備任何懸浮與飛行能力，則會陷入浮空狀態，持續1輪。這在畫面效果上表現爲你在居合命中後追加了一枚幻影劍將敵方擊飛。<br>二連</p>
+<p>價格：D+1000<br>動作：標準動作<br>能耗：無<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你揮刀疾斬，爆發出凌厲的劍氣襲向敵人。<br>效果：當你位於剋制狀態下時，你能夠花費標準動作進行一次近戰白刃攻擊，該次攻擊獲得<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>特性，觸及範圍提升等同於你當前集中值/2米，並且你每有5點集中值，你的武器體積便視作比原本要高1點，這不會影響你使用該武器（即你不會因該次攻擊中武器體積增加而承受器械減值，或是無法持用該武器。），該次攻擊結束後，你可以無需動作再次進入剋制狀態。<br>研發：你可以支付12XP進行研發，之後在該次攻擊命中後，目標需要通過一個DC爲你該次攻擊傷害值的力量+運動（平衡感）檢定，若其檢定未通過則會被垂直朝空中擊退差值*1米，若其因此被擊退的距離不低於其體積值且對方不具備任何懸浮與飛行能力，則會陷入浮空狀態，持續1輪。這在畫面效果上表現爲你在居合命中後追加了一枚幻影劍將敵方擊飛。<br>二連</p>
 <p>價格：D+500<br>動作：標準動作<br>能耗：無<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：上砍下撩<br>效果：你對目標進行兩次近戰白刃攻擊，你在第二次近戰白刃攻擊中獲得4DP招式加值，並且第二次攻擊會使目標陷入D級措手不及狀態，這兩次近戰白刃攻擊共用一次攻擊的傷害上限。<br>研發：支付12XP進行研發，隨後你獲得本招式的一種新用法：<br>你可以花費標準動作選擇觸及範圍內任意名敵方目標並分別對其進行一次近戰白刃攻擊，隨後你可以無須動作進入剋制狀態；此外，當你位於空中施展本招式後，你能夠花費一個自由動作向上垂直移動不超過你體積*2米的距離。<br>重攆</p>
-<p>價格：D+500<br>動作：標準動作<br>能耗：無<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：高舉武器，勢大力沉的一記下劈。<br>效果：你對目標進行一次近戰白刃攻擊，在該次攻擊中你獲得等同於自身傳奇力量*2DP招式加值，你每有5點集中值，該次攻擊便增加2點【破甲】；此外，若目標位於空中，則其需要通過一次DC爲該次攻擊傷害值的力量+運動（平衡感）檢定，若其檢定未通過則會被向下垂直擊退差值的米數，若其在途中撞到障礙物，則如同從高空墜落一般計算墜落傷害。<br>研發：支付21XP進行研發，之後在你該次攻擊命中後，目標還需要通過一次DC爲你該次攻擊傷害值的力量+運動（平衡感）檢定，若檢定未通過則會受到差值的失速點數。<br>上挑</p>
+<p>價格：D+500<br>動作：標準動作<br>能耗：無<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：高舉武器，勢大力沉的一記下劈。<br>效果：你對目標進行一次近戰白刃攻擊，在該次攻擊中你獲得等同於自身傳奇力量*2DP招式加值，你每有5點集中值，該次攻擊便增加2點<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>；此外，若目標位於空中，則其需要通過一次DC爲該次攻擊傷害值的力量+運動（平衡感）檢定，若其檢定未通過則會被向下垂直擊退差值的米數，若其在途中撞到障礙物，則如同從高空墜落一般計算墜落傷害。<br>研發：支付21XP進行研發，之後在你該次攻擊命中後，目標還需要通過一次DC爲你該次攻擊傷害值的力量+運動（平衡感）檢定，若檢定未通過則會受到差值的失速點數。<br>上挑</p>
 <p>價格：D+1000<br>動作：標準動作<br>能耗：無<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：正前方一次有力的向上斬擊。<br>效果：你進行一次近戰白刃攻擊，在該次攻擊中，你每有2點集中值，你的武器體積便視作比原本高1點，這不會影響你使用該武器（即你不會因該次攻擊中武器體積增加而承受器械減值，或是無法持用該武器。）。<br>之後目標需要進行一次DC等同於你該次攻擊傷害值的力量+運動（平衡感）檢定，若對方體積大於你該次攻擊使用的武器體積，則對方還可以在該次檢定中獲得等同於其與你武器體積差值的附加成功，若其檢定未通過則會被挑飛至離地2米的空中，並且每有1點差值便會被額外挑飛1米，若目標不具備任何懸浮與飛行能力，則還會陷入浮空狀態1輪。<br>幻影劍主劍</p>
-<p>價格：D+500<br>動作：1個小時<br>能耗：無<br>射程：無<br>目標：見下<br>範圍：無<br>持續：永久<br>描述：無<br>效果：你選擇一把當前持握的，屬於你且擁有【認主】特性的武器，該武器分類必須包含“刀”或“劍”在內（即長劍、長刀、短劍等）。隨後你與該武器綁定，你同一時間只能以此法綁定一把武器，更換綁定的武器需要花費1個小時的時間。<br>綁定後，該武器會獲得【能量武器】特性，若武器已具備【能量武器】特性，則使其武器傷害提升1點。同時你能夠花費一個迅捷動作將該武器收入體內或從中取出，當武器收於體內時，其他單位無法用任何方式發現被你以此法收起的武器。<br>本稱號技能樹下提及的“幻影劍武器”傷害皆爲綁定武器的武器傷害。<br>飛馬踏燕</p>
+<p>價格：D+500<br>動作：1個小時<br>能耗：無<br>射程：無<br>目標：見下<br>範圍：無<br>持續：永久<br>描述：無<br>效果：你選擇一把當前持握的，屬於你且擁有<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性的武器，該武器分類必須包含“刀”或“劍”在內（即長劍、長刀、短劍等）。隨後你與該武器綁定，你同一時間只能以此法綁定一把武器，更換綁定的武器需要花費1個小時的時間。<br>綁定後，該武器會獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，若武器已具備<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，則使其武器傷害提升1點。同時你能夠花費一個迅捷動作將該武器收入體內或從中取出，當武器收於體內時，其他單位無法用任何方式發現被你以此法收起的武器。<br>本稱號技能樹下提及的“幻影劍武器”傷害皆爲綁定武器的武器傷害。<br>飛馬踏燕</p>
 <p>價格：D+1000<br>動作：被動<br>描述：無<br>效果：當你位於空中時，你每次進行近戰攻擊後都可以花費一個迅捷動作進行一次跳躍檢定，隨後移動不超過該次跳躍檢定成功數的米數。<br>此外，每回合一次，當你位於空中並且對處於“浮空”狀態的單位進行近戰攻擊時，若你該次近戰攻擊成功命中，其浮空狀態的持續時間增加1輪。</p>
 <h2 id="s10-C級黑暗殺手技能樹">C級黑暗殺手技能樹</h2>
 <p>疾走居合</p>
@@ -74,7 +83,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s12-幻影劍牽引">幻影劍牽引</h3>
 <p>你可以支付28XP進行研發，之後在該次攻擊命中後，你可以花費一個移動動作或是透支下一輪的移動動作，使自己瞬間移動至與目標鄰接的位置。</p>
 <h3 id="s13-幻影劍連射">幻影劍連射</h3>
-<p>若你擁有魔力池，則可以支付10XP進行研發，之後你每有1點傳奇智力，在施展該招式時便可以額外支付1點魔力，隨後使該次攻擊獲得等額的附加成功與【破魔】。</p>
+<p>若你擁有魔力池，則可以支付10XP進行研發，之後你每有1點傳奇智力，在施展該招式時便可以額外支付1點魔力，隨後使該次攻擊獲得等額的附加成功與<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>。</p>
 <h4 id="s14-次元斬">次元斬</h4>
 <p>價格：B+2000<br>動作：標準動作<br>能耗：無<br>射程：感知*20米<br>目標：見下<br>範圍：見下<br>持續：立即<br>描述：“don’t move”<br>效果：你只有處於剋制狀態下才能施展本招式。<br>你選擇射程範圍內的一點並進行一次近戰白刃攻擊檢定，你在該次檢定中獲得等同於你集中值的招式加值，隨後對以該點爲中心半徑等同於你當前集中值+5米範圍內所有敵人造成等同於你該次檢定成功數的力場嚴重傷害，受影響的單位以反射豁免。</p>
 <h5 id="s15-五月雨">五月雨</h5>
@@ -83,6 +92,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>前提：掌握次元斬<br>價格：B+2000<br>動作：被動<br>效果：每回合一次，當你集中值達到上限時，你可以無需動作消耗所有集中值，隨後施展一次次元斬，之後你可以無需動作進入剋制狀態。</p>
 <h6 id="s17-提升-剋制狀態">提升-剋制狀態</h6>
 <p>價格：B+2000<br>動作：被動<br>效果：當你通過本稱號B級的能力進行“反擊”時，無論你該次近戰攻擊檢定的成功數是否高於對方，僅針對該次攻擊，你還可以抵消對方等同於你這次近戰攻擊檢定成功數三分之一的成功數。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -78,7 +87,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>效果：進行一次施法檢定，與目標的意志檢定進行對抗，若目標失敗則承受差額的魅惑點數，該魅惑點數可疊加，可進入毀滅性後果。<br>特殊的，該法術只能對“人類”生效，這意味着其無法對任何改變了生物類型（包括但不限於黑暗生物、光明生物等）的目標起效，具體由ST裁定。</p>
 <p>研發：支付8XP，你可以在施展法術時改爲以施法檢定與目標的強韌檢定進行對抗，若目標失敗則承受差額的魅惑點數，該魅惑點數可疊加，可進入毀滅性後果。</p>
 <h6 id="s20-教授的次聲共鳴">教授的次聲共鳴</h6>
-<p>專業：塑能<br>威力值：4<br>價格：C+1000<br>動作：標準動作<br>能耗：3點魔力<br>成份：姿勢、語言<br>射程：智力*10米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：這是“教授的次聲共鳴”，依靠次聲共振來眩暈、擊傷甚至殺死敵人，特點在於穿透性極強，能穿透大部分能量型和元素型防禦層，不過難以奈何法術無效型、反魔法力場型防禦魔法。<br>效果：你以施法骰進行一次遠程攻擊檢定，造成等額的音波嚴重傷害，這次攻擊具有【破魔4】特性，並且會使敵人陷入措手不及，這被視爲一個B級措手不及的效果。</p>
+<p>專業：塑能<br>威力值：4<br>價格：C+1000<br>動作：標準動作<br>能耗：3點魔力<br>成份：姿勢、語言<br>射程：智力*10米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：這是“教授的次聲共鳴”，依靠次聲共振來眩暈、擊傷甚至殺死敵人，特點在於穿透性極強，能穿透大部分能量型和元素型防禦層，不過難以奈何法術無效型、反魔法力場型防禦魔法。<br>效果：你以施法骰進行一次遠程攻擊檢定，造成等額的音波嚴重傷害，這次攻擊具有<span class="tref" data-t="破魔" data-v="4" role="button" tabindex="0">破魔 4</span>特性，並且會使敵人陷入措手不及，這被視爲一個B級措手不及的效果。</p>
 <h6 id="s21-元素秩序">元素秩序</h6>
 <p>專業：塑能<br>威力值：4<br>價格：C+2000<br>動作：整輪動作<br>能耗：3點魔力<br>成份：姿勢、語言<br>射程：智力*10米<br>目標：多個物品<br>範圍：半徑10米的球型範圍<br>持續：成功數*1輪<br>描述：“這個魔法是基於元素的週期規律而來，本質上就是控制它們的電子交換，讓它們各歸其位，能夠有效地分解鍊金物品，魔法物品，人體和部分魔法等‘化合物’，本身化合態越不穩定的越容易被分解，只不過它的控制力是隨着魔法師本人等級的提升而提升，相當於‘元素支配者’海瑟薇閣下的傳奇魔法‘元素分解’的弱化版本……就叫“元素秩序”！”<br>效果：進行一次施法檢定，之後對範圍內所有不超過本法術等級的物品（包括你們自己和敵人正穿戴的物品，但不包括載具。）造成等同於本法術威力值一半（向下取整）的“裂解”點數，“裂解”點數不可疊加。<br>當“裂解”點數達到4/8/12/16/20點時，可使支線等級低於D/C/B/A/S級的物品暫時失去所有特性和特殊屬性。<br>若該物品被他人所持有，物品的持有者可以以一個意志檢定與你的施法檢定進行對抗，若其成功，則其身上的物品不受本法術影響。但無論如何，本法術只會使物品失去其特性和特殊屬性，不會使其失去基本屬性和用法。<br>該效果持續時間爲你施法檢定成功數*1輪。</p>
 <h6 id="s22-教授的關懷">教授的關懷</h6>
@@ -91,10 +100,56 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>專業：塑能<br>威力值：10<br>價格：A+6000<br>動作：整輪動作<br>能耗：7點魔力<br>成份：姿勢、語言<br>射程：智力*100米<br>目標：無<br>範圍：半徑300米的球形範圍<br>持續：立即<br>描述：一道難以描述的詛咒具化出了幽綠的形體，而在它的中央有一團翻滾的火球，將恐怖的能量風暴散發了出來。火球騰空，慢慢變成了一朵蘑菇雲升起。<br>效果：進行一次施法檢定，對範圍內的所有目標造成等同於成功數的火焰嚴重傷害和燃燒點數，分別以反射檢定抵消傷害和燃燒點數；<br>之後再進行一次施法檢定，對範圍內所有單位造成等同於成功數的腐蝕能量傷害和“毒素”點數，分別以強韌檢定抵消傷害和“毒素”點數，“毒素”點數效果等同於流血點數。<br>這視作兩次獨立的檢定，各自計算法術上限及附加成功數。</p>
 <h6 id="s25-永恆熾陽">永恆熾陽</h6>
 <p>專業：塑能<br>威力值：16<br>價格：S+10000<br>動作：標準動作<br>能耗：9點魔力<br>成份：姿勢、語言<br>射程：智力*500米<br>目標：無<br>範圍：半徑1000米的球形範圍<br>持續：立即<br>描述：<br>《論運動物體的電動力學以及質能方程》<br>“這篇論文是以相對性原理和光速不變原理爲依據的，對此，我規定如下……”<br>“E=mc^2。”<br>“簡單的說，，質量就是能量，能量就是質量，時間就是空間，空間就是時間！”<br>施法者施展法術時，會覺得他像身處星空之中，旁邊的物質世界褪去了所有外在的概念，但是他能“看見”電子在軌道上躍遷，不時接受和發射光子，質子和中子在強作用力下組成原子核……一點點光芒幽深冰冷，散發出靜靜流淌的味道。然後“操縱它們”，將關於聚變的知識、工業原理等一一回想，投影成不同的法術構造模型。<br>然後回過神來，深吸一口氣，眼前似乎還殘存着那種直接深入物質內部的感覺，於是左手伸出，銀白閃耀，在空中畫着莫名的軌跡，似乎在操縱着一個個粒子，操縱着整個世界！<br>張開嘴巴，就像好幾年沒有說過話一樣，乾澀沙啞：<br>“永恆熾陽！”<br>遠處的人能看到光芒爆發之地，升起了一朵奇怪的橘紅“蘑菇”雲它是如此之大，幾乎遮蔽了半個天空。<br>一道道衝擊波向外散發，捲起煙塵，讓“蘑菇”顯得頭重腳輕，非常怪異。</p>
-<p>效果：進行一次施法檢定，對範圍內的所有單位造成等同於成功數的光能惡性傷害，該傷害無法豁免，但可以被傷害減免、吸收、抵消、忽略能力所抵消，同時具備【神聖】【幽冥】特性。</p>
+<p>效果：進行一次施法檢定，對範圍內的所有單位造成等同於成功數的光能惡性傷害，該傷害無法豁免，但可以被傷害減免、吸收、抵消、忽略能力所抵消，同時具備<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
 <h6 id="s26-陽電子炮">陽電子炮</h6>
 <p>專業：塑能<br>威力值：16<br>價格：S+10000<br>動作：標準動作<br>能耗：9點魔力<br>成份：姿勢、語言<br>射程：智力*100米<br>目標：一個目標<br>範圍：無<br>持續：見效果<br>描述：反粒子與粒子相對，它們組成的反物質則與物質相對，兩者一旦相遇就會碰撞湮滅，釋放出恐怖的能量，根據質能公式，這種反應的能量釋放率是遠遠超過了聚變，以至於很少重量的反物質就能產生極其誇張的毀滅效果，而讓整個世界一起湮滅也用不了多少反物質。<br>所以，基於這種原理的“陽電子炮”（準確說是反物質炮）絕對是路西恩最強的單體攻擊魔法，並且能夠在面對大部分防禦層時，連防禦帶本人一起“湮滅”。<br>施法者念出冗長繁複的咒文，左手之外，彷彿有漆黑的磁場呈現，它扭曲着、束縛着，使得空間隱隱有詭祕的波動感。無數莫名之物匯聚，不再是銀白的電光，而是火焰似的電流，它們相互交纏，變成了一道纏繞着火焰的電光長蛇，如同粗大的激光般對着敵人急射而出。<br>“爲什麼？”<br>“爲什麼會這樣？”<br>“聖詠所居然加入了連鎖湮滅之中！”<br>“防禦層本身也在給這個魔法增添威力！”<br>“這個魔法太變態了！<br>By-某條觀看到這道法術初見殺的三階傳奇雜魚</p>
 <p>效果：你以施法骰進行一次遠程攻擊檢定，該次檢定獲得等同於對方所有類型的防禦加值的增強加值，造成等同於成功數的光能嚴重傷害。<br>同時，針對該目標，該法術還會造成等同於“解除魔法”的效果，但該法術可以解除任意本質的暫時和永久效果，你每以此法解除一個效果，便能在上述遠程攻擊檢定中額外獲得等同於該效果支線等級（D1C3B5A7S9）的增強加值。<br>特殊的，基於時間和空間效果的防禦能躲開這道法術（如星體禁錮）。因爲這是一道無法影響其他位面的法術。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

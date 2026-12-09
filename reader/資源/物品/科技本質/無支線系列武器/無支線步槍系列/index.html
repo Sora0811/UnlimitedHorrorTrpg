@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -41,53 +50,53 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h1 id="s1-無支線步槍系列">無支線步槍系列</h1>
 <hr>
 <h2 id="s2-來福槍-狙擊步槍">來福槍 / 狙擊步槍</h2>
-<p>本質：科技本質<br>價格：100<br>分類：步槍<br>體積：3<br>前提：需求力量 3<br>武器基本屬性：武器傷害 5L ，基本射程 200 米，裝彈量 5+1<br>武器特殊屬性：【雙手】</p>
+<p>本質：科技本質<br>價格：100<br>分類：步槍<br>體積：3<br>前提：需求力量 3<br>武器基本屬性：武器傷害 5L ，基本射程 200 米，裝彈量 5+1<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span></p>
 <h3 id="s3-彈藥">彈藥</h3>
 <p>彈藥使用步槍彈。</p>
 <hr>
 <h2 id="s4-aur-重突擊步槍">aur 重突擊步槍</h2>
-<p>本質：科技本質<br>價格：300<br>分類：步槍<br>前提：需求力量 3<br>體積：3<br>武器基本屬性：武器傷害 4L ，基本射程 150 米，裝彈量 20+1<br>武器特殊屬性：【雙手】【連射】</p>
+<p>本質：科技本質<br>價格：300<br>分類：步槍<br>前提：需求力量 3<br>體積：3<br>武器基本屬性：武器傷害 4L ，基本射程 150 米，裝彈量 20+1<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span></p>
 <h3 id="s5-彈藥">彈藥</h3>
 <p>彈藥需要步槍彈。</p>
 <hr>
 <h2 id="s6-自動步槍">自動步槍</h2>
-<p>本質：科技本質<br>價格：350<br>分類：步槍<br>體積：2<br>前提：需求力量 3<br>武器基本屬性：武器傷害 3L ，破甲 1 ，基本射程 150 米，裝彈量 30<br>武器特殊屬性：【雙手】【短點射】【長點射】【連射】</p>
+<p>本質：科技本質<br>價格：350<br>分類：步槍<br>體積：2<br>前提：需求力量 3<br>武器基本屬性：武器傷害 3L ，破甲 1 ，基本射程 150 米，裝彈量 30<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="短點射" data-v="" role="button" tabindex="0">短點射</span><span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span><span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span></p>
 <h3 id="s7-彈藥">彈藥</h3>
 <p>彈藥使用步槍彈。</p>
 <h3 id="s8-榴彈補全">榴彈補全</h3>
-<p>你可以如常購買榴彈發射器，然後安裝到本武器上，安裝後本武器需求的力量爲兩者之和，體積爲兩者之和。然後你可以同時使用本武器和榴彈發射器，但榴彈發射器傷害 -1 ，失去【短點射】【長點射】【支架】特性，並且射程減半。</p>
+<p>你可以如常購買榴彈發射器，然後安裝到本武器上，安裝後本武器需求的力量爲兩者之和，體積爲兩者之和。然後你可以同時使用本武器和榴彈發射器，但榴彈發射器傷害 -1 ，失去<span class="tref" data-t="短點射" data-v="" role="button" tabindex="0">短點射</span><span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span><span class="tref" data-t="支架" data-v="" role="button" tabindex="0">支架</span>特性，並且射程減半。</p>
 <hr>
 <h2 id="s9-Lambert-無後座力步槍">Lambert 無後座力步槍</h2>
-<p>本質：科技本質<br>價格：400<br>分類：步槍<br>前提：需求力量 2<br>體積：2<br>武器基本屬性：武器傷害 4L ，【 9 加骰】，基本射程 50 米，裝彈量 30+1<br>武器特殊屬性：【雙手】【連射】</p>
+<p>本質：科技本質<br>價格：400<br>分類：步槍<br>前提：需求力量 2<br>體積：2<br>武器基本屬性：武器傷害 4L ，【 9 加骰】，基本射程 50 米，裝彈量 30+1<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span></p>
 <h3 id="s10-彈藥">彈藥</h3>
 <p>彈藥需要步槍彈。</p>
 <hr>
 <h2 id="s11-死亡騎士-SKULL-5">死亡騎士 (SKULL-5)</h2>
-<p>本質：科技本質<br>價格：400<br>分類：步槍<br>前提：需求力量 3 體積： 3<br>描述：使用 24 發 5.56mm 特殊子彈裝填的死亡騎士 (SKULL-5) 。以咆哮怒焰 (M14EBR) 爲主體進行了強化改造，加裝瞄準鏡增加了遠程打擊的穩定性。研究機構投資開發的特殊彈頭不僅對殭屍具超強的貫穿力及致命傷害，對人類同樣有着恐怖的傷害力。<br>武器基本屬性：武器傷害 4L ，破甲 4 ，基本射程 200 米，裝彈量 24<br>武器特殊屬性：【雙手】</p>
+<p>本質：科技本質<br>價格：400<br>分類：步槍<br>前提：需求力量 3 體積： 3<br>描述：使用 24 發 5.56mm 特殊子彈裝填的死亡騎士 (SKULL-5) 。以咆哮怒焰 (M14EBR) 爲主體進行了強化改造，加裝瞄準鏡增加了遠程打擊的穩定性。研究機構投資開發的特殊彈頭不僅對殭屍具超強的貫穿力及致命傷害，對人類同樣有着恐怖的傷害力。<br>武器基本屬性：武器傷害 4L ，破甲 4 ，基本射程 200 米，裝彈量 24<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span></p>
 <h3 id="s12-彈藥">彈藥</h3>
 <p>彈藥使用步槍彈。</p>
 <hr>
 <p>Park52/Morretisr 狙擊槍</p>
-<p>本質：科技本質<br>價格：500<br>分類：步槍<br>前提：需求力量 3<br>體積：3<br>武器基本屬性：武器傷害 5L ，破甲 2 ，基本射程 500 米，裝彈量 5+1<br>武器特殊屬性：【雙手】</p>
+<p>本質：科技本質<br>價格：500<br>分類：步槍<br>前提：需求力量 3<br>體積：3<br>武器基本屬性：武器傷害 5L ，破甲 2 ，基本射程 500 米，裝彈量 5+1<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span></p>
 <h3 id="s13-彈藥">彈藥</h3>
 <p>彈藥需要步槍彈。</p>
 <h3 id="s14-狙擊運算裝置">狙擊運算裝置</h3>
 <p>自動運算並調整偏差，同時穩定槍口。額外具有“高精度光學瞄準鏡”的效果。</p>
 <hr>
 <h2 id="s15-巨蟒之牙">巨蟒之牙</h2>
-<p>本質：科技本質<br>價格：600<br>分類：步槍<br>前提：需求力量 3<br>體積：3<br>描述：作爲狂蟒之吻 M24 的改進型，巨蟒之牙 XM2010 使用 5 發強化型 7.62mm 口徑子彈裝填。不僅各項性能上較狂蟒之吻 M24 有所突破，而且改進型的彈藥更是大大的強化了中遠距離上的威力。<br>武器基本屬性：武器傷害 5L ，破甲 3 ，基本射程 1200 米，裝彈量 4+1<br>武器特殊屬性：【雙手】</p>
+<p>本質：科技本質<br>價格：600<br>分類：步槍<br>前提：需求力量 3<br>體積：3<br>描述：作爲狂蟒之吻 M24 的改進型，巨蟒之牙 XM2010 使用 5 發強化型 7.62mm 口徑子彈裝填。不僅各項性能上較狂蟒之吻 M24 有所突破，而且改進型的彈藥更是大大的強化了中遠距離上的威力。<br>武器基本屬性：武器傷害 5L ，破甲 3 ，基本射程 1200 米，裝彈量 4+1<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span></p>
 <h3 id="s16-彈藥">彈藥</h3>
 <p>彈藥使用步槍彈。</p>
 <hr>
 <h2 id="s17-反器材步槍">反器材步槍</h2>
-<p>本質：科技本質<br>價格：800<br>分類：步槍<br>體積：3<br>前提：需求力量 4<br>武器基本屬性：武器傷害 6L ，破甲 2 ，基本射程 400 米，裝彈量 10+1<br>武器特殊屬性：【雙手】</p>
+<p>本質：科技本質<br>價格：800<br>分類：步槍<br>體積：3<br>前提：需求力量 4<br>武器基本屬性：武器傷害 6L ，破甲 2 ，基本射程 400 米，裝彈量 10+1<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span></p>
 <h3 id="s18-彈藥">彈藥</h3>
 <p>彈藥使用步槍彈。</p>
 <h3 id="s19-穿甲">穿甲</h3>
-<p>使用本武器攻擊沒有裝甲值，盔甲防禦，盾牌防禦和天生防禦的目標時，本武器獲得【貫穿】特性。</p>
+<p>使用本武器攻擊沒有裝甲值，盔甲防禦，盾牌防禦和天生防禦的目標時，本武器獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性。</p>
 <hr>
 <h2 id="s20-Zeller-重狙擊步槍">Zeller 重狙擊步槍</h2>
-<p>本質：科技本質<br>價格：800<br>分類：步槍<br>前提：需求力量 4<br>體積：4<br>武器基本屬性：武器傷害 6L ，破甲 4 ，基本射程 250 米，裝彈量 3+1<br>武器特殊屬性：【雙手】</p>
+<p>本質：科技本質<br>價格：800<br>分類：步槍<br>前提：需求力量 4<br>體積：4<br>武器基本屬性：武器傷害 6L ，破甲 4 ，基本射程 250 米，裝彈量 3+1<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span></p>
 <h3 id="s21-彈藥">彈藥</h3>
 <p>彈藥需要步槍彈。</p>
 <h3 id="s22-狙擊運算裝置">狙擊運算裝置</h3>
@@ -96,7 +105,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s23-聲光抑制器">聲光抑制器</h3>
 <hr>
 <h2 id="s24-Koengi-反器材步槍">Koengi 反器材步槍</h2>
-<p>本質：科技本質<br>價格：1000<br>分類：步槍<br>前提：需求力量 4<br>體積：4<br>武器基本屬性：武器傷害 5L ，基本射程 500 米，裝彈量 1<br>武器特殊屬性：【雙手】【貫穿】</p>
+<p>本質：科技本質<br>價格：1000<br>分類：步槍<br>前提：需求力量 4<br>體積：4<br>武器基本屬性：武器傷害 5L ，基本射程 500 米，裝彈量 1<br>武器特殊屬性：<span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span></p>
 <h3 id="s25-彈藥">彈藥</h3>
 <p>彈藥需要步槍彈。</p>
 <h3 id="s26-狙擊運算裝置">狙擊運算裝置</h3>
@@ -114,7 +123,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s31-步槍基本武器屬性">步槍基本武器屬性</h3>
 <p>武器傷害 4L ，破甲 2 ，基本射程 150 米，裝彈量 60</p>
 <h3 id="s32-步槍特殊武器屬性">步槍特殊武器屬性</h3>
-<p>【短點射】【長點射】</p>
+<p><span class="tref" data-t="短點射" data-v="" role="button" tabindex="0">短點射</span><span class="tref" data-t="長點射" data-v="" role="button" tabindex="0">長點射</span></p>
 <h3 id="s33-電鋸基本武器屬性">電鋸基本武器屬性</h3>
 <p>武器傷害 4L ，【 9 加骰】</p>
 <h3 id="s34-電鋸特殊武器屬性">電鋸特殊武器屬性</h3>
@@ -133,6 +142,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s40-摔絆">摔絆</h3>
 <p>對於體積超過的目標你可以進行一次槍械摔絆攻擊，本次攻擊爲接觸攻擊，若命中，則你以敏捷 + 槍械進行擒抱檢定，目標力量 / 敏捷取高 + 運動（逃脫）進行對抗。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

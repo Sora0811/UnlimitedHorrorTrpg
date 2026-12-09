@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -42,9 +51,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>事象兵器<br>爲了對抗黑獸、魔女 Nine 開發的武裝型魔道書。有着通常的武器無法比擬的性能。<br>爲了生產出來需要大量的靈魂、在第一次魔道大戰中犧牲的數百萬的人類的靈魂爲素材而製作的。在暗黑大戰期間魔女 Nine 利用這莫大的犧牲（ Cost ）才製作出來九個。<br>使用者基本上都是爲了追求強大的術式的人，精神力弱小的人就會被事象兵器的意識所侵食 · 破壞，所以說只有擁有堅定意志的持有者纔不會被事象兵器所控制。<br>每一件事象兵器都是獨一無二的存在，因此一個團隊內無法存在兩件相同的事象兵器。<br>如果無特殊描述，事象兵器的技能不能使用其本身以外的武器發動。</p>
 <hr>
 <h2 id="s2-魔銃-ベルヴェルク-貝伯克">魔銃 · ベルヴェルク（貝伯克）</h2>
-<p>本質：魔幻本質<br>價格：C+1000<br>分類：手槍（概念武裝）<br>描述：二銃白色的雙槍，亦是將持有者情感壓制住的限制器。<br>武器基本屬性：武器傷害 6L ，基本射程 50 米<br>武器特殊屬性：【能量武器】【無限子彈】</p>
+<p>本質：魔幻本質<br>價格：C+1000<br>分類：手槍（概念武裝）<br>描述：二銃白色的雙槍，亦是將持有者情感壓制住的限制器。<br>武器基本屬性：武器傷害 6L ，基本射程 50 米<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>【無限子彈】</p>
 <h3 id="s3-概念武裝">概念武裝</h3>
-<p>本武器獲得【認主】特性，並且需要時你可以以一個自由動作直接在拿在手上。</p>
+<p>本武器獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性，並且需要時你可以以一個自由動作直接在拿在手上。</p>
 <h3 id="s4-對虛靈武器">對虛靈武器</h3>
 <p>使用本武器可以正常攻擊靈體和虛體。</p>
 <h3 id="s5-成對">成對</h3>
@@ -54,9 +63,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s7-情感抑制">情感抑制</h3>
 <p>持有者免疫亢奮，沮喪以及恐懼帶來的一切效果。</p>
 <p>技能樹：開啓貝伯克技能樹，該技能樹中的所有能力必須持有本武器才能使用。<br>術式強化（ OverDrive ） - 【零銃 ?Sleipnir （斯雷普尼爾）】</p>
-<p>價格：A+4000<br>分類：手槍（概念武裝）<br>前提：擁有魔銃 · ベルヴェルク（貝伯克）<br>描述：強化後獲得可以對遠離自己的空間發動術式的機能。<br>武器基本屬性：武器傷害 14L ，高速 12 ，【 8 加骰】【貫穿】<br>武器特殊屬性：【能量武器】【無限子彈】</p>
+<p>價格：A+4000<br>分類：手槍（概念武裝）<br>前提：擁有魔銃 · ベルヴェルク（貝伯克）<br>描述：強化後獲得可以對遠離自己的空間發動術式的機能。<br>武器基本屬性：武器傷害 14L ，高速 12 ，【 8 加骰】<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span><br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>【無限子彈】</p>
 <h3 id="s8-概念武裝">概念武裝</h3>
-<p>本武器獲得【認主】特性，並且需要時你可以以一個自由動作直接在拿在手上。</p>
+<p>本武器獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性，並且需要時你可以以一個自由動作直接在拿在手上。</p>
 <h3 id="s9-對虛靈武器">對虛靈武器</h3>
 <p>使用本武器可以正常攻擊靈體和虛體。</p>
 <h3 id="s10-成對">成對</h3>
@@ -70,11 +79,11 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>技能樹：開啓貝伯克技能樹，該技能樹中的所有能力必須持有本武器才能使用。</p>
 <h3 id="s14-貝伯克技能樹">貝伯克技能樹</h3>
 <h4 id="s15-壹式-CHAIN-REVOLVER-連鎖左輪">壹式 ·CHAIN REVOLVER （連鎖左輪）</h4>
-<p>價格：500<br>效果：被動 - “貝伯克”獲得【連射】特性，同時使用該武器進行連射時，不會受到連射減值。</p>
+<p>價格：500<br>效果：被動 - “貝伯克”獲得<span class="tref" data-t="連射" data-v="" role="button" tabindex="0">連射</span>特性，同時使用該武器進行連射時，不會受到連射減值。</p>
 <h4 id="s16-貳式-BLUE-TRIGGER-厄運扳機">貳式 ·BLUE TRIGGER （厄運扳機）</h4>
 <p>價格：D+500<br>效果：當你使用本武器發動攻擊時，你以意念清空左輪的彈夾並只留下一顆子彈，隨後自動轉動輪盤。投擲一個 1D6 ，若結果爲 6 ，則本次攻擊若命中則額外造成 6 點嚴重純能量傷害。若不是 6 則本次攻擊自動失敗。同時，你每在敏捷上有 1 點附加成功，則本檢定的結果增加 1 點，視爲額外添加了一顆子彈。</p>
 <h4 id="s17-參式-SPRING-RAID-空氣衝擊">參式 ·SPRING RAID （空氣衝擊）</h4>
-<p>價格：C+1000<br>效果：被動 - 當你使用本武器發動攻擊時，若成功造成傷害，則對目標造成等額的眩暈傷害，強韌豁免。並且“貝伯克”獲得【擊飛】特性。</p>
+<p>價格：C+1000<br>效果：被動 - 當你使用本武器發動攻擊時，若成功造成傷害，則對目標造成等額的眩暈傷害，強韌豁免。並且“貝伯克”獲得<span class="tref" data-t="擊飛" data-v="" role="button" tabindex="0">擊飛</span>特性。</p>
 <h4 id="s18-伍式-ASSAULT-THROGH-強襲鐵山靠">伍式 ·ASSAULT THROGH （強襲鐵山靠）</h4>
 <p>價格：C+2000<br>效果：這個技能只能對距離在持有者近戰觸及內的單位使用，使用一個標準動作，進行一次關鍵屬性爲敏捷 + 肉搏的近戰接觸攻擊檢定，若成功命中，則你可以立即進行一次槍械攻擊，在這次射擊中失去所有高速加值，而改爲增加等量的破甲，並且目標視爲受到 B 級措手不及效果的影響。</p>
 <h4 id="s19-陸式-FLASH-HIDER-閃光華爾茲">陸式 ·FLASH HIDER （閃光華爾茲）</h4>
@@ -86,6 +95,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+2000<br>效果：在進行一次槍械遠程攻擊後，立即花費一個迅捷動作引爆彈藥，這會造成強烈的爆炸。以命中點爲中心，半徑敏捷值 *2 米的範圍內造成相當於你武器傷害 + 槍械技能附加成功的範圍傷害。除命中的目標外，所有目標反射豁免。</p>
 <h4 id="s22-拾漆式-Chamber-shot-全彈爆發">拾漆式 ·Chamber shot （全彈爆發）</h4>
 <p>價格：B+4000<br>效果：花費一個標準動作，選擇一個在攻擊範圍內大小不超過敏捷 / 米的圓形區域，使用雙槍各對範圍內進行一次遠程槍械攻擊檢定，成功數會轉化爲兩次範圍傷害，範圍內的單位需進行兩次單獨的反射檢定來分別豁免兩次傷害，且第二次傷害的豁免檢定會受到等同第一次傷害的減值。此外兩次豁免都會受到等同持有者槍械高速的減值。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

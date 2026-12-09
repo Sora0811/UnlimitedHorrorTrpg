@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -55,7 +64,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s8-B-級">B 級</h2>
 <p>價格：B+4000<br>技能樹：開啓 B 級南鬥聖拳技能樹<br>特性：南鬥奧義（三特性），碎裂拳<br>描述：流派大師。<br>特殊：無</p>
 <h3 id="s9-南鬥奧義">南鬥奧義</h3>
-<p>你的天生武器獲得【精金】特性，效果等同於精金武器材質改造效果，並且在使用肉搏攻擊，攻擊敵人時可以將超出目標對應防禦的破甲或高速轉化爲等值的 DP 。或者你可以在肉搏攻擊檢定中主動承受 DP 減值，來獲得相應的破甲或高速效果。</p>
+<p>你的天生武器獲得<span class="tref" data-t="精金" data-v="" role="button" tabindex="0">精金</span>特性，效果等同於精金武器材質改造效果，並且在使用肉搏攻擊，攻擊敵人時可以將超出目標對應防禦的破甲或高速轉化爲等值的 DP 。或者你可以在肉搏攻擊檢定中主動承受 DP 減值，來獲得相應的破甲或高速效果。</p>
 <h3 id="s10-碎裂拳">碎裂拳</h3>
 <p>你的南鬥聖拳已達大成境界，隨意的攻擊都可使對方粉碎破裂。你使用肉搏攻擊造成傷害時，你可以將其中 X 點嚴重傷害轉化爲惡性傷害（ X 爲你的天生武器傷害）。</p>
 <h2 id="s11-A-級">A 級</h2>
@@ -137,7 +146,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s48-五車波砕拳">五車波砕拳</h6>
 <p>價格：C + 1 000<br>動作：標準動作<br>能耗：3點氣<br>射程：無<br>目標：自身<br>範圍：無<br>持續：5輪<br>描述：如海一般剛柔並濟的拳法，可發出如波濤般的攻勢。<br>效果：啓動後，你的所有攻擊獲得 8DP招式加值，你的防禦獲得8點招式加值。並且你的體積增加2點，這會改變你的數據。<br>增幅：當你攻擊時，每額外消耗1點氣，你的攻擊檢定再獲得2點招式加值，最多消耗3點氣。<br>增幅：當你受到攻擊時，每額外消耗1點氣，你的防禦再獲得2點招式加值，最多消耗3點氣。<br>特殊：若爲慈母星的人造人，且名字中含有“海”字（哪怕五個人都有“海”字，也只有一個人可以獲得本效果）的人購買，則只需D+500.</p>
 <h6 id="s49-奧義-撃壁背水掌">奧義—— 撃壁背水掌</h6>
-<p>價格：C + 1 000<br>動作：標準動作<br>能耗：3點氣<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：並不是五車拳原版拳法，而是雲之修無常的我流拳法。<br>效果：你對目標進行一次近戰肉搏攻擊，本次攻擊獲得8DP招式加值，並且獲得【眩暈】特性。若成功造成傷害，則對目標造成相當於你傳奇力量/點耐力傷害，可以降低爲0.<br>特殊：若爲慈母星的人造人，且名字中含有“雲”字（哪怕五個人都有“雲”字，也只有一個人可以獲得本效果）的人購買，則只需D+500.<br>每個奧義每場景只能使用一次。</p>
+<p>價格：C + 1 000<br>動作：標準動作<br>能耗：3點氣<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：並不是五車拳原版拳法，而是雲之修無常的我流拳法。<br>效果：你對目標進行一次近戰肉搏攻擊，本次攻擊獲得8DP招式加值，並且獲得<span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>特性。若成功造成傷害，則對目標造成相當於你傳奇力量/點耐力傷害，可以降低爲0.<br>特殊：若爲慈母星的人造人，且名字中含有“雲”字（哪怕五個人都有“雲”字，也只有一個人可以獲得本效果）的人購買，則只需D+500.<br>每個奧義每場景只能使用一次。</p>
 <h6 id="s50-奧義-聖帝十字陵">奧義——聖帝十字陵</h6>
 <p>價格：C+1000<br>動作：標準動作<br>能耗：3點氣<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：將星爲了紀念師傅而建造的陵墓，讓你的對手以生命爲代價完成它。<br>效果：你發動本能力時 ， 若 高喊“爲這聖帝十字陵蓋上最後一塊石頭吧！”則接下來所有的數字增加1點。<br>啓動後， 目標頭頂正上方會掉下塊邊長2米的金字塔型石塊。目標若躲避，則受到7點不可避免的精神束縛點數。若目標不躲避，則目標進行力量檢定，DC爲19，若其失敗，則受到差值的墜落物傷害。<br>無論目標選擇躲避還是不躲避，你手中立即出現一個短矛，武器傷害4L，破甲4L，你立即對其進行一次遠程投擲攻擊。</p>
 <h6 id="s51-奧義-南鬥獄屠拳">奧義——南鬥獄屠拳</h6>
@@ -149,10 +158,10 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s54-奧義-誘幻掌">奧義——誘幻掌</h6>
 <p>價格：C+1000<br>消耗：3點氣<br>動作：整輪動作<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：以華麗的外表掩蓋殺招的奧義。<br>效果：你對目標進行一次肉搏攻擊，本次攻擊具有 C 級措手不及效果。本次攻擊若成功命中，則你可以立即對相同目標再發動一次肉搏攻擊，這次攻擊獲得B級措手不及效果，這是2次攻擊。<br>每個奧義每場景只能使用一次。</p>
 <h6 id="s55-奧義-南鬥雷震掌">奧義——南鬥雷震掌</h6>
-<p>價格：C + 1 000<br>動作：標準動作<br>能耗：3點氣<br>射程：力量 *10 米<br>目標：見下<br>範圍：無<br>持續：立即<br>描述：少有的以氣殺傷招。以單手插進地面，斜向放出巨大氣柱。<br>效果：你必須與目標同時處於同一個固定平面纔可以發動 （如牆壁，地面等），你對目標進行一次肉搏攻擊，本次攻擊無視目標格擋。你獲得【眩暈】特性，同時，你發動攻擊時，本次攻擊檢定每有1點附加成功，則可以轉換爲4DP完美加值。</p>
+<p>價格：C + 1 000<br>動作：標準動作<br>能耗：3點氣<br>射程：力量 *10 米<br>目標：見下<br>範圍：無<br>持續：立即<br>描述：少有的以氣殺傷招。以單手插進地面，斜向放出巨大氣柱。<br>效果：你必須與目標同時處於同一個固定平面纔可以發動 （如牆壁，地面等），你對目標進行一次肉搏攻擊，本次攻擊無視目標格擋。你獲得<span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>特性，同時，你發動攻擊時，本次攻擊檢定每有1點附加成功，則可以轉換爲4DP完美加值。</p>
 <h6 id="s56-奧義-天翔十字鳳">奧義——天翔十字鳳</h6>
 <p>價格：C+1000<br>消耗：3點氣<br>動作：標準動作<br>射程：見下<br>目標：一個目標<br>範圍：無<br>持續：見下<br>描述：賭上帝王驕傲的不敗之拳。側重防禦的奧義，一般來說，不會飛的生物在空中難以改變身型，但對翱翔與天際的羽翼，任誰都無法擊破！<br>效果：你選擇一個目標，然後進行一個跳躍檢定來到目標身邊，此時你的氣會形成金色的鳳凰型來掩護你，你的防禦獲得6點力場防禦，持續1輪。<br>此時 ， 若你成功通過跳躍使目標在你的肉搏觸及範圍內 ， 則你可以立即對其進行一次肉搏攻擊檢定 ， 本次攻擊你獲得 12DP招式加值，你在攻擊前的一瞬間消失，接着以鳳凰之姿斬殺對手。你進行敏捷+運動檢定，目標進行沉着+求生檢定，若你成功，則目標陷入B級措手不及。<br>每個奧義每場景只能使用一次。</p>
-<p>研發：當本稱號處於B級時，你可以花費13XP習得“奧義——彷翔十字鳳”，鳳凰即使沒有翅膀也能飛翔。<br>當你雙腿受到肢體防礙、糾纏或任何可以降低跳躍鑑定的情況下才可使用本奧義，摩以雙手撐地跳起，在空中翻轉時將用於防禦的氣纏繞在身上，對敵人進行衝撞殺傷。此時，你的攻擊再獲得6DP招式加值，並且本次攻擊獲得【眩暈】特性。</p>
+<p>研發：當本稱號處於B級時，你可以花費13XP習得“奧義——彷翔十字鳳”，鳳凰即使沒有翅膀也能飛翔。<br>當你雙腿受到肢體防礙、糾纏或任何可以降低跳躍鑑定的情況下才可使用本奧義，摩以雙手撐地跳起，在空中翻轉時將用於防禦的氣纏繞在身上，對敵人進行衝撞殺傷。此時，你的攻擊再獲得6DP招式加值，並且本次攻擊獲得<span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>特性。</p>
 <h6 id="s57-南鬥烈腳斬陣">南鬥烈腳斬陣</h6>
 <p>價格：C+1000<br>動作：標準動作<br>能耗：3 點氣<br>射程：無<br>目標：所有敵對目標<br>範圍：10 倍觸及範圍<br>持續：立即<br>描述：雙手倒立用腳大範圍攻擊敵人的招數。<br>效果：你可以對範圍內所有敵對目標分別進行一次肉搏攻擊。</p>
 <h6 id="s58-南鬥無音拳">南鬥無音拳</h6>
@@ -173,16 +182,62 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s66-義烈腳空舞">義烈腳空舞</h6>
 <p>價格：B+2000<br>動作：整輪動作<br>能耗：5 點氣<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：南鬥白鷺拳的真髓，向後倒立，再以手爲軸迴旋連續攻擊對方。<br>效果：對目標發動一次肉搏攻擊，若成功造成傷害，那麼可以立即發動第二次肉搏攻擊，並且第二次攻擊檢定獲得2點附加成功，若第二次肉搏攻擊成功造成傷害，那麼可以再發動第三次肉搏攻擊，並且第三次攻擊獲得4點附加成功，以此類推。<br>第二次攻擊時，目標進行反射豁免檢定，目標每有1點成功數，則可以豁免1點第二次攻擊的傷害，第三次攻擊時，目標繼續進行反射豁免檢定，將第二次和本次相加，豁免第三次的傷害，以此類推。</p>
 <h6 id="s67-極星十字拳">極星十字拳</h6>
-<p>價格：B+2000<br>動作：標準動作<br>能耗：5 點氣<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：本招沒有任何架勢，只是以神速拉近敵我距離再施以十字手刀斬擊。<br>效果：你 對目標進行兩次肉搏攻擊，取其中較好的結果，若成功命中，則額外造成相當於你天生武器傷害值的惡性傷害。<br>研發：當本稱號處於A級時，你花費23XP習得“南鬥爆星波”，在空中以極星十字拳的架勢對敵人放射出十字衝擊波， 此時你的射程變爲力量 *5米，並且本次肉搏攻擊獲得【能量武器】特性。</p>
+<p>價格：B+2000<br>動作：標準動作<br>能耗：5 點氣<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：本招沒有任何架勢，只是以神速拉近敵我距離再施以十字手刀斬擊。<br>效果：你 對目標進行兩次肉搏攻擊，取其中較好的結果，若成功命中，則額外造成相當於你天生武器傷害值的惡性傷害。<br>研發：當本稱號處於A級時，你花費23XP習得“南鬥爆星波”，在空中以極星十字拳的架勢對敵人放射出十字衝擊波， 此時你的射程變爲力量 *5米，並且本次肉搏攻擊獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性。</p>
 <h6 id="s68-奧義-南十字星狙擊術">奧義——南十字星狙擊術</h6>
 <p>價格：B+2000<br>動作：標準動作<br>能耗：5點氣<br>射程：見下<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：來自北方的男人該隱-比查使用的狙擊術，連射四發，在對方腹、雙肩、頭上打出南鬥十字印。<br>效果：使用一把不可連射也不可單發的槍械進行槍械遠程攻擊，一次性消耗4發子彈，本次攻擊獲得12DP招式加值以及4點附加成功。若成功造成傷害，則對目標造成相當於傷害值的不良點數。這些點數按劇痛點數，雙臂肢體妨礙點數和眩暈點數順序逐點分配。本能力造成的不良點數可以疊加，不可豁免。<br>每個奧義每場景只能使用一次。</p>
 <h3 id="s69-A級南鬥聖拳技能樹">A級南鬥聖拳技能樹</h3>
 <h4 id="s70-南鬥虎破龍">南鬥虎破龍</h4>
 <p>價格：A + 4 000<br>動作：整輪動作<br>能耗：7 點氣<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：擺出聖極輪架勢，接着攻擊對方的假死穴。<br>效果：你對目標進行一次肉搏攻擊，本次攻擊不造成傷害。若成功命中，則目標進行一次 DC 爲你肉搏攻擊檢定結果的強韌豁免，若目標對抗失敗，那麼目標將進入假死狀態（全部生命體徵消失，類似“冰凝丹”）。假死狀態將持續 24 小時，持續期間再次受到本技能打擊或受到傷害，那麼假死狀態自動解除。在假死狀態持續期間，未能通過 DC12 的智力 + 醫學檢定的單位會認爲目標以死亡。<br>特殊：南鬥虎擊龍與北斗龍擊虎視視爲同一招式可以互相解除。</p>
 <h5 id="s71-南鬥鳳凰拳">南鬥鳳凰拳</h5>
-<p>價格：A+4000<br>動作：被動<br>效果：現在你天生武器（掌）進行攻擊時，傷害類型可以選擇揮砍傷害。你的耐力相關檢定獲得相當於你稱號等級12DP修行加值。你的生命值額外增加相當於你稱號等級/點。你的天生防禦再額外增加6點，並且獲得【防彈】【防能量武器】特性，你免疫【8加骰】。你免疫針對自身的特殊部位攻擊，這個效果在目標對你進行過一次部位攻擊，並且通過 DC 爲 你耐力值 的智力 + 醫學（診斷）檢定後，此特性對通過檢定目標永久失效。</p>
+<p>價格：A+4000<br>動作：被動<br>效果：現在你天生武器（掌）進行攻擊時，傷害類型可以選擇揮砍傷害。你的耐力相關檢定獲得相當於你稱號等級12DP修行加值。你的生命值額外增加相當於你稱號等級/點。你的天生防禦再額外增加6點，並且獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性，你免疫【8加骰】。你免疫針對自身的特殊部位攻擊，這個效果在目標對你進行過一次部位攻擊，並且通過 DC 爲 你耐力值 的智力 + 醫學（診斷）檢定後，此特性對通過檢定目標永久失效。</p>
 <h6 id="s72-究極奧義-斷己相殺拳">究極奧義 - 斷己相殺拳</h6>
 <p>價格：A+4000<br>動作：標準動作<br>能耗：見效果<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：完全放棄防禦，把全部的鬥志和氣魄都壓在 [ 殺 ] 上的奪命拳，南鬥共通的究極奧義。<br>效果：針對你選定的目標，將使對方立即擁有一個回合，此回合內目標必須向你進行攻擊，無法進行任何逃避相關動作也無法攻擊其他目標，對方此回合造成的傷害將在你的回合結束時生效，此時你處於免疫控制的狀態下，這視爲S級免疫，並且將你從當前的控制類能力中解放（如定身，沉默，擒抱，封印，放逐，肢體妨害不良點數，劇痛點數等，由你選擇解除）。目標額外回合結束後，你立即對目標進行一次肉搏攻擊，並且你可以在此次攻擊中消耗你當前擁有的全部氣，每消耗 1 點氣則此次攻擊檢定 獲得 1DP完美加值，每消耗2點氣則此次攻擊的傷害上限增加 1點 ，每消耗 3 點氣則此次攻擊的天生武器傷害增加 1點 ，每消耗4點氣此次攻擊檢定獲得 1 點附加成功，每消耗5點氣此次攻擊中的1點傷害上升爲惡性傷害（若原本爲惡性傷害，則額外再造成1點惡性傷害），此次攻擊結束後立即結束回合並結算傷害。<br>每個奧義每場景只能使用一次。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -46,6 +55,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>你可以花費自由動作選擇一名位於你敏感範圍內的單位，之後你可以向其詢問一個答案爲“是”或“否”的問題（目標不需要聽到你的問題亦可生效，但是你一定要親口說出來，這意味着這是一個基於語言發動的能力），這個問題不能是目標的計劃或打算（如“你明天會不會開團”，“你在兩小時後會不會咕咕”等，具體由ST裁定），只能是已發生的事實（如“你有沒有鴿過我的團”，“你是不是女裝大佬。”等）。之後你就可以“看到”答案――這個答案以使用者能理解的方式漂浮在目標身邊，只有你能夠看見，這個答案必然爲“是”或“否”，不會有曖昧的回答，如果你的問題會造成曖昧的回答，則視爲該次你沒有使用本能力，這個能力不會給你任何加值或對目標和環境造成任何影響。它只會讓你知道你問題的答案。這是一個C級影響心靈的效果。<br>本能力與“黑與白的裁決”公佔使用次數，每天最多可以使用不超過你互動系傳奇屬性之和+1/次。</p>
 <h3 id="s4-黑與白的裁決">黑與白的裁決</h3>
 <p>你可以花費自由動作選擇一名位於你敏感範圍內的單位，之後你可以向其詢問一個問題，你不能提出任何會造成曖昧的回答的答案，否則會視作你該次沒有使用本能力。你可以得到該問題的答案（目標不需要聽到你的問題亦可生效，但是你一定要親口說出來，這意味着這是一個基於語言發動的能力），這個問題不能是目標的計劃或打算（如“你明天會不會開團”，“你在兩小時後會不會咕咕”等，具體由ST裁定），只能是已發生的事實（如“你有沒有鴿過我的團”，“你是不是女裝大佬。”等）。之後你就可以“看到”答案――這個答案以使用者能理解的方式漂浮在目標身邊，只有你能夠看見，但是你所能獲得的答案最多隻有20個字，如果超過20個字，那麼只會顯示前20個字，你在使用本瞳術的能力時可以選擇額外消耗任意次使用次數，每額外消耗1次使用次數便可以使答案多顯示20字，你必須在使用該次能力前選擇你總共要消耗的次數。這是一個C級影響心靈的效果。<br>本能力與“是與非的判別”公佔使用次數，每天最多可以使用不超過你互動系傳奇屬性之和+1/次。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

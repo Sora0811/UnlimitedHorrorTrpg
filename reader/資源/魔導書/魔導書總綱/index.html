@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -54,7 +63,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>獲得一個 D 級專有法術。</p>
 <h3 id="s8-物品本質">物品本質</h3>
 <p>你可以用一個移動動作將其化爲流動發亮的咒術文字，融入體內，也可以用同樣的時間和方式將其召喚出來。當你施展專有法術或者施展本施法者體系下成分中包括“書本”“姿勢”“材料”的法術時，必須持有本書。書視爲生命值 5* 魔導書等級的物品，攻擊書需要承受 5 點特定部位減值，如果被擊碎，它會在 1D10 天后復原。並且魔導書無法通過經驗升級。</p>
-<p>認主：獲得【認主】特性，並且本書所有後續強化獲得本特性。</p>
+<p>認主：獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性，並且本書所有後續強化獲得本特性。</p>
 <h3 id="s9-施法者">施法者</h3>
 <p>你獲得相當於魔導書等級的施法者等級。</p>
 <h3 id="s10-獨佔">獨佔</h3>
@@ -86,6 +95,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s23-鬼械神">鬼械神</h3>
 <p>對於沒有寫明特殊能力的魔導書，可以視爲 S 級能力是鬼械神。<br>鬼械神<br>一些 S 級的魔導書，可以動用最強的力量：召喚鬼械神。這會消耗你 27 點魔力。<br>這些高達 50 米的鋼鐵身軀，是以無數魔法文字構成的 “ 公式 ” ，用純能量編織而成，平時被化成語言，壓縮、封印在魔導書之中，需要的時候，可以快速在魔法陣中展開，化爲實體。<br>在召喚時，魔導書會呈現 “ 詠唱形態 ”―― 變成數以百計的發亮書頁，浮游在空中，以數條互不干涉的環形軌跡圍繞術者飛旋 ―― 然後以它爲中心，以術式重構物質，將機體組合成型。這需要 2 整輪時間。在 “ 詠唱形態 ” 下的魔導書，就是魔法師和鬼械神之間的中介，然後，魔導書、魔法師、鬼械神三者就形成了三位一體的形態。構成鬼械神基本結構的字禱子，會用魔法文字描繪出多重螺旋，將編碼刻入星界，構成意義，超越可知的領域。在整個構成形態時，法師無法移動，也無法格擋，必須保持專注狀態，但法術的咒力圈會自動保護施法者的身體，在這個過程中，施法者獲得 30 點力場性質的偏斜防禦，獲得 10/- 的 DR 和 10 點能量傷害吸收。<br>這是由超越人類智慧與邏輯的世界展開的干涉，在凡間顯現的奇蹟，將沒有血液的鋼鐵，轉化爲熾熱的刃金。因此，鬼械神的攻擊並不單是鋼鐵軀體的打擊，更是在星界之中，以光速飛馳的咒文，對靈魂根源的攻擊，對存在定義的破壞，這使得它可以正常攻擊靈體和虛體，而不會受到任何減值。由於本身是魔法的產物，使得它不會受到 “ 科技物品無效 ” 的限制，也能正常攻擊 “ 免疫科技武器 ” 的生物，即使被摧毀，除非是遇到對存在定義或者更高級的概念的攻擊，它也只會消散成基礎的魔法符文，在一天後可以再度召喚。每臺鬼械神在裝備上都有不同之處，但基本的力量相差彷彿。<br>它們普遍高達 50 米左右，體積都爲 100 ，力量等於你智力的一半（向下取整），敏捷爲 10 ，並且由於體型的影響，它們的力量增加 32 點體型加值，天生防禦增加 64 點（加上原有的天生防禦爲 10 點，一共爲 74 點防禦，不過由於體型影響的減值，導致它並沒有防禦上的閃避加值），且由於巨大的體型而減少 16 點命中。它們沒有心智和社交屬性。<br>鬼械神視爲極超巨型的魔法構裝體，生命值等於 100+ 你的決心， DR X/ 神兵與 DR （ X-10 ） /- ， X 爲你的決心值， DR 最低不會低於 0 。構成鬼械神的精密魔法系統會自動修復，每輪恢復 10 點生命。它不會被造成衝擊和惡性傷害，並擁有構裝體的免疫特性。<br>它們的白刃技能和肉搏技能等同於你的同類技能，或者你的神祕學等級，取低者。當符合要求的時候，它們也可以使用你擁有的，以魔力爲能量池的招式。你可以花費 B+5000 加裝特殊的動力轉換爐，以魔力轉化其他能量，籍此以推動需要其他能量才能施展的招式，但這視爲自創技能，每一個招式都要花費額外的經驗來學習。<br>駕馭這種超越凡俗的存在，會付出極大的代價，會急劇消耗你的魔力和意志力，在成型之後，每維持一輪，都會消耗 5 點魔力和 1 點意志，這魔力不能由魔導書支付，因爲召喚鬼械神的時候魔導書便已經付出了大量的魔力，將這力量引到現世。在啓動鬼械神的狀態下將意志消耗完時，會直接死亡。你可以用一個移動動作讓鬼械神還原爲魔法文字。<br>你必須以極度專注的意志與力量，操縱它的每一個細微的動作，所以鬼械神的每一次攻擊和施法，都會消耗你的 1 點意志。<br>操縱鬼械神時，你可以正常施展你所擁有的法術，並且法術會自動受到【超魔：增遠】和【超魔：擴展】，以及【超魔：增壓】的影響。當你施展召喚武器或者盔甲的魔導書法術時，武器和盔甲會自動變爲適應鬼械神體型的大小（如果它有相應的肢體可以握持武器或者穿戴盔甲）。如果你持有神兵，那麼在魔法的作用下，神兵也會自動成爲相應體積的武器。武器的傷害會隨着體積的增加而增加 20 點，但只有對和鬼械神同等體積的目標戰鬥時，才能發揮全部威力，目標的體積每減少 10 個級別，傷害就減少 1 點。（鬼械神的肢體在肉搏時視爲傷害 20 的武器，造成嚴重傷害，同樣會隨着目標的體積減小而減少傷害）</p>
 <p>請注意：魔導書必須花費分數和支線購買，不得以XP購買，同時也無法以任何形式製作。（哪怕你擁有魔幻物品製作，甚至是可以製作神器）</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

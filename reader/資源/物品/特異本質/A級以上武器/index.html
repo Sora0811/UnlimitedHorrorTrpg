@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -52,14 +61,14 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <h2 id="s6-芙墮落">芙墮落</h2>
 <p>本質：特異本質<br>價格：A+8000<br>分類：彎刀<br>體積：3<br>描述：純星煌式武裝是指利用特別的萬應礦（萬應精晶）爲核心所打造的煌式武裝，不只具備普通煌式武裝無法望其項背的能源量，還發現具備類似「魔女」、「魔術師」之類的特殊能力。不過相對的，要使用也相當困難。不同的使用者，純星煌式武裝能引發多少能量也大不相同。 據說武器本身會帶有類似意識的東西，還會挑選使用者。衡量使用者的資格與否的指標爲適應率。<br>星導館學園擁有的純星煌式武裝之一，爲銀河新開發的日本刀型純星煌式武裝。外形上大小比雛丸長上不少，有二尺四寸五分左右。能力是『劍氣存儲』，刀收在鞘中越久，吸收使用者力量越多，其威力和斬味也越優秀。因爲這份力量本身就有缺點，所以並不會造成其他方面負擔。理論上，能夠存儲的劍氣並無界限。但一旦存儲過多的劍氣，使用者就會難以控 制。但是 芙墮落 只要一出鞘劍氣就要從零開始積攢，需與其他武器配合。</p>
-<p>武器基礎屬性：武器傷害16L，12破甲，12破魔，【8加骰】 武器特殊屬性：【魔法】【神兵】 純星煌武裝： 芙墮落 極少數的萬應精晶作爲核心的武器，有着極強的武器強度與星辰力適應性，對星辰力的增幅效果十分顯著。你現在在進行任何消耗星辰力的行動時，會額外獲得24DP器械加值。</p>
+<p>武器基礎屬性：武器傷害16L，12破甲，12破魔，【8加骰】 武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span> 純星煌武裝： 芙墮落 極少數的萬應精晶作爲核心的武器，有着極強的武器強度與星辰力適應性，對星辰力的增幅效果十分顯著。你現在在進行任何消耗星辰力的行動時，會額外獲得24DP器械加值。</p>
 <h3 id="s7-劍氣儲存">劍氣儲存</h3>
 <p>在收入刀鞘之後，可以吸收使用者的力量來儲存在其中，儲存的力量並無界限，但是注入的力量越多，“ 芙墮落 ”會愈加難以控制，因此， 你最多注入不超過傳奇沉着/次力量 。在需要時，你可以將所有的劍氣都釋放而出，製造出巨大的破壞力。每天一次，你花費30分鐘時間用於爲“ 芙墮落 ”注入力量，你進行一次敏捷+白刃的檢定，消耗檢定成功數/點星辰力並往“ 芙墮落”內注入所消耗星辰力等額的力量。每場景第一次你拔出“芙墮落”進行近戰白刃攻擊時，你此次白刃攻擊獲得儲存力量等額/點DP能量加值，這次攻擊如常受到傷害上限的影響。攻擊結束後，“芙墮落”需要重新注入劍氣才能發動這一能力。</p>
 <h3 id="s8-斬味逆刃">斬味逆刃</h3>
 <p>你每一次的運用星辰力，都會使“ 芙墮落 ”更加的陵勁淬礪，吸收了你越來越多的力量，新發於硎的“ 芙墮落 ”迫不及待想要展現它的傾世鋒芒。你每次消耗星辰力進行近戰白刃攻擊併成功造成傷害時，都會累積此次消耗星辰力/點“斬味”層數，這是一個特殊的刻度，最大不超過你敏捷值/點，當你消耗星辰力進行近戰白刃攻擊時，你可以立即清空 “芙墮落” 的“斬味”層數，並使你本次近戰白刃攻擊檢定獲得等同“斬味”層數/點DP速度加值和高速效果。</p>
 <hr>
 <h2 id="s9-黑暗的正義">黑暗的正義</h2>
-<p>本質：特異本質<br>價格：A+8000<br>分類：長劍<br>體積：3<br>描述：爲神所行之事，皆爲正義，即持此劍皆爲聖徒，所做所行皆爲神明應許之事，行走在正確的道路上。持有者將獲得聖徒身份，所行一切事，不再被人間的道德所指責，而將讚許你所行之路，皆爲正義，因爲這是神明所應許之事，因你即是正義，同時你必須儘自己所能弘揚黑暗，打擊光明。<br>武器基本屬性：武器傷害0L<br>武器特殊屬性：【黑暗】【神兵】</p>
+<p>本質：特異本質<br>價格：A+8000<br>分類：長劍<br>體積：3<br>描述：爲神所行之事，皆爲正義，即持此劍皆爲聖徒，所做所行皆爲神明應許之事，行走在正確的道路上。持有者將獲得聖徒身份，所行一切事，不再被人間的道德所指責，而將讚許你所行之路，皆爲正義，因爲這是神明所應許之事，因你即是正義，同時你必須儘自己所能弘揚黑暗，打擊光明。<br>武器基本屬性：武器傷害0L<br>武器特殊屬性：【黑暗】<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s10-聖徒">聖徒</h3>
 <p>持用本武器的單位將獲得對“暗之主宰”的信仰導向，這意味着兌換了具信仰導向或是不兼容任何信仰導向的強化後將無法以任何方式使用和獲得本武器帶來的一切好處。<br>當你使用本武器殺死一名具光明生物特性或是位於光明陣營（例如奇幻世界觀中信仰光明神的教皇等，具體可由ST裁定）時，你可以花費一個迅捷動作進行一次操控+交際（說服）檢定，隨後所有目睹你殺死該單位的不具備任何信仰導向目標都需要通過一次堅定立場檢定進行對抗，若其對抗失敗，則會立刻永久獲得對“暗之主宰”的信仰導向，這在畫面效果上表現爲受影響者立刻高呼聖子的聖號“先天淨暗隨化影界念法主”。</p>
 <h3 id="s11-聖者之刃">聖者之刃</h3>
@@ -71,9 +80,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <h2 id="s14-忒勒斯托之矛">忒勒斯托之矛</h2>
 <p>本質：特異本質<br>價格：AB+12000<br>分類：長矛<br>前提：星際陸戰隊 - 聖血天使<br>體積：5<br>描述：這把具有濃重巴洛克風格的長矛以土星的第十三顆衛星 Telesto 命名，其希臘語詞根爲勝利之意。它象徵着聖血天使的力量與信仰，軍團的基因原體聖吉列斯曾持此矛於大遠征中所向披靡。在巴爾大修道院的寂靜長廊中有一副巨型壁畫，描繪了恐虐的屠殺者領主在忒勒斯托之矛下四分五裂的情景。<br>製造這把長矛的技術早已失傳，矛身由某種未知的神祕的金屬鑄造，堅不可摧，矛尖處鏤空被塑造成淚滴形狀，代表聖吉列斯向帝皇立誓效忠時落下的聖潔之淚。手柄處有天使像持劍而立，武器的能源核心就藏於其中。長矛上裝飾着一枚古老的純潔封印，上面的箴言據說是由帝皇親手書寫。</p>
-<p>武器基本屬性：武器傷害 17L ，破甲 10, 破魔 10 ，【 9 加骰】<br>武器特殊屬性：【沉重】【威猛】【雙手】【魔法】</p>
+<p>武器基本屬性：武器傷害 17L ，破甲 10, 破魔 10 ，【 9 加骰】<br>武器特殊屬性：<span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <h3 id="s15-精金材質">精金材質</h3>
-<p>本武器獲得【精金】特性。</p>
+<p>本武器獲得<span class="tref" data-t="精金" data-v="" role="button" tabindex="0">精金</span>特性。</p>
 <h3 id="s16-靈能武器">靈能武器</h3>
 <p>本武器獲得【靈能武器】特性。在灌注能量時，除了靈能武器原本的效果，其破魔和破甲提升一倍，並且再無視目標 5 點傷害減免。</p>
 <h3 id="s17-誓死一擊">誓死一擊</h3>
@@ -89,7 +98,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <hr>
 <h2 id="s22-縮退炮">縮退炮</h2>
 <p>本質：特異本質<br>價格：S+20000<br>分類：炮<br>描述：是古蘭森的機體上，使用的最終武器“縮退炮”的小型化版本，威力被大幅度削減的同時，換來了可以輕便和單兵攜帶的優勢，但原理如出一轍――產生一個閉鎖空間，以其自身引力不斷收縮，並使這個空間之內的物體最終因爲自身的引力而引發無法逆轉的坍塌，最終形成超威型的黑洞。在其史瓦茲旭爾得半徑（黑洞的事件邊界）之內，任何被捕捉到的物質和能量都會被徹底吸收和摧毀，變成霍金輻射釋放出去。<br>外形是一門長方形裝置，發射端有一個圓形開口，機身上有多條環狀紋路。在發射時，其軌跡是不可見的，但所有人都能看到軌跡上的空間被扭曲，使得景物也扭曲了。</p>
-<p>武器基本屬性：武器傷害見下，基本射程 10 公里<br>武器特殊屬性：【能量武器】<br>能耗：每塊微型核聚變電池可支持 1 次射擊，更換一枚電池是一個整輪動作，最多可一次性裝填 10 枚。</p>
+<p>武器基本屬性：武器傷害見下，基本射程 10 公里<br>武器特殊屬性：<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span><br>能耗：每塊微型核聚變電池可支持 1 次射擊，更換一枚電池是一個整輪動作，最多可一次性裝填 10 枚。</p>
 <h3 id="s23-微型黑洞">微型黑洞</h3>
 <p>使用本武器攻擊時，以發射軌跡爲中心，半徑 1 米的空間內所有目標反射豁免， DC 爲 10 ，失敗的目標受到 9999 點力場傷害。</p>
 <h3 id="s24-霍金輻射">霍金輻射</h3>
@@ -99,6 +108,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s26-能量加速">能量加速</h3>
 <p>你可以一次性消耗 10 枚微型核聚變電池以進行一次射擊，這會有以下改變：<br>本次攻擊“微型黑洞”的半徑變爲 10 米， DC 變爲 20 。<br>本次攻擊“霍金輻射”的半徑變爲 500 米，傷害變爲 75 點。<br>本次攻擊後“引力亂流”中的“所有反射豁免受到 5DP 環境減值”變爲“所有反射豁免失去 5 點成功數。”</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

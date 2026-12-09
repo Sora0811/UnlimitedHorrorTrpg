@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -68,9 +77,55 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h5 id="s8-Smash-Finger">Smash-Finger</h5>
 <p>價格：48XP<br>動作：整輪動作<br>能耗：無<br>射程：見下<br>目標：多個目標<br>範圍：見下<br>持續：見下<br>描述：將One・for・All的力量集中在手指，一瞬間爆發出強大風壓與力量，但之後回將整個手指廢掉，最大輸出是9發。<br>效果：在施展本能力時，你必須先聲明你其中一根手指並設置一個“局部出力數值”，“局部出力數值”最大爲你的傳奇力量+傳奇耐力，之後你以該手指作爲天生武器進行一次近戰肉搏攻擊，該次攻擊本身不會造成任何效果，而是改爲會對你正前方寬、高、長皆爲你力量值*10米的區域內所有單位造成等同於你天生武器傷害+“局部出力數值”/點力場嚴重傷害，反射豁免，但受影響單位在該次反射檢定上承受等同於你該次檢定成功數的無名減值，此外影響範圍內的風力會提升2級，持續1輪。<br>之後你所聲明的手指會立刻進入肢體殘障狀態，你每有1根手指進入肢體殘障狀態，你便會在使用包含該手指的手所進行的任何行動上（包括但不限於計算拿東西的負重，武器力量需求，攻擊等）視作你的力量比當前力量值低2點，並在相關檢定上失去4個成功數。同時，你會立刻受到等同於該次“局部出力數值”*2點惡性傷害，該惡性傷害在你這隻手指的肢體殘障狀態消除後會自動恢復，除此之外無法透過任何方式恢復（即使復活，洗點，主神修復，斷肢再生也不行）。<br>僅僅是手指殘障並不會視作你這隻手陷入肢體殘障，只有在你這隻手上的所有手指皆陷入肢體殘障狀態後，你這隻手纔會視作陷入肢體殘障狀態。</p>
 <h6 id="s9-One-for-All全覆蓋-射門式">One・for・All全覆蓋・射門式</h6>
-<p>前提：One・for・All・全覆蓋<br>價格：33XP<br>動作：標準動作<br>能耗：無<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：將One・for・All的力量覆蓋全身，加強腳力，並且向足球運動員射門那樣發出強力的踢擊。<br>效果：你只有在開啓One・for・All・全覆蓋狀態下才能施展本能力，並且你只能以腿進行該次近戰肉搏攻擊。<br>你進行一次近戰肉搏攻擊，該次攻擊獲得8DP速度加值與1個附加成功，具備【威猛】特性，若成功命中，則對目標造成等同於該次攻擊成功數的暈眩點數，上限爲你的肉搏傷害上限，該暈眩點數可疊加，強韌豁免。</p>
+<p>前提：One・for・All・全覆蓋<br>價格：33XP<br>動作：標準動作<br>能耗：無<br>射程：接觸<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：將One・for・All的力量覆蓋全身，加強腳力，並且向足球運動員射門那樣發出強力的踢擊。<br>效果：你只有在開啓One・for・All・全覆蓋狀態下才能施展本能力，並且你只能以腿進行該次近戰肉搏攻擊。<br>你進行一次近戰肉搏攻擊，該次攻擊獲得8DP速度加值與1個附加成功，具備<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>特性，若成功命中，則對目標造成等同於該次攻擊成功數的暈眩點數，上限爲你的肉搏傷害上限，該暈眩點數可疊加，強韌豁免。</p>
 <h6 id="s10-風壓">風壓</h6>
 <p>價格：18XP<br>動作：被動<br>描述：你強大的力量讓你每次出拳都能造成強大的風壓。<br>效果：當你進行近戰肉搏攻擊時，你可以使你正前方寬、高、長皆爲該次攻擊“出力數值”<em>5米區域內的風力提升等同於你該次攻擊“出力數值”</em>1級，持續1輪。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

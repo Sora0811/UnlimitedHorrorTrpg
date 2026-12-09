@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -56,7 +65,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>只是爲了活下去。<br>你的傷勢不會惡化，並且你即使在惡性傷害槽完全填滿的狀態下也不會失去意識。<br>只要你吞喫了至少體積1的肉食或高營養食物，則你獲得快速醫療1，持續1輪。你在獲得這個快速醫療時，每再吞噬體積1的肉食或高營養食物，則快速醫療持續時間+1輪，最多耐力/輪。<br>當本血統等級到達A級時，快速醫療改爲再生。<br>在戰鬥中進食體積1的食物是一個移動動作，進食體積不超過（你體積/2）的食物是一個標準動作，進食體積等同你體積的食物是一個整輪動作。</p>
 <p>進化：當你購買了原始異蟲血統後，你從下列兩種進化方向中選擇一種，選擇後不可更改：</p>
 <h3 id="s9-巨獸">巨獸</h3>
-<p>力量+2<br>外形爲一隻通體覆蓋着厚重表皮的巨獸，如同擁有強壯手臂，頭部略小的暴龍，粗短的脖頸和相比後肢更加強壯的類人前肢，以及背部凸起的刀狀甲殼使你成爲了一個活體戰爭機器。<br>你的體積增大1點，你的身軀堅硬的足矣彈開槍支的攻擊，你的肉體獲得【防彈】特性，並且生命值上限獲得等同血統等級/1點。</p>
+<p>力量+2<br>外形爲一隻通體覆蓋着厚重表皮的巨獸，如同擁有強壯手臂，頭部略小的暴龍，粗短的脖頸和相比後肢更加強壯的類人前肢，以及背部凸起的刀狀甲殼使你成爲了一個活體戰爭機器。<br>你的體積增大1點，你的身軀堅硬的足矣彈開槍支的攻擊，你的肉體獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性，並且生命值上限獲得等同血統等級/1點。</p>
 <h3 id="s10-獵手">獵手</h3>
 <p>敏捷+2<br>外形類似蜥蜴和犬類的混合體，但是表皮上有着古怪的鑲在皮膚裏的紋路，行動迅速並且有較長的劍尾。<br>你的體積降低1點，你的基礎移動速度增加血統等級*5米，可以在牆壁和天花板上半速移動並停留，可以用敏捷代替力量進行攻擊檢定。<br>當你衝鋒時，你可以不使用衝鋒，而是改爲你進行一個敏捷+運動（跳躍）檢定，目標以感知+調查（偵查）進行對抗，若目標失敗，則針對本次攻擊，目標陷入D級措手不及。</p>
 <h2 id="s11-C級">C級</h2>
@@ -85,9 +94,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本能力每造成1點傷害就恢復1點嚴重或衝擊傷害。</p>
 <p>載具：本能力每造成1點傷害就獲得1點臨時生命。</p>
 <h3 id="s23-黑暗生物">黑暗生物</h3>
-<p>天生武器獲得【幽冥】【魔法】【褻瀆】特性。</p>
+<p>天生武器獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="褻瀆" data-v="" role="button" tabindex="0">褻瀆</span>特性。</p>
 <h3 id="s24-光明生物">光明生物</h3>
-<p>天生武器獲得【幽冥】【魔法】【光明】特性。</p>
+<p>天生武器獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>【光明】特性。</p>
 <h3 id="s25-構裝體">構裝體</h3>
 <p>每造成1點傷害就增加1點天生防禦。</p>
 <h3 id="s26-擁有魔力池-幻想魔法生物">擁有魔力池/幻想魔法生物</h3>
@@ -123,7 +132,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s41-S級">S級</h2>
 <p>屬性：力量+8，耐力+8，決心+8<br>技能樹：無<br>特性：不朽軀殼、超限適應、暴君（雙特性）、原始暴怒（雙特性）、原始抗拒（負特性）、基因編輯（負特性）<br>描述：作爲原始異蟲最古老，最強大，也最巨大的那隻，你已經成爲了所有進化者眼中的頂點。<br>特殊：由於沒有技能樹，額外獲得1個特性</p>
 <h3 id="s42-不朽軀殼">不朽軀殼</h3>
-<p>你的肉身獲得【防彈】，【防能量武器】，你免疫A級及以下的接觸攻擊，當你受到傷害時，你的肌肉，骨骼，蟲殼都會自動變爲最有利於防禦的狀態，這意味着你每受到1點任意傷害，你在本回合接下來就會自動提升1點天生防禦，沒有上限。</p>
+<p>你的肉身獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>，<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>，你免疫A級及以下的接觸攻擊，當你受到傷害時，你的肌肉，骨骼，蟲殼都會自動變爲最有利於防禦的狀態，這意味着你每受到1點任意傷害，你在本回合接下來就會自動提升1點天生防禦，沒有上限。</p>
 <h3 id="s43-超限適應">超限適應</h3>
 <p>任何針對你的效果，你在對抗時可以投骰2次，結果取高。同時，你在進行任何檢定時，可以花費5點意志力，本次檢定中獲得相當於耐力值的內在加值。</p>
 <h3 id="s44-暴君">暴君</h3>
@@ -150,7 +159,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：B+2000<br>動作：標準動作<br>能耗：5點精神力<br>射程：耐力*10米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：如同實質的力場凝結成重錘攻擊目標，將其粉碎。<br>效果：你對你耐力*10米內的一個目標進行一次意志檢定，目標以反射豁免，但其反射豁免承受相當於你沉着值的DP無名減值，若其失敗則受到差值的力場嚴重傷害，傷害上限爲你的意志值。若其受到傷害，則目標被擊退受到的傷害數/米，若撞上障礙物或無法移動則受到等同剩餘移動米數的衝擊傷害。<br>骨翼</p>
 <p>價格：B+2000<br>動作：被動<br>描述：你生長出一對碩大而殘破的幾丁質骨翼，但這只是僞裝而已。<br>效果：只要你的蟲巢幽能池不空，你就獲得等同基礎移動速度的完美飛行能力，並且這對骨翼還是殺人的利器。<br>這對骨翼可以作爲天生武器來使用，武器傷害12+傳奇耐力/1L的肉搏武器，破魔4，破甲8，觸及範圍爲你的體積+傳奇耐力/1米。當你使用骨翼進行衝鋒時，你無視體積小於你自身一半的障礙物，並且目標陷入B級措手不及。<br>骨翼可以隨時收攏，張開是一個自由動作。<br>粉碎握勒</p>
 <p>價格：B+2000<br>動作：標準動作<br>能耗：5點精神力<br>射程：耐力*10米<br>目標：一個目標<br>範圍：無<br>持續：維持至解消<br>效果：你用這個方式來禁錮目標，你進行意志檢定，目標以力量+運動對抗，若你成功，則目標陷入B級沉默狀態，B級禁錮狀態，B級窒息狀態，並且陷入浮空狀態，你每輪以標準動作維持本效果，目標每輪可以在輪開始時對抗一次，若其成功，則解除本狀態。<br>你可以以自由動作主動解除本狀態，若如此做，則你可以立即對其進行一次近戰攻擊，本次攻擊可以造成力場傷害，若成功造成傷害，則目標被擊退受到的傷害數/米，若撞上障礙物或無法移動則受到等同剩餘移動米數的衝擊傷害。<br>火酸噴射</p>
-<p>價格：B+2000<br>動作：標準動作<br>能耗：5點精神力<br>射程：感知範圍<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你生長出一個腺體，能夠分泌酸液和其他化學物質。<br>效果：你對目標進行一次強酸噴吐，你以敏捷+運動（噴吐）進行一次遠程接觸攻擊，本次攻擊獲得【高速8】，若成功命中，則不造成傷害，改爲你進行一次耐力檢定，對目標造成該次檢定成功數的腐蝕嚴重傷害，傷害上限爲你的耐力值，同時目標的天生防禦，盔甲防禦，盾牌防禦在接下來3輪內降低相當於你傳奇耐力*4點，降低的防禦由目標選擇，降低的防禦無法疊加。<br>同時針對本次攻擊，目標的力場防禦和偏斜防禦翻倍。<br>烈焰溶酸</p>
+<p>價格：B+2000<br>動作：標準動作<br>能耗：5點精神力<br>射程：感知範圍<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：你生長出一個腺體，能夠分泌酸液和其他化學物質。<br>效果：你對目標進行一次強酸噴吐，你以敏捷+運動（噴吐）進行一次遠程接觸攻擊，本次攻擊獲得<span class="tref" data-t="高速" data-v="8" role="button" tabindex="0">高速 8</span>，若成功命中，則不造成傷害，改爲你進行一次耐力檢定，對目標造成該次檢定成功數的腐蝕嚴重傷害，傷害上限爲你的耐力值，同時目標的天生防禦，盔甲防禦，盾牌防禦在接下來3輪內降低相當於你傳奇耐力*4點，降低的防禦由目標選擇，降低的防禦無法疊加。<br>同時針對本次攻擊，目標的力場防禦和偏斜防禦翻倍。<br>烈焰溶酸</p>
 <p>價格：B+2000<br>動作：整輪動作<br>能耗：5點精神力<br>射程：感知值*5米<br>目標：所有目標（不分敵我，包括自己）<br>範圍：耐力值*2米<br>持續：見下<br>描述：你生長出了更多的腺體，這使得你的混合酸液威力劇增，你能使用一種全新的攻擊方式，並使你的火酸更爲強大。<br>效果：你進行一次熔火強酸的噴吐，對範圍內吐出一個燃燒的巨型酸液球，酸液球會爆炸造成等同你耐力值的腐蝕嚴重傷害，目標反射豁免，你進行敏捷+運動（噴吐）檢定，每有1點成功數，則目標的反射檢定失去1DP。本腐蝕傷害無視目標相當於你傳奇耐力/點傷害吸收能力。<br>噴吐後，該區域變爲困難地形，持續一場景。<br>鞭刃觸手</p>
 <p>價格：B+2000<br>動作：被動<br>描述：你的後背生長出六條甲殼鞭刃觸手，這是一種非常危險的武器。<br>效果：你獲得六條鞭刃觸手，數據如下：<br>分類：鞭<br>武器基本屬性：武器傷害傳奇耐力*2點，破甲4，破魔4，觸及爲你耐力/米<br>武器特殊屬性：無</p>
 <h3 id="s49-快速進攻">快速進攻</h3>
@@ -186,6 +195,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s63-亞空穿行">亞空穿行</h6>
 <p>價格：A+4000<br>動作：見下<br>能耗：7點精神力<br>射程：無<br>目標：自身<br>範圍：無<br>持續：立即<br>描述：你能輕鬆的穿越空間。<br>效果：本能力有2個使用方法：<br>以一個移動動作，你可以立即瞬間移動不超過你基礎移動速度*10米的距離，這是一個A級空間能力。<br>以一個反射動作，你可以立即瞬間移動相當於你基礎移動速度/米的距離，這是一個A級空間能力。<br>本能力每場景可以使用血統等級/次。<br>天啓</p>
 <p>花費：A+4000<br>動作：整輪動作<br>能耗：7點精神力<br>射程：以你爲中心<br>目標：所有目標（不分敵我，不包括自己）<br>範圍：見下<br>持續：立即<br>描述：只需要一瞬間就足矣滅絕整個星球表面的所有生物（你就當真的聽）。<br>效果：本能力將影響你決心值*10米內的所有目標，你可以通過蓄力來擴大範圍，每蓄力一輪則翻倍擴大十倍，每蓄力一輪，則第二輪的消耗增加一倍。（如一輪7點精神力，第二輪14點，第三輪21點）<br>蓄力完成後，你可以以自由動作釋放本技能，你進行一次意志檢定，對目標造成相當於成功數的精神惡性傷害，傷害上限爲你的意志值，目標反射豁免。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -44,7 +53,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：魔幻本質<br>價格：A+8000<br>分類：長矛<br>描述：獸矛是自古傳說中最偉大的除魔道具。它凝聚着義龍和決眉的靈魂，自從被創造出來，就抱持着消滅妖魔的執念。獸矛不會允許使用者從作惡的妖魔面前逃走或屈服，若使用者如此做，獸矛將立即變爲普通長矛，直到使用者有出衆的足以洗清恥辱的勇敢行爲。<br>獸矛會選擇自己的主人，只有抱持着正義、善良，以及對妖魔有強烈的戰意的人，才能得到它的承認。</p>
 <hr>
 <h3 id="s3-本體屬性">本體屬性</h3>
-<p>武器基本屬性：傷害 17L ，破甲 6 ，破魔 6 ，【 8 加骰】<br>武器特殊屬性：【魔法】【神兵】</p>
+<p>武器基本屬性：傷害 17L ，破甲 6 ，破魔 6 ，【 8 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h4 id="s4-意識">意識</h4>
 <p>8</p>
 <h4 id="s5-心智">心智</h4>
@@ -55,7 +64,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>守序善良，跟邪惡陣容不相容</p>
 <h4 id="s8-顯化形態">顯化形態</h4>
 <p>無</p>
-<p>認主：本武器獲得【認主】特性。</p>
+<p>認主：本武器獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s9-被動技能">被動技能</h3>
 <h4 id="s10-妖魔剋星">妖魔剋星</h4>
 <p>在攻擊有“妖力”能量池的目標，可以突破全部的傷害減免。並且造成的傷害中武器傷害的部分轉爲惡性。</p>
@@ -92,10 +101,10 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>6</p>
 <h4 id="s24-顯化形態">顯化形態</h4>
 <p>附在手腕上的神刀，刀刃長度爲三尺三寸五分的豪刀，刀身漆黑，根據吸收力量的不同會渲染上對應色彩。可以用一個自由動作將其收縮成手環，或者放出刀刃。<br>顯化時需唸誦言靈。</p>
-<p>武器基本屬性：武器傷害 15L ，破甲 7 ，破魔 5 ，【 9 加骰】<br>武器特殊屬性：【魔法】【幽冥】【神兵】【格擋】</p>
+<p>武器基本屬性：武器傷害 15L ，破甲 7 ，破魔 5 ，【 9 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span></p>
 <h3 id="s25-言靈">言靈</h3>
 <p>“在此處，須佐之男命率領一千惡亂之神起兵造反──想要取得這個國家！千劍立於大地，以其爲城郭而守敵。──天叢雲劍，拔刀！”<br>“應！是所謂，天叢雲劍也！即爲破千刃之鋼！現在正是殲滅南蠻北狄東夷西戎之時！覆滅外道！”</p>
-<p>認主：本武器獲得【認主】特性。</p>
+<p>認主：本武器獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s26-被動技能">被動技能</h3>
 <h3 id="s27-偷盜">偷盜</h3>
 <p>——使用此劍格擋時，獲得一種特殊的吸收能力，在計算完所有減免後生效，可以吸收的傷害數值爲本劍的【意識】。如果將某次傷害的所有傷害吸收，那麼它的一切附帶效果也會無效；如果是沒有傷害的特殊攻擊，可以將特殊效果降低【意識】點，如果同時具有多種特殊效果，則由你自由分配點數來進行抵消。<br>無論是否完全吸收，它都會具備以下效果<br>你可以將吸收的攻擊儲存在劍中，數量不超出【意識】次。在使用天叢雲進行攻擊時，可以用迅捷或反射動作釋放一次儲存在劍內的攻擊，儲存的【攻擊傷害】將作爲附加成功加入本次攻擊，同時附加上其【一切附加效果】，就如同被盜取者本人發動的一般。劇情表現上，天叢雲的神力會重現出本次攻擊被吸收時的演出效果。</p>
@@ -114,7 +123,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：魔幻本質<br>價格：A+8000<br>分類：長劍<br>描述：太古獸人十大神兵之一，與邦傑明是裏外一體，受其殺戮意識所生。以武器形態出現時，是一把長約一百五十公分的日本刀，劍柄與刃身接合處嵌着的那顆綠寶石內部有着一顆仿若眼珠的橢圓物體，那其實是劍的核心。</p>
 <hr>
 <h3 id="s31-本體屬性">本體屬性</h3>
-<p>武器基本屬性：武器傷害 16L ，破甲 4 ，破魔 8 ，【 8 加骰】<br>武器特殊屬性：【魔法】【神兵】</p>
+<p>武器基本屬性：武器傷害 16L ，破甲 4 ，破魔 8 ，【 8 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s32-器魂屬性">器魂屬性</h3>
 <h4 id="s33-意識">意識</h4>
 <p>8 （傷害類型：音波）</p>
@@ -126,7 +135,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>混亂邪惡，跟任何陣營不相容。</p>
 <h3 id="s37-顯化形態">顯化形態</h3>
 <p>貂瞳可以自主顯化，但跟大部分器魂不同，它一般只能以契約動物的形象出現，詳見後文。</p>
-<p>認主：本武器獲得【認主】特性。</p>
+<p>認主：本武器獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s38-被動技能">被動技能</h3>
 <h4 id="s39-魔音灌耳">魔音灌耳</h4>
 <p>貂瞳可以用電氣的振盪，產生恐怖而銳利的殺人音波。使用貂瞳進行攻擊時，可以用一個自由動作，消耗 1 點內力 / 鬥氣 / 真元力 / 劍氣，在這次攻擊上附加等同於貂瞳意識點數的附加成功數，它們是音波傷害。</p>
@@ -150,7 +159,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：魔幻本質<br>價格：A+8000<br>分類：匕首<br>描述：極爲危險的神兵。在太古盟約的歷史上，能親見此神兵的人少之又少，甚至連死於它之下的人都幾乎沒人見過，這也讓它成爲十大太古神兵中最神祕的一把。</p>
 <hr>
 <h3 id="s46-本體屬性">本體屬性</h3>
-<p>武器基本屬性：武器傷害 6L ，【 8 加骰】<br>武器特殊屬性：【魔法】【神兵】</p>
+<p>武器基本屬性：武器傷害 6L ，【 8 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s47-器魂屬性">器魂屬性</h3>
 <h4 id="s48-意識">意識</h4>
 <p>6 （傷害類型：物理）</p>
@@ -162,7 +171,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>中立。</p>
 <h3 id="s52-顯化形態">顯化形態</h3>
 <p>無。雨紋匕的精靈從不出現，也不與持有者對話。</p>
-<p>認主：本武器獲得【認主】特性。<br>技能：</p>
+<p>認主：本武器獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。<br>技能：</p>
 <h4 id="s53-體內藏身">體內藏身</h4>
 <p>雨紋匕最常見的使用方法，就是將它藏入體內，直接引導出它的力量，而這也是它之所以難得一見的原因——只要它貼着你的身體，你就可以用一個自由動作將其藏入體內或者取出，雨紋匕會像雨水化入大地一樣消失在你的身體中，任何基於金屬探測的科技檢測手段都無法發現它的存在。在這種狀態下使用時，它不會佔用你的任何裝備位。</p>
 <h4 id="s54-物質崩潰力場">物質崩潰力場</h4>
@@ -186,7 +195,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：魔幻本質<br>價格：A+8000<br>分類：彎刀<br>描述：至兇至邪的殺戮武器之一，刃帶有紅色雲紋的武士刀，刀身上永遠纏繞着淡淡的黑色火焰。</p>
 <hr>
 <h3 id="s57-本體屬性">本體屬性</h3>
-<p>武器基本屬性：武器傷害 14L ，破甲 3 ，破魔 8 ，【 9 加骰】<br>武器特殊屬性：【魔法】【黑暗】【神兵】</p>
+<p>武器基本屬性：武器傷害 14L ，破甲 3 ，破魔 8 ，【 9 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>【黑暗】<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s58-器魂屬性">器魂屬性</h3>
 <h4 id="s59-意識">意識</h4>
 <p>9 （傷害類型：火焰）</p>
@@ -198,7 +207,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>混亂邪惡，並且跟任何非混亂邪惡的陣營皆不相容。</p>
 <h3 id="s63-顯化形態">顯化形態</h3>
 <p>無。不知火作爲一把極邪的刀，噬魂如狂，但毫無心智，只會以心靈影響的方式促使主人進行更多的殺戮，卻不會進行溝通。</p>
-<p>認主：本武器獲得【認主】特性。</p>
+<p>認主：本武器獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s64-被動技能">被動技能</h3>
 <h4 id="s65-噬魂奪魄">噬魂奪魄</h4>
 <p>每用不知火殺死一個有靈魂的智慧生命，對方的魂魄就會自動被吸入妖刀之內，增加 1 點魂力，魂力上限是親和值的 10 倍。</p>
@@ -228,7 +237,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：魔幻本質<br>價格：A+8000<br>分類：長劍<br>太古獸人十大神兵之一，真實形態是純白色的獨角獸，以武器形態出現時，是一把長約一百五十公分，圓錐形，像是古歐長矛多過於像劍的遠古利器“兇劍”。</p>
 <hr>
 <h3 id="s75-本體屬性">本體屬性</h3>
-<p>武器基本屬性：武器傷害 18L ，破甲 5 ，破魔 3 ，【 9 加骰】<br>武器特殊屬性：【魔法】【神兵】</p>
+<p>武器基本屬性：武器傷害 18L ，破甲 5 ，破魔 3 ，【 9 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s76-器魂屬性">器魂屬性</h3>
 <h4 id="s77-意識">意識</h4>
 <p>8 （傷害類型：電）</p>
@@ -240,7 +249,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>混亂善良，跟邪惡陣營不相容。</p>
 <h3 id="s81-顯化形態">顯化形態</h3>
 <p>邦傑明可以自主顯化，但跟大部分器魂不同，它一般只能以契約動物的形象出現，詳見後文。</p>
-<p>認主：本武器獲得【認主】特性。</p>
+<p>認主：本武器獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s82-被動技能">被動技能</h3>
 <h4 id="s83-電氣化勁">電氣化勁</h4>
 <p>使用兇劍進行攻擊時，可以用一個自由動作，消耗 1 點內力 / 鬥氣 / 真元力 / 劍氣，在這次攻擊上附加等同於邦傑明意識點數的電系附加成功。</p>
@@ -278,9 +287,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s97-顯化形態">顯化形態</h4>
 <p>無</p>
 <h3 id="s98-被動技能">被動技能</h3>
-<p>認主：本武器獲得【認主】特性。</p>
+<p>認主：本武器獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h4 id="s99-回力">回力</h4>
-<p>擁有【回力】特性。</p>
+<p>擁有<span class="tref" data-t="回力" data-v="" role="button" tabindex="0">回力</span>特性。</p>
 <h4 id="s100-守護意志">守護意志</h4>
 <p>得到金羽寄魂箭時，你必須以它爲象徵，誓言你要守護一個羣體，可以是小隊、家族或者國家。每次你違背誓言時，器魂的親和 -1 。親和減爲 0 時，你失去金羽寄魂箭。但當你與該羣體的成員在同一個場景共同戰鬥時，你的意志守護他們。對於你或你身邊 100 米 / 意志值的同伴，所有攻擊你或他們的判定的加骰減一級（至少 10 加骰）</p>
 <h4 id="s101-破敵">破敵</h4>
@@ -307,12 +316,12 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：魔幻本質<br>價格：A+8000<br>分類：長矛<br>描述：昆古尼爾乃是侏儒按杜華林之命鑄煉，被洛基贈予女神希芙以彌補剃光希芙黃金之發的罪過。<br>昆古尼爾的槍尖刻有盧恩文字，槍柄則是世界之樹的樹枝做成的，其威能單純且強大，號稱百發百中的神槍。<br>相傳此槍乃是奧丁之兵，當奧丁將槍投出時，會發出劃越空際的亮光，似流星又似閃電。<br>昆古尼爾是一把由成千上萬道細小的能量流聚合纏繞而成的長槍，槍頭處有能量流組成的盧恩符文，而光輝內深藏的槍身本體則是一個世界 ——一個由世界樹的樹枝化作的世界。但真正的昆古尼爾早已消逝在諸神黃昏的終末之中，再也沒有人能有幸目睹它的真身，這柄永恆之槍象徵着你的信念、足以超越時空重塑永恆的信念，這並非是沉醉於過去的榮光，而是藉由過去來開拓未來的道路，真正的永恆從不會因爲時間而變化。</p>
 <hr>
 <h2 id="s109-本體屬性">本體屬性</h2>
-<p>武器基本屬性：武器傷害 19L ，破甲 10 ，【 8 加骰】<br>武器特殊屬性：【魔法】【光明】【神兵】</p>
+<p>武器基本屬性：武器傷害 19L ，破甲 10 ，【 8 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>【光明】<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s110-意識">意識</h3>
 <p>10<br>心智 4<br>親和 6</p>
 <h3 id="s111-器魂性質">器魂性質</h3>
 <p>守序善良，與邪惡陣容不相容。</p>
-<p>認主：本武器獲得【認主】特性。</p>
+<p>認主：本武器獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s112-被動技能">被動技能</h3>
 <h4 id="s113-無實體">無實體</h4>
 <p>這柄長槍失去了它的實體，而是以某種純粹的能量形式留存在世間，根據你的特性不同，能量的顏色也會發生改變，例如魔力施法者是藍色、血族是紅色等等。當你不使用它的時候，它會分散爲數道細小的能量流融入你的體內，你可以以一個自由動作召喚它，如水的能量流從體內流出，在你的手中重塑它的形體。</p>
@@ -339,7 +348,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s120-女巫之刃-WitchBlade">女巫之刃（ WitchBlade ）</h2>
 <p>本質：魔幻本質<br>價格：AA+6000<br>分類：拳套<br>描述：連臂鐵手套，同時佔用手套和護臂位。</p>
 <h3 id="s121-本體屬性">本體屬性</h3>
-<p>武器基本屬性：武器傷害 22L ，破甲 12 ，【 8 加骰】<br>武器特殊屬性：【魔法】【神兵】<br>器魂</p>
+<p>武器基本屬性：武器傷害 22L ，破甲 12 ，【 8 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><br>器魂</p>
 <h4 id="s122-意識">意識</h4>
 <p>10 （傷害類型：物理）</p>
 <h4 id="s123-心智">心智</h4>
@@ -350,7 +359,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>陣營非邪惡。只有女性可以使用。</p>
 <h4 id="s126-顯化形態">顯化形態</h4>
 <p>體態性感而眼神冷冽的緊身金屬盔甲女性。</p>
-<p>認主：本武器獲得【認主】特性。</p>
+<p>認主：本武器獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s127-被動能力">被動能力</h3>
 <h4 id="s128-危險感知">·危險感知</h4>
 <p>WB 給宿主帶來危險感知能力，宿主不會措手不及。</p>
@@ -378,7 +387,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s135-本體形態">本體形態</h3>
 <p>赤色的長鞭，柄上有銀色籙文</p>
 <h3 id="s136-本體屬性">本體屬性</h3>
-<p>武器基本屬性：武器傷害 14L ，【 8 加骰】<br>武器特殊屬性：【幽冥】【魔法】【神兵】【軟兵器】【格擋】【威猛】</p>
+<p>武器基本屬性：武器傷害 14L ，【 8 加骰】<br>武器特殊屬性：<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span><span class="tref" data-t="軟兵器" data-v="" role="button" tabindex="0">軟兵器</span><span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span></p>
 <h3 id="s137-器魂屬性">器魂屬性</h3>
 <h4 id="s138-意識">意識</h4>
 <p>10 （力場）</p>
@@ -390,13 +399,13 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>中立。</p>
 <h3 id="s142-顯化形態">顯化形態</h3>
 <p>無。超級法寶雖然存在明顯的自我意識，但是從不與持有者進行交流。</p>
-<p>認主：本武器獲得【認主】特性。</p>
+<p>認主：本武器獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
 <h3 id="s143-被動能力">被動能力</h3>
 <p>1. 在攻擊時獲得同等於【禁鞭心智值】的破甲與破魔，格擋時在防禦上獲得【禁鞭親和值】的附加成功<br>2. 在攻擊時，禁鞭可以根據持有者需要，自動延伸至合適長度，最短 10 米，最大【心智值】公里。這種長度調節是自動進行的，不需要持有者本人的動作。<br>?主動能力</p>
 <h4 id="s144-自動防禦">自動防禦</h4>
 <p>內建在這件超級法寶內部的防禦程序會自發保護持有者的安危，因此只需要迅捷動作就可以進行格擋。如果依然用移動動作進行格擋，那麼從格擋中獲得的好處翻倍。</p>
 <h4 id="s145-破空-5-級獲得">破空 (5 級獲得 )</h4>
-<p>完全激活這件外星人黑科技造物的功能模塊。在消耗劇增的同時，能夠以量子糾纏擬態的形式 , 將質量與動能精確傳輸，形成超距作用現象的超光速打擊。這種攻擊可以深入微觀層面、從一個普朗克長度的虛空乃至於空間本身 , 徹底打破 " 距離 " 的桎梏。<br>這表現爲<br>——這種攻擊模式以自由動作開啓 , 每一擊需要支付 5 點通用能量 ( 如果一次攻擊中包含多打 , 則需要爲每一次分別支付 )<br>——攻擊時不再需要效果線，只需要能鎖定對方的位置，就可以直接進行精確攻擊，並且忽視所有【遮蔽】。<br>——以禁鞭製造傷害時，可以將任意部分轉變爲力場傷害<br>——可以視爲【空間】【力場】原理的攻擊<br>——以超光速傳遞的打擊早已達到了【高速】的範疇，攻擊 - 命中之間將不再有可以讓對方有所反應的延遲。因此攻擊額外獲得【意識值】點的【高速】。</p>
+<p>完全激活這件外星人黑科技造物的功能模塊。在消耗劇增的同時，能夠以量子糾纏擬態的形式 , 將質量與動能精確傳輸，形成超距作用現象的超光速打擊。這種攻擊可以深入微觀層面、從一個普朗克長度的虛空乃至於空間本身 , 徹底打破 " 距離 " 的桎梏。<br>這表現爲<br>——這種攻擊模式以自由動作開啓 , 每一擊需要支付 5 點通用能量 ( 如果一次攻擊中包含多打 , 則需要爲每一次分別支付 )<br>——攻擊時不再需要效果線，只需要能鎖定對方的位置，就可以直接進行精確攻擊，並且忽視所有【遮蔽】。<br>——以禁鞭製造傷害時，可以將任意部分轉變爲力場傷害<br>——可以視爲【空間】【力場】原理的攻擊<br>——以超光速傳遞的打擊早已達到了<span class="tref" data-t="高速" data-v="" role="button" tabindex="0">高速</span>的範疇，攻擊 - 命中之間將不再有可以讓對方有所反應的延遲。因此攻擊額外獲得【意識值】點的<span class="tref" data-t="高速" data-v="" role="button" tabindex="0">高速</span>。</p>
 <h3 id="s146-可升級">可升級</h3>
 <ul>
 <li>1 ： 20 點經驗。 +1 意識</li>
@@ -410,7 +419,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>本質：魔幻本質<br>價格：A+12000<br>分類：見下<br>描述：暗裔是一個傳說中的種族。<br>每一名暗裔都身披猩紅血鎧，手持着形態各異的赤色利刃。他們活躍在歷史上每一場實力懸殊的戰爭之中，永遠站在即將敗亡的一方，在希望盡喪之時孤身闖入敵軍，用自己的存在激勵陷入絕望的將士，用浴血的屠戮來勾起他們對戰鬥的狂熱，用無盡的力量來回報他們<br>對於嗜血的渴望，直到帶領將士們贏得這場戰爭的勝利。<br>暗裔會在勝利後悄然消失，但將士們的狂熱則不會。這場勝利引領着他們邁向更多的勝利，直到他們征服一切榮歸故里，同胞們稱呼他們爲英雄，但某些黑暗而瘋狂的念頭早已隨着戰鬥深深植入他們心中。隨着時間流逝，將士們的關於戰爭的記憶早已褪色，唯有那個浴<br>血屠戮的身影還如同啓示一般迴盪在他們眼前。</p>
 <hr>
 <h3 id="s148-本體屬性">本體屬性</h3>
-<p>武器基本屬性：武器傷害爲所選武器的基礎傷害 + 器魂心智。<br>武器特殊屬性：【魔法】【神兵】</p>
+<p>武器基本屬性：武器傷害爲所選武器的基礎傷害 + 器魂心智。<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h3 id="s149-器魂屬性">器魂屬性</h3>
 <h4 id="s150-意識">意識</h4>
 <p>1</p>
@@ -424,7 +433,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>無</p>
 <h4 id="s155-武器融合">武器融合</h4>
 <p>購買本武器時，從基礎冷兵器列表中選擇一個白刃武器，體積最少爲 2 ，選擇後暗裔神兵獲得所選武器的所有特性，分類，體積，以及前提。</p>
-<p>認主：本武器獲得【認主】特性。但是一旦現有主人死亡，則立即結束【認主】，下一個獲得本武器的人，將成爲新的主人。</p>
+<p>認主：本武器獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。但是一旦現有主人死亡，則立即結束<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>，下一個獲得本武器的人，將成爲新的主人。</p>
 <h3 id="s156-被動技能">被動技能</h3>
 <h4 id="s157-鮮血之力">鮮血之力</h4>
 <p>暗裔神兵的破甲與破魔與其意識相同。</p>
@@ -441,9 +450,9 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s163-月光大劍">月光大劍</h2>
 <p>本質：魔幻本質<br>價格：A+10000<br>分類：重劍<br>體積：4<br>描述：一把來歷不明，造工華貴精緻的銀質手半劍，從劍身中段到劍格處被一條老舊的白布包裹着，當藍色月光在這把祕法劍的周圍翩然起舞，且劍身引導着深淵的宇宙時，其鋒利的刀刃會映射出帶有暗影的光波。<br>無論它具有何種引導能力，似乎都令人感覺非常神祕，難以捉摸。</p>
 <h3 id="s164-本體屬性">本體屬性</h3>
-<p>武器基本屬性：傷害 15 L ，【 9 加骰】<br>武器特殊屬性：【魔法】【神兵】</p>
+<p>武器基本屬性：傷害 15 L ，【 9 加骰】<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
 <h4 id="s165-特殊材質">特殊材質</h4>
-<p>本武器獲得【銀】特性</p>
+<p>本武器獲得<span class="tref" data-t="銀" data-v="" role="button" tabindex="0">銀</span>特性</p>
 <h3 id="s166-器魂屬性">器魂屬性</h3>
 <h4 id="s167-意識">意識</h4>
 <p>8 （傷害類型：純能量）</p>
@@ -461,7 +470,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s174-祕法劍">祕法劍</h4>
 <p>月光大劍可視作法器使用，同時施法判定加骰提升 1 級（上限 8 ）。在使用【暗 】爲關鍵字的法術時，施法判定獲得等同月光大劍的【意識】的器械加值。<br>使用 月光大劍 進行白刃攻擊 時， 你的攻擊檢定獲得相當於你智力 附加成功 的 附加成功中，並將神祕學加入傷害上限。</p>
 <h3 id="s175-主動技能">主動技能</h3>
-<p>光之刃（升級到 3 級後獲得）：<br>將劍身上的白布抽下，解放出大劍的真身——閃耀着如月光般的微光，以碧藍色水晶狀的能量爲劍刃的大劍。<br>以一個迅捷動作 亮出大劍的真身， 此時月光大 劍的傷害和破魔值提升【意識】點，並獲得【幽冥】【能量武器】特性 。因爲劍刃由純粹的魔力組成，在作爲武器使用時，月光大劍無視非神器或者 B 級以下的盔甲防禦，硬度，天生防禦和傷害減免，但能量抗力對其有效。雖然造成純粹能量傷害，但作用於物體時會造成全部傷害。<br>解放月光大劍時，當前場景的任何不超出 B 級的黑暗效果都會被無條件驅散，如果超出 B 級則以劍主意志對抗黑暗效果的關鍵技能對抗（若沒有技能，則其意志）若成功，則成功驅散。即使當前環境毫無光源亦會被微小但清晰的月光照亮，這可能滿足某些特性的條件。<br>光之刃持續一個場景。<br>月光激流（升級到 5 級後獲得）：<br>在光之刃的狀態下，劍主可以爲月光大劍灌輸魔力，斬出月光激流。<br>使用一個標準動作並消耗 3 點魔力，你進行一次遠程白刃攻擊，這次攻擊獲得【智力 *10 】米的射程。 同時 你在智力上每有一個附加成功，就額外增加 100 米射程。<br>如果你在攻擊之前額外使用一個移動動作，則可以將這次攻擊轉變成範圍攻擊，傷害爲攻擊成功數。範圍爲射程的線狀範圍、或 1/2 的錐狀範圍、或以自身爲中心的 1/4 範圍內的除自身外所有目標。</p>
+<p>光之刃（升級到 3 級後獲得）：<br>將劍身上的白布抽下，解放出大劍的真身——閃耀着如月光般的微光，以碧藍色水晶狀的能量爲劍刃的大劍。<br>以一個迅捷動作 亮出大劍的真身， 此時月光大 劍的傷害和破魔值提升【意識】點，並獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性 。因爲劍刃由純粹的魔力組成，在作爲武器使用時，月光大劍無視非神器或者 B 級以下的盔甲防禦，硬度，天生防禦和傷害減免，但能量抗力對其有效。雖然造成純粹能量傷害，但作用於物體時會造成全部傷害。<br>解放月光大劍時，當前場景的任何不超出 B 級的黑暗效果都會被無條件驅散，如果超出 B 級則以劍主意志對抗黑暗效果的關鍵技能對抗（若沒有技能，則其意志）若成功，則成功驅散。即使當前環境毫無光源亦會被微小但清晰的月光照亮，這可能滿足某些特性的條件。<br>光之刃持續一個場景。<br>月光激流（升級到 5 級後獲得）：<br>在光之刃的狀態下，劍主可以爲月光大劍灌輸魔力，斬出月光激流。<br>使用一個標準動作並消耗 3 點魔力，你進行一次遠程白刃攻擊，這次攻擊獲得【智力 *10 】米的射程。 同時 你在智力上每有一個附加成功，就額外增加 100 米射程。<br>如果你在攻擊之前額外使用一個移動動作，則可以將這次攻擊轉變成範圍攻擊，傷害爲攻擊成功數。範圍爲射程的線狀範圍、或 1/2 的錐狀範圍、或以自身爲中心的 1/4 範圍內的除自身外所有目標。</p>
 <h3 id="s176-可升級">可升級</h3>
 <ul>
 <li>1 ： 10 點經驗。 +1 意識</li>
@@ -471,6 +480,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <li>5 ： 50 點經驗。 +2 意識， +2 心智， +1 親和。獲得主動技能：月光激流</li>
 </ul>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -44,7 +53,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s3-機殼工具-醜惡-Qliphort-Scout">機殼工具－醜惡（ Qliphort Scout ）</h3>
 <p>屬性：無<br>特性：機械之手（五特性）<br>特殊：由於沒有屬性，額外獲得 2 個特性，由於沒有能量池，額外獲得1個特性<br>描述：這是如同對電腦來說必不可少的鼠標鍵盤一樣的輸入設備，通過它你才能修改代碼。這是一箇中間有着黃色寶石的豎眼狀機械，鑲嵌於你的慣用手上。</p>
 <h4 id="s4-機械之手">機械之手</h4>
-<p>鑲嵌的手視爲天生武器。同時將佔用你的手套位。<br>武器傷害 XL ， X 等於你獲得的改造數量。<br>破甲值和破魔值等於本改造等級。<br>使用本天生武器可以正常干涉靈體和虛體，但是這並不視爲你擁有【幽冥】特性。<br>使用這個武器進行攻擊時，你可以使用智力+電腦代替力量+肉搏作爲攻擊檢定，在本改造到達A級時，則改變傷害上限。並且若如此做，則你不可以在攻擊中應用常規意義上的肉搏招式。<br>在你進行 C 級改造的時候獲得 9 加骰，進行 B 級改造的時候獲得 8 加骰，進行 A 級改造的時候獲得【神兵】特性。<br>特殊的，本武器可調試爲純數據採集模式，這個狀態下可照常造成傷害，但是不會致死，且造成傷害後傷害會立刻復原。調整模式不需要動作。<br>本改造所有的能力都是基於這個裝置使用的，因此涉及到攻擊之類的判定時，使用其他武器則無法使用本改造任何特性。</p>
+<p>鑲嵌的手視爲天生武器。同時將佔用你的手套位。<br>武器傷害 XL ， X 等於你獲得的改造數量。<br>破甲值和破魔值等於本改造等級。<br>使用本天生武器可以正常干涉靈體和虛體，但是這並不視爲你擁有<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。<br>使用這個武器進行攻擊時，你可以使用智力+電腦代替力量+肉搏作爲攻擊檢定，在本改造到達A級時，則改變傷害上限。並且若如此做，則你不可以在攻擊中應用常規意義上的肉搏招式。<br>在你進行 C 級改造的時候獲得 9 加骰，進行 B 級改造的時候獲得 8 加骰，進行 A 級改造的時候獲得<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性。<br>特殊的，本武器可調試爲純數據採集模式，這個狀態下可照常造成傷害，但是不會致死，且造成傷害後傷害會立刻復原。調整模式不需要動作。<br>本改造所有的能力都是基於這個裝置使用的，因此涉及到攻擊之類的判定時，使用其他武器則無法使用本改造任何特性。</p>
 <h3 id="s5-機殼彙編器-不安定-Qliphort-Monol">機殼彙編器－不安定（ Qliphort Monolith ）</h3>
 <p>屬性：無<br>能量池：無<br>技能樹：無<br>特性：數據解析，數據應用（三特性）<br>特殊：由於沒有屬性，額外獲得 2 個特性<br>描述：這是你的操作界面，類比於電腦的編程窗口，可以收集整理數據，並將之呈現，它的存在使得獲取－編輯－修改世界的代碼成爲了可能。這是一個長方形的機械金屬板，中間鑲嵌着紫色的豎眼狀核心，它會被裝置在你的胸口正中央。<br>屬性：無</p>
 <h4 id="s6-數據解析">數據解析</h4>
@@ -116,6 +125,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>當你承受即死效果時，你的生命值被嚴重傷害填滿，但你不會死去。同時，你免疫因果律效果，並且免疫時間效果，這包括但不限於你可以在靜止的時間內如常行動。</p>
 <h4 id="s35-幻想終結">幻想終結</h4>
 <p>包括自身在內，以自身爲中心，半徑 100 米 * 智力值的範圍內，所有單位失去加骰，機運骰和基因鎖骰（已經開啓的基因鎖可以如常開啓，但是不能嘗試開啓更高階的），與機運相關的能力檢定自動失敗。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -50,15 +59,15 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s6-斯巴達精英戰士">斯巴達精英戰士</h2>
 <p>價格：C+1200<br>屬性：力量 +3 ，耐力 +3<br>特性：斯巴達式訓練（提升三特性）<br>特殊：由於沒有技能樹，額外增加一個特性</p>
 <h3 id="s7-斯巴達式訓練">斯巴達式訓練</h3>
-<p>從 12 歲開始，他們不許穿鞋，無論冬夏只穿一件外衣，他們只睡草編的席子，不許用刀，手拔長草親自編成，他們沒有食物，只能在野外求生，面對生死難料的殘忍戰爭，他們高舉手中的盾牌。“要麼拿着回來，要麼躺上回來。”這句誓言正是他們藐視死亡，無所畏懼的真實寫照。<br>你在肉搏，白刃，運動，求生四項技能上選擇一項提升 1 級（上限是 7 ）。當你沒有任何來源的盔甲加值且未使用盔甲位時，你獲得相當於你耐力值的天生防禦，但最多不超過你的求生技能等級，並獲得相當於傳奇耐力的防禦附加成功，最多不超過在求生技能上擁有的附加成功數。這個效果和 D 級效果疊加，並且你的肉身得到【防彈】特性，當血統等級達到 A 時再獲得【防能量武器】特性。除此之外，你的“死硬”與“鋼鐵意志”專長各提升一級。</p>
+<p>從 12 歲開始，他們不許穿鞋，無論冬夏只穿一件外衣，他們只睡草編的席子，不許用刀，手拔長草親自編成，他們沒有食物，只能在野外求生，面對生死難料的殘忍戰爭，他們高舉手中的盾牌。“要麼拿着回來，要麼躺上回來。”這句誓言正是他們藐視死亡，無所畏懼的真實寫照。<br>你在肉搏，白刃，運動，求生四項技能上選擇一項提升 1 級（上限是 7 ）。當你沒有任何來源的盔甲加值且未使用盔甲位時，你獲得相當於你耐力值的天生防禦，但最多不超過你的求生技能等級，並獲得相當於傳奇耐力的防禦附加成功，最多不超過在求生技能上擁有的附加成功數。這個效果和 D 級效果疊加，並且你的肉身得到<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性，當血統等級達到 A 時再獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。除此之外，你的“死硬”與“鋼鐵意志”專長各提升一級。</p>
 <h2 id="s8-斯巴達之王">斯巴達之王</h2>
 <p>價格：B+3600<br>屬性：力量 +4 ，耐力 +4<br>特性：奎託斯的戰爭祝福（三特性），奎託斯的死亡復仇<br>特殊：由於沒有技能樹，額外增加一個特性</p>
 <h3 id="s9-奎託斯的戰爭祝福">奎託斯的戰爭祝福</h3>
 <p>戰神奎託斯偏愛和庇護斯巴達人，並不是因爲他出身於斯巴達，而是因爲斯巴達人屬於戰神！也只有立於斯巴達人頂點的雙王纔有資格接受屬於奎託斯的神力祝福。從此以後，無論你手中所握的武器爲何，只要使用它是基於力量的攻擊檢定，那麼你在使用它時進行攻擊時的攻擊檢定獲得相當於求生技能附加成功數的附加成功，並根據武器類型獲得以下增益（若滿足多個條件，則在對應用法上都可以獲得加成）：</p>
 <h3 id="s10-近戰武器">近戰武器</h3>
-<p>你持握的武器體積視爲提升相當於你傳奇力量的數值，並且獲得【威猛】【眩暈】【擊飛】。</p>
+<p>你持握的武器體積視爲提升相當於你傳奇力量的數值，並且獲得<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span><span class="tref" data-t="擊飛" data-v="" role="button" tabindex="0">擊飛</span>。</p>
 <h3 id="s11-投擲武器">投擲武器</h3>
-<p>在進行投擲攻擊時，本次攻擊獲得【貫穿】以及【高速 5 】，並且基礎投擲距離額外提升相當於你力量值的數值。</p>
+<p>在進行投擲攻擊時，本次攻擊獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>以及<span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span>，並且基礎投擲距離額外提升相當於你力量值的數值。</p>
 <h3 id="s12-盾牌">盾牌</h3>
 <p>無須你的意志就會自動爲你進行格擋，無須動作，也無論你是否意識到攻擊，盾牌的體積在計算其格擋加值的時候獲得提升，相當於你的傳奇力量。</p>
 <h3 id="s13-奎託斯的死亡復仇">奎託斯的死亡復仇</h3>
@@ -66,13 +75,59 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s14-奎託斯祝福之人">奎託斯祝福之人</h2>
 <p>價格：A+7200<br>屬性：力量 +6 ，耐力 +6<br>特性：奎託斯的戰爭祝福（三特性），這就是斯巴達！<br>特殊：由於沒有技能樹，額外增加一個特性</p>
 <h3 id="s15-奎託斯的戰爭祝福">奎託斯的戰爭祝福</h3>
-<p>奎託斯可以從戰爭與殺戮中獲取力量，你也同樣可以。<br>每當你親手殺死一個當前力量比你更高的生物時，你的力量就會永久獲得1點內在加值，並且所有你手持的武器的【破甲】與【破魔】永久提升 1 點。<br>每當你親手殺死一個當前耐力比你更高的生物時，你的耐力就會永久獲得 1 點內在加值，並且將相當於你傳奇耐力的生命直接恢復爲完好。<br>每當你親手殺死一個當前意志總值比你更高的生物時，你的意志總值就會永久成長 1 點，併爲你恢復相當於你傳奇力量與傳奇耐力之和的意志力。<br>這些效果可以疊加，每場恐怖片結束時失去這些加成，若該目標符合多個條件，你可以同時獲得提升。</p>
+<p>奎託斯可以從戰爭與殺戮中獲取力量，你也同樣可以。<br>每當你親手殺死一個當前力量比你更高的生物時，你的力量就會永久獲得1點內在加值，並且所有你手持的武器的<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>與<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>永久提升 1 點。<br>每當你親手殺死一個當前耐力比你更高的生物時，你的耐力就會永久獲得 1 點內在加值，並且將相當於你傳奇耐力的生命直接恢復爲完好。<br>每當你親手殺死一個當前意志總值比你更高的生物時，你的意志總值就會永久成長 1 點，併爲你恢復相當於你傳奇力量與傳奇耐力之和的意志力。<br>這些效果可以疊加，每場恐怖片結束時失去這些加成，若該目標符合多個條件，你可以同時獲得提升。</p>
 <h3 id="s16-這就是斯巴達">這就是斯巴達！</h3>
 <p>身爲斯巴達之王，你代表了整個斯巴達的意志，你代表了整個斯巴達實力的顛峯。身爲王，你決不後退。身爲王，你永不投降！<br>你在進行對抗範圍傷害和影響心靈的豁免檢定時，獲得相當於你耐力值一半的內在加值。</p>
 <h2 id="s17-奎託斯化身">奎託斯化身</h2>
 <p>價格：S+14400<br>屬性：力量 +12 ，耐力 +12<br>特性：雙屬性上限突破（雙特性），戰神！（雙特性）<br>技能樹：無<br>特殊：由於沒有技能樹，額外增加一個特性</p>
 <h3 id="s18-戰神">戰神</h3>
 <p>以一個標準動作，大聲喊出一個口號，你可以呼喚奎託斯的力量化身爲戰神，這是一個變身效果，持續一場景。<br>你的體積增加 5 點，這會如常改變你的屬性，同時你身上的所有裝備都同步放大並正常生效，並且在此形態下你獲得 6 點力量和 6 點耐力，這是內在加值，和斯巴達血統的內在加值疊加。並且你獲得 5 點全傷害吸收。<br>此外，在此狀態下，如果一個效果可以不損害你的生命值直接令你死亡，你不會死去，作爲代替，你的生命槽立刻被惡性傷害填滿。<br>此外，即使你的生命值被惡性傷害填滿，你可以將意志值作爲第二條生命值繼續如常戰鬥，如果第二條生命值也被惡性傷害填滿或戰鬥結束時你所受的總傷害數仍然填滿了你的第一條生命值，你會正常死去。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

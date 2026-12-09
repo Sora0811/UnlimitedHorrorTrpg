@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -62,23 +71,23 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s12-實彈">實彈</h4>
 <p>價格：D+500<br>動作：被動<br>描述：鐵錘騎士維塔可以破壞任何東西，有時用鐵錘，有時用柏青哥的鋼珠。<br>效果：你將實彈包含在能量彈中發射。你的能量彈具有該實彈的優勢，例如若你將一枚銀十字架當作實彈發射，即可以對狼人造成如銀製武器般的額外效果。但該技巧並不會帶來實彈本身所具有的劣勢。<br>大多數小對象都可以作爲實彈發射，最小可以如子彈頭或子彈般大，最大則可達到箭支或飛刀的大小。你可以將自願或者無助的有生命的物體作爲實彈。<br>任何當作實彈發射的對象如果物品爲無支線或屬於爆炸物或本身屬於不可回收類別的彈藥，也會在發射的一瞬間與高能量聚合體同化，並在發射完畢後化成不可回收的灰塵。<br>如果是有生命的物體作爲實彈，那麼實彈將會不可避免的承受等同於完整能量彈的傷害，如果傷害再殺死實彈之後超過了實彈的耐力，實彈會在發射的一瞬間與高能量聚合體同化，並在發射完畢後化成不可回收的灰塵。<br>你使用連射或彈幕技巧的同時使用實彈該技巧，你需要消耗數量相當於你通過 “ 能量強化 ” 增幅消耗的能量的實彈。</p>
 <h4 id="s13-誘導">誘導</h4>
-<p>價格：D + 500<br>動作：被動<br>描述：有人說，神聖射手的精要就在於 “ 發射 ―― 然後讓它自己去幹該乾的事吧。”<br>效果：你通過 “ 能量強化 ” 增幅消耗的能量，根據增幅的次數，獲得以下效果：<br>每增幅一次，能量彈可以忽略目標1點基礎防禦或者掩蔽防禦，由你選擇。<br>增幅3次，能量彈獲得【制導】特性，你無需提前鎖定目標，發射的時候如常鎖定目標。<br>增幅6次，能量彈獲得【自動制導】特性。<br>增幅10次，能量彈額外獲得【追蹤】特性。</p>
+<p>價格：D + 500<br>動作：被動<br>描述：有人說，神聖射手的精要就在於 “ 發射 ―― 然後讓它自己去幹該乾的事吧。”<br>效果：你通過 “ 能量強化 ” 增幅消耗的能量，根據增幅的次數，獲得以下效果：<br>每增幅一次，能量彈可以忽略目標1點基礎防禦或者掩蔽防禦，由你選擇。<br>增幅3次，能量彈獲得<span class="tref" data-t="制導" data-v="" role="button" tabindex="0">制導</span>特性，你無需提前鎖定目標，發射的時候如常鎖定目標。<br>增幅6次，能量彈獲得<span class="tref" data-t="自動制導" data-v="" role="button" tabindex="0">自動制導</span>特性。<br>增幅10次，能量彈額外獲得<span class="tref" data-t="追蹤" data-v="" role="button" tabindex="0">追蹤</span>特性。</p>
 <h4 id="s14-加速">加速</h4>
 <p>價格：C+ 1 000<br>動作：被動<br>描述：更快 ! 還要更加快 !C8763!!!<br>效果：你通過 “ 能量強化 ” 增幅消耗的能量，根據增幅的次數，獲得以下效果：<br>每增幅一次，能量彈提升1點高速或者獲得2點高速。<br>目標在受到攻擊前進行一次偵查檢定，DC爲你本次能量彈攻擊中附帶的高速點數，若其失敗，則陷入措手不及，根據增幅的次數決定措手不及的等級。<br>增幅1次，無支線措手不及。<br>增幅4次，D級措手不及。<br>增幅10次，B級措手不及。<br>增幅16次，A級措手不及。</p>
 <h4 id="s15-鑽掘">鑽掘</h4>
-<p>價格：C + 10 00<br>動作：被動<br>描述：苦練魔貫光殺炮的時候，比克從未想過它真的能殺掉孫悟空 …… 而且還隔着另一個人。<br>效果：你通過 “ 能量強化 ” 增幅消耗的能量，根據增幅的次數，獲得以下效果：<br>每增幅一次，能量彈提升1點破甲或者獲得2點破甲。<br>增幅4次，獲得【貫穿】特性。<br>增幅8次，目標肉體的【防能量武器】特性如同盔甲一般，當破甲超過其天生防禦時，即可突破。</p>
+<p>價格：C + 10 00<br>動作：被動<br>描述：苦練魔貫光殺炮的時候，比克從未想過它真的能殺掉孫悟空 …… 而且還隔着另一個人。<br>效果：你通過 “ 能量強化 ” 增幅消耗的能量，根據增幅的次數，獲得以下效果：<br>每增幅一次，能量彈提升1點破甲或者獲得2點破甲。<br>增幅4次，獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性。<br>增幅8次，目標肉體的<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性如同盔甲一般，當破甲超過其天生防禦時，即可突破。</p>
 <h4 id="s16-破靈">破靈</h4>
-<p>價格：C + 10 00<br>動作：被動<br>描述：你的能量彈上充滿了神聖或者邪惡，等等的超自然力量<br>效果：你通過 “ 能量強化 ” 增幅消耗的能量，根據增幅的次數，獲得以下效果：<br>每增幅一次，能量彈提升1點破魔或者獲得2點破魔。<br>增幅4次，獲得【魔法】特性。<br>增幅8次，獲得【幽冥】特性。<br>增幅12次，獲得【神聖】或者【褻瀆】特性。</p>
+<p>價格：C + 10 00<br>動作：被動<br>描述：你的能量彈上充滿了神聖或者邪惡，等等的超自然力量<br>效果：你通過 “ 能量強化 ” 增幅消耗的能量，根據增幅的次數，獲得以下效果：<br>每增幅一次，能量彈提升1點破魔或者獲得2點破魔。<br>增幅4次，獲得<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性。<br>增幅8次，獲得<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。<br>增幅12次，獲得<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span>或者<span class="tref" data-t="褻瀆" data-v="" role="button" tabindex="0">褻瀆</span>特性。</p>
 <h4 id="s17-轉換">轉換</h4>
 <p>價格：C+10 00<br>動作：被動<br>描述：能夠瞄準敵人弱點的武器纔是好武器。<br>效果：你通過 “ 能量強化 ” 增幅消耗的能量，根據增幅的次數，獲得如下效果：</p>
 <h4 id="s18-增幅1次">增幅1次</h4>
 <p>能量彈可以選擇不同的傷害類型：火焰，寒冰，雷電</p>
 <h4 id="s19-增幅8次">增幅8次</h4>
-<p>獲得【能量武器】特性，但是不會獲得【能量武器】的高速。</p>
+<p>獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，但是不會獲得<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>的高速。</p>
 <h4 id="s20-增幅16次">增幅16次</h4>
 <p>能量彈可以選擇不同的傷害類型：腐蝕，音波，光能。<br>每次只能選擇一個。</p>
 <h4 id="s21-彈幕">彈幕</h4>
-<p>價格：C+1000<br>動作：被動<br>描述：幻想鄉的少女們創造了彈幕遊戲，從而相對和平地決勝負 ……“ 相對 ” 和平地。你將你的能量彈轉化爲牽制對手的彈幕。<br>效果：使用本技能，會額外消耗你本輪的移動動作，若本輪你沒有移動動作，則無法使用本技能。<br>你本次的能量射擊獲得【火力壓制】。<br>你對能量射擊射程一半的線性範圍或者射程1/4範圍內120度錐形範圍進行火力壓制。你以能量射擊的攻擊檢定代替原本火力壓制的攻擊檢定，傷害等同於能量彈傷害。<br>你可以正常增幅能量彈以獲得對應的效果。<br>如使用連射帶來額外的DP加值，如使用誘導無視目標的防禦。<br>使用本技能的時候無法使用雙發。<br>你可以選擇額外支付相當於本次能量射擊的能耗，如同火力壓制一般維持到下輪。</p>
+<p>價格：C+1000<br>動作：被動<br>描述：幻想鄉的少女們創造了彈幕遊戲，從而相對和平地決勝負 ……“ 相對 ” 和平地。你將你的能量彈轉化爲牽制對手的彈幕。<br>效果：使用本技能，會額外消耗你本輪的移動動作，若本輪你沒有移動動作，則無法使用本技能。<br>你本次的能量射擊獲得<span class="tref" data-t="火力壓制" data-v="" role="button" tabindex="0">火力壓制</span>。<br>你對能量射擊射程一半的線性範圍或者射程1/4範圍內120度錐形範圍進行火力壓制。你以能量射擊的攻擊檢定代替原本火力壓制的攻擊檢定，傷害等同於能量彈傷害。<br>你可以正常增幅能量彈以獲得對應的效果。<br>如使用連射帶來額外的DP加值，如使用誘導無視目標的防禦。<br>使用本技能的時候無法使用雙發。<br>你可以選擇額外支付相當於本次能量射擊的能耗，如同火力壓制一般維持到下輪。</p>
 <h4 id="s22-爆裂">爆裂</h4>
 <p>價格：C+1000<br>動作：被動<br>描述：你的能量彈會造成強烈的爆炸，除了命中目標造成的正常傷害之外，還會在着彈點周圍的範圍內造成範圍傷害。<br>效果：你本次的能量射擊造成範圍傷害。<br>範圍的半徑爲你關鍵屬性/2米，範圍傷害爲能量彈傷害。你進行正常的能量射擊攻擊檢定，不計算能量彈的武器傷害，並且需扣除對方除了基礎、閃避、洞察、格擋以外的所有防禦。<br>範圍內的所有目標進行反射豁免，每有1點成功數，豁免1點傷害。<br>目標的反射檢定承受你能量射擊攻擊檢定成功數的減值，並且會承受高速減值。同時，你每增幅一次，目標的反射檢定再承受1點減值。<br>你可以正常增幅能量彈以獲得對應的效果。<br>如使用連射帶來額外的DP加值，如使用誘導無視目標的防禦。<br>本能力由於要扣除對方的部分防禦，所以應當對每一個攻擊目標分別進行一次檢定。</p>
 <h4 id="s23-雙發">雙發</h4>
@@ -93,6 +102,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>效果：你通過 “ 能量強化 ” 增幅消耗的能量，根據增幅的次數，獲得以下效果：<br>每增幅一次，你的能量彈武器傷害增加1點，並且本次攻擊檢定獲得 1 點附加成功。<br>增幅4次，本次攻擊獲得【9加骰】特性。<br>增幅8次，本次攻擊獲得【8加骰】特性。</p>
 <h4 id="s27-次元射擊">次元射擊</h4>
 <p>價格：A+ 4 000<br>動作：被動<br>能耗：7<br>效果：你可以對任何處於你能量射擊射程範圍內的目標進行能量射擊。無論目標與你之間是否存在效果線和視野線。<br>這一能力不會帶給你感知或定位的能力，所以若你射擊你直接感知的範圍之外，你必須擁有某種感知或定位的方式。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

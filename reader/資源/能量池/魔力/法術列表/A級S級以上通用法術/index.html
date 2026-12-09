@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -42,8 +51,8 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s2-通用黑魔法系列">通用黑魔法系列</h2>
 <p>只要學會操弄這些神祕的力量，就可以呼風喚雨，召喚無可名狀的可怕物體，更可以直接讓神祗的力量投影在這個世界，形成對現實的可怕干涉。但是，要掌握這些力量，你也必須付出巨大的代價。</p>
 <h3 id="s3-殲星射線">殲星射線</h3>
-<p>關鍵字：【光】【火】<br>專業：塑能，變化<br>威力值：10<br>價格：A+6000<br>動作：全回合動作<br>能耗：7點魔力<br>成分：語言，姿勢<br>射程：智力 *1 00米<br>目標：所有敵方目標<br>範圍：見下<br>持續：立即<br>描述：以殲滅星球與破壞宇宙飛船爲目的開發出的大法術，追求純粹的破壞力，是科技之敵。<br>效果：選擇一個方向，隨後以你爲源點，朝該方向發射一道半徑等同於你智力值 / 米的直線圓柱形光柱，極限射程等同於本法術的射程。<br>你以施法檢定對範圍內所有敵方目標分別進行一次遠程攻擊 檢定 ，造成嚴重傷害，該次傷害的類型同時爲光能與火焰傷害，同時該次攻擊的【破甲】視爲無限大。<br>若成功命中目標，則額外對目標造成相當於你傳奇智力的不可避免的嚴重傷害。</p>
-<p>增幅：你在施展本法術時， 每有 1級施法者等級 可以選擇額外支付 4 點魔力， 每點魔力使本法術的施法檢定增加 1DP，同時法術上限增加1點。<br>升階：當本法術升階至S級時，你在施展本法術時，可以額外支付16點魔力，使目標改爲一個目標，本次攻擊獲得【超級貫穿】特性。</p>
+<p>關鍵字：【光】【火】<br>專業：塑能，變化<br>威力值：10<br>價格：A+6000<br>動作：全回合動作<br>能耗：7點魔力<br>成分：語言，姿勢<br>射程：智力 *1 00米<br>目標：所有敵方目標<br>範圍：見下<br>持續：立即<br>描述：以殲滅星球與破壞宇宙飛船爲目的開發出的大法術，追求純粹的破壞力，是科技之敵。<br>效果：選擇一個方向，隨後以你爲源點，朝該方向發射一道半徑等同於你智力值 / 米的直線圓柱形光柱，極限射程等同於本法術的射程。<br>你以施法檢定對範圍內所有敵方目標分別進行一次遠程攻擊 檢定 ，造成嚴重傷害，該次傷害的類型同時爲光能與火焰傷害，同時該次攻擊的<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>視爲無限大。<br>若成功命中目標，則額外對目標造成相當於你傳奇智力的不可避免的嚴重傷害。</p>
+<p>增幅：你在施展本法術時， 每有 1級施法者等級 可以選擇額外支付 4 點魔力， 每點魔力使本法術的施法檢定增加 1DP，同時法術上限增加1點。<br>升階：當本法術升階至S級時，你在施展本法術時，可以額外支付16點魔力，使目標改爲一個目標，本次攻擊獲得<span class="tref" data-t="超級貫穿" data-v="" role="button" tabindex="0">超級貫穿</span>特性。</p>
 <h4 id="s4-四天聖精奉還">四天聖精奉還</h4>
 <p>專業：結界<br>威力：10<br>價格：A+6000<br>動作：反射<br>能耗：7<br>成份：語言，姿勢<br>射程：無<br>範圍：自己<br>持續：1 輪 <em> 每智力上的自動成功數 </em> 威力值<br>描述：這是用法術模擬同名的獸魔術，雖然沒有原版那樣強悍到接近絕對無敵的防禦力，但依然堪稱最爲堅固的魔法防禦體系之一。<br>效果：在使用這個法術之後，圍繞你的身體，出現完美的正三棱椎力場護盾，完全將你包裹其中。護盾的大小會隨着你的體型調整，如果你移動，護盾也會跟着移動。它是近乎透明的力場，只發出極微弱的光芒。<br>在護盾生效時，以你爲目標的任何射線（無論是否是超自然性質的還是物理性質的）都會被自動偏轉，彈開，對以你爲目標的法術或者超自然能力，在對抗判定時你獲得等同於你施法者自動成功以及威力值的 DP 加值。你免疫法術和超自然性質的能量攻擊（包括召喚克圖格亞，刻印弓的攻擊，以及魔焰等），對實體的物理攻擊提升等同於你威力值的偏斜防禦。<br>但於此同時，它也會略微阻礙你自己的法術。在結界成效期間，你所有對結界外的目標施展的法術，也會在 DP 上受到等同於你施法者等級的減值。</p>
 <h4 id="s5-心靈屏障">心靈屏障</h4>
@@ -51,7 +60,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s6-斷罪之劍">斷罪之劍</h4>
 <p>專業：塑能<br>威力：10<br>價格：A+6000<br>動作：標準動作<br>能耗：7<br>成份：語言，姿勢<br>射程：無<br>範圍：自己<br>持續：1 分鐘 <em> 威力值 </em> 施法成功數<br>描述：這是那些喜歡以“魔戰士”的身份投身戰鬥的施法者發明的法術，以純粹的魔力混合自己的意志而創造的魔力之刃。斷罪之劍的外形非常簡樸，只是一道從你手上向外延伸的白色或淡金色光刃，但是它的威力十分巨大，並且每個使用者都可以依自己的個人特質而發展出特殊的功能。<br>效果：你召喚一把斷罪之劍，其擁有以下數據：<br>特殊：如果施展時花費 3 意志，可以用迅捷動作施展。</p>
 <h4 id="s7-斷罪之劍">斷罪之劍</h4>
-<p>本質：魔幻本質<br>分類：見說明<br>武器基本屬性：武器傷害等於你的神祕學等級。破甲等於你智力 1/3 ，破魔等於你智力 1/3.<br>武器特殊屬性：【魔法】【幽冥】</p>
+<p>本質：魔幻本質<br>分類：見說明<br>武器基本屬性：武器傷害等於你的神祕學等級。破甲等於你智力 1/3 ，破魔等於你智力 1/3.<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span></p>
 <h4 id="s8-萬般兵器">萬般兵器</h4>
 <p>你的手上延伸出一道劍形光束，它視爲劍或其他任何你在“白刃”上擁有專業的武器。在你施法時決定。</p>
 <h4 id="s9-魔戰兵刃">魔戰兵刃</h4>
@@ -110,7 +119,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s34-力場之劍">力場之劍</h4>
 <p>關鍵字：【力場】<br>威力值：10<br>價格：A+6000<br>專業：塑能<br>動作：1 個整輪動作<br>能耗：7<br>射程：無<br>範圍：智力 *1 米<br>持續時間：1 輪 / 神祕學<br>你造出一個閃閃發光的劍形力場，其擁有以下數據。</p>
 <h4 id="s35-力場劍">力場劍</h4>
-<p>本質：魔幻本質<br>分類：長劍<br>武器基本屬性：武器傷害等於你的威力值。<br>武器特殊屬性：【魔法】</p>
+<p>本質：魔幻本質<br>分類：長劍<br>武器基本屬性：武器傷害等於你的威力值。<br>武器特殊屬性：<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span></p>
 <h4 id="s36-智能武器">智能武器</h4>
 <p>每回合你可以以一個標準動作指揮力場劍攻擊法術有效範圍內的一個目標，該目標必須與你有效果線和視野線，你無法使用力場劍發動任何招式，技能，專長效果。</p>
 <h4 id="s37-力場武器">力場武器</h4>
@@ -122,7 +131,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>關鍵字：【暗】<br>威力：10<br>成分：語言，姿勢<br>價格：A+6000<br>消耗：7<br>專業：召喚 塑能<br>對抗：反射<br>持續時間：立即<br>施展時間：1個整輪動作<br>範圍：從你開始， 10 米 / 智力值長度，半徑 20 米的圓柱形範圍</p>
 <h4 id="s40-咒文">咒文</h4>
 <p>佳撒特?亞爾撒特?奇?斯克?肯錫?羅斯?史洛克，化成灰燼吧，冥界的賢者打開有七個鎖的地獄之門吧，七鍵守護神！</p>
-<p>描述：這咒語會把大量魔力轉化爲一種純破壞性的能量。位於魔界的七個門會同時打開，龐大的魔力會以施咒者爲中心，不斷集結。施咒者可以利用自己的手掌指示要攻擊的方向，然後把所有能量釋放出來。原理類似物理學上的粒子加速器，<br>效果：範圍內造成等於你施法骰的範圍嚴重傷害，具有【破甲 10 】【破魔 10 】【高速 12 】，造成純褻瀆能量傷害。<br>增幅：你每增幅 1 點魔力可以讓破魔 +1 ，破甲 +1 ，高速 +1 ，上限爲你的神祕學等級。</p>
+<p>描述：這咒語會把大量魔力轉化爲一種純破壞性的能量。位於魔界的七個門會同時打開，龐大的魔力會以施咒者爲中心，不斷集結。施咒者可以利用自己的手掌指示要攻擊的方向，然後把所有能量釋放出來。原理類似物理學上的粒子加速器，<br>效果：範圍內造成等於你施法骰的範圍嚴重傷害，具有<span class="tref" data-t="破甲" data-v="10" role="button" tabindex="0">破甲 10</span><span class="tref" data-t="破魔" data-v="10" role="button" tabindex="0">破魔 10</span><span class="tref" data-t="高速" data-v="12" role="button" tabindex="0">高速 12</span>，造成純褻瀆能量傷害。<br>增幅：你每增幅 1 點魔力可以讓破魔 +1 ，破甲 +1 ，高速 +1 ，上限爲你的神祕學等級。</p>
 <h4 id="s41-壺中天地">壺中天地</h4>
 <p>關鍵字：【空間】【時間】<br>等級：A<br>專業：時空<br>威力：10<br>動作：標準<br>能耗：7<br>成份：語言，動作<br>射程：1 米 <em> 智力值 </em> 威力值<br>範圍：10 米 <em> 威力值 </em> 成功數半徑的球形空間<br>持續：永久（直到解消）<br>描述：你製造出一個從當前空間中剪切下的亞空間碎片，塑造成類似於克萊因瓶的拓撲學結構，將範圍內的生物收納入其中<br>效果：當你施法後，暗色的球形空間結界會以你爲中心擴張到範圍的極限，然後收縮成一個體積 2 ，懸浮在你掌心間的透明球體。這個球體內部是一塊尺度不同扭曲空間，會將範圍內所有無生命無意志存在複製於其中，而生命體則需要以施法 / 意志來對抗你的施法檢定，若失敗則會一起被困入（自願的生命體默認對抗失敗）。你可以指定不超出智力 / 個的生命體不受此法術影響。<br>當扭曲的空間球成型後，它可以如同有實體的物品一樣觸摸或者攜帶。雖然看起來就像是透明的水晶球，但其本身免疫任何非空間性質的傷害。在面對時空打擊時，如果需要計算傷害，則視爲一個擁有結構值 = 施法成功數，硬度 = 施法骰附加成功的傳奇物品。<br>當你接觸一個空間球體時，可以繼續施法，將射程內半徑 1 米 * 威力值區域中的生物傳送入這個空間球體的內部，如果非自願則依然需要進行對抗。你可以花費 1 點魔力，給予一些生命體進出的密匙印記。擁有密匙印記的生命體在直接接觸空間球體的情況下，只要一個標準動作就能從外部進入內部（在內部出現的地點需要由你設定），或者用一個反射 / 迅捷動作從內部離開。<br>這個亞空間碎片沒有常規意義上的邊際，範圍外是無可名狀的扭曲結構。無論內部的生命體朝着哪個方向前進（東西南北或者天空），當朝着邊際外踏出一步的同時，會恍然發現自己隨機出現在亞空間碎片內隨機的一處地點。能夠跨空間移動的手法可以對抗你的施法判定，若成功就可以離開；或者使用原理爲【空間】【時空】的攻擊破壞這處空間，視作攻擊結構值 = 施法成功數，硬度 = 施法骰附加成功的傳奇物體。成功後則將這個空間球體從內部破壞，從而脫離。<br>你同時能維持的【壺中天地】上限爲 1 個 <em> 神祕學。不同的空間球體可以相互融合，體積變成 2</em> 融合個數，內部區域則會涇渭分明的拼接到一起。</p>
 <p>增幅：<br>你掌握的法術每比 B 高一級，你可以花費 1 魔力增幅。你每花 1 魔力增幅，法術範圍增加 10 米半徑，且任何對抗此法術的行爲，在對抗判定上受－ 1 成功。若你在施法時花費 1 意志，法術範圍半徑增加到十倍。</p>
@@ -157,7 +166,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h6 id="s54-咒文">咒文</h6>
 <p>格寧?奇拉?希爾?哈路科特?超原子崩壞勵起！</p>
 <p>描述：施咒者先行打倒惡魔後給予其極大的痛苦並將其封印。當施咒者頌唸咒語後，受盡痛苦的惡魔會向攻擊目標釋放出痛苦與憤怒的能量，使在結界中的一切存在完全被分解及消滅。這是主物質界中最強最大的破壞奧義，施法完後，攻擊範圍內所有存在被還原爲最初的靈子，<br>精神、靈魂、物質全部都被轟到連灰都不剩！</p>
-<p>效果：以施法骰進行一個遠程接觸判定（忽視護甲和天生防禦）具有【高速 10 】效果，你感知上每一個自動成功可以抵消對方一個自動成功，這是一個魔法射線。<br>它所有造成的傷害沒有性質，忽略硬度，無法抵消、吸收和減免，目標受到等於你施法骰對抗後的惡性傷害，範圍內所有物體分解消失。<br>本法術的傷害上限爲你的施法主屬性 + 神祕學 + 威力值。<br>一場景只能使用一次</p>
+<p>效果：以施法骰進行一個遠程接觸判定（忽視護甲和天生防禦）具有<span class="tref" data-t="高速" data-v="10" role="button" tabindex="0">高速 10</span>效果，你感知上每一個自動成功可以抵消對方一個自動成功，這是一個魔法射線。<br>它所有造成的傷害沒有性質，忽略硬度，無法抵消、吸收和減免，目標受到等於你施法骰對抗後的惡性傷害，範圍內所有物體分解消失。<br>本法術的傷害上限爲你的施法主屬性 + 神祕學 + 威力值。<br>一場景只能使用一次</p>
 <h6 id="s55-死亡黑核爆裂地獄">死亡黑核爆裂地獄</h6>
 <p>關鍵字：【火】【暗】<br>威力：16<br>成分：語言，姿勢<br>價格：S+10000<br>消耗：9<br>專業：召喚，塑能結界<br>對抗：意志<br>持續時間：立即<br>施展時間：2 個整輪動作<br>範圍：100 米內 一個 10 米直徑的球體範圍內</p>
 <h6 id="s56-咒文">咒文</h6>
@@ -184,6 +193,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>一個目標，立即將該目標的全部生命值變爲完好。</p>
 <h6 id="s66-射程接觸-目標">? 射程接觸，目標</h6>
 <p>一個目標，立即將該目標的意志能量池回滿。<br>以上功效不需耗費經驗值。<br>或者，你可以祈求非常偉大的神蹟，這時你必須花 20 點 XP 來換取。偉大的奇蹟可能是：<br>? 使在本場景陣亡的夥伴立即復活，其全部生命值變爲完好且能量池回滿，但是本場景結束後，若不支付 B+7000 ，則其依然會不可避免的死去。若不支付 B+7000 ，則不視爲正常的復活，無法觸發某些復活後的效果（如魔女血統）<br>? 使你的隊伍直接返回主神空間，本場恐怖片沒有任何獎勵。<br>? 保護一個城市免於被地震、火山爆發、洪水或其他天災摧毀。<br>本法術每場景只能使用一次。<br>本法術只能通過花費分數和支線獲得，任何降低購買花費或者免得獲得法術或者類似的能力無法作用於奇蹟術。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

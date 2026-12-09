@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -79,7 +88,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h2 id="s20-C-級">C 級</h2>
 <p>摘月之炎</p>
 <p>關鍵字：火<br>前提：無<br>價格：27XP<br>動作：標準動作<br>能耗：3 點氣<br>射程：近戰<br>目標：一個目標<br>範圍：無<br>持續：1 輪<br>描述：將火焰纏繞在手腕上，並且以“撈月”的動作向上打去。<br>效果：你的手上燃起火焰，並且你可以對觸及範圍內的一個敵人發動一次肉搏攻擊。若成功命中，則你進行一次風度檢定，並將成功數的一半作爲額外火焰嚴重傷害計入最終傷害，額外傷害最多不超過你的肉搏技能等級。受傷害者在任何生理系檢定以及防禦和基礎移動速度上受到等於所受傷害數的褻瀆減值，持續一輪。<br>增幅：你可以額外支付 1 點意志，以反射動作啓動摘月之炎。<br>射日之炎</p>
-<p>關鍵字：火<br>前提：無<br>價格：27XP<br>動作：標準動作<br>能耗：3 點氣<br>射程：1 風度 / 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：身體大幅後仰，雙拳緊握，在身前猛擊打出火焰。<br>效果：你將你的氣化作箭一般的火焰，向前射出。進行一次肉搏攻擊檢定，並且本次檢定以你的風度代替敏捷或力量進行檢定，基礎射程爲 1 風度 / 米，具有【接觸攻擊】【高速 5 】特性。造成火焰且褻瀆的傷害。若攻擊的目標沒有魔幻本質或來源的防禦，則褻瀆傷害部分有一半會提升爲惡性傷害。</p>
+<p>關鍵字：火<br>前提：無<br>價格：27XP<br>動作：標準動作<br>能耗：3 點氣<br>射程：1 風度 / 米<br>目標：一個目標<br>範圍：無<br>持續：立即<br>描述：身體大幅後仰，雙拳緊握，在身前猛擊打出火焰。<br>效果：你將你的氣化作箭一般的火焰，向前射出。進行一次肉搏攻擊檢定，並且本次檢定以你的風度代替敏捷或力量進行檢定，基礎射程爲 1 風度 / 米，具有<span class="tref" data-t="接觸攻擊" data-v="" role="button" tabindex="0">接觸攻擊</span><span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span>特性。造成火焰且褻瀆的傷害。若攻擊的目標沒有魔幻本質或來源的防禦，則褻瀆傷害部分有一半會提升爲惡性傷害。</p>
 <h2 id="s21-B-級">B 級</h2>
 <p>拂大地之劫火</p>
 <p>關鍵字：火<br>價格：54XP<br>動作：標準動作<br>能耗：5 點氣<br>射程：近戰<br>目標：一個或多個目標<br>範圍：近戰<br>持續：立即<br>描述：將大量的火焰纏繞在身上形成炎球，並駕馭炎球突進的技能。<br>效果：你立即移動不超過你基礎移動速度一半的距離，然後對觸及範圍內的一個目標進行近戰肉搏攻擊檢定，若你成功，造成火焰且褻瀆的嚴重傷害。同時對目標發起衝撞檢定，你以肉搏攻擊的成功數作爲結果，並且目標只能選擇擊退，若你成功，則目標除了擊退之外，並且每擊退 1 米，則每點傷害提升 1 級。<br>若你移動的路線上的可觸及範圍內有其他目標存在，那麼你可以對他們造成等於你傳奇風度點的範圍火焰傷害，反射豁免。你衝撞的目標不會受到二次傷害。<br>吞噬大地之炎</p>
@@ -89,6 +98,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>咬四肢之炎</p>
 <p>關鍵字：火<br>價格：88XP<br>動作：標準動作<br>能耗：7 點氣<br>射程：觸及<br>目標：一個目標<br>範圍：無<br>持續：1 輪<br>描述：針對對手的肢體連續的發動擊打，並將火焰灌入傷口之中。<br>效果：你發動一次肉搏攻擊，並且額外獲得 20DP 褻瀆加值。若成功命中，則你可以額外對目標造成等於你風度值的火焰傷害。受傷害者在任何生理系檢定以及防禦和基礎移動速度上受到等於所受傷害數的褻瀆減值，持續 1 輪，可與摘月之炎的減值疊加。若你針對對方的特定肢體發動攻擊，則你還能使對方受到等於火焰傷害的肢體妨害點數影響。此肢體妨害點數可豁免，但視爲一個 A 級詛咒因而不能自然恢復。受影響者可以以一個自由動作支付不超過其耐力的任意通用能量來抵消肢體妨害點數，每消耗 2 點能量可以抵消 1 點肢體妨害。<br>暗黑大蛇薙</p>
 <p>關鍵字：火<br>價格：88XP<br>動作：標準動作<br>能耗：7 點氣<br>射程：無<br>目標：一個或多個目標<br>範圍：1 風度 / 米的 120 度錐形<br>持續：立即<br>描述：將大量的火焰壓縮在指尖上，並且能在瞬間釋放出強大能量的技能。<br>效果：你在指尖召喚出一簇火苗，並且將其向前方揮出，製造出狂暴熾熱的火雲。你對範圍內的目標造成相當於你風度值的火焰且褻瀆的嚴重傷害，目標反射豁免。敏捷和感知低於 11 的人無法通過反射檢定來減輕傷害，而敏捷和感知都高於 11 的人可以正常進行反射檢定，但視爲敏捷比原本的低 10 點。同時你進行一次肉搏攻擊檢定，每有 1 點成功數，則目標的反射豁免失去 1DP 。若目標受到的傷害高於自身的耐力值，則高出的部分轉爲惡性傷害。<br>你可以選擇不立刻釋放能量，而是以標準動作蓄力一輪，如果你這麼做，則你的傷害再提升相當於你傳奇風度 / 點。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

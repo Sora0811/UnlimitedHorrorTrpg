@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -70,6 +79,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>想聽見你說“你回來了”；想好好地說出“我回來了”；想喫到奶油蛋糕。和夥伴的那些願望全都實現了。回到該回的地方；見到想見的人。因此，約定皆已達成。哪怕未來的道路終究是絕望，但是你依舊認爲自己無比幸福，縱然生命剩餘的時間已然所剩無幾，你依舊會握緊手中的聖刃。緊追而至的末日，從身後悄悄地將手搭上少女的肩膀。<br>你進行任何檢定時會額外獲得傳奇風度/2點附加成功，但是你現在在單場戰鬥中使用的魔力每達到或者超過你的耐力值屬性一半（向下取整），你便會不可避免的積累改造等級/點侵蝕度。並且在戰鬥結束後，以你該場戰鬥消耗的魔力爲DC，你進行一次強韌檢定，若你檢定失敗，你立即不可避免的陷入持續24小時並且無法中途甦醒的昏迷狀態，同時你受到改造等級/點的不可避免的惡性傷害（這可能導致死亡）。</p>
 <h3 id="s16-妖精鄉之門">妖精鄉之門</h3>
 <p>“我曾經發誓要永遠和他在一起，能夠如此發誓，讓我無比幸福。”“我曾經認爲自己喜歡這個人”“能有如此感受 讓我無比幸福”“他曾經對我說 我一定讓你幸福”“能聽到他那樣說 讓我無比幸福”“那個人分了這麼多的幸福給我”“所以 我敢肯定，現在的我...不管別人怎麼說，都一定是世界上最幸福的女孩”。<br>你通過自身的魔力操作，使魔力暴走引發大規模的爆炸和燃燒效應。<br>你可以隨時開啓妖精鄉之門，自你開啓此狀態時起，每一輪，你的侵蝕度都會不可避免的增長五點；你每消耗一次魔力，你的侵蝕度都會不可避免的增長五點。你在全檢定上獲得等同自身傳奇決心點/DP表現加值，並且在防禦和先攻上獲得同樣的加值（這可能會改變先攻順序）。你的隊友每有3點生命值爲惡性，你獲得的表現加值就額外增加 1DP ，上限是你的傳奇沉着<em>2；你的隊友每有一名因爲不良狀態點數進入嚴重後果，你獲得的表現加值再額外獲得 2DP ，你的隊友每有一名因爲不良數狀態進入毀滅性的後果，你獲得的表現加值再額外獲得 4DP， 上限是你傳奇風度</em>2；當前場景內，你每有一名友方目標陣亡，你獲得的表現加值再額外提升 6DP， 上限是你傳奇決心*2。<br>要關閉妖精鄉之門，需要通過一次DC爲你（當前侵蝕度+改造等級*3）/點的意志檢定，若檢定失敗，則你無法關閉妖精鄉之門；若成功，則你成功關閉妖精鄉之門，但是你的侵蝕度會在當前場景結束後累積到最大（這意味着你進入了人格崩壞狀態）。<br>若你在開啓妖精鄉之門的狀態下死亡或者任何一個心靈影響效果會導致你不受控制時（例如精神奴役術的永久控制、妨礙敵意的永久驚懼等）；或者你一直維持妖精鄉之門到侵蝕度疊加到最高上限時，你立即對決心值*10米範圍內所有非友方目標造成自身剩餘意志力/點的純能量嚴重傷害，目標反射豁免，之後你不可避免的死亡，並且你的一切復活類能力也會失效，你的隊友也無法使用任何能力來複活你。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

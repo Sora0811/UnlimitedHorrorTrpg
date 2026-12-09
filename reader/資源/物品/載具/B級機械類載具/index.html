@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -60,7 +69,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>體積：22 生命： 92</p>
 <h3 id="s9-裝甲值">裝甲值</h3>
 <p>12 硬度： 20</p>
-<p>出力：15 機動： 4<br>速度：40 米／輪 加速度： 4 米靈活性：普通<br>載員：駕駛員 1-2 名，乘客 4 名，可搭載 AI 。<br>特性：<br>武器系統：<br>兩門 125mm“ 龍式 ” 加農炮 : 天啓坦克在一回合內使用整輪動作可以製造兩次攻擊。第一次攻擊爲武器傷害 16L ，破甲 8 ，射程 3000 米，帶有【貫穿】【眩暈】特性，第二次武器傷害爲 12L ，破甲 6 ，射程 3000 米，獲得【貫穿】特性 .</p>
+<p>出力：15 機動： 4<br>速度：40 米／輪 加速度： 4 米靈活性：普通<br>載員：駕駛員 1-2 名，乘客 4 名，可搭載 AI 。<br>特性：<br>武器系統：<br>兩門 125mm“ 龍式 ” 加農炮 : 天啓坦克在一回合內使用整輪動作可以製造兩次攻擊。第一次攻擊爲武器傷害 16L ，破甲 8 ，射程 3000 米，帶有<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span><span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span>特性，第二次武器傷害爲 12L ，破甲 6 ，射程 3000 米，獲得<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性 .</p>
 <h3 id="s10-絞肉機-式鉸接履帶">“絞肉機”式鉸接履帶</h3>
 <p>天啓坦克能夠碾過一切從主炮淫威下倖存的玩意。即使是主戰坦克，也和小車一樣，可以被天啓的履帶輕易碾成渣，天啓坦克作爲重型單位中的重型單位，可以在行進過程對在其行進路徑上所有小於等於天啓坦克體積二分之一大小的目標進行碾壓，若目標爲生物則對該生物造成相當於天啓坦克體積數值的嚴重傷害，反射豁免。若目標爲 C 級以下物品則直接摧毀，若目標爲 B 級以上的物品則造成相當於天啓坦克體積數值的嚴重傷害，無豁免，硬度有效。</p>
 <h3 id="s11-自動修復">自動修復</h3>
@@ -76,7 +85,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s15-衛星射線">衛星射線</h3>
 <p>駕駛者可以使用激光聚射武器進行遠程槍械攻擊，其具體屬性如下：</p>
 <h2 id="s16-激光聚射武器">激光聚射武器</h2>
-<p>本質：科技本質<br>分類：炮<br>體積：5<br>武器基本屬性：武器傷害30L，基本射程2000米<br>武器特殊屬性：【炮擊】【雙手】【能量武器】</p>
+<p>本質：科技本質<br>分類：炮<br>體積：5<br>武器基本屬性：武器傷害30L，基本射程2000米<br>武器特殊屬性：<span class="tref" data-t="炮擊" data-v="" role="button" tabindex="0">炮擊</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span><span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span></p>
 <h3 id="s17-激光射線">激光射線</h3>
 <p>本武器的炮擊範圍直徑恆定爲400米。</p>
 <h3 id="s18-焦土">焦土</h3>
@@ -97,7 +106,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>需要展開自由女神像之後才能發射，將其視爲獲得對 MS 改造的高能粒子脈衝步槍。</p>
 <hr>
 <h2 id="s25-基洛夫飛艇">基洛夫飛艇</h2>
-<p>價格：B+4000<br>載具本質：科技本質<br>載具類型：重型載具<br>體積：60 生命： 100<br>護甲：12 硬度： 16<br>出力：15 機動： 6<br>載員：駕駛員 1-2 ，無遠程操控。<br>速度：100 米 / 輪 加速度： 60 米 靈活性：笨拙，可懸停，移動能力 : 飛行<br>能源：無限<br>特性：<br>武器系統：基洛夫飛艇具備 BOR-57“ 迅雷 ”800 千克炸彈，駕駛員以一個標準動作，可以使用本炸彈進行轟炸，本炸彈只能攻擊飛艇下放的單位，沒有射程。<br>BOR-57“ 迅雷 ”800 千克炸彈：爆炸傷害 30L ，破甲 10 ，爆炸半徑 30 米，擁有【擊飛】特性，目標進行反射豁免，駕駛員以智力 + 槍械（炮）進行攻擊檢定，成功數爲目標反射檢定減值。炸彈可以在下落的過程中直接爆炸，由駕駛員選擇。 BOR-57“ 迅雷 ”800 千克炸彈需要 500 分購買一枚，在購買飛艇時贈送 10 枚，使用後需要自行補充。本炸彈只能由基洛夫飛艇才能使用。</p>
+<p>價格：B+4000<br>載具本質：科技本質<br>載具類型：重型載具<br>體積：60 生命： 100<br>護甲：12 硬度： 16<br>出力：15 機動： 6<br>載員：駕駛員 1-2 ，無遠程操控。<br>速度：100 米 / 輪 加速度： 60 米 靈活性：笨拙，可懸停，移動能力 : 飛行<br>能源：無限<br>特性：<br>武器系統：基洛夫飛艇具備 BOR-57“ 迅雷 ”800 千克炸彈，駕駛員以一個標準動作，可以使用本炸彈進行轟炸，本炸彈只能攻擊飛艇下放的單位，沒有射程。<br>BOR-57“ 迅雷 ”800 千克炸彈：爆炸傷害 30L ，破甲 10 ，爆炸半徑 30 米，擁有<span class="tref" data-t="擊飛" data-v="" role="button" tabindex="0">擊飛</span>特性，目標進行反射豁免，駕駛員以智力 + 槍械（炮）進行攻擊檢定，成功數爲目標反射檢定減值。炸彈可以在下落的過程中直接爆炸，由駕駛員選擇。 BOR-57“ 迅雷 ”800 千克炸彈需要 500 分購買一枚，在購買飛艇時贈送 10 枚，使用後需要自行補充。本炸彈只能由基洛夫飛艇才能使用。</p>
 <h3 id="s26-內燃劑推進">內燃劑推進</h3>
 <p>在常規的可以無限供給的基洛夫空艇的飛行能源之外，基洛夫駕駛員獲准使用一種特殊化合物，把它們注入引擎的時候，可以加大加快飛艇的推進力。可惜不利的是，這種化合物會從內部慢慢腐蝕飛艇，在使用這種內燃劑的同時，基洛夫空艇的速度上升一倍，但同時，這個加成每持續一輪，基洛夫空艇本身就會失去 3 點生命，這個損失在加速停止後仍舊會生效一輪。</p>
 <h3 id="s27-無限轟炸">無限轟炸</h3>
@@ -142,7 +151,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>1 名駕駛員， 1 名乘員（體積不超過 8 ）</p>
 <p>出力：11 機動：16<br>描述：在遠古時期是古代人爲了對抗號稱“百邪”的惡魔妖怪而開發的半生化態兵器，歷史上曾被東周戰國時代被稱爲工匠祖師的公輸般和墨家學派的創始人墨翟改造過，此後一直埋藏於中國山東的遺蹟——蚩尤冢中。<br>特性：動力源 - 五行器、符文護甲、念動力場、武裝</p>
 <h3 id="s45-動力源-五行器">動力源 - 五行器</h3>
-<p>龍王機搭載有半永動機關“五行器”，擁有自己的思考模式，就算無人駕駛也可以單獨行動（視爲全屬性 4 ，全技能 3 ），但出現與其念力相符合的人之後，便可以融合發揮自身真正的實力。龍王機駕駛員，可以使用神祕學代替駕駛進行攻擊檢定，施展法術或道術時，可以藉助龍王機的五行器，施展在機體之外。同時以五行器作爲動力源，龍王機的攻擊具有【魔法】特性。</p>
+<p>龍王機搭載有半永動機關“五行器”，擁有自己的思考模式，就算無人駕駛也可以單獨行動（視爲全屬性 4 ，全技能 3 ），但出現與其念力相符合的人之後，便可以融合發揮自身真正的實力。龍王機駕駛員，可以使用神祕學代替駕駛進行攻擊檢定，施展法術或道術時，可以藉助龍王機的五行器，施展在機體之外。同時以五行器作爲動力源，龍王機的攻擊具有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性。</p>
 <h3 id="s46-符文護甲">符文護甲</h3>
 <p>龍王機裝甲是由用謎之古代技術所制的護符層層疊加而成，而非現實機甲使用的各種合金。因此裝甲類型爲力場防禦。</p>
 <h3 id="s47-念動力場">念動力場</h3>
@@ -169,7 +178,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s56-武裝">武裝</h4>
 <p>龍王破邪眼，標準動作使用，進行一次機載遠程武器攻擊，從眼裏發出破邪之光，武器傷害 6L ，基礎射程 400 米，高速 5 ，破甲 3 ，造成純能量嚴重傷害。<br>龍王炎符水，標準動作使用，進行一次機載遠程武器攻擊，召喚炎符，武器傷害 5L ，基礎射程 200 米，高速 5 ，破魔 3 ，造成火焰嚴重傷害。<br>龍王爆雷符，標準動作使用，召喚暴雷符。這是一次機載遠程武器攻擊，但是沒有高速效果。武器傷害8 L ，射程 100 米，同時攻擊半徑 30 米內的所有目標，造成雷電嚴重傷害，反射豁免。</p>
 <h4 id="s57-龍王破山劍">龍王破山劍</h4>
-<p>龍王機最主要的武器，由龍尾的龍珠上變化出的最強之劍——龍王破山劍。<br>使用一個標準動作，消耗 7 點駕駛員的精神力召喚，持續一個場景。<br>這是一把 18L 的巨劍，說是劍，其實是刀的形狀。分類爲：刀 / 劍，體積 81 。具有 6 威猛， 6 破魔， 6 破甲，無視 D 級及以下的任何防禦（基礎防禦的支線等級取決於角色支線等級）。每次攻擊需要消耗駕駛員3點精神力，具有【幽冥】特性。由於體積過於巨大，每次攻擊都會同時攻擊【 10- 目標體積】米內的所有人。（例如：目標體積 5 ，則攻擊 5 米內的所有人，如果目標體積 8 ，則攻擊 2 米內的所有人，如果目標體積 11 ，則爲單體攻擊）</p>
+<p>龍王機最主要的武器，由龍尾的龍珠上變化出的最強之劍——龍王破山劍。<br>使用一個標準動作，消耗 7 點駕駛員的精神力召喚，持續一個場景。<br>這是一把 18L 的巨劍，說是劍，其實是刀的形狀。分類爲：刀 / 劍，體積 81 。具有 6 威猛， 6 破魔， 6 破甲，無視 D 級及以下的任何防禦（基礎防禦的支線等級取決於角色支線等級）。每次攻擊需要消耗駕駛員3點精神力，具有<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。由於體積過於巨大，每次攻擊都會同時攻擊【 10- 目標體積】米內的所有人。（例如：目標體積 5 ，則攻擊 5 米內的所有人，如果目標體積 8 ，則攻擊 2 米內的所有人，如果目標體積 11 ，則爲單體攻擊）</p>
 <h4 id="s58-龍王破山劍-逆鱗斬">龍王破山劍-逆鱗斬</h4>
 <p>當龍虎王身上的逆鱗裝甲一旦被觸碰，就可以由龍王破山劍發出的夢幻般的超必殺技——龍王破山劍-逆鱗斷。當龍虎王受到攻擊時，主駕駛員可以進行一次 DC= 傷害值的意志檢定，只有檢定失敗（無法使用留手規則），纔可以對進行攻擊的目標使用龍王破山劍-逆鱗斬。使用此招時，龍王破山劍會變爲龍頭的樣子。<br>以一個標準動作，消耗主駕駛員7點精神力，使用龍王破山劍對攻擊者進行一次攻擊，此次攻擊獲得10DP招式招式加值以及5點附加成功。若成功命中，則對目標額外造成5點惡性傷害。</p>
 <hr>
@@ -221,7 +230,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s79-AL">AL</h3>
 <p>ARX-7 搭載的自帶智能系統，能輔助駕駛者分析， ARX-7 在任何檢定中獲得 +3DP 的器械加值。</p>
 <h3 id="s80-λ-Driver">λ -Driver</h3>
-<p>啓動λ -Driver 需要消耗 1 點意志以及 10 小時的電能，如果駕駛員擁有精神力，可以以 3 點精神力代替意志支付。維持每輪消耗 5 小時電能，或者2點精神力。λ -Driver 啓動期間， ARX-7 的防禦上獲駕駛員等同於決心的額外加值，這些爲器械加值。λ -Driver 啓動時，並且近戰攻擊獲得【高速5】特性，並且可以選擇忽略一道障礙（比如：力場防禦，緊靠的牆壁以及人質。）；並且所有武器加骰提升1級，原【破甲】效果加倍，並附加原【破甲】的【破魔】。</p>
+<p>啓動λ -Driver 需要消耗 1 點意志以及 10 小時的電能，如果駕駛員擁有精神力，可以以 3 點精神力代替意志支付。維持每輪消耗 5 小時電能，或者2點精神力。λ -Driver 啓動期間， ARX-7 的防禦上獲駕駛員等同於決心的額外加值，這些爲器械加值。λ -Driver 啓動時，並且近戰攻擊獲得<span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span>特性，並且可以選擇忽略一道障礙（比如：力場防禦，緊靠的牆壁以及人質。）；並且所有武器加骰提升1級，原<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>效果加倍，並附加原<span class="tref" data-t="破甲" data-v="" role="button" tabindex="0">破甲</span>的<span class="tref" data-t="破魔" data-v="" role="button" tabindex="0">破魔</span>。</p>
 <h3 id="s81-ECS">ECS</h3>
 <p>“電子僞裝迷彩系統”（ ECS ），具有反雷達及紅外線等和航空器隱形系統類似的功能，實現完全隱身。 ARX-7 可以花費 5 小時電能啓動 ECS 系統，在對抗時這視爲一個B級的科技本質的隱身效果。你需要支付 1 小時電能 / 輪，雨天/雪天等類似天氣你無法啓動 ECS 系統。</p>
 <h3 id="s82-個人塗裝">個人塗裝</h3>
@@ -296,7 +305,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>出力：8 機動：14，</p>
 <h3 id="s113-機師">機師</h3>
 <p>體積6以下1人，以及體積6以下額外一人。</p>
-<p>速度：750米 加速度：100米 機動性：完美<br>能源：充滿燃料後可以連續運行達100小時的時間。每份燃料200分。<br>特性：<br>非封閉：綠魔滑板不是封閉結構，不具備【封閉】特性，駕駛員和乘客可以直接受到攻擊</p>
+<p>速度：750米 加速度：100米 機動性：完美<br>能源：充滿燃料後可以連續運行達100小時的時間。每份燃料200分。<br>特性：<br>非封閉：綠魔滑板不是封閉結構，不具備<span class="tref" data-t="封閉" data-v="" role="button" tabindex="0">封閉</span>特性，駕駛員和乘客可以直接受到攻擊</p>
 <h3 id="s114-強光探照燈">強光探照燈</h3>
 <p>可以明亮地照亮150米錐狀範圍，並且範圍內的生物承受目眩5效果（強韌抵消）。</p>
 <h3 id="s115-武器裝備">武器裝備</h3>
@@ -371,8 +380,8 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h3 id="s139-影藏">影藏</h3>
 <p>具龍炎金屬赫茲可以收納在使用者的影子裏。收起或召喚具龍炎金屬赫茲是一個標準動作，以特定口令進行，召喚後它會出現在使用者面前恰到好處的位置，可以用一個迅捷動作乘上。</p>
 <h3 id="s140-槍刃">槍刃</h3>
-<p>具龍炎金屬赫茲的握柄前端可以當作長矛使用，它視爲 8L 、 9 加骰、13破甲、擁有【黑暗】【幽冥】的兵器，但除非你用它進行衝鋒攻擊或使用類似騎兵衝鋒的攻擊技能，否則它在攻擊時有 -12DP 的器械減值並且破甲降到 5.</p>
-<p>非封閉：具龍炎金屬赫茲不是封閉結構，不具備【封閉】特性，駕駛員和乘客可以直接受到攻擊，採用他們自身的防禦能力</p>
+<p>具龍炎金屬赫茲的握柄前端可以當作長矛使用，它視爲 8L 、 9 加骰、13破甲、擁有【黑暗】<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>的兵器，但除非你用它進行衝鋒攻擊或使用類似騎兵衝鋒的攻擊技能，否則它在攻擊時有 -12DP 的器械減值並且破甲降到 5.</p>
+<p>非封閉：具龍炎金屬赫茲不是封閉結構，不具備<span class="tref" data-t="封閉" data-v="" role="button" tabindex="0">封閉</span>特性，駕駛員和乘客可以直接受到攻擊，採用他們自身的防禦能力</p>
 <h3 id="s141-噴射火焰">噴射火焰</h3>
 <p>具龍炎在飛行時可以留下一條焦黑的尾跡，保持 1 輪，接觸尾跡者，或者此時在具龍炎正後方與其相鄰者會受到 5 點火焰傷害，該傷害具有【黑暗】屬性，只有同時具備兩種能量抗力纔可以抵禦本傷害。該火焰能夠點燃可燃物。要使用這一能力，每輪會消耗 1 點魔力。你在自己的輪開始時選擇是否啓動，這不需要動作。</p>
 <h3 id="s142-激波">激波</h3>
@@ -399,6 +408,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>列車在前進的過程中，你可以消耗意志使列車內所有你認可的乘客將身上的一點傷害回覆至完好或者清除身上的一點異常狀態，每 1 點意志回覆 1 點生命或者清除 1 點異常狀態。</p>
 <p>注意：列車是由多節車廂組成，若靠前的車廂被擊毀，則後方的所有車廂則視爲與車頭脫離並消失，判定上視爲被摧毀。</p>
 <hr>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>

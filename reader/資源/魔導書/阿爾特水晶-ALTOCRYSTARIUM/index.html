@@ -25,6 +25,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:#f6f3ee}
 ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
 .hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
 .hint a{color:#1b5fb0}
 .toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
@@ -136,12 +145,12 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：D+500<br>威力值：2<br>花費：1點<br>成份：姿勢<br>專業：塑能</p>
 <h4 id="s51-詠唱">詠唱</h4>
 <p>標準動作</p>
-<p>射程：1米/感知<br>目標：一個單位<br>持續：即時<br>對抗：無<br>效果：對應的武器爲來福槍，向鎖定的單一敵人飛去，射程和威力比較可靠。使用施法檢定作爲遠程攻擊檢定，具有等同威力值+2的武器傷害以及和【能量武器】，攻擊時可以減少至多3點DP以換取等量的破甲。</p>
+<p>射程：1米/感知<br>目標：一個單位<br>持續：即時<br>對抗：無<br>效果：對應的武器爲來福槍，向鎖定的單一敵人飛去，射程和威力比較可靠。使用施法檢定作爲遠程攻擊檢定，具有等同威力值+2的武器傷害以及和<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>，攻擊時可以減少至多3點DP以換取等量的破甲。</p>
 <h4 id="s52-SHG">○○SHG</h4>
 <p>價格：D+500<br>威力值：2<br>花費：1點<br>成份：姿勢<br>專業：塑能</p>
 <h4 id="s53-詠唱">詠唱</h4>
 <p>標準動作</p>
-<p>射程：1米/感知<br>目標：半徑爲1米/感知的錐形區域<br>持續：即時<br>對抗：無<br>描述：對應的武器爲霰彈槍,對使用角色前方扇形區域進行範圍攻擊，有多重傷害，近距離威力較大。<br>效果：使用施法檢定作爲遠程攻擊檢定，具有等同威力值的武器傷害以及和【能量武器】，自動攻擊覆蓋範圍內的目標並每因此多攻擊一個目標承受-1DP。</p>
+<p>射程：1米/感知<br>目標：半徑爲1米/感知的錐形區域<br>持續：即時<br>對抗：無<br>描述：對應的武器爲霰彈槍,對使用角色前方扇形區域進行範圍攻擊，有多重傷害，近距離威力較大。<br>效果：使用施法檢定作爲遠程攻擊檢定，具有等同威力值的武器傷害以及和<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>，自動攻擊覆蓋範圍內的目標並每因此多攻擊一個目標承受-1DP。</p>
 <h4 id="s54-BOM">○○BOM</h4>
 <p>價格：D+500<br>威力值：2<br>花費：1點<br>成份：姿勢<br>專業：塑能</p>
 <h4 id="s55-詠唱">詠唱</h4>
@@ -156,7 +165,7 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>價格：C+1000<br>花費：3點<br>成份：姿勢<br>專業：塑能</p>
 <h4 id="s59-詠唱">詠唱</h4>
 <p>標準動作</p>
-<p>射程：1米/感知<br>目標：一個單位<br>持續：即時<br>對抗：無<br>描述：對應的武器爲導彈，會自動追蹤目標。<br>效果：使用施法檢定作爲遠程攻擊檢定，具有等同威力值*2的武器傷害以及【能量武器】特性，並具有【制導】和【追蹤】特性。<br>防禦系魔法</p>
+<p>射程：1米/感知<br>目標：一個單位<br>持續：即時<br>對抗：無<br>描述：對應的武器爲導彈，會自動追蹤目標。<br>效果：使用施法檢定作爲遠程攻擊檢定，具有等同威力值*2的武器傷害以及<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，並具有<span class="tref" data-t="制導" data-v="" role="button" tabindex="0">制導</span>和<span class="tref" data-t="追蹤" data-v="" role="button" tabindex="0">追蹤</span>特性。<br>防禦系魔法</p>
 <h4 id="s60-初級治癒">初級治癒</h4>
 <p>價格：D+500<br>威力值：2<br>能耗：1點<br>成分：姿勢<br>專業：變化</p>
 <h4 id="s61-詠唱">詠唱</h4>
@@ -192,10 +201,10 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <p>射程：5米<br>目標：一個生物<br>持續：一個場景<br>對抗：無<br>描述：作爲減輕傷害的魔法，在突入作戰時多數會裝備。<br>效果：受到影響的單位會獲得相當於法術威力值減半的全傷害吸收。<br>升階：</p>
 <h4 id="s72-中級防護">中級防護</h4>
 <p>升階至C級時：</p>
-<p>效果：目標的肉體額外獲得【防彈】特性。</p>
+<p>效果：目標的肉體額外獲得<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性。</p>
 <h4 id="s73-高級防護">高級防護</h4>
 <p>升階至B級時：</p>
-<p>效果：目標的肉體額外獲得【防能量武器】特性。</p>
+<p>效果：目標的肉體額外獲得<span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性。</p>
 <h4 id="s74-終級防護">終級防護</h4>
 <p>升階至A級時：</p>
 <p>效果：本法術提供的全傷害吸收效果與其他全傷害效果疊加。</p>
@@ -247,6 +256,52 @@ ul{padding-left:22px} ul li{margin:4px 0}
 <h4 id="s93-詠唱">詠唱</h4>
 <p>整輪動作</p>
 <p>射程：10米*感知<br>目標：一個單位<br>持續：立即<br>對抗：強韌<br>描述：在古老的理論中就確立了，不僅僅給予傷害也會引起異常狀態的魔法效果，以此開發了有即死效果的魔法。<br>效果：你對目標進行施法檢定，目標以強韌豁免，若目標失敗，則每點差值對目標造成1點褻瀆嚴重傷害，該傷害不能超過法術傷害上限。同時，每造成1點傷害，則目標受到1點即死刻印，即死刻印存在3輪。當目標身上有即死刻印時，目標只要受到傷害，則立即額外受到相當於即死刻印點數的嚴重傷害。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
 </div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
 </body>
 </html>
