@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>主神空間 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/遊戲玩法/主神空間</div>
+
+
+<p class="rule">主神空間</p>
+<p class="rule">鄭吒茫然地看着眼前的情景，他正站在一個空曠無比的巨大平臺上，平臺正中央是一顆巨大無比的光球，它彷彿太陽一樣給整個平臺提供了光亮，而大平臺四方都是無邊的黑暗，那是一種漆黑得連一絲光芒都沒有的幽遠黑暗，不過看了四周的黑暗幾眼而已，鄭吒已經覺得腦袋有些發暈了。</p>
+<p class="rule">主神空間是輪迴者們調理修整的地方，也是輪迴者們唯一的家。主神空間是一個巨大的白色平臺，周圍立着 20 扇門。當一位輪迴者打開一扇閒置的門時，這扇門與裏面的房間從此屬於這位輪迴者，直到他死亡。顯而易見地，一個主神空間內最多容納 20 位輪迴者。</p>
+<p class="rule">主神空間個人房間規則</p>
+<p class="rule">主神空間內，一個人物對他的個人房間有絕對支配權。他可以自行決定房間的材質、式樣、佈局和內部陳設，但這依然受到主神的一定限制。</p>
+<p class="rule">主神空間內，每個人物所擁有的空間總上限是 27 立方千米，數量任意。但除非人物自行構思並向主神登錄，否則主神僅提供一個空曠的場所。</p>
+<p class="rule">進入個人空間</p>
+<p class="rule">通向個人空間的門沒有鎖，但只有主人和他創造的人形生物可以打開。除非居室主人在完全出於自己意願的情況下表示同意，否則別人無法進入屋中。若主人願意，他可以賦與他所創造的人形生物邀請或允許他人進入居室的權限，在屋外的人可以經由主神向個人空間中的人提出會面的請求。最後，即使主人邀請，被邀請者也必須出於純粹自願，而不能是受魅惑支配等效果影響的狀態，否則無法將被邀請者帶入房間。</p>
+<p class="rule">個人空間形態</p>
+<p class="rule">個人空間的形態由人物在創作時指定，但需符合地球上的常理和地理、物理特性。人物可以指定人工環境或自然環境。它可以以任何形式出現，包括地下室、室內花園、一片自然的草原等。若指定戶外自然環境，主神可以模擬出天空和遠方的景觀，並製造出符合實際的自然現象。</p>
+<p class="rule">在個人空間內，你可以建設任何符合地球科技水準的設施，並在其中應用符合地球現狀的設備。例如，你可以建造射擊訓練場，裏面可以取用任何地球上現實存在或曾經存在的槍支、武器，並且使用地球上存在的移動靶位控制系統、電子計分系統和飛碟發射器等。你也可以建造高級的卡拉 OK 廳和電玩室。你可以建造作坊或工作室，但若你需要製造需分數兌換的道具和武器，或者利用流水線大量製造物品，你需要兌換設備和控制設施。除了你用分數兌換的物品，或利用你用分數兌換來的材料製造成的物品之外，你無法將個人空間內具現出價值超過 1 分的物品和道具帶入主神空間或影片世界。在你出門時它們就會消失。（通常，普通的服飾，食物，揹包，旅行箱等可以被帶出去，但是可能需要獎勵點的名牌服飾，山珍海味，防彈合金箱等不能，具體某件物品是否可以帶出請與你的 ST 協商。）</p>
+<p class="rule">你也可以構建符合地球現實自然條件的自然環境。除非你特別指定，否則你所構建的戶外環境，天空的高度是 1 千米（但看上去它和真實的天空沒有差別，而且也會出現雷電、雨雪和彩虹，甚至你可以使用影響天候的能力或特殊技能影響個人空間內的自然環境）。在這一自然環境中，主神會自動創建合理的生物羣落。但除非你特別指定，否則其中不會出現體積超過 1 的動物（若你簡單地要求 “ 帶有一條河流的一片草原 ” ，則草中有螞蚱、田鼠和小型的蛇，天空會飛過雀鳥，河裏有小魚蝦。但只有在你指定 “ 我要看到奔馬和獵豹 ” 時，你纔會看到這兩種動物）。你可以在個人空間中指定任何地球上存在或曾經存在，而且沒有超自然特性的動物、植物、礦物或其他肉眼可見的生物，但若環境不合理，它可能無法生存。比如你可以指定一片熱帶雨林中有一隻華南虎，但它可能因爲不適應環境而很快染病死去。同理，若你在個人空間內創造出一條恐龍，它很可能很快就會餓死，因爲你無法創造適於它生存的相當於地球侏羅紀的自然環境。</p>
+<p class="rule">自然環境中出現的動植物無法被帶入主神空間或影片世界，哪怕變成屍體也不行。</p>
+<p class="rule">你若構建封閉的個人空間如巖穴或室內，則邊緣由你指定且合理的材質構成。若你構建戶外空間，邊緣則由虛無的扭曲空間界面構成，當你試圖跨過邊緣時，會經過空間的封閉扭曲界面而回到你剛纔所在的位置。無論哪一種情況，個人空間的邊緣實質上都是空間本身的邊緣，因此無法通過任何方法破壞或穿越。</p>
+<p class="rule">個人空間內的生活</p>
+<p class="rule">食水和簡單生活用品可以由主人或他創造的人形生物任意創造，只要打開相應的儲藏室或櫥櫃就會呈現出來，主人還可以更改受邀者取用物品的權限。</p>
+<p class="rule">食物和飲料以地球上現實存在之物爲準，但並不一定是通常意義上的食物和飲料。一般而言，只要能夠爲人體所消化並提供營養且可以無毒化處理的，主神都可以視爲食品加以提供（例如蜘蛛、螞蟻或蝙蝠的直腸）。除非特別要求，否則食物和飲料總是最新鮮的，人物甚至可以取得 “ 從活牛的腿上割下的鮮肉 ” （但他無法以此法取得活物）。但在滿足特殊體質、技能和能量需求方面依然視爲保存品。比如血族可以從廚房的食品櫃中取出人血，無論味道還是食用時的愉悅感都與從活人身上現抽的鮮血相同，但在補充血能和引發血癮方面，依然視爲袋裝血。人物同樣可以取得食物和飲料的成品。但奢侈品（例如 “ 拿破倫在滑鐵盧之役前親自購買並埋藏、預備用於慶功的白蘭地酒 ” ）需要兌換。</p>
+<p class="rule">包含少量或微量科學技術含量的生活用品也可以通過這種方法獲得，如衣物、桌椅、肥皂、蠟燭等。以現代工業流水線方式生產的奢侈品可以直接獲得（比如名牌服裝），而以古老的或人工的工藝獲得的奢侈品則需要兌換（比如一件頂尖用料和世界大師級做工的定製服裝）。新獲得的物品總是嶄新、做工精良且潔淨的，但它會正常地被用舊、弄髒或耗損。</p>
+<p class="rule">居室內的電子或科技設施可以任意創造和擺放，只要它在常理和物理學意義上是合理的。它總能保證足夠的能量供應。但與食水和日用品不同，電子設施或科技製品除非經過兌換，否則無法帶出居室。</p>
+<p class="rule">居室內也可以生成任何時代、任何國家的貨幣（包括金子），以及各種毒品、違禁品，但是這些東西無法帶出居室。</p>
+<p class="rule">任何包含信息的文化產品，無論書籍、影視資料或電子遊戲雖然可以生成，但是也無法帶出居室。</p>
+<p class="rule">注：無論如何，除了花費分數兌換的東西以外，你無法將個人空間內的任何東西帶出主神空間，前往影片世界。</p>
+<p class="rule">語言轉換機制</p>
+<p class="rule">在主神空間中，只要你佩戴着你的手錶，並且其他人沒有刻意屏蔽，那麼你不需要學習也能夠聽懂任何可以通過學習來掌握的語言。同樣的，你所說出口的任何現實中存在的語言，都會被手錶直接轉換成劇情人物能夠聽懂的語言。語言轉換遵循以下特殊機制：</p>
+<p class="rule">1 ）， 雖然已經被轉換成你能聽懂的語言，但你仍然可以 “ 知道 ” 對方所使用的是何種語言。是你懂的，還是你不懂的，抑或是你懂的何種語言。</p>
+<p class="rule">2 ）， 所轉換的，只是該語言的聽說能力，你並不能通過此能力獲得文字讀寫能力。</p>
+<p class="rule">3 ）， 這是可選項，人物可以選擇對輪迴小隊成員或對劇情人物關閉此能力，關閉之後同時失去聽和說的轉換能力。開啓和關閉都是自由動作，無需任何行動。</p>
+<p class="rule">輪迴小隊</p>
+<p class="rule">根據地球上的地理位置，不同地區的人會被宣召進入以下 15 個主神空間之一。</p>
+<p class="rule">凡是被主神宣召的人，在經歷第一場影片時，都被稱作“新人”。如果從第一場影片活了下來，那麼接下來就成爲了“輪迴者”。</p>
+<p class="rule">同一個主神空間裏的輪迴者，是同一個輪迴小隊的成員。</p>
+<p class="rule">北洋州隊：北極，北冰洋附近。 
+ 北冰洲隊：西歐，北美洲北部地區。 
+ 南冰州隊：南極附近。 
+ 中州隊：中國，蒙古，東亞地區。</p>
+<p class="rule">北炎州隊：東歐，北非。 
+ 南炎州隊：南非。 
+ 東美洲隊：美國，加拿大，北美洲。 
+ 西美州隊：墨西哥，中美洲。 
+ 印州隊：印度，巴基斯坦，印度洋島國，西亞地區。 
+ 北海隊：北歐，俄羅斯。 
+ 大西州隊：澳大利亞，大洋洲地區。</p>
+<p class="rule">東海隊：日本，印度尼西亞，東南亞，太平洋島國地區。 
+ 西海隊：大西洋島國。 
+
+ 森州隊：巴西，阿根廷，南美洲地區。 
+ 沙洲隊：埃及，阿拉伯諸國，以色列，中東地區。</p>
+<p class="rule">在此之外，還有另外兩個實力凌駕於普通輪迴小隊的特殊輪迴小隊：</p>
+<p class="rule">天神隊：所有小隊中，任何人獲得隊長地位的時候，都可以選擇捨棄自己的輪迴隊，來到天神隊。天神隊中全部是被主神認可、擁有成爲隊長資格的輪迴者。 
+ 惡魔隊：所有小隊中，表現突出、潛力強大的輪迴者，將會由主神私下裏製作出複製體。所有的複製體輪迴者們組成的小隊是惡魔隊。</p>
+<p class="rule">自相殘殺</p>
+<p class="rule">主神不期望看見自相殘殺的場景。因而，任何人在擊殺同隊的隊友時，會扣除 D+1000 ，作爲殺戮隊友的懲罰。如果殺戮發生在主神空間，那麼立即扣除；如果殺戮發生在影片世界，那麼當影片結束後與獎勵一併結算。</p>
+<p class="rule">當 PC 的資產不足以支付懲罰時，無論是擁有的支線不足以支付懲罰，亦或是擁有的獎勵點數不足以支付懲罰， PC 都會立即被主神抹殺。</p>
+<p class="rule">只有佩戴了同隊的輪迴隊手錶的角色纔會被主神視爲你的隊友。</p>
+<p class="rule">隊長身份</p>
+<p class="rule">既然被稱爲“輪迴小隊”，那麼就一定會有“隊長”這個職位的存在。</p>
+<p class="rule">隊長或許不是一支輪迴小隊中最強的人，但一定是最重要的存在。</p>
+<p class="rule">只有擁有隊長的小隊，才能提前獲知下一部恐怖片的劇情，從而針對性的進行準備。</p>
+<p class="rule">也只有擁有隊長的小隊，纔有權真正加入這無盡的輪迴戰場，與其他輪迴小隊相互廝殺，直至時間盡頭。</p>
+<p class="rule">一支輪迴小隊或許也會暫時的處於沒有隊長的狀態，這或許是由於隊長戰死了，也可能是由於這名隊長拋棄了自己的隊伍。總之，若一支輪迴小隊失去了隊長，那麼就需要有人繼承這個職位。</p>
+<p class="rule">主神會在沒有隊長的小隊中設置引導者來選拔隊長，詳情參考“往返主神空間”。</p>
+<p class="rule">隊長權限</p>
+<p class="rule">擁有隊長權限者，可以獲得以下特權：</p>
+<p class="rule">1. 基因鎖免費提升 1 階，並直接獲得滿熟練度，上限爲基因鎖三階 。</p>
+<p class="rule">2. 隊長在獲得隊長權限時，有資格選擇進入天神隊。（一般情況下這會使玩家脫離遊戲，變成 NPC ）</p>
+<p class="rule">3. 免費獲得一個製造生命體的名額，重複獲得隊長權限不會重複獲得這個好處。</p>
+<p class="rule">4. 在返回主神空間的第二天，隊長會可以從主神處獲知關於下一部恐怖片的信息。包括影片名稱、是否團戰等。</p>
+<p class="rule">5. 擁有隊長的隊伍，才能參加團戰。（此條規則 ST 可選）</p>
+<p class="rule">往返主神空間</p>
+<p class="rule">第一次被主神宣召之後，你會直接進入第一場影片，而不是途經主神空間。</p>
+<p class="rule">與你一同參與第一場影片的，除了其他的 PC ，還會有一名引導者。引導者是特殊的 NPC ，多數情況下由 ST 負責操控。引導者的職責是向新人講解主神空間的規則、信息，以此來做好第一場的新手引導。一般情況下，引導者會更加傾向於遵從影片的原始劇本。</p>
+<p class="rule">如果有一名 PC 代替引導者向新人解釋主神空間的規則，那麼這位 PC 可以獲得 100 獎勵點數作爲新人指導的報酬。</p>
+<p class="rule">引導者的另一個職責是選擇隊長。隊長只在已經開啓基因鎖 1 階 並至少經歷過三部影片 的輪迴隊員中選出。若沒有符合條件的隊員， ST 也可以強制任命。若有複數目標，則選擇該場表現最好的玩家，一般情況爲該場獲得支線和分數最高的玩家。隊長任命完成後，引導者會直接消失。</p>
+<p class="rule">如果擁有隊長身份的 PC 不存在了（包括死亡、隊伍轉換等不同情況），會重新出現一名新的引導者，在剩餘的 PC 中尋找適合成爲隊長的人選。</p>
+<p class="rule">每次進入一場影片，所有的 PC 會出現於一個光罩中。影片中的角色無法察覺光罩和其內的 PC ，而內部的 PC 則可以透過光罩觀看外部的情景。</p>
+<p class="rule">光罩一般會持續 1 到 3 分鐘，然後會無聲地破碎。在光罩破碎前， PC 無法離開光罩所籠罩的範圍。光罩一般不可被提前破壞。</p>
+<p class="rule">光罩破碎後，影片中的 NPC 不會對 PC 的存在或出場感受到違和。</p>
+<p class="rule">每當你完成一場影片，你就會被傳送回主神空間。在這裏，你可以度過 10 天的和平時光，然後就會出發前往下一部影片進行冒險。</p>
+<p class="rule">在沒有隊長的情況下，你無法得知下一場影片是什麼影片。</p>
+<p class="rule">一般輪迴世界爲 20 場次一個輪迴，也就是一共跑 20 個世界爲終結。</p>
+<p class="rule">一般情況下：</p>
+<p class="rule">第一場有引導者，這是由 NPC 擔任，負責講解主神空間的規則以及信息，並且做好第一場的新手引導。以後每場進新人，若 PC 解釋，可以獲得 100 分獎勵點。</p>
+<p class="rule">第三場選擇該小隊隊長，隊長只在已經開啓基因鎖 1 階的輪迴隊員中選出。若沒有符合條件的隊員， ST 也可以強制任命。若有複數目標，則選擇該場表現最好的玩家，一般情況爲該場獲得支線和分數最高的玩家。</p>
+<p class="rule">第四場爲團戰。</p>
+<p class="rule">第六場爲團戰。</p>
+<p class="rule">第八場爲團戰。</p>
+<p class="rule">第十場爲團戰。</p>
+<p class="rule">第十二場爲團戰。</p>
+<p class="rule">第十四場爲團戰。</p>
+<p class="rule">第十六場爲團戰。</p>
+<p class="rule">第十八場爲團戰。</p>
+<p class="rule">第二十場爲最終一戰。（故事結局）</p>
+<p class="rule">重返影片世界</p>
+<p class="rule">或者，你也可以選擇花費支線和分數，回到曾經去過的世界裏 ―― 或者是爲了鍛鍊，或者是爲了休閒，亦或者是爲了尋找額外的支線任務。</p>
+<p class="rule">你可以在任務結束後免費回到上一次任務所經歷的世界。或者，支付一個 D 級支線，可以選擇開啓一個曾經經歷過的任務世界。又或者，支付一個 A 級支線，可以選擇開啓一個未曾經歷過的任務世界。在故事世界中每逗留一天需要支付 10 點獎勵點，至多不能超過一年（地球時間 365 天）。兩次任務間隔期間，只能重新進入任務世界一次。你可以自由選擇進入的時間 點，但不能選擇你上一次離開世界時的時間之前的時間。</p>
+<p class="rule">請注意，你在影片世界中尋獲的任務，通常其難度會強制鎖定在最高級。</p>
+<p class="rule">你在主神空間以外的世界無論停留多久，以主神空間內的視角，你都算作離開了 24 小時。</p>
+<p class="rule">請注意， ST 有權以任何理由拒絕你使用此項功能。</p>
+<p class="rule">團戰獎勵</p>
+<p class="rule">團戰時，殺死對方一名成員，本隊獲得一點積分；己方一名隊員被殺死，扣除一點積分。影片結束時結算積分，每點正分使全體仍然存活的隊友獲得 2000 點獎勵分，而每點負分則會扣除所有隊友 
+ 2000 獎勵分。</p>
+<p class="rule">擊殺者將會獲得擊殺獎勵，若擊殺的目標未開啓基因鎖，那麼獲得 
+ C+2000 的擊殺獎勵；若目標已經開啓了基因鎖，則改爲獲得 
+ B+6000 的擊殺獎勵。除此之外，計算目標曾經獲得和消耗的所有支線和分數，擊殺者會獲得目標摺合最高支線數次一級的支線，以及三分之一的分數作爲額外獎勵。（也就是， AA=A 、 
+ SAC=A ，無論多少 S 都 
+ =A ）</p>
+<p class="rule">主神抹殺機制</p>
+<p class="rule">主神空間不是讓輪迴者來郊遊的。在發生了下述情況的時候，一名輪迴者會遭到主神的抹殺：</p>
+<p class="rule">主線任務失敗。比如，任務要求保護某一位 NPC ，而該 NPC 被殺害。</p>
+<p class="rule">離開任務地圖。比如，任務要求在特定範圍內進行活動，而 PC 逃出指定的範圍。</p>
+<p class="rule">持有的資產成爲負數。比如，在輪迴隊團戰中大敗，被扣除了大量的支線與獎勵點數；或者殺害大量隊友，被扣除大量的支線與獎勵點數。</p>
+<p class="rule">被主神抹殺的 PC ，在任何情況下都無法通過任何手段復活。</p>
+<p class="rule">自我強化</p>
+<p class="rule">在無限恐怖 TRPG 中，有三種主要貨幣：</p>
+<p class="rule">支線：支線分爲 5 種，分別爲 DCBAS 。多數情況下，一個標價爲 C 的能力幾乎一定會比一個標價爲 D 的能力要強大，而一個標價爲 B 的能力也會相應比 C 能力更強。擁有一整套 S 級能力並且用他們打出一套華麗的連鎖是每一個輪迴者的夢想。支線可以自由地拆分或組裝。 3 個 D 可以拼成一個 C ，然後 3 個 C 可以拼成一個 B ，以此類推。同樣的，反向的拆解也是可以進行的，一個 C 可以被拆開來購買 3 個不同的 D 支線資源。</p>
+<p class="rule">獎勵點數：又被稱作分數，是無限恐怖世界觀裏最爲常見的貨幣。一般情況下，你所能購買的資源都需要支付一定的支線和獎勵點數。比如一杆高能粒子脈衝步槍的標價爲 D+500 ，這就意味着你需要支付一個 D 支線和 500 獎勵點數來換取這一昂貴的未來科技武器。</p>
+<p class="rule">經驗：又稱 XP 。 XP 對應表現在影片中通過歷練提升自己的實力。顯而易見地，一個人獲得的 XP 不可能轉讓給另外一個人。 XP 也不可能用來從無到有地生成某項能力，而是必須要在有一定基礎的情況下進行“鑽研”或“訓練”來提升。更多的內容可以在“經驗值系統”與“自創能力規則”這兩頁進行查詢。</p>
+<p class="rule">主神空間不僅可以讓輪迴者們在九死一生的冒險後好好休息，也提供了讓他們變強的方法。在無限恐怖的世界中，你可以兌換幾乎無限種類的不同能力，但追究種類，均可以分入以下基礎種類的一項或多項組合之中，特別的，專長可以被歸入到技能和能力中。</p>
+<p class="rule">消耗支線與獎勵點數除非特殊情況，則必須在主神空間纔可以，兌換資源是一個自由動作。</p>
+<p class="rule">消耗經驗則可以在主神空間和恐怖片中都可以直接消耗，若選擇在恐怖片中，則沒有特殊情況（如 ：光戰，人皇）則需要消耗原本*2的經驗，消耗經驗習得新的能力無需動作。</p>
+<p class="rule">資源轉讓</p>
+<p class="rule">允許同隊成員之間相互給予或交易分數和支線，由主神進行公證。無論如何，經驗，即 XP ，不可被轉讓。</p>
+<p class="rule">直接強化</p>
+<p class="rule">直接購買屬性與技能是最簡單粗暴的變強方法。</p>
+<p class="rule">購買 1 點屬性的價格爲當前屬性值 *200 分，或當前屬性值 *4XP 。</p>
+<p class="rule">購買 1 級技能的價格爲（當前技能等級 -1 ） *2XP 。特別的，技能從 0 級提升到 1 級需要 3XP ；技能從 1 級提升到 2 級需要 1XP 。</p>
+<p class="rule">血統</p>
+<p class="rule">血統是一種來自傳承的力量 ， 只要擁有某種血統 ， 無論其天賦如何 ， 是否經過後天努力 ， 其基本特性都很難有所變化 。 作爲人物的主要模版之一 ， 來自血統的屬性加值作爲 “ 內在加值 ”（有關加值的定義，詳見“本質與加值”頁）， 與其自身逐級相加 ， 但是與其他來源的內在加值不疊加 。 若無特殊說明，血統每級的價格是 D+600/C+1200/B+3600/A+7200/AA+10800/S+14400 ，血統不會同時存在 AA 級和 S 級。</p>
+<p class="rule">所有兌換了血統的單位在判定上都視爲超自然生物，除非血統本身有說明 。</p>
+<p class="rule">改造</p>
+<p class="rule">改造的力量源於形體外在或內在的轉化 ， 與血統類似 ， 一旦接受某種改造 ， 個人的天賦與努力對其基本特性沒有太大影響 。 作爲人物的主要模版之一 ， 改造一般不提供屬性加值而提供特殊能力，若改造提供屬性加值，加值類型爲內在加值，它與血統提供的加值不疊加，取較高者，但與改造本身逐級疊加。</p>
+<p class="rule">所有兌換了改造的單位在判定上都視爲超自然生物，除非改造本身有說明。</p>
+<p class="rule">瞳術</p>
+<p class="rule">瞳術是一種特殊的能力，可以理解爲針對眼球進行的改造 。 由於其存在的特殊性排斥其他同類技藝的學習 。 一般而言 ， 人物只能有且僅有一個瞳術 ， 但也許有某種改造或能力可以允許你獲得多種瞳術 （ 如雙色瞳 ， 或是眼魔血統等 ）， 瞳術一般無論啓動與否都能提供一定的優勢 ， 啓動時則能提供更大的優勢 
+。瞳術的價格一般與同級別的血統一樣。</p>
+<p class="rule">所有兌換了瞳術的單位在判定上都視爲超自然生物，除非瞳術本身有說明。</p>
+<p class="rule">修真功法</p>
+<p class="rule">如同其字面意思，修真就是各類修仙功法。爲了防止爆體而亡，每個人只能修習一種修真功法。修真功法一般會爲人物帶來各種被動效果，並且可以在各種程度上增幅人物的能力。</p>
+<p class="rule">所有兌換了修真功法的單位在判定上都視爲超自然生物，除非修真功法本身有說明。</p>
+<p class="rule">魔導書</p>
+<p class="rule">在西方世界中，一名魔法研習者最大的願望就是擁有一本屬於自己的魔導書。</p>
+<p class="rule">並不是所有的魔法都隱藏着駭人的祕密、讓凡人的大腦無法承受，或者引發異怪的幻影出沒。有一些魔導書中也會包含睿智的真理，或者是將魔法精煉爲一種技術。從這一點出發，魔導書可能分爲三類：</p>
+<p class="rule">瘋狂的描繪：記載了關於宇宙、時空等等宏大到讓凡人無法理解的祕密，迫使凡人認識到自己在宇宙中的存在只是短暫的異類，以《死靈之書》、《蠕蟲的祕密》、《伊本集》等爲代表。在屬性方面表現爲帶來高加值的同時，給社交屬性帶來減值。提供較爲強大、損傷敵人的能力。</p>
+<p class="rule">真理的記錄：記載了冷靜而寬厚的真實，讓人探尋盡善盡美的物與靈的奧祕，以《平衡書》、《金枝篇》爲代表。帶來智力上的加值，或許補益決心和感知。提供保護性、延長性的能力。</p>
+<p class="rule">技巧的延伸：從高魔法世界而來，記錄着使用魔法的技術，與理念，將魔法視爲當然之事。以《夜天之書》、《暗之魔法卷軸》爲代表。帶來智力上的加值，提供更加實用和具體的能力。</p>
+<p class="rule">一旦魔導書擁有力量，就會有魂魄生於其中。如果靈力更強，那魂魄甚至會擁有肉體。各種強大的魔導書都會擁有各種不同的能力，也會具現化出不同的肉體形態。你從主神空間買到的魔法書都各自不同，你只能擁有一本魔法書 ―― 它們會彼此排斥對方。只要你有足夠的魔力， 符合法術的相應要求，就能將存在書上的法術施展出來。</p>
+<p class="rule">所有兌換了魔導書的單位在判定上都視爲超自然生物，除非魔導書本身有說明。</p>
+<p class="rule">稱號</p>
+<p class="rule">稱號是一種經過系統的訓練而能掌握的技能體系 ， 只要能夠完成同樣的訓練 ， 其收穫也應當相同 。 稱號技能是一系列獨特的能力技能樹，附帶一些專有的技藝技巧，它的撰寫規範通常和普通的能力相近，但自成系統，可以不斷的成長 . 若無特殊說明，稱號每級的價格是 D+1000/C+2000/B+4000/A+8000 /AA+12000/S+16000 ，稱號不會同時存在 AA 級和 S 級，稱號一般都是超自然能力，除非稱號本身特殊說明。</p>
+<p class="rule">能量池</p>
+<p class="rule">能量是一種運用和獲得力量的方式 。 如果沒有特殊描述 ， 能量一般不具有排它性，可以修得複數種能量。</p>
+<p class="rule">每種能量在獲得時，都會同時獲得它的運作機制（包括使用何者作爲關鍵屬性，如何恢復、補充、有否基本用法等等）。</p>
+<p class="rule">如果沒有特殊說明，其他能力不會干涉這種運作機制，而是作爲這種運作機制的補充。</p>
+<details class="ex"><summary>範例 1　<span class="pv">，通用的魔力可以通過冥想來恢復，專長中也有冥想專…</span></summary><div class="exbody">，通用的魔力可以通過冥想來恢復，專長中也有冥想專長，但這是兩種完全不同的能力，人物既可以選擇通過魔力恢復方式中的冥想來恢復魔力，也可以選擇通過冥想專長來恢復魔力，兩者互不干涉，你也不能宣佈在使用冥想專長的時間中包含了通過魔力恢復方式中的冥想。</div></details>
+<p class="rule">所有的能量都是超自然能力，除非有特殊說明。</p>
+<p class="rule">若獲得能量池的能力給予了角色屬性加值，若沒有特殊說明，皆爲修行加值。</p>
+<p class="rule">技藝</p>
+<p class="rule">大多數依靠技巧的能力都被歸於此項 ， 如果沒有特殊說明 ， 所有技藝提供的加值都是招式加值 ， 不會疊加 ， 儘管有時多種技藝可能提高同一能力 （ 如某種心法能使你持續提高防禦 ， 而某種護身勁是在受到攻擊時將能量集中來提供防禦 ， 它們同樣提供防禦 ， 但可能不會疊加 ） ，技藝最大的特點是，它需要人物主動使用，而非被動生效。技藝包含招式、心法、身法、護身勁、技能等，這 些 可以分別啓動，但是當你啓動一個招式的時候無法啓動另外一個招式。技藝一般爲超自然能力，除非技藝本身具備特殊說明。</p>
+<p class="rule">物品</p>
+<p class="rule">物品是最容易理解的東西，從手掌大小的小匕首到高達專用斬艦刀，幾乎所有現實中存在的不存在的物品都可以被創造出來。</p>
+<p class="rule">物品改造</p>
+<p class="rule">對於物品的強化 ， 改造 ， 以及各種插件和特殊材料製造都屬於此列 。 除非特別說明 ， 否則只有提供相同（或相背）特性的物品改造纔會彼此排斥 （ 例如你不能讓件一件魔法武器轉變成魔導器 ， 因爲兩者都提供 <span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性 ） 
+。</p>
+<p class="rule">載具</p>
+<p class="rule">作爲物品的一種，除了多一些特性之外也沒什麼特別可說的。簡單如自行車，複雜如福音戰士 EVANGELION ，只要你有錢都可以弄到手。</p>
+<p class="rule">以上分類中，血統、改造、瞳術、修真、魔導書這五項具有排他性，這種兌換隻能兌換一種，之後只能升級而不能再購買同一分類的其他兌換，此類兌換稱爲“模板能力”。</p>
+<details class="ex"><summary>範例 2　<span class="pv">，兌換了狼人血統的人物不能再兌換吸血鬼血統；兌換…</span></summary><div class="exbody">，兌換了狼人血統的人物不能再兌換吸血鬼血統；兌換了寫輪眼瞳術的人物不能同時具有白眼；進行了人機改造的人物不能再通過基因改造成爲變種人。</div></details>
+<p class="rule">療傷，復活與重置</p>
+<p class="rule">當你經歷了一場惡戰，斷了一隻手一條腿，身受重傷，或者隊友死亡，又或者對自己的兌換不滿意時，你可以在主神空間治癒自己，復活隊友和重新洗點，具體價格和規則請查詢“特殊兌換”。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

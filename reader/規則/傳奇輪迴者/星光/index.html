@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星光 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/傳奇輪迴者/星光</div>
+
+
+<p class="rule">傳奇光球 星光</p>
+<p class="rule">我與星光不相見已月餘了，我最不能忘記的是他的焚化爐。那年冬天，229剛更完了，星光的銼刀也擱置了，正是死命看書的日子，我從傳火羣到交流羣，打算跟着狐狸學點東西。到交流羣見着星光，看見滿羣亂飛的鴿子，又想起228，不禁簌簌地流下眼淚。星光說，“事已如此，不必爲力量和敏投難過，接下來繼續砍法師！”</p>
+<p class="rule">回家看到一堆新資源，星光只能拿出刨子；又找審覈組分了任務。這些日子，羣裏全部都是鴿子，一半爲了咕咕，一半爲了等着咕咕。銼完了，星光要跑了，我也要鴿了，我們便同行。</p>
+<p class="rule">到230時，有朋友約去看書，勾留了幾日；第二日上午便須鴿了去上班，晚上還要念書。星光因爲銼的忙，本已說定不銼我的資源，叫羣裏一個熟識的審覈組鴿子幫忙銼。他再三囑咐鴿子，甚是仔細。但他終於不放心，怕鴿子要飛；頗躊躇了一會。其實我那年已二十歲，資源已交過兩三個，是沒有甚麼要緊的了。他躊躇了一會，終於決定還是自己送我去。我兩三回勸他不必親自銼；他只說，“不要緊，他們銼不好！”</p>
+<p class="rule">我們聊了聊，進了車站。我修錯字，他忙着看DP和描述。描述太多了，得分門別類地看，纔不會漏過髒的1DP。他便又忙着合併。我那時真是聰明過分，總覺他銼的不大漂亮，非自己銼不可。但他終於講定了支線；就讓資源上書。他給我揀定了一個分類；我將他給我銼好的資源再改了改描述。他囑我小心濫強，警醒些，不要咕咕。又囑託鴿子好好照應我。我心裏暗笑他的迂腐；他們只認得復讀，託他們直是白託！而且我這樣大年紀的人，難道還不能料理資源麼？唉，我現在想想，那時真是太聰明瞭！</p>
+<p class="rule">我說道，“星光，你走吧。”他望外看了看，說，“我銼幾個資源去。你就在此地，不要走動。”我看那邊小羣的聊天記錄裏有幾個濫強在互吹。走到那邊小羣，須進了驗證，須問問題的。星光是一個懶貨，走過去自然要費事些。我本來要去看看的，他不肯，只好讓他去。我看見他拿着刨子，提着銼刀，揹着焚化爐和絞肉機，悄悄地加到羣裏，慢慢摸下去，尚不大難。可是他和濫強搭上話了，要銼，就不容易了；整顆光球向左微傾，顯出努力的樣子。這時我看見他的背影，我的汗很快地流下來了。我趕緊拭乾了汗，怕他銼我，也怕別人看見。我再向外看時，他已抱了銼好的資源望回走了。到羣裏時，他先將資源散放在文件夾裏，自己慢慢收集，再一起進焚化爐。到這邊時，我趕緊躲遠點。他和我在羣裏看資源，將資源一股腦兒放在文件夾裏。於是撲撲那些成灰的資源，心裏很輕鬆似的，過一會說，“我走了；寫好了給我！”我望着他走出去。他走了幾步，回過頭看見我，說，“進去吧，沒有濫強。”等他的背影混入來來往往的光球裏，再找不着了，我便進來坐下，我的冷汗又來了。</p>
+<p class="rule">該死，我的新資源怕是要成灰了.</p>
+<p class="rule">12450 年 7 月在主神空間。 ?</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

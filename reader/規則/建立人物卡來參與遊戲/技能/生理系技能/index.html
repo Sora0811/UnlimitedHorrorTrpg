@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生理系技能 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../../index.html?page=guide/">首頁</a> ／ <a href="../../../../index.html?page=tips/">閱讀提示</a> ／ 規則/建立人物卡來參與遊戲/技能/生理系技能</div>
+
+
+<p class="rule">技能詳細說明：</p>
+<p class="rule">需要注意的是，本技能詳述說明的皆爲自然本質導致的情況：</p>
+<p class="rule">需要注意的是，針對武器（如手槍，刀劍等），對應的專業爲對應的武器，沒有白刃攻擊，肉搏攻擊這種專業（投擲則見下）。</p>
+<p class="rule">運動 (Athletics) ：行走、跑步、跳躍、投擲武器，各種型態的運動。</p>
+<p class="rule">常見用法和對應專業：</p>
+<p class="rule">投擲武器攻擊：敏捷 + 運動（輕投擲武器）、敏捷+運動（投擲武器）或者力量 + 運動（重投擲武器）</p>
+<p class="rule">詳情見“戰鬥規則”頁</p>
+<p class="rule">反射豁免檢定：</p>
+<p class="rule">反射檢定：敏捷 + 運動（自我保護）</p>
+<p class="rule">請注意，由於自我保護是人類的本能，所以進行反射豁免檢定時，就算角色沒有“自我保護”專業，也不會受到沒有專業的懲罰。</p>
+<p class="rule">射線攻擊：</p>
+<p class="rule">射線攻擊：敏捷 + 運動（射線）</p>
+<p class="rule">本項目一般都無法通過自然本質獲得，一般都是通過超自然能力纔可獲得，具體的效果和內容參考對應能力。</p>
+<p class="rule">噴吐攻擊：</p>
+<p class="rule">噴吐攻擊：敏捷 + 運動（噴吐）</p>
+<p class="rule">本項目一般都無法通過自然本質獲得，一般都是通過超自然能力纔可獲得，具體的效果和內容參考對應能力。</p>
+<p class="rule">射擊：</p>
+<p class="rule">能量：敏捷 + 運動（射擊）</p>
+<p class="rule">本項目一般都無法通過自然本質獲得，一般都是通過超自然能力纔可獲得，具體的效果和內容參考對應能力。</p>
+<p class="rule">資源中某些運動專業爲“能量射擊”的專業就是本專業。</p>
+<p class="rule">闖越：敏捷 + 運動（闖越）或者力量 + 運動（闖越）</p>
+<p class="rule">詳情見“戰鬥規則”頁</p>
+<p class="rule">平衡感：</p>
+<p class="rule">平衡感：敏捷 + 運動（平衡感）</p>
+<p class="rule">技能說明：當人物走索、窄梁、突出岩石、或穿越凹凸不平的地面時，本技能可使其保持平衡。</p>
+<p class="rule">平衡感檢定受到盔甲減值影響。每有 1 點盔甲減值，則平衡感檢定失去 1DP 。</p>
+<p class="rule">動作：無需動作。一次平衡檢定不需要一個動作；它是作爲其他動作的一部分或者作爲對某種情況的反應。</p>
+<p class="rule">使用：人物可在不穩定的地面行走。</p>
+<p class="rule">若檢定成功，人物能以正常速度的一半，在該地面移動 1 輪。</p>
+<p class="rule">若檢定的成功數超過 DC 一倍，則人物能以正常速度在該地面移動 1 輪。</p>
+<p class="rule">若檢定失敗，則人物 1 輪無法移動。</p>
+<p class="rule">若檢定失敗，併成功數小於 DC 的一半（向下取整），則人物倒地。</p>
+<p class="rule">DC 與行走地面有關：</p>
+<p class="rule">狹窄的表面</p>
+<p class="rule">難度等級</p>
+<p class="rule">崎嶇地面</p>
+<p class="rule">難度調整</p>
+<p class="rule">30CM-40CM</p>
+<p class="rule">DC1</p>
+<p class="rule">溼滑結冰</p>
+<p class="rule">DC+1</p>
+<p class="rule">10CM-30CM</p>
+<p class="rule">DC2</p>
+<p class="rule">阻礙（密碎石，天然地面）</p>
+<p class="rule">DC+1</p>
+<p class="rule">不到 10CM</p>
+<p class="rule">DC3</p>
+<p class="rule">傾斜多角</p>
+<p class="rule">DC+1</p>
+<p class="rule">若你在平衡感失敗的當回合遭到攻擊，則視爲陷入無支線等級的措手不及。並且若該次攻擊成功命中，則你需要再次進行敏捷 + 運動（平衡感）檢定，若失敗，則倒地。</p>
+<p class="rule">另外，如果進行雙移動或者衝鋒，那麼需要同時通過兩次檢定。</p>
+<p class="rule">跳躍：</p>
+<p class="rule">跳躍：力量 + 運動（跳躍）</p>
+<p class="rule">技能說明：本技能可跳過陷坑、圍籬，或接觸低垂的樹枝。以及跳起來夠到某些物品。</p>
+<p class="rule">跳躍檢定受到盔甲減值影響。每有 1 點盔甲減值，則跳躍檢定檢定失去 2DP 。</p>
+<p class="rule">動作：跳躍無需動作。一次跳躍檢定包含於移動中，爲移動動作的一部分。若人物在跳躍的過程中耗盡其速度，則其下個動作（標準動作，或者下個回合的移動動作，以此類推）必須用剩餘的移動動作補全該次跳躍的動作。</p>
+<p class="rule">跳躍檢定與角色的速度有直接關係，這一般被稱爲助跑。</p>
+<p class="rule">在跳躍之前，角色可以先直線移動一段距離，角色每移動了 1 米，則在接下來的跳躍檢定中獲得 1DP 增強加值，上限爲角色的力量值。</p>
+<p class="rule">若沒有進行助跑，則角色跳躍檢定的最終成功數減半。</p>
+<p class="rule">規則和資源中提到 “ 你的跳躍視爲已經助跑 ” 或者類似的能力，意思爲角色就算沒有進行助跑，則角色的跳躍檢定的最終成功數也不會減半。</p>
+<p class="rule">跳躍的移動包含於 1 輪內最大的移動距離。</p>
+<details class="ex"><summary>範例 1　<span class="pv">一個角色每輪可以移動 20 米，其助跑 15 米…</span></summary><div class="exbody">一個角色每輪可以移動 20 米，其助跑 15 米，然後跳躍了 3 米，這種情況下，其還有 2 米剩餘可以繼續移動。</div></details>
+<p class="rule">若該角色跳躍了 5 米，則這種情況下，其正好達到了自己的一個移動動作的最大移動速度，則剛好停下。</p>
+<p class="rule">若該角色跳躍了 10 米，則這種情況下，其超過了自己的一個移動動作的最大移動速度，這時若角色當回合還有標準動作，則必須將標準動作下降爲移動動作繼續進行移動結算。否則，角色將失去下一輪的移動動作用以補全，並且在這期間角色視爲“浮空”狀態。</p>
+<p class="rule">當然，在起跳之前，角色可以先判斷落點位置，一般來說，智力 2 以上的生物都可以做到這一點。若角色如此做，則可以先進行智力 + 運動（跳躍）檢定，每有 1 個成功數，則可以減少其跳躍檢定的 1 點成功數用於調整距離。</p>
+<p class="rule">跳躍分爲跳高，跳遠以及往下跳三種：</p>
+<p class="rule">跳高：調高爲垂直跳躍，爲了夠到某個物品或者抓住上面的某個東西。</p>
+<p class="rule">調高的米數： 0.4 米 × 成功數。</p>
+<p class="rule">跳遠：跳遠爲水平跳躍，越過斷崖，溪流，樓宇間距等等。進行跳遠時，角色在最高點的水平時，距離地面的高度爲跳遠米數 /4.</p>
+<p class="rule">跳遠的米數： 1.6 米 × 成功數。</p>
+<p class="rule">往下跳：視爲墜落規則。</p>
+<p class="rule">攀爬：</p>
+<p class="rule">攀爬：力量 + 運動（攀爬）</p>
+<p class="rule">技能使用：本技能可以攀登懸崖，房屋，繩索等。</p>
+<p class="rule">攀爬檢定受到盔甲減值影響。每有 1 點盔甲減值，則攀爬檢定檢定失去 1DP 。</p>
+<p class="rule">動作：攀爬是一種移動。因爲大部分情況下視爲移動動作的一部分，這意味着其可以與其他移動結合成一個移動動作。每個攀爬動作需要分別結算。</p>
+<details class="ex"><summary>範例 2　<span class="pv">角色攀爬了 3 米上了一棵樹，然後經過跳躍 2 …</span></summary><div class="exbody">角色攀爬了 3 米上了一棵樹，然後經過跳躍 2 米到了另外一顆樹，又爬了 3 米，由於角色的移動動作可以移動 10 米，所有這些移動動作包含了上述所有動作，但是由於是 2 個攀爬，所以需要分別進行檢定。</div></details>
+<p class="rule">特殊的是：在摔落的途中或者拉住摔落的目標都不算做動作，這意味着你可以在回合外抓住摔落的目標，但是這需要一個反射動作。</p>
+<p class="rule">使用：人物可在斜坡，牆壁，或者其他傾斜面，樹木，巖壁上移動。</p>
+<p class="rule">若檢定成功，人物能以基礎速度 1/4 的速度移動 1 輪。</p>
+<p class="rule">若檢定的成功數超過 DC 一倍，則人物能以基礎速度 1/2 的速度移動 1 輪。</p>
+<p class="rule">若檢定失敗，則人物 1 輪無法移動。</p>
+<p class="rule">若檢定失敗，併成功數小於 DC 的一半（向下取整），則人物摔落。</p>
+<p class="rule">根據以下不同的情況可以獲得一些加值或減值：</p>
+<p class="rule">環境</p>
+<p class="rule">難度</p>
+<p class="rule">特殊情況</p>
+<p class="rule">難度調整</p>
+<p class="rule">有繩索，梯子等</p>
+<p class="rule">DC1</p>
+<p class="rule">有兩面牆壁平行可供利用</p>
+<p class="rule">DC-2</p>
+<p class="rule">表面只有一些攀附點，如欄杆</p>
+<p class="rule">DC2</p>
+<p class="rule">有兩面牆壁互相垂直可利用</p>
+<p class="rule">DC-1</p>
+<p class="rule">只能使用雙手，天然牆壁，繩子</p>
+<p class="rule">DC3</p>
+<p class="rule">表面滑溜</p>
+<p class="rule">DC+1</p>
+<p class="rule">表面垂直凹凸不平，磚牆</p>
+<p class="rule">DC4</p>
+<p class="rule">雙腳懸空，僅能依靠雙手，有攀附點</p>
+<p class="rule">DC5</p>
+<p class="rule">表面平整，完全光滑</p>
+<p class="rule">DC10</p>
+<p class="rule">雙腳懸空，每有攀附點，完全光滑</p>
+<p class="rule">DC20</p>
+<p class="rule">正在攀爬的生物由於需要保持自己的身形，失去閃避防禦，並且無法格擋。</p>
+<p class="rule">並且攀爬時一般都需要使用雙手，但是攀附在表面上時只需要一隻手，所以可以空出一隻手進行只需要一隻手的動作。</p>
+<p class="rule">特殊：</p>
+<p class="rule">擁有攀爬速度的角色，則無需進行任何檢定可以在任何表面進行移動。</p>
+<p class="rule">擁有蛛行術的角色，可以無需檢定在任何固體平面上以基礎路行速度正常移動，並且不會失去防禦，可以如常格擋。</p>
+<p class="rule">若角色在攀爬時受到傷害，則必須以該攀爬 DC 進行一次攀爬檢定，若檢定失敗則從該位置上摔落。</p>
+<p class="rule">角色可以在一些表面上開鑿攀附點或者站立點，只要有適當的工具或者能力即可，改造後這些表面視爲擁有攀附點， DC 按上表進行改變。</p>
+<p class="rule">摔落的途中停住：</p>
+<p class="rule">進行攀爬檢定， DC 爲該處攀爬檢定所需 DC 翻倍。</p>
+<p class="rule">抓住摔落的目標：</p>
+<p class="rule">首先，角色必須對摔落的目標進行一次近戰肉搏接觸攻擊檢定，若成功命中，則視爲拉住該目標。這次檢定失敗，會導致沒有抓住目標，目標會繼續摔落。</p>
+<p class="rule">然後進行一次攀爬檢定， DC 增加 2 點。若檢定成功，則成功拉住該目標後穩住自己的身形。這次檢定失敗，會導致雖然抓住了，但是沒抓穩，目標會繼續掉落。</p>
+<p class="rule">若這次檢定你失敗，並且成功數小於總 DC 的一半，則你與該目標一起繼續摔落。</p>
+<p class="rule">同時若你抓住該目標後，若你的負重達到滿載，則這次攀爬檢定自動失敗。</p>
+<p class="rule">逃脫：</p>
+<p class="rule">逃脫：敏捷 + 運動（逃脫）</p>
+<p class="rule">本技能可以掙脫捆綁，擺脫擒抱，穿越狹小空間等。</p>
+<p class="rule">動作：從繩索，鐐銬這種有形固定中逃脫的檢定是一個 1 分鐘檢定。從擒抱和壓制中逃脫爲標準動作。穿過狹小空間則要取決於空間的長度。而某些特殊資源中逃脫請查看不同的資源。</p>
+<p class="rule">使用：角色可以從束縛，捆綁，擒抱，壓制中逃脫。</p>
+<p class="rule">一般我們根據下表來決定逃脫 DC ：</p>
+<p class="rule">情況</p>
+<p class="rule">難度</p>
+<p class="rule">擒抱和壓制</p>
+<p class="rule">與擒抱者進行擒抱對抗，詳情看擒抱規則</p>
+<p class="rule">網子或者器械</p>
+<p class="rule">對應的器械會有逃脫 DC ，某些上鎖的需要手上功夫（開鎖）檢定</p>
+<p class="rule">狹小空間</p>
+<p class="rule">DC6</p>
+<p class="rule">用繩子捆綁</p>
+<p class="rule">與擒抱者進行捆綁對抗，詳情看捆綁規則。</p>
+<p class="rule">某些特殊法術或者能力</p>
+<p class="rule">對應的法術或者能力會有 DC 。</p>
+<p class="rule">狹小空間：狹小空間是指角色頭部可以穿越，但是肩膀無法通過的地方。角色無法穿越頭部無法通過的空間。</p>
+<p class="rule">如果你在被監視的情況下嘗試脫逃，則需要進行敏捷 + 手上功夫（盜竊）檢定，對抗目標的感知 + 調查（偵查）檢定，若失敗，則你會被發現。</p>
+<p class="rule">游泳：</p>
+<p class="rule">游泳：力量 + 運動（游泳）</p>
+<p class="rule">本技能可以讓沒有水下行動能力的陸地生物游泳，潛水，在水下行動。</p>
+<p class="rule">水下對於絕大多數角色而言都極爲不友好，因爲大部分的角色無法水下呼吸，更無法在水下自由行動。</p>
+<p class="rule">水下的地形不如陸地的地形複雜多變，但是海牀有許多非凡之處，一處地形可能包含很多處的地形特點。</p>
+<p class="rule">游泳檢定受到盔甲減值影響。每有 1 點盔甲減值，則游泳檢定檢定失去 3DP 。</p>
+<p class="rule">動作：游泳是一種移動。因爲大部分情況下視爲移動動作的一部分，這意味着其可以與其他移動結合成一個移動動作。</p>
+<p class="rule">使用：角色可以在水下行動。</p>
+<p class="rule">若檢定成功，人物能以基礎速度 1/4 的速度移動，在水下視爲在空中具備笨拙的機動性。</p>
+<p class="rule">若檢定的成功數超過 DC 一倍，則人物能以基礎速度 1/2 的速度移動，在水下視爲在空中具備靈活的機動性。</p>
+<p class="rule">若檢定失敗，則人物 1 輪無法移動，同時失去基礎防禦和閃避防禦。</p>
+<p class="rule">若檢定失敗，併成功數小於 DC 的一半（向下取整），則人物下沉到水面以下，失去全部動作，失去基礎防禦，閃避防禦，格擋防禦。</p>
+<p class="rule">沉到水面以下的角色遵循窒息（溺水）規則。</p>
+<p class="rule">請注意：能夠讓你水下呼吸的能力並不代表可以使你在水下自由行動。你依然需要需要游泳檢定。</p>
+<p class="rule">水域情況</p>
+<p class="rule">難度</p>
+<p class="rule">環境修正</p>
+<p class="rule">難度調整</p>
+<p class="rule">風平浪靜</p>
+<p class="rule">DC2</p>
+<p class="rule">緩流不動或逆行</p>
+<p class="rule">DC+3</p>
+<p class="rule">波濤洶湧</p>
+<p class="rule">DC3</p>
+<p class="rule">急流不動或逆行</p>
+<p class="rule">DC 翻倍再 +3</p>
+<p class="rule">暴風雨</p>
+<p class="rule">DC4</p>
+<p class="rule">我們將水域地形分爲兩種：</p>
+<p class="rule">死水：流速低於 5 米的河流皆爲死水，包括不限於一般河流，湖泊，海洋等。在這種環境下，只需要進行正常的游泳檢定即可。流速不會對角色造成影響。</p>
+<p class="rule">流水：流水指的是流速非常快的急流。必須速度達到每輪 6 米以上速度的河流纔可以稱之爲流水，流水也分爲兩個種類：</p>
+<p class="rule">緩流：每輪的流速爲 6 米 -25 米之內的河流稱之爲緩流，在緩流中逆行或者保持原位的角色在進行遊泳檢定失去 4 個成功數。若成功則根據檢定結果計算游泳結果。若失敗，則被沖走。</p>
+<p class="rule">急流：每輪的流速大於 25 米的河流稱之爲急流，在急流中逆行或者保持原位的角色在進行遊泳檢定成功數減半，減半後再失去 3 個成功數，若成功則根據檢定結果計算游泳結果。若失敗，則被沖走。</p>
+<p class="rule">沖走：若角色被沖走，則強制根據水流速度向水流方向進行移動。並且若水流爲急流，則目標下回合必須以標準動作進行力量 + 運動（游泳）檢定，在失去一半成功數後， DC 爲 3 。若成功，則目標可以穩住身體，否則將自動失去全回合動作，然後繼續沖走。</p>
+<p class="rule">每游泳時間超過 1 小時，則角色必須進行一次強韌檢定， DC 爲 4 ，若失敗，則受到差值的疲乏點數，該點數可以累加，會進入毀滅後果。並且 DC 每 2 小時增加 1 點。</p>
+<p class="rule">肉搏 (Athletics) 
+ ：空手打架的能力，拳腳功夫、各種武術等。</p>
+<p class="rule">常見用法和對應專業：</p>
+<p class="rule">肉搏攻擊： 具體的相關規則請去 “ 戰鬥規則 ” 查詢。</p>
+<p class="rule">使用雙手天生武器進行攻擊：力量 + 肉搏（手）</p>
+<p class="rule">需要注意的是，由於版本問題，所有資源中以“掌”“拳”“爪”“肘”等雙臂和手部作爲攻擊的肉搏動作中提到的對應專業，就是“手”專業。</p>
+<p class="rule">使用雙腳天生武器進行攻擊：力量 + 肉搏（腿）</p>
+<p class="rule">需要注意的是，由於版本問題，所有資源中以“腿”“踢”“腳”等腿部以下作爲攻擊的肉搏動作中提到的對應專業，就是“腿”專業。</p>
+<p class="rule">使用牙齒，翅膀等額外天生武器進行攻擊：力量 + 肉搏（對應肢體）</p>
+<details class="ex"><summary>範例 3　<span class="pv">使用牙齒進行攻擊：力量 + 肉搏（牙齒）</span></summary><div class="exbody">使用牙齒進行攻擊：力量 + 肉搏（牙齒）</div></details>
+<details class="ex"><summary>範例 4　<span class="pv">使用翅膀進行攻擊：力量 + 肉搏（翅膀）</span></summary><div class="exbody">使用翅膀進行攻擊：力量 + 肉搏（翅膀）</div></details>
+<details class="ex"><summary>範例 5　<span class="pv">使用觸手進行攻擊：力量 + 肉搏（觸手）</span></summary><div class="exbody">使用觸手進行攻擊：力量 + 肉搏（觸手）</div></details>
+<details class="ex"><summary>範例 6　<span class="pv">使用尾巴進行攻擊：力量 + 肉搏（尾巴）</span></summary><div class="exbody">使用尾巴進行攻擊：力量 + 肉搏（尾巴）</div></details>
+<p class="rule">肉搏擒抱：</p>
+<p class="rule">擒抱：力量 + 肉搏（擒抱）</p>
+<p class="rule">具體的相關規則請去“戰鬥規則”查詢。</p>
+<p class="rule">肉搏衝撞：</p>
+<p class="rule">衝撞：力量 + 肉搏（衝撞）</p>
+<p class="rule">具體的相關規則請去“戰鬥規則”查詢。</p>
+<p class="rule">肉搏摔絆：</p>
+<p class="rule">摔絆：力量 + 肉搏（摔絆）</p>
+<p class="rule">具體的相關規則請去“戰鬥規則”查詢。</p>
+<p class="rule">攻擊特定部位：</p>
+<p class="rule">肉搏攻擊：力量 + 肉搏（攻擊特定部位）</p>
+<p class="rule">這個專業非常特殊，因爲其並不增加你的 DP ，而是改爲忽略 1 點攻擊特定部位減值。並且該專業可以同時與其他專業生效。</p>
+<details class="ex"><summary>範例 7　<span class="pv">你進行力量 + 肉搏（手 
+攻擊特定部位）的攻…</span></summary><div class="exbody">你進行力量 + 肉搏（手 
+攻擊特定部位）的攻擊，使用雙手攻擊目標的眼睛，則你不僅可以獲得專業“手”帶來的 1DP 專業加值，同時忽略攻擊目標眼睛帶來的 1 點特定部位減值。</div></details>
+<p class="rule">特殊的是：有一些能力或者資源讓你專業加值從 1DP 變爲其他 DP ，這種情況，不會影響“攻擊特定部位”專業。</p>
+<p class="rule">肉搏格擋：</p>
+<p class="rule">這是一個防禦行爲，無需檢定。</p>
+<p class="rule">這個專業非常特殊，因爲其並不增加你的 DP ，而是在你進行 ” 格擋防禦 ” 時，給你再額外提供 1 點格擋防禦。</p>
+<p class="rule">特殊的是：有一些能力或者資源讓你專業加值從 1DP 變爲其他 DP ，這種情況，本專業提供的額外格擋防禦也從 1 點變爲相應的數值。</p>
+<p class="rule">駕駛 (Drives) ：泛指駕駛各種交通工具的技能，也包括撞擊、追車之類的能力。但是不完全表示你能在坦克和蓮花跑車之間遊走自如，這會表現在環境懲罰上。</p>
+<p class="rule">常見用法和對應專業：</p>
+<p class="rule">具體的操縱載具請見載具規則，這裏只是列出一些載具專業。</p>
+<p class="rule">根據載具的類型，我們將所需專業也分爲了三種：</p>
+<p class="rule">操縱輕型載具：所需專業 ” 輕型載具 ” 。</p>
+<p class="rule">操控重型載具：所需專業 ” 重型載具 ” 。</p>
+<p class="rule">操控人形機器人：所需專業 ” 人形機器人 ” 。</p>
+<p class="rule">有一些載具可能擁有特殊的專業要求，如 ”EVA”“ 高達 ” 等，這些需要另行滿足，並且必須全部滿足，纔不會受到技能專業懲罰。</p>
+<p class="rule">槍械 (Firearms) ：從手槍到重型機關槍，各種槍枝使用、保養、修理的技能。</p>
+<p class="rule">常見用法和對應專業：</p>
+<p class="rule">槍械攻擊： 具體的相關規則請去 ” 戰鬥規則 ” 查詢。</p>
+<p class="rule">由於槍械自己對應的 ” 物品分類 ” 所以，我們將專業也對應一一分類到對應的專業中。</p>
+<p class="rule">使用手槍進行槍械攻擊：敏捷 + 槍械（手槍）</p>
+<p class="rule">使用機槍進行槍械攻擊：敏捷 + 槍械（機槍）</p>
+<p class="rule">使用步槍進行槍械攻擊：敏捷 + 槍械（步槍）</p>
+<p class="rule">使用炮進行槍械攻擊：智力 + 槍械（炮）</p>
+<p class="rule">使用弩進行槍械攻擊：敏捷 + 槍械（弩）</p>
+<p class="rule">槍械瞄準：</p>
+<p class="rule">這個專業非常特殊，因爲其並不增加你的 DP ，而是可以讓你更快的進行瞄準。</p>
+<p class="rule">當你進行瞄準時，你第一輪的瞄準視爲已經瞄準了 2 輪，這意味着你第一輪的瞄準輪數 +1 。</p>
+<p class="rule">需要注意的是，你只有第一輪的瞄準會變爲瞄準 2 輪，不會影響後續的瞄準。</p>
+<p class="rule">特殊的是：有一些能力或者資源讓你專業加值從 1DP 變爲其他 DP ，這種情況，不會影響 ” 槍械瞄準 ” 專業。</p>
+<p class="rule">攻擊特定部位：</p>
+<p class="rule">槍械攻擊：敏捷 + 槍械（攻擊特定部位）</p>
+<p class="rule">這個專業非常特殊，因爲其並不增加你的 DP ，而是改爲忽略 1 點攻擊特定部位減值。並且該專業可以同時與其他專業生效。</p>
+<details class="ex"><summary>範例 8　<span class="pv">你進行敏捷 + 槍械（手槍 
+攻擊特定部位）的…</span></summary><div class="exbody">你進行敏捷 + 槍械（手槍 
+攻擊特定部位）的攻擊，使用手槍攻擊目標的眼睛，則你不僅可以獲得專業 ” 手槍 ” 帶來的 1DP 專業加值，同時忽略攻擊目標眼睛帶來的 1 點特定部位減值。</div></details>
+<p class="rule">特殊的是：有一些能力或者資源讓你專業加值從 1DP 變爲其他 DP ，這種情況，不會影響 ” 攻擊特定部位 ” 專業。</p>
+<p class="rule">槍械格擋：</p>
+<p class="rule">這是一個防禦行爲，無需檢定。</p>
+<p class="rule">這個專業非常特殊，一般情況下，當你持有 ” 槍械 ” 進行格擋時，使用的是你的白刃格擋。</p>
+<p class="rule">所以，本專業在一般情況下沒有任何意義。但是若你有任何能力可以讓你使用槍械技能值進行 ” 槍械格擋 ” 。在此情況下，你在進行 ” 槍械格擋防禦 ” 時，給你再額外提供 1 點格擋防禦。</p>
+<p class="rule">特殊的是：有一些能力或者資源讓你專業加值從 1DP 變爲其他 DP ，這種情況，本專業提供的額外格擋防禦也從 1 點變爲相應的數值。</p>
+<p class="rule">手上功夫 (Larceny) ：從破壞安全系統到開鎖到扒竊，此方面所有的能力。</p>
+<p class="rule">常見用法和對應專業：</p>
+<p class="rule">開鎖：</p>
+<p class="rule">智力 + 手上功夫（開鎖）</p>
+<p class="rule">本專業可以幫助你打開有鎖孔和鑰匙的鎖。</p>
+<p class="rule">需要注意的是，使用本專業進行開鎖時手邊一定要有合適的工具（鑿子、撬杆、鑰匙模、鐵絲等）。</p>
+<p class="rule">開鎖所需時間一般會寫在對應的鎖上，若沒有寫，則是一個整輪動作。</p>
+<p class="rule">開鎖 DC 一般會寫在對應的鎖上 .</p>
+<p class="rule">除了上述基本用法以外，你還可以用本技能打開陷阱，對一個裝置動手腳。</p>
+<p class="rule">包括接觸該裝置，或者啓動該裝置，或者讓其正常工作一小會，然後在一段時間後（通常爲使用後 1d4 輪或分鐘）就會失效或壞掉。</p>
+<p class="rule">動作：做一次解除裝置檢定所需時間依賴於之前提到的任務。解除一個簡單的裝置需要一輪，是一個整輪動作。一個較複雜的裝置需要 1d4 或 2d4 輪。</p>
+<p class="rule">若檢定成功，則你成功按照你的意願改變了該裝置的狀態。</p>
+<p class="rule">若檢定失敗，則該裝置將繼續按照原本的設定運行。</p>
+<p class="rule">若檢定失敗，併成功數小於 DC 的一半（向下取整），則可能會引發不良後果，比如鎖孔損壞，陷阱觸發，汽車無法使用等，由 ST 判斷。</p>
+<p class="rule">工作難度</p>
+<p class="rule">類似情況</p>
+<p class="rule">難度</p>
+<p class="rule">所需時間</p>
+<p class="rule">簡單的工作</p>
+<p class="rule">堵住鎖</p>
+<p class="rule">DC1</p>
+<p class="rule">1 輪</p>
+<p class="rule">較難的工作</p>
+<p class="rule">破壞汽車引擎</p>
+<p class="rule">DC2</p>
+<p class="rule">1D4 輪</p>
+<p class="rule">困難的工作</p>
+<p class="rule">不用鑰匙發動車輛</p>
+<p class="rule">DC3</p>
+<p class="rule">2D4 輪</p>
+<p class="rule">幾乎不可能的工作</p>
+<p class="rule">使用精密的工具打開銀行金庫大門</p>
+<p class="rule">DC10</p>
+<p class="rule">1D4 分鐘</p>
+<p class="rule">請注意：本技能並不能讓你打開電子鎖，指紋鎖，虹膜鎖或者某些電腦控制的裝置。</p>
+<p class="rule">盜竊：</p>
+<p class="rule">敏捷 + 手上功夫（盜竊）</p>
+<p class="rule">本專業可使你偷走他人的物品。</p>
+<p class="rule">動作：通常是一個標準動作。但是你可以選擇承受 5DP 的減值的情況下以一個自由動作來做一次敏捷 + 手上功夫（盜竊）檢定。</p>
+<p class="rule">使用：角色可以偷偷拿走他人的物品。</p>
+<p class="rule">情況</p>
+<p class="rule">難度</p>
+<p class="rule">環境修正</p>
+<p class="rule">難度調整</p>
+<p class="rule">無人看管</p>
+<p class="rule">DC2</p>
+<p class="rule">物品體積 1</p>
+<p class="rule">DC+1</p>
+<p class="rule">從他人身上偷取</p>
+<p class="rule">DC4</p>
+<p class="rule">物品體積 2</p>
+<p class="rule">DC+2</p>
+<p class="rule">以此類推</p>
+<p class="rule">以此類推</p>
+<p class="rule">當你偷走的物品體積超過你自身體積或目標體積一半時，你盜竊檢定的所有成功數減半。</p>
+<p class="rule">當你偷走的物品體積超過你自身體積或目標體積時，你盜竊自動失敗。</p>
+<p class="rule">當你偷走的物品是目標的持有物品或穿戴身上的盔甲，頭盔，鞋，手套時，你盜竊自動失敗。</p>
+<p class="rule">當你進行本檢定的時候，所有可以察覺你這個行爲的角色可以進行感知 + 調查（偵查）檢定來察覺你這個盜竊行爲。目標的這個檢定並不會妨礙你的行動，僅代表對方是否察覺。</p>
+<p class="rule">如果你現在的狀態擁有較高的反偵測等級，且目標無法對你進行偵測定位，目標依然可以使用本檢定來察覺是否有物品丟失，但是就算其成功，也不會知道是你拿走的而已。</p>
+<p class="rule">注意：無論你是否盜竊成功，若目標的感知 + 調查（偵查）檢定對抗你成功，則目標依然可以發現你的動作有異。</p>
+<p class="rule">（另： ST 可以無條件阻止你偷隊友的東西）</p>
+<p class="rule">隱藏物品：</p>
+<p class="rule">智力 + 手上功夫（隱藏物品）</p>
+<p class="rule">本專業可以讓你將一些不想見人的東西藏匿在身上，從而帶到某個地方。</p>
+<p class="rule">動作：由於需要你提前藏匿，所以這需要花費一個標準動作。但是你可以選擇承受 5DP 的減值的情況下以一個自由動作來做一次敏捷 + 手上功夫（隱藏物品）檢定。</p>
+<p class="rule">使用：將某個物品或者目標藏匿在身上。</p>
+<p class="rule">你進行一個智力 + 手上功夫（隱藏物品）的檢定，記錄下成功數。</p>
+<p class="rule">當有目標對你進行搜身或者查找時，該目標進行一個感知 + 調查（搜索 / 偵查）檢定，若其成功數等於或者超過你的成功數，則目標將發現你所隱藏的物品。</p>
+<p class="rule">物品大小</p>
+<p class="rule">難度修正</p>
+<p class="rule">體積小於 1</p>
+<p class="rule">檢定 +1 附加成功</p>
+<p class="rule">體積等於 1</p>
+<p class="rule">無</p>
+<p class="rule">體積等於 2</p>
+<p class="rule">檢定 -1 成功</p>
+<p class="rule">體積等於 3</p>
+<p class="rule">檢定 -2 成功</p>
+<p class="rule">以此類推</p>
+<p class="rule">搜查者接觸你的身體</p>
+<p class="rule">搜查者檢定 +2 附加成功</p>
+<p class="rule">當你隱藏的物品體積超過你自身體積一半時，你隱藏物品檢定的所有成功數減半。</p>
+<p class="rule">當你隱藏的物品體積超過你自身體積時，你隱藏物品檢定自動失敗。</p>
+<p class="rule">但是當你擁有任何類似 ” 你可以將體積 X 以下的 XX 物品藏在身上 ” 時，則你可以無視上述體積要求和對應的體積修正。</p>
+<p class="rule">捆綁：</p>
+<p class="rule">智力 + 手上功夫（捆綁）</p>
+<p class="rule">具體的相關規則請去 ” 捆綁規則 ” 查詢。</p>
+<p class="rule">躲藏 (Stealth) 
+ ：在不被別人發現狀態下，移動、追蹤、隱藏的技能。</p>
+<p class="rule">常見用法和對應專業：</p>
+<p class="rule">躲藏：</p>
+<p class="rule">敏捷 + 躲藏（隱藏）</p>
+<p class="rule">具體的相關規則請去 ” 偵測與對抗 ” 查詢。</p>
+<p class="rule">躲藏檢定受到盔甲減值影響。每有 1 點盔甲減值，則躲藏檢定檢定失去 1DP 。</p>
+<p class="rule">動作：通常而言，躲藏是一個移動動作。</p>
+<p class="rule">使用：躲避到掩蔽物或者隱蔽物後面，讓別人無法發現自己。</p>
+<p class="rule">若要使用躲藏，則必須有掩蔽或者隱蔽纔行。</p>
+<p class="rule">此時的若成功躲藏，則視爲一個無支線自然本質的反偵測手段。</p>
+<p class="rule">若你已經被其他角色關注，則你無法躲藏，除非你可以讓這些已經關注你的角色分心並且附近有地方可以躲藏，或者繞道掩體後面這些角色看不到你的位置你纔可以進行躲藏。</p>
+<p class="rule">潛行：</p>
+<p class="rule">敏捷 + 躲藏（潛行）</p>
+<p class="rule">本技能可以讓你悄無聲息的靠近目標，或者偷偷跑路。</p>
+<p class="rule">潛行檢定受到盔甲減值影響。每有 1 點盔甲減值，則潛行檢定檢定失去 2DP 。</p>
+<p class="rule">動作：潛行是一種移動。因爲大部分情況下視爲移動動作的一部分，這意味着其可以與其他移動結合成一個移動動作。</p>
+<p class="rule">使用：偷偷的移動，讓別人不發現自己。</p>
+<p class="rule">潛行是針對某些特定目標的，所以在潛行時，使用者要指定一名或者數名目標，又或者針對某個方向進行潛行。</p>
+<p class="rule">一般情況下，潛行與躲藏一樣，在被目標關注時你無法潛行。</p>
+<p class="rule">你的潛行檢定與目標自身的感知 + 調查（聆聽），感知 + 調查（偵查）來對抗。若你成功，則你潛行成功，否則潛行失敗。</p>
+<p class="rule">被潛行者針對的目標，若你處於其偵測範圍內，其每輪開始時皆可進行一次對抗。</p>
+<p class="rule">當你進行潛行時，你的基礎移動速度下降一半。若你不下降你的基礎移動速度，則你潛行檢定的成功數減半。</p>
+<p class="rule">某些環境不方便你的潛行，這部分在環境規則中詳查。</p>
+<p class="rule">當潛行者成功對目標展開行動時，目標措手不及，這是一個自然本質的無支線等級的措手不及。若當前回合爲戰鬥第一輪，則潛行者成功突襲，潛行者進入突襲輪。若有多個潛行者一起行動，且他們互相感知，則全部進入突襲輪。</p>
+<p class="rule">求生 (Survival) ：在戶外生存的技能，包括尋覓食料、棲息處所、避免野獸的襲擊等，還有對抗毒素和疾病，以及追蹤目標的能力。</p>
+<p class="rule">常見用法和對應專業：</p>
+<p class="rule">自然環境生存：</p>
+<p class="rule">感知 + 求生（野外求生）</p>
+<p class="rule">本技能可追跡、在野外打獵、帶領隊伍安全穿越冰原、辨識附近是否住有梟頭熊、預測天氣、或避開流沙等自然危險等。</p>
+<p class="rule">動作：可變。單獨的一次生存檢定可能需要數個小時或者一整天。用來尋找足跡的生存檢定至少需要一個整輪動作，並且有可能會更長。</p>
+<p class="rule">在野外求生時，你要爲每一件事分別進行檢定，通常在野外行動時，包括以下行爲需要檢定：</p>
+<p class="rule">野外求生項目</p>
+<p class="rule">難度</p>
+<p class="rule">時間</p>
+<p class="rule">代價</p>
+<p class="rule">找到東南西北</p>
+<p class="rule">DC1</p>
+<p class="rule">1 個整輪</p>
+<p class="rule">無</p>
+<p class="rule">避開喫人沼澤或者流沙</p>
+<p class="rule">DC2</p>
+<p class="rule">被動檢定</p>
+<p class="rule">無</p>
+<p class="rule">預報 24 小時之內的天氣</p>
+<p class="rule">DC3</p>
+<p class="rule">1 個整輪</p>
+<p class="rule">無</p>
+<p class="rule">帶路，指引方向</p>
+<p class="rule">DC3</p>
+<p class="rule">10 分鐘</p>
+<p class="rule">失敗迷路</p>
+<p class="rule">尋找食物和水</p>
+<p class="rule">每成功數 1 份</p>
+<p class="rule">一整天</p>
+<p class="rule">全天半速移動</p>
+<p class="rule">對抗惡劣天氣的強韌檢定 +2DP （生火取暖）</p>
+<p class="rule">每成功數一個人</p>
+<p class="rule">1D4 小時</p>
+<p class="rule">持續時間半速移動</p>
+<p class="rule">強韌豁免檢定：</p>
+<p class="rule">強韌檢定：耐力 + 求生（自我保護）</p>
+<p class="rule">請注意，由於自我保護是人類的本能，所以進行強韌豁免檢定時，就算角色沒有 ” 自我保護 ” 專業，也不會受到沒有專業的懲罰。</p>
+<p class="rule">追蹤：</p>
+<p class="rule">感知 + 求生（追蹤）</p>
+<p class="rule">你可以追蹤目標的蹤跡。</p>
+<p class="rule">動作：無需動作。</p>
+<p class="rule">使用：追蹤他人</p>
+<p class="rule">在追蹤時，每追蹤 2000 米，則需要進行一次感知 + 生存（追蹤）檢定，若成功方可繼續追蹤，否則追蹤宣告失敗。</p>
+<p class="rule">同時，由 ST 判定，每當所追蹤的蹤跡變爲難以辨認，比如被其他蹤跡覆蓋，刻意抹去，蹤跡後退，模糊不清，必須再重新做一次感知 + 生存（追蹤）檢定。</p>
+<p class="rule">，一般情況下，蹤跡只會留在地面上，所以你在追蹤時，只能停留在地面上。</p>
+<p class="rule">一個飛行的生物很難留下蹤跡。</p>
+<p class="rule">當你進行追蹤時，你的基礎移動速度下降一半。若你不下降你的基礎移動速度，則你追蹤檢定的成功數減半。</p>
+<p class="rule">你在追蹤時，根據以下情況調節你追蹤的 DC ：</p>
+<p class="rule">地面情況</p>
+<p class="rule">難度</p>
+<p class="rule">體積影響</p>
+<p class="rule">難度調整</p>
+<p class="rule">環境影響</p>
+<p class="rule">難度調整</p>
+<p class="rule">異常鬆軟的地面（雪地）</p>
+<p class="rule">DC1</p>
+<p class="rule">體積 1</p>
+<p class="rule">DC+2</p>
+<p class="rule">被追蹤人數每多 5 個</p>
+<p class="rule">DC-1</p>
+<p class="rule">鬆軟地面（軟泥）</p>
+<p class="rule">DC2</p>
+<p class="rule">體積 2-3</p>
+<p class="rule">DC+1</p>
+<p class="rule">留下痕跡之後每過 5 天</p>
+<p class="rule">DC+1</p>
+<p class="rule">堅實地面（草地）</p>
+<p class="rule">DC3</p>
+<p class="rule">體積 4-6</p>
+<p class="rule">DC 不變</p>
+<p class="rule">留下痕跡之後每下 5 小時雨</p>
+<p class="rule">DC+1</p>
+<p class="rule">堅硬地面（岩石地）</p>
+<p class="rule">DC4</p>
+<p class="rule">體積 7-10</p>
+<p class="rule">DC-1</p>
+<p class="rule">目標刻意掩蓋（半速移動）</p>
+<p class="rule">DC+1</p>
+<p class="rule">體積 11-15</p>
+<p class="rule">DC-2</p>
+<p class="rule">昏暗</p>
+<p class="rule">DC+1</p>
+<p class="rule">以此類推</p>
+<p class="rule">以此類推</p>
+<p class="rule">起霧或者降雨</p>
+<p class="rule">DC+2</p>
+<p class="rule">被新雪（土）覆蓋</p>
+<p class="rule">DC+2</p>
+<p class="rule">黑暗</p>
+<p class="rule">DC+5</p>
+<p class="rule">白刃 (Weaponary) ： 
+從刀劍到棍棒、槍、矛等等的使用技能。</p>
+<p class="rule">常見用法和對應專業：</p>
+<p class="rule">白刃攻擊： 具體的相關規則請去 ” 戰鬥規則 ” 查詢。</p>
+<p class="rule">由於白刃武器自己對應的 ” 物品分類 ” 所以，我們將專業也對應一一分類到對應的專業中。</p>
+<p class="rule">使用長劍進行白刃攻擊：力量 + 白刃（長劍）</p>
+<p class="rule">使用重劍進行白刃攻擊：力量 + 白刃（重劍）</p>
+<p class="rule">使用突刺劍進行白刃攻擊：力量 + 白刃（突刺劍）</p>
+<p class="rule">使用舞扇進行白刃攻擊：力量 + 白刃（扇子）</p>
+<p class="rule">攻擊特定部位：</p>
+<p class="rule">白刃攻擊：力量 + 白刃（攻擊特定部位）</p>
+<p class="rule">這個專業非常特殊，因爲其並不增加你的 DP ，而是改爲忽略 1 點攻擊特定部位減值。並且該專業可以同時與其他專業生效。</p>
+<details class="ex"><summary>範例 9　<span class="pv">你進行力量 + 白刃（長劍 
+攻擊特定部位）的…</span></summary><div class="exbody">你進行力量 + 白刃（長劍 
+攻擊特定部位）的攻擊，使用長劍攻擊目標的眼睛，則你不僅可以獲得專業 ” 長劍 ” 帶來的 1DP 專業加值，同時忽略攻擊目標眼睛帶來的 1 點特定部位減值。</div></details>
+<p class="rule">特殊的是：有一些能力或者資源讓你專業加值從 1DP 變爲其他 DP ，這種情況，不會影響 ” 攻擊特定部位 ” 專業。</p>
+<p class="rule">白刃格擋：</p>
+<p class="rule">這是一個防禦行爲，無需檢定。</p>
+<p class="rule">這個專業非常特殊，因爲其並不增加你的 DP ，而是改爲當你使用白刃技能值進行 ” 白刃格擋防禦 ” 時，給你再額外提供 1 點格擋防禦。</p>
+<p class="rule">特殊的是：有一些能力或者資源讓你專業加值從 1DP 變爲其他 DP ，這種情況，本專業提供的額外格擋防禦也從 1 點變爲相應的數值。</p>
+<p class="rule">弓箭 (bows) ：使用弓箭的能力，包括以弓箭射擊等。</p>
+<p class="rule">常見用法和對應專業：</p>
+<p class="rule">弓箭攻擊： 具體的相關規則請去 ” 戰鬥規則 ” 查詢。</p>
+<p class="rule">弓箭攻擊：敏捷 + 弓箭（弓箭）</p>
+<p class="rule">弓箭瞄準：</p>
+<p class="rule">這個專業非常特殊，因爲其並不增加你的 DP ，而是可以讓你更快的進行瞄準。</p>
+<p class="rule">當你進行瞄準時，你第一輪的瞄準視爲已經瞄準了 2 輪，這意味着你第一輪的瞄準輪數 +1 。</p>
+<p class="rule">需要注意的是，你只有第一輪的瞄準會變爲瞄準 2 輪，不會影響後續的瞄準。</p>
+<p class="rule">特殊的是：有一些能力或者資源讓你專業加值從 1DP 變爲其他 DP ，這種情況，不會影響 ” 弓箭瞄準 ” 專業。</p>
+<p class="rule">攻擊特定部位：</p>
+<p class="rule">弓箭攻擊：敏捷 + 弓箭（攻擊特定部位）</p>
+<p class="rule">這個專業非常特殊，因爲其並不增加你的 DP ，而是改爲忽略 1 點攻擊特定部位減值。並且該專業可以同時與其他專業生效。</p>
+<details class="ex"><summary>範例 10　<span class="pv">你進行敏捷 + 弓箭（弓箭 
+攻擊特定部位）的…</span></summary><div class="exbody">你進行敏捷 + 弓箭（弓箭 
+攻擊特定部位）的攻擊，使用弓箭攻擊目標的眼睛，則你不僅可以獲得專業 ” 弓箭 ” 帶來的 1DP 專業加值，同時忽略攻擊目標眼睛帶來的 1 點特定部位減值。</div></details>
+<p class="rule">特殊的是：有一些能力或者資源讓你專業加值從 1DP 變爲其他 DP ，這種情況，不會影響 ” 攻擊特定部位 ” 專業。</p>
+<p class="rule">弓箭格擋：</p>
+<p class="rule">這是一個防禦行爲，無需檢定。</p>
+<p class="rule">這個專業非常特殊，一般情況下，當你持有 ” 弓箭 ” 進行格擋時，使用的是你的白刃格擋。</p>
+<p class="rule">所以，本專業在一般情況下沒有任何意義。但是若你有任何能力可以讓你使用弓箭技能值進行 ” 弓箭格擋 ” 。在此情況下，你在進行 ” 弓箭格擋防禦 ” 時，給你再額外提供 1 點格擋防禦。</p>
+<p class="rule">特殊的是：有一些能力或者資源讓你專業加值從 1DP 變爲其他 DP ，這種情況，本專業提供的額外格擋防禦也從 1 點變爲相應的數值。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

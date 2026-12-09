@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>超凡神聖 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/特殊規則部分/超凡神聖</div>
+
+
+<p class="rule">超凡神聖：</p>
+<p class="rule">超凡神聖是指凡人與神牴之間的差距。</p>
+<p class="rule">擁有超凡神聖則意味着從此你將步入“神”的境界。</p>
+<p class="rule">爲了方便區分，我們將神格分爲 0-20 個等級。</p>
+<p class="rule">神格</p>
+<p class="rule">本質：魔幻本質</p>
+<p class="rule">前提：擁有神格（或者超凡神聖）</p>
+<p class="rule">價格：S+16000</p>
+<p class="rule">描述：神格是神靈的力量核心，神靈的絕大部分力量都依賴神格運行，傳說中甚至有許多凡人因爲得到了神格而封神成爲神靈。</p>
+<p class="rule">神格提升：你的神格等級提升一級。</p>
+<p class="rule">成神之路：本能力可重複購買，效果疊加。</p>
+<p class="rule">神格 0</p>
+<p class="rule">在這個神格的生物時常被稱爲準神或者半神。有凡人和神祇的子嗣亦屬於這一類。當然絕大部分的天兵天將也屬於此類。著名人物有海格力斯等。</p>
+<p class="rule">神格 1-10</p>
+<p class="rule">這些存在被稱爲次等神。這些神明較弱，一般在神話體系中他們只是某一神系中默默無聞的小神，一般情況下，他們都擅長某個技能或者擔任某個職位。</p>
+<details class="ex"><summary>範例 1　<span class="pv">中國的判官，雷公電母都屬於此類。</span></summary><div class="exbody">中國的判官，雷公電母都屬於此類。</div></details>
+<p class="rule">神格 11-16</p>
+<p class="rule">這些存在稱爲高等神。這些神明一般較強，在神話體系中擔任主要角色，並且擁有較多的信徒，較大的神能。</p>
+<details class="ex"><summary>範例 2　<span class="pv">雷神托爾，戰神阿瑞斯都是此類。</span></summary><div class="exbody">雷神托爾，戰神阿瑞斯都是此類。</div></details>
+<p class="rule">神格 17-19</p>
+<p class="rule">這些存在稱之爲主神。這些神明都是各個神系中最偉大的神明。並且擁有強大的實力和神能。</p>
+<details class="ex"><summary>範例 3　<span class="pv">宙斯，奧丁都是此類。</span></summary><div class="exbody">宙斯，奧丁都是此類。</div></details>
+<p class="rule">神格 20</p>
+<p class="rule">在這個級別的只有創世神。創世神超越了衆神，其存在也許已經不在，但是其地位無法撼動。</p>
+<details class="ex"><summary>範例 4　<span class="pv">盤古，耶和華都是此類。</span></summary><div class="exbody">盤古，耶和華都是此類。</div></details>
+<p class="rule">神能之力：</p>
+<p class="rule">偉大的 神祉擁有無上的神力，這些神力會從各個方面爲神祉提供能力。</p>
+<p class="rule">需要注意的是，神能之力與神格等級息息相關，所以沒有神格的神使沒有神能之力的。</p>
+<p class="rule">神能檢定：神祉體內充斥着無窮的能量從而讓神祉作出的檢定更爲強大，神祉的全檢定獲得神格等級 *5 的神能加值以及等同神格等級的攻擊附加成功。</p>
+<p class="rule">神能加值可以與任何加值疊加。</p>
+<p class="rule">主神級別的神明擁有一種全新的意志力基礎用法：</p>
+<p class="rule">人物在進行一個檢定時（無論回合外還是回合內），可以無需任何動作直接花費 3 點意志力，該次檢定所有 DP 自動取 10 ，但是不獲得任何加骰。</p>
+<p class="rule">神能防禦：神祉周身彌繞着神聖的能量從而賦予神祉作出防禦時比凡物更爲堅固，神祉獲得神格等級 *5 的神能防禦以及等同神格等級的防禦附加成功。</p>
+<p class="rule">神能防禦可以與任何防禦疊加。</p>
+<p class="rule">神能減免：神力的加護讓神祉獲得神格等級 *2DR/- 的傷害減免。</p>
+<p class="rule">神能抗力：神力的加護讓神祉獲得神格等級 *2 的全能量抗力。</p>
+<p class="rule">神能法抗：神力的加護讓神祉獲得神格等級 *2 的法術抗力。</p>
+<p class="rule">神權之力：</p>
+<p class="rule">只要是神明則會獲得神權之力。</p>
+<p class="rule">神聖免疫：</p>
+<p class="rule">神祉對所有變形，石化或者改變目標形態的效果免疫，神祉自身的變形能力仍然可以正常運作。</p>
+<p class="rule">神祉無需食物，水，睡眠，呼吸即可生存。</p>
+<p class="rule">神祉的壽命無限，免疫衰老效果。</p>
+<p class="rule">神祉不會受到任何能量吸取，屬性吸取，屬性傷害的影響。</p>
+<p class="rule">神祉對所有影響心靈的效果都免疫。</p>
+<p class="rule">神祉不會受到環境影響。</p>
+<p class="rule">神祉擁有 擁有難以置信的敏銳的洞察力，其擁有 黑暗視覺。</p>
+<p class="rule">神格對疾病，毒素，睡眠，附身，死亡，震懾，麻痹即死效果均免疫。</p>
+<p class="rule">神格等級爲 11 或更高的神祉對所有禁錮，放逐效果免疫。</p>
+<p class="rule">神格等級爲 17 或更高的神祉對時間，空間，因果律效果免疫。</p>
+<p class="rule">所有有等級的免疫能力，根據你神祉等級決定其對抗等級。</p>
+<p class="rule">初始等級爲 C 級，每有 3 級神祉等級，則支線等級提升 1 級。</p>
+<p class="rule">（ 0 ： C ， 1-3 ： B ， 4-6 ： A ， 7-9 ： S ）</p>
+<p class="rule">超凡能力：</p>
+<p class="rule">1 級或更高的神祉都或多或少的瞭解並掌管着凡間的某些事物，這種聯繫給予神祉力量。</p>
+<p class="rule">神格等級爲 1 或更高的神祉在每個神格等級都會獲得至少一個非凡的力量，稱爲超凡能力，使用一項超凡神聖能力被視爲一個標準動作，以及花費 1 點意志，除非該神力另有說明，超凡神聖能力能夠正常作用於反魔法區域之中，而且也不會受到法術抗力的影響。</p>
+<p class="rule">每個神明象徵着自己所屬領域的能力。</p>
+<p class="rule">每有 1 級神格，神明可以選擇一個自己的領域能力。</p>
+<p class="rule">自然神職：元素，季節，太陽，森林，海洋，泉水，水池，瀑布，風暴，火災，地震，旋風，雨林，冰河，極地，星辰，洞穴，地下城，幽暗地域，黎明、正午、黃昏，夜晚，月亮，陰影，黑暗，荒野，海流，波浪，海風，物理力量，船隻，順風，寒冷，森林豐饒，萌芽，寧靜區域，農作物</p>
+<p class="rule">種族神職：飛行生物，龍，爬蟲類，智性神獸，有智能的非人生，獸化人，野獸與怪物，巫妖，樹精，林中生物，貓科動物，恐龍，極地居民，死者，年輕人</p>
+<p class="rule">職業神職：法師，施法者，德魯依，貴族，遊俠，守衛，保護者，農夫，園丁，墳墓的守衛，獵人，礦工，水手，武僧，盜賊，吟遊詩人，流浪者，死靈法師，聖武士，戰士，強大的酷吏，商隊，騎士</p>
+<p class="rule">技能神職：雕刻，圖畫，文學，作家，製圖，技巧，工藝，建築，鍛造，偷竊，詠詩，歌唱，辯論，魔法，法術，死靈術，武器技巧，謀略，計劃，戰術，預言，航海，海戰，貿易，各種藝術，舞蹈，傳送門，探索，運動，追蹤，農業，自我保護</p>
+<p class="rule">概念神職：至高，遷徙，速度，歡樂，幸福，勝利，冒險，正義，靈感，自由，創造，知識，美麗，愛情，熱情，遺忘，失落，祕密，快樂主義，感官的渴望，復甦，命運，真相，王權，魔法網絡，金錢，財富，貪婪，職責，忠誠，暴動疾病，劇毒，旅行，探索，不死，幸運，厄運，不幸的意外，忍耐，受苦，殉難，堅毅，戰爭，毀滅，掠奪，背叛，殘酷，出生，創造力，活力，疼痛，傷害，苦痛，折磨，苦難，酷刑，，血腥之慾，戰役正統，大型的歡樂慶典，隆重的葬禮，淨化，死亡，穩固，不變，誓言，守護，復仇，報應，公正的賞罰，紛爭，憎恨，暴政，恐懼，惡作劇，謀殺，謊言，陰謀，詐欺，幻象，節日歡慶，政治腐化，和平，生命的週期。</p>
+<p class="rule">1. 生機恢復</p>
+<p class="rule">你可以使萬物恢復生機。</p>
+<p class="rule">效果：以神祉爲中心，向四周召喚拉攏大量的生命之力。進行一個施法檢定，以你爲中心 100 米 / 成功骰範圍內的由你指定的生物將得到你 +1/ 神格等級的快速恢復能力，若對方已經擁有快速恢復能力則疊加。快速恢復超過 4 則以 4 ： 1 的速度恢復惡性傷害。持續 1 輪 /2 成功骰。</p>
+<p class="rule">使用此能力也可以活化無主物品。活體化的會以最切合物品形像的方式進行擬人或動物化，活體化後的屬性爲神格等級 ×2+ 體積修正 + 上神祉消耗的能量。</p>
+<p class="rule">神祉消耗 10%~100% 全屬性 +1~+10 存活時間 12~120 小時</p>
+<p class="rule">體積 5~100 肉體屬性 +0~50 存活時間 -0~100 小時</p>
+<p class="rule">相關神職要素：生命</p>
+<p class="rule">2. 神力回憶</p>
+<p class="rule">神對於事情的細節有超人的記憶力</p>
+<p class="rule">效果：神可以想起某一個類型的任何曾經發生過的事件。這個類型的範圍在神的神職描述裏有說明</p>
+<p class="rule">特殊：神可以多次選擇這個超凡神力，每次必須選擇不同類型</p>
+<p class="rule">相關神職要素：知識</p>
+<p class="rule">3. 真實之力</p>
+<p class="rule">神祉能夠洞察一切謊言，並可以迫使生物說出真相。</p>
+<p class="rule">效果：神祉能夠知道任何人（除去和她同級或是更高神格等級的神祉）的謊言。它能運用到神祉所能感應到的任何生物。</p>
+<p class="rule">神祉能夠使生物受到神力感化從而說出實話。神祉一次性最多能感化等同於她神格等級數量的生物。在神祉視線所及中距離最近的生物最先受到影響。受到感化的生物在一天之內都無法說出任何不真實的話語。它們必須通過一個意志鑑定（ DC=10+ 神格等級 + 風度自動）來抵抗這個神力。如果通過鑑定，那麼它在一天之內都不會受到神力的影響。</p>
+<p class="rule">相關神職要素：公正，法律，真實</p>
+<p class="rule">4. 洞察私密</p>
+<p class="rule">在神祉面前沒有任何祕密可言！</p>
+<p class="rule">效果：神祉只需要看着生物就能知道它過去的所有所作所爲（無論是瑣碎小事還是對它而言至關重要的事情）。除非目標通過一個意志鑑定（ DC=10+ 神格等級 + 風度自動）才能免受影響。</p>
+<p class="rule">相關神職要素：知識，私密</p>
+<p class="rule">5. 感知死亡</p>
+<p class="rule">神祉能夠感應到凡物會在何時何地死亡。</p>
+<p class="rule">效果：神祉只要在看到凡物的一瞬間就能精確的知道她的生命會在何時以何種方式結束。有一些神祉會因此對凡物作出一些晦澀的解釋，但這似乎只能增添它們無奈的悲哀。</p>
+<p class="rule">相關神職要素：死亡</p>
+<p class="rule">6. 神力技能專攻</p>
+<p class="rule">先決條件：選擇的技能 15 級</p>
+<p class="rule">效果：神在選使用擇的技能時獲得１０＋神格等級加值。</p>
+<p class="rule">特殊：這個加值可以與神格等級加值疊加。假如選擇的技能和神的神職相關，那麼神可以把自己的神格等級加到 DC 上來試着以一個自由動作來完成它。例如一個任務的 DC 爲 20 ，那麼一個 Rank6 的擁有神力技能專攻且任務與神職相關的神就可以試着以 26 的 DC 來以一個自由動作完 成這個任務。</p>
+<p class="rule">神可以多次選擇這個超凡神力，每次都必須選擇一個不同的技能</p>
+<p class="rule">相關神職要素：任何</p>
+<p class="rule">7. 工藝之主</p>
+<p class="rule">神祉的手藝舉世無雙！</p>
+<p class="rule">先決條件：手藝技能１５級</p>
+<p class="rule">效果：神祉製造的任何物品都視爲精製物品，而且使用普通物品的花費和製作時間。製造出來的物品都擁有兩倍於正常物品的硬度，並且擊破它們的 DC 獲得 +10 的增強加值。這可以用來製造牆體，大門或是其他任何神祉能夠製造的東西。</p>
+<p class="rule">相關神職要素：手藝，創造</p>
+<p class="rule">8 ．製造神器</p>
+<p class="rule">神祉能夠超越凡人的極限製造更爲強大的魔法物品。</p>
+<p class="rule">先決條件：手藝１５級，神祕１５，手藝上擁有三個專業</p>
+<p class="rule">效果：神祉能夠超越正常物品的極限製造更爲強大的武器，防具，權杖，法杖，魔杖，戒指和傳奇物品。</p>
+<p class="rule">相關神祉要素：手藝，知識，魔法</p>
+<p class="rule">9 ．非凡表演</p>
+<p class="rule">神的表演能力遠遠凌駕與凡人吟遊詩人之上</p>
+<p class="rule">先決條件：社交技能１５級</p>
+<p class="rule">效果：在神使用樂器歌唱，說笑話，朗誦詩文，演奏或其他類型的表演時只需要 1 個全回合動作，神就可以造成跟隨效果。神可以每天使用這個能力 1/ 神格等級次。效果最多可以影響到以神爲中心的１００ / 神格等級米內的２０ / 神格等級個生物。效果可以從以下幾種裏選擇</p>
+<p class="rule">—— 被影響的生物無法正常進行動作；他們都跳舞，全神貫注的看着表演，大笑或對神的表演喝彩。被影響的生物全防禦 -4 ，而且不能進行反射豁免並且無法使用盾牌。生物可以進行一個意志豁免來抵抗這個效果（ DC=10+ 神格等級 + 風度自動）。這個效果在神停止表演後可以持續 10/ 神格等級個回合</p>
+<p class="rule">—— 被影響的生物感覺自己很幸福。他們對恐懼和脅迫效果免疫，如果你的神格比附加在生物身上效果的人的神格高的話，你可以反制或驅散這個效果。這個能力可以驅散狂暴效果，除非對方的神格比你高。免疫恐和脅迫的效果可以在神停止表演後持續 10/ 神格等級個回合</p>
+<p class="rule">—— 被影響的生物很想睡覺。這個效果很像睡眠術，但是他可以影響任何活物。生物要抵抗這個精神效果需要進行意志豁免（ DC=10+ 神格等級 + 風度自動）。被影響的生物會睡上 1/ 神格等級個小時，神可以隨時結束這個效果</p>
+<p class="rule">—— 被影響的生物會被深深的感動，凡是體質比神的神格等級小的生物都會立刻死去，除非他通過了堅韌豁免（ DC=10+ 神格等級 + 風度自動）如果生物通過了豁免檢定，那麼他在一天之內不會再受到表演效果的影響</p>
+<p class="rule">特殊：不是所有的神都可以使用這些效果，可使用的範圍在神職描述裏有記敘</p>
+<p class="rule">相關神職要素：藝術，詩人，美麗，舞蹈，愛情，音樂，詩歌。</p>
+<p class="rule">10 ．改變形態</p>
+<p class="rule">該神祉擁有改變外貌和形態的能力，這屬於特異能力。</p>
+<p class="rule">先決條件：改變形態的能力、技能、生存 10 級</p>
+<p class="rule">效果：只需要一個類移動作，神祉就能改變她的形態，包括她的衣物和裝備。改變之後的形態必須是有形的物質實體，神祉能承受有限的一部分形 體變化，比如增添或是減去一兩條胳膊。</p>
+<p class="rule">如果被選擇的新形態擁有翅膀，那麼神祉同樣可以用她的翅膀飛翔。同樣的，如果新形態有鰭和鰓，那麼神祉就能獲得游泳和在水下呼吸的能力。神祉能夠自由維持她的新形態，但是如果她要恢復她的本來形態，則必須再次使用這項神力。</p>
+<p class="rule">這項神力並不會改變神祉的攻擊加值，防禦等級和豁免鑑定。神祉也不會得到新形態的其他特殊能力，天然武器，天然防禦，超自然能力和特異能力。神祉能夠改變他們新形態的一些細節，（比如頭髮的顏色和樣式，皮膚的顏色，以及性別等等。）如果神祉使用這項神力來輔助易容， “ 隱藏 ” 技能鑑定可以得到 +10 的加值。</p>
+<p class="rule">相關神職要素：自然，祕密，盜竊</p>
+<p class="rule">11. 萬物交流</p>
+<p class="rule">神祉能夠和他所熟知的所有生物無阻礙的溝通。</p>
+<p class="rule">效果：神祉具有和她以知的所有生物溝通的超自然能力。</p>
+<p class="rule">相關神職要素：自然</p>
+<p class="rule">12 ．天降神令</p>
+<p class="rule">神祉可以強迫生物去完成她所佈置的任務。</p>
+<p class="rule">效果：這個神力就如同 “ 奴役術 ” ，但是它只對凡物有效，而且和她同級或是擁有更高神格等級的神祉可以解除這個效果。</p>
+<p class="rule">神祉一次性能夠指使等同於她神格等級數量的目標。但是每天能指使的最大數目不能超過她的神格等級。並且在神祉視線所及中距離最近的目標最先受到影響。</p>
+<p class="rule">相關神職要素：公正，法律</p>
+<p class="rule">13 ．天神降咒</p>
+<p class="rule">神祉可以對一個生物降下詛咒！</p>
+<p class="rule">效果：這個神力凡物無法豁免。如果神祉對擁有同級或是更低神格等級的神祉使用這個神力，那麼對方必須通過一個意志鑑定（ DC=10+ 神格等級 + 風度自動）。並且詛咒的效果只有神祉同級或是擁有更高神格等級的神祉才能解除。</p>
+<p class="rule">神祉可以令受到影響的目標獲得以下 3 個效果中的一個：</p>
+<p class="rule">在一系屬性中的所有屬性受到神格等級的屬性傷害，該屬性傷害無法自然恢復，最低降至 1 。</p>
+<p class="rule">每回合有 50% 的概率發呆不進行任何動作。</p>
+<p class="rule">所有檢定受到等同於神格等級的減值。</p>
+<p class="rule">神祉一次性能夠詛咒等同於她神格等級數量的目標。但是每天能詛咒的最大數目不能超過她的神格等級。並且在神祉視線所及中距離最近的目標最先受到影響。</p>
+<p class="rule">相關神職要素：邪惡</p>
+<p class="rule">14 ．生命之</p>
+<p class="rule">禮</p>
+<p class="rule">神祉擁有起死回生的能力！</p>
+<p class="rule">效果：神祉能夠賜予死者新的生命，而無論他已經死去了多久或是是否還保留着屍體。</p>
+<p class="rule">特殊：這個神力需要材料成分，也不管他已經死去了多久。</p>
+<p class="rule">這個神力可以無視死者的意願，而將他復活。但是這名神祉必須掌管着死者的國度或者是她的神祉國度存在於凡人靈魂的居所。這個神力能夠使元素生物，外界生物，或者是一個遭到禁錮的靈魂重新獲得生命。</p>
+<p class="rule">復活後該生物的生命值全部爲完好，意志值爲滿，所有能量池全部爲滿。</p>
+<p class="rule">這個神力無法復活被擁有更高神格等級的神祉施展 “ 死亡之手 ” 或 “ 殺生予奪 ” 殺死的生物。</p>
+<p class="rule">相關神職要素：醫療，生命</p>
+<p class="rule">15 ．死亡之手</p>
+<p class="rule">神祉能夠立刻殺死任何活着的凡物！</p>
+<p class="rule">效果：神祉只需要輕輕的指着視野範圍內的任何一個活着的凡物，就能立刻熄滅它的生命之火，只要神祉和它在同一線上。</p>
+<p class="rule">特殊：這是一個標準動作，受到影響的凡物必須通過一個強韌鑑定（ DC=10+ 神格等級 + 風度自動）如果通過鑑定，這個凡物會受到神格等級 X5 的惡性傷害，這幾乎也足以置它於死地，這個傷害無視傷害吸收，傷害減免，以及傷害抵消效果。如果這個凡物因檢定失敗而死亡，它將無法被複活，除非是擁有同級或更高神格等級的神祉施展 “ 生命之禮 ” ， “ 殺生予奪 ” 或是 “ 區域殺生予奪 ” 才能復活。</p>
+<p class="rule">相關神職要素：死亡</p>
+<p class="rule">16 ．敏感知覺</p>
+<p class="rule">神祉有着非凡的敏銳知覺。</p>
+<p class="rule">超凡知覺：你的敏感範圍改爲爲 1500 米 / 感知值＋神格等級 ×15000 米的範圍。</p>
+<p class="rule">相關神職要素：真相，探索</p>
+<p class="rule">17 ．神聖光輝</p>
+<p class="rule">神格爲 1 或更高的神祉的本體可以給凡物或者神格較低的神以深刻的影響。他們會發現自己感到精神飽滿或者十分狼狽恐懼，這取決於神的情緒以及這些人（或低級的神）與該神祉的關係。</p>
+<p class="rule">效果：神聖光輝的影響是心靈異能，凡物或較低等級的神可以做意志檢定以抵抗這種作用； DC 爲 10+ 神格等級 + 神祉的風度自動。神祉對比自己低或同級的神的神聖光輝免疫，任何成功通過檢定的生物都可以在一天內對該神祉的神聖光輝免疫。神聖光輝以神自身爲中心向四周發散，最大半徑取決於神格等級，神祉可以以一個即時動作改變神聖光輝的區域大小。若其選擇了 0 米，那麼實際上這個能力就暫時無效了。當兩名神祉的神聖光輝重疊時，只有神格較高的發生作用，祉有神格相等時才能共存。</p>
+<p class="rule">神格 神聖光輝最大半徑</p>
+<p class="rule">１～５ １０米 / 神格等級</p>
+<p class="rule">６～１０ １００米 / 神格等級</p>
+<p class="rule">１１～１５ １公里 / 神格等級</p>
+<p class="rule">１６～２０ １０公里 / 神格等級</p>
+<p class="rule">神祉可以以一個即時動作讓某個和他陣營相同的人或自己的膜拜者對自己的神聖光輝免疫。這種免疫持續一天或者持續到被該神祉自己終止爲止。這要被這光輝所影響，那麼除非生物離開其範圍否則將持續受到影響。神祉可以從下列神聖光輝的效果中選擇一個。每回合神祉都可以通過一個即時動作改變當前的效果。</p>
+<p class="rule">眩暈：生物在聖光的沐浴下感到目眩神迷，他們除了能做出防禦動作以外不能作其他任何事情。</p>
+<p class="rule">懼怕：生物會在神祉的強大的威懾下顫慄，他們將在所有判定中受到神祉風度自動成功的士氣減值。神祉的最純粹的注視和神態會使生物驚懼，他們會儘可能快的擇路而逃。</p>
+<p class="rule">果敢：神祉的盟友在所有判定中受到神祉風度自動成功的士氣加值。</p>
+<p class="rule">相關神職要素：任何領域</p>
+<p class="rule">18 ．間接知察</p>
+<p class="rule">他可以知察到任何他的膜拜者，神殿，或者其他該神祉的聖地，聖物周圍的情況。</p>
+<p class="rule">效果：神祉可以以一個標準動作使用這個能力，每等級半徑增加１光年。這個超自然能力也可以運用在任何說出該神祉名字或名號，名字被說出後 1 小時內有效。另外也可用於任何有關該神祉神職的事情發生的地方。間接知察可以越過任何位面。間接知察不會被誤導術及迴避立場之類的法術欺騙，這個能力也不會產生可探測到的魔法感應場（比如精神掃描）。</p>
+<p class="rule">一個神祉可以同時知察身邊的事物及兩個或更多的間接地點（取決於神格等級）。</p>
+<p class="rule">神格 間接知察同時作用地點數量</p>
+<p class="rule">１－５ ２</p>
+<p class="rule">６－１０ ５</p>
+<p class="rule">１１－１５ １０</p>
+<p class="rule">１６－２０ ２０</p>
+<p class="rule">一旦神祉選擇了一處間接知察的地點，他便會自動開始接受來自那個地點的信息直到他又選擇了新地點或者由於某種原因而無法繼續（如名號被說出後 1 小時時限到達）。</p>
+<p class="rule">阻擋知察： 1 級或者更高級的神祉可以用一個標準動作阻擋同級或低級神祉的知察能力。這個能力的範圍半徑每 1 神格等級擴展光年，可以用於該神祉的任何神殿及聖地，或任何有關該神祉神職的事件發生的地方。一個神可以同時佈置兩塊阻擋區域再加上自己周圍的１００英里範圍。</p>
+<p class="rule">相關神職要素：任何領域</p>
+<p class="rule">19 ．神職知覺</p>
+<p class="rule">神祉可以感知到任何和其神職有關的事件的發生。</p>
+<p class="rule">效果：神祉可以回溯以往１ ‘ 光年 ’ ／每神格等級，或預知未來１ ‘ 光年 ’ ／每神格等級內所發生的於自己神職相關的事件。當神祉感知到某事件的發生，它僅僅是知道其發生了以及發生在何處，而不會接收更多的信息。比如一個掌管海洋的半神可以感知到襲擊村鎮的大浪，他知道事件在何處發生，但他並不能瞭解那浪濤的形態或者前進方向之類的細節。當神祉知覺到某件事情發生的時候，他可以運用間接知察能力來察看詳細的情況。</p>
+<p class="rule">相關神職要素：探索，真相，私密</p>
+<p class="rule">20. 超凡神力</p>
+<p class="rule">神祉並不會像凡物那樣經常作技能檢定</p>
+<p class="rule">效果：當神祉要作一個和其神職有關的動作時，只要其 DC 不大於下表中的值（和神格等級有關），他便可以將其視爲一個即時動作。神祉每回合可做的即時動作數量也見下表</p>
+<p class="rule">神格 自動動作的最大 DC 
+ 即時動作數量</p>
+<p class="rule">１－５ １５ ２</p>
+<p class="rule">６－１０ ２０ ５</p>
+<p class="rule">１１－１５ ２５ １０</p>
+<p class="rule">１６－２０ ３０ ２０</p>
+<details class="ex"><summary>範例 5　<span class="pv">一個掌管戰爭與創造的半神可以即時動作製造３０把高…</span></summary><div class="exbody">一個掌管戰爭與創造的半神可以即時動作製造３０把高斯手槍。但手頭上必須要有必須的材料和工具。</div></details>
+<details class="ex"><summary>範例 6　<span class="pv">一個掌管醫療的半神可以以即時動作完成一起難度不高…</span></summary><div class="exbody">一個掌管醫療的半神可以以即時動作完成一起難度不高於１５的手術。但手頭上必須要有必須的材料和工具。</div></details>
+<p class="rule">相關神職要素：任何領域</p>
+<p class="rule">21. 奴役僕從</p>
+<p class="rule">此神祉掌握着僕從的本質，其命令是絕對的，一切僕從必需聽令否則只有毀滅一路。此能力有數種使用方式。</p>
+<p class="rule">命令；你進行一次意志 + 神祕判定，對抗目標的意志，對方可以把體積和神祕等級加到對抗中，成功的話，目標將在一個場景中成爲你狂信僕人。如果成功骰大於目標成功 10 個以上時，目標將成爲你永恆的僕人，不管是生前還是死後。</p>
+<p class="rule">毀滅：你進行一次意志 + 神祕判定，對抗目標的意志，對方可以把體積和神祕等級加到對抗中，只要成功，目標的衝擊生命池將全部填滿，成功骰大於目標成功 5 個以上時，嚴重生命池將全部填滿，成功骰大於目標成功 10 個以上時，目標將無豁免的爆體消失。</p>
+<p class="rule">鼓舞：你進行一次施法判定，每 2 點成功給予僕從 1 點士氣加值，每 5 點成功 +1 士氣自動成功，上限爲神格等級。</p>
+<p class="rule">相關神職要素：邪惡</p>
+<p class="rule">22. 命運翻牌</p>
+<p class="rule">此神祉掌握着命運的本質，掌心爲正，掌背爲負，成功失敗轉掌之間。</p>
+<p class="rule">效果：你可以使一次檢定中投出的１都視爲１０或者讓一次檢定中投出的１０都視爲１。</p>
+<p class="rule">相關神職要素：機運，幸運</p>
+<p class="rule">23. 魔法根源</p>
+<p class="rule">此神祉掌握着神祕的本質。</p>
+<p class="rule">效果：神祉在使用一切魔法本質的能力、物品時，獲得１０＋１／神格等級的神能加值自動成功。</p>
+<p class="rule">相關神職要素：魔法，知識</p>
+<p class="rule">24. 死亡預兆</p>
+<p class="rule">此神祉掌握着死亡的本質，那觸摸是致命的。</p>
+<p class="rule">效果：神祉進行一次施法判定，對抗目標的意志，對方可以把體積和神祕等級（一般而言，指血統等級）加到對抗中。</p>
+<p class="rule">若你勝出，則你 “ 理解 ” 了對方的 “ 死 ” ，因此你可以以最簡單最直接的方式直接 “ 抹殺 ” 其 “ 生 ” 。 “ 死 ” 會表現成你 “ 理解 ” 的任何形式，可能是雜亂無章的點和線，可能是明顯的傷痕和血跡，也可能僅僅是簡單的一個準心。</p>
+<p class="rule">但是不論形式爲何，那一處必定是該生物的 “ 死 ” 之所在。法術持續的時間只有不到一 “ 雲耀 ” 的時間，因此在發動攻擊時，需要在承受攻擊特定目標的減值（視爲攻擊眼睛大小，五倍閃避防禦）外額外再承受二倍的減值（即七倍閃避防禦）。</p>
+<p class="rule">若你成功的擊中了 “ 死 
+” 之所在並至少造成了 1 點傷害，那麼該次攻擊的傷害被視爲對對方造成剛好能完整填滿三道生命的衝擊傷害，無法被任何方式減免。</p>
+<p class="rule">相關神職要素：邪惡，死亡</p>
+<p class="rule">25. 毀天滅地</p>
+<p class="rule">此神祉掌握着毀滅的本質，其攻擊將是毀天滅地。</p>
+<p class="rule">效果：當此神祉在攻擊破壞連續的大型物體（比如山峯、水壩、大樓）時，可以無視你打擊點的大小和位置，而對整個物體造成傷害，且對結構值的傷害成爲原先的５０倍。若攻擊生物時，最終傷害視爲原來的２倍。</p>
+<p class="rule">相關神職要素：戰爭，毀滅</p>
+<p class="rule">26.賜予神術</p>
+<p class="rule">你將你的無上神力賜予你的信徒。</p>
+<p class="rule">效果：你可以賜予任何向你祈禱的生物（他的信仰必須爲你）使用你擁有的具有能耗的技能，這些技能將被稱爲神術。</p>
+<p class="rule">相關神職要素：任何</p>
+<p class="rule">27.不滅之軀</p>
+<p class="rule">你的身體不會滅亡。</p>
+<p class="rule">效果：你可以將你的生命值恢復爲完好。</p>
+<p class="rule">相關神職要素：復甦，自我保護</p>
+<p class="rule">28.神國降臨</p>
+<p class="rule">你無上神力創造的世界終將來臨。</p>
+<p class="rule">效果：你獲得一個神國，你可以隨時以一個標準動作回到神國，這是一個S級空間能力，但只有具有神格的存在纔可以進行攔截，但任何神祕學10級以上的生靈，可以通過一個DC爲你操縱值的神祕學檢定，定位你神國的座標，並可以通過任意跨越世界的空間能力進入你的神國。</p>
+<p class="rule">你的神國視爲一個S級載具，X爲屬性的總和，神國體積=X*10,神國結構值=X，神國硬度=X/2，特殊的神國的硬度不可被無視，也不可被破甲抵消，神國視爲一個全封閉載具，若處於神國之外無法直接影響到身處神國內的目標，但神國之主可以自由攻擊或影響神國外射程內的目標。</p>
+<p class="rule">你可以花費每輪9點意志力將神國臨時降臨於任務世界，這視爲你身處神國中。</p>
+<p class="rule">29.戰爭之王</p>
+<p class="rule">你的攻擊無法阻擋。</p>
+<p class="rule">效果：你進行的攻擊檢定，所有骰子取10但不會獲得加骰。並且若你擁有造成傷害或者不良狀態的能力，則該傷害和不良點數皆爲不可避免。</p>
+<p class="rule">相關神職要素：毀滅，戰爭，死亡，傷害</p>
+<p class="rule">30.守衛之力</p>
+<p class="rule">你的防禦堅不可摧。</p>
+<p class="rule">效果：你可以將你防禦上的附加成功以1：4的比例換爲神能防禦。並且將你防禦上的加值作爲神能加值加在豁免或對抗性檢定上。</p>
+<p class="rule">相關神職要素：穩固，守護</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

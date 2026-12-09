@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>軒轅閣 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/傳奇輪迴者/軒轅閣</div>
+
+
+<p class="rule">軒轅閣變化</p>
+<p class="rule">不知來源的神奇血統，不知爲何會被放進主神空間。</p>
+<p class="rule">D 級：</p>
+<p class="rule">屬性：共 5 點屬性，自由分配，最高不超過 2</p>
+<p class="rule">能量池：無</p>
+<p class="rule">特性：決絕青龍，迅敏白虎，撲朔朱雀，不動玄武，中庸麒麟，自由屬性分配</p>
+<p class="rule">特殊：由於沒有技能樹和能量池，額外獲得 1 個特性和 1 點屬性</p>
+<p class="rule">以下五個特性，任選兩個獲得。</p>
+<p class="rule">決絕青龍：</p>
+<p class="rule">你可以無視信仰導向，強化其他信仰導向的能力，但依然需要滿足其他前提條件，這視爲該信仰在此進行了歸化。當你需遵循 XX 守則纔可以使用的能力，在使用時，依然需要遵循 XX 守則，若其守則衝突，則你依然無法兌換，也就是你可以玩一個不信仰基督的聖騎士，但是你依然無法玩一個儈子手聖騎士。你可以忘記任何技藝稱號或功法，這不會讓你獲得什麼數值上的好處，如果你忘了某些強化的前提，則這些強化你將無法使用，但是如果有能力判斷你的支線等級或者是偵查你強化的類似效果，獲得的信息則爲忘記強化後的信息。忘記強化是一個自由動作，記起強化則需要進行以 8 小時的短休息。</p>
+<p class="rule">迅敏白虎：</p>
+<p class="rule">你身手迅敏無比，每回合額外獲得一個自由動作。</p>
+<p class="rule">若是你的血統達到 C 級或 C 級以上，使用反射動作不會消耗迅捷動作。</p>
+<p class="rule">撲朔朱雀：</p>
+<p class="rule">雌兔腳撲朔，雄兔眼迷離。雙兔傍地走，安能辨我是雄雌。</p>
+<p class="rule">在遭受某些針對性別有效的效果時，在判斷性別時，你總是被視爲最有利的一方。這不會讓你可以購買男性或者女性專有的資源，你的人物卡上依然要說明你的性別</p>
+<p class="rule">不動玄武：</p>
+<p class="rule">生命在於靜止。</p>
+<p class="rule">自由動作啓動，自由 / 反射動作解除，在能力持續期間，每回合你可以失去任意個動作，和任意點快速醫療能力。這不會使你獲得任何數值上的好處，但是在你失去所有動作和所有快速醫療能力時，處於一個類似於冬眠的狀態，不需要飲食飲水，呼吸速率降低爲原本的 1/10 ，你的生命的流失速度會下降一級（年、月、周、日、小時、分鐘、輪 / 秒），這對使得壽命加速流失的能力有效， ST 亦可判斷對其他流失生命之力的能力有效。若是你在戰鬥中至少失去了三個整輪，則解除能力後的第一個回合，額外獲得一個整輪動作。</p>
+<p class="rule">中庸麒麟：</p>
+<p class="rule">中庸之道，指不偏不倚，折中調和的處世態度。《論語・庸也》：“中庸之爲德也，其至矣乎。”</p>
+<p class="rule">木秀於林風必摧之 
+堆高於岸流必湍之。平時表現出色不是好事，關鍵時刻裝逼纔是重點。你深諳中庸之道，明白這個道理。</p>
+<p class="rule">在進行任何一次檢定後，你可以聲明一個數，使得自己的檢定的成功數減去這個數值，最低自動失敗，例如進行反射檢定時，使用此技能，喫更多的傷害。進行強韌檢定時，使用此技能，喫更多的噁心點數。進行手藝 - 修理檢定時，使用此技能，修理失敗或者是進行了較差的修理，等等。這不是一個唬騙效果，也不會被人看出來進行了留手。特殊的，當意志池爲空時，可以使用此能力暈倒。</p>
+<p class="rule">C 級：</p>
+<p class="rule">屬性：共 6 點屬性，自由分配，最高不超過 3</p>
+<p class="rule">特性：軒轅人皇，額外特性，屬性自由分配</p>
+<p class="rule">特殊：由於沒有技能樹，額外獲得一個特性</p>
+<p class="rule">額外特性：你獲得 D 級時未選擇的一個特性。</p>
+<p class="rule">軒轅人皇：</p>
+<p class="rule">你每有一點傳奇智力，可以選擇一個法術或與心智屬性相關的技藝，專長，你可以無視屬性，技能，專長的前提進行強化使用，但是要如常花費分數並滿足其他條件。</p>
+<p class="rule">你每有一點傳奇力量，可以選擇一個招式或與身體生理相關的技藝，專長，你可以無視屬性，技能，專長的前提進行強化使用，但是要如常花費分數並滿足其他條件。</p>
+<p class="rule">B 級：</p>
+<p class="rule">屬性：共 8 點屬性，自由分配，最高不超過 4</p>
+<p class="rule">特性：龍虎河車，雀武周天，屬性自由分配，額外特性</p>
+<p class="rule">特殊：由於沒有技能樹，額外獲得一個特性</p>
+<p class="rule">額外特性：你獲得 D 級時未選擇的兩個特性。</p>
+<p class="rule">龍虎河車：</p>
+<p class="rule">被動：每回合額外獲得一個移動動作，該動作只能用於移動、格擋、維持專注。</p>
+<p class="rule">主動：在戰鬥中，使用任意個動作啓動，使得這些動作作爲低一級的動作被儲存起來，最多儲存 3 個整輪的動作 ( 變爲 3 個標準 ) ，儲存的動作必須在這場戰鬥中使用，並且你可以自由組合（比如將一個標準和一個移動組合成一個整輪）。（整輪 -&gt; 標準 -&gt; 移動 -&gt; 迅捷 -&gt; 自由）</p>
+<p class="rule">雀武周天：</p>
+<p class="rule">被動：受到你攻擊的角色，不能使用自由動作，但是可以將迅捷動作轉爲自由動作使用，持續力量 / 智力取高 *1 輪。</p>
+<p class="rule">主動：使用一個標準動作，選擇敏感範圍內，不超過你智力附加成功 + 力量附加成功的角色，雙方進行智力 + 力量的檢定對抗，若你勝出，這些角色不能使用自由動作，但是可以將迅捷動作轉爲自由動作使用，持續力量 / 智力取高 *1 輪。</p>
+<p class="rule">A 級：</p>
+<p class="rule">屬性：共 12 點屬性，自由分配，最高不超過 6</p>
+<p class="rule">特性：軒轅大道（三特性），屬性自由分配</p>
+<p class="rule">特殊：由於沒有技能樹，額外獲得一個特性</p>
+<p class="rule">軒轅大道：你獲得以下六個能力</p>
+<p class="rule">蒼穹：生而自由，沒有人可以控制你去做任何事情，如需支線對抗，則支線等級視爲你的血統等級。對於任何非東方類強化，你都可以視爲相同效果的華夏族東方版本，這不會佔用主神空間中存在的個數。每天一次，自由動作啓動，你的所有通用能量池，回覆九屬性取低點，同時恢復 1 點意志。</p>
+<p class="rule">白露：每天一次，敏感範圍內，迅捷動作指定一個角色 / 物品 / 技藝 / 強化，將其本質類型變爲你宣言的本質類型，若是影響到非自願的角色，則使用智力 + 力量進行檢定，對方使用最高的兩個屬性進行對抗（若是有多個最高的屬性則隨機）。你同一時間只能變更一個角色 / 物品 / 技藝 / 強化的本質類型。（魔幻，自然，特異，科技）</p>
+<p class="rule">朱鯉：每天一次，敏感範圍內，迅捷動作指定一件物品，該物品的加值類型變更爲機運加值。你同一時間只能變更一件物品的加值類型。</p>
+<p class="rule">玄霄：自動動作啓動，你可以放出漫天黑雲，黑雲壓城城欲摧，並伴隨電閃雷鳴，持續一個場景。若此時你使用法術，招式時（不限於招式，也可能是法術），則可以額外獲得 6DP 表現加值，每場景只能獲得一次。同時黑雲也會遮擋你的身體，爲你帶來 6 點掩蔽加值，不過此加值只會在第一次應對攻擊時生效。你可以使用此招遮擋天空，擋住太陽或月亮。</p>
+<p class="rule">灰劫：在對抗或者豁免時，對於任何 XX/XX 取低進行檢定的能力，你可以視爲取高，對於需要通過多次對抗才能完全勝出的能力，勝出一次即可勝出。</p>
+<p class="rule">紫微： 
+每天一次，針對一個能影響到你的不良狀態，你可以直接讓其無效，若其附帶傷害，則你如常受傷。</p>
+<p class="rule">S 級：</p>
+<p class="rule">屬性：共 24 點屬性，自由分配，最高不超過 8</p>
+<p class="rule">特性：名爲軒轅閣，智之巔，力之極，日月經天・江河行地</p>
+<p class="rule">特殊：由於沒有技能樹，額外獲得一個特性</p>
+<p class="rule">名爲軒轅閣：</p>
+<p class="rule">每場景一次，消耗 4 點意志，自由動作啓動。其有兩個用法：</p>
+<p class="rule">1 、選擇一項強化，其支線等級視爲 S 級，這不會影響該強化原本的數據，但是會影響免疫等級與增幅上限之類的效果，持續一個場景。</p>
+<p class="rule">2 、在你遭受存在支線等級的效果影響時，你可以選擇將其支線降低 1 級，最低爲無支線，持續一個場景。</p>
+<p class="rule">智之巔：在你的回合進行時，其他人無法插入任何動作。 
+每場景一次，消耗 4 點意志，反射動作啓動，對應敵方一個行動，進行一次智力檢定對抗，若你勝出，則該行動無效，如同進行使用卻沒有觸發的效果一樣。</p>
+<p class="rule">力之極：每天一次，在你的回合開始時進行宣言，你獲得絕對無敵的一輪，在這一輪內，你受到的任何傷害，和負面效果都會延後，並且無視負面效果的影響，哪怕昏迷也能立即清醒，並且不會死亡。但是這一輪過後，一切照常計算，如果當時受到的傷害導致你死亡，你依然會死亡，哪怕再回復生命也不能將你救回。當你死亡時，此能力將自行啓動。</p>
+<p class="rule">日月經天・江河行地：你死亡之後，無條件在隨機隊伍中復活，此復活無需任何支線和 XP ，也不佔用換卡次數，該角色能隱約感知到上一個角色的因果，其除了軒轅閣強化外失去一切強化，並且軒轅閣強化變爲 A 級。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

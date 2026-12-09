@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>場景與動作規則 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/戰鬥相關/場景與動作規則</div>
+
+
+<p class="rule">在無限恐怖遊戲規則中，對於時間使用三種分類標準。</p>
+<p class="rule">現實標準：</p>
+<p class="rule">現實標準是指秒，分，小時，天，周，月，年等。</p>
+<p class="rule">所有規則提及的能力，若帶有現實標準的時間概念，皆指向現實標準。</p>
+<details class="ex"><summary>範例 1　<span class="pv">如果一個效果會持續“一天”，這通常代表地球時間 …</span></summary><div class="exbody">如果一個效果會持續“一天”，這通常代表地球時間 24 小時。因此，如果在一 個 1 天 =48 小時的世界 啓動這個效果，只會在那個世界持續“半天”。</div></details>
+<p class="rule">特別的，如果有些資源的描述是“效果持續到下一次日出之前”，那麼就要遵守不同世界的日出與日落時間。 而且 PC 有 理由認爲，在永夜場景下，這個效果會永續持續。</p>
+<p class="rule">抽象標準：</p>
+<p class="rule">抽象標準是指回合，輪，場景（遭遇），影片等不存在於現實中的時間概念。</p>
+<p class="rule">回合：用於描述戰鬥本身，在一場戰鬥中所有參戰單位依行動 順序進行過一次行動後，被認爲是經過一個回合。一個回合被認爲是現實世界中的 6 秒 。</p>
+<p class="rule">輪：用於描述戰鬥中的人物行動時間，與回合不同，每個參戰單位正在經歷的輪是不同的，一輪指從一個參戰單位的行動開始到下一次他的行動開始，一個持續性效果的時間以發動這一能力的人物爲記時標準。當一個人物完成了此效果的發動、效果生效時開始計時，到下一次該人物的行動開始時，稱爲 “ 持續了一輪 ” 。</p>
+<p class="rule">場景（遭遇）： 
+關於場景，這是一 個 ST 所 控制的類時間概念，用於描述劇情的劃分，一段完整的劇情是由若干個場景和過場組成的，通常，每有一次過場被認爲是切換了一個場景，而一場戰鬥本身被劃分爲一個場景。</p>
+<details class="ex"><summary>範例 2　<span class="pv">，一段劇情由玩家在公爵的住所會談開始，到覲見國王…</span></summary><div class="exbody">，一段劇情由玩家在公爵的住所會談開始，到覲見國王爲止，那麼在公爵的住所作爲一個場景。 如果沒有發生特殊的狀況，公爵將玩家帶到國王面前爲止均屬於過場。覲見國王則是另一個場景，而如果在覲見國王后和國王的衛兵展開戰鬥，那麼這場戰鬥將作爲另一個場景，與覲見國王本身不分入同一場景。</div></details>
+<p class="rule">當一段的劇情完結或者轉換劇情，或者切換場地等， ST 可以宣佈改變了一個場景，一般應用在以下地方：</p>
+<p class="rule">1 ），戰鬥開始切換一個新場景，戰鬥結束切換一個新場景，該戰鬥必須爲 ST 認可有效的戰鬥，任何隊友之間宣佈戰鬥然後切場景刷某些技能，這是違規行爲。</p>
+<p class="rule">2 ），一段劇情的結束可以視爲切換場景，如《星球大戰》中西斯皇帝將雲度大師扔下去之後，或者在《生化危機》中關閉紅皇后的主機後，雖然地點，人物沒有變化，但是上一段劇情結束，依然可以視爲切換一個場景。</p>
+<p class="rule">3 ），所在區域的變化，並且該變化可以影響下一步的劇情走向。如《奪寶奇兵》中進入聖域可以視爲切換一個場景，但是無論如何，不可重複進出一個地區，來切場景刷某些技能，這是違規行爲。</p>
+<p class="rule">4 ），所在時間的變化，並且該變化可以影響下一步的劇情走向。如《盜墓筆記》中倒計時結束。</p>
+<p class="rule">注：切換場景的最終解釋權 歸 ST 所有，請注意，任何人皆不可用一個關鍵點反覆切場景用於惡意搞亂劇情，或者刷某些 技能得到好處。</p>
+<p class="rule">影片：用於無限恐怖世界的專有劃分方式，從進入影片開始，到離開影片爲止視爲經過一部影片。這條同樣適用於返回一部影片世界。</p>
+<p class="rule">戰鬥標準：</p>
+<p class="rule">戰鬥標準是指只在戰鬥中才使用的時間概念，它只用於記戰鬥動作的行動時間，不記錄持續時間。</p>
+<p class="rule">在每一個回合，輪到戰鬥單位行動時，戰鬥單位能進行以下五種“戰鬥動作”。</p>
+<p class="rule">只有當戰鬥單位獲得完整的一輪時，纔會獲得以下全部動作。若玩家在某種情況下獲得了單獨的一個動作，則只獲得該動作，其他的動作沒有，但是可以如常轉化。</p>
+<p class="rule">自由動作：自由 動作在輪到參戰單位行動時，可以做無限多個，但是除了說話之外，大多數自由動作不能在自己的行動之外進行。並且針對同一個行爲，只能使用一個自由動作。同時， ST 有權限定在一個回合中自由動作的最大數量。</p>
+<details class="ex"><summary>範例 3　<span class="pv">玩家 A 手持兩把武器，他可以使用一個自由動作將…</span></summary><div class="exbody">玩家 A 手持兩把武器，他可以使用一個自由動作將手中的武器全部丟下。然後他可以花費一個移動動作再掏出一把新的武器，但是他無法再花費一個自由動作將這把新的武器丟下。</div></details>
+<p class="rule">迅捷動作：迅捷動作在輪到參戰單位行動時，只能做一個。</p>
+<p class="rule">移動動作：移動動作在輪到參戰單位行動時，只能做一個，移動動作可以轉化爲迅捷動作，但反之不行。</p>
+<p class="rule">標準動作：標準動作在輪到參戰單位行動時，只能做一個，標準動作可以轉化爲移動動作，但反之不行。</p>
+<p class="rule">整輪動作：整輪動作是一個移動動作與一個標準動作組合的。也就是說如果參戰單位本回合使用一個整輪動作，則本回合他喪失標準動作和移動動作。使用整輪動作發動的能力在施展後立即生效。</p>
+<p class="rule">全回合動作：全回合動作是一個迅捷動作，一個移動動作與一個標準動作組合的。也就是說如果參戰單位本回合使用一個全回合動作，則本回合他喪失標準動作，移動動作和迅捷動作。使用全回合動作發動的能力在施展後立即生效。</p>
+<p class="rule">若使用了整輪動作或者全回合動作後，角色因爲某些原因依然還剩餘或多出一個標準動作或者移動動作，則可以如常使用。</p>
+<p class="rule">還有一種特殊情況，動作被稱之爲隨時或者無需動作。</p>
+<p class="rule">隨時可以在任何時候進行，包括在對方的行動輪，每個角色每回合有無數的隨時動作，隨時動作必定是因爲某些能力纔可以使用。</p>
+<p class="rule">****** 除了以上動作之外，還有一些特殊的動作，它們與標準的戰鬥動作有所不同。</p>
+<p class="rule">反射動作：某些特定的資源或者能力可以讓人施展反射動作，否則玩家是無法施展反射動作的，伏地除外。反射動作一般可以在任意時刻做出，做出這個動作的參戰單位，若沒有特殊說明，則失去下一輪的全部迅捷動作。一般情況下，每輪只能做一個反射動作，除非你有特殊能力使你獲得額外的反射動作。反射動作可以中斷他人正在進行的動作，在反射動作結束後，如果被中斷的動作還能進行，那麼必須繼續進行，否則被中斷的行動自動失敗。（若行動者攻擊的目標使用直覺動作離開，攻擊仍需繼續進行，因爲行動仍然可以做出， 但若目標使用反射動作讓攻擊者陷入了不能行動的狀態，例如打死，則攻擊行動失敗）。用反射動作離開攻擊範圍時，則在應對此次攻擊時閃避防禦（包括基本防禦） *2 ，若攻擊爲範圍攻擊並且允許躲避，那麼用於抵消範圍傷害或者範圍效果的相關檢定結果中成功數 *2 。</p>
+<p class="rule">準備動作：準備動作可以讓你預備遲一些做一個動作，延遲的 時間必須在你回合結束後你新的回合開始前。在你的回合，你可以消耗一個標準動作以宣言一個準備動作（例如：當對方攻擊我時，我立刻後退），你可準備一個標準動作，移動動作，或者一個迅捷甚至是自由動作。要這麼做，你必須先指定你要做何種動作以及何種條件下你會做該動作。之後，在你下一個動作之前的任何時候，你都可以用準備好的動作來回應觸發條件。這個準備好的動作正好發生在觸發動作前。如果這個觸發動作是其他人動作的一部分，那麼你將打斷這個人的動作。如果他還可以繼續該動作，那麼在你完成你準備的動作後他可以繼續他的動作。也即是讓你獲得一個針對對方某個動作的反射動作。你宣言的動作（自由、迅捷、移動、標準）在下一輪你的對應動作將被跳過，就像你透支了它們一般。</p>
+<p class="rule">專注： 
+ 有些動作需要在產生後，將心神維持在上面以維持或延長動作的持續時間。這種動作被稱爲 “ 專注 ” 。每個能力需要花費的專注程度可能是不同的，例如，一個 “ 幻視瞳 ” 的持有者每回合需要一個標準動作以專注於觀察即將到來的危險，而一個精神力者必須每回合消耗所有的動作以查看他人的思想。</p>
+<p class="rule">專注一般都是先有一個開啓動作，開啓後，該效果默認持續 1 輪，若需要延續則需要維持專注，無論下回合角色是否維持該效果，本效果一旦啓動，則視爲目標進入專注中。</p>
+<p class="rule">每回合是否維持專注需要在角色輪開始時確定，確定後若選擇維持，則對應動作直接失去。 
+ 若沒有說明專注所需的動作，則默認與開啓所需的動作相同，若開啓動作爲反射動作，則專注爲迅捷動作。</p>
+<p class="rule">專注中的生物只要有對應的動作就可以如常行動。</p>
+<p class="rule">無論如何，一個人只能同時維持一個專注效果，即使維持專注不需要動作。這意味着角色無法在同一輪中開啓或者使用 2 個需要專注維持的行動。</p>
+<p class="rule">動作轉化：</p>
+<p class="rule">如上所述，標準動作可以轉化爲移動動作，而移動動作又可以轉化爲迅捷動作。我們用一個簡單的例子來幫助理解：</p>
+<p class="rule">玩家 A 遭遇了一個強大的 BOSS 。看到 BOSS 手短，玩家 A 決定拉開距離用遠程攻擊慢慢打。玩家 A 先使用了一個移動動作拉開距離。由於玩家 A 的速度爲 10 ，他最多移動 10 米。接下來，他感覺這樣不妥，還要拉開更大的距離。於是他將自己尚未使用的標準動作轉化成了移動動作，再向後撤退了 10 米。綜上所述，玩家 A 使用了 1 個移動動作和 1 個標準動作，進行了兩次移動。玩家 A 還有一個迅捷動作沒有使用，不過他決定就這樣結束自己的回合。</p>
+<p class="rule">動作規則：</p>
+<p class="rule">在無限恐怖的遊戲中，人物所進行的任何行爲都可以稱爲“動作”。進行了一個動作意味着玩家人物進行了某些事，或者對別人做的事產生了某些反應。</p>
+<p class="rule">大多數動作都包含了一個或多個判定在內。</p>
+<p class="rule">有些時候，人物所做的事只需很少的步驟，或者他只有一次機會，而另一些時候他需要精工慢做、一步步完成任務。這將動作分成了兩種：</p>
+<p class="rule">單次動作：</p>
+<p class="rule">單次動作指那些經過一次判定來決定結果的動作。某種行爲是一個單次動作，意味着這個行爲只要一個或少數幾個步聚就可以完成，而且通常不能或不需要經過反覆重複工作來加深其完美度。</p>
+<p class="rule">單次動作通常包括但不限於以下內容：跳過一個坑、投籃、進行一次攻擊、偵察、打開一扇門之類。</p>
+<p class="rule">進行單次動作所需要的時間並不固定。有些動作只需要數秒鐘，但有一些也可能需要幾分鐘或者更長。</p>
+<p class="rule">單次動作的難度：當你進行一次動作時，投一次判定，計算你取得的成功數（即是你有幾個骰子投出 8 、 9 或 10 。若至少有 1 個，則你可以再加上因屬性、技能或其他原因帶來的附加成功）。你的成功數需要等於或大於一個特定的數值，動作才能成功。這個特定的數值稱爲難度（ DC ）。成功數高出 DC 越多，你的行爲結果就越完美（這一般會在該行爲的說明裏表明）。有很多行爲的 DC 爲 1 ，這意味着只要有 1 個成功就能完成。另一些行爲的 DC 會更高。一般來說，未特別說明 DC 的行爲，其 DC 爲 1 。</p>
+<p class="rule">特別的，有一些行爲不設 DC ，而是依照你所取得的成功數來決定結果。比如，當你攻擊敵人時，每個成功數對敵人造成了 1 點傷害。</p>
+<p class="rule">延長動作：</p>
+<p class="rule">延長動作指需要多次判定、累積成功數來完成的動作。某種行爲是一個延長動作，意味着這個行爲需要反覆進行多個步驟，通過一步一步的深度加工來使工作變得完美。</p>
+<p class="rule">延長動作通常包括但不限於以下內容：製作某種東西、完成作品、完成儀式、進行表演、修復某些東西、從某種情況中擺脫。</p>
+<p class="rule">延長動作的難度：</p>
+<p class="rule">延長動作的難度（ DC ）表明你需要完成多少工作量才能做好這件任務。你需要進行多次判定，記錄每一次的成功數。當你的成功數總和等於或超過難度時，你完成了這件工作。</p>
+<p class="rule">與單次動作不同，工作的完美度已包含在難度中。例如，“一篇能讓人看懂的小說” DC 可能爲 5 ，而“一篇吸引人的小說” DC 就可能爲 7 ，“能夠出版單行本並賺取稿費的小說” DC 或許就有 15 之高。你無法在工作的中途降低標準以改變 DC―― 艱難的道路不能回頭。</p>
+<p class="rule">延長動作的週期：</p>
+<p class="rule">一個延長動作進行一次判定的時間稱爲該延長動作的週期。例如，寫小說需要每天進行一次判定，則其週期爲天。規則中會給出一些範例，其他具體每種行爲的週期應由 ST 參考範例來把握。</p>
+<p class="rule">對某些行爲而言，人物可以在兩次週期之間進行休息、出外冒險等行爲，而將行爲暫時擱置。而另一些動作需要一口氣做完。依擱置時間不同，有時會使已獲得的成功數減少。例如，在畫油畫時，由於多放置了一晚，使顏料過於乾涸，難以將新的色彩與底色融合。這種情況以 ST 的判斷爲準。</p>
+<p class="rule">延長動作的期限：</p>
+<p class="rule">有些延長動作必須在一定的時間內做完，否則該動作就會失敗。例如，一個血族可能需要用血來創造一個結界，他必須在那些剛從人體內抽取的血液失去活性之前完成這個儀式。在這種情況下，人物必須在期限內獲得足夠的成功數。</p>
+<p class="rule">可選規則：延長動作的過失</p>
+<p class="rule">上述規則默認一個延長動作是一步步將工作向好的一面轉化的。然而，在做一件事時你並不總是在完善它，有時，努力反而會留下過失 ―― 而那過失難以彌補。例如，畫水彩畫時不慎抹了重重一筆黑色，或者組裝模型時掰斷了一個零件。這條可選規則描述了這種情況。</p>
+<p class="rule">作爲一個可選規則， ST 並不必須開放它。並且，若 ST 開放此規則，他應該讓他的玩家知道。</p>
+<p class="rule">當玩家進行延長動作時，記下每一次判定中出 1 的骰子數量。若人物在成功數達到或超過 DC 之前， 1 的數量已經達到或超過了 DC ，則這個行爲因過失而失誤。時間和材料被浪費，甚至有可能引起其他不良後果，例如原本想炒菜，但鍋子着火了。若人物還想要完成它，他必須重新從頭開始。注意，若最終行爲成功了，那麼 1 的數量不會對任務完成的完美度造成影響 ―― 行爲進行中的過失被彌補或消除了。</p>
+<p class="rule">在真正失敗或成功前，人物會知道他所面臨的境況 ―― 炒菜的鍋着火了，或者焊接時燒斷了一處電路，這些過失是人物可以察覺到的。如果行爲面臨失敗的風險，遊戲主持人應該告知玩家。</p>
+<p class="rule">反覆進行的單次動作：</p>
+<p class="rule">有些動作雖然需要反覆進行，但在時間緊迫的場合，我們並不將它作爲一個延長動作，而是視爲一連串的單次動作來處理，這是因爲進行的每一步都會對局勢有所影響。</p>
+<details class="ex"><summary>範例 4　<span class="pv">，楊康在《殭屍肖恩》中與主角失散，他想要爬上房頂…</span></summary><div class="exbody">，楊康在《殭屍肖恩》中與主角失散，他想要爬上房頂去眺望主角的位置（這是一個運動技能的檢定）。但他身邊圍繞着數只殭屍，這些殭屍會試圖將他扯下來。因此，他在每一輪裏究竟能爬多高，決定了殭屍對他的威脅和他對主角的助力分別有多大。這時，視爲他每輪用一個移動動作進行運動判定。</div></details>
+<p class="rule">若在並不緊迫的場合，亦可將需反覆進行的動作變爲延長動作，以簡化遊戲流程。例如，故事結束後，楊康想要在屋頂上賞月飲酒，他爬上屋頂的行爲可以用延長動作來完成。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

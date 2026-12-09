@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>經驗值系統 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/其他相關/經驗值系統</div>
+
+
+<p class="rule">經驗值系統</p>
+<p class="rule">經驗值（ XP ）是在經歷過各種事情之後人物獲得的某種提升，擁有常人所沒有的非凡經歷的人物自然也擁有比一般人更多的歷練、經驗和知識。經驗值可以提升人物的各種技能，獲得更多的技巧（專長），刻苦的鍛鍊還可以增強人物身體與心靈的強度。此外，主神所給予的某些強化也需要額外的經驗去理解、練習才能真正掌握。</p>
+<p class="rule">任何經驗值（ XP ）減免類能力則必須在該能力使用 XP 習得的情況下才能使用。</p>
+<p class="rule">如專長，自學技能等。</p>
+<p class="rule">在無限恐怖 TRPG 中，每個玩家所獲得的經驗值根據其表現的優劣而定。一般來說， ST 應該在每次跑團結束後，根據各人該次的表現記下其獲得的經驗；在每次影片結束後，則再根據各人在該影片中整體的表現給予其經驗。在大多數情況下， ST 可以在一部影片結束的時候統一將這些經驗發放；而若是玩家的人物在影片（或影片之外的某個章節）當中獲得了較長的時間以休息、鍛鍊， ST 也可以將其已獲得的經驗先行發放，以使其增加自己所需要鍛鍊的技能。</p>
+<p class="rule">一般來說，經驗有以下作用：</p>
+<p class="rule">購買屬性。提升 1 點屬性所消耗的經驗爲當前屬性 *4XP 。</p>
+<p class="rule">購買技能。提升 1 級技能所消耗的經驗爲（當前技能等級 -1 ） *2XP 。從 0 級提升爲 1 級需要消耗 3 XP 。</p>
+<p class="rule">購買專業。每個專業消耗1 XP 。</p>
+<p class="rule">購買專長。購買專長需要消耗所購買等級 *3 XP 。具有多個等級的專長，必須依等級高低依次購買。輪迴隊專長需要消耗的經驗爲專長等級 *6XP 。</p>
+<p class="rule">購買或提升某些特殊的能力。視該能力所敘述而定。</p>
+<p class="rule">自學技能。參考“自學技能”規則。</p>
+<p class="rule">一般來說，經驗有以下兩種分配方式：</p>
+<p class="rule">第一種：固定分配，這種分配方式每場基本固定。</p>
+<p class="rule">每部影片（或每一章）給予所有存活的 PC 一定的經驗，經驗組成部分如下：</p>
+<p class="rule">獲得 X 點基礎經驗（通常是 10 ，採用定值可能讓長團獲得的較少而短團較多），同時對 PC 的每次精彩表現給予一些點數，最後再給予一些結算點數（只給一次）：</p>
+<p class="rule">該 PC 參與了每次跑團，並且進行了基礎的行動，給予 1 點。</p>
+<p class="rule">該 PC 扮演出色而且符合人物性格，根據其出色程度，給予 1 ~ 3 點。</p>
+<p class="rule">該 PC 在整個影片中有合理而具順承性的突出扮演表現與性格發展，根據其優異程度給予 3 ~ 10 點。</p>
+<p class="rule">該 PC 從幾乎必死的危險中成功逃生，或解決了似乎不可能解決的難題，給予 1 ~ 3 點。</p>
+<p class="rule">該 PC 在從始至終都堅持了符合自身性格特質的行爲，並且因此而受到嚴重的打擊、挫折和磨難也沒有放棄，根據其所承受的阻力與損失，給予 2 ~ 6 點。</p>
+<p class="rule">該 PC 有特別英勇的舉動，給予 1 點。</p>
+<p class="rule">該 PC 學到了某些東西。根據情況而定，可提升相關技能 1 級。一般來說，只有學到的東西明顯超出了原本的水平時纔會提升。</p>
+<details class="ex"><summary>範例 1　<span class="pv">，之前沒碰過汽車的人物在影片過程中學習了駕車並駕…</span></summary><div class="exbody">，之前沒碰過汽車的人物在影片過程中學習了駕車並駕車在公路上行駛，則可以將駕駛（汽車）由 0 提升到 1 。</div></details>
+<p class="rule">該 PC 戰勝過非常強大、關鍵性的敵人，可根據所戰勝敵人的數量和強度酌情給予 1 ~ 3 點。</p>
+<details class="ex"><summary>範例 2　<span class="pv">，《異形 2 》中的異形女王、《星球大戰》中的黑…</span></summary><div class="exbody">，《異形 2 》中的異形女王、《星球大戰》中的黑勳爵達斯・維達。</div></details>
+<p class="rule">如果使用美德 / 惡德系統，那麼影片中每觸發過 1 次美德給予 3 點，每觸發過 1 次惡德給予 1 點。如果使用角色特性系統，那麼每觸發過一個角色特性，就給予對應的表現分 / 點。</p>
+<p class="rule">第二種：動態分配，這種分配方式會根據 ST 發分力度來進行發放。</p>
+<p class="rule">將經驗分爲 5 個部分，根據 PC 的表現將 5 個部分相加，總計爲 PC 經驗。</p>
+<p class="rule">第一部分：基礎值，基礎值爲 PC 的參團人數來確定， PC 人數每比 5 大 1 ，則獲得 1 點基礎值，比如 6 個 PC ，則每個 PC 獲得 1 點基礎經驗。</p>
+<p class="rule">第二部分：獎勵經驗，獎勵經驗是計算本場所有 PC 獲得的所有分數和支線的總計，每有一個 D 獲得 1 點經驗，每有 500 分獲得 1 點經驗，然後根據參團 PC 人數除以這個數，向上取整，每個 PC 獲得對應的獎勵經驗。</p>
+<p class="rule">第三部分：參團率，參團率是該 PC 參與了每次跑團，並且進行了基礎的行動，玩家每參與一場團則獲得 1 ~ 2 點經驗。（一般而言，一場團的戰鬥次數不建議超過 5 次）</p>
+<p class="rule">第四部分：表現獎勵，表現獎勵是 ST 根據玩家在團內的表現發放的額外獎勵，表現包含：戰力擔當、 RP 突出、劇情表現等。爲了有表彰的含義，所以一般根據最後存活下來的 PC 總人數 -1 來發放。比如 4 個 PC ，表現最好的給予 3 點，一般的給予 2 點，較差的給予 1 點，最差的不給。比如 6 個 PC ，則第一就是 5 點經驗。</p>
+<p class="rule">第五部分：補助，補助是特殊的一部分。補助是 ST 根據 PC 本場獲得的分數進行微調的一個部分，可以是正數也可以是負數。例：每有一個 PC 陣亡，則活着的所有 PC 補助 1 點經驗。例：一個設計好的支線失去或者重要 NPC 死亡，所有 PC 扣除 1 點經驗。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

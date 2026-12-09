@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巨龍 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/ST幫助/巨龍</div>
+
+
+<p class="rule">龍騎士</p>
+<p class="rule">雌火龍 B 級怪物 出自《火龍帝國》</p>
+<p class="rule">力量16 敏捷 11 耐力 16 
+ 智力 3 感知 11 決心 11 風度 6 操控 1 
+ 沉着 6</p>
+<p class="rule">運動： 10 （自我保護 
+ 噴吐）</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏： 10 （擒抱 
+ 爪擊 
+ 噬咬）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受：</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 3 （找人）</p>
+<p class="rule">脅迫： 5</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏： 3</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 10 （強韌 
+ 追蹤）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：死硬 5 ，健步如飛 3 ，鋼鐵胃袋 1 ，精通先攻 3 ，警覺 3 ，忍耐力 3 ，強健背肌 2</p>
+<p class="rule">生命： 44</p>
+<p class="rule">體型： 20</p>
+<p class="rule">意志： 20</p>
+<p class="rule">先攻： 23</p>
+<p class="rule">速度：步行速度單移動 60 米，飛行速度爲單移動 300 米，機動性笨拙</p>
+<p class="rule">攻擊：</p>
+<p class="rule">天生武器：爪子： 8L 爪子，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="破甲" data-v="8" role="button" tabindex="0">破甲 8</span>【 9 加骰】特性</p>
+<p class="rule">天生武器：牙齒： 10L 牙齒，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="破甲" data-v="12" role="button" tabindex="0">破甲 12</span>【 8 加骰】特性，由於不方便攻擊，使用牙齒攻擊時，目標體積每比 20 小 1 ，則受到 1 點減值。</p>
+<p class="rule">天生武器：尾巴， 6L 尾巴，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="破甲" data-v="6" role="button" tabindex="0">破甲 6</span>特性，可以發動順勢斬，並且不承受順勢斬的減值。</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 25 ， , <span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>， DR5/ 魔法， 15 點火焰抗力。閃避防禦減少 7 點，這會讓閃避防禦降低到 0 以下，但是無論如何，這不會使你的防禦降低到 0 以下。</p>
+<p class="rule">特性：</p>
+<p class="rule">火焰噴吐：雌火龍可以使用以一個標準動作進行火焰噴吐，射程 15 米，錐形 120 ° 20L 火焰傷害，反射豁免，雌火龍進行一個力量 + 運動（噴吐）的檢定，成功數爲目標反射減值，該能力每 4 輪使用一次。</p>
+<p class="rule">弱點：當雌火龍噴吐時，目標可以以<span class="tref" data-t="爆矢" data-v="" role="button" tabindex="0">爆矢</span><span class="tref" data-t="爆炸物" data-v="" role="button" tabindex="0">爆炸物</span>類武器攻擊雌火龍的火焰腺體，這是一個受到 3 點特定部位減值的攻擊，若成功命中，則雌火龍噴吐失敗並且受到 15A 的傷害，該傷害視爲從內部造成，無法使用反射豁免。</p>
+<p class="rule">集羣：場景內每有一條雌火龍，則雌火龍的攻擊，防禦，噴吐，以及對抗檢定獲得 3 點士氣加值，上限爲 10 條火龍。</p>
+<p class="rule">天生獵手：雌火龍在追蹤獵物，搜索獵物的檢定上獲得 +6DP 加值。</p>
+<p class="rule">嗅覺敏銳：雌火龍在以嗅覺進行的追蹤，搜索檢定上獲得 +6DP 加值。</p>
+<p class="rule">飢餓難耐：當雌火龍處於飽食狀態下，雌火龍的全部檢定獲得 10DP 的士氣加值，當雌火龍處於飢餓狀態下時，其攻擊檢定獲得 20DP 的士氣加值，防禦受到 20 點士氣減值。</p>
+<p class="rule">雄火龍 A 級怪物 出自《火龍帝國》 BOSS 級</p>
+<p class="rule">力量 30 敏捷 16 耐力 21 
+ 智力 6 感知 21 決心 16 風度 11 操控 2 
+ 沉着 16</p>
+<p class="rule">運動： 13 （自我保護 
+ 噴吐）</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏： 13 （擒抱 
+ 爪擊 
+ 噬咬）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受：</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 4</p>
+<p class="rule">脅迫： 8</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏： 4</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 13 （強韌 
+ 追蹤）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：死硬 5 ，健步如飛 3 ，鋼鐵胃袋 1 ，精通先攻 3 ，警覺 3 ，忍耐力 3 ，強健背肌 2</p>
+<p class="rule">A 級 BOSS 模板</p>
+<p class="rule">生命： 91</p>
+<p class="rule">體型： 50</p>
+<p class="rule">意志： 38</p>
+<p class="rule">先攻： 40</p>
+<p class="rule">速度： 100 米，飛行速度單移動 500 米，機動性普通</p>
+<p class="rule">攻擊：</p>
+<p class="rule">天生武器：爪子： 12L 爪子，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="破甲" data-v="10" role="button" tabindex="0">破甲 10</span>【 9 加骰】<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性</p>
+<p class="rule">天生武器：牙齒： 14L 牙齒，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="破甲" data-v="14" role="button" tabindex="0">破甲 14</span>【 8 加骰】<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，由於不方便攻擊，使用牙齒攻擊時，目標體積每比 20 小 1 ，則受到 1 點減值。</p>
+<p class="rule">天生武器：尾巴， 10L 尾巴，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="破甲" data-v="8" role="button" tabindex="0">破甲 8</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，可以發動順勢斬，並且不承受順勢斬的減值。</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 56 點，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>，快速醫療 4 ， DR15/ 揮砍，免疫火焰傷害，全能量抗力 10 點。閃避防禦減少 22 點，這會讓閃避防禦降低到 0 以下，但是無論如何，這不會使你的防禦降低到 0 以下。</p>
+<p class="rule">特性：</p>
+<p class="rule">火焰噴吐：雄火龍可以使用以一個標準動作進行火焰噴吐，射程 15 米，錐形 120 ° 40L 火焰傷害，反射豁免，雌火龍進行一個力量 + 運動（噴吐）的檢定，成功數爲目標反射減值，該能力每 4 輪使用一次。</p>
+<p class="rule">弱點：當雌火龍噴吐時，目標可以以<span class="tref" data-t="爆矢" data-v="" role="button" tabindex="0">爆矢</span><span class="tref" data-t="爆炸物" data-v="" role="button" tabindex="0">爆炸物</span>類武器攻擊雄火龍的火焰腺體，這是一個受到 3 點特定部位減值的攻擊，若成功命中，則雌火龍噴吐失敗並且受到 40A 的傷害，該傷害視爲從內部造成，無法使用反射豁免。</p>
+<p class="rule">集羣：場景內每有一條雌火龍，則雄火龍的攻擊，防禦，噴吐，以及對抗檢定獲得 5 點士氣加值，上限爲雄火龍的風度值 + 決心值。</p>
+<p class="rule">頭龍：當雄火龍與雌火龍在同一場景下，所有雌火龍的全檢定增加 4 點無名加值。</p>
+<p class="rule">天生獵手：雄火龍在追蹤獵物，搜索獵物的檢定上獲得 +10DP 加值。</p>
+<p class="rule">嗅覺敏銳：雄火龍在以嗅覺進行的追蹤，搜索檢定上獲得 +10DP 加值。</p>
+<p class="rule">飢餓難耐：當雄火龍處於飽食狀態下，雌火龍的全部檢定獲得 20DP 的士氣加值，當雌火龍處於飢餓狀態下時，其攻擊檢定獲得 40DP 的士氣加值，防禦受到 40 點士氣減值。</p>
+<p class="rule">吞食：雄火龍只能單次吞食體積不超過自身體積 1/10 的目標，總計不能吞食超過自身體積 1/3 的目標。當雄火龍壓制目標後，雄火龍可以以一個標準動作將目標吞食，吞食的目標視爲定身，每回合受到 5 點腐蝕傷害，每 1 點封閉可以抵消 1 點腐蝕傷害，若 20 輪後你未死亡，雄火龍會認爲你無法食用，將你吐出來。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

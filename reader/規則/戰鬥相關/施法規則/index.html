@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>施法規則 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/戰鬥相關/施法規則</div>
+
+
+<p class="rule">施法規則</p>
+<p class="rule">法術概述：</p>
+<p class="rule">法術現在是一類能力的總稱。它擁有以下特徵（這是撰寫法術強化的指導思想）：</p>
+<p class="rule">法術是一種一次性製造一定魔法效果的能力，法術的使用者稱爲施法者。</p>
+<p class="rule">施法者只能施展自己已經習得的法術，一個法術是一個單一能力，通過“施展”來使用，產生從瞬時到永久的不同效果。</p>
+<p class="rule">施法者不需要擁有法術效果的相關特徵，這會產生一些規則上的影響。比如，一個火系法師自身不需要是火系生物，在不使用法術的時候，也不一定擁有火焰能力。他不會因爲火系施法者強化而受到對火系異能或火系生物的增益，也不會受到相應的負面影響，除非該強化另有說明。</p>
+<p class="rule">一個法術在某種程度上類似於一個特定的工具或軟件，能夠達成一個特定的效果。一般來說，施法者很難臨時在其中加入或剔除更多的部分。</p>
+<p class="rule">法術原理的分類：</p>
+<p class="rule">法術雖然都是使用能量來達到效果，但在利用能量的方式上，卻各有不同。就算使用同樣的能量，因使用方法不同，施法的原理也大相徑庭。從這一角度，法術大致可以分爲三類。</p>
+<p class="rule">一、知識和規律型：這種法術與科學很相近，或者就是異世界的科學，又或者是依賴對天道、法則的理解來施展法術。應用知識和自然規律，創造條件來達到想要的結果。這類法術比較合乎邏輯。範例爲：《奧術神座》的魔法，《魔法少女奈葉》的米德芝路達法術，《鋼之鍊金術士》的鍊金術，追求對天道的體悟的修真者也屬此類。</p>
+<p class="rule">二、意志和信念型：這種法術多半是施法者將他的意願展現出來，扭曲或改變現實。這類法術與施法者的個人特色關係非常緊密，有時會出現完全不可理解的結果。範例爲： DND 或 PF 中的術士、龍，《戰鬥司書》系列的魔術審議使用者，型月世界的魔法使。另外，侍奉概念或概念神的牧師，以及修行神道的修真者也屬於這一類。</p>
+<p class="rule">三、溝通和獻祭型：這種法術的施以者將能量提供給與它合作的神祕存在，然後藉助神祕存在來使用法術。依照合作對象的不同，法術有可能樸實剛健，也有可能不可名狀。合作對象有可能是施法者控制的下僕、妖蟲，也有可能是他極力取悅的怪物和上古神明。範例：精魂使、魔獸使、蠱師、侍奉人格神並獲賜神術的牧師、崇拜舊日支配者的祕密結社等。</p>
+<p class="rule">這種分類並不絕對，因此，產生爭議時，應由撰寫者或 ST 的判斷爲準。例如，《龍與勇者與不可愛的我》的設定中，魔法是“尋找人間與魔界之間的空間裂隙，從中抽取力量”，依理解方式不同，它可能被視爲第一種或第二種，也可能是第三種。</p>
+<p class="rule">施法者職能：</p>
+<p class="rule">施法者分爲法術施法者，忍術施法者，道術施法者三種完全獨立的施法者職能體系。
+若沒有特殊說明，則皆爲法術施法者。
+這三者之間的施法者體系互爲獨立，並且不可以將其下的法術，忍術，道術互通。
+對應法術，忍術，道術中的施法者等級皆爲自身的法術，忍術，道術體系的施法者職能等級 ，與另外2個無關。</p>
+<p class="rule">若沒有特殊說明，則一般默認施法檢定爲智力+神祕學。</p>
+<p class="rule">施法者職能強化（例如西洋魔導師強化、道法士強化等）包含了施展某系統法術所必須的能力和研究法術的知識等。這個強化一般是一組魔幻本質的修煉。購買某個等級的施法者職能，你可以獲得以下好處：</p>
+<p class="rule">1. 獲得施法者職能強化自身的好處，對應的施法者職能一般都有說明，同時你獲得購買其職能下的法術的能力。</p>
+<p class="rule">2. 你可以自己研究法術構造。這使得你可以按照自己的施法者職能自創法術，具體規則參照“自學技能規則”。</p>
+<p class="rule">3. 施法者職能強化令你能夠更有效地進行能源組合，並更有效率地使用能量池。當你施展一個法術時，你有可能增幅它，你也可以對法術進行拓展研究或者升階研究。</p>
+<p class="rule">同時也有以下限制：</p>
+<p class="rule">1. 你只能購買、學習和使用自身施法者體系並且相當於該施法者等級以下的專有法術和通用法術，而無法購買和自學其他體系的專有法術。</p>
+<p class="rule">2.若該職能下有對應強化施展法術的能力，如增加法術威力值等，則只會增加自己職能下的法術。</p>
+<p class="rule">3.每種施法者職能都有其自己的知識體系和世界觀，因此兼容不同的施法者職能是困難的。如果人物已經擁有一種施法者職能強</p>
+<p class="rule">化，每次獲得另一種施法者職能強化等級時，他必須支付經驗值=額外施法者職能的個數的平方，升級施法者職能也需支付經驗值。</p>
+<p class="rule">多個施法者職能：</p>
+<p class="rule">若你擁有多個施法者職能，通過一個施法者職能獲得的法術如果想要以另外一個施法者職能將其升階或者增幅，則必須併入將要爲其增幅或升級的施法者職能，從此後其效果和能力，甚至施法檢定等皆按照新的施法者職能來判斷，你不能將一個法術併入無法習得這個法術的施法者職能。將一個法術併入另外一個施法者等級，你要爲該法術支付相當於其最初時（未升階增幅前）每支線等級 *1XP 。</p>
+<p class="rule">若一個施法者職能可以帶來能耗降低或者自動增幅等類似特性，則只對其施法者職能體系的技能生效，其他施法者職能體系無效。若一個物品或者某個能力（如降低能耗）並不存在與某個施法職能中，則其類似效果對所有適合條件的施法者職能皆生效。</p>
+<p class="rule">施法者等級：</p>
+<p class="rule">施法者等級取決於提供給你本身施法能力的能力的最高等級。</p>
+<p class="rule">包括法師稱號、魔術師稱號、魔導書、某些給予施法能力的血統改造等</p>
+<p class="rule">施法者等級爲 D1 ， C2 ， B3 ， A4 ， S5 。</p>
+<p class="rule">資源中的某些法術有的取決於法術等級，這些法術等級一般都有獨自的等級說明，若沒有，則按照 D1 ， C2 ， B3 ， A4 ， S5 來判斷其等級。</p>
+<p class="rule">法術的一些特點</p>
+<p class="rule">當施法者被一個禁制某種效果產生的禁止力影響時，如果該禁止力並未說明對法術有效、且不是世界法則、三千大道、神祇意志級別的力量，則施法者可以嘗試施展法術產生該效果。他的施法判定（即使平時不需要施法的法術，此時也需要判定）獲得減值，其數值等於該禁止力的等級所含 D 支線的數量 * 2 。 如果這會讓他的施法判定 DP 數等於或小於 0 ， 則法術不能施展。不過，即使法術施展出來，其效果也只能保持一瞬。</p>
+<p class="rule">* 禁止力包括例如“在上古冰元素身邊無法制造火效果”之類的限制。純粹的自然環境影響，例如試圖在水下使用火焰法術等，可以視爲支線爲 0 的禁止力（雖然不能阻止施法，但可以阻止法術持續）。如果因爲物理條件造成的限制，法術在達到限制時中止。例如封閉環境無法容納“造水術”產生的大量的水，則水在充滿封閉空間時就會停下（或者，當空間中的氣壓與水壓取得平衡時，如果 ST 認爲應該看重物理規律的話）。</p>
+<p class="rule">施法成分：</p>
+<p class="rule">法術需要特定的流程來施展，包括詠唱咒語、特定的手勢和施法材料等，這是達成法術公式的必要條件，或者用於喚起自己內在意志的儀式，又或者用來引起特定偉大存在的關注。</p>
+<p class="rule">語言：如果無法清晰地說話，就不能施展帶有語言成份的法術。影響說話的不良狀態會對此類法術造成相應的 DP 無名減值。</p>
+<p class="rule">書本：擁有書本成分的法術一般爲魔導書法術，施展此類法術時必須手持記錄該法術的魔導書纔可以施展，否則無法施展。</p>
+<p class="rule">材料：有一些法術需要消耗材料，若沒有特殊說明，則若施展的法術爲 D 級則施法材料爲 10 分， C 級 20 分， B 級 50 分， A 級 100 分， S 級 500 分，該施法材料一般不佔用負重，取出材料也不佔動作，而是施法動作的一部分。但是若沒有施法材料，則無法施展對應的法術，若該法術進行升階，則法術材料的價格也跟隨升階（包括臨時升階）。</p>
+<p class="rule">一般情況下，只能使用主神提供的施法材料，除非角色有可能在恐怖片中獲得，並且主神認可這種做法。</p>
+<p class="rule">姿勢：如果無法準確地做出動作，就不能施展帶有動作成份的法術，這包括：</p>
+<p class="rule">1. 影響行動的不良狀態對此類法術造成相應的減值，如肢體妨礙。</p>
+<p class="rule">2. 如果施法者穿着重甲，在此類法術上受到等於盔甲減值 *2 的減值。</p>
+<p class="rule">3. 被擒抱，倒地，浮空時，若要施法則需要進行專注檢定。</p>
+<p class="rule">4. 被壓制，無助等情況時，無法施法。</p>
+<p class="rule">打斷施法：</p>
+<p class="rule">當角色在某些不穩定的環境下進行施法時，可能會被打斷，此時需要維持施法檢定：</p>
+<p class="rule">維持施法檢定：角色進行耐力檢定， DC 爲你施展的法術等級 +1 的平方，若成功，則如常施展法術。如失敗，則材料，動作，能耗如常失去，不會返還。</p>
+<p class="rule">角色在施法的過程中受到傷害，則需要進行維持施法檢定。</p>
+<p class="rule">角色處於擒抱，倒地，浮空狀態時，若施法需要進行維持施法檢定。</p>
+<p class="rule">法術的目標：</p>
+<p class="rule">當法術直接指定一個受影響的個體時，該個體被稱爲法術的目標。從某種意義上，這個目標是法術的一部分，因此如果施法者不能定位目標，法術就不能施展，如單體指向性法術，羣體指向性法術。</p>
+<p class="rule">也有法術不影響個體，而是影響一個區域範圍，這種情況下，施法者只需要指定範圍，即使沒有明確的對象，法術也可以使用。若沒有特殊說明，範圍內的所有目標皆受到影響，包括自己。</p>
+<p class="rule">法術威力值：</p>
+<p class="rule">法術的威力值是一個基於法術等級的值。</p>
+<p class="rule">法術等級</p>
+<p class="rule">D</p>
+<p class="rule">C</p>
+<p class="rule">B</p>
+<p class="rule">A</p>
+<p class="rule">S</p>
+<p class="rule">法術耗能</p>
+<p class="rule">1</p>
+<p class="rule">3</p>
+<p class="rule">5</p>
+<p class="rule">7</p>
+<p class="rule">9</p>
+<p class="rule">法術威力值</p>
+<p class="rule">2</p>
+<p class="rule">4</p>
+<p class="rule">6</p>
+<p class="rule">10</p>
+<p class="rule">16</p>
+<p class="rule">* 能耗爲 0 的法術：法術能耗爲 0 並不是說它不需要能源，只是它的消耗相比施法者的回覆力來說不值一提，或者只需調動外界遊離的能源就可。</p>
+<p class="rule">法術效果：</p>
+<p class="rule">有些法術會描述出一個直接效果，這是並非數據的，“實際發生在故事內”的事。比如，“氣體凝結術”這個法術的直接效果是“令一部分空氣變得粘稠”，這是法術的直接效果。 ST 應該允許玩家利用法術的直接效果來達成沒有寫在法術規則中的成果，但不應超過法術的正常數據效果之強度和範疇。（關於這一點可以參考“常用俗語”頁中的“口胡”條目）</p>
+<p class="rule">法術增幅：有些法術可以增幅，可以增幅的法術會在其詳述中寫明。</p>
+<p class="rule">拓展研究：有些法術允許施法者投入時間和經驗，研究出更多功能。玩家投入若干經驗並獲得研發的好處。投入的經驗視爲玩家在遊戲中未被描述的時間裏進行了研究。拓展研究一般不會改變法術的效果主體，而是修正細節或延伸用法。相關規則會在其詳述中寫明。</p>
+<p class="rule">法術升階：進行法術升階以提升法術等級（ D-C-B-A-S ）。你一次可以將該法術提升一級，提升後法術的能耗和威力按新等級計算。若沒有特殊說明，則提升後該法術在決定其法術等級時視爲提升後的等級。你只能將法術升階至不超過該法術所在施法者職能體系的最大等級，提升等級消耗的經驗值 = 當前等級的平方。如無特別說明，所有法術都可以法術升階，即使具體的法術中沒寫升階也一樣。</p>
+<p class="rule">法術專業：</p>
+<p class="rule">預言：本專業的法術一般都會告知一些情報或者信息。</p>
+<p class="rule">咒法：本專業的法術多種多樣，包含各種特性。</p>
+<p class="rule">塑能：本專業的法術一般與元素有關，通常下簡單粗暴的造成傷害。</p>
+<p class="rule">死靈：本專業的法術一般與不死生物有關，或者與對其他生物造成傷害有關。</p>
+<p class="rule">幻象：本專業的法術會創造虛假的物品或者新能力，所有擁有本專業的法術全部視爲“幻術”。</p>
+<p class="rule">結界：本專業的法術會創造一個結界來進行防護，隔離或者其他用途，所有擁有本專業的法術創造出來的魔法障壁，皆稱之爲“結界”。</p>
+<p class="rule">防護：本專業的法術會影響目標，並且增強其防護能力，一般而言，這是一個狀態。</p>
+<p class="rule">變化：本專業的法術會影響目標，並將其改變，一般而言，這是一個狀態。</p>
+<p class="rule">創造：本專業的法術一般會創造一個新的物品或者新的能力，或者其他概念上的“新”東西。</p>
+<p class="rule">召喚：本專業的法術一般會召喚出某個已經存在的物品或者生物，或者借用他們的一部分能力。</p>
+<p class="rule">詛咒：本專業的法術會影響目標，並且削弱其能力，一般而言，這是一個狀態，所有擁有本專業的法術皆爲“詛咒”。</p>
+<p class="rule">精神：本專業的法術會影響目標的精神。</p>
+<p class="rule">附魔：本專業的法術會影響生物或者物品的狀態，與變化類似，也可能會創造某些物品，與創造類似。其介於“變化”與“創造”之間。</p>
+<p class="rule">需求：</p>
+<p class="rule">每個法術都有其在神祕學上的專業，如果沒有相應專業，則無法施展。而施展每個等級的法術，都要求你在自己的法術書上記載了這個法術。</p>
+<p class="rule">多專業的法術：有些法術需要多個專業，施法者在施展這一法術時無法因多專業而獲得多個加值。</p>
+<p class="rule">成分：分爲法器，書本，動作，語言，材料，儀式。這些規則跟 DND 規則共通，新增的
+ “ 書本 ” 需求，是指你在唸誦的時候必須將魔導書打開置於手上</p>
+<p class="rule">專有：有些法術是某些特殊的魔導書上纔會記載的，如果你擁有的魔導書不是這一本，則無法記載，也無法施展這些法術。這些法術都必須要求你的魔導書達到相應的等級才能購買。
+ DD 或者 BB 這些級別的法術，在計算等級要求時，視爲 D 或者
+ B 。</p>
+<p class="rule">持續時間：所有 “x/ 每成功數 ” 的敘述，其中的判定都是指進行 “ 智力 + 神祕學 + 相關專業 ”</p>
+<p class="rule">法術等級： D 級視爲
+ 1 級法術，
+ C 視爲2級，B級視爲3級，A級視爲4級， S 級視爲5級。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

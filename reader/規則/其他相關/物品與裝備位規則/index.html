@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>物品與裝備位規則 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/其他相關/物品與裝備位規則</div>
+
+
+<p class="rule">基礎物品規則：</p>
+<p class="rule">所有的白刃武器都有自身的武器分類，參考基礎冷兵器模板。部分分類，如鞭、雙節棍等，不在冷兵器模板中，但依舊客觀存在。</p>
+<p class="rule">所有的槍械武器也擁有武器分類，其模板爲手槍、步槍、機槍、霰彈槍、炮。</p>
+<p class="rule">特殊武器的分類就是特殊武器，但是依舊有細節的分類。</p>
+<p class="rule">若一把武器擁有“長劍”分類，則其獲得基礎冷兵器模板中，“長劍”對應的全部特性，包括分類、專業、特性以及體積，重複特性不會重複獲得。</p>
+<p class="rule">若一個資源選擇以基礎冷兵器爲模板，則獲得該基礎冷兵器的對應全部特性，只有衝突的部分改爲新的。</p>
+<p class="rule">在上面這個例子中，這把武器在全力一擊時額外獲得 1DP 的加值。但如果該武器的其他特性在全力以擊時提供 2DP 的加值，那麼最終在全力一擊時獲得的加值爲 2DP 而非 3DP 。</p>
+<p class="rule">同時若選擇該基礎冷兵器爲“肉搏武器”，若沒有特殊說明，則武器傷害變爲“提升雙手天生武器傷害 X 點（一般爲 L ）。”（數值 X 按照無支線 1 ， D1 ， C2 ， B4 ， A8 ， S16 的規律判斷）</p>
+<p class="rule">招式適應性：</p>
+<p class="rule">所有白刃武器都有招式適應性這一被動特性，一把白刃武器能適應的招式爲其本身的等級 +1 。如：一把 D 級武器，只能用來施展 C 級招式。 S 級以上視爲 S 級。若你施展的招式等級高於武器的招式適應性，那麼在使用一次招式之後，武器將破碎，永久失去該武器。</p>
+<p class="rule">所有肉搏人造武器（拳套等）也擁有招式適應性，說明同上，如果你沒有肉搏人造武器，則沒有此限制。</p>
+<p class="rule">天生武器沒有招式適應性，天生武器在計算其支線等級時，根據其天生武器等級或者人造肉搏武器（拳套）取高。</p>
+<p class="rule">武器中的所有可以升級，解放，覺醒等的武器所需花費的分數，支付說明中的價格。</p>
+<p class="rule">發射類遠程武器在攻擊時計算其支線等級時，以其本身的武器與彈藥的支線等級取高。</p>
+<p class="rule">發射類遠程武器在使用特殊彈藥時，該彈藥效果與武器效果疊加，若衝突，則以彈藥爲準。</p>
+<p class="rule">武器大小與隱藏的關係：體積 1 ＝能藏在衣中；體積 2 ＝能藏在大衣中；體積 3 或更大＝不能藏在身上。人物體型每比 5 大 2 ，這些數值各提高 1 。</p>
+<p class="rule">若沒有特殊說明，物品身上的附魔或者增強效果，不會改變其物品原本的支線等級。</p>
+<p class="rule">使用該武器進行攻擊，若沒有特殊說明，則該次攻擊可以繼承該武器的所有特性效果，包括造成範圍傷害等情況。</p>
+<p class="rule">武器大分類說明：</p>
+<p class="rule">近戰武器：所有非遠程武器全部爲近戰武器，包括白刃武器，天生武器。</p>
+<p class="rule">遠程武器：所有有射程的武器全部爲遠程武器，弓箭、弩、以及槍械類、炮類武器，在“武器特殊屬性”中沒有【投擲武器】特性，並且在“基本武器屬性”中有基本射程的武器。</p>
+<p class="rule">實彈武器：所有“武器特殊屬性”中沒有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性，或者其彈藥並非能量構成（如刻印弓）的遠程武器。</p>
+<p class="rule">槍械武器：所有分類爲手槍，步槍，機槍，散彈槍，炮皆爲槍械武器。</p>
+<p class="rule">人造武器：所有天生武器之外的武器，全部視爲人造武器。只有人造武器可以進行附魔。</p>
+<p class="rule">白刃武器：本質上所有武器都可以進行白刃攻擊，使用該武器本體進行攻擊的武器被稱爲白刃武器。</p>
+<p class="rule">肉搏武器：所有“武器特殊屬性”中包含<span class="tref" data-t="肉搏武器" data-v="" role="button" tabindex="0">肉搏武器</span>特性的武器。</p>
+<p class="rule">大部分的武器都有使用前提，一般爲屬性和技能和專業。</p>
+<p class="rule">分類：</p>
+<p class="rule">分類決定武器可以搭配的招數。具有兩種或更多分類的武器可以搭配較多種類的武器技能 。</p>
+<p class="rule">前提：</p>
+<p class="rule">物品都有自己的力量需求，若沒有說明，則其力量需求等於其體積。</p>
+<p class="rule">若爲屬性和技能，則每低於前提 1 點，則在使用時受到 2DP 的器械減值。若低於 3 點則無法使用，如力量 3 無法使用需求力量 7 的武器，使用力量 6 的武器時承受 6DP 器械減值。</p>
+<p class="rule">沒有專業懲罰：若有專業，則沒有對應的專業，使用時受到 3DP 的器械減值。若一個武器使用的專業超過 1 個，則每個減少 3DP 減值，若一個對應的專業都沒有，則無法使用。</p>
+<p class="rule">護符，項鍊，披風等各種魔法物品和裝備，必須與佩戴者相處超過 1 個場景纔可以使用該效果。</p>
+<p class="rule">盔甲防禦、盾牌防禦或者天生防禦若其正在生效，則穿戴者在針對範圍傷害的攻擊檢定時，若沒有特殊說明則依然生效。則意味着該範圍傷害若可以以反射檢定豁免傷害，則穿戴者在 反射檢定上獲得等額的器械加值。</p>
+<p class="rule">若該範圍傷害具備破甲，則該破甲可以如常生效，這表現爲降低目標因盔甲防禦、盾牌防禦以及天生防禦爲反射豁免帶來的器械加值。</p>
+<p class="rule">消耗品：無論如何，（除非有特殊說明）消耗品分類的物品無法被進行投影，複製或者類似效果。</p>
+<p class="rule">無論如何，當時間倒回的時候，已經被消耗掉的消耗品不會復原。</p>
+<p class="rule">消耗品的物品意味者若沒有特殊說明，該物品使用一次後即會失去。一般情況下該物品一旦使用，則無法再次使用第二次。</p>
+<p class="rule">所有消耗品中的藥水，藥劑分類，若沒有特殊說明，服下皆需要一個移動動作。</p>
+<p class="rule">無論如何（除非有特殊說明），消耗品無法獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性。</p>
+<p class="rule">複製、投影等類似能力，複製、投影出來的物品無法使用有次數限制的能力。</p>
+<p class="rule">所有特異本質的物品無法除非有特殊說明，否則無法投影和製造。</p>
+<p class="rule">針對投影或者存在擁有持續時間的物品，若沒有特殊說明，則將其放入“空間儲物裝置”等類似的可以內部暫停時間的儲物裝置中，也不會延長其時間，而是在放入的一瞬間視爲持續時間立即結束。</p>
+<p class="rule">※ 物品的硬度和生命值規則：請注意，這也是個可選規則。如果你的玩家堅持想使用它，記得提醒他們你的劇情人物也有擊破他們辛苦購買來的裝備的可能。</p>
+<p class="rule">物件的硬度代表了這個物品有多……“耐打”。物品每次受到攻擊時，會抵銷掉相等於硬度值的傷害（而不管這個傷害是物理傷害或者能量傷害），例如硬度 2 的對象，受到傷害 3 的攻擊，所受的傷害爲 1 。而物品的生命值又被稱之爲結構值，不管是對其造成衝擊、嚴重或惡性傷害，都會直接減少物品的結構值。物品的硬度值對照參照下表：</p>
+<p class="rule">硬度</p>
+<p class="rule">材料</p>
+<p class="rule">1</p>
+<p class="rule">軟木、硬膠、薄玻璃</p>
+<p class="rule">3</p>
+<p class="rule">木頭</p>
+<p class="rule">5</p>
+<p class="rule">石、鋁</p>
+<p class="rule">7</p>
+<p class="rule">鋼、鐵</p>
+<p class="rule">13</p>
+<p class="rule">精金</p>
+<p class="rule">+1</p>
+<p class="rule">物品的每個附魔等級，或物品的每層加固（如複合裝甲）</p>
+<p class="rule">若一個物品未說明其結構值和硬度（而你又想破壞它的話），物品的結構值一般等於其 體積 + 硬度 。若一件物品被認定爲結構精巧而脆弱（例如科技造物），則其結構值會減少 1~5 點，由 ST 判定。此外，物品的價格每包含一個 D 支線都會提供給物品 5 點生命值和 2 點硬度，如 C 級物品則多 15 點生命值和 6 點硬度。</p>
+<p class="rule">需要注意的是，物品的硬度不會影響角色的防禦。</p>
+<p class="rule">如角色穿戴一個盔甲，盔甲本身的硬度不會幫助角色在防禦上獲得任何優勢。盔甲的硬度只在其他角色擊破盔甲的時候纔有用。</p>
+<p class="rule">同樣，載具也是如此。但是對於全封閉的載具，目標若沒有特殊能力是無法攻擊駕駛員的。</p>
+<p class="rule">神器通用規則：</p>
+<p class="rule">有一些在各自的時空裏留下不朽聲名的物品，莫不是奇蹟的象徵，榮耀的頂點。美名也好，兇名也罷，每一件都寄託着無數的希望亦或詛咒，而正是這份力量，讓它們與量產型的裝備有着截然不同的內涵。</p>
+<p class="rule">神器分爲兩種，一種爲神兵，而另外一種則是神器。</p>
+<p class="rule">所有的神器都是神兵，但反之卻不是。</p>
+<p class="rule">有很多武器和防具僅僅由於其力量和傳說而榮耀，甚至有遠超過神器的強大，但是這些只能是<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>。能稱之爲神器的，必然是擁有器魂的裝備。</p>
+<p class="rule"><span class="tref" data-t="神器" data-v="" role="button" tabindex="0">神器</span></p>
+<p class="rule">1. 神器不會被破壞。</p>
+<p class="rule">2. 神器都分爲兩個部分，本體和器魂。</p>
+<p class="rule">3. 器魂的顯化是其寄宿於神器內本體的投影，所以除非神器本體損壞，否則器魂的顯化形態是無法以任何方式被徹底消滅的。但它們可能被驅散或者趕走。</p>
+<p class="rule"><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
+<p class="rule">1. 神兵可以如同處於所有界域一般對靈體和虛體產生影響。因此，神兵武器可以正常對靈體造成傷害，神兵盔甲和盾牌所帶來的防禦加值可以抵擋靈體的攻擊。</p>
+<p class="rule">2. 神兵可以格擋光劍或者類似物品。</p>
+<p class="rule">3. 神兵可以擊破“ / 神兵”“ / 魔法”的傷害減免。</p>
+<p class="rule">4. 神兵在攻擊非神兵的物體時，該物體硬度減半。</p>
+<p class="rule">本體</p>
+<p class="rule">神器的本體一般是一個物品。該物品擁有正常的物品分類。</p>
+<p class="rule">器魂</p>
+<p class="rule">無論哪種神器，都有其器魂所在。它有三種屬性，直接影響武器的性能：</p>
+<p class="rule">1 、意識</p>
+<p class="rule">器魂的意識決定了它們對現實世界的影響能力。</p>
+<p class="rule">2 、心智</p>
+<p class="rule">器魂的心智決定了它們的思考能力和理解能力。 3 、親和</p>
+<p class="rule">器魂的親和決定了它們對持有者和自然界的親近。</p>
+<p class="rule">器魂升級：一部分神兵在被持有時，它會獲得跟玩家等同的經驗值，這些視爲可進化神兵。在劇情上，這視爲跟神兵一起共同戰鬥，跟它變得更加契合，亦或跟它一起逐漸成長。</p>
+<p class="rule">器魂顯化：某些器魂能以虛體顯化。它們沒有生命值，不會受到傷害，也不會造成對世界造成任何影響。它們無法離開神兵四周（半徑爲每點親和 10 米），可以跟持有者以心靈感應，或者直接對話的方式，進行語言上的溝通。</p>
+<p class="rule">器魂陣營：在不兼容陣營的人手上，器魂的親和度視爲 0 ，完全不發揮作用，只能使用本體的效果。</p>
+<p class="rule">裝備與裝備位規則</p>
+<p class="rule">主神空間提供了便利和強大的道具，使人堅不可摧、日行千里、騰雲駕霧。但是，沒有人可以把所有好東西都用在自己身上。一個人身上所能使用的物品是有限的，有時是基於常理，有時是基於物品本身的特性。</p>
+<p class="rule">魔法物品與科技物品</p>
+<p class="rule">具有特殊功能的物品中，有一些是基於高科技原理，利用機械設備和動力裝置，另一些是基於某些神祕力量 ―― 魔法、神力、天地靈氣等等。科技物品的運行遵循通用的科學原理運行，彼此之間並不干涉，但超自然力量是神祕的，它們需要將自身的能量場與使用者的生命與靈魂契合，才能發揮力量。</p>
+<p class="rule">特別的，有些魔法物品被製作成需要佩戴於某個裝備位所關聯的生理位置，但它本身並不需要佔用此裝備位。比如，一顆施加了 “ 寶石炸彈 ” 的寶石可能被鑲於戒指上並戴在手指上（這關聯到了戒指裝備位），但它本身並不是魔法戒指，因此並不會佔用戒指裝備位。</p>
+<p class="rule">裝備位與裝備的生理位置</p>
+<p class="rule">有些物品只要帶在身上就可以，有些物品必須以一定的方法安置在身上的某些位置才能生效。只有對於後一種物品來說，才存在於裝備位這種說法。</p>
+<p class="rule">裝備位：</p>
+<p class="rule">裝備位表明了某些類物品彼此之間互相排斥、無法共同生效的本質特性。</p>
+<p class="rule">一個裝備位與一個人體的生理位置相關，但並不是特指這個位置，而是指該生理位置對於那些必須裝備於此位置的物品的限制。受到某個裝備位限制的一類物品只有特定的一個（戒指位可能是兩個或更多）生效，有時是因爲物品自然的超自然能量場需要在特定的生理位置與人體能量場產生互相作用，有時是因爲該生理位置在魔法或宗教表徵上具有特殊的意義。無論如何，如果某件物品需要裝備在某個裝備位所關聯的生理位置上，但該物品本身並不佔用裝備位，則此裝備位視爲未被佔用。（雖然如此，但裝備在此位置上的物品可能導至需要佔用此裝備位的物品無法正常裝備）。</p>
+<p class="rule">同裝備位裝備多件物品：有時一個裝備位上會佩帶多件物品，比如在手上戴多個戒指，或在頭上同時佩戴魔法頭巾、帽子、頭盔等。在這種情況下，只有一件物品 （ 或符合裝備位要求的數量 ） 會生效。如無特別說明，是支線等級最高的物品生效。</p>
+<p class="rule">持續、觸發和啓動物品</p>
+<p class="rule">持續物品是指那些只要合理裝備並正確啓用，就會一直生效的物品。持續性的魔法物品如果必須裝備於與裝備位關聯的生理位置，則應視爲佔用裝備位。</p>
+<p class="rule">觸發物品是合理裝備並正確啓用後，只要達到一定條件就會自動產生某種效果的物品，比如護命玉佩。觸發性物品可以視爲特殊的持續效果物品，因此觸發性的魔法物品如果必須裝備於與裝備位關聯的生理位置，則應視爲佔用裝備位。</p>
+<p class="rule">啓動物品是指那些合理裝備後，每次啓用都會產生立即生效的效果、或者只持續很短時間的短期持續效果的物品。此類魔法物品即使必須裝備於與裝備位關聯的生理位置，如其不啓動，或啓動後產生立即生效的效果，則不佔用裝備位。若啓動後產生持續短時間的短期持續效果，則在生效期間佔用裝備位，並依據 “ 同一裝備位的多件物品 ” 處理。</p>
+<p class="rule">穿脫裝備</p>
+<p class="rule">穿脫裝備通常需要一個標準動作，非戰鬥狀態下一般爲 6 秒，但盔甲例外，穿脫輕甲盔甲需要一整個回合，非戰鬥下一般是 1 分鐘。穿脫重甲需要 1 分鐘，非戰鬥下一般是 5 分鐘。</p>
+<p class="rule">生理位置與裝備位</p>
+<p class="rule">請注意，這些裝備位是以人類爲藍本進行說明。若你的生物改變爲其他生物，比如動物，蟲類等，除非有特殊說明，否則失去對應的裝備位。</p>
+<details class="ex"><summary>範例 1　<span class="pv">馬無法持握武器，戴戒指。</span></summary><div class="exbody">馬無法持握武器，戴戒指。</div></details>
+<p class="rule">並且當你獲得多個肢體的時候，對應的裝備位也只有一個可以生效，除了“手持”位。</p>
+<details class="ex"><summary>範例 2　<span class="pv">章魚無法裝備 8 個戒指，然後其可以手持 8 個…</span></summary><div class="exbody">章魚無法裝備 8 個戒指，然後其可以手持 8 個武器。</div></details>
+<p class="rule">頭部裝備位：</p>
+<p class="rule">頭盔位</p>
+<p class="rule">頭盔位包括了整個頭部，或頭部上半部，包括後腦的位置，是魔法帽、魔力頭盔、魔法頭巾、飾品，面具的裝備位置。這個位置上只能有一件物品生效。</p>
+<p class="rule">身體裝備位：</p>
+<p class="rule">護符位</p>
+<p class="rule">護符位關聯到頸部，包括了大動脈和頸椎等與生命和身體機能密切相關的位置。佔用護符位的物品包括護符、項鍊、項圈等。這個位置上只能有一件物品生效。</p>
+<p class="rule">披風位</p>
+<p class="rule">披風位比較特殊，關聯到人體外側的整體位置，因此佔用此位置的物品包括了套在所有衣物和盔甲外的披風、鬥蓬等。若有多件物品裝備於此位置，則不計其能量等級，只有最外面的一件生效。</p>
+<p class="rule">腰帶位</p>
+<p class="rule">腰帶位是裝備在人體腰部的裝備，這些裝備一般起到承上啓下的作用，某些特殊的腰帶還富有特殊的效果，每個人物只能裝備一件腰帶。</p>
+<p class="rule">盔甲位：</p>
+<p class="rule">一般而言，人物只能穿戴一個盔甲。盔甲的作用是保護人物的身體免於受到傷害。</p>
+<p class="rule">多重着甲規則：</p>
+<p class="rule">通常來說，多重着甲規則允許你在一件重裝甲內穿上一件輕裝甲。</p>
+<p class="rule">由於古典盔甲往往本身就是多層嵌套而成，所以你無法做出在騎士鎧內再穿一件鍊甲的事（因爲騎士鎧內部本身就包括了鍊甲作爲內襯）。但你還是有可能在騎士鎧內穿一件防彈衣，或在動力裝甲內穿一件鍊甲衫。</p>
+<p class="rule">當你身着多件盔甲時，你的盔甲防禦值只會從防禦最高的一件盔甲上獲得好處，盔甲特殊屬性和盔甲特性只有最內層的一件盔甲生效，即使它們的作用原理不同（例如，外部的盔甲擁有 <span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span> 特性並使你力量 +1 ，內部的擁有 <span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span> 特性並使你敏捷 +1 ，你只會獲得 <span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span> 特性和敏捷 +1 ）。</p>
+<p class="rule">敵人武器的破甲值需要一層層地作用於你所有的盔甲，即：破甲值只有完全高於第一層盔甲時，其剩餘值纔會作用於第二層盔甲。武器對第二層盔甲的破甲值＝武器本身的破甲值 - 第一層盔甲的盔甲防禦值。</p>
+<p class="rule">當破甲完全突破第一層的盔甲且你盔甲防禦較高並生效的是第一層盔甲，則此時你失去盔甲防禦，但若沒有突破第二層盔甲，則第二層盔甲帶來的盔甲特殊屬性依然存在。</p>
+<p class="rule">當破甲完全突破第一層的盔甲且你盔甲防禦較高並生效的是第二層盔甲，則此時你依然擁有第二層的盔甲防禦，如常計算破甲後的盔甲防禦。</p>
+<p class="rule">穿着多件盔甲有礙行動。穿着多件盔甲時，盔甲減值都疊加並且額外增加所穿盔甲數量 *2 。</p>
+<p class="rule">特別地，你所穿着的液體金屬盔甲在判定多重着甲時不被認爲是盔甲，儘管它仍然會佔據輕裝甲位。</p>
+<p class="rule">四肢裝備位：</p>
+<p class="rule">手套位</p>
+<p class="rule">手套位關聯到雙手，佔用手套位的物品包括了各種手套、手甲、護腕或類似物品。此裝備位上只有一副手套，臂鎧，護腕生效，大部分此類物品必須裝備雙手。</p>
+<p class="rule">戒指位</p>
+<p class="rule">戒指關聯到手指。手指的血脈與心臟相聯，有相關於生命本質的意義，而戒指這一物品本身在人的地位和命運意義上具有象徵性。一般人每隻手上只有一個戒指生效。</p>
+<p class="rule">鞋襪位</p>
+<p class="rule">鞋襪位關聯到腳，佔用此位置的物品包括了魔法鞋和綁腿等。大部分此類物品需要裝備一對才能生效。</p>
+<p class="rule">其他相關：</p>
+<p class="rule">手持：</p>
+<p class="rule">手持並不是一個裝備位，但大多數需要手持的物品的特殊性質都需要你以適當的方式使用纔會生效。</p>
+<p class="rule">請注意，只有人類，類人生物，靈長類等擁有“手”這一概念的生物纔可以手持。</p>
+<p class="rule">擁有“蹄子”（如牛，馬）、“爪子”（如獅，豹）、鰭（如魚，蜥蜴）或者蹼（蛙，鴨）無論如何也無法手持，除非有特殊說明。</p>
+<p class="rule">概念武裝：</p>
+<p class="rule">概念武裝的形態不定，通常附加有某一概念，在物品分類中須有定義其爲【概念武裝】的文字。</p>
+<p class="rule">有的概念武裝爲附加，其必須附加在某一個物體上，在該物體被使用時，其概念武裝纔可以生效。</p>
+<p class="rule">有的概念武裝既有自己的裝備位又是概念武裝，此時同時佔有對應的裝備位。</p>
+<p class="rule">有的概念武裝平時不生效，可以根據該概念武裝的說明將其起效，但是若該對應的裝備位已有物品，則無法起效。 若沒有特殊說明，則解除概念武裝效果是一個自由動作。</p>
+<p class="rule">有的概念武裝自獲得時開啓，則一直生效。</p>
+<p class="rule">同一時間你只能裝備一個概念武裝，這意味着你可以攜帶多個概念武裝，但是除了一個其餘皆不生效。</p>
+<p class="rule">無裝備位：</p>
+<p class="rule">有些物品不需要裝備在特殊位置，只要佩帶或攜帶在身上就可以生效，這類物品可以在符合常理的範圍內攜帶任意數量，但同名效果不會疊加，只有最好的一個能夠生效。此外，即使是攜帶即生效的裝備，也必須直接帶在身上纔有效果，裝在異次元運載裝備如超空間臂環、納戒或變形膠囊中是無效的。</p>
+<p class="rule">沒有裝備位：</p>
+<p class="rule">有一些改變形體或者類似的效果會造成角色失去某些裝備位。包括不限於變形，肢體殘障等。</p>
+<details class="ex"><summary>範例 3　<span class="pv">失去雙手則無法持用武器，失去雙腿則無法穿鞋。</span></summary><div class="exbody">失去雙手則無法持用武器，失去雙腿則無法穿鞋。</div></details>
+<p class="rule">攜帶物品：</p>
+<p class="rule">人物攜帶零碎物品的數量有所限制，你的每點體積（若你的力量低於體積，則使用力量）允許你攜帶 100 發子彈或類似大小的東西，或 20 發弓箭 /10 根金條 /10 發榴彈或類似大小的東西（已算入容器，通常是彈匣帶、箭袋、彈盒等），你每有 1 點傳奇力量，你的體積視爲比原本高 1 點。你也可以超限攜帶，每超出一單位，視你的力量和敏捷比實際低 1 點，上限是哪個先降到 0 。</p>
+<p class="rule">你可以以合理的方式自由攜帶物品。一個體積 5 的普通人可以在身上的任何地方藏匿體積 0 的道具，或者將體積的 1 的道具藏在衣袖或口袋裏，或者將體積 2 的道具藏在大衣裏面，體積 3 以上的道具無法用通常方式藏在身上，你能攜帶的物品總體積不能超過你的體積 + 力量。</p>
+<p class="rule">此條規則應用於一般情況下攜帶零碎物品，這與玩家的負重無關。也許玩家可以持有很重的物品但是卻無法日常攜帶他們。</p>
+<p class="rule">玩家的日常攜帶的物品不得超過玩家的輕載負重，中載後玩家的力量和敏捷下降一半，重載則下降至 1/3 ，無法攜帶重載以上。</p>
+<p class="rule">負重能力</p>
+<p class="rule">在遊戲中使用重量來計算物品攜帶是一件繁瑣的事，但用於決定角色的力量是否足以攜帶一些物體有其存在意義，力量與體積調整決定了角色的負重能力 
+ 通常，負重只用於 ST 判斷角色能否攜帶一件物體，實際數量限制使用上述攜帶物品的限制。</p>
+<p class="rule">力量值</p>
+<p class="rule">輕度負荷</p>
+<p class="rule">中度負荷</p>
+<p class="rule">重度負荷</p>
+<p class="rule">1</p>
+<p class="rule">13 公斤以下</p>
+<p class="rule">14-26 公斤</p>
+<p class="rule">27-40 公斤</p>
+<p class="rule">2</p>
+<p class="rule">16 公斤以下</p>
+<p class="rule">17-33 公斤</p>
+<p class="rule">34-50 公斤</p>
+<p class="rule">3</p>
+<p class="rule">21 公斤以下</p>
+<p class="rule">22-43 公斤</p>
+<p class="rule">44-65 公斤</p>
+<p class="rule">4</p>
+<p class="rule">29 公斤以下</p>
+<p class="rule">30-58 公斤</p>
+<p class="rule">59-88 公斤</p>
+<p class="rule">5</p>
+<p class="rule">37 公斤以下</p>
+<p class="rule">38-76 公斤</p>
+<p class="rule">77-115 公斤</p>
+<p class="rule">6</p>
+<p class="rule">50 公斤以下</p>
+<p class="rule">50-100 公斤</p>
+<p class="rule">101-150 公斤</p>
+<p class="rule">7</p>
+<p class="rule">66 公斤以下</p>
+<p class="rule">67-133 公斤</p>
+<p class="rule">134-200 公斤</p>
+<p class="rule">8</p>
+<p class="rule">86 公斤以下</p>
+<p class="rule">87-173 公斤</p>
+<p class="rule">174-260 公斤</p>
+<p class="rule">9</p>
+<p class="rule">126 公斤以下</p>
+<p class="rule">127-233 公斤</p>
+<p class="rule">234-350 公斤</p>
+<p class="rule">10</p>
+<p class="rule">153 公斤以下</p>
+<p class="rule">154-306 公斤</p>
+<p class="rule">307-460 公斤</p>
+<p class="rule">對於力量值超過該表的生物，根據生物力量值的個位數找到對應的負重數值，然後十位數字每多 10 點就相應把負重數值乘以 12 。 21 到 30 是乘 144 ， 31 到 40 是乘 1728 ，以此類推。</p>
+<details class="ex"><summary>範例 4　<span class="pv">，一個力量 26 的生物，力量個位數是 6 ，十…</span></summary><div class="exbody">，一個力量 26 的生物，力量個位數是 6 ，十位數是 2 ，因此其基礎負重爲 50×12×12=7200 千克。這個生物還有 5 點傳奇力量，根據傳奇力量的規則，還有額外 8000 千克的負重，統計爲 15200 千克負重。</div></details>
+<details class="ex"><summary>範例 5　<span class="pv">，一個力量 30 的生物，力量個位數是 0 （這…</span></summary><div class="exbody">，一個力量 30 的生物，力量個位數是 0 （這裏使用 10 ），十位數是 3 （實際上應當取 2 ，因爲 30 比 10 高出 20 ），其基礎負重爲 153×144=22032 千克。這個生物還有 5 點傳奇力量，根據傳奇力量的規則，還有額外 8000 千克的負重，統計爲 30032 千克負重。</div></details>
+<p class="rule">人物可以把最大負重的東西舉過頭頂。可以暫時把最大負重兩倍的物品抬離地面，花費整輪動作以 2 米 / 輪的速度緩慢移動。人物可以推動和拖行的最大重量是最大負重的五倍。</p>
+<p class="rule">當需要計算玩家的負重能力時應用本規則，比如搬運某個物品，推拉某個重物時。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

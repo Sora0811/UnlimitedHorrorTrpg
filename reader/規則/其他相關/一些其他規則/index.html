@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一些其他規則 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/其他相關/一些其他規則</div>
+
+
+<p class="rule">重合爆炸以及集束爆炸物規則</p>
+<p class="rule">複數爆炸物爆炸範圍重合的場合，取重合範圍內傷害最高的一次作爲基準，其餘範圍傷害相加，每達到基準數值一次，就使重合範圍內的傷害提高 
+ 1 點，基準也同樣因此提升，因此帶來的傷害提升數不能超過重合範圍內除原基準值外最高的同類範圍傷害值的五倍。</p>
+<p class="rule">將爆炸物捆綁爲集束爆炸物時，傷害計算採用重合爆炸相同的規則。當你需要製造集束爆炸物時，進行 DC 爲爆炸物傷害期望值的 智力 + 手藝 - 爆炸物處理 檢定。如果檢定結果中 1 比 10 還要多時就會引爆炸藥，造成等於目前爲止累計成功數的傷害。</p>
+<details class="ex"><summary>範例 1　<span class="pv">炸彈支配者鴉同時引爆了兩個妖氣炸彈，這兩個妖氣炸…</span></summary><div class="exbody">炸彈支配者鴉同時引爆了兩個妖氣炸彈，這兩個妖氣炸彈的傷害值爲 4 ，因此它們的爆炸範圍重疊的部分，實際傷害值爲 5 。但是在三個這種妖氣炸彈同時爆炸的場合，由於基礎傷害值爲 4 ，沒有滿足提升後的基準傷害，因此重合範圍內的實際傷害仍然是 5 。</div></details>
+<details class="ex"><summary>範例 2　<span class="pv">炸彈魔獄寺將幾個手雷捆綁在了一起做成了一個集束炸…</span></summary><div class="exbody">炸彈魔獄寺將幾個手雷捆綁在了一起做成了一個集束炸彈。由於手雷的基礎傷害是 4L ，所以他至少需要使用兩顆手雷才能製作出傷害 5L 的集束手雷的傷害，接着他需要提供合計傷害 6 L 的爆炸物才能使集束手雷的傷害再次上升；捆綁四個手雷時，由於兩個手雷的基礎傷害相加是 8 點，因此集束手雷的傷害提高到 6L 。</div></details>
+<p class="rule">隨手武器（臨時武器）</p>
+<p class="rule">用本來並不是作爲武器的對象拿來當武器，如桌子板凳等，這些臨時武器的傷害值一般爲其原本的硬度或體積取低。並且攻擊承受 2DP 器械減值，且只能造成衝擊傷害 ―― 但是某些特殊情況由 ST 判定，比如敲碎的啤酒瓶等。</p>
+<p class="rule">飛行能力的機動性</p>
+<p class="rule">笨拙：起飛或降落需要一個移動動作。每轉彎 45 度需要一個移動動作，兩次轉彎之間必須移動自身 體積 米，每輪必須至少移動一半速度，否則會墜落。爬升仰角最大爲 30 度。在此狀態下，你的基礎防禦降低爲原先的 1/4 。</p>
+<p class="rule">普通：每轉彎 90 度需要一個移動動作，兩次轉彎之間必須移動自身體積米。爬升仰角最大爲 45 度，每輪必須至少移動一半速度，否則會墜落。在此狀態下，你的基礎防禦降低爲原先的一半。</p>
+<p class="rule">良好 / 靈活：每轉彎 180 度需要一個移動動作，自動獲得 “ 盤旋 ” 專長 1 級。爬升仰角最大爲 60 度。在此狀態下，你的基礎防禦降低爲原先的 3/4 。</p>
+<p class="rule">完美：可以自由地轉彎、懸停、倒飛、或者以全部速度爬升。保留全部基礎防禦</p>
+<p class="rule">特殊飛行動作：</p>
+<p class="rule">懸停：你 不必花費動作，而且停在半空。擁有完美機動性或漂浮能力纔可以懸停。</p>
+<p class="rule">速度改變爲定值</p>
+<p class="rule">當你的速度被某個資源改變爲定值時，如你的速度變爲 777 米 / 輪，這種情況在計算你的速度時，你的一個移動動作的移動最大距離變爲這個數值減半（向下取整），並且與你的原本移動速度取高，互相沒有任何疊加關係。</p>
+<p class="rule">同時這種速度不會受到某些速度加成的效果影響，因爲這並不是你的基礎速度。</p>
+<p class="rule">視爲 XX 提升</p>
+<p class="rule">資源中有一些資源爲“視爲獲得 X 點 XX 屬性”或者“ XX 技能視爲提升 X 點”。</p>
+<p class="rule">這種資源帶來的這些視爲增加的屬性和技能，會如常獲得對應的 DP，也會如常帶來新的附加成功 ，並且影響以其作爲計算的一些衍生技能效果，如智力視爲增加會增加其施法檢定，並且影響某些法術的有關神祕學部分的效果（如射程，傷害，持續時間）。</p>
+<p class="rule">但是視爲獲得的屬性或者技能不會會成爲施展或者學習某些法術的前提。</p>
+<p class="rule">並且視爲獲得的技能若沒有特殊說明，也無法突破 15.</p>
+<p class="rule">體積的定義</p>
+<p class="rule">在遊戲中我們計算體積的方式一般爲 40 釐米爲一個基礎單位，每增加 40 釐米則體積增加 1 點。</p>
+<details class="ex"><summary>範例 3　<span class="pv">體積 1 爲 0~40 公分，體積 2 爲 41…</span></summary><div class="exbody">體積 1 爲 0~40 公分，體積 2 爲 41~80 公分，體積 3 爲 81~120 公分，體積 4 爲 121~160 公分，體積 5 爲 161~200 公分，以此類推。</div></details>
+<p class="rule">換言之，若一個武器的體積爲 3 左右，則我們可以視爲其觸及爲臨近 1 米，如其武器的體積達到或者超過 4 ，則其觸及則可以增加 1 米，超過 6 則可以更遠。</p>
+<p class="rule">同樣，若一個武器說明可以觸及增加 2 米，則你可以視爲其武器體積爲 5 左右。</p>
+<p class="rule">一般而言，體積是將一個生物或者物品抽象成一個正方體後，按照其最長的邊的長度進行計算。</p>
+<p class="rule">也就是說，在無限恐怖的規則下，一粒大米、一顆乒乓球、一個籃球，它們的大小都是體積 1 。</p>
+<p class="rule">另外，一個物體的體積是隨着其狀態改變的。一卷卷好的縫衣線只有體積 1 ，但是如果你將它散開拉直，它可能會有 5 米長，這個時候它的體積就是 5/0.4=12.5 ，也就是體積 13 。</p>
+<p class="rule">生物體積補正規則</p>
+<p class="rule">普通成年人體積爲 
+5 ，只有選擇了對應專長或缺陷才能將體積提升爲 6 或降低到 4 。</p>
+<p class="rule">一些能力或效果會使得人物的體積發生改變，這種超自然的變化會對人物產生肉體上的影響。更大的體積讓人物更加強壯，更加堅韌，步幅更大，也更加容易被擊中。</p>
+<p class="rule">體積改變有如下效果：</p>
+<p class="rule">・人物的基礎移動速度取決於體積。</p>
+<p class="rule">・人物的生命值上限取決於體積。</p>
+<p class="rule">體積帶來的屬性改變：</p>
+<p class="rule">・人物的體積每比 5 大 2 ，就在力量相關的檢定上獲得 1DP 體積加值，近戰攻擊命中檢定承受 1DP 體積減值，人物近戰攻擊的傷害上限提高 1 點。在滿足裝備所需力量時視爲人物原本力量值 +1 ，人物在計算負重時視爲人物原本力量值 +1 ，同時人物增加 1 點天生防禦，並在基礎防禦和閃避防禦上承受 1 點減值（優先降低閃避防禦），不會將閃避防禦和基礎防禦降爲負。</p>
+<p class="rule">・人物的體積每比 5 小 2 ，就在力量相關的檢定上承受 1DP 體積減值，近戰攻擊命中檢定獲得 1DP 體積加值，人物近戰傷害上限降低 1 點。在滿足裝備所需力量時視爲人物原本力量值 -1 ，人物在計算負重時視爲人物原本力量值 -1 ，同時人物增加 1 點閃避防禦並失去 1 點天生防禦，不會將天生防禦降爲負。</p>
+<p class="rule">請注意，只有永久增加或者減少的體積纔會帶來上述的體積調整情況，臨時調整的體積不會獲得體積調整。</p>
+<p class="rule">體積改變對物品帶來的影響</p>
+<p class="rule">物品不會因爲人物的體積改變而改變。</p>
+<p class="rule">若人物的體積改變過大，則該物品可能會失去作用。</p>
+<p class="rule">武器與工具：人物的體積每比 5 大 2 或小 2 ，則會因爲該武器或者工具不合體積的情況就會使得人物在使用此武器或者工具的檢定上承受 2DP 可疊加的器械減值。該減值與物品使用前提不滿足導致的器械減值相疊加。若減值總和超過 6 點，則如同前提低於 3 點一般，該武器或者工具無法使用。</p>
+<p class="rule">盔甲與盾牌：人物的體積每比 5 大 2 或小 2 ，則人物會因爲盔甲和盾牌不合適而承受額外的 2 點盔甲減值或者減少 2 點盾牌防禦。若這些減值超過 6 ，則如同前提低於 3 點一般，該盔甲或者盾牌無法使用。</p>
+<details class="ex"><summary>範例 4　<span class="pv">一個力量 1 的玩家“根本無法使用”一面體積 4…</span></summary><div class="exbody">一個力量 1 的玩家“根本無法使用”一面體積 4 的風箏盾（來自於力量需求的器械減值達到 6 ）。</div></details>
+<details class="ex"><summary>範例 5　<span class="pv">一個力量 3 、體積 3 的侏儒，也“根本無法使…</span></summary><div class="exbody">一個力量 3 、體積 3 的侏儒，也“根本無法使用”這面適用於體積 5 的人物的風箏盾（來自力量需求的器械減值爲 4 ，同時來自體積不合導致的格擋減值爲 2 ）。</div></details>
+<p class="rule">特殊情況由 ST 判斷，例如一個比原本體積大 2 的匕首，可以無減值地當做重劍（體積 3 ）使用等。</p>
+<p class="rule">規則中的物品沒有特殊說明，都是適用於體積5的單位使用。</p>
+<p class="rule">物體體積的改變 ： 
+・ 近戰武器的觸及範圍取決於其本身的體積值。 
+・ 當你持用的近戰武器的體積每比你適用的體積提升 2 ，視爲武器傷害 +1L ；體積每減小 2 ，視爲武器傷害 -1L ，最少到 0 。 
+・ 當你持用的遠程武器的體積每比你適用的體積提升 2 ，視爲武器傷害 +1L ，同時所需力量 +1 ；體積每減小 2 ，視爲武器傷害 -1L ，最少到 0 ，同時所需力量 -1 。 
+・ 若盾牌或其他具有格擋特性的物品提供的盾牌防禦是來源於其體積（一般表現爲具有<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>特性，而<span class="tref" data-t="格擋" data-v="" role="button" tabindex="0">格擋</span>後面沒有特定值），則該盾牌提供的盾牌防禦會隨着其適用體積的增大而提高或降低。</p>
+<p class="rule">攀爬大型生物</p>
+<p class="rule">在面對比你體積比你大 1 倍的生物時，你可以不進行擒抱檢定而改爲進行攀爬檢定來攀附在該生物上。若如此做，你進行一個力量 + 運動（攀爬）檢定，對方進行一個敏捷 + 運動（平衡感）檢定，若你成功，則攀附成功，並可以根據勝利數繼續行動。若勝利數大於 3 點，則你可以如常進行標準動作。若你失敗，則你被甩了下來，進行 1D8 檢定決定方向，同時根據你的失敗數決定被甩飛幾米。</p>
+<p class="rule">目標可以在他的回合中，以一個移動動作，或者若其回合內進行了移動，則其可以用一個迅捷動作將你甩下。他進行敏捷 + 運動（平衡感）檢定對抗你的力量 + 運動（攀爬）檢定。若其成功，則你攀附失敗，被甩了下來，進行 1D8 檢定決定方向，同時根據你的失敗數決定被甩飛幾米。</p>
+<p class="rule">壓縮體積</p>
+<p class="rule">當人爲地將體積壓縮時：</p>
+<details class="ex"><summary>範例 6　<span class="pv">兩個人擠在一個狹小的空間裏，這種情況下視爲每個人…</span></summary><div class="exbody">兩個人擠在一個狹小的空間裏，這種情況下視爲每個人物體積比原本減少 1 ，每多一個人物再減少 1 。</div></details>
+<p class="rule">或者擠過狹小的通道，這種情況下人物體積根據通道的寬度來計算。</p>
+<p class="rule">這種情況下，若人物的體積比原來減少 1 點，則減少 1 點閃避防禦或者基礎防禦。若體積比原來減少 2 點，則失去所有基礎防禦和閃避防禦。</p>
+<p class="rule">若無特殊能力，人物無法強行將自己的體積縮小 3 點或以上。</p>
+<p class="rule">針對一次檢定的多次投骰取高和取低</p>
+<p class="rule">某些能力可能會讓玩家針對單次檢定多次投骰以取高或者取低來進決定結果。</p>
+<p class="rule">這種情況下，根據多次的次數進行正常加減法運算。</p>
+<details class="ex"><summary>範例 7　<span class="pv">3 次取高，與 2 次取高，這種情況下，減去基礎…</span></summary><div class="exbody">3 次取高，與 2 次取高，這種情況下，減去基礎 1 次，則是額外 2 次加上額外 1 次，等於額外 3 次，最終投 4 次取高。</div></details>
+<details class="ex"><summary>範例 8　<span class="pv">2 次取高，與 2 次取低，這種情況下，減去基礎…</span></summary><div class="exbody">2 次取高，與 2 次取低，這種情況下，減去基礎 1 次，則是額外 1 次減去額外 1 次，等於額外 0 次，最終投一次。</div></details>
+<p class="rule">認定身份的契約</p>
+<p class="rule">各種需要在人與人之間認定身份（比如主從關係）的契約性能力 , 如果沒有特殊說明的話，每個人物身上只能有一個，後獲得的覆蓋先獲得的。</p>
+<details class="ex"><summary>範例 9　<span class="pv">簽下了剛達爾夫的雙方不能再和別人簽定從者契約（見…</span></summary><div class="exbody">簽下了剛達爾夫的雙方不能再和別人簽定從者契約（見英靈改造），無論是作爲御主還是作爲從者都不行。</div></details>
+<p class="rule">但是可能會有特例說明，例如已經在從者契約中確認從者身份的人仍可以在從者契約中確定主人身份，來獲得另一位從者。這是從者契約本身決定的。但即使如此，他仍然不能和其他人簽定剛達爾夫契約。</p>
+<p class="rule">資源的升級</p>
+<p class="rule">資源中分支路線中後續升級的補充說明。沒有“額外”“再”“在原有的基礎上”等類似字眼時，同效果爲替換而非疊加。</p>
+<p class="rule">並且資源中，如果你可以“選擇一個 D 級技能 / 法術獲得”，若沒有特殊說明，則你也可以選擇拿其中 DD 級的。</p>
+<p class="rule">NPC 對你的好感</p>
+<p class="rule">在跑團的時候，該如何量化 NPC 對玩家的好感？他們在各自的友善度下會做出什麼行動？下面是將友善度量化得到的結果。</p>
+<p class="rule">友善度</p>
+<p class="rule">含義</p>
+<p class="rule">可能採取的行動</p>
+<p class="rule">敵對</p>
+<p class="rule">用自己的命跟你的命一換一，簡直就是賺大了</p>
+<p class="rule">向你發動攻擊、妨礙你的行動、對你進行指責</p>
+<p class="rule">不友善</p>
+<p class="rule">在保證自己安全的情況下儘可能讓你諸事不順</p>
+<p class="rule">在交談中誤導、在背後講閒話、遇到特殊情況優先懷疑你、對你進行侮辱、從你身邊逃離</p>
+<p class="rule">警惕</p>
+<p class="rule">對你抱有一定的懷疑</p>
+<p class="rule">在交談中對於一些重要的內容閉口不談（但不說謊）、行動時刻意避開你</p>
+<p class="rule">冷淡</p>
+<p class="rule">對你漠不關心</p>
+<p class="rule">一般的社交活動</p>
+<p class="rule">友好</p>
+<p class="rule">對你稍有好感</p>
+<p class="rule">樂意與你分享自己的情報與見解、提供少量的幫助。</p>
+<p class="rule">親切</p>
+<p class="rule">在不損害自身利益的前提下儘可能幫助你</p>
+<p class="rule">友好的交流、對你冒險或惡劣行爲的勸導、有限度地對你提供幫助、在必要時候擁護你、在戰鬥外對你進行醫療、羣體 buff 覆蓋你。</p>
+<p class="rule">崇敬</p>
+<p class="rule">爲了幫助你甘願付出生命</p>
+<p class="rule">在戰鬥中保護你、支持你的行爲（無論聽起來是否瘋狂或惡劣）、在戰鬥時對你進行醫療、在戰鬥時花費時間對你執行單體 buff 。</p>
+<p class="rule">服從 *</p>
+<p class="rule">只有獸類會有這一級別的友善度，這意味着完全馴服</p>
+<p class="rule">對你撒嬌、願意和你嬉鬧、願意對你暴露弱點與逆鱗、允許你騎乘。</p>
+<p class="rule">追擊</p>
+<p class="rule">當你使用某些能力後，然後可以使用該能力的檢定結果或者類似的檢定反覆進行檢定時。</p>
+<p class="rule">所有能影響其檢定的能力只能影響第一次檢定的相關數值，任何加值都不會在後續的檢定上反覆計算。</p>
+<p class="rule">對範圍內的目標分別進行攻擊</p>
+<p class="rule">當你使用類似的能力時，你依然只能對你已經進行定位的目標進行攻擊。</p>
+<p class="rule">若該攻擊本質上還是單體攻擊，則你依然無法影響集羣生物。</p>
+<p class="rule">時間倒回類能力</p>
+<p class="rule">時間倒回類能力無法讓以下內容復原：</p>
+<p class="rule">1.使用後的消耗品。</p>
+<p class="rule">2.有使用次數的能力或者物品的次數。</p>
+<p class="rule">3.兌換。</p>
+<p class="rule">4.消耗的經驗。</p>
+<p class="rule">所屬玩家的獨立個體</p>
+<p class="rule">召喚物，分身，人工智能，AI若單獨存在自身的身體結構，如哈羅等，若沒有特殊說明，則其每輪擁有一個迅捷動作，移動動作和標準動作 ，如同正常角色一般。若其沒有先攻屬性或者特殊說明，則其跟隨主人行動輪一起行動，主人可以選擇其在自己的行動輪前還是行動 輪後進行行動。
+召喚物所召喚的召喚物所屬權一樣屬於最早的召喚者，所以因此產生的上限，數量，能量池等所有類似的情況，皆按照初始召喚者計算。召喚物消耗的能量，次數等相關的內容全部計入主人的相關能量池和次數中。</p>
+<p class="rule">特殊的是，由於分身是你自己的分身，則其無法成爲複製，拷貝，模仿的目標，其也無法加入任何陣營，組織，系統等。</p>
+<p class="rule">無論分身當前的情況如何，若對其數據（屬性，技能等相關內容）進行讀取，掃描等類似能力，則你會獲得其主人原本的數值。</p>
+<p class="rule">分身死亡，消失，驅散等情況下，不會觸發任何死亡才能觸發的能力 ，哪怕該能力爲被動能力。</p>
+<p class="rule">分身會繼承正在本體生效的所有狀態，包括不限於增益效果，不良狀態等，並繼承持續時間，但是繼承後的持續時間分別計算。</p>
+<p class="rule">除非有特殊說明，否則分身無法使用主動能力。</p>
+<p class="rule">除非有特殊說明，否則分身依然與本體的生物類型相同。</p>
+<p class="rule">除非有特殊說明，否則屬於你的獨立個體造成的威脅性行動，依然是你造成的，這意味比如你擁有不主動攻擊A，A就無法攻擊你的能力，而此時你命令一個屬於你的有獨立意識的生物去攻擊A，那麼這個行動爲你和這個獨立意識的生物一起做的，此時A就可以如常攻擊你。</p>
+<p class="rule">替代檢定</p>
+<p class="rule">在某種情況下，當角色進行檢定時，其原本的檢定中骰子構成部分會被其他的內容代替。</p>
+<details class="ex"><summary>範例 10　<span class="pv">白刃攻擊檢定使用的是力量+白刃+武器傷害，當其獲…</span></summary><div class="exbody">白刃攻擊檢定使用的是力量+白刃+武器傷害，當其獲得“你可以使用敏捷代替力量進行白刃攻擊檢定”時，其肉搏攻擊檢定變爲敏捷+白刃+武器傷害。</div></details>
+<p class="rule">除非有特殊說明，否則代替的內容無法代替其原本內容的衍生屬性，以及衍生內容，並且也無法二次替代。</p>
+<details class="ex"><summary>範例 11　<span class="pv">使用敏捷代替力量檢定，無法使用敏捷來計算傷害上限…</span></summary><div class="exbody">使用敏捷代替力量檢定，無法使用敏捷來計算傷害上限。</div></details>
+<details class="ex"><summary>範例 12　<span class="pv">如果風度代替攻擊檢定，無法使用風度來進行代替智力…</span></summary><div class="exbody">如果風度代替攻擊檢定，無法使用風度來進行代替智力進行施法中的攻擊檢定。</div></details>
+<p class="rule">持續1輪</p>
+<p class="rule">特殊說明，由於結算時點和某些特殊情況，所有持續1輪的能力，若在啓動時已經 跳過本輪的結算時點，則其不會在下輪開始時結束，而是改爲在觸發一次該效果後立即結束。 
+如：你在你的本輪內獲得3點快速醫療，持續1輪。此時由於你本輪的時點已過，所以其不會生效，然後根據持續1輪的效果，在你下輪的開始前結束本效果，但是由該效果沒有觸發過，所以該效果會延遲至在其效果觸發一次後，持續時間結束。</p>
+<p class="rule">額外的生命條</p>
+<p class="rule">資源中有類似“使用意志力上限作爲第二生命值”，“使用魔力作爲第二生命值”以 及若干能力，此時發動該特性時，以當 前的意志力上限/魔力池（或者其他對應能量池）上限的數值爲基準，生成一個新的生命值上限，作 爲第二生命值。此時，消費意志力與魔力（或者其他對應能量）都不會影響第二生命值。</p>
+<p class="rule">增幅</p>
+<p class="rule">資源中有一些能力允許玩家對其進行增幅。</p>
+<p class="rule">增幅包括，增幅消耗，增幅效果以及增幅上限，這些一般在對應的增幅效果中都會說明。</p>
+<p class="rule">有一些能力會強化增幅效果，如：</p>
+<p class="rule">若該能力可以增幅，則已經增幅X點（次）：這種情況下，視爲已經增幅，若沒有到達上限，則依然可以繼續增幅，但是上限不會改變，同時繼續增幅是按照已經增幅後的效果進行增幅。（如增幅第1次花費1點魔力，增幅第2次花費2點魔力，此時已經增幅1次，則繼續增幅需要花費2點魔力）</p>
+<p class="rule">若該能力可以增幅，則增幅的消耗減少X點：這種情況下，你如常進行增幅，但是額外的能耗其中X點無需支付。</p>
+<p class="rule">若該能力可以增幅，則增幅的上限增加X點（次）：這種情況下，你增幅的增加了X點，也有可能是X次。</p>
+<p class="rule">有的能力一次增幅需要花費大於1點的能量。如：角色擁有視爲已經增幅了3點的能力，然後角色每次增幅需要消耗2點魔力，則此時角色第一次增幅無需消耗，第二次增幅需要消耗1點。</p>
+<p class="rule">複製能力</p>
+<p class="rule">資源中，可能有某些複製他人能力的能力出現，此時，若沒有特殊說明， 施展你複製過來的能力時，同時你必須滿足使用條件（即必須擁有推動那種招式或技能的同類型能量，以及滿足技能使用前提。比如在沒有選擇七夜血脈時，你不能複製七夜體術；不是血族則無法複製血族異能；在沒有劍修C級時，也不能複製“紅塵一步終”的劍招，如果是法術，必須完整看到對方施法的全過程，並且自己也擁有相同等級的、對應的施法者職能，並且你習得的法術無論對方是否升階和研發，你只能獲得最初版本，同時你也無法複製有使用次數限制的能力。</p>
+<p class="rule">並且該複製能力無法作爲其他能力的前提，也無法因該能力獲得其他的能力帶來的任何好處。</p>
+<p class="rule">傷害附加</p>
+<p class="rule">某些能力可以根據本次造成的傷害附加某些效果，在這種情況下，只計算其原本造成的傷害，額外傷害或者其他能力帶來的傷害不計算在其內。</p>
+<details class="ex"><summary>範例 13　<span class="pv">你擁有“若你對目標造成傷害，則對該目標造成相當於…</span></summary><div class="exbody">你擁有“若你對目標造成傷害，則對該目標造成相當於傷害數的燃燒點數。”對目標造成3點傷害，額外2點傷害，則目標受到3點燃燒點數。</div></details>
+<p class="rule">招式</p>
+<p class="rule">招式是指任何你購買的需要主動啓動的能力，包括不限於心法，身法，附加在一次攻擊動作中，標準動作啓動的技能等。</p>
+<p class="rule">一般情況下，啓動招式後，都會定義該次攻擊的攻擊方式。若爲持續時間的招式（如心法，身法等）則會規定具體的相關加成。</p>
+<p class="rule">所有資源中說明爲進行一次普通攻擊，則都是無法啓動招式的攻擊。</p>
+<p class="rule">特殊：被動並不是招式。</p>
+<p class="rule">前提</p>
+<p class="rule">當一個角色獲得某能力需要某項前提。</p>
+<p class="rule">則其一旦失去這個前提，則對應能力所帶來的所有特性，能力等全部失去（包括不限於生物類型，技能，屬性，能量池，修正的外表等），直至其滿足前提爲止。 但是其佔用的位置依然被佔用。</p>
+<p class="rule">在對於資源購買和使用前提的判斷，除物品屬於特例，在前提中計算臨時屬性外，其他所有前提均不包括臨時屬 性。
+例：一個1基礎敏捷，裝備了增加2點敏捷的武器，不能強化前提敏捷爲3的改造， 但可以使用敏捷前提爲3的物品。</p>
+<p class="rule">關於衝突的問題</p>
+<details class="ex"><summary>範例 14　<span class="pv">一把武器，具有“太刀”和“長槍”的雙分類。然後角…</span></summary><div class="exbody">一把武器，具有“太刀”和“長槍”的雙分類。然後角色習得了“焚城槍法”和“神鳴流”。</div></details>
+<p class="rule">焚城槍法：白刃上獲得【長槍】專業，使用焚城槍法，必須使用專業分類爲槍、矛等能造成穿刺傷害的長柄武器時，同時必須用力量作爲檢定關鍵屬性。</p>
+<p class="rule">神鳴流：你在使用太刀專業所對應的武器時，無論其體積爲何，你必須以敏捷代替力量來進行白刃檢定，除非武器本身禁止你這麼做。</p>
+<p class="rule">此時，兩個能力爲衝突能力。這種情況下，則無法進行白刃檢定。</p>
+<p class="rule">其他類似情況也按照無法進行對應的行動來處理。</p>
+<p class="rule">獲得某個數值的附加成功的加值（附加成功）</p>
+<p class="rule">這種情況下，你可以獲得該數值當前的全部附加成功。</p>
+<details class="ex"><summary>範例 15　<span class="pv">你力量檢定獲得相當於你意志檢定的附加成功，則在你…</span></summary><div class="exbody">你力量檢定獲得相當於你意志檢定的附加成功，則在你進行力量檢定時計算當前所有的意志檢定的附加成功，獲得對應的附加成功。</div></details>
+<p class="rule">技能的反覆計算</p>
+<p class="rule">1.同技能帶來的加值取高計算。
+2.同一特性或技能在一組連鎖結算中只計算一次，即使過程中狀態變更導致可以插入結算的場合，也不得再次計算，且這次連鎖結算完成後，參與這次連鎖結算的技能或特性不能因狀態變更另開連鎖計算。舉例：特性A允許玩家將傳奇智力作爲完美加值計入感知，特性B允許玩家將傳奇感知作爲完美加值計入智力，技能A賦予智力完美加值且導致玩家的傳奇智力上升的情況下：結算技能A，之後結算特性A，若特性A導致傳奇感知上升，結算特性B，特性B導致可以再次結算特性A的場合，不予計算。
+特殊的，玩家可以自行決定特性的觸發順序，但觸發特性的技能必須放在連鎖的開頭。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

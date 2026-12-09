@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>撰寫規則 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/特殊規則部分/撰寫規則</div>
+
+
+<p class="rule">血統模板：</p>
+<p class="rule">每等級會提供屬性（D/C/B/A/AA/S=4/6/8/12/18/24；單項屬性上限2/3/4/6/6/8，類型是內在加值）</p>
+<p class="rule">*D級可以開啓能量池，沒有能量增加1個特性或者2點屬性</p>
+<p class="rule">*每等級獲得一個開啓同級技能樹特性，若沒有技能樹則獲得一個特性或者1/2/3/4/4/5點屬性。</p>
+<p class="rule">價格：D+600 C+1200 B+3600 A+7200 AA+10800 S+14400</p>
+<p class="rule">D級：基礎2特性。</p>
+<p class="rule">C級：基礎2特性。</p>
+<p class="rule">B級：基礎3特性。</p>
+<p class="rule">A級：基礎3特性。</p>
+<p class="rule">AA級：基礎5特性。（A級特性）</p>
+<p class="rule">S級：基礎3特性。</p>
+<p class="rule">一次性血統獲得同級2特性。</p>
+<p class="rule">一個血統不允許同時擁有AA級和S級血統。</p>
+<p class="rule">格式：</p>
+<p class="rule">名稱（此處是替換，名稱後沒有引號！）</p>
+<p class="rule">本質：</p>
+<p class="rule">前提：</p>
+<p class="rule">價格：（一次性血統在這裏註明價格）</p>
+<p class="rule">總描述：</p>
+<p class="rule">等級（此處是替換，等級後沒有引號！）</p>
+<p class="rule">價格：（價格可省略）</p>
+<p class="rule">屬性：按照力量，敏捷，耐力，智力，感知，決心，風度，操控，沉着順序增加屬性。</p>
+<p class="rule">能量池：</p>
+<p class="rule">技能樹：開啓X級技能樹</p>
+<p class="rule">特性：特性A，特性B</p>
+<p class="rule">特殊：1.無。2.由於沒有技能樹，額外獲得1個特性（X點屬性）。3.由於沒有能量池，額外獲得1個特性（2點屬性）。</p>
+<p class="rule">描述：</p>
+<p class="rule">特性A：</p>
+<p class="rule">特性B：</p>
+<p class="rule">改造模板：</p>
+<p class="rule">每等級會提供屬性（D/C/B/A/S=4/6/8/12/24；單項屬性上限2/3/4/6/8，類型是內在加值）</p>
+<p class="rule">*D級可以開啓能量池，沒有能量增加1個特性或者2點屬性。</p>
+<p class="rule">*每等級獲得一個開啓同級技能樹特性，若沒有技能樹則獲得一個特性或者1/2/3/4/5點屬性。</p>
+<p class="rule">價格：D+500 C+1000 B+2000 A+4000 S+8000</p>
+<p class="rule">D級：基礎2特性。</p>
+<p class="rule">C級：基礎2特性。</p>
+<p class="rule">B級：基礎2特性。</p>
+<p class="rule">A級：基礎2特性。</p>
+<p class="rule">S級：基礎2特性。</p>
+<p class="rule">一次性改造獲得同級2特性。分數翻倍可增加1個特性。支線翻倍可增加2個特性（不建議翻倍支線）</p>
+<p class="rule">*每等級可以不要屬性，換取2個特性，或者不要一半屬性，換取1個特性。</p>
+<p class="rule">*每等級可以花費特性，修改內在加值類型，可以修改爲器械加值和增強加值。</p>
+<p class="rule">格式：</p>
+<p class="rule">名稱（此處是替換，名稱後沒有引號！）</p>
+<p class="rule">本質：</p>
+<p class="rule">前提：</p>
+<p class="rule">價格：（一次性改造在這裏註明價格）</p>
+<p class="rule">總描述：</p>
+<p class="rule">等級（此處是替換，等級後沒有引號！）</p>
+<p class="rule">價格：</p>
+<p class="rule">屬性：按照力量，敏捷，耐力，智力，感知，決心，風度，操控，沉着順序增加屬性。</p>
+<p class="rule">能量池：</p>
+<p class="rule">技能樹：開啓X級技能樹</p>
+<p class="rule">特性：特性A，特性B</p>
+<p class="rule">特殊：1.無。2.由於沒有技能樹，額外獲得1個特性（X點屬性）。3.由於分數翻倍，額外獲得1個特性。4.由於支線翻倍，額外獲得2個特性。5.由於沒有屬性，額外獲得2個特性。6.由於屬性減半，額外獲得1個特性。7.由於沒有能量池，額外獲得1個特性（2點屬性）</p>
+<p class="rule">描述：</p>
+<p class="rule">特性A：</p>
+<p class="rule">特性B：</p>
+<p class="rule">瞳術模板：</p>
+<p class="rule">每等級會提供屬性（D/C/B/A/S=4/6/8/12/24；單項屬性上限2/3/4/6/8，類型是內在加值）</p>
+<p class="rule">*D級可以開啓能量池，沒有能量池增加1個特性。</p>
+<p class="rule">*每等級獲得一個開啓同級技能樹特性，若沒有技能樹則獲得一個特性。</p>
+<p class="rule">價格：D+600 C+1200 B+2400 A+3600 S+7200</p>
+<p class="rule">D級：基礎2特性。</p>
+<p class="rule">C級：基礎2特性。</p>
+<p class="rule">B級：基礎2特性。</p>
+<p class="rule">A級：基礎2特性。</p>
+<p class="rule">S級：基礎2特性。</p>
+<p class="rule">一次性瞳術獲得同級2特性。</p>
+<p class="rule">*每等級可以不要屬性，換取2個特性，或者不要一半屬性，換取1個特性。</p>
+<p class="rule">*瞳術無需從D級開始撰寫</p>
+<p class="rule">*每等級可以花費特性，修改內在加值類型，可以修改爲洞察加值和增強加值。</p>
+<p class="rule">格式：</p>
+<p class="rule">名稱（此處是替換，名稱後沒有引號！）</p>
+<p class="rule">本質：</p>
+<p class="rule">價格：（一次性瞳術在這裏註明價格）</p>
+<p class="rule">前提：</p>
+<p class="rule">總描述：</p>
+<p class="rule">等級（此處是替換，等級後沒有引號！）</p>
+<p class="rule">價格：（價格可省略）</p>
+<p class="rule">能量池：</p>
+<p class="rule">技能樹：開啓X級技能樹</p>
+<p class="rule">特性：特性A，特性B</p>
+<p class="rule">特殊：1.無。2.由於沒有技能樹，所以額外獲得1個特性（X點屬性）。3.由於沒有能量池，額外獲得1個特性。4.由於沒有屬性，額外獲得2個特性。5.由於屬性減半，額外獲得1個特性。</p>
+<p class="rule">描述：</p>
+<p class="rule">特性A：</p>
+<p class="rule">特性B：</p>
+<p class="rule">專長系列：</p>
+<p class="rule">基礎專長</p>
+<p class="rule">價格：3XP 6XP 9XP 12XP 15XP</p>
+<p class="rule">1級：1000分=2個無支線特性</p>
+<p class="rule">2級：2000分=4個無支線特性</p>
+<p class="rule">3級：D=2個單D特性</p>
+<p class="rule">4級：D+500=3個單D特性</p>
+<p class="rule">5級：D+2000=5個單D特性</p>
+<p class="rule">輪迴隊專長</p>
+<p class="rule">價格：6XP 12XP 18XP 24XP 30XP</p>
+<p class="rule">1級：2000分=4個無支線特性</p>
+<p class="rule">2級：D=2個單D特性</p>
+<p class="rule">3級：D+1000=4個單D特性</p>
+<p class="rule">4級：C=2個單C特性。</p>
+<p class="rule">5級：C+2000=4個單C特性</p>
+<p class="rule">怪癖：</p>
+<p class="rule">2個無支線負特性。</p>
+<p class="rule">缺憾：各等級沒有累加關係</p>
+<p class="rule">1級：1個無支線負特性</p>
+<p class="rule">2級：2個無支線負特性</p>
+<p class="rule">3級：3個無支線負特性</p>
+<p class="rule">4級：4個無支線負特性</p>
+<p class="rule">5級：5個無支線負特性</p>
+<p class="rule">天賦：各等級沒有累加關係</p>
+<p class="rule">1級：2個無支線特性</p>
+<p class="rule">2級：4個無支線特性</p>
+<p class="rule">3級：6個無支線特性</p>
+<p class="rule">4級：8個無支線特性</p>
+<p class="rule">5級：10個無支線特性</p>
+<p class="rule">格式：</p>
+<p class="rule">類型（基礎專長，天賦，缺憾，怪癖，輪迴隊專長）</p>
+<p class="rule">名稱（此處是替換，名稱後沒有引號！）等級（（此處是替換，名稱後沒有引號！，寫作X~X）舉例：刀術（1~5）</p>
+<p class="rule">前提：</p>
+<p class="rule">1級：名稱（此處是替換，名稱後沒有引號！）</p>
+<p class="rule">描述</p>
+<p class="rule">效果</p>
+<p class="rule">2級：名稱（此處是替換，名稱後沒有引號！）</p>
+<p class="rule">描述</p>
+<p class="rule">效果</p>
+<p class="rule">以此類推</p>
+<p class="rule">稱號：</p>
+<p class="rule">*稱號可以通過經驗升級，但是第一級必須如常購買。</p>
+<p class="rule">*稱號建議設置一定的前提。</p>
+<p class="rule">*D級可以開啓能量池，沒有能量增加1個特性。</p>
+<p class="rule">*每級必須開啓同級技能樹，若不開啓則合併或者修改爲技藝。</p>
+<p class="rule">*若稱號排斥其他稱號（不建議如此設置），每級增加1個特性。</p>
+<p class="rule">*一次性稱號歸入流派。</p>
+<p class="rule">價格：D+1000 C+2000 B+4000 A+8000 AA+12000 S+16000</p>
+<p class="rule">D級：基礎4特性。</p>
+<p class="rule">C級：基礎4特性。</p>
+<p class="rule">B級：基礎4特性。</p>
+<p class="rule">A級：基礎4特性。</p>
+<p class="rule">AA級：基礎7特性</p>
+<p class="rule">S級：基礎4特性（不建議開放S級稱號）</p>
+<p class="rule">稱號提供的加值默認爲修行加值。</p>
+<p class="rule">格式：</p>
+<p class="rule">名稱（此處是替換，名稱後沒有引號！）</p>
+<p class="rule">本質：</p>
+<p class="rule">前提：</p>
+<p class="rule">價格：（一次性改造在這裏註明價格）</p>
+<p class="rule">總描述：</p>
+<p class="rule">等級（此處是替換，等級後沒有引號！）</p>
+<p class="rule">價格：</p>
+<p class="rule">能量池：</p>
+<p class="rule">技能樹：開啓X級技能樹</p>
+<p class="rule">特性：特性A，特性B</p>
+<p class="rule">特殊：1.無。2.由於沒有能量池，額外獲得1個特性</p>
+<p class="rule">描述：</p>
+<p class="rule">特性A：</p>
+<p class="rule">特性B：</p>
+<p class="rule">流派：</p>
+<p class="rule">*流派建議設置一定的前提。</p>
+<p class="rule">*D級可以開啓能量池，沒有能量增加1個特性。</p>
+<p class="rule">*必須開啓同級技能樹，若不開啓則合併或者修改爲技藝， 並且技能樹下的技能等級可高於總綱等級1級。</p>
+<p class="rule">*若流派排斥其他流派（不建議如此設置），增加1個特性。</p>
+<p class="rule">價格：D+1000 C+2000 B+4000 A+8000 AA+12000 S+16000</p>
+<p class="rule">D級：基礎4特性。</p>
+<p class="rule">C級：基礎4特性。</p>
+<p class="rule">B級：基礎4特性。</p>
+<p class="rule">A級：基礎4特性。</p>
+<p class="rule">AA級：基礎7特性</p>
+<p class="rule">S級：基礎4特性（不建議開放S級稱號）</p>
+<p class="rule">流派提供的加值默認爲修行加值。</p>
+<p class="rule">格式：</p>
+<p class="rule">名稱（此處是替換，名稱後沒有引號！）</p>
+<p class="rule">本質：</p>
+<p class="rule">前提：</p>
+<p class="rule">價格：（一次性改造在這裏註明價格）</p>
+<p class="rule">總描述：</p>
+<p class="rule">等級（此處是替換，等級後沒有引號！）</p>
+<p class="rule">價格：</p>
+<p class="rule">能量池：</p>
+<p class="rule">技能樹：開啓X級技能樹</p>
+<p class="rule">特性：特性A，特性B</p>
+<p class="rule">特殊：1.無。2.由於沒有能量池，額外獲得1個特性</p>
+<p class="rule">描述：</p>
+<p class="rule">特性A：</p>
+<p class="rule">特性B：</p>
+<p class="rule">魔導書</p>
+<p class="rule">魔導書每等級有固定的加成內容，如下。</p>
+<p class="rule">D級：D+1000</p>
+<p class="rule">能量池：魔力（特殊魔導書開啓其他，如龍魔力）。</p>
+<p class="rule">技能樹：開啓XXX（魔導書名稱）D級技能樹</p>
+<p class="rule">特性：基本加成，法術記錄（雙特性），物品本質（負特性），認主，施法者，獨佔（負特性）</p>
+<p class="rule">描述：沉重厚實，用古老的魔法金屬，皮革和羊皮紙製成的魔導書，會出現在玩家手中，樣子隨你買的書籍不同而不同。裏面大部分的書頁是空白，但現有的章節會記載着大量的神祕知識，和超出人類想象的，不可思議的東西。</p>
+<p class="rule">基本加成：智力獲得1點修行加值，決心獲得1點修行加值，神祕學提升1級，最高爲3.</p>
+<p class="rule">法術記錄：獲得一個D級專有法術。</p>
+<p class="rule">物品本質：你可以用一個移動動作將其化爲流動發亮的咒術文字，融入體內，也可以用同樣的時間和方式將其召喚出來。當你施展專有法術或者施展本施法者體系下成分中包括“書本”“姿勢”“材料”的法術時，必須持有本書。書視爲生命值5*魔導書等級的物品，攻擊書需要承受5點特定部位減值，如果被擊碎，它會在1D10天后復原。並且魔導書無法通過經驗升級。</p>
+<p class="rule">認主：獲得<span class="tref" data-t="認主" data-v="" role="button" tabindex="0">認主</span>特性，並且本書所有後續強化獲得本特性。</p>
+<p class="rule">施法者：你獲得相當於魔導書等級的施法者等級。</p>
+<p class="rule">獨佔：每個角色只能擁有一本魔導書。</p>
+<p class="rule">C級：C+2000</p>
+<p class="rule">技能樹：開啓XXX（魔導書名稱）C級技能樹</p>
+<p class="rule">特性：基本加成，法術記錄（雙特性）</p>
+<p class="rule">描述：隨着主神空間的光芒照下，魔導書開始變得溫熱，逐漸擁有些微的自我意識，書頁翻動間，裏面又會多了許多更加奧祕而不可思議的文字，它們會讓你的思維總是超越現世，前往難以理解的空間。</p>
+<p class="rule">基本加成：智力獲得2點修行加值，決心獲得1點修行加值，神祕學提升1級，最高爲5.</p>
+<p class="rule">法術記錄：獲得一個C級專有法術。</p>
+<p class="rule">B級：B+4000</p>
+<p class="rule">技能樹：開啓XXX（魔導書名稱）B級技能樹</p>
+<p class="rule">特性：基本加成，魔術甲冑（雙特性）</p>
+<p class="rule">描述：現在魔導書的意志越來越強烈，已經可以跟你進行簡單的對話，並且將無數的知識直接灌注到你的心靈深處，但這也會讓你逐漸變得無法控制自己的思維向世界最深層的奧祕探索。</p>
+<p class="rule">基本加成：智力獲得2點修行加值，決心獲得2點修行加值，神祕學提升1級，最高爲7.</p>
+<p class="rule">魔術甲冑：魔導書可以將自己的力量給予主人，在這樣的情況下，書頁會在空中分解成無數散發璀璨光芒的晶亮書頁，飛舞着裹在主人身上，隨着魔法文字的重構，形成特殊的魔術甲冑，這需要一個移動動作。</p>
+<p class="rule">甲冑屬於概念武裝，性能隨着每本書的不同而不同。你可以放棄這個能力，以一個B級專有法術代替，但如果這樣做，你在魔導書達到A級時無法獲得“提升-魔術甲冑”特性，而是改爲再獲得一次本特性。</p>
+<p class="rule">A級：A+8000</p>
+<p class="rule">技能樹：開啓XXX（魔導書名稱）A級技能樹</p>
+<p class="rule">特性：基本加成，提升-魔術甲冑，書魔使</p>
+<p class="rule">描述：隨着逐步的完整化，魔導書終於可以具現出自己真正的形體。只要一個即時動作，已經具現出的魔導書就會在空中翻動，分解成無數書頁，再聚合出人形。</p>
+<p class="rule">基本加成：智力獲得2點修行加值，感知獲得2點修行加值，決心獲得2點修行加值，神祕學提升1級，最高爲7.</p>
+<p class="rule">提升-魔術甲冑：你現在B級的魔術甲冑根據不同的魔導書獲得了提升。</p>
+<p class="rule">書魔使：從擁有白玉般的肌膚，銀色的長髮，翡翠色的眼瞳的美麗少女，到穿着漆黑長袍，把整個臉隱藏在兜帽裏的人，各自不同。他們能獨立施展魔導書施法體系下的所有C級以下法術，若該法術已經被升階爲更高等級，則書魔使使用時依然爲C級。其死亡後，如同魔導書一般，在1D10天后復活。</p>
+<p class="rule">S級：S+16000</p>
+<p class="rule">技能樹：開啓XXX（魔導書名稱）S級技能樹</p>
+<p class="rule">特性：基本加成，鬼械神（雙特性）</p>
+<p class="rule">描述：在這個等級的魔導書通常都會獲得特殊的強大能力。對於《死靈之書》和《金枝》，《法之書》等魔導書而言，是召喚鬼械神，但其他魔導書亦有各自不同的增強方式。</p>
+<p class="rule">基本加成：智力獲得4點修行加值，感知獲得4點修行加值，決心獲得4點修行加值，神祕學提升1級，最高爲9.</p>
+<p class="rule">鬼械神：對於沒有寫明特殊能力的魔導書，可以視爲S級能力是鬼械神。</p>
+<p class="rule">修真：</p>
+<p class="rule">*修真可以通過經驗升級，但是第一級必須如常購買。</p>
+<p class="rule">*每單數層開啓技能樹（D/C/B/A），若沒有技能樹，額外獲得個1特性。</p>
+<p class="rule">*雙數層可以消耗會提供屬性（二/四/六/八/=4/6/8/12；單項屬性上限2/3/4/6，類型是修行加值）</p>
+<p class="rule">*第一層可以開啓能量池，沒有能量增加1個特性或者2點屬性。</p>
+<p class="rule">價格：第一層D+600 第二層18XP 第三層 C+1200 第四層28XP 第五層B+2400 第六層54XP 
+第七層A+4800 第八層88XP 第九層S+9600</p>
+<p class="rule">第一層：基礎3特性。</p>
+<p class="rule">第二層：基礎2個D級特性。</p>
+<p class="rule">第三層：基礎3特性。</p>
+<p class="rule">第四層：基礎2個C級特性。</p>
+<p class="rule">第五層：基礎3特性。</p>
+<p class="rule">第六層：基礎2個B級特性。</p>
+<p class="rule">第七層：基礎3特性。</p>
+<p class="rule">第八層：基礎2個A級特性。</p>
+<p class="rule">第九層：基礎3特性。</p>
+<p class="rule">*雙數層可以不要屬性，換取2個特性，或者不要一半屬性，換取1個特性。</p>
+<p class="rule">格式：</p>
+<p class="rule">名稱（此處是替換，名稱後沒有引號！）</p>
+<p class="rule">本質：</p>
+<p class="rule">前提：</p>
+<p class="rule">總描述：</p>
+<p class="rule">等級（此處是替換，等級後沒有引號！）</p>
+<p class="rule">價格：</p>
+<p class="rule">屬性：按照力量，敏捷，耐力，智力，感知，決心，風度，操控，沉着順序增加屬性。</p>
+<p class="rule">能量池：</p>
+<p class="rule">技能樹：開啓X級技能樹</p>
+<p class="rule">特性：特性A，特性B</p>
+<p class="rule">特殊：1.無。2.由於沒有能量池，額外獲得1個特性（2點屬性）</p>
+<p class="rule">描述：</p>
+<p class="rule">特性A：</p>
+<p class="rule">特性B：</p>
+<p class="rule">技藝類</p>
+<p class="rule">技能/招式/技藝</p>
+<p class="rule">*若你符合技藝的條件，則可以經驗購買</p>
+<p class="rule">價格：D+500 C+1000 B+2000 A+4000 S+8000</p>
+<p class="rule">D級：基礎3特性。</p>
+<p class="rule">C級：基礎3特性。</p>
+<p class="rule">B級：基礎3特性。</p>
+<p class="rule">A級：基礎3特性。</p>
+<p class="rule">S級：基礎3特性。</p>
+<p class="rule">分數翻倍可增加1個特性。</p>
+<p class="rule">支線翻倍可增加1.5個特性。（最多翻倍一次）</p>
+<p class="rule">技能/招式/技藝提供的加值默認爲士氣加值，增強加值或者招式加值。</p>
+<p class="rule">法術</p>
+<p class="rule">價格：D+500 C+1000 B+3000 A+6000 S+10000</p>
+<p class="rule">*若你符合法術的條件（如對應的施法者等級），則可以經驗購買</p>
+<p class="rule">法術擁有威力值。</p>
+<p class="rule">D級：威力值2，基礎3特性。</p>
+<p class="rule">C級：威力值4，基礎3特性。</p>
+<p class="rule">B級：威力值6，基礎3特性。</p>
+<p class="rule">A級：威力值10，基礎3特性。</p>
+<p class="rule">S級：威力值16，基礎3特性。</p>
+<p class="rule">分數翻倍可增加1個特性。</p>
+<p class="rule">法術提供的加值默認爲士氣加值，增強加值或者能量加值。</p>
+<p class="rule">格式：</p>
+<p class="rule">名稱（此處是替換，名稱後沒有引號！）</p>
+<p class="rule">本質：</p>
+<p class="rule">關鍵字：</p>
+<p class="rule">前提：</p>
+<p class="rule">專業：</p>
+<p class="rule">威力值：（若法術需要寫明威力值）</p>
+<p class="rule">價格：</p>
+<p class="rule">動作：</p>
+<p class="rule">能耗：</p>
+<p class="rule">成分：（若法術需要寫明成分）</p>
+<p class="rule">射程：</p>
+<p class="rule">目標：</p>
+<p class="rule">範圍：</p>
+<p class="rule">持續：</p>
+<p class="rule">描述：</p>
+<p class="rule">效果：</p>
+<p class="rule">增幅：</p>
+<p class="rule">研發：</p>
+<p class="rule">升級：</p>
+<p class="rule">物品：</p>
+<p class="rule">價格：1 10 200 500 D+500 C+1000 B+2000 A+4000 S+8000</p>
+<p class="rule">1：一般爲附加品（如彈藥），或者1無支線特性。</p>
+<p class="rule">10：基礎2無支線特性，武器額外獲得1個特性</p>
+<p class="rule">200：基礎3無支線特性，武器額外獲得2個特性，防具額外獲得1個特性</p>
+<p class="rule">500：基礎5無支線特性，武器額外獲得2個特性，防具額外獲得1個特性</p>
+<p class="rule">D級：基礎5D特性，武器額外獲得2個特性，盔甲額外獲得1個特性，盾牌額外獲得1.5個特性，其中0.5必須用來購買武器傷害。</p>
+<p class="rule">C級：基礎5C特性，武器額外獲得2個特性，盔甲額外獲得1個特性，盾牌額外獲得1.5個特性，其中0.5必須用來購買武器傷害。</p>
+<p class="rule">B級：基礎5B特性，武器額外獲得2個特性，盔甲額外獲得1個特性，盾牌額外獲得1.5個特性，其中0.5必須用來購買武器傷害。</p>
+<p class="rule">A級：基礎5A特性，武器額外獲得2個特性，盔甲額外獲得1個特性，盾牌額外獲得1.5個特性，其中0.5必須用來購買武器傷害。</p>
+<p class="rule">S級：基礎5S特性，武器額外獲得2個特性，盔甲額外獲得1個特性，盾牌額外獲得1.5個特性，其中0.5必須用來購買武器傷害。</p>
+<p class="rule">分數翻倍可增加1個特性。</p>
+<p class="rule">支線翻倍可增加1.5個特性。（最多翻倍一次）</p>
+<p class="rule">*支付差價可升級的物品特性-1</p>
+<p class="rule">*不佔用位置的物品特性-1</p>
+<p class="rule">*消耗品特性翻倍（在計算加減法後再進行翻倍）。</p>
+<p class="rule">物品：</p>
+<p class="rule">名稱（此處是替換，名稱後沒有引號！）</p>
+<p class="rule">本質：</p>
+<p class="rule">價格：</p>
+<p class="rule">分類：</p>
+<p class="rule">前提：</p>
+<p class="rule">體積：</p>
+<p class="rule">描述：</p>
+<p class="rule">武器基本屬性/盔甲基本屬性/盾牌基本屬性：</p>
+<p class="rule">武器特殊屬性/盔甲特殊屬性/盾牌特殊屬性：</p>
+<p class="rule">特性A：</p>
+<p class="rule">特性B：</p>
+<p class="rule">載具：</p>
+<p class="rule">價格：500 D+500 C+1000 B+2000 A+4000 S+8000</p>
+<p class="rule">500： 生物類載具相當於獲得 無支線生物屬性，機械類載具獲得無支線載具屬性</p>
+<p class="rule">D級：基礎4D特性， 生物類載具相當於獲得 無支線生物屬性，機械類載具獲得無支線載具屬性</p>
+<p class="rule">C級：基礎4C特性， 生物類載具相當於獲得 D級生物屬性，機械類載具獲得D級載具屬性</p>
+<p class="rule">B級：基礎4B特性， 生物類載具相當於獲得 C級生物屬性，機械類載具獲得C級載具屬性</p>
+<p class="rule">A級：基礎4A特性， 生物類載具相當於獲得 B級生物屬性，機械類載具獲得B級載具屬性</p>
+<p class="rule">S級：基礎4S特性， 生物類載具相當於獲得 A級生物屬性，機械類載具獲得A級載具屬性。</p>
+<p class="rule">分數翻倍可增加1個特性。</p>
+<p class="rule">支線翻倍可增加1.5個特性。（最多翻倍一次）</p>
+<p class="rule">*因爲物品可以轉交的本質，獲得認主特性（或者類似特性）的載具特性-1。</p>
+<p class="rule">*載具裝載一個同級別武器（機械類武器或者天生武器）需要消耗2個同級特性。（一個C級載具裝載一個C級武器需要消耗2個C級特性）</p>
+<p class="rule">名稱（此處是替換，名稱後沒有引號！）</p>
+<p class="rule">載具本質：</p>
+<p class="rule">載具類型：</p>
+<p class="rule">價格：</p>
+<p class="rule">體積： 
+ 生命：</p>
+<p class="rule">護甲： 
+ 硬度：</p>
+<p class="rule">速度： 
+ 靈活性：</p>
+<p class="rule">載員：</p>
+<p class="rule">出力： 
+ 機動：</p>
+<p class="rule">能源：</p>
+<p class="rule">描述：</p>
+<p class="rule">特性：</p>
+<p class="rule">特性A：</p>
+<p class="rule">特性B：</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>環境規則 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/特殊規則部分/環境規則</div>
+
+
+<p class="rule">環境：</p>
+<p class="rule">環境的帶來的全部全部視爲環境影響。</p>
+<p class="rule">環境影響包括 3 個部分：</p>
+<p class="rule">環境效果：某些特定的環境會產生一些特殊的效果。</p>
+<p class="rule">環境減值：某些特定環境效果會讓角色在做某些行動的時候受到減值。</p>
+<p class="rule">環境傷害：惡劣的環境會對角色造成傷害。</p>
+<p class="rule">所有的環境影響都是自然本質無支線效果。</p>
+<p class="rule">對應的免疫能力只能免疫對應的部分。除非該免疫爲免疫環境影響，則其可以免疫所有環境帶來的影響。</p>
+<p class="rule">大部分的環境並不是單一一個環境，有的環境是複合環境，比如你可以將山崩和熔岩融合，變成火山爆發。</p>
+<p class="rule">森林</p>
+<p class="rule">森林地形分爲三類：疏林，一般，密林。這些森林類型出現在不同的電影中。</p>
+<p class="rule">你可以根據不同的電影地形分配不同的地形。</p>
+<p class="rule">一般而言，一個森林可能同時包括這三種地形，疏林分爲在外圍，中央則以密林爲主。</p>
+<p class="rule">如何區分：</p>
+<p class="rule">疏林：不存在高大樹木，平均每 2 米有 50% 的概率出現一顆普通樹木。</p>
+<p class="rule">普通：擁有少量的高大樹木，平均每 2 米有 70% 的概率出現一顆普通樹木或者有 10% 的概率出現高大樹木。</p>
+<p class="rule">密林：擁有一些高大樹木，平均每 2 米有 80% 的概率出現普通樹木或者有 20% 的概率出現高大樹木。</p>
+<p class="rule">森林地形中最重要的特徵就是樹木。一般而言一個普通樹木可以對一個目標提供少量掩蔽。一個高大樹木可以爲一個目標提供中等掩蔽。</p>
+<p class="rule">灌木叢一般由藤蔓，樹根，矮灌木等等在森林地面隨處可見的東西組成。這些東西佈滿森林的地面。所有森林地面視爲困難地形。同時，在森林中還有一些灌木叢。</p>
+<p class="rule">這些灌木叢只會出現在普通森林和密林中。每 2 米出現在普通森林的概率爲 20% ，而出現在密林中則爲 50% 。</p>
+<p class="rule">角色可以與灌木叢處於同一位置，處於灌木叢時，這些灌木叢可以爲目標提供少量掩蔽，並且隱藏（躲藏）檢定獲得5 DP 環境加值，而隱藏（潛行）和運動相關檢定獲得5 DP 環境減值，但是移動時需要耗費四倍移動力（而非一般困難地形的二倍）。</p>
+<p class="rule">環境效果：</p>
+<p class="rule">由於樹木的關係，在不同的森林之中的視距是不同的。</p>
+<p class="rule">疏林的最大視距範圍爲 6D10 米。</p>
+<p class="rule">普通森林的最大視距範圍爲 5D10 米。</p>
+<p class="rule">密林的最大視距範圍爲 4D10 米。</p>
+<p class="rule">請注意，本項隻影響角色的最大視距，不會影響其他敏感範圍或者模糊範圍以及盲感盲視能力。</p>
+<p class="rule">森林中的各類聲音會妨礙聆聽。在進行感知 + 調查（聆聽）檢定時，目標聲源每距離你超過 5 米，則 DC 增加 1 點。</p>
+<p class="rule">森林中的其他地形要素：</p>
+<p class="rule">倒塌的巨木：這些巨木可以根據其體積按照掩蔽規則提供對應的掩蔽加值。</p>
+<p class="rule">林間小溪：這些小溪一般都不會超過 4 米寬， 1 米深。</p>
+<p class="rule">林間小徑：在這些小路上行進不視爲困難地形。</p>
+<p class="rule">森林火災：</p>
+<p class="rule">大多數 PC 可能會選擇到處放火，當然由於天乾物燥，或者電擊擊中樹木，或者電影中原本就有的情節，那麼我們將用一場森林大火來告訴角色所處的危險境地。</p>
+<p class="rule">角色可以通過感知 + 調查（偵查）檢定發現森林火災，每有一個成功數，則可以發現距離自己 100 米外的火情，最大不得超過角色自身的模糊偵查範圍。</p>
+<p class="rule">若隊伍中的所有人物的檢定全部失敗，則當火焰蔓延到角色的視距（或者角色某些特殊能力，如盲視）之內時，則角色必定會發現森林失火了。</p>
+<p class="rule">針對沒有任何偵查手段的角色（如目盲，且沒有其他特殊能力），則在距離火焰 30 米處時由於森林大火的灼熱感自動發現火災。</p>
+<p class="rule">順風的火災蔓延的速度非常快，其速度等於當前的風速 *1.5 。</p>
+<p class="rule">無風狀態下的火災蔓延速度則爲 5 米 / 輪。</p>
+<p class="rule">逆風狀態下的火災不會向逆風的位置蔓延，而是根據風速向順風的方向蔓延。</p>
+<p class="rule">森林一旦起火，則該區域將在 8D10 分鐘內燃燒殆盡。</p>
+<p class="rule">沼澤：</p>
+<p class="rule">沼澤地形一般分爲兩種：溼潤的沼地以及較乾的淖地。</p>
+<p class="rule">一般而言，沼澤的形成都是四周爲湖泊或者原先爲湖泊，不過，無論如何，電影中該地形爲沼澤，那麼 ST 就應爲此地形安排沼澤。</p>
+<p class="rule">沼澤中最爲普遍的地形爲溼地。除了溼地之外，還有水坑以及喫人沼澤。</p>
+<p class="rule">溼地：所有的溼地皆爲困難地形，同時處於該地形上，所有反射檢定獲得 2DP 環境減值，這是環境效果。</p>
+<p class="rule">水坑：水坑中大約有 1 米 -2 米深的污水。體積 4- 體積 8 的生物在這裏移動 1 米需要耗費 4 米的移動力。而體積 3 以下的生物則需要在水坑中進行“游泳”纔可以移動。處於水坑中任何體積 8 以下的目標可以獲得 4 點掩蔽點數。</p>
+<p class="rule">通常情況下，一個水坑的四周則會被溼地環繞。</p>
+<p class="rule">並且無論是在溼地和水坑中進行躲藏（潛行）的相關檢定，都會受到 2DP 環境減值。</p>
+<p class="rule">喫人沼澤：喫人沼澤一般情況下看起來非常堅固，像是一般的平地或者溼地一般。以自身正常速度進行移動的目標可以進行感知 + 生存（野外求生）檢定， DC 爲 2 ，若成功，則可以在失足前發現前面的喫人沼澤。處於奔跑或者衝鋒等類似行爲的角色在失足前沒有機會發現喫人沼澤。當角色進入喫人沼澤後，則該角色每輪進行“運動（游泳）”檢定， DC 爲 2 ，若成功，則保持自己不會繼續下陷，若失敗，則下陷 1 點體積，當下陷的體積等於其自身體積時，則視爲沒頂，此時進入窒息狀態。若其成功數大於 5 ，則視爲其可以平移 1 米。</p>
+<p class="rule">當落入者若可以借力往岸上爬（比如抓住岸上的草或者樹枝等），則其的“運動（游泳）”檢定變爲“力量 + 運動（游泳）”檢定。若有人幫助，則按照協助規則來判斷。</p>
+<p class="rule">一般情況下沼澤地形不會影響角色的視野，同時也不會影響聆聽。</p>
+<p class="rule">沼澤中的其他地形要素：</p>
+<p class="rule">當然除了地形之外，沼澤中還有可能存在普通樹木和灌木叢以及荊棘。</p>
+<p class="rule">荊棘：這種植物常見於沼澤地形，一般情況下，其與石頭，泥土混合在一起，猶如一面矮牆一般。這些荊棘可以根據其體積按照掩蔽規則提供對應的掩蔽加值。若要穿過荊棘，則必須通過力量 + 運動（攀爬檢定）， DC 爲 3 ，若失敗，每有 1 點差值，則受到 1 點衝擊傷害。</p>
+<p class="rule">丘陵地形：</p>
+<p class="rule">丘陵地形可以出現在其他任何地形中，當然也可以是單獨的一片。</p>
+<p class="rule">無論如何，可以在任何地方插入這些地形來組成某些景觀。某些奇幻電影中，除了森林之外大部分的地形就都是丘陵了。</p>
+<p class="rule">丘陵通常介於平原與山脈之間，是一種非常常見的地形。</p>
+<p class="rule">丘陵的地形比較複雜，因爲其擁有高低起伏，我們將其分爲 3 類：</p>
+<p class="rule">緩坡：從上往下前進時視爲正常地形，從下往上前進時視爲困難地形，但是該困難地形允許衝鋒，這是環境效果。</p>
+<p class="rule">陡坡：從上往下前進時視爲正常地形，但是若從上往下進行衝鋒等類似行爲需要進行一個敏捷 + 運動（平衡感）檢定， DC 爲 2 ，若失敗，則倒地，並滑行其 1D2* 當前速度 /6 米，或者陡坡停止，然後受到剩餘滑行米數 /2 的衝擊傷害。從下往上前進時視爲困難地形，這是環境效果。</p>
+<p class="rule">峭壁：峭壁是垂直的巖壁，不可正常移動。一般峭壁的高度爲 2D10 米高。</p>
+<p class="rule">一般情況下，丘陵不會阻礙角色的視野，也不會對聆聽檢定造成任何影響。</p>
+<p class="rule">但是請注意，處於丘陵較高位置的角色，對較低位置的角色根據高低差會獲得一定的掩蔽加值。</p>
+<p class="rule">超過 10 米，少許掩蔽</p>
+<p class="rule">超過 20 米，部分掩蔽</p>
+<p class="rule">超過 40 米，大量掩蔽</p>
+<p class="rule">丘陵中的其他地形要素：</p>
+<p class="rule">丘陵上偶爾也有樹木和灌木叢，而丘陵的處於最下面的谷底也常有溪流。</p>
+<p class="rule">普通樹木和灌木叢：詳情請看“森林”。</p>
+<p class="rule">谷底小溪：這些小溪一般都不會超過 4 米寬， 2 米深。需要注意的是，這些小溪一般都會向最低處流去。</p>
+<p class="rule">山脈地形</p>
+<p class="rule">山脈地形一般在電影中比較少見。山脈地區都是非常龐大的，一般來說，山脈都是由 3 個部分來組成，當角色進入山脈地區後，會依次看到較爲平緩的高山地形，然後是崎嶇的山峯地形，最後是山巔的山頂地形。</p>
+<p class="rule">山脈地形擁有較多的複雜地勢：</p>
+<p class="rule">緩坡：相當於丘陵的緩坡。</p>
+<p class="rule">陡坡：相當於丘陵的陡坡。</p>
+<p class="rule">峭壁：相當於丘陵的峭壁。但是更加高聳，高山地區的高度與丘陵類似，高峯地區的峭壁高度已經達到 4D10 米高，而山頂地區的峭壁高度爲 8D10 米高。</p>
+<p class="rule">裂谷：裂谷是由於地質變動造成的。其相當於陷坑，裂谷非常危險，當角色處於裂谷上時，則會跌落到山體之中。裂谷通常有 4D10 米深，長 3-5 米，寬 3 米 -15 米，掉落之後，爬出來的難度按照普通巖壁計算。</p>
+<p class="rule">不同的地形則擁有不同的地勢：</p>
+<p class="rule">高山：在高山地形中，有 50% 的的緩坡以及 40% 的陡坡和 10% 的峭壁組成，地勢整體較爲平緩。</p>
+<p class="rule">山峯：在山峯地形中，有 25% 的緩坡， 55% 的陡坡， 15% 的峭壁以及 5% 的裂谷組成，地勢明顯更爲陡峭和危險。</p>
+<p class="rule">山頂：在山頂地形中，緩坡只有 15% ，陡坡爲 55% 。而峭壁增加爲 20% ，裂谷增加爲 10% ，這種地形十分陡峭和危險，不易攀爬。</p>
+<p class="rule">一般情況下，丘陵不會阻礙角色的視野。</p>
+<p class="rule">但是高山一般而言會讓聲音傳達的更遠。這意味着在高山上你的聽力敏感範圍擴大一倍。</p>
+<p class="rule">但是請注意，處於丘陵較高位置的角色，對較低位置的角色根據高低差會獲得一定的掩蔽加值。</p>
+<p class="rule">超過 10 米，少許掩蔽</p>
+<p class="rule">超過 20 米，部分掩蔽</p>
+<p class="rule">超過 40 米，大量掩蔽</p>
+<p class="rule">山脈中的其他地形要素：</p>
+<p class="rule">灌木叢：詳情請看“森林”。不過灌木叢出現的非常少，到達山頂之後幾乎就沒有了。</p>
+<p class="rule">碎石地：碎石地上遍佈小碎石，這是困難地形。在碎石地上進行的運動（平衡感）和躲藏（潛行）相關的檢定獲得 2DP 環境減值，這是環境效果。</p>
+<p class="rule">密碎石地：地面上遍佈大小不一的碎石，這是困難地形。在上面進行運動（平衡感）檢定的獲得 4DP 環境減值，躲藏（潛行）相關檢定獲得 2DP 環境減值，這是環境效果。</p>
+<p class="rule">山間小溪：這些小溪一般都不會超過 4 米寬， 2 米深。需要注意的是，這些小溪一般都會向最低處流去。</p>
+<p class="rule">山脈中的特殊地形要素：</p>
+<p class="rule">山洞：山洞一般都有一個或者多個入口。洞穴的入口通常在巖壁上出現，這意味着洞口一般處於峭壁或者陡坡上。</p>
+<p class="rule">海拔：在高海拔區行動，對於不習慣高地的生物而言，不僅十分辛苦，甚至相當致命。高山上的氣候不僅寒冷，而且空氣稀薄，這些都會對大部分生物造成不良影響。</p>
+<p class="rule">請注意：對於一些不需要呼吸的生物，如不死生物，構裝體，元素生物，靈體等皆不受到海拔影響。</p>
+<p class="rule">海拔分類：</p>
+<p class="rule">低海拔區域： 3000 米以下，在該區域中大部分地形爲高山地形。除此之外，不會有其他的環境影響。</p>
+<p class="rule">中海拔區域： 3000-9000 米，該區域一般爲較矮山脈的最高處或者較高山脈還有人行進的地帶。在該區域中，所有未適應高山環境的生物，則會覺得呼吸不暢，每小時進行強韌檢定， DC 爲 2 ，每 6 小時 DC+1 。每失敗 1 ，則獲得 1 點疲乏點數，無限疊加，並且不會回覆。直至人物脫離該區域返回正常環境下，纔可以正常豁免該點數，這是環境效果。</p>
+<p class="rule">高海拔地區： 9000 米以上，這種極端的環境下，沒有正常的生物可以適應，所有非免疫的生物皆受到該地區的環境影響。在該環境下，角色每小時進行強韌檢定， DC 爲 2 ，每 6 小時 DC+1 。每失敗 1 ，則獲得 1 點疲乏點數，無限疊加，並且不會回覆，同時每 6 小時需要再進行一個強韌檢定， DC 爲 2 ，每 6 小時 DC+1 ，若每次失敗，全屬性受到 1 點屬性傷害，該屬性傷害不會回覆。當人物脫離該區域返回正常環境下，纔可以正常豁免該疲乏點數和屬性傷害，這是環境效果。</p>
+<p class="rule">特殊事件：</p>
+<p class="rule">山崩：</p>
+<p class="rule">山崩會攜帶大量的山石從高處滾動落下，這是在山區最爲致命的危機。</p>
+<p class="rule">角色可以通過感知 + 調查（偵查）檢定發現山崩，每有一個成功數，則可以發現距離自己 200 米外的山崩，最大不得超過角色自身的模糊偵查範圍。</p>
+<p class="rule">若隊伍中的所有人物的檢定全部失敗，則當山崩到角色的視距（或者角色某些特殊能力，如盲視）之內時，則角色必定會發現山崩了。</p>
+<p class="rule">針對沒有任何偵查手段的角色（如目盲，且沒有其他特殊能力），可以通過感知 + 調查（聆聽）檢定，每有一個成功數，則可以發現 50 米外的山崩。</p>
+<p class="rule">山崩包含了兩個區域：</p>
+<p class="rule">掩埋區：當角色處於本區域時，則必定會受到傷害。在該區域的角色受到 20L 的墜落物傷害，可以以反射進行豁免，每有 3 個成功數，則可以將該傷害向上提升 1 級，最多到衝擊傷害。同時，他們將被山崩的碎石壓在下面。</p>
+<p class="rule">滑落區：當角色處於本區域時，角色可以通過一些方法來進行避免。角色受到 20L 的墜落物傷害，可以以反射進行豁免，每有 3 個成功數，則可以減少 1 點傷害，若傷害減少爲 0 ，則安然無事，否則也將被山崩的碎石壓在下面。</p>
+<p class="rule">當角色被壓在下面時，每分鐘受到 1 點嚴重物理傷害，該傷害無視傷害減免。</p>
+<p class="rule">通常山崩的發生範圍非常之大，寬度可達 3D10*10 米，掩埋區一般爲這段距離的中心處。山崩的滾動下落速度一半爲每輪 150 米。</p>
+<p class="rule">沙漠地形</p>
+<p class="rule">無論在哪裏，沙漠總是很常見的地形，尤其是一些埃及相關電影。</p>
+<p class="rule">當然，某些西部片也可以應用沙漠地形的一些環境要素。</p>
+<p class="rule">沙漠地形通常也分爲三類：</p>
+<p class="rule">寒冰沙漠：這種沙漠一般出現在寒帶地區，比如西伯利亞。擁有 25% 的冰原， 5% 的碎石地和 15% 的灌木叢。</p>
+<p class="rule">石頭沙漠：這種沙漠一般出現在溫帶，西部荒原之類的沙漠具備本沙漠特徵。其擁有 30% 的碎石地和密碎石地，以及 5% 的灌木叢。</p>
+<p class="rule">普通沙漠：這種沙漠一般就是熱帶，純正的沙漠指的就是這種。其擁有 5% 的灌木叢， 10% 的碎石地和 5% 的密碎石地，還有 50% 的沙丘。</p>
+<p class="rule">需要注意的是：寒冰沙漠一般有冰雪覆蓋，相對而言水源比較容易得到。並且在夏天的時候，寒冰沙漠的冰可能會融化，這會使得寒冰沙漠變爲沼澤，只是沒有水坑。</p>
+<p class="rule">沙漠中獨有的地形要素：</p>
+<p class="rule">沙丘：沙丘一般而言是因風力形成，並且沙丘是可以移動的。沙丘的覆蓋範圍可達數百平米，在風力的持續作用下就會移動，一般而言，沙丘的迎風面爲緩坡，背風面爲陡坡。</p>
+<p class="rule">冰原：地面上覆蓋的一層薄冰，困難地形。該困難地形可以被無視，若想要無視，則在冰原上進行移動需要進行敏捷 + 運動（平衡感）檢定， DC 爲 2 ，若成功，則本輪可以無視冰原進行移動，否則倒 地。若你本輪的行動爲衝鋒或者類似行動，則 DC 變爲 4 ，這是環境效果。</p>
+<p class="rule">一般情況下，沙漠不會阻礙角色的視野，也不會對聆聽檢定造成任何影響。</p>
+<p class="rule">沙漠中的其他地形要素：</p>
+<p class="rule">灌木叢：詳情請看“森林”。</p>
+<p class="rule">碎石地：碎石地上遍佈小碎石，這是困難地形。在碎石地上進行的運動（平衡感）和躲藏（潛行）相關的檢定獲得 2DP 環境減值，這是環境效果。</p>
+<p class="rule">密碎石地：地面上遍佈大小不一的碎石，這是困難地形。在上面進行運動（平衡感）檢定的獲得 4DP 環境減值，躲藏（潛行）相關檢定獲得 2DP 環境減值，這是環境效果。</p>
+<p class="rule">流沙：詳情請看“沼澤”中的“喫人沼澤”。</p>
+<p class="rule">水下作戰</p>
+<p class="rule">戰鬥修正：</p>
+<p class="rule">所有遠程攻擊在水中進行攻擊或者攻擊水下目標時，不再使用原本的射程，若其沒有<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>或者<span class="tref" data-t="超級貫穿" data-v="" role="button" tabindex="0">超級貫穿</span>屬性，則其基礎射程全部變爲 20 米與其本身基礎射程取低。</p>
+<p class="rule">自然本質的火焰無法在水中燃燒。</p>
+<p class="rule">水壓：</p>
+<p class="rule">水壓會明顯的阻礙角色行動，同時對角色造成顯著傷害。</p>
+<p class="rule">在沒有任何防護的情況下，角色每下潛超過 30 米時，則每分鐘需進行一次強韌檢定， DC 爲 3 ，每次檢定 DC+1 ，若失敗，則受到 1 點不可避免的嚴重傷害，這是環境效果。</p>
+<p class="rule">在沒有任何防護的情況下，角色每下潛超過 10 米，則受到 1 點不可豁免的糾纏點數，這是環境效果。</p>
+<p class="rule">你在水中的視距取決於水的清澈程度。一般而言，清澈的水可以看到 4D10*5 米。如果比較渾濁則 1D10*5 米。除了死水和緩流之外，所有急流無論是否渾濁皆視爲渾濁，這是環境效果。</p>
+<p class="rule">特殊事件：</p>
+<p class="rule">洪水：在許多電影中，我們將面臨洪水，在這種情況下，所有洪水氾濫期間的河流水位會增加 2D10 米，河面則會加寬 1-2 倍。在這種情況下，游泳的相關檢定再失去 2 個成功數。同時所有的流速提升 1.5 倍，若死水提升後也不足以達到緩流，則默認提升至最低流速的緩流。</p>
+<p class="rule">天氣：</p>
+<p class="rule">天氣帶來的所有效果皆爲環境效果。</p>
+<p class="rule">天氣是各個電影中常見的元素，我們將大致的提到幾個簡易的天氣，若需要更復雜的，則 ST 可以混合多種天氣進行設計：</p>
+<p class="rule">如雨 + 雪天氣則可以將“雨”和“雪”的特性相加取高，變爲新的天氣：</p>
+<p class="rule">雪雨：降雪會顯著降低能見度，人物的視距降低爲原先的一半。並且調查（偵查）和調查（搜索）檢定受到 4DP 環境減值。若形成積雪，則雪地視爲困難地形。</p>
+<p class="rule">雨：</p>
+<p class="rule">雨水會顯著降低能見度，人物的視距降低爲原先的一半。並且調查（偵查）和調查（搜索）檢定受到 4DP 環境減值。</p>
+<p class="rule">雪：</p>
+<p class="rule">降雪會顯著降低能見度，人物的視距降低爲原先的一半。並且調查（偵查）和調查（搜索）檢定受到 4DP 環境減值。若形成積雪，則雪地視爲困難地形。</p>
+<p class="rule">冰雹：</p>
+<p class="rule">冰雹不會影響視線，但是冰雹的聲音會讓調查（聆聽）檢定受到 4DP 環境減值。同時若處於冰雹之中，則每輪有 10% 的概率受到 1 點物理嚴重鈍擊傷害。</p>
+<p class="rule">風暴：</p>
+<p class="rule">基礎效果：伴隨着狂風與降水（有可能是雪，也有可能是沙子，也有可能是冰雹）所形成的風暴會急劇降低能見度，視距下降爲原先的 1/4 ，並且角色進行遠程攻擊檢定，調查（偵查），調查（搜索），調查（聆聽）檢定時受到 8DP 環境減值。</p>
+<p class="rule">沙塵暴：沙塵暴除了基礎效果之外，對暴露在沙塵暴之中的角色每分鐘造成 1 點嚴重物理傷害，該傷害無視傷害減免，同時，由於沙之吸入口鼻，目標進入窒息狀態。若目標使用某些物品掩住口鼻，則經過其耐力值 *5/ 輪後，其纔開始窒息狀態。</p>
+<p class="rule">冰雪暴：會形成積雪，並伴隨低溫。</p>
+<p class="rule">雷暴：雷暴在發生時每分鐘會有一道巨大的閃電落下，造成 40 點嚴重雷電傷害，但是擊中人的概率是 1% ，若目標穿着金屬重甲，則概率提升爲 5% 。</p>
+<p class="rule">風力：</p>
+<p class="rule">無風：風速每輪 0-52 米，沒有影響。</p>
+<p class="rule">大風：風速每輪 52-78 米，角色的調查（聆聽）檢定受到 2DP 環境減值。使用遠程攻擊受到 2DP 環境減值。體積小於 2 的目標，進行強韌檢定， DC 爲 2 ，若失敗，則倒地。</p>
+<p class="rule">暴風：風速每輪 78-130 米，角色的調查（聆聽）檢定受到 4DP 環境減值。使用遠程攻擊受到 4DP 環境減值。所有體積小於 7 目標進行強韌檢定， DC 爲 4 。若失敗目標體積小於 2 ，每失敗數 1 ，則被吹飛 1 米，每吹風 1 米，受到 1 點嚴重物理傷害。若失敗目標體積小於 4 ，則倒地。若失敗目標體積小於 7 ，則無法逆風前進。</p>
+<p class="rule">風暴：風速每輪 130-182 米，角色的調查（聆聽）檢定受到 8DP 環境減值。使用遠程攻擊受到 8DP 環境減值。所有體積小於14的目標進行強韌檢定， DC 爲 6. 若失敗目標體積小於 4 ，每失敗數 1 ，則被吹飛 1 米，每吹風 1 米，受到 1 點嚴重物理傷害。若失敗目標體積小於 7 ，則倒地。若失敗目標體積小於14，則無法逆風前進。</p>
+<p class="rule">颶風：風速每輪 182-418 米，角色的調查（聆聽）檢定受到 16DP 環境減值。使用遠程攻擊受到 16DP 環境減值，近戰攻擊受到 4DP 環境減值。所有體積小於 29 的目標進行強韌檢定， DC 爲 8. 若失敗目標體積小於 7 ，每失敗數 1 ，則被吹飛 1 米，每吹風 1 米，受到 1 點嚴重物理傷害。若失敗目標體積小於 14 ，則倒地。若失敗目標體積小於 29 ，則無法逆風前進。</p>
+<p class="rule">龍捲風：風速每輪超過 418 米，角色無法進行調查（聆聽）檢定，也無法使用遠程攻擊，近戰攻擊受到 8DP 環境減值。所有目標進行強韌檢定， DC 爲 14 ，若失敗目標體積小於 14 ，每失敗數 1 ，則被吹飛 1 米，每吹風 1 米，受到 1 點嚴重物理傷害。若失敗目標體積小於 29 ，則倒地。若失敗目標體積大於 29 ，則無法逆風前進。</p>
+<p class="rule">若角色被吹飛，則會被卷向龍捲風，在龍捲風內部翻騰 1D10 輪，每輪受到 20 點嚴重物理傷害，直至人物被扔出氣流爲止（如常計算墜落傷害）。</p>
+<p class="rule">特殊：飛行生物的體積減小 1 級。如體積爲9，則其視爲體積小於 7 的單位。</p>
+<p class="rule">特殊：若飛行生物無法前進，則額外被吹退 1D10 米。若飛行生物倒地，則額外被吹退 2D10 米，若飛行生物被吹飛，則失敗的差值翻倍。</p>
+<p class="rule">霧：霧可以遮蔽視線，角色的視距範圍則根據霧的大小進行變化。</p>
+<p class="rule">溫度：</p>
+<p class="rule">溫度帶來的所有效果皆爲環境效果。</p>
+<p class="rule">在炎熱和寒冷的狀態下，角色消耗的水和食物變爲二倍，在極端炎熱和極端寒冷情況下，角色消耗的誰和食物變爲三倍。</p>
+<p class="rule">若不足則進入飢渴狀態。</p>
+<p class="rule">溫度</p>
+<p class="rule">溫度等級</p>
+<p class="rule">60度以上</p>
+<p class="rule">極端炎熱</p>
+<p class="rule">43度-59度</p>
+<p class="rule">炎熱</p>
+<p class="rule">32度-42度</p>
+<p class="rule">熱</p>
+<p class="rule">4度-31度</p>
+<p class="rule">正常</p>
+<p class="rule">5度-零下17度</p>
+<p class="rule">寒冷</p>
+<p class="rule">零下 18度以下</p>
+<p class="rule">極端寒冷</p>
+<p class="rule">炎熱：</p>
+<p class="rule">當角色處於超過 32 度的環境下，角色的所有生理系檢定受到 1DP 環境減值。並且每小時需進行一次強韌檢定， DC 爲 3 ，每次檢定 DC+1. 若失敗，則受到 1 點火焰衝擊傷害。</p>
+<p class="rule">當角色處於超過 43 度的環境下，角色的所有生理系檢定受到 2DP 環境減值。並且角色每 10 分鐘需進行一次強韌檢定， DC 爲 3 ，每次檢定 DC+1 ，若失敗，則受到 1 點火焰衝擊傷害。</p>
+<p class="rule">極端炎熱環境：當角色處於超過 60 度的環境下，角色的所有生理系檢定受到 4DP 環境減值。並且角色每 1 分鐘需進行一次強韌檢定， DC 爲 3 ，每次檢定 DC+1 ，若失敗，則受到 1 點火焰嚴重傷害。</p>
+<p class="rule">當角色的衝擊生命值被填滿時（無論是由於本環境原因還是其他原因），並且處於本環境下，角色立即進入疲乏狀態。</p>
+<p class="rule">特殊的是，盔甲減值對本強人檢定有效，並且本環境下造成的傷害不會自然恢復，除非目標離開極端溫度環境。</p>
+<p class="rule">寒冷：</p>
+<p class="rule">當角色未有任何禦寒準備處於低於 5 度的環境下，角色的所有生理系檢定受到 1DP 環境減值。並且每小時需進行一次強韌檢定， DC 爲 3 ，每次檢定 DC+1. 若失敗，則受到 1 點寒冰衝擊傷害。</p>
+<p class="rule">極端寒冷環境：當角色未有任何禦寒準備處於低於零下 18 度的環境下，角色的所有生理系檢定受到 1DP 環境減值。並且每小時需進行一次強韌檢定， DC 爲 3 ，每次檢定 DC+1. 若失敗，則受到 1 點寒冰衝擊傷害以及 1 點可疊加的凍結點數。</p>
+<p class="rule">特殊的是，本環境下造成的傷害以及凍結點數不會自然恢復，除非目標離開極端溫度環境。</p>
+<p class="rule">火災：</p>
+<p class="rule">當角色身處火災中，則會受到下面三種危害：</p>
+<p class="rule">灼傷：當角色身處火災的範圍內時，每輪角色將受到 9DP 的火焰嚴重傷害，無豁免。此外，角色每 5 輪需進行一次強韌檢定， DC 爲 2 ，每 1 分鐘 DC+1. 若失敗受到 1 點衝擊傷害，若角色盔甲減值則該減值對本強人檢定同時有效，本效果帶來的傷害爲環境傷害。</p>
+<p class="rule">着火：深陷火災的角色可能一不注意便會着火。人物每分鐘需要進行一個反射檢定， DC 爲 2 ，若失敗，則受到 9DP 火焰嚴重傷害，這是環境傷害，並且獲得等額的燃燒點數。</p>
+<p class="rule">煙燻：處於火災之內的角色會受到“煙霧”的影響。</p>
+<p class="rule">封閉空間：</p>
+<p class="rule">當一個體積 4-6 的生物處於一個 3 立方米的密閉空間可以正常呼吸 6 小時。超過這段時間後，每 15 分鐘則進行一個耐力檢定， DC 爲自身的耐力，造成差值的衝擊傷害，當衝擊傷害填滿人物生命值時，玩家陷入昏迷。</p>
+<p class="rule">並在下一個 15 分鐘時，所有衝擊傷害轉爲嚴重傷害，人物進入瀕死階段。</p>
+<p class="rule">在下一個 15 分鐘時，所有嚴重傷害轉爲惡性傷害，人物隨即死亡。</p>
+<p class="rule">每多一個生物或者火焰等消耗氧氣的單位存在，則持續時間按比例減少。</p>
+<p class="rule">如 2 個體積 5 的生物則可正常呼吸 3 小時，之後每 7 分鐘進行一次檢定。</p>
+<p class="rule">沸水：</p>
+<p class="rule">當角色碰觸沸騰的水時，每輪受到 3 點嚴重火焰傷害。</p>
+<p class="rule">當你的角色在沸水上行走時就會受到該傷害。</p>
+<p class="rule">另外若是完全浸泡在沸水中，每輪受到 20 點嚴重火焰傷害。並且若全部浸沒角色，則角色進入窒息狀態。</p>
+<p class="rule">熔岩：</p>
+<p class="rule">當角色碰觸熔岩或者岩漿，每輪則會受到 6 點嚴重火焰傷害。</p>
+<p class="rule">當你的角色在熔岩上行走時就會受到該傷害。</p>
+<p class="rule">另外若是完全浸泡在熔岩中，每輪受到 60 點嚴重火焰傷害。並且獲得最終傷害一半的燃燒點數。並且若全部浸沒角色，則角色進入窒息狀態。</p>
+<p class="rule">煙霧：</p>
+<p class="rule">吸入濃煙的角色每輪需要進行強韌檢定， DC 爲 2 ，每 30 秒 DC+1. 檢定失敗則會受到 1 點衝擊傷害。需要注意的是，本效果帶來的傷害爲環境傷害，並且只會影響有呼吸系統的生物。並且濃煙也會遮蔽實現，處於濃煙中的角色針對遠程攻擊獲得 4 點掩蔽防禦，這是環境效果。</p>
+<p class="rule">昏暗 / 黑暗環境 :</p>
+<p class="rule">昏暗環境：當光線不足時（比如有月光的夜晚），對於某些不具備盲感，盲視，黑暗視覺，真實視覺的生物，計算該生物的視距的敏感範圍和模糊範圍降低一半。</p>
+<p class="rule">黑暗環境：當沒有光線時，對於某些不具備盲感，盲視，黑暗視覺，真實視覺的生物，其無法正常視物。這時，這些生物進入目盲狀態。</p>
+<p class="rule">宇宙環境：</p>
+<p class="rule">宇宙包括“真空”，“輻射”和“失重”三個環境效果，並且其三個環境效果可以疊加。</p>
+<p class="rule">輻射：</p>
+<p class="rule">某種情況下人物會受到輻射影響，比如核泄露或者暴露在宇宙中。</p>
+<p class="rule">雖然輻射造成的影響多種多樣，並且根據輻射的強度表現會不同，但是爲了方便計算。我們列舉宇宙中的輻射威力，當暴露在宇宙的輻射狀態下，角色每輪受到 1 點耐力傷害。</p>
+<p class="rule">輻射傷害無法自然修復，只能通過主神修復。</p>
+<p class="rule">真空：</p>
+<p class="rule">真空是某空間大氣壓降低到某個程度，這會對生物造成傷害。</p>
+<p class="rule">一般而言，真空對生物是及其致命的傷害，真空狀態下，角色每輪受到 2 點耐力傷害和 1 點智力傷害。</p>
+<p class="rule">並且處於真空環境下，會讓人物進入窒息狀態。</p>
+<p class="rule">失重：</p>
+<p class="rule">失重是指角色處於一個沒有重力的環境下。</p>
+<p class="rule">失重：失重使角色失去基礎陸行速度，其可以以基礎速度進行攀爬，失重的角色不會受到墜落傷害。</p>
+<p class="rule">在失重狀態下攻擊者在攻擊時會沿攻擊方向的反向移動相當於攻擊成功數 / 米，</p>
+<p class="rule">受擊者在計算防禦附加成功後，移動剩餘成功數 / 米。</p>
+<p class="rule">困難地形：</p>
+<p class="rule">困難地形是指地面上有許多坑坑窪窪，崎嶇不平的地形會使人物不方便移動。</p>
+<p class="rule">在困難地形上 移動 1 米需要耗費 2 米的移動力，你無法在困難地形上衝鋒。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

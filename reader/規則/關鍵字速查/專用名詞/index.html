@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>專用名詞 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/關鍵字速查/專用名詞</div>
+
+
+<p class="rule">專用名詞解釋：</p>
+<p class="rule">數字範圍說明：
+ “以上”：這種名詞爲包括該比較內容，爲該級別與高於該級別的所有級別。如A級以上，則爲A級和S級。
+“以下”：這種名詞爲包括該比較內容，爲該級別與低於該級別的所有級別。如A級以下，則爲A級，B級，C級，D級。
+“大於”（高於）：這種名詞不包括比較內容，爲高於該級別的所有級別。如大於B級，則爲A級和S級。
+“小於”（低於）：這種名詞不包括比較內容，爲低於該級別的所有級別。如低於C級，則爲D級。</p>
+<p class="rule">目標說明：</p>
+<p class="rule">大部分的範圍類技能其實也都是包含目標的。</p>
+<p class="rule">如“敵對目標”，“敵人”，“盟友”等，這些說明一般是以下解釋：</p>
+<p class="rule">“敵對目標”和“敵人”：這種視爲敵對性質的單位，無論是陣營，態度等，由 ST 最終解釋。</p>
+<p class="rule">“盟友”和“同伴”：爲友方單位，但是不包括你自己。</p>
+<p class="rule">“友方目標”：爲友方單位，包括你自己。</p>
+<p class="rule">“一個目標”：任何目標，包括自己，敵人，和盟友。</p>
+<p class="rule">“全部目標”“不分敵我”：所有範圍內的目標，包括敵人，盟友，但是不包括自己。</p>
+<p class="rule">“包括自己”：所有範圍內的目標，包括敵人，盟友，自己。</p>
+<p class="rule">“視線內”：指的是處於模糊視距範圍內，包括自己，並且必須擁有視野線。</p>
+<p class="rule">由於書寫問題，“目標”與“單位”一般是同一個意思。</p>
+<p class="rule">檢定說明：</p>
+<p class="rule">行爲檢定：這種檢定是針對某一種行爲，如攀爬，游泳。這種情況下，根據規則如常進行檢定，一般的行爲檢定都是以屬性 + 技能（對應專業）來進行檢定。</p>
+<p class="rule">技能檢定：一般情況下，如果只是說明進行一次技能的檢定，則僅僅是用該技能等級進行一次檢定。如果是表達技能或者手藝技能，那麼選擇符合要求的子項中技能等級最高的一項。</p>
+<details class="ex"><summary>範例 1　<span class="pv">白刃 5 ，進行一次白刃檢定，就是投擲 5DP …</span></summary><div class="exbody">白刃 5 ，進行一次白刃檢定，就是投擲 5DP ，當然如常獲得技能等級帶來的附加成功。</div></details>
+<p class="rule">攻擊檢定：攻擊檢定一般都有不同的分類，參考“戰鬥規則”下的各種攻擊方式。</p>
+<p class="rule">對抗檢定：對抗性檢定指的是當你處於目標時被動做的對抗性質的檢定。包括但不限於三豁免。比如當一個能力命中你，你需要以耐力 + 決心已經對抗，這種對抗就稱之爲對抗性檢定。</p>
+<p class="rule">全檢定：全檢定包括上述中的所有檢定，但是不包括某些定義爲不是檢定的檢定，如先攻，基因鎖，機運等。需要注意的是，防禦也不是檢定，所以全檢定不包括防禦。</p>
+<p class="rule">前提說明：</p>
+<p class="rule">非物品前提：一些非物品的資源在兌換時需要前提，這些前提可能是屬性，技能等級，能量池或者其他一些條件，你必須滿足這些條件纔可以購買，習得並使用這些資源。</p>
+<p class="rule">若你獲得一個資源後，你的前提由於其他原因失去，則你暫時無法使用本資源，等你的恢復前提之後，則可以繼續使用本技能。</p>
+<p class="rule">物品前提： 大部分的武器都有使用前提，一般爲屬性和技能和專業：</p>
+<p class="rule">若爲屬性和技能，則每低於 1 ，則在使用時受到 2DP 的器械減值。若低於 3 點則無法使用，如力量 3 無法使用需求力量 7 的武器，使用力量 6 的武器時承受 6DP 器械減值。</p>
+<p class="rule">若爲專業，則沒有對應的專業，使用時受到 3DP 的器械減值。若一個武器使用的專業超過 1 個，則每個減少 3DP 減值，若一個對應的專業都沒有，則無法使用。</p>
+<p class="rule">範圍說明：</p>
+<p class="rule">某些法術，技能，招式，物品提供持續生效的範圍。這些持續生效的範圍有兩種：</p>
+<p class="rule">第一種爲目標爲某一點，這種能力的生效點爲固定，一旦釋放能力則該區域持續生效，之後該範圍也不會有任何移動。在生效期間，離開範圍的目標失去效果，進入範圍的目標獲得效果。如萬葉冥想。</p>
+<p class="rule">第二種爲某一個目標，這種以某一個目標爲生效點，目標移動則該範圍也持續移動，在生效期間，離開範圍的目標失去效果，進入範圍的目標獲得效果。如任俠之章。</p>
+<p class="rule">射程與觸及：</p>
+<p class="rule">擁有射程的攻擊爲遠程攻擊，你可以攻擊你射程內的目標。擁有觸及的攻擊爲近戰攻擊，你可以攻擊觸及範圍內的目標。若一個技能可以讓你攻擊到遠距離的目標，根據其效果描述若爲觸及變爲 XX 米，則視爲近戰範圍內，若描述變爲射程 XX 米，則視爲遠程範圍內，這會觸發某些對應的效果。</p>
+<p class="rule">在計算觸及時，我們根據角色的體積可以判斷出角色天生武器的體積，根據其體積，我們可以算出觸及範圍，。若其持有武器，則需要將其觸及範圍增加武器體積計算出新的觸及範圍。</p>
+<p class="rule">顫動感知： 擁有該特性的生物若直立在某個平面上，可以通過該平面，如地面、蛛網等，來準確定位同樣立於該平面範圍內的目標。範圍爲其敏感範圍，定位本質爲自然本質。針對隱形等類似效果則可以直接視爲模糊定位。顫動感知沒有對抗等級，可以直接對符合條件的單位生效。</p>
+<p class="rule">盲感： 某些生物能夠通過視覺以外的感官，比如敏銳的嗅覺或聽覺來覺察到它看不見的東西。它通常不需要作偵查或聆聽檢定來發現在它盲感範圍內的生物的位置，前提是它和目標生物之間存在效果線。對具有盲感的生物來說，它看不見的生物依然具有全隱蔽，同時在攻擊隱蔽的對手時，仍有如同模糊定位一般的懲罰。可見度仍然影響着一個具有盲感的生物的移動。盲感沒有對抗等級，可以直接對符合條件的單位生效。</p>
+<p class="rule">盲視： 此能力類似於盲感，但遠比它精確。通過視覺以外的感官，比如對震動的感覺、敏銳的嗅覺、靈敏的聽覺或回聲等，一個盲視生物可以和有視覺的生物一樣進行機動和戰鬥。隱形、黑暗以及大多數此類的隱蔽對它無效，但是盲視生物必須有效果線才能發現生物或物體。此能力的有效範圍見該生物的說明。盲視生物通常不需要作偵查或聆聽檢定來發現在它盲視範圍內的生物的位置。除非另有說明，盲視是持續的，盲視生物不需要做什麼來啓動它。盲視沒有對抗等級，可以直接對符合條件的單位生效。</p>
+<p class="rule">昏暗視覺： 相當於黑暗視覺的弱化版。在光線匱乏的環境下可以不受影響地視物。但是在完全無光的黑暗中依舊陷入目盲狀態。無視昏暗環境的影響。</p>
+<p class="rule">黑暗視覺： 能在黑暗中視物的能力。任何意義上的黑暗，即便毫無任何光線，都能準確識別其中的物體和顏色。無視黑暗環境和昏暗環境的影響。</p>
+<p class="rule">靈感視覺： 擁有靈感視覺的角色可以如常看到虛體和靈體。靈體自身攜帶的隱形能力在靈感視覺前直接失效。</p>
+<p class="rule">靈敏嗅覺（聽覺）： 擁有本能力的目標，可以用嗅覺（聽覺）對敏感範圍內的目標進行模糊定位。</p>
+<p class="rule">真實視覺： 能看到一切理應看到的東西。可以在黑暗中視物，可以看到靈體和虛體，可以看破任何對人釋放的“幻覺”和架設在某個位置的“幻象”，可以看破隱形。真實視覺的看破能力無視能力等級，無需對抗。若沒有特殊說明，真實視覺的範圍爲敏感範圍。</p>
+<p class="rule">增幅： 一般某些法術，技能，招式允許增幅。增幅上限指的是所消耗能量的上限，例：“增幅：每消耗 1 點能量，獲得 2 點 DP ，上限爲 4 。”這種情況下，則可以消耗 4 點能量，獲得 8DP ，因爲上限爲 4 指的是能量的上限。</p>
+<p class="rule">不可避免（不可減免）： 這種傷害或者不良狀態雖然擁有自己的傷害類型，但是該傷害卻可以無視你身上的所有抵消、吸收、轉化等類似防禦能力，甚至可以突破免疫，並且也不可以轉移給其他目標。 如：我會受到不可減免的 3 點嚴重傷害，雖然我有 3 點全傷害吸收，但是如常受到這 3 點傷害。</p>
+<p class="rule">動作提升一級： 是一個負面效果。原本使用迅捷動作就能完成的行動，現在必須用移動動作。原本移動動作能完成的行動，現在必須用標準動作。如果產生這個效果的能力沒有明確提及的話，動作等級序列爲：自由 - 迅捷 - 移動 - 標準 - 整輪。</p>
+<p class="rule">動作下降一級： 是一個正面效果。原本需要使用標準動作的行動，現在可以使用移動動作來完成。原本需要移動動作才能完成的任務，現在迅捷動作就可以完成。如果產生這個效果的能力沒有明確提及的話，動作等級序列爲：自由 - 迅捷 - 移動 - 標準 - 整輪。</p>
+<p class="rule">傷害降低一級： 是一個正面效果。將一次攻擊造成的 A 傷害降級爲 L ， 
+L 傷害降級爲 B 。除非帶來此能力的效果有特殊說明，否則 B 傷害不會再被降低。</p>
+<p class="rule">傷害提升一級 ：是一個正面效果。將一次攻擊造成的 B 傷害提升爲 L ， 
+L 傷害提升爲 A 。除非帶來此能力的效果有特殊說明，否則 A 傷害不會再提升。</p>
+<p class="rule">勝利數： 在檢定對抗時，成功的一方，成功數比失敗的一方高出的數值。或者，在進行檢定時，成功數超出 DC 的數值。</p>
+<p class="rule">失敗數： 在檢定對抗時，失敗的一方，成功數比成功的一方少的數值。或者，在進行檢定時， DC 高出成功數的數值。</p>
+<p class="rule">三豁免： 指代意志豁免、反射豁免、強韌豁免三個被動檢定。這三個檢定常用作保命。</p>
+<p class="rule">接觸攻擊： 接觸攻擊一般爲包含在你的一個攻擊動作中。</p>
+<p class="rule">進行接觸攻擊檢定時，無視目標的天生防禦，盔甲防禦以及盾牌防禦。</p>
+<p class="rule">但是這並不意味着其這些防禦失效，如果要計算一些需要突破後發動的能力，諸如<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>等，如常計算你的破甲。</p>
+<p class="rule">“進行一次接觸攻擊，若成功命中，則造成XXX”，這種描寫，該次接觸攻擊如常造成傷害。 
+“進行一次接觸攻擊，若成功命中，額外造成XXX”，這種描寫，則該次接觸攻擊如常造成傷害。
+“進行一次接觸攻擊，若成功命中，並且本次攻擊不造成傷害，改爲造成XXX”，這種描寫，則本次接觸攻擊不會造成傷害。</p>
+<p class="rule">天生防禦： 藉由生物天賦的堅硬表皮，在防禦上得到的加值。天生防禦加值可以和防禦上其他加值累計，包括不限於盔甲防禦，盾牌防禦等。天生防禦可以被一次攻擊攜帶的破甲擊破。</p>
+<p class="rule">天生武器： 天生武器爲生物自帶的武裝，包括但不限於拳、腳、爪、牙、角、尾等。魔幻生物與傳說生物可能還會有翼刃、臂刃、觸手等更多天生武器。天生武器在進攻時使用 力量 + 肉搏（對應專業） 進行檢定。天生武器沒有招式適應性，天生武器在計算支線等級時，根據其天生武器等級或者人造肉搏武器（拳套）取高。</p>
+<p class="rule">對於一些用天生武器模仿的僞白刃武器，（如黑光的爪、刀、鞭，鐵之滅龍魔導書的鐵龍之劍，刀刃果實的肢體改造，倖存者血統的隨手化劍，零級法術的小刀等等），這些模仿後武器一般都有自己“分類”，此時，則根據其“分類”進行白刃檢定，以及白刃格擋，並且獲得對應的專業加值。若其沒有自己的分類，如“式發使”等，則依然視爲天生武器。</p>
+<p class="rule">除非有特殊說明，否則一般生物的拳、腳、爪子的天生武器的體積爲該生物的體積 /5 ，牙齒的體積爲該生物的體積 /50 ，尾巴的體積爲該生物的體積 /3 。</p>
+<p class="rule">多次攻擊： 多次攻擊是指在戰鬥中，角色可以用一個動作對一個目標或者多個目標進行多次攻擊的行爲，一般有以下幾種情況：</p>
+<p class="rule">對一個目標使用同一個武器（或者效果）進行多次攻擊，視爲一次攻擊：此時共享傷害上限，可以多次觸發的效果也只能觸發一次（如2次攻擊，命中後額外造成2點傷害則共計2點）。</p>
+<p class="rule">對一個目標使用同一個武器（或者效果）進行多次攻擊，視爲多次攻擊：此時每次攻擊分開計算傷害上限，可以多次觸發的效果可以反覆觸發（如2次攻擊，命中後額外造成2點傷害則共計4點）。</p>
+<p class="rule">對一個目標使用不同武器（或者效果）進行多次攻擊，視爲一次攻擊：此時共享傷害上限，並且計算每次攻擊產生的效果，由攻擊方選擇一個效果生效。（如2次攻擊，命中後額外造成2點傷害和額外造成2點魅惑點數，選擇其中一個生效）</p>
+<p class="rule">對一個目標使用不同武器（或者效果）進行多次攻擊，視爲多次攻擊：此時分開計算傷害上限，並且針對每一次的攻擊單獨計算其多次觸發的效果。</p>
+<p class="rule">當對多個目標進行多次攻擊時，將多個目標中的每個目標作爲一個目標進行計算。</p>
+<p class="rule">多次攻擊減值： 多次攻擊減值意味着一個目標在同一回合受到多次攻擊而承受的減值。</p>
+<p class="rule">目標在同一回合每受到 1 次攻擊， 則你的格擋防禦受到 1 點多次攻擊導致的防禦減值。在格擋防禦歸 0 的情況下，繼續扣除閃避防禦。閃避防禦扣光的場合，繼續扣除基礎防禦。最多將格擋防禦、閃避防禦與基礎防禦全部扣光。基礎防禦歸零的情況下，基礎防禦帶來的防禦附加成功會全部消失。</p>
+<p class="rule">一次攻擊無論是否命中、是否造成傷害，都會產生多次攻擊減值。</p>
+<p class="rule">若目標本回合沒有受到任何攻擊，然後攻擊方有多次攻擊的能力，並且分別爲多次攻擊而非一次攻擊，則目標在受到第二次攻擊時就要如常受到多次攻擊減值。</p>
+<p class="rule">屬性傷害： 屬性傷害是一種較緩合的、暫時性的效果，若沒有特殊說明，則所有屬性傷害則視爲暫時性的。每一點屬性傷害效果會使相應屬性在持續時間內視爲比真實值少 1 ，這會即時影響到與該屬性相關的所有方面。如無特別說明，屬性傷害的自然回覆速度爲每次24小時長休息可以選擇一個任意屬性回覆 1 點屬性傷害。</p>
+<p class="rule">屬性丟失 ：屬性丟失是一種永久性的對於屬性的傷害，當角色受到屬性丟失時，直接根據屬性丟失的點數，對應屬性永久減少等同於該點數的值。這會即時影響到與該屬性相關的所有方面，並且該屬性無法通過休息或者修復等方式回覆，視爲玩家從未獲得過（但是玩家因此作爲前置獲得的技能會暫時無法使用，但不會丟失，當玩家通過其他手段再度獲得屬性時，該失效能力自動獲得），若玩家在以經驗或者分數提升相應屬性（或類似）行爲時，視爲其減少後的當前基礎屬性一般支付經驗值或者分數。</p>
+<p class="rule">鄰接（相連） ：兩個目標之間的距離不超過 1 米（包括1米）。</p>
+<p class="rule">隱形 ：隱形可以讓人看不見身形，具體規則參考“偵測與定位規則”。</p>
+<p class="rule">隱形狀態下的生物攻擊獲得 4DP 環境加值，防禦獲得 4DP 環境加值。只有目標擁有可以看破你隱形（能夠精確定位你）的能力本加值無效。</p>
+<p class="rule">效果線與視野線 ：效果線的有無決定了某種效應（例如：爆炸）是否能影響目標。</p>
+<p class="rule">視野線的有無決定了兩個生物之間是否有直接的視線，一方起碼可以看到另外一方。</p>
+<p class="rule">判斷這兩條線是否存在，從一個生物佔用的空間到另一個生物佔用空間之間，不論起點和終點位置，只要能夠找到一條不會通過障礙物的直線，這兩個生物之間就有清楚的效果線和視野線。若有阻礙，但是並不影響視線（如透明牆），則視爲擁有視野線沒有效果線。若沒有阻礙，但是你處於沒有視野的狀態下（如目標隱形，你自身目盲），則視爲擁有效果線，沒有視野線。</p>
+<p class="rule">效果線與視野線決定雙方是否可以互相影響。一般而言，若沒有特殊說明，視野線和效果線缺少任何一個，則意味着雙方無法互相影響。</p>
+<p class="rule">射線 ：技能產生的光束。非火力壓制和範圍傷害帶有<span class="tref" data-t="能量武器" data-v="" role="button" tabindex="0">能量武器</span>特性的槍械類武器都是射線，一些魔法，法術，技能也是射線。</p>
+<p class="rule">爆體而亡 ：無法避免的死亡，並且再也無法復活。</p>
+<p class="rule">XX系相關檢定 ：一般而言，這種寫法指包括對應系的技能相關檢定而非屬性相關檢定。</p>
+<p class="rule">免疫X ：一般而言，免疫必須針對某一個效果生效，指針對該效果，你不會受到該效果的影響。若免疫有對抗等級，則其只能免疫該等級以下的對應效果。當你身上已有對應效果時，若你獲得免疫能力，則可以直接移除對應的所有效果。</p>
+<details class="ex"><summary>範例 2　<span class="pv">A玩家身上，20燃燒點數（來自C級技能，可以疊加…</span></summary><div class="exbody">A玩家身上，20燃燒點數（來自C級技能，可以疊加），5燃燒（來自B級物品，可以疊加），10燃燒（來自A法術，可以疊加 ）</div></details>
+<p class="rule">此時若A免疫B級燃燒點數，則其受到10點燃燒點數。</p>
+<p class="rule">此時若A免疫A級法術，則其受到25點燃燒點數。</p>
+<p class="rule">此時若A免疫火焰傷害，則其受到35點燃燒點數，但是不會受到燃燒點數帶來的火焰傷害。</p>
+<p class="rule">無甲目標 ：無甲目標指沒有穿戴任何分類爲輕甲和重甲同時該目標也沒有盔甲防禦。</p>
+<p class="rule">蛛行術 ：蛛行術是指目標可以如同走在平地上在任何固定平面上移動，無需進行攀爬檢定，直接按照陸行速度移動。</p>
+<p class="rule">自相矛盾 ：當角色擁有完全自相矛盾的能力時，以對角色不利判定。</p>
+<p class="rule">如角色擁有不會因衰老而死亡的能力，同時又擁有角色到20歲必然會死亡的能力時，則後者優先生效。</p>
+<p class="rule">解消 ：有的能力除了原本的持續時間外，還可以解消，解消只能由施展該能力的角色解消，解消視爲該能力的持續時間立即結束，解消的動作是隨時。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

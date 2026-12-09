@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>惡靈 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/ST幫助/惡靈</div>
+
+
+<p class="rule">咒怨 
+ 等 
+ 靈體</p>
+<p class="rule">十三鬼 D 級怪物 出自《十三鬼叫門》 BOSS 級</p>
+<p class="rule">力量 6 敏捷 6 耐力 - 
+ 智力 4 感知 6 決心 3 風度 3 操控 1 
+ 沉着 3</p>
+<p class="rule">運動： 5</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏： 5</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受：</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 5</p>
+<p class="rule">脅迫： 5</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏： 5</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 5</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃： 5</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：警覺 1 鋼鐵意志 5</p>
+<p class="rule">不死生物</p>
+<p class="rule">生命： 20</p>
+<p class="rule">體型： 5</p>
+<p class="rule">意志： 6</p>
+<p class="rule">先攻： 12</p>
+<p class="rule">速度： 12</p>
+<p class="rule">特性：</p>
+<p class="rule">驚嚇鬼魂：幽靈可以以一個自由動作進行，以風度 + 脅迫對抗目標的意志，若成功，目標獲得針對你的 3 點恐懼點數。</p>
+<p class="rule">死靈：獲得靈體生物特性。由於其沒有耐力值，所以針對耐力值的效果，如需強韌對抗的效果全部免疫。</p>
+<p class="rule">爲愛而滅：當一個因爲愛而死去的幽靈（第十三鬼）出現時，則十二鬼全部驅散，這並不視爲殺死。</p>
+<p class="rule">注：雖然爲 D 級怪物，但是由於其擁有靈體生物特性，所以可能會導致 PC 完全無法解決而團滅，請適當調整標準。</p>
+<p class="rule">以上爲通用模板，一共 12 只鬼，每隻獲得獨有攻擊和防禦以及特有特性：</p>
+<p class="rule">愛玩長男：</p>
+<p class="rule">體積變爲 3 ，獲得 1 點命中加值和 1 點閃避防禦。</p>
+<p class="rule">武器： 3L 匕首，擁有【 9 加骰】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性。</p>
+<p class="rule">恐懼光環：看見愛玩長男的目標無豁免獲得 3 點恐懼點數，改點數與“驚嚇鬼魂”的恐懼點數疊加。</p>
+<p class="rule">尖刺本體：每當有目標近戰攻擊對愛玩長男造成傷害時，自身受到一點穿刺物理傷害。</p>
+<p class="rule">斷頭雕塑：</p>
+<p class="rule">速度下降爲原本的一半。</p>
+<p class="rule">武器：天生武器： 4L 雙拳，擁有【 9 加骰】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>【黑暗】特性。</p>
+<p class="rule">構裝體：獲得“構裝體”特性。</p>
+<p class="rule">鐵鏈毒女： 4L 長鞭</p>
+<p class="rule">武器：獲得 4L 長鏈武器，擁有【 9 加骰】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性。</p>
+<p class="rule">褻瀆靈光：鐵鏈毒女的攻擊，防禦獲得其風度值的褻瀆加值。</p>
+<p class="rule">凋零情人：</p>
+<p class="rule">武器： 3L 的輸液架子，體積 6 ，擁有<span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span>【 9 加骰】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性。</p>
+<p class="rule">防禦：再生 2</p>
+<p class="rule">平和：凋零情人不會主動攻擊。</p>
+<p class="rule">碎裂王子：</p>
+<p class="rule">防禦：碎裂王子受到的任何傷害減半。</p>
+<p class="rule">呆滯：碎裂王子免疫異常情緒。</p>
+<p class="rule">狂暴公主：</p>
+<p class="rule">風度變爲 6</p>
+<p class="rule">攻擊： 3L 廚刀，擁有【 9 加骰】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性。</p>
+<p class="rule">魅惑：男性目標第一次看到時需要進行一個 DC 等於其風度值的意志檢定，若失敗，則獲得差值的魅惑點數</p>
+<p class="rule">朝聖者：</p>
+<p class="rule">風度變爲 8</p>
+<p class="rule">褻瀆之手：朝聖者每次命中目標，則該目標受到 1 點不可豁免可以疊加的恐懼點數。</p>
+<p class="rule">巨童與矮母：</p>
+<p class="rule">連體：其爲 2 兩隻鬼，並且當兩隻鬼處於同一場景下，其全部檢定獲得 4 點褻瀆加值。</p>
+<p class="rule">豺狼：</p>
+<p class="rule">武器： 2L 爪子，擁有【 9 加骰】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>【黑暗】特性。</p>
+<p class="rule">撕裂：其可以以一個標準動作攻擊 2 次，這兩次不視爲一次攻擊。</p>
+<p class="rule">寒冷：任何 10 米內的目標，均會受到 1 點不可避免的寒冷傷害，每輪一次</p>
+<p class="rule">大榔頭：</p>
+<p class="rule">體積變爲 7 ，如常進行體積調整 
+ 武器： 6L 大錘，擁有<span class="tref" data-t="破甲" data-v="4" role="button" tabindex="0">破甲 4</span>【 9 加骰】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，目標體積每比 8 小 1 ，則攻擊受到 1DP 減值，獲得 1 點附加成功。</p>
+<p class="rule">暴力軍官：</p>
+<p class="rule">勝利屬性全部變爲 8</p>
+<p class="rule">屠夫：每殺死一個目標，則暴力軍官接下來的攻擊檢定獲得 +1DP 士氣加值，持續一場影片。</p>
+<p class="rule">攝魂怪 C 級怪物 
+出自《哈利波特 3 》</p>
+<p class="rule">力量 - 敏捷 - 耐力 6 智力 11 
+ 感知 11 決心 6 風度 3 
+ 操控 3 沉着 6</p>
+<p class="rule">運動：</p>
+<p class="rule">學識： 3</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏：</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 3</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 5</p>
+<p class="rule">脅迫： 8</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：3</p>
+<p class="rule">躲藏： 5</p>
+<p class="rule">神祕學： 8 （死靈 幻象）</p>
+<p class="rule">掩飾：3</p>
+<p class="rule">求生： 8 （追蹤）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">靈體生物特性</p>
+<p class="rule">生命： 12</p>
+<p class="rule">體型： 5</p>
+<p class="rule">意志： 14</p>
+<p class="rule">先攻： 7</p>
+<p class="rule">速度： 60 米單移動完美飛行</p>
+<p class="rule">攻擊：</p>
+<p class="rule">攝魂怪沒有任何物理攻擊方式</p>
+<p class="rule">防禦：無</p>
+<p class="rule">攝魂怪沒有物理防禦</p>
+<p class="rule">特性：</p>
+<p class="rule">特殊感官：攝魂怪是瞎子，任何針對視覺的效果攝魂怪免疫，同時，攝魂怪擁有盲感，並且在以嗅覺進行追蹤，搜索的檢定上獲得 +6DP 無名加值。</p>
+<p class="rule">吸取快樂：以一個標準動作，攝魂怪會吸取當前目標的快樂，雙方以意志檢定，若攝魂怪勝利，則每勝出 2 點，目標減少 1 點亢奮點數，若目標沒有亢奮點數，則改爲獲得 1 點沮喪點數，該點數可以通過攝魂怪的能力無限疊加。同時，若攝魂怪造成的沮喪點數到達重度，則目標會定身，多個攝魂怪的沮喪點數不會疊加，只會計算最高者。</p>
+<p class="rule">凡人勿見：雖然擁有靈體生物特性，但是目標只有擁有超自然能力（包括能量池，血統，稱號等）就可以看到攝魂怪。</p>
+<p class="rule">屬性缺失：由於攝魂怪沒有力量與敏捷，所以攝魂怪無法正常影響現世的一起，並且免疫針對力量和敏捷的屬性傷害和屬性丟失，以及針對力量和敏捷屬性的不良狀態和效果。 ===========================================================================================================</p>
+<p class="rule">女巫 C 級怪物 
+出自《黑暗降臨》 BOSS 級</p>
+<p class="rule">力量 6 敏捷 6 耐力 - 智力 4 
+ 感知 6 決心 11 風度 11 
+ 操控 1 沉着 6</p>
+<p class="rule">運動： 5 （全專業）</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏： 5 （全專業）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受：</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 5 （全專業）</p>
+<p class="rule">脅迫：</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏： 5 （全專業）</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 5 （全專業）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：精通先攻 3 ，警覺 3 ，鋼鐵意志 5</p>
+<p class="rule">C 級 BOSS 模板，不死生物，靈體生物</p>
+<p class="rule">生命： 40</p>
+<p class="rule">體型： 5</p>
+<p class="rule">意志： 20</p>
+<p class="rule">先攻： 18</p>
+<p class="rule">速度： 17</p>
+<p class="rule">攻擊：</p>
+<p class="rule">天生武器： 5L 天生武器，，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>【黑暗】特性</p>
+<p class="rule">防禦：</p>
+<p class="rule">快速醫療 8</p>
+<p class="rule">特性：</p>
+<p class="rule">褻瀆靈氣：女巫的攻擊，防禦獲得相當於其風度值的褻瀆加值。</p>
+<p class="rule">獵殺目標：任何看到女巫目光的目標均需要與女巫進行意志對抗，失敗的話則被女巫視爲獵殺目標，在與獵殺目標的任何檢定上（包括但不限於攻擊、防禦、三豁免及對抗）均獲得等於女巫意志值的無名加值。</p>
+<p class="rule">死靈：獲得靈體生物特性。由於其沒有耐力值，所以針對耐力值的效果，如需強韌對抗的效果全部免疫。</p>
+<p class="rule">吵鬧鬼 D 級怪物 
+出自《鬼玩人》</p>
+<p class="rule">力量 - 敏捷 4 耐力 - 智力 2 
+ 感知 4 決心 6 風度 4 
+ 操控 1 沉着 6</p>
+<p class="rule">運動：</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏：</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受：</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 5 （搜索）</p>
+<p class="rule">脅迫：</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏：</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 5 （強韌 追蹤）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：精通先攻 3 ，警覺 3 ，鋼鐵意志 5</p>
+<p class="rule">黑暗生物，不死生物，靈體生物</p>
+<p class="rule">生命： 20</p>
+<p class="rule">體型： 5</p>
+<p class="rule">意志： 14</p>
+<p class="rule">先攻： 16</p>
+<p class="rule">速度：單移動 10 米的完美飛行</p>
+<p class="rule">攻擊：</p>
+<p class="rule">天生武器： 4L 天生武器，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性，吵鬧鬼以敏捷作爲攻擊檢定。</p>
+<p class="rule">防禦：</p>
+<p class="rule">特性：</p>
+<p class="rule">附體：吵鬧鬼可以以一個整輪動作與目標進行意志對抗，若目標失敗則被吵鬧鬼控制，相當於奴役術，此時吵鬧鬼附身在目標身上，這是一個心靈效果。</p>
+<p class="rule">褻瀆靈氣：女巫的攻擊，防禦獲得相當於其風度值的褻瀆加值。</p>
+<p class="rule">注：雖然爲 D 級怪物，但是由於其擁有靈體生物以及附體特性，所以可能會導致 PC 完全無法解決而團滅，請適當調整標準。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

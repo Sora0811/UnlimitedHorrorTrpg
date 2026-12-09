@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>造物規則 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/特殊規則部分/造物規則</div>
+
+
+<p class="rule">使用文獻與自制科技物品規則（本規則爲選開）</p>
+<p class="rule">關於自制物品的規則：</p>
+<p class="rule">你可以製作物品或者維修物品。你必須知道如何製作，且在相關的技能上受過訓練。製作所需的場地若現實中存在或可以達到，則你可以在自己的房間中具現化。如果製作物品需要現實中不存在，或現實技術水平無法達到的工具和設施（例如腦電波讀取儀或納米級自律性二足行走機器人），則你需要在主神空間兌換這些物品。 
+ 你必須在主神空間兌換材料，有特別價格的材料視爲已註明，未特別註明價格的材料視爲已包括在製作物品的基本需要中。</p>
+<p class="rule">PC 可以自行製造標註爲【科技本質】的物品，這類物品在【科技無效】影片中無法使用。（有關本質請查詢最後一章相關內容）。 
+ 若有某些特殊的能力，則 PC 可以自行製造標註爲【魔幻本質】的物品。 
+PC 無法自制【特異本質】的物品，除非有特殊說明。 
+PC 無法自制可以升級的物品，除非有特殊說明。</p>
+<p class="rule">當製造的物品爲無支線時，其判斷解讀和製造DC時，支線等級相當於D級物品。</p>
+<p class="rule">自制物品和修復物品的步驟： 
+ 
+ 1. 得到圖紙。 
+ 
+ 玩家必須先得到圖紙纔可以進行解讀，一般情況下，遊戲中提供兩種方法以供玩家得到圖紙： 
+1. 在恐怖片中通過冒險所得。如《生化危機》中的 T 病毒合成文件，或者《侏羅紀世界》中恐龍的基因合成文件。 
+2. 
+ 通過主神兌換，通過主神只能兌換主神允許兌換物品的該物品的對應圖紙。價格爲物品的【支線等級 × 分數 /100 】點獎勵點數，無須支線，向上取整。 
+ 
+ 2. 解讀圖紙。</p>
+<p class="rule">動作：這是一個週期性檢定，週期爲一小時，這意味着只要你潛心研究，則一定可以獲得成功。 
+ 
+ 使用：解讀科學圖紙，研究文件的信息。 
+ 
+ 這需要智力 + 科學（對應專業）檢定。並且在檢定的過程中，你只要研讀一個小時，則必須進行一個 DC 爲 2 的決心檢定，若失敗，則每點差值會讓你接下來的研讀檢定失去 1DP ，並且該 DC 你每連續研讀一個小時則增加 1 點。消除懲罰和 DC 需要你休息 8 小時。 
+ 解讀圖紙的 DC 等於【物品的圖紙價格】或【物品的支線等級 ×5 （向上取整）】取較高者。 
+ 一個物品的文書解讀只需要進行一次。 
+ 
+ 同時，解讀文件需要你具備一定的前提條件，一下列舉一些前提：</p>
+<p class="rule">圖紙級別</p>
+<p class="rule">屬性要求</p>
+<p class="rule">技能要求</p>
+<p class="rule">關鍵專業要求</p>
+<p class="rule">無支線</p>
+<p class="rule">智力 5</p>
+<p class="rule">科學技能 4 級</p>
+<p class="rule">1 個對應關鍵專業</p>
+<p class="rule">D 級</p>
+<p class="rule">智力 7</p>
+<p class="rule">科學技能 6 級</p>
+<p class="rule">2 個對應關鍵專業</p>
+<p class="rule">C 級</p>
+<p class="rule">智力 10</p>
+<p class="rule">科學技能 8 級</p>
+<p class="rule">4 個對應關鍵專業</p>
+<p class="rule">B 級</p>
+<p class="rule">智力 14</p>
+<p class="rule">科學技能 10 級</p>
+<p class="rule">6 個對應關鍵專業</p>
+<p class="rule">A 級</p>
+<p class="rule">智力 19</p>
+<p class="rule">科學技能 13 級</p>
+<p class="rule">8 個對應關鍵專業</p>
+<p class="rule">S 級</p>
+<p class="rule">不可製造</p>
+<p class="rule">不可製造</p>
+<p class="rule">不可製造</p>
+<p class="rule">注：雙支線圖紙視爲當前級別 +0.5 。</p>
+<p class="rule">以下是我們列舉了一些科學相關的關鍵專業， ST 可根據實際情況進行增加和修改： 
+ 經典物理：又名：物理。解讀圖紙必須需要。 
+ 光學：特定的光譜學。 
+ 力學：特定的力學，包括浮力，重力，引力等。 
+ 量子物理：研究微觀的物理學。 
+ 化學：研究物質的組成，結構，變化，用途等。 
+ 生物學：研究生物的種類，結構，行爲，功能，起源等。 
+ 數學：研究數量，結構，變化等概念的學科。 
+ 解讀圖紙：參考“解讀圖紙”專業。</p>
+<p class="rule">這些科學專業習得之後在對應的知識檢定也會獲得好處。 
+ 一般而言我們建議，可以根據物品的對應能力規定某些專業的使用，範例： 
+ 如一個物品可以造成力場傷害，或者提供力場防禦，則解讀圖紙則要求“力場專業”。 
+ 如一個物品可以造成能量傷害，或者具備能量抗力，則解讀圖紙則要求“能源學”。 
+ 如一個物品是由金屬製造的，則解讀圖紙要求“冶金”。 
+ 以上具體問題由 ST 判斷，並且本條規則只適用於科技本質的造物。</p>
+<p class="rule">備註：若製作的目標爲魔幻本質，則需要將上述規則中的“科學”換爲“神祕學”即可。神祕學相關的關鍵技能可以參考“神祕學”技能說明。</p>
+<p class="rule">備註：將圖紙解讀完畢，也稱之爲解析。</p>
+<p class="rule">3. 
+ 準備機牀。</p>
+<p class="rule">任何維修以及製造皆需要對應的輔助設備（工具），原支線等級 C 及以上的物品，在製造時需要額外的加工組合設備，這些加工設備視爲功能齊全的輔助裝置，比如納米機器人羣或高性能數控機牀等等，可以適用於所有同級物品的製造，並且同樣屬於科技本質，並且高等級的輔助裝置可以向下兼容低等級的輔助裝置。</p>
+<p class="rule">製造和維修 D 級物品的輔助設備在主神空間中視爲免費，其需要無支線工具。 
+ 製造和維修 C 級物品的輔助設備兌換價格爲 D+500 點 
+ 製造和維修 B 級物品的輔助設備兌換價格爲 C+1000 點 
+ 製造和維修 A 級物品的輔助設備兌換價格爲 B+2000 點 
+ 特殊：這些輔助設備也可以製造。</p>
+<p class="rule">但是魔幻本質和科技本質所需要的是兩套設備，也就是說，如果你想製作科技本質的物品則需要一套，再想製造魔幻本質需要再來一套魔幻本質的，雙方無法混用。</p>
+<p class="rule">4. 購買零件和材料。</p>
+<p class="rule">如果用主 神空間兌換零件進行製造，則價格爲原本的 1/3 ，支線要求降低一個等級（如果是 D 級支線的物品，拆成實際上並不存在的 E 級支線處理， E 級支線只能用於兌換 D 級物品的材料）。比如高斯手槍需要的材料爲 E+33 分，電磁盾需要的材料爲 E+500 分。</p>
+<p class="rule">如果用主神空間兌換零件進行維修，則無需支線，將其分數 / 載具結構值，結果向上取整。每修復 1 點結構值則損耗對應的分數。</p>
+<p class="rule">5. 製造與修復</p>
+<p class="rule">製造： 
+ 你必須用主神提供的主要零件，加上自己製造的一部分零件，組合出最終的成品。 
+ 
+ 這一步驟需要做智力 + 相關手藝檢定，這是個週期檢定，週期爲一天。 DC 爲支線等級 × 分數 /100 ，向上取整。 
+ 你必須擁有對應的手藝專業纔可以進行檢定，否則無法檢定，製作對應物品所需的手藝專業請參考“手藝”技能說明。</p>
+<p class="rule">對於無支線且 DC 不到 1 的物品可以在一天中製造多件 , 需要的總分數相加，直到 DC 達到 1 。</p>
+<p class="rule">修復：</p>
+<p class="rule">你必須用主神提供的主要零件，加上自己製造的一部分零件，才能修復物品。</p>
+<p class="rule">這一步驟需要做智力 + 相關手藝檢定，這是個週期檢定，週期爲 1 小時。每當成功數到達其硬度，則恢復 1 點結構值。</p>
+<p class="rule">並且你所要修復的物品，你必須已經解讀其圖紙，並且相關屬性和技能滿足製造該物品的條件。</p>
+<p class="rule">丹道和仙工製造 
+ 
+ 煉丹規則只適用於分類：丹藥的物品。所有雙支線的丹藥除了購買圖紙和材料時都視爲單支線處理。 
+ 仙工規則只適用於分類：法寶的物品。所有雙支線的法寶除了購買圖紙和材料時都視爲單支線處理。 
+ 
+ 丹道與仙工的前提要求與“魔幻造物”相同，神祕學上的專業必須擁有 “ 道術 ” 。 
+ 製作丹道和仙工的手藝子項必須爲“手藝 - 丹道”與“手藝 - 仙工”。 
+ 這兩個手藝子項只有通過某些特殊能力纔可以獲得。 
+ 
+ 丹道和仙工的煉製時間爲：無支線： 3 天， D 級： 7 天， C 級 18 天， B 級 36 天， A 級 47 天， S 級 81 天。 
+ 需要注意的是，丹道和仙工必須在對應的時間之內將製造的成功數達到規定的製造 DC ，若時間到達成功數未到，則視爲失敗，材料和投入的時間不返還。 
+ 同時從凝結開始進行煉丹制器的單位將不能和丹爐分開，不然凝結階段直接失敗。 
+ 
+ 同時煉丹制器同樣需要機牀（爐鼎之類），這些東西的要求與科技造物相同。 
+ 並且這些機牀等同於魔幻造物時需要的機牀，這意味着如果你已經購買了魔幻造物時的機牀，煉丹制器時你無需再度購買，反之亦然。 
+ 
+ 煉丹的步驟分爲：理解、凝結、淬火，收穫。 
+ 其中理解和開爐不消耗時間，凝丹佔據全部的時間，如果煉丹需要時間爲單數則淬火單獨最後佔據 1 天。 
+ 
+ 理解：如同科技造物一樣，煉丹制器也需要知道丹藥法寶的構成和材料。所以需要購買對應的圖紙，規則如同科技造物，科學變爲神祕學，科學對應的專業變爲神祕學上的對應專業。 
+ 
+ 凝結：如同科技造物一般，對應手藝上的專業變爲手藝 - 丹道或者手藝 - 仙工。 
+ 需要注意的是，與科技造物不同的是，丹道仙工必須在限定的時間之內完成纔可以。 
+ 需要注意的是，若煉丹制器如同科技造物一般失敗了，則進行一個 1D10 的檢定，若結果爲 1 ，則丹爐爆炸，這意味着你的對應機牀永久失去，並且丹爐爆炸會造成範圍爲半徑丹爐支線等級 ×10 米，造成 5+ 丹爐支線等級* 5 的範圍嚴重傷害，反射豁免。 
+ 
+ 收穫：如同科技造物一般，你獲得對應的丹藥或者法寶。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

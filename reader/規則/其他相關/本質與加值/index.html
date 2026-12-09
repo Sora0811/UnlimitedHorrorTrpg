@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本質與加值 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/其他相關/本質與加值</div>
+
+
+<p class="rule">本質與加值類型</p>
+<p class="rule">本質</p>
+<p class="rule">本質代表了一種狀態、能力或效用的根本來源。視情況而定，有些環境或效果會壓制具有特定本質的效果或能力。</p>
+<p class="rule">所有兌換都具有以下四種本質之一：自然、科技、特異、魔幻。</p>
+<p class="rule">自然本質</p>
+<p class="rule">具有 “ 自然 ” 這一本質作爲描述的事物是現實中天然所具有、或是經過少量人工加工，不需要電氣化設備參與，只憑簡單的隨手工具即可再現的事物。</p>
+<p class="rule">絕大多數被描述爲 “ 自然 ” 的事物都擁有在現實中可以理解、推測或實現的應對方法。例如，自然的毒素效果，時常可以用草藥或偏方來解除。</p>
+<p class="rule">至少在理論上，輪迴小隊成員可以在自己的個人空間內生成自然的物品、事物或效果，但如果它們以非天然的方式存在，則會依其自然規律而枯萎消蝕。</p>
+<p class="rule">自然描述的範例包括蛇毒、礦物毒、草藥、動物的低光視覺能力等。</p>
+<p class="rule">在科技無效的影片中，具有自然本質的物品不會失去效用 
+。（雖然驅動兵器和現代槍械會失去效用，但普通刀劍不會，雖然汽車無法開動，但是自行車仍能行駛）</p>
+<p class="rule">科技本質</p>
+<p class="rule">具有 “ 科技 ” 這一本質作爲描述的事物是藉助科學技術所構成、可以達成某種效果的工具或消耗品，它們可以被完全或部分地以科學理論進行解釋。擁有這一本質的必然是某種物品，可以是工具或者消耗品。</p>
+<p class="rule">某些效果可以使具有 “ 科技 ” 描述的工具失去效果，如血族能力 “ 科技物品無效 ” ，有時這一效果不會使工具完全失效，而是使其效用退化到較低技術含量的同類物品的水準。例如，動力裝甲會變得如同歌特甲一般。</p>
+<p class="rule">至少在理論上，輪迴小隊成員可以自行製作具有 “ 科技 ” 描述的物品，但其中大多數物品需要深厚的理論積累和大量的精加工技術，並且需要大量人手進行流水線作業。因此，輪迴小隊成員若要進行製作，則必須擁有遠遠超出常人的知識基礎、技巧和工具。</p>
+<p class="rule">科技描述的範例包括了所有現實中常見的工具，以及快速傷藥、解毒劑、未來槍械、人機改造、提純毒品、 T 病毒等。</p>
+<p class="rule">注意：某些能力具有一個科技性的背景或成因，但其本質並不是科技。例如綠巨人的變身。</p>
+<p class="rule">在科技無效的影片中，科技物品無法正常的使用。（高達也許無法啓動，槍械會卡殼，快速傷藥也無法再發揮醫療效果。）</p>
+<p class="rule">魔幻本質</p>
+<p class="rule">具有 “ 魔幻 ” 這一本質作爲描述的事物是具有魔法、奇幻、靈異、仙俠或玄幻背景的，它自有一套說法，完全脫離現實。但是不管怎麼脫離我們的世界的現實，魔幻本質的物品依然，而且必須有一套自洽的理論可以解釋其工作原理，比如天地靈氣、以太等等。</p>
+<p class="rule">某些效果可以壓制或解除一些具有魔幻描述的效果。例如， “ 火淨詛咒 ” 這一魔法可以解除詛咒效果。</p>
+<p class="rule">絕大多數具有 “ 魔幻 ” 描述的事物需要向主神購買，但某些具有此描述的能力可以在輪迴小隊成員滿足一定前提的情況下自行修煉。</p>
+<p class="rule">魔幻描述的範例中包括了魔導書、肌肉支配者、血族異能、化性應身等。</p>
+<p class="rule">鑑於科技本質具有“可以被製造”的優勢，從平衡性角度出發，規則並不支持影片具有類似“魔幻無效”的特質。</p>
+<p class="rule">所有魔幻本質的視爲超自然本質。</p>
+<p class="rule">特異本質</p>
+<p class="rule">具有 “ 特異 ” 這一本質作爲描述的事物往往是無論科學還是魔幻都難以解釋的事物；它們大多數都不符合一般觀念中魔法或法術的定義。這些事物既有違科學，又並非魔幻。某些古老的、或極度科幻的技能是特異的。</p>
+<p class="rule">絕大多數具有 “ 特異 ” 描述的事物需要向主神購買，但某些具有此描述的能力可以在輪迴小隊成員滿足一定前提的情況下自行修煉。</p>
+<p class="rule">特異描述的範例包括了蟲族義肢、變種人、綠巨人變身、異型的酸性血液、變種人能力、原力、內力、強者境界、超級機器人改造等。</p>
+<p class="rule">注意：某些能力可以用特異的能量池或能力來支持，但其本身是魔幻本質的。例如小天星劍。</p>
+<p class="rule">具有特異本質的物品無法如同科技物品般被製造，即使它可能存在一些科技原理，它同樣不會在科技無效影片中無法使用。</p>
+<p class="rule">所有特異本質的視爲超自然本質。</p>
+<p class="rule">本質的改變</p>
+<p class="rule">某些效果會使得某事物由一種本質變爲另一種。在這種情況下，它失去原先的本質，並獲得新的。例如， “ 化性應身 ” 可以用魔幻的手段將一件科技工具與生物體融合，這使得該工具失去 “ 科技 ” 的本質，而獲得 “ 魔幻 ” 的本質。</p>
+<p class="rule">加值，減值，及其類型</p>
+<p class="rule">加值：</p>
+<p class="rule">部分主神的強化可以爲人物提供數據上的加值，每一個加值都擁有它自己的類型。除非特別說明，否則當你在一個項目（例如屬性、技能判定、特殊能力判定）上獲得的多個同類型的加值不會相加，而是取最高者生效。當你在多方面都受到多個同類型的加值時，將它們分別計算。</p>
+<p class="rule">加值的寫法一般爲獲得，增加，再增加，額外獲得，額外增加，再額外獲得，再額外增加等寫法。</p>
+<p class="rule">在這種寫法中，只有第一種是不可疊加的，其餘都是可以疊加的，哪怕其來源不同。</p>
+<p class="rule">來源相同的同類型加值是可以互相疊加的，哪怕寫法爲“獲得”。</p>
+<details class="ex"><summary>範例 1　<span class="pv">血統D級攻擊檢定獲得3DP內在加值，血統C級攻擊…</span></summary><div class="exbody">血統D級攻擊檢定獲得3DP內在加值，血統C級攻擊檢定獲得6DP內在加值，此時總計加值爲9DP。</div></details>
+<p class="rule">這種情況下，只有本身作爲同一來源，如血統本身，改造本身，瞳術本身，稱號本身。 其對應下的物品，技能樹等不作爲同一來源。</p>
+<details class="ex"><summary>範例 2　<span class="pv">血統D級攻擊檢定獲得3DP內在加值，同血統技能樹…</span></summary><div class="exbody">血統D級攻擊檢定獲得3DP內在加值，同血統技能樹獲得6DP內在加值，此時總加值爲6DP。</div></details>
+<p class="rule">加值分爲判定 DP 加值和屬性加值兩種，這兩種加值視爲不同的兩類，因此可以疊加同名加值。</p>
+<details class="ex"><summary>範例 3　<span class="pv">技能 A 提供人物 在力量上 2 點 增強加值，…</span></summary><div class="exbody">技能 A 提供人物 在力量上 2 點 增強加值，技能 B 提供人物在力量相關的檢定上 2DP 的增強加值，人物可以同時獲得 4DP ，兩者均爲增強加值。在此之外，如果在力量上獲得的加值使力量屬性獲得了額外的傳奇力量，那麼新獲得的傳奇力量也生效。</div></details>
+<p class="rule">爲了同一個判定而獲得同類型的加值，雖然不在一個項目但是也無法疊加。</p>
+<details class="ex"><summary>範例 4　<span class="pv">技能 A 提供人物力量檢定上 2DP 的增強加值…</span></summary><div class="exbody">技能 A 提供人物力量檢定上 2DP 的增強加值，技能 B 提供人物武器 2DP 增強 DP 加值，此時人物進行攻擊檢定，使用力量 + 白刃 + 武器傷害進行檢定，則只會獲得 2DP 加值。</div></details>
+<p class="rule">屬性加值如果沒有特殊說明是可以帶來對應的傳奇屬性的。</p>
+<p class="rule">而屬性上的附加成功效果只會在對應判定上帶來對應的效果，無法生效於其他方面。</p>
+<details class="ex"><summary>範例 5　<span class="pv">比如耐力獲得 5 點增強加值，那麼玩家會多 5 …</span></summary><div class="exbody">比如耐力獲得 5 點增強加值，那麼玩家會多 5 點生命，並且獲得 1 點傳奇耐力，從而在耐力相關的檢定中獲得 1 個額外的附加成功，並且依照傳奇耐力額外獲得生命值。</div></details>
+<details class="ex"><summary>範例 6　<span class="pv">如果獲得 1 點耐力附加成功，則玩家在進行強韌之…</span></summary><div class="exbody">如果獲得 1 點耐力附加成功，則玩家在進行強韌之類的判定上會額外獲得 1 個 附加成功，而無法獲得傳奇耐力。</div></details>
+<p class="rule">減值：</p>
+<p class="rule">減值是一種特殊情況，不良狀態會產生減值，另一些能力可以爲人物造成減值。有些血統或特殊能力會使被強化者在某一方面產生減值。部分減值也可以應用加值的類型，當同類型的加值和減值同時存在時，用以下辦法處理：</p>
+<p class="rule">取數值最大的加值和數值最大的減值，它們同時生效。</p>
+<p class="rule">加值還有永久加值和臨時加值的區分。</p>
+<p class="rule">永久加值爲你永久得到的加值，這些加值沒有持續時間。</p>
+<p class="rule">臨時加值時你通過某一種能力獲得的加值，這些加值擁有持續時間，需要注意的是，哪怕持續時間爲 n/a 或者直至解消，這也是有持續時間的。</p>
+<p class="rule">BUFF ：</p>
+<p class="rule">所有來源相同的 BUFF 類效果針對同一目標或者同一區域同一時間只能生效一個，一般來說，高級會覆蓋低級的，同級別的話，新的會覆蓋舊的。若沒有特殊說明，則 DEBUFF 也無法疊加，包括其帶來的不良點數等效果。</p>
+<details class="ex"><summary>範例 7　<span class="pv">某一個資源帶來的是完美加值，雖然完美加值可以疊加…</span></summary><div class="exbody">某一個資源帶來的是完美加值，雖然完美加值可以疊加，但是一個目標不可能受到 2 個該資源帶來的效果。</div></details>
+<details class="ex"><summary>範例 8　<span class="pv">庚金神風的範圍改造風速的效果，這是一個區域性的 …</span></summary><div class="exbody">庚金神風的範圍改造風速的效果，這是一個區域性的 BUFF ，所以無法自我疊加。除非有其他的改變風速的能力，否則其最多改變 1 級。</div></details>
+<p class="rule">內在：</p>
+<p class="rule">內在加值是一類由於人物的本身發生改變而產生的加值。屬於同一強化樹的不同等級的各個項目，其帶來的內在加值相互疊加；例如， D 級狼人血統和 C 級狼人血統的加值疊加。除此之外，內在加值不疊加。</p>
+<p class="rule">血統、改造、瞳術帶來加值若沒有特殊說明都是內在加值。</p>
+<p class="rule">修行：</p>
+<p class="rule">修行加值是指人物修習某種技能或能力而獲得的加值。屬於同一強化樹的各個項目，其修行加值相互疊加。除此之外，修行加值不疊加。</p>
+<p class="rule">增強</p>
+<p class="rule">增強加值可能是各種因素帶來，一般加在某種屬性、一類判定，或者一個較小的項目上，它意味着某種因素使你的一個方面被單純地強化了。增強加值視爲被它強化的項目的一部分</p>
+<p class="rule">增強加值不會疊加。</p>
+<p class="rule">器械 / 助動</p>
+<p class="rule">器械加值一般由某種工具帶來，加在某種技能判定上，它意味着這件工具設計合理易用、功能強大，非常稱手。相對的，當一件工具不稱手時，你會受到器械減值。</p>
+<p class="rule">器械加值不會疊加，但是器械減值可以無限疊加。</p>
+<p class="rule">速度</p>
+<p class="rule">速度加值一般是因爲你速度過快帶來的效果，一般加在生理系檢定以及防禦上。</p>
+<p class="rule">速度加值不會疊加，但是速度減值可以無限疊加。</p>
+<p class="rule">士氣</p>
+<p class="rule">士氣加值可能加在任何項目上，它反映了調動人物情緒的效果。士氣加值和減值都是影響心靈的效果，士氣減值是影響心靈的負面效果。</p>
+<p class="rule">由於無心智的單位免疫影響心靈效果，所以無心智的單位同樣免疫士氣加值和減值。</p>
+<p class="rule">士氣加值和減值都不會疊加。</p>
+<p class="rule">表現</p>
+<p class="rule">表現加值通常來源與你出色的表現，它一般會給你提供某些技能的加值，或者防禦上的加值，這意味着你出色的表現。</p>
+<p class="rule">表現加值不會疊加。</p>
+<p class="rule">招式</p>
+<p class="rule">招式加值一般加在攻擊、防禦或其他戰鬥相關的項目上，由你使用或維持的特殊能力帶來。</p>
+<p class="rule">招式加值不會疊加。</p>
+<p class="rule">基礎防禦</p>
+<p class="rule">基礎防禦一般是指角色對攻擊的基礎反應，它意味着你招架，閃避。</p>
+<p class="rule">與其他加值不同，基礎防禦都是可以疊加的。</p>
+<p class="rule">閃避</p>
+<p class="rule">閃避加值一般加在防禦或對抗範圍效果的判定上，它意味着你靈活地左右躲閃。</p>
+<p class="rule">與其他加值不同，閃避加值和閃避減值都是可以疊加的。</p>
+<p class="rule">由於一些歷史原因，在本書中，閃避防禦和閃避加值指的是同一種加值，因爲閃避只會加在防禦上，所以防禦上的閃避加值有可能會簡寫變成“閃避防禦”。</p>
+<p class="rule">天生防禦</p>
+<p class="rule">天生防禦只會加在防禦上，它意味着你的皮膚厚重、肌肉堅硬或骨骼堅不可摧。</p>
+<p class="rule">當你獲得天生防禦時一般有兩種寫法，若寫法爲增加 X 點天生防禦，則該天生防禦可以疊加。若寫法爲獲得 X 點天生防禦，則該天生防禦無法疊加。</p>
+<p class="rule">盔甲防禦</p>
+<p class="rule">盔甲防禦只會加在防禦上，它意味着你穿着防護性的護具。</p>
+<p class="rule">盔甲防禦不會疊加。</p>
+<p class="rule">盾牌防禦</p>
+<p class="rule">盾牌防禦只會加在防禦上，它意味着你使用盾牌或者類似武器進行格擋。</p>
+<p class="rule">盾牌防禦不會疊加。</p>
+<p class="rule">洞察</p>
+<p class="rule">洞察加值一般加在防禦或某種判定上，它意味着你擁有卓越的觀察力，可以看透困難之所在並加以避免。</p>
+<p class="rule">當你獲得洞察加值時一般有兩種寫法，若寫法爲增加 X 點洞察加值，則該洞察加值可以疊加。若寫法爲獲得 X 點洞察加值，則該洞察加值無法疊加。</p>
+<p class="rule">格擋</p>
+<p class="rule">格擋防禦只會加在防禦上，它意味着你利用武器或自己的雙手擋開敵人的攻擊。</p>
+<p class="rule">當你獲得格擋防禦時一般有兩種寫法，若寫法爲增加 X 點格擋防禦，則該格擋防禦可以疊加。若寫法爲獲得 X 點格擋防禦，則該格擋防禦無法疊加。</p>
+<p class="rule">環境</p>
+<p class="rule">環境加值一般加在防禦或某種判定上，它意味着一個有利或不利的外部條件。</p>
+<p class="rule">環境加值不會疊加，但是環境減值可以無限疊加。</p>
+<p class="rule">幸運 / 機運</p>
+<p class="rule">幸運加值可能加在任何項目上，它意味着老天站在你這邊。</p>
+<p class="rule">幸運加值不會疊加。</p>
+<p class="rule">力場</p>
+<p class="rule">力場加值一般加在防禦或某種判定上，它意味着有一個力場效果正在輔助你的某一方面。</p>
+<p class="rule">力場加值不會疊加。</p>
+<p class="rule">能量</p>
+<p class="rule">能量加值一般加在防禦或攻擊上，這意味着你的攻擊或者防禦有能量加持，威力更大。</p>
+<p class="rule">能量加值不會疊加。</p>
+<p class="rule">偏斜</p>
+<p class="rule">偏斜加值一般加在防禦和對抗範圍效果的判定上，它意味着攻擊或敵意物質會部分地與你的身體錯開，這有可能是因爲你的身體並不在它看起來的位置，也可能是空間扭曲。</p>
+<p class="rule">偏斜加值不會疊加。</p>
+<p class="rule">神聖</p>
+<p class="rule">神聖可能加在任何項目上，神聖加值代表了對善神、道德、愛等理念的崇信。</p>
+<p class="rule">神聖加值不會疊加。</p>
+<p class="rule">褻瀆</p>
+<p class="rule">褻瀆可能加在任何項目上，褻瀆加值代表了惡魔信仰、從罪惡中獲取力量、血腥祭儀等 
+。</p>
+<p class="rule">褻瀆加值不會疊加。</p>
+<p class="rule">掩蔽</p>
+<p class="rule">掩蔽加值可能會加在防禦和對抗範圍效果的判定上，當然其必須單獨說明是加在防禦還是對抗範圍效果上，若沒有特殊說明，則一般是指防禦，它意味着某些物品擋在你與危險之間。</p>
+<p class="rule">掩蔽加值不會疊加。</p>
+<p class="rule">無名</p>
+<p class="rule">某些特殊能力或裝備並沒有聲明加值類型，這些加值我們稱之爲無名加值。</p>
+<p class="rule">無名加值無法疊加。</p>
+<p class="rule">專業</p>
+<p class="rule">專業加值由你所學習的 “ 專業 ” 帶來，加在專業對應的技能判定上。它意味着你對某一類工作得心應手。</p>
+<p class="rule">專業加值除非有特殊說明，否則不會疊加。</p>
+<p class="rule">專長</p>
+<p class="rule">專長加值由你所學習的 “專長” 帶來，加在某些技能或者特殊事件的判定上。它意味着你在這件事上非常擅長。</p>
+<p class="rule">專長加值除非有特殊說明，否則不會疊加。</p>
+<p class="rule">體積</p>
+<p class="rule">體積加值是由你體積改變帶來的加值或者減值。</p>
+<p class="rule">無論改變體積的能力來源是否相同，體積的改變一般都會帶來這些加值和減值。</p>
+<p class="rule">這些加值和減值都可以疊加。</p>
+<p class="rule">表演</p>
+<p class="rule">表演加值爲一個特殊加值，該加值爲 PC 在三次元進行無與倫比的表演獲得的加值，這意味着 PC 三次元的舉動打動了 ST 。</p>
+<p class="rule">表演加值也可以與任何加值類型疊加，包括與其他表演加值疊加，哪怕來源不同，甚至爲同一個檢定都可以疊加，這代表着 ST 對你的認可。</p>
+<p class="rule">完美</p>
+<p class="rule">本規則特殊的加值類型，這代表着你無與倫比的決心以及該加值的來源無與倫比。</p>
+<p class="rule">完美加值類可以與任何加值類型疊加，包括與其他完美加值疊加，哪怕來源不同，甚至爲同一個檢定都可以疊加。</p>
+<p class="rule">加值總是被歸類於以上分類中的一種。</p>
+<p class="rule">加值的疊加情況：
+同一來源相同的加值：如D級血統和C級血統，此時它們是同一來源，此時它們之間的加值是默認疊加的。除非它們的加值上寫明“改爲”則這種情況不疊加。變身等類似情況也參考此條。 
+不同一來源相同的加值：一般情況下是無法疊加的，只有及其特殊的情況纔會疊加。
+同一來源同一等級多次購買：這種情況下，沒有特殊說明則是默認不疊加的。</p>
+<p class="rule">請注意：以下的這些並不是加值，這些都是默認可以疊加的。
+先攻，體積，速度，
+請注意：以下的這些也不是加值，其根據其自身的描述決定是否可以疊加。
+高速，破甲，破魔</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

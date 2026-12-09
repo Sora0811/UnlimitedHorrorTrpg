@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>總綱 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/ST幫助/總綱</div>
+
+
+<p class="rule">寫在前面的話：</p>
+<p class="rule">首先，關於怪物圖鑑的誕生是因爲很多 ST 表示並不清楚應該如何放怪，車怪，經常被 PC 打的死去活來或者把 PC 輕鬆碾壓。</p>
+<p class="rule">無限的規則書本身是一個不平衡的，多樣化的重規則的戰鬥向資源書，所以本質上經常會出現數值層面的波動。</p>
+<p class="rule">這裏的東西僅僅是做一些參考，都是一些拋磚引玉的東西，只要是爲了解決很多 ST 表示並不清楚應該如何放怪，車怪，經常被 PC 打的死去活來或者把 PC 輕鬆碾壓，同時告訴 ST 應該如何發放獎勵。</p>
+<p class="rule">TRPG 本身是一個人與人之間的社交遊戲，希望各位玩的愉快。</p>
+<p class="rule">同時，由於本書中的所有數值都是提供參考價值，給予 ST 一定的思路。</p>
+<p class="rule">但是本質上怪物千變萬化，很多特殊的特性和能力在裏面，所以當出現數值或者特性平衡或者不規範的問題，這是很正常的。</p>
+<p class="rule">最後，本書中的所有怪物同時指代 NPC 。</p>
+<p class="rule">一般而言，怪物沒有基因鎖。</p>
+<p class="rule">第一部分：玩家個人的支線等級和標準強度：</p>
+<p class="rule">玩家的強度標準強度標準：</p>
+<p class="rule">D 級：擁有 1-2 個 D 級支線強化。</p>
+<p class="rule">C 級：擁有 1-2 個 C 級支線強化。一個 C 級支線強化等於 3 個 D 級強化，若一個角色擁有 6 個 D 級支線強化，視爲其爲 C 級標準。若一個角色擁有 CCDD 的支線強化，視爲 C 級標準。</p>
+<p class="rule">B 級：擁有 1-2 個 B 級支線強化。後續說明如上。</p>
+<p class="rule">A 級：擁有 1-2 個 A 級支線強化。後續說明如上。</p>
+<p class="rule">S 級：擁有 1 個 S 級以上支線強化。後續說明如上。</p>
+<p class="rule">SS 級：每多一個一個 S 以上時，可以將萌新級的數值在下一數列全部增加一次，以此類推。舉例：攻擊表 SS 級，濫弱： 1 ，萌新 178 ，普通 219 ，強者 260 ，濫強 311 ，死濫強 362 以上。</p>
+<p class="rule">說明：一個血統能力，若強化至 C 級，則視爲其等級爲 DC 級，同時計入強度標準。</p>
+<p class="rule">請注意：在計算兌換時，請將 XP 自創的能力同時計入強度標準。（升級技能等級部分可不計算，升級專長部分則按照 3 級爲 D ， 5 級爲 C 的標準，輪迴隊專長爲 2 級爲 D ， 4 級爲 C ，用花費經驗與自創進行折算）</p>
+<p class="rule">請注意：由於判斷其強度標準是有一定的區間，如（ 1-3 個 D 級強化）所以，根據當前的實際強度，請折算其標準。</p>
+<p class="rule">請注意：本強度的說明以計算支線爲準，分數以支線夠用爲準，如一個稱號爲 D+1000 ，我視爲你擁有 D+1000 ，若出現特殊出現，比如分數大量溢出，導致屬性購買數十點等類似情況，請根據情況自行調整。</p>
+<p class="rule">請注意：本強度的說明情況爲 PC 自己兌換爲基準，若 ST 強行塞兌換，如送劇情物品，送神器，送血統改造等，則視情況自行調整。</p>
+<p class="rule">以下爲一些數值標準和數值的標準區間：</p>
+<p class="rule">請注意：所有的分級並沒有針對任何一部分玩家的意思。</p>
+<p class="rule">請根據自己的實際情況來判斷自己的實際情況。該表格是給 ST 提供一定的強度規範標準。</p>
+<p class="rule">一個 PC 的卡，可能攻擊是強者級，但是防禦是萌新級，這種情況下， ST 可以將怪物的攻擊和防禦做成普通級，這樣可以保證雙方不會出現不破防的問題。</p>
+<p class="rule">本表格提供的所有數值爲自身常態以及包括自身可以給自身提供的 BUFF 態數值，如某些持續時間爲小時的法術等，不包括特定的爆發能力，如意志力的基礎用法以及衝鋒，格擋，全力防禦等，但是招式可以計入。不包括隊友給予自身的 BUFF ，如圖書管理員。</p>
+<p class="rule">請注意：以下表格僅爲參考價值，每個 PC 和 ST 有自己的風格和特點，可能有的數值特別高，有的特別低，並且不同的兌換會獲得不同的能力，所以以下數值僅有參考價值！！！！</p>
+<p class="rule">本表格每個段位代表的是數值區間，參考攻擊表的無支線級別：濫弱： 1-9 ，萌新 10-12 ，普通 13-15 ，強者 16-18 ，濫強 19-21 ，死濫強 22 以上。</p>
+<p class="rule">本表格中不包含偵查範圍，偵查等級，免疫心靈，速度等等類似能力，所以在做數值衡量時，請注意這些其他沒有標準的數值部分。</p>
+<p class="rule">計算爆發態時，也就是類似持續 1 輪的 BUFF （包括衝鋒等），爲該基礎水平增加 1/3DP 標準。</p>
+<p class="rule">攻擊表的內容包含攻擊 DP 和附加成功，每個附加成功可以轉化 3DP 。在此並不考慮加骰以及類似能力。</p>
+<p class="rule">攻擊</p>
+<p class="rule">濫弱</p>
+<p class="rule">萌新</p>
+<p class="rule">普通</p>
+<p class="rule">強者</p>
+<p class="rule">濫強</p>
+<p class="rule">死濫強</p>
+<p class="rule">無支線</p>
+<p class="rule">1</p>
+<p class="rule">10</p>
+<p class="rule">13</p>
+<p class="rule">16</p>
+<p class="rule">19</p>
+<p class="rule">22 以上</p>
+<p class="rule">D 級</p>
+<p class="rule">1</p>
+<p class="rule">23</p>
+<p class="rule">30</p>
+<p class="rule">37</p>
+<p class="rule">44</p>
+<p class="rule">51 以上</p>
+<p class="rule">C 級</p>
+<p class="rule">1</p>
+<p class="rule">39</p>
+<p class="rule">54</p>
+<p class="rule">69</p>
+<p class="rule">84</p>
+<p class="rule">99 以上</p>
+<p class="rule">B 級</p>
+<p class="rule">1</p>
+<p class="rule">56</p>
+<p class="rule">78</p>
+<p class="rule">100</p>
+<p class="rule">122</p>
+<p class="rule">144 以上</p>
+<p class="rule">A 級</p>
+<p class="rule">1</p>
+<p class="rule">73</p>
+<p class="rule">104</p>
+<p class="rule">135</p>
+<p class="rule">166</p>
+<p class="rule">197 以上</p>
+<p class="rule">S 級</p>
+<p class="rule">1</p>
+<p class="rule">89</p>
+<p class="rule">130</p>
+<p class="rule">171</p>
+<p class="rule">212</p>
+<p class="rule">243 以上</p>
+<p class="rule">傷害上限表的內容爲玩家造成傷害傷害的能力。</p>
+<p class="rule">傷害上限</p>
+<p class="rule">濫弱</p>
+<p class="rule">萌新</p>
+<p class="rule">普通</p>
+<p class="rule">強者</p>
+<p class="rule">濫強</p>
+<p class="rule">死濫強</p>
+<p class="rule">無支線</p>
+<p class="rule">1</p>
+<p class="rule">5</p>
+<p class="rule">10</p>
+<p class="rule">15</p>
+<p class="rule">20</p>
+<p class="rule">25 以上</p>
+<p class="rule">D 級</p>
+<p class="rule">1</p>
+<p class="rule">8</p>
+<p class="rule">17</p>
+<p class="rule">25</p>
+<p class="rule">33</p>
+<p class="rule">41 以上</p>
+<p class="rule">C 級</p>
+<p class="rule">1</p>
+<p class="rule">13</p>
+<p class="rule">27</p>
+<p class="rule">40</p>
+<p class="rule">53</p>
+<p class="rule">66 以上</p>
+<p class="rule">B 級</p>
+<p class="rule">1</p>
+<p class="rule">19</p>
+<p class="rule">38</p>
+<p class="rule">57</p>
+<p class="rule">76</p>
+<p class="rule">95 以上</p>
+<p class="rule">A 級</p>
+<p class="rule">1</p>
+<p class="rule">24</p>
+<p class="rule">49</p>
+<p class="rule">73</p>
+<p class="rule">97</p>
+<p class="rule">121 以上</p>
+<p class="rule">S 級</p>
+<p class="rule">1</p>
+<p class="rule">30</p>
+<p class="rule">60</p>
+<p class="rule">90</p>
+<p class="rule">120</p>
+<p class="rule">150 以上</p>
+<p class="rule">破防能力爲擊破目標的傷害減免，傷害吸收，能量抗力等類似能力。</p>
+<p class="rule">破防</p>
+<p class="rule">濫弱</p>
+<p class="rule">萌新</p>
+<p class="rule">普通</p>
+<p class="rule">強者</p>
+<p class="rule">濫強</p>
+<p class="rule">死濫強</p>
+<p class="rule">無支線</p>
+<p class="rule">0</p>
+<p class="rule">1</p>
+<p class="rule">2</p>
+<p class="rule">3</p>
+<p class="rule">4</p>
+<p class="rule">5 以上</p>
+<p class="rule">D 級</p>
+<p class="rule">0</p>
+<p class="rule">4</p>
+<p class="rule">7</p>
+<p class="rule">10</p>
+<p class="rule">13</p>
+<p class="rule">16 以上</p>
+<p class="rule">C 級</p>
+<p class="rule">0</p>
+<p class="rule">8</p>
+<p class="rule">18</p>
+<p class="rule">28</p>
+<p class="rule">38</p>
+<p class="rule">48 以上</p>
+<p class="rule">B 級</p>
+<p class="rule">0</p>
+<p class="rule">12</p>
+<p class="rule">27</p>
+<p class="rule">42</p>
+<p class="rule">57</p>
+<p class="rule">72 以上</p>
+<p class="rule">A 級</p>
+<p class="rule">0</p>
+<p class="rule">20</p>
+<p class="rule">44</p>
+<p class="rule">68</p>
+<p class="rule">92</p>
+<p class="rule">114 以上</p>
+<p class="rule">S 級</p>
+<p class="rule">0</p>
+<p class="rule">32</p>
+<p class="rule">57</p>
+<p class="rule">82</p>
+<p class="rule">107</p>
+<p class="rule">132 以上</p>
+<p class="rule">防禦能力爲防禦值，以及防禦附加成功，每點防禦附加成功可以折算 3 點防禦值。</p>
+<p class="rule">防禦</p>
+<p class="rule">濫弱</p>
+<p class="rule">萌新</p>
+<p class="rule">普通</p>
+<p class="rule">強者</p>
+<p class="rule">濫強</p>
+<p class="rule">死濫強</p>
+<p class="rule">無支線</p>
+<p class="rule">1</p>
+<p class="rule">4</p>
+<p class="rule">7</p>
+<p class="rule">10</p>
+<p class="rule">13</p>
+<p class="rule">16 以上</p>
+<p class="rule">D 級</p>
+<p class="rule">1</p>
+<p class="rule">8</p>
+<p class="rule">16</p>
+<p class="rule">24</p>
+<p class="rule">32</p>
+<p class="rule">40 以上</p>
+<p class="rule">C 級</p>
+<p class="rule">1</p>
+<p class="rule">21</p>
+<p class="rule">36</p>
+<p class="rule">51</p>
+<p class="rule">66</p>
+<p class="rule">81 以上</p>
+<p class="rule">B 級</p>
+<p class="rule">1</p>
+<p class="rule">34</p>
+<p class="rule">56</p>
+<p class="rule">78</p>
+<p class="rule">100</p>
+<p class="rule">122 以上</p>
+<p class="rule">A 級</p>
+<p class="rule">1</p>
+<p class="rule">47</p>
+<p class="rule">76</p>
+<p class="rule">105</p>
+<p class="rule">134</p>
+<p class="rule">163 以上</p>
+<p class="rule">S 級</p>
+<p class="rule">1</p>
+<p class="rule">60</p>
+<p class="rule">96</p>
+<p class="rule">132</p>
+<p class="rule">168</p>
+<p class="rule">202 以上</p>
+<p class="rule">該豁免檢定爲三豁免檢定，強韌，反射，意志，該表列出的爲 3 個平均的豁免檢定。附加成功折算 3 點 DP 已計入。</p>
+<p class="rule">豁免</p>
+<p class="rule">濫弱</p>
+<p class="rule">萌新</p>
+<p class="rule">普通</p>
+<p class="rule">強者</p>
+<p class="rule">濫強</p>
+<p class="rule">死濫強</p>
+<p class="rule">無支線</p>
+<p class="rule">1</p>
+<p class="rule">7</p>
+<p class="rule">9</p>
+<p class="rule">11</p>
+<p class="rule">13</p>
+<p class="rule">15 以上</p>
+<p class="rule">D 級</p>
+<p class="rule">1</p>
+<p class="rule">11</p>
+<p class="rule">14</p>
+<p class="rule">17</p>
+<p class="rule">20</p>
+<p class="rule">23 以上</p>
+<p class="rule">C 級</p>
+<p class="rule">1</p>
+<p class="rule">19</p>
+<p class="rule">25</p>
+<p class="rule">31</p>
+<p class="rule">37</p>
+<p class="rule">43 以上</p>
+<p class="rule">B 級</p>
+<p class="rule">1</p>
+<p class="rule">27</p>
+<p class="rule">36</p>
+<p class="rule">45</p>
+<p class="rule">54</p>
+<p class="rule">63 以上</p>
+<p class="rule">A 級</p>
+<p class="rule">1</p>
+<p class="rule">34</p>
+<p class="rule">56</p>
+<p class="rule">68</p>
+<p class="rule">80</p>
+<p class="rule">92 以上</p>
+<p class="rule">S 級</p>
+<p class="rule">1</p>
+<p class="rule">41</p>
+<p class="rule">56</p>
+<p class="rule">71</p>
+<p class="rule">86</p>
+<p class="rule">101 以上</p>
+<p class="rule">減傷能力爲傷害減免，傷害吸收，能量抗力，快速醫療能力。</p>
+<p class="rule">減傷</p>
+<p class="rule">濫弱</p>
+<p class="rule">萌新</p>
+<p class="rule">普通</p>
+<p class="rule">強者</p>
+<p class="rule">濫強</p>
+<p class="rule">死濫強</p>
+<p class="rule">無支線</p>
+<p class="rule">0</p>
+<p class="rule">1</p>
+<p class="rule">2</p>
+<p class="rule">3</p>
+<p class="rule">4</p>
+<p class="rule">5 以上</p>
+<p class="rule">D 級</p>
+<p class="rule">0</p>
+<p class="rule">4</p>
+<p class="rule">7</p>
+<p class="rule">10</p>
+<p class="rule">13</p>
+<p class="rule">16 以上</p>
+<p class="rule">C 級</p>
+<p class="rule">0</p>
+<p class="rule">8</p>
+<p class="rule">18</p>
+<p class="rule">28</p>
+<p class="rule">38</p>
+<p class="rule">48 以上</p>
+<p class="rule">B 級</p>
+<p class="rule">0</p>
+<p class="rule">12</p>
+<p class="rule">27</p>
+<p class="rule">42</p>
+<p class="rule">57</p>
+<p class="rule">72 以上</p>
+<p class="rule">A 級</p>
+<p class="rule">0</p>
+<p class="rule">20</p>
+<p class="rule">44</p>
+<p class="rule">68</p>
+<p class="rule">92</p>
+<p class="rule">114 以上</p>
+<p class="rule">S 級</p>
+<p class="rule">0</p>
+<p class="rule">32</p>
+<p class="rule">57</p>
+<p class="rule">82</p>
+<p class="rule">107</p>
+<p class="rule">132 以上</p>
+<p class="rule">先攻的計算</p>
+<p class="rule">先攻</p>
+<p class="rule">濫弱</p>
+<p class="rule">萌新</p>
+<p class="rule">普通</p>
+<p class="rule">強者</p>
+<p class="rule">濫強</p>
+<p class="rule">死濫強</p>
+<p class="rule">無支線</p>
+<p class="rule">2</p>
+<p class="rule">5</p>
+<p class="rule">9</p>
+<p class="rule">12</p>
+<p class="rule">15</p>
+<p class="rule">18 以上</p>
+<p class="rule">D 級</p>
+<p class="rule">2</p>
+<p class="rule">8</p>
+<p class="rule">12</p>
+<p class="rule">16</p>
+<p class="rule">20</p>
+<p class="rule">24 以上</p>
+<p class="rule">C 級</p>
+<p class="rule">2</p>
+<p class="rule">12</p>
+<p class="rule">17</p>
+<p class="rule">22</p>
+<p class="rule">27</p>
+<p class="rule">32 以上</p>
+<p class="rule">B 級</p>
+<p class="rule">2</p>
+<p class="rule">17</p>
+<p class="rule">23</p>
+<p class="rule">29</p>
+<p class="rule">35</p>
+<p class="rule">41 以上</p>
+<p class="rule">A 級</p>
+<p class="rule">2</p>
+<p class="rule">23</p>
+<p class="rule">30</p>
+<p class="rule">37</p>
+<p class="rule">44</p>
+<p class="rule">51 以上</p>
+<p class="rule">S 級</p>
+<p class="rule">2</p>
+<p class="rule">30</p>
+<p class="rule">38</p>
+<p class="rule">46</p>
+<p class="rule">54</p>
+<p class="rule">62 以上</p>
+<p class="rule">第二部分 評價玩家團隊的標準</p>
+<p class="rule">關於這個問題，我們看到上述的表格中其實某個支線強度是存在區間的。</p>
+<p class="rule">也就是說一個濫強級別的 C 級 PC 可以做到相當於 B 級的普通 PC 水平，所以我們在這裏只考慮普通的標準，針對某些濫強或者濫弱，建議強度根據其實際提供的能力來衡量。</p>
+<p class="rule">若一個 C 級 PC 做到了相當於 B 級 PC 的普通水平，在製作怪物時，建議根據其 B 級的強度標準來製作怪物，但是發放獎勵可以按照其實際水平來獎勵。</p>
+<p class="rule">首先確定 PC 作戰集團的戰鬥力，按照 PC 的支線強度評價其集團戰鬥力。</p>
+<p class="rule">當 PC 作戰集團只有一個 PC 時，則根據該 PC 支線等級決定 PC 集團的戰鬥力。</p>
+<p class="rule">當 PC 作戰集團超過一個 PC 時，計算戰鬥力最高的 PC 支線能力，然後將其他 PC 的戰鬥力進行下降一個級別計算，加入進去。</p>
+<p class="rule">若一個 PC 作戰集團有 3 個 PC ，一個 CC 級，一個 C 級，一個 CD 級，則先計算 CC 級爲 CC 級，然後 C 級下降爲 D 級， CD 級下降爲 D 級（無支線不計算），該 PC 集團爲 CCDD 級，也就是一個 C 級集團。</p>
+<p class="rule">若一個 PC 作戰集團有 7 個 PC ，全部爲 C 級，則先計算一個 C 級，然後有 6 個 D ，則該 PC 集團爲 CDDDDDD 級，也就是一個 B 級集團。</p>
+<p class="rule">若一個 PC 作戰集團擁有一個輔助，則計算 PC 作戰集團時，不計算該輔助，但是其餘所有人的支線等級提升該輔助的輔助能力的支線等級。如 5 個 PC ，一個 C 級輔助， 2 個 C 級， 2 個 D 級，則在計算時，所有 PC 能力上升 C 級輔助能力等級，等於上升 C 級。剩餘 4 個 PC2 個爲 CC 級，和 2 個 CD 級，在計算時， CC 級計算爲 CC 級，然後剩餘一個 DD 級， 2 個 D 級，則變爲 CCDDDD 級，也就是一個 B 級集團。</p>
+<p class="rule">請注意：</p>
+<p class="rule">同一個級別差距 2 個級別以上的玩家同處一個作戰集團可能會感到不適。</p>
+<details class="ex"><summary>範例 1　<span class="pv">都是 C 級玩家，一個是萌新，一個是強者則會產生…</span></summary><div class="exbody">都是 C 級玩家，一個是萌新，一個是強者則會產生不適。</div></details>
+<p class="rule">差距 1 個級別以上的玩家同處一個作戰集團可能會感到不適。</p>
+<details class="ex"><summary>範例 2　<span class="pv">1 個 D 級玩家， 1 個 C 級玩家，則會產…</span></summary><div class="exbody">1 個 D 級玩家， 1 個 C 級玩家，則會產生不適。</div></details>
+<p class="rule">這種不適不僅會導致玩家互相直接會產生無用論，或者單挑無敵這種情況出現，還會使在 ST 考慮與作戰集團進行作戰的怪物在製作時產生困惑和問題。</p>
+<p class="rule">針對 ST 的建議：在製作怪物時，可以根據玩家的長板能力和短板能力來進行適合的調整。</p>
+<p class="rule">如一個 PC 的攻擊 DP 爲 50 ，傷害上限爲 7. 而一個 PC 的攻擊 DP 爲 25 ，傷害上限爲 12.</p>
+<p class="rule">這種情況下你可以做一個防禦爲 4 ，但是擁有 5 點全傷害吸收的怪物。這樣可以讓 2 個玩家每回合都可以對其造成 2 點傷害。</p>
+<p class="rule">若你做一個防禦爲 0 ，擁有 8 點全傷害吸收的怪物，則你會發現前者根本無法造成傷害，而後者卻能造成傷害。</p>
+<p class="rule">針對 PC 的建議：這種情況下，請強勢玩家儘可能控制自己的強度或者對弱勢玩家進行分數傾斜，並且弱勢玩家可以將自己的某項數值堆到差不多爲強勢玩家的水平，以便共同遊戲，無論如何，大家是爲了一起愉快的遊戲，這是一個社交的團隊遊戲，如果想體驗個人的戰鬥力，請找 ST 開單人團，或者自己車卡互毆即可。</p>
+<p class="rule">當然，還有分隊這個最簡單直接的途徑。</p>
+<p class="rule">第三部分 怪物的基礎強度標準：</p>
+<p class="rule">如何快速車怪：</p>
+<p class="rule">首先，確定你要車什麼等級的怪物，以此判斷其屬性和技能數據。</p>
+<p class="rule">怪物總是有 2 個主屬性， 3 個副屬性，其他 4 項皆爲通常屬性；怪物有 3 個主技能， 4 個副技能， 5 個次技能，其他技能皆爲 0 。</p>
+<p class="rule">無支線：主屬性爲 4 ，副屬性爲 2 ，通常屬性爲 1 ；主技能爲 3 ，副技能爲 2 ，次技能爲 1</p>
+<p class="rule">D 級：主屬性爲 6 ，副屬性爲 4 ，通常屬性爲 2 ；主技能爲 5 ，副技能爲 3 
+ ，次技能爲 1</p>
+<p class="rule">C 級：主屬性爲 11 ，副屬性爲 6 ，通常屬性爲 4 ；主技能爲 8 ，副技能爲 4 ，次技能爲 2</p>
+<p class="rule">B 級：主屬性爲 16 ，副屬性爲 11 ，通常屬性爲 6 ；主技能爲 10 ，副技能爲 5 ，次技能爲 3</p>
+<p class="rule">A 級：主屬性爲 21 ，副屬性爲 16 ，通常屬性爲 8 ；主技能爲 13 ，副技能爲 8 
+ ，次技能爲 4</p>
+<p class="rule">S 級：主屬性爲 26 ，副屬性爲 21 ，通常屬性爲 11 ；主技能爲 15 ，副技能爲 10 ，次技能爲 5</p>
+<p class="rule">SS 級：主屬性爲 36 ，副屬性爲 31 ，通常屬性爲 21 ；主技能爲 15 ，副技能爲 10 ，次技能爲 6</p>
+<p class="rule">以此類推</p>
+<p class="rule">一般來說，將主屬性 + 主技能分配給怪物的攻擊 ―― 或者你希望它最突出的特色。</p>
+<p class="rule">其基礎防禦值、速度、豁免等，依照你分配的屬性決定。你可以爲其額外增加特殊的數值加成以應對某些地方比較有突出能力的 PC ，或者降低其某些數值來應對一些較爲弱小的 PC ，參考同級別玩家的強度表格。</p>
+<p class="rule">若一個隊伍中的玩家的支線級別雖然是 B 級，但是其根據表格的強度標準真實水平爲 C 級，則你可以按照 C 級來車怪，同時視爲玩家實際水平爲 C 級強度水平，針對任何情況， ST 有最終決斷的權利。</p>
+<p class="rule">每將一個副屬性提升至主屬性水平，或者將 2 個通常屬性提升至於副屬性水平，則計算起難度標準爲增加一個低一級的支線，如有 3 個屬性爲 11 ， 2 個爲 6 個，其餘屬性爲 X 的 C 級怪物，計算起難度爲 CD 級別怪物。</p>
+<p class="rule">在分配這些基礎數值之後，你可以根據資源書中某些資源的標準，然後拿 4 個對應等級的特性給予怪物身上進行匹配。</p>
+<p class="rule">你可以以增加特性來獲得更加強大的能力，這種情況下，每額外獲得一個同級特性，則計算其難度標準爲增加一個低級支線，如 5 個特性的 C 級怪物，則視爲其 CD 難度，視情況而定，因爲有的怪物特性非常多，但是理論上不支持用一堆低級支線，堆一個高級怪物，如用 8 個 C 級特性，堆一個 B 級怪物。</p>
+<p class="rule">該特性可以以一個高級特性換取 3 個低一個支線級別的特性。（如一個 C 換 3 個 D ）</p>
+<p class="rule">同時可以以 2 個特性換取一個超過該等級的特性。（如一個 C 級怪物，用 2 個 C 換 1 個 B 級特性，最後這個怪物有 2 個 C 級特性 1 個 B 級特性）</p>
+<p class="rule">若一個隊伍中的玩家的支線級別雖然是 B 級，但是其根據表格的強度標準真實水平爲 C 級，則你可以按照 C 級來車怪，同時視爲玩家實際水平爲 C 級強度水平，針對任何情況， ST 有最終決斷的權利。</p>
+<p class="rule">你可以爲其額外增加額外的特性加成以應對某些地方比較有突出能力的 PC ，或者降低其某些特性來應對一些較爲弱小的 PC ，參考同級別玩家的強度表格。</p>
+<p class="rule">儘量不要把這些加值摞在一起 ―― 因爲這樣做可能會製造出一個可以秒殺玩家同時會被玩家秒殺，或者在輸出上毫無建樹也不會死的怪物 ―― 這對玩家來說無疑不是一個太好的體驗。</p>
+<p class="rule">同時一個怪物擁有各式各樣的能力也是一件非常有趣的事情。</p>
+<p class="rule">注意：有些怪物爲單獨行動，有些爲聚羣行動，若一個場景內的同一怪物每超過 1 個，則保留場景最強怪物難度等級，然後根據多出來的怪物，按照其難度等級視爲其增加該怪物下一級的支線難度，如面對 2 個 C 級怪物，則視爲面對 CD 級別怪物羣，如面對 3 個怪物， 1 個 B ， 2 個 CC ，則視爲 BDD 難度級別怪物羣。視爲怪物羣的強度不會超過同級別支線 +1.</p>
+<p class="rule">如面對 4 個 C 級怪物，則視爲面對 CDDD ，也就是 CC 級難度怪物羣，當面對 8 個 C 級怪物時，計算爲 CDDDDDDD 等於一個 BD ，這種情況下，按 B 級難度計算，無論再增加多少個，都視爲 B 級難度。</p>
+<p class="rule">在對照下表來看判斷支線難度等級與獎勵說明時，只計算起最高支線級別，如一個怪物的難度級別是 BCD ，則計算時，怪物視爲 B 級難度。</p>
+<p class="rule">大部分怪物或者怪物羣並非是正好爲一個 D 級難度，一個 C 級難度，這種情況下，計算起額外的部分，根據其額外的部分給予玩家分數上的獎勵。</p>
+<p class="rule">D ： 500 ， C ： 1000 ， B ： 2000 ， A ： 3000 ， S:4000</p>
+<p class="rule">如你們殺死了一個對於你們是艱苦絕倫級別的怪物，在衡量其難度時，其除了基礎的 B 級之外還因爲羣落或者額外特性等原因有 1 個 C 級難度標準，則獲得 B+7000 作爲獎勵點</p>
+<p class="rule">若爲怪物羣，則可以將總數平均分給每個怪物，或者說明擊殺全部怪物給予分數。</p>
+<p class="rule">有關與怪物的難度與 PC 團隊強度之間的強度判斷： 
+
+ 我們將強度和獎勵分爲以下等級：</p>
+<p class="rule">毫無難度：無獎勵</p>
+<p class="rule">牛刀小試：每個 0.1 分 /1 分 /10 分 /100 分。</p>
+<p class="rule">有挑戰性： D+1000</p>
+<p class="rule">勢均力敵： C+3000</p>
+<p class="rule">艱苦絕倫： B+6000</p>
+<p class="rule">九死一生： A+10000 
+ 這種情況基本也是不會發生</p>
+<p class="rule">載入史冊： S+20000 
+ 這種情況基本也是不會發生</p>
+<p class="rule">不可戰勝：這種情況一般爲劇情殺，正常情況沒有可能戰勝。分數則根據劇情難度給予。</p>
+<p class="rule">無支線</p>
+<p class="rule">D</p>
+<p class="rule">C</p>
+<p class="rule">B</p>
+<p class="rule">A</p>
+<p class="rule">S</p>
+<p class="rule">無支線</p>
+<p class="rule">有挑戰性</p>
+<p class="rule">勢均力敵</p>
+<p class="rule">艱苦絕倫</p>
+<p class="rule">九死一生</p>
+<p class="rule">載入史冊</p>
+<p class="rule">不可戰勝</p>
+<p class="rule">D</p>
+<p class="rule">牛刀小試</p>
+<p class="rule">有挑戰性</p>
+<p class="rule">勢均力敵</p>
+<p class="rule">艱苦絕倫</p>
+<p class="rule">九死一生</p>
+<p class="rule">載入史冊</p>
+<p class="rule">C</p>
+<p class="rule">毫無難度</p>
+<p class="rule">牛刀小試</p>
+<p class="rule">有挑戰性</p>
+<p class="rule">勢均力敵</p>
+<p class="rule">艱苦絕倫</p>
+<p class="rule">九死一生</p>
+<p class="rule">B</p>
+<p class="rule">毫無難度</p>
+<p class="rule">毫無難度</p>
+<p class="rule">牛刀小試</p>
+<p class="rule">有挑戰性</p>
+<p class="rule">勢均力敵</p>
+<p class="rule">艱苦絕倫</p>
+<p class="rule">A</p>
+<p class="rule">毫無難度</p>
+<p class="rule">毫無難度</p>
+<p class="rule">毫無難度</p>
+<p class="rule">牛刀小試</p>
+<p class="rule">有挑戰性</p>
+<p class="rule">勢均力敵</p>
+<p class="rule">S</p>
+<p class="rule">毫無難度</p>
+<p class="rule">毫無難度</p>
+<p class="rule">毫無難度</p>
+<p class="rule">毫無難度</p>
+<p class="rule">牛刀小試</p>
+<p class="rule">有挑戰性</p>
+<p class="rule">左側數列爲 PC 的團隊強度標準</p>
+<p class="rule">上面的橫列爲怪物的難度標準。</p>
+<p class="rule">根據表格情況可以無限延伸。</p>
+<p class="rule">注意：所有的獎勵是針對團隊而言，團隊指的是參戰人員，請 ST 自行平衡標準，並且該獎勵是平均獎勵給所有參戰人員，還是給予擊殺者，還是按照其他標準（如輸出傷害）等標準，則由 ST 自己決定。</p>
+<p class="rule">請注意：之上說的全部問題皆是一個泛泛而談，因爲一個 PC 可能是 B 級強度，但是擁有 A 級的輸出能力和 D 級的防禦能力。</p>
+<p class="rule">這種情況下 ST 可以製作一個用用 B 級防禦能力和 C 級輸出能力的 B 級怪來適應 PC 的強度，這種情況下是有挑戰性的。</p>
+<p class="rule">若無法達到標準，則可以給與一定的數值補助或者數值減值。（如某些特定的環境加值，或者士氣減值等將數值調整到合適的等級）</p>
+<p class="rule">當然 PC 是團隊協作，所以實際情況有很多可以考慮，針對團隊的最高能力作爲標杆肯定是不合適的，這種情況下，建議根據團隊第二高來進行車怪。</p>
+<details class="ex"><summary>範例 3　<span class="pv">環境等，關於情況下，我們放在後面討論。</span></summary><div class="exbody">環境等，關於情況下，我們放在後面討論。</div></details>
+<p class="rule">同時，請注意“猴子理論”，若 PC 處於一個毫無難度或者牛刀小試的難度下進行刷怪，並且怪物的數量理論上無限，這種情況下可能會造成 PC 無限刷分的情況。</p>
+<p class="rule">出現這種情況則可以根據實際的情況逐步調整怪物的強度，但是並不提升獎勵，直至讓 PC 停止刷怪或者死亡爲止。</p>
+<p class="rule">若 PC 可以同時造成大量死亡的情況，則可以由 ST 的意願設置死亡或者分數的上限，或者其他方法來限制 PC ，或者乾脆放任 PC ，這種特殊情況由 ST 自行掌握。</p>
+<p class="rule">第四部分 其他說明</p>
+<p class="rule">環境影響：</p>
+<p class="rule">某些環境會對 PC 的戰鬥造成有益影響或者不利影響，甚至中立影響，這種情況下，根據其特性或者其能力給予怪物方增加或者減少難度標準。</p>
+<p class="rule">下面舉了某些範例：</p>
+<p class="rule">PC 或者怪物身上有環境帶來的疲乏點數（休息不當），凍結點數（寒冷環境）等。</p>
+<p class="rule">PC 或者怪物方有因環境的掩蔽以及失手率。（迷霧）</p>
+<p class="rule">當前所處環境地方過小，導致一方體積過大被卡主。</p>
+<p class="rule">PC 或者怪物處於困難地形，水下環境，水上環境（船），失重環境等，同時這些環境可以造成影響。（如地形爲困難地形，但是 PC 會飛，則可以忽略該影響）</p>
+<p class="rule">檢定的難度與屬性和技能要求：</p>
+<p class="rule">DC1-3 爲無支線難度，可根據 PC 實際情況調整，屬性無要求，技能無要求</p>
+<p class="rule">DC4-7 爲 D 級難度，可根據 PC 實際情況調整，屬性爲 5 ，技能要求爲 4</p>
+<p class="rule">DC8-12 爲 C 級難度，可根據 PC 實際情況調整，屬性要求爲 6 ，技能要求爲 5</p>
+<p class="rule">DC13-16 爲 B 級難度，可根據 PC 實際情況調整，屬性要求爲 7 ，技能要求爲 6</p>
+<p class="rule">DC17-22 爲 A 級難度，可根據 PC 實際情況調整，屬性要求爲 8 ，技能要求爲 7</p>
+<p class="rule">DC23-29 爲 S 級難度，可根據 PC 實際情況調整，屬性要求爲 9 ，技能要求 8</p>
+<p class="rule">難度逐級提升，屬性和技能要求不再提升</p>
+<p class="rule">注：根據 ST 的期望以及 PC 的實際情況可以調整難度。若因不計後果使用某些能力，如 PC 支線等級爲 C 級， ST 施法一個 DC8 強韌，不過即死，從而導致的產生的惡性後果與本規則書無關。</p>
+<p class="rule">一般情況下，完成一個檢定不會有任何獎勵，但是 ST 可以將該檢定可以與怪物難度綜合，變成一場有趣的挑戰，甚至可以將幾個檢定綜合起來，進行一場挑戰，然後發放獎勵。</p>
+<details class="ex"><summary>範例 4　<span class="pv">ST 設置了一個場景，該場景需要進行智力 + 電…</span></summary><div class="exbody">ST 設置了一個場景，該場景需要進行智力 + 電腦進行檢定打開密碼鎖。</div></details>
+<p class="rule">密碼鎖需要以輪爲週期， DC 爲 60 的長期檢定，屬性要求爲 6 ，技能要求爲 5 ，這是一個 C 級難度。</p>
+<p class="rule">然後 ST 根據 PC 的最大技能做出期望計算， PC 的智力爲 11 ，技能爲 6 ，這種情況下 ST 可以計算出 PC 每回合可以做出 9 成功的期望值結論，根據期望值， ST 可以判斷 PC 需要 7 輪可以打開本密碼鎖。</p>
+<p class="rule">每輪 ST 將投擲一個 1D6 來進行刷怪，刷的怪爲一個 C 級水平的怪物。每回合刷出來的期望值爲 3.5</p>
+<p class="rule">則該怪物數量的總計數量期望爲 24. 根據之前的難度判斷，這是一個 B 級的怪物羣。</p>
+<p class="rule">當 PC 最終打開密碼鎖時，則將打開密碼鎖的難度加在怪物羣的難度上，則最終爲 BC 難度，若 PC 戰鬥集團的能力處於 C 級時，則得到“勢均力敵”的評價，</p>
+<p class="rule">所以 ST 可以發放“成功打開密碼鎖，得到 C+4000 ”獎勵點的任務</p>
+<p class="rule">請注意：在設計這種場景時，請提前確定好 PC 的針對性數值，以免出現判斷失誤。並且當週期花費越久，遭遇的可能性越差時，適當提升獎勵，當然這由 ST 判斷，比如上述戰鬥若 DC 變爲 600 ，估計在 PC 死乾淨之前是無法打開這個密碼鎖的。</p>
+<p class="rule">由於 TRPG 並不是一個單純的扔骰子的遊戲，中間有大量的扮演以及劇情內的互動部分，所以 ST 可以根據實際情況來調整 DC ，畢竟這款遊戲是爲了讓大家感到愉快。</p>
+<p class="rule">劇情難度：</p>
+<p class="rule">在劇情的過程中，玩家可能會遭遇某種情況需要與怪物（ NPC ）進行交涉等。</p>
+<p class="rule">這種情況下，玩家可能會使該 NPC 的聲望上升從而幫助玩家，或者使聲望下降從而攻擊玩家都有可能。</p>
+<p class="rule">甚至會因爲某些行爲導致不可挽回的後果，使整個劇情崩壞。</p>
+<p class="rule">這種情況下，首先判斷這會對劇情造成多大的變化，這一切變化可能會導致敵人數目增加，提前趕來支援，等各種情況發生。</p>
+<p class="rule">當出現這種情況時，根據情況調整難度等級。</p>
+<p class="rule">並且，在遊戲過程中，並不建議由於玩家直接改變劇情而獲得分數。而是在玩家改變劇情後遭遇的惡果發生後，將分數獲得。</p>
+<details class="ex"><summary>範例 5　<span class="pv">在《神鬼傳奇》中， PC 提前殺死了歐康納與伊芙…</span></summary><div class="exbody">在《神鬼傳奇》中， PC 提前殺死了歐康納與伊芙琳，這時僅僅可以獲得殺死這 2 個 NPC 的分數，可以根據獎勵表發放，但是之後玩家在面對伊莫頓的時候成功擊殺伊莫頓，這個時候除了伊莫頓本身的分數會獲得之外，還可以再獲得殺死歐康納和伊芙琳的額外獎勵，因爲沒有他們的幫助，伊莫頓的難度導致了提升。</div></details>
+<p class="rule">可選： BOSS 模板：</p>
+<p class="rule">針對玩家想要製作一些 BOSS ，但是這些 BOSS 如果被一些 PC 抓住弱點就掛掉了，其實對 ST 而言並不友好，所以在這裏列出一些免疫能力給 ST 做出參考，可以直接根據支線等級安放到 BOSS 身上。</p>
+<p class="rule">本規則只建議安放在 BOSS 身上，或者精英，對於劇情中的小怪之類的不建議安放。</p>
+<p class="rule">D 級：免疫自然毒素，疾病，黑暗視覺，無視困難地形，</p>
+<p class="rule">C 級：免疫超自然毒素，疾病，免疫疲勞，震懾，麻痹，精神束縛，免疫措手不及，免疫隱形，盲視，</p>
+<p class="rule">B 級：免疫變形，免疫不良點數，石化，冰封，免疫能量吸取或破壞，免疫心靈影響，靈視，免疫多次攻擊減值，</p>
+<p class="rule">A 級：免疫老化，免疫屬性傷害，免疫即死，真實視覺，</p>
+<p class="rule">S 級：免疫解離，免疫屬性吸取，免疫因果律，免疫時間，免疫空間，</p>
+<p class="rule">該能力同的等級，若需要判斷其對抗能力時，可以視爲與 BOSS 難度相同。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

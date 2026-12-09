@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技能概述 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/建立人物卡來參與遊戲/技能概述</div>
+
+
+<p class="rule">技能概述</p>
+<p class="rule">玩家 A 可以悄悄的進入屋內，把耳朵貼近門邊，偷聽隔壁黑幫的對話。但是若玩家 B 也想這麼做，他由於技能不夠專精，恐怕會發出一陣噪音，引起黑幫的注意。但是若引發衝突，他可以直接掏出手槍幹掉對手。這些行動都和角色擁有的技能相關。</p>
+<p class="rule">具體而言，上述例子中所需要的技能分別爲躲藏（潛行），調查（聆聽）以及槍械（手槍）。</p>
+<p class="rule">技能代表了你通過自己的學習而掌握的各式各樣的行動能力。</p>
+<p class="rule">這些能力都是通過後天鍛鍊達到的，所以最低是 0 。相對於人物的屬性，技能更專業，用途更狹窄，但它能讓你成爲真正的專家。很多情況下，光有屬性是無法完成判定的，必須有相應的技能。</p>
+<p class="rule">技能 1~5 代表了凡人的領域， 5 點就是凡人中的專家。而超越 5 點的則更多利用了超自然能力，或者不可思議的力量，這裏不再額外寫出。</p>
+<p class="rule">技能的 分類</p>
+<p class="rule">如同屬性一樣，技能也分爲生理、心智、互動三大系。</p>
+<p class="rule">生理系技能爲：運動，肉搏，駕駛，槍械，手上功夫，躲藏，求生，白刃，弓箭</p>
+<p class="rule">心智系技能爲：學識，電腦，手藝（擁有子項），調查，醫學，神祕學，科學</p>
+<p class="rule">互動系技能爲：馴獸，感受，表達（擁有子項），脅迫，交際，掩飾</p>
+<p class="rule">由於版本的問題，對某些名詞佐以說明：</p>
+<p class="rule">規則和資源中提到的“社交系技能”等於“互動系技能”。</p>
+<p class="rule">規則和資源中提到的“醫療”技能就是“醫學”技能。</p>
+<p class="rule">規則和資源中提到的“馴獸”技能就是“動物溝通”技能。</p>
+<p class="rule">規則和資源中提到的“威嚇”技能就是“脅迫”技能。</p>
+<p class="rule">如果你看到了類似的用法，可以考慮截圖留念，因爲他們很快就會被統一爲固定的詞句。</p>
+<p class="rule">技能等級爲 0 的情況：</p>
+<p class="rule">生理系技能：生理技能不完全是純粹的技巧，許多技巧即使沒有知識，單靠自身的素質也可以進行嘗試，如果生理技能爲 0 ，你仍然可以嘗試進行判定，但是會失去一個成功數。</p>
+<p class="rule">心智系技能：心智技能是純粹的知識和技巧，如果心智技能爲 0 ，你無法進行對應判定，視爲判定結果自動失敗。</p>
+<p class="rule">互動系技能：互動技能往往是技巧與知識的結合，與生理技能相似，如果互動技能爲 0 ，你仍然可以嘗試進行判定，但是會失去兩個成功數，其中有一部分技能，甚至是一部分技能的一部分用法， ST 可以認定爲 0 時無法判定，視爲結果自動失敗，例如表達 - 彈奏鋼琴。</p>
+<p class="rule">獲得技能等級</p>
+<p class="rule">玩家在創造角色時，會發現自己可以學習的技能有限，而且等級也有限。角色不像現實裏的人那樣多才多藝。然而，你角色卡上的技能並不能真正代表人物可以做的事。</p>
+<p class="rule">人物可能熟悉某些技能，比如做飯，翻牆，騎單車，開汽車。但是會如此做並不代表角色真的擁有手藝 - 做飯，運動（騎車），駕駛（汽車），攀爬這些技能級數。這些技能級數代表的是角色的專業程度。</p>
+<details class="ex"><summary>範例 1　<span class="pv">參加世界廚藝大賽，參加攀巖比賽，環法騎行大賽，以…</span></summary><div class="exbody">參加世界廚藝大賽，參加攀巖比賽，環法騎行大賽，以及漂移。</div></details>
+<p class="rule">那麼在沒有技能等級的情況下，應該如何處理。</p>
+<p class="rule">那麼我們首先要確定，不是所有的行動都需要使用技能檢定。在一般情況下進行日常生活和工作是很容易的。容易到不需要檢定，比如你拿起水杯進行了一次喝水這個行爲是完全不需要進行任何檢定的。</p>
+<p class="rule">平凡生活下，一般行爲的 DC 可以說忽略不計，稍微有一些難度的最多也只有 DC1 的情況，更不要提更高的 DC 。平凡的日子下，你不會與敵人生死相搏，你也不會翱翔天際，更沒有嚴格的時間限制。如此一來，難度大幅度降低，即使不需要對應技能的級數，也可以成功。</p>
+<p class="rule">然而，只有花費經驗購買的技能，纔是角色在危及時保護自己，拯救他人的最佳依賴。</p>
+<p class="rule">技能的等級代表了角色對技能的掌握程度。人物的每項技能都有技能等級，範圍從 0~15 。進行技能檢定時，將技能等級加到對應的檢定中，每有 1 級技能，這意味着你可以多投一個骰子。因此，技能等級越高，檢定結果就越好。級數反應了角色在技能上的擅長程度與訓練程度。</p>
+<p class="rule">一般來說，技能 10 的角色比技能 9 的角色，在該技能的應用和使用上更加熟練和專業。</p>
+<p class="rule">所以，在某些特定的級數上，我們將給予特定的附加成功來獎勵達到該等級的角色。</p>
+<p class="rule">技能等級在達到 5 、 10 、 11 、 13 、 15 時分別會爲該技能判定提供 1 個附加成功，因此最多獲得 5 個。</p>
+<p class="rule">而獲得技能等級，則是通過消耗遊戲中得到的 “ 經驗值 ” 來提升的。</p>
+<p class="rule">技能最多被提升到 15 級。通過從主神處兌換提升技能需要（當前技能等級 -1 ） ×2XP ，最低爲 1 點。特殊的，將技能從 0 級提升到 1 級需要 3XP 。</p>
+<p class="rule">經驗減免：隨着技能等級的提升，玩家可以無師自通的習得某些能力和技巧。這表現爲 當玩家的技能等級在達到 6,9,12,14 時分別可以選擇一個前提條件包括該技能的專長或基於該技能使用的 自創技能，在學習該專長或自創該技能時減少 12/24/39/54 點 “ 經驗值 ” 的消耗，最低將消耗降低爲 0 。</p>
+<p class="rule">減少的經驗不能分攤到多個不同的能力上（同一專長，稱號中的不同等級認爲是不同能力），但是減少的經驗可以疊加到一個能力上，並非在選擇該專長或能力時就要同時學習，因此若有能力 A 需要 70 XP ，人物可以在技能等級到 12 時，累積爲 A 減少 75XP 消耗，這樣做可以免費獲得這個能力。</p>
+<p class="rule">只用通過XP或者永久提升的方式獲得的技能，纔可以享受XP減免，任何複製，臨時提升等方式無法獲得。</p>
+<p class="rule">某些能力將自動提升技能等級，當你失去這些能力時（如洗點），則計算你在本技能上投入的有效經驗，然後重新購買一次，多餘的經驗也必須投入到本技能中，直至補全剩餘經驗如常升級。（如技能等級2，自動提升到3，然後玩家花費4XP提升到4級，這個時候進行了洗點，則技能變回2，然後本技能投入了4點經驗，技能等級變爲3，然後本技能中計入2點經驗，直至再投入2點經驗，則升級到4級）</p>
+<p class="rule">專業</p>
+<p class="rule">在使用技能的過程中，我們將使用某些專業。
+因爲技能本身則是包含一個巨大的分類，同一個技能可能代表着不同領域的事業和專業，所以我們對其進行了區分。
+一般而言， 技能上的專業需要花費1XP來獲得。獲得後在進行對應專業的技能檢定上獲得對應的專業加值，通常爲 1DP。
+ 需要注意的是， 若你在對應的技能上沒有對應的專業，則你在進行該技能檢定時，視爲你的技能級數下降一半，向下取整，但是這不會讓你視爲沒有本技能。
+ 這代表着你雖然是一個跑步運動員，但是在跳遠看來你並不夠專業。
+而當 技能在提升到3和5時，可以立即免費獲得技能下的一個專業，無論是怎樣提升到的，也可以暫時不獲得，在需要的時候再獲得也可以。
+ 在資源部分，專業一般寫在對應技能後的括號中，如白刃（斧），醫學（急救），掩飾（易容）等。</p>
+<p class="rule">有一些技能擁有特殊的子分類，其子分類寫作“技能名稱-技能子項”。
+這種情況下，該技能的專業變爲子技能，這意味着你在購買該技能時，需選擇該技能下的一個對應專業，然後提升對應專業所代表的子項的等級，這樣做會如常獲得專業加值。
+例如“手藝-製造科技盔甲”。其有單獨的等級，也就是說你可能同時擁有“手藝-製造科技盔甲3級”以及“手藝-製造科技武器5級”，此時對應不同的情況分別生效。並且這些技能都需要投入XP分別升級。</p>
+<p class="rule">並且這些技能升級也會獲得上述的經驗減免獎勵，但是每個技能只有第一個到達對應級別的子項才能獲得，也就是如果說“手藝-製造科技盔甲”是手藝技能所有子項中第一個到達了6級的，則獲得對應的經驗減免。接下來若“手藝-製造科技武器”也到達了6級，則不會再次獲得經驗減免。
+同時，技能子項依舊屬於專業，例如進行“手藝-製造科技武器”的檢定時，會因爲擁有“製造科技武器”的專業（實際上是子項）而獲得專業加值。
+然而，這類技能在子項首次提升到3級與5級時，不再獲得免費專業的獎勵。</p>
+<p class="rule">同時滿足多個專業的行動中，專業加值不會疊加。</p>
+<p class="rule">技能的使用</p>
+<p class="rule">使用技能時，必須進行技能檢定。技能檢定結果越大，人物的表現越好。技能檢定結果必須大於或等於某一數值纔算成功（通常是難度等級，簡稱 DC ，或對手的檢定結果）。執行的工作越難，必須達到的數值也愈高。</p>
+<p class="rule">環境可能影響技能使用。一般而言，若沒有外界干擾，人物可以專心工作，就不容易發生簡單錯誤。若時間充裕，人物可以一試再試，以獲得最佳結果。若有其他人幫忙，人物也可能完成無法獨立完成的工作。</p>
+<p class="rule">一般來說，爲任何一次行動所進行的判定大多會使用 關鍵屬性 + 關鍵技能等級（對應專業） 來進行。</p>
+<p class="rule">這代表着角色的天賦（屬性） + 訓練程度（技能等級） + 該領域上的專業程度（專業） + 運氣（扔骰結果）。</p>
+<p class="rule">當然還有其他能力或者情況會影響角色的技能檢定。</p>
+<p class="rule">在進行技能檢定時，玩家投擲上述相加的骰子然後計算其他的影響技能檢定的能力或者情況，最後得出所要投擲的骰子數，然後進行檢定，根據成功數對難度（ DC ）的對比來視爲是否成功。</p>
+<p class="rule">當然除了難度之外，還有一種對抗，這種情況下，角色的檢定結果需與另外一個角色（或者多個角色）的檢定結果進行比較，這種稱之爲對抗檢定，根據對抗檢定的規則來判定是否成功。</p>
+<p class="rule">而一次行動所 進行的判定究竟關聯何種關鍵技能以及何種關鍵屬性，我們將在下面進行詳述。</p>
+<p class="rule">對於沒有詳述的部分，在很大程度上取決於 ST 眼中的常識，並且可能有多種屬性 + 技能的組合均合適，由 ST 選擇最合適的一種，規則會定出一些常見的判定方式。</p>
+<p class="rule">重試</p>
+<p class="rule">一般而言，技能檢定失敗時，人物可不限次數地重試。不過，檢定失敗造成的後果必須列入考慮。某些工作只可嘗試一次，失敗後該技能就行不通了。對大多數技能來說，若之前已經檢定成功，再度檢定成功並不會影響結果。</p>
+<details class="ex"><summary>範例 2　<span class="pv">玩家 A 嘗試進行攀爬檢定，剛剛開始就失敗了，他…</span></summary><div class="exbody">玩家 A 嘗試進行攀爬檢定，剛剛開始就失敗了，他掉了下來，但是由於高度很低，所以並不會造成什麼後果，而且他可以繼續嘗試。</div></details>
+<p class="rule">而當他爬到了 10 米高的時候，他失敗了，這個時候，那麼他就需要承受墜落傷害作爲其失敗的後果，但是他依然可以爬起來重新嘗試。</p>
+<p class="rule">時間與技能檢定</p>
+<p class="rule">使用技能的耗費時間並不相同，有些不用時間，有些要花 1 輪，有些甚至要數輪或更久。大多數的技能使用可歸類於標準動作（ Standard 
+actions ）、移動動作（ Move actions ）、或整輪動作（ Full-round actions ）。這些動作類別定義着，在以戰鬥輪（ 1 輪 =6 秒）爲單位的時間序列下，執行該動作耗費的時間，與該動作和移動的相對規則（詳見 “ 場景與動作規則 ” 頁）。</p>
+<p class="rule">對事件瞬間反應或包含於動作中的技能檢定，不算一個單獨的動作。而某些技能檢定即包含人物移動。例如，跳躍，攀爬或者游泳。</p>
+<p class="rule">而當角色需要進行一件非常長的事情，則我們將使用週期檢定。</p>
+<p class="rule">週期檢定是指當角色做一件事情時，需要的時間較長，而且是可以長期推進的。</p>
+<p class="rule">諸如：製作一件盔甲或者武器。爲一個病人做手術。寫一段程序代碼，這些都是需要週期長期檢定的。</p>
+<p class="rule">週期檢定一般包括檢定週期，和總 DC 來組成的。</p>
+<p class="rule">檢定週期一般則是該檢定的週期單位，角色每次檢定將記錄其成功數，累計計算，當成功數超過或者到達總 DC 時，則該檢定成功。同時，當檢定過程中，一旦骰出的 “1” 的數量超過了總 DC ，則該次長期檢定自動失敗，之前累計的成功數全部失去，若投入資源則一併失去，甚至有可能造成極其嚴重的後果。</p>
+<details class="ex"><summary>範例 3　<span class="pv">玩家 A 給另外一個玩家進行手術，則是一個 DC…</span></summary><div class="exbody">玩家 A 給另外一個玩家進行手術，則是一個 DC 爲 10 週期爲小時的智力 + 醫療（外科手術）的週期檢定，玩家 A 第一次檢定成功數爲 3 ，第二次爲 2 ，第三次爲 2 ，第四次爲 5 ，這個時候總計超過了 10 ，則手術成功，花費了 4 個小時。</div></details>
+<p class="rule">若在其間，玩家 A 投出的 1 超過了 10 點，則此時手術失敗，之前投入的時間全部失去，而被手術的玩家傷勢可能會更加嚴重（由 ST 判斷）。</p>
+<p class="rule">資源部分有些地方提到的“延長檢定”就是“週期檢定”。</p>
+<p class="rule">不可能的任務</p>
+<p class="rule">人物偶爾會試着做些實際上不可能完成的工作。此時， DC 可能爲 40 、 60 甚至更高。</p>
+<p class="rule">所謂不可能的任務很難預先界定，大多是毫無道理、純屬運氣的事情。比如逆流游上瀑布，徒手挖開 10 米深的巨坑，從 30 層樓跳下來毫髮無損。 ST 可決定何事爲完全不可能，何事爲幾乎不可能。</p>
+<p class="rule">但是，由於我們的角色都是超凡之人，在遊戲的過程中他們或多或少已經獲得了無數的超能力，所以擁有特殊能力或者極高技能等級的角色，還是有能力完成驚人之舉。</p>
+<p class="rule">多人同時使用技能</p>
+<p class="rule">當多人同時爲同一目的使用技能，其效果可能累加。</p>
+<p class="rule">這要區別於該效果是針對個人還是針對另外一個目標。</p>
+<details class="ex"><summary>範例 4　<span class="pv">角色們可以集體制造一個東西，這種情況下，所有人可…</span></summary><div class="exbody">角色們可以集體制造一個東西，這種情況下，所有人可以爲同一目標使用技能，其效果疊加。</div></details>
+<details class="ex"><summary>範例 5　<span class="pv">角色需要游泳穿越一片海域，這種情況，就無法所有人…</span></summary><div class="exbody">角色需要游泳穿越一片海域，這種情況，就無法所有人爲同一目標使用技能，每個人只能爲自己負責。</div></details>
+<p class="rule">但是在這種情況下，我們依然可以選擇幫助他人。</p>
+<p class="rule">這種情況下，角色可以放棄自己的當回合行動，然後對目標進行一次對應行動的檢定，然後目標進行該行動時，獲得相當於成功數的環境加值。</p>
+<details class="ex"><summary>範例 6　<span class="pv">玩家 A 正在進行遊泳檢定。此時玩家 B 決定幫…</span></summary><div class="exbody">玩家 A 正在進行遊泳檢定。此時玩家 B 決定幫助玩家 A ，於是玩家 
+ B 在自己回合時放棄了自己的行動，然後進行了一個力量 + 運動（游泳）檢定，獲得了 3 個成功。之後，當輪到玩家 A 行動時，其力量 + 運動（游泳）檢定獲得 3DP 的環境加值。</div></details>
+<p class="rule">需要注意的是，這種方法幫助他人的話，若被幫助者在下回合沒有進行對應行動的話，則該環境加值則會失去。</p>
+<p class="rule">屬性檢定</p>
+<p class="rule">若人物想完成的工作無適當之技能檢定可供引用，則進行屬性檢定。</p>
+<p class="rule">也就是說從 關鍵屬性 + 關鍵技能等級（對應專業） 的檢定變爲 關鍵屬性 的檢定。</p>
+<details class="ex"><summary>範例 7　<span class="pv">雙方掰手腕，拔河等類似的檢定都是沒有技能，而是單…</span></summary><div class="exbody">雙方掰手腕，拔河等類似的檢定都是沒有技能，而是單純的力量檢定對抗。</div></details>
+<p class="rule">生理系技能：</p>
+<p class="rule">心智系技能：</p>
+<p class="rule">互動系技能：</p>
+<p class="rule">運動</p>
+<p class="rule">學識</p>
+<p class="rule">馴獸</p>
+<p class="rule">肉搏</p>
+<p class="rule">電腦</p>
+<p class="rule">感受</p>
+<p class="rule">駕駛</p>
+<p class="rule">手藝</p>
+<p class="rule">表達</p>
+<p class="rule">槍械</p>
+<p class="rule">調查</p>
+<p class="rule">脅迫</p>
+<p class="rule">盜竊</p>
+<p class="rule">醫學</p>
+<p class="rule">交際</p>
+<p class="rule">躲藏</p>
+<p class="rule">神祕學</p>
+<p class="rule">掩飾</p>
+<p class="rule">求生</p>
+<p class="rule">科學</p>
+<p class="rule">白刃</p>
+<p class="rule">弓箭</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

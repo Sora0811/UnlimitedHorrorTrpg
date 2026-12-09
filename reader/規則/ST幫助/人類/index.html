@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人類 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/ST幫助/人類</div>
+
+
+<p class="rule">人類 
+ 比如斯萊德</p>
+<p class="rule">變態食人魔 D 級怪物 出自《 致命彎道》 BOSS 級</p>
+<p class="rule">力量 6 敏捷 4 耐力 6 
+ 智力 2 感知 4 決心 4 風度 2 操控 1 
+ 沉着 3</p>
+<p class="rule">運動： 5 （自我保護）</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏： 4</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 1</p>
+<p class="rule">駕駛： 2</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械： 4 （手槍，機槍，散彈槍）</p>
+<p class="rule">調查： 2 （找人）</p>
+<p class="rule">脅迫： 4 （威嚇）</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：1</p>
+<p class="rule">躲藏： 4 （躲藏 潛行）</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：1</p>
+<p class="rule">求生： 4 （強韌，追蹤）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃： 4 （匕首，長劍，手斧）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：死硬 
+5 ，健步如飛 3 ，警覺 3 ，鋼鐵胃袋 
+1 ，功夫 2</p>
+<p class="rule">D 級 BOSS 模板</p>
+<p class="rule">生命： 14</p>
+<p class="rule">體型： 5</p>
+<p class="rule">意志： 7</p>
+<p class="rule">先攻： 12</p>
+<p class="rule">速度： 20</p>
+<p class="rule">攻擊 :</p>
+<p class="rule">武器：槍械：小型自動手槍，衝鋒槍，散彈槍</p>
+<p class="rule">武器：白刃：匕首，長劍，手斧</p>
+<p class="rule">防禦：</p>
+<p class="rule">破爛皮甲： 2/2 皮甲，輕甲</p>
+<p class="rule">其擁有一輛破卡車，數據上視爲沙漠襲擊者。</p>
+<p class="rule">特性：</p>
+<p class="rule">醜陋外貌：任何第一次看見變態食人魔的目標均需要進行一個 DC 等於食人魔風度的的意志檢定，若失敗，則獲得差值的恐懼點數</p>
+<p class="rule">食人：食人魔長期喫同類，每當他喫下以人類爲材料的食物時，獲得 +3 士氣在任何檢定或行動上，持續 24 小時</p>
+<p class="rule">集體行動：當同一場景內超過有一個變態食人魔時，則所有食人魔的全部檢定獲得 +2DP 環境加值。</p>
+<p class="rule">追蹤好手：當變態食人魔進行追蹤檢定時，其支線視爲提升 1 級，並且獲得 3DP 修行加值。</p>
+<p class="rule">部落首領 D 級怪物 
+出自《狂蟒之災》 BOSS 級</p>
+<p class="rule">力量 6 敏捷 6 耐力 4 智力 2 
+ 感知 4 決心 3 風度 1 
+ 操控 1 沉着 3</p>
+<p class="rule">運動： 3</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸： 1</p>
+<p class="rule">肉搏：</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 1</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝： 1</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 3</p>
+<p class="rule">脅迫： 1</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學： 1</p>
+<p class="rule">交際： 1</p>
+<p class="rule">躲藏： 3 （潛行）</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾： 1</p>
+<p class="rule">求生： 5 （追蹤）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃： 5 （長矛）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：警覺 3 
+ 精通先攻 3 死硬 2 健步如飛 3</p>
+<p class="rule">D 級 BOSS 模板</p>
+<p class="rule">生命： 10</p>
+<p class="rule">體型： 5</p>
+<p class="rule">意志： 6</p>
+<p class="rule">先攻： 9</p>
+<p class="rule">速度： 22</p>
+<p class="rule">攻擊：</p>
+<p class="rule">長矛： 4L 人造白刃武器，體積 4 ，擁有<span class="tref" data-t="長柄武器" data-v="" role="button" tabindex="0">長柄武器</span><span class="tref" data-t="雙手" data-v="" role="button" tabindex="0">雙手</span>特性。</p>
+<p class="rule">吹箭： 2L 人造遠程武器，基礎射程 10 米，擁有<span class="tref" data-t="高速" data-v="2" role="button" tabindex="0">高速 2</span>特性，若命中，則目標進行一個 DC4 的強韌豁免，若失敗，目標受到差值的毒素傷害和麻痹點數，這是一個自然本質的毒素效果。</p>
+<p class="rule">防禦：</p>
+<p class="rule">部族盔甲：擁有 3/3 盔甲防禦，視爲輕甲</p>
+<p class="rule">羽毛帽：防禦獲得 3 點偏斜防禦，脅迫檢定 +3DP 增強加值。</p>
+<p class="rule">特性：</p>
+<p class="rule">部落酋長：酋長可以命令部落成員，並且部落酋長在場時，所有部落成員（包括自己）攻擊，防禦以及對抗檢定獲得 1DP 士氣加值。</p>
+<p class="rule">叢林行者：酋長由於常年在叢林生活，其免疫叢林的困難地形。並且在叢林中躲藏，潛行，追蹤 +3DP 環境加值。</p>
+<p class="rule">諾靈頓 C 級怪物 
+出自《加勒比海盜 1 》 BOSS 級</p>
+<p class="rule">力量 4 敏捷 11 耐力 4 智力 4 
+ 感知 11 決心 6 風度 6 
+ 操控 4 沉着 6</p>
+<p class="rule">運動： 4 （平衡感 游泳）</p>
+<p class="rule">學識： 2 （海航）</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏： 4</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 2</p>
+<p class="rule">駕駛： 4 （船隻）</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械： 8 （燧發槍，手槍）</p>
+<p class="rule">調查： 2</p>
+<p class="rule">脅迫：</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際： 2 （說服）</p>
+<p class="rule">躲藏：</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾： 2</p>
+<p class="rule">求生： 4</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃： 8 （長劍）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：死硬 2 
+ 鋼鐵意志 5 鋼鐵胃袋 精通先攻 3 警覺 3 劍擊 5 
+ 傾城之貌 3 武器嫺熟：長劍</p>
+<p class="rule">C 級 BOSS 模板</p>
+<p class="rule">體積： 5</p>
+<p class="rule">生命： 10
+ 先攻： 24
+ 意志： 14
+ 速度： 25</p>
+<p class="rule">攻擊能力：</p>
+<p class="rule">儀式祝福長劍： 7L 長劍，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>【光明】【 9 加骰】特性。</p>
+<p class="rule">燧發槍： 7L 遠程槍械，基礎射程 20 米，彈數 1 發，需要力量 3 ，體積 1 如常使用。</p>
+<p class="rule">防禦能力：</p>
+<p class="rule">皇家海軍皮甲：擁有 4/4 盔甲防禦，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性</p>
+<p class="rule">特性：</p>
+<p class="rule">指揮官：當諾靈頓身邊每有一個皇家海軍，其海軍和諾靈頓的攻擊，防禦以及對抗檢定就會獲得 1 點士氣加值，上限爲諾靈頓的風度值。</p>
+<p class="rule">無畏艦長：諾靈頓在無畏艦上會獲得決心值的力場防禦，在攻擊上會獲得其沉着值的環境價值。</p>
+<p class="rule">准將徽章：諾靈頓最多可以無視 5 點高速。</p>
+<p class="rule">海上行者：常年的海上作戰讓你十分熟悉海上的情況，你無視海上顛簸以及海風等惡劣環境造成的環境減值。</p>
+<p class="rule">水手：諾靈頓熟知大海的一切，海上作戰相關的平衡感，攀爬等檢定自動成功以及海洋相關的學識，駕駛船隻，修理船隻等檢定獲得 3 點附加成功。 ===========================================================================================================</p>
+<p class="rule">巴博薩 C 級怪物 詛咒狀態 
+出自《加勒比海盜 1 》 BOSS 級</p>
+<p class="rule">力量 4 敏捷 11 耐力 6 智力 4 
+ 感知 11 決心 6 風度 4 
+ 操控 2 沉着 6</p>
+<p class="rule">運動： 4 （平衡感 游泳）</p>
+<p class="rule">學識： 2 （海航）</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏： 4</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 2</p>
+<p class="rule">駕駛： 4 （船隻）</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械： 8 （燧發槍，手槍）</p>
+<p class="rule">調查： 2</p>
+<p class="rule">脅迫：</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際： 2 （說服）</p>
+<p class="rule">躲藏：</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾： 2</p>
+<p class="rule">求生： 4</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃： 8 （長劍）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：死硬 2 
+ 鋼鐵意志 3 精通先攻 3 警覺 3 
+ 劍擊 5 武器嫺熟：長劍</p>
+<p class="rule">C 級 BOSS 模板 
+不死生物</p>
+<p class="rule">體積： 5</p>
+<p class="rule">生命： 13
+ 先攻： 24
+ 意志： 14
+ 速度： 25</p>
+<p class="rule">攻擊能力：</p>
+<p class="rule">長劍： 7L 長劍，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性。</p>
+<p class="rule">燧發槍： 7L 遠程槍械，基礎射程 20 米，彈數 1 發，需要力量 3 ，體積 1 如常使用。</p>
+<p class="rule">防禦能力：</p>
+<p class="rule">骷髏身軀：獲得 4 點天生防禦， DR3/ 鈍擊，再生 1</p>
+<p class="rule">特性：</p>
+<p class="rule">詛咒的不死者：巴博薩免疫非【光明】特性造成的致命傷害。並且巴博薩無法避免的獲得 5 點沮喪點數以及 3 點精神束縛。同時巴博薩免疫非本能力帶來的心靈效果以及劇痛。一旦巴博薩解除詛咒，則失去本特性。</p>
+<p class="rule">集團作戰：周圍每有一個海盜，你的攻擊和防禦獲得 1DP 加值，上限爲你的感知值。</p>
+<p class="rule">腐朽光環：巴博薩每輪對周圍風度 / 米內的敵人造成 3 點恐懼點數，意志豁免。</p>
+<p class="rule">海上行者：常年的海上作戰讓你十分熟悉海上的情況，你無視海上顛簸以及海風等惡劣環境造成的環境減值。</p>
+<p class="rule">水手：巴博薩熟知大海的一切，海上作戰相關的平衡感，攀爬等檢定自動成功以及海洋相關的學識，駕駛船隻，修理船隻等檢定獲得 3 點附加成功。 ===========================================================================================================</p>
+<p class="rule">傑克 司派羅 B 級怪物 
+出自《加勒比海盜 1 》 BOSS 級</p>
+<p class="rule">力量 4 敏捷 11 耐力 4 智力 4 
+ 感知 16 決心 11 風度 11 
+ 操控 4 沉着 16</p>
+<p class="rule">運動： 10 （平衡感 游泳 攀爬）</p>
+<p class="rule">學識： 5 （地理）</p>
+<p class="rule">馴獸： 1</p>
+<p class="rule">肉搏： 3</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 3</p>
+<p class="rule">駕駛： 5 （船隻）</p>
+<p class="rule">手藝： 5 （修理船隻 航海）</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械： 5 （手槍）</p>
+<p class="rule">調查：</p>
+<p class="rule">脅迫： 3</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學： 1 （急救）</p>
+<p class="rule">交際： 5 （說服 收集信息）</p>
+<p class="rule">躲藏： 5</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾： 5（唬騙）</p>
+<p class="rule">求生： 5</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃： 10 （長劍）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：死硬 5 
+ 鋼鐵意志 5 鋼鐵胃袋 精通先攻 3 警覺 3 劍擊 5 
+ 傾城之貌 5 武器嫺熟：長劍</p>
+<p class="rule">B 級 BOSS 模板</p>
+<p class="rule">體積： 5</p>
+<p class="rule">生命： 9
+ 先攻： 35
+ 意志： 32
+ 速度： 25</p>
+<p class="rule">攻擊能力：</p>
+<p class="rule">長劍： 7L 長劍，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性。</p>
+<p class="rule">燧發槍： 7L 遠程槍械，基礎射程 20 米，彈數 1 發，需要力量 3 ，體積 1 如常使用。</p>
+<p class="rule">防禦能力：</p>
+<p class="rule">皮甲：擁有 2/2 盔甲防禦，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性</p>
+<p class="rule">特性：</p>
+<p class="rule">海上行者：常年的海上作戰讓你十分熟悉海上的情況，你無視海上顛簸以及海風等惡劣環境造成的環境減值。</p>
+<p class="rule">海之女神的眷顧：傑克免疫超過自身生命值最大值的傷害，在劇情中這視爲傑克以匪夷所思的技術躲開了。</p>
+<p class="rule">自由的傑克：傑克可以以一個自由動作讓黑珍珠的祝福暫時降臨到自己的身上，持續一個場景，持續時間內，傑克免疫任何控制類效果，包括擒抱，疲乏點數等，這個效果如果需要對抗則視爲 B 級超自然能力。</p>
+<p class="rule">幸運的傑克：傑克遇到危險時，總是會發生意外，每戰鬥一輪，傑克的所有檢定獲得 3 點機運加值，無限疊加，直至戰鬥結束，加值全部失去。並且當他受到任何攻擊和負面效果時，他可以進行一個機運檢定，如果出現成功，則完全抵消這次效果。該能力視爲一個 A 級因果律防禦能力，該機運檢定不享受“主角光環”特性。</p>
+<p class="rule">主角光環：傑克的機運骰恆定爲 10 ，必定成功，並且傑克在海上時所有檢定獲得其風度值的環境加值。</p>
+<p class="rule">神明之子：傑克免疫一切超凡神聖帶來的負面效果。</p>
+<p class="rule">摯愛朗姆酒：當傑克喝到朗姆酒之後，接下來一天內的所有檢定獲得其決心值的士氣加值。</p>
+<p class="rule">水手：傑克熟知大海的一切，海上作戰相關的平衡感，攀爬等檢定自動成功以及海洋相關的學識，駕駛船隻，修理船隻等檢定獲得 3 點附加成功。</p>
+<p class="rule">最後一發子彈：傑克司派羅的最後一發子彈，本次攻擊無視目標的所有防禦，每場景只能發動一次。</p>
+<p class="rule">戴維瓊斯 A 級怪物 
+出自《加勒比海盜 2 》 BOSS 級</p>
+<p class="rule">力量 21 敏捷 16 耐力 21 智力 8 
+ 感知 16 決心 16 風度 8 
+ 操控 8 沉着 8</p>
+<p class="rule">運動： 8 （平衡感 自我保護 游泳）</p>
+<p class="rule">學識： 4</p>
+<p class="rule">馴獸： 4</p>
+<p class="rule">肉搏：</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 4</p>
+<p class="rule">駕駛： 8 （船隻）</p>
+<p class="rule">手藝： 8</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械： 8 （ 手槍 炮）</p>
+<p class="rule">調查： 8 （搜索）</p>
+<p class="rule">脅迫： 4 （威嚇）</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際： 8 （說服）</p>
+<p class="rule">躲藏： 4 （躲藏 潛行）</p>
+<p class="rule">神祕學： 4 （死靈）</p>
+<p class="rule">掩飾：8（唬騙）</p>
+<p class="rule">求生： 13 （追蹤 強韌）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃： 13 （劍）</p>
+<p class="rule">科學： 4</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：精通先攻 3 ，警覺 3 ，劍擊 5 ，武器嫺熟 2 ，鋼鐵意志 5 ，洞察人心 3</p>
+<p class="rule">A 級 BOSS 模板，不死生物</p>
+<p class="rule">生命： 36</p>
+<p class="rule">體型： 5</p>
+<p class="rule">意志： 28</p>
+<p class="rule">先攻： 30</p>
+<p class="rule">速度： 47</p>
+<p class="rule">攻擊 :</p>
+<p class="rule">長劍： 9L 長劍，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="褻瀆" data-v="" role="button" tabindex="0">褻瀆</span>【 9 加骰】特性。</p>
+<p class="rule">燧發槍： 9L 遠程槍械，基礎射程 20 米，彈數 1 發，需要力量 3 ，體積 1 如常使用。</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 24 點，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>。 DR5/ 神聖， 5 點全能量抗力，再生 5 。</p>
+<p class="rule">傳奇海盜皮甲：提供 6/6 盔甲防禦，視爲輕甲，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性</p>
+<p class="rule">特性：</p>
+<p class="rule">傳奇海盜：作爲航行在生與死之間的船長，戴維瓊斯的威名傳遍四海，任何與戴維瓊斯作戰的目標均需要進行一個 DC 等於其風度的意志檢定，受到失敗數的恐懼點數。</p>
+<p class="rule">海洋的詛咒：戴維瓊斯作爲“飛翔的荷蘭人”的船長，他永生不死，免疫一切衰老效果，他的任何檢定均獲得相當於風度的褻瀆加值，並且一年僅可上岸一次。如果超出限制，則在陸地上視爲無助，並失去“海洋的詛咒”以及“聚魂棺”中所有正面能力（即除了聚魂棺中心臟的弱點）。戴維瓊斯可以在模糊視距範圍內以移動動作任意傳送，該能力不受糾纏、擒抱等狀態的影響。並且他可以視同靈體一樣穿過障礙物。</p>
+<p class="rule">聚魂棺：由於聚魂棺的保護，任何攻擊均無法對他造成致命傷害，除非該次攻擊來源是 S 級以上的因果律攻擊或超凡神聖 10 以上的神祗攻擊，並且其獲得“構裝體”特性。但是這也給他帶來了無以倫比的弱點，即一旦聚魂棺中的心臟受到任何傷害，則立即死亡。殺掉他的人將自己的心臟放入聚魂棺即可成爲下一任“飛翔的荷蘭人”的船長，獲得“海洋的詛咒”以及“聚魂棺”特性。</p>
+<p class="rule">海上行者：常年的海上作戰讓戴維瓊斯十分熟悉海上的情況，戴維瓊斯無視海上顛簸以及海風等惡劣環境造成的環境減值。</p>
+<p class="rule">水手：戴維瓊斯熟知大海的一切，海上作戰相關的平衡感，攀爬等檢定自動成功以及海洋相關的學識，駕駛船隻，修理船隻等檢定獲得 6 點附加成功。</p>
+<p class="rule">誇奇上校 A 級怪物 
+出自《阿凡達》 BOSS 級</p>
+<p class="rule">力量 21 敏捷 26 耐力 21 智力 26 
+ 感知 21 決心 11 風度 6 
+ 操控 6 沉着 11</p>
+<p class="rule">運動： 15 （全部專業）</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏： 10</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 5</p>
+<p class="rule">駕駛： 15 （全部專業）</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械： 15 （全部專業）</p>
+<p class="rule">調查： 5</p>
+<p class="rule">脅迫： 5</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學： 5</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏： 10</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 10 （全部專業）</p>
+<p class="rule">政治： 5</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：健步如飛 3 
+ 極限駕駛 5 精通先攻 3 火力手 5 
+ 重甲大師 4</p>
+<p class="rule">A 級 BOSS 模板</p>
+<p class="rule">生命： 31</p>
+<p class="rule">體型： 5</p>
+<p class="rule">意志： 35</p>
+<p class="rule">先攻： 55</p>
+<p class="rule">速度： 99</p>
+<p class="rule">特性：</p>
+<p class="rule">高級 AI ：誇奇上校的所有檢定包括防禦獲得 +16DP 的器械加值，在操作機甲時，機甲同樣獲得加值。</p>
+<p class="rule">裝備：</p>
+<p class="rule">機械裝甲單兵，</p>
+<p class="rule">戰鬥機器人</p>
+<p class="rule">體積 10 生命： 80</p>
+<p class="rule">出力： 26 機動： 26</p>
+<p class="rule">裝甲值： 40 
+ 硬度： 26</p>
+<p class="rule">速度： 300 米 
+加速度： 150 米</p>
+<p class="rule">開放駕駛艙：駕駛員直接暴露在正前方的炮火當中，位於機甲正前方 / 正側面的敵人能夠承受 -4/-16 的掩蔽減值以遠程方式攻擊駕駛員，如常計算駕駛員的防禦，機甲如常提供<span class="tref" data-t="封閉" data-v="" role="button" tabindex="0">封閉</span>特性。</p>
+<p class="rule">武器系統：</p>
+<p class="rule">機甲軍刀： 23L 武器，<span class="tref" data-t="破甲" data-v="15" role="button" tabindex="0">破甲 15</span>【 9 加骰】無視 B 級以下科技本質的裝甲和天生防禦。和 CC 級以下魔幻和特異本質裝甲和天生防禦。無視 5 點傷害減免和吸收。</p>
+<p class="rule">機甲槍： 26L 武器傷害，射程 300 米，【掃射】<span class="tref" data-t="火力壓制" data-v="" role="button" tabindex="0">火力壓制</span><span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span></p>
+<p class="rule">防禦系統：<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>特性</p>
+<p class="rule">溼瓦 A 級怪物 出自《 
+巴霍巴利王》 BOSS 級</p>
+<p class="rule">力量 26 敏捷 26 耐力 26 智力 11 
+ 感知 11 決心 11 風度 11 
+ 操控 11 沉着 11</p>
+<p class="rule">運動： 10 （全專業）</p>
+<p class="rule">學識： 4</p>
+<p class="rule">馴獸： 4</p>
+<p class="rule">肉搏： 10 （全專業）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 4</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 4</p>
+<p class="rule">脅迫： 4</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際： 8</p>
+<p class="rule">躲藏： 4 （躲藏 潛行）</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 10 （追蹤 強韌）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃： 10 （全專業）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭： 10 （全專業）</p>
+<p class="rule">專長：功夫 
+5 ，弓箭手 5 ，輕靈戰士 4 ，閃避與格擋 
+5 ，抓取飛箭 3 ，死硬 5 ，健步如飛 
+3 ，強健背肌 2 ，忍耐力 2 ，悄無聲息 
+3 ，精通先攻 3 ，警覺 3 ，冥想 
+3 ，鋼鐵意志 5 ，鼓舞士氣 3</p>
+<p class="rule">A 級 BOSS 模板</p>
+<p class="rule">生命： 46</p>
+<p class="rule">體型： 5</p>
+<p class="rule">意志： 26</p>
+<p class="rule">先攻： 44</p>
+<p class="rule">速度： 66</p>
+<p class="rule">攻擊 :</p>
+<p class="rule">溼瓦使用任何人造白刃武器，弓箭類武器以及自身的肉搏檢定獲得【 8 加骰】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性。</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 26 點， 13 點抵破甲， 20 點全能量抗力，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
+<p class="rule">可使用自由動作進行格擋，免疫遠程武器的高速</p>
+<p class="rule">特性：</p>
+<p class="rule">神力加身：溼瓦在計算負重上視爲將力量翻倍計算。</p>
+<p class="rule">決心：溼瓦可以使用意志值的基礎用法，並且溼瓦在使用意志值時可以額外再使用 1 點。</p>
+<p class="rule">超凡神聖：作爲溼婆的化身，溼瓦具有超凡神聖，視爲擁有 0 級的神聖免疫能力，能量抗力已計入。</p>
+<p class="rule">神聖：溼瓦的攻擊，防禦以及對抗檢定獲得相當於沉着值的洞察加值。</p>
+<p class="rule">印度加持：溼瓦的攻擊可以獲得相當於決心值的無名加值，增加相當於其耐力值的天生防禦，以及相當於其耐力值一半的抵破甲，已計入數據。</p>
+<p class="rule">巴霍巴利王 A 級怪物 
+出自《巴霍巴利王 》 BOSS 級</p>
+<p class="rule">力量 21 敏捷 16 耐力 21 智力 11 
+ 感知 16 決心 16 風度 11 
+ 操控 11 沉着 16</p>
+<p class="rule">運動： 10 （全專業）</p>
+<p class="rule">學識： 4</p>
+<p class="rule">馴獸： 4</p>
+<p class="rule">肉搏： 10 （全專業）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 4</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達： 4</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 4</p>
+<p class="rule">脅迫： 4</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際： 8</p>
+<p class="rule">躲藏： 4 （躲藏 潛行）</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾： 4</p>
+<p class="rule">求生： 10 （追蹤 強韌）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃： 10 （全專業）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭： 10 （全專業）</p>
+<p class="rule">專長：功夫 
+5 ，弓箭手 5 ，輕靈戰士 4 ，閃避與格擋 5 ，抓取飛箭 
+3 ，死硬 5 ，健步如飛 3 ，強健背肌 
+2 ，忍耐力 2 ，悄無聲息 3 ，精通先攻 
+3 ，警覺 3 ，冥想 3 ，鋼鐵意志 
+5 ，鼓舞士氣 3</p>
+<p class="rule">A 級 BOSS 模板</p>
+<p class="rule">生命： 36</p>
+<p class="rule">體型： 5</p>
+<p class="rule">意志： 38</p>
+<p class="rule">先攻： 40</p>
+<p class="rule">速度： 51</p>
+<p class="rule">攻擊 :</p>
+<p class="rule">巴霍巴利王 使用任何人造白刃武器，弓箭類武器以及自身的肉搏檢定獲得【 8 加骰】<span class="tref" data-t="破甲" data-v="8" role="button" tabindex="0">破甲 8</span><span class="tref" data-t="破魔" data-v="8" role="button" tabindex="0">破魔 8</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性。</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 26 點， 13 點抵破甲， 5 點全傷害吸收， 5 點全能量抗力，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
+<p class="rule">可使用自由動作進行格擋，免疫遠程武器的高速</p>
+<p class="rule">特性：</p>
+<p class="rule">決心： 巴霍巴利王 可以使用意志值的基礎用法，並且溼瓦在使用意志值時可以額外再使用 1 點。</p>
+<p class="rule">主角光環： 巴霍巴利王 的機運骰恆定爲 10 ，必定成功，並且 巴霍巴利王 在印度時所有檢定獲得其風度值的環境加值。</p>
+<p class="rule">神聖： 巴霍巴利王 的攻擊，防禦以及對抗檢定獲得相當於沉着值的洞察加值。</p>
+<p class="rule">印度加持： 巴霍巴利王 的攻擊可以獲得相當於決心值的無名加值，增加相當於其耐力值的天生防禦，以及相當於其耐力值一半的抵破甲，已計入數據。</p>
+<p class="rule">其他角色：以 巴霍巴利王 作爲藍本</p>
+<p class="rule">巴拉迪瓦王</p>
+<p class="rule">防禦：</p>
+<p class="rule">巴拉迪瓦王不能以自由動作格擋，取而代之的是巴拉迪瓦王擅長沉重武器，他所持有的任何白刃武器均獲得相當於他力量的<span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>，並額外獲得相當於力量附加成功的破甲和眩暈，該眩暈點數可疊加。</p>
+<p class="rule">浠佤伽米</p>
+<p class="rule">浠佤伽米不能以自由動作格擋，取而代之的是威嚴特性。</p>
+<p class="rule">威嚴：所有在 浠佤伽米模糊範圍內的敵人，任何檢定中均獲得相當於風度值的無名減值。</p>
+<p class="rule">=========================================================================================================== 
+ 卡塔帕 B 級怪物 
+出自《巴霍巴利王》</p>
+<p class="rule">力量 18 敏捷 11 耐力 18 智力 6 
+ 感知 11 決心 6 風度 2 
+ 操控 2 沉着 6</p>
+<p class="rule">運動： 6 （自我保護 平衡感 攀爬）</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸： 3</p>
+<p class="rule">肉搏：</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 3</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 3</p>
+<p class="rule">脅迫： 3</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學： 1</p>
+<p class="rule">交際： 3</p>
+<p class="rule">躲藏： 6 （躲藏）</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 6 （強韌）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃： 10 （全專業）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：劍擊 5 ，輕靈戰士 4 ，閃避與格擋 5 ，抓取飛箭 3 ，死硬 5 ，健步如飛 3 ，強健背肌 2 ，忍耐力 2 ，悄無聲息 3 ，精通先攻 3 ，警覺 3 ，鋼鐵意志</p>
+<p class="rule">生命： 29</p>
+<p class="rule">體型： 5</p>
+<p class="rule">意志： 14</p>
+<p class="rule">先攻： 23</p>
+<p class="rule">速度： 43</p>
+<p class="rule">攻擊 :</p>
+<p class="rule">卡塔帕 使用任何人造白刃武器檢定獲得【 8 加骰】<span class="tref" data-t="高速" data-v="5" role="button" tabindex="0">高速 5</span>特性。</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 18 點， 9 點抵破甲， 2 點全能量抗力，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span></p>
+<p class="rule">特性：</p>
+<p class="rule">印度劍聖：卡塔帕可以將敏捷作爲速度加值加在攻擊和防禦，以及反射豁免中。</p>
+<p class="rule">印度加持：卡塔帕 
+的攻擊可以獲得相當於決心值的無名加值，增加相當於其耐力值的天生防禦，以及相當於其耐力值一半的抵破甲，已計入數據。</p>
+<p class="rule">時刻警覺：卡塔帕擁有 B 級的免疫措手不及能力，以及多次攻擊減值。</p>
+<p class="rule">奴隸之身：卡塔帕免疫任何心靈上脅迫，奴役，魅惑等效果，但是卡塔帕對其主人的命令要絕對遵守，視爲 S 級的奴役術效果。</p>
+<p class="rule">張啓靈 C 級怪物 
+出自《盜墓筆記》</p>
+<p class="rule">力量 11 敏捷 11 耐力 6 智力 2 
+ 感知 11 決心 12 風度 1 
+ 操控 1 沉着 6</p>
+<p class="rule">運動： 8 （全專業）</p>
+<p class="rule">學識： 3 （歷史 地理）</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏： 8 （拳頭 掌 格擋 踢 擒抱）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受：</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械： 3 （手槍 機槍）</p>
+<p class="rule">調查： 5 （搜索 聆聽）</p>
+<p class="rule">脅迫：</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏： 2</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：1</p>
+<p class="rule">求生： 5 （追蹤 野外求生 強韌）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃： 8 （重劍 格擋）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：健步如飛 3 ，死硬 2 
+ 警覺 3 閃避與格擋 2 輕靈戰士 2</p>
+<p class="rule">免疫毒素，疾病，詛咒。</p>
+<p class="rule">生命： 13</p>
+<p class="rule">體積： 5</p>
+<p class="rule">意志： 21</p>
+<p class="rule">先攻： 18</p>
+<p class="rule">速度： 32 米</p>
+<p class="rule">攻擊：</p>
+<p class="rule">天生武器爲 6L</p>
+<p class="rule">黑金古刀： 10L 重劍，破甲 4 ，擁有<span class="tref" data-t="沉重" data-v="" role="button" tabindex="0">沉重</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>【 9 加骰】<span class="tref" data-t="精金" data-v="" role="button" tabindex="0">精金</span>。</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 2 點</p>
+<p class="rule">防彈衣：盔甲防禦 4/4 ，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span></p>
+<p class="rule">特性：</p>
+<p class="rule">麒麟之力：消耗 1 點意志，持續 1 輪，全屬性獲得 2 點內在加值</p>
+<p class="rule">鮮血附魔：每對自己造成 1 點不可避免的衝擊傷害則提升武器傷害 1L ，以及破魔 1 點。</p>
+<p class="rule">麒麟之血：免疫毒素，疾病，詛咒。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

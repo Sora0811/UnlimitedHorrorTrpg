@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>狐狸醬的原創劇本編寫經驗 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/特殊規則部分/狐狸醬的原創劇本編寫經驗</div>
+
+
+<p class="rule">狐狸醬的原創劇本編寫經驗</p>
+<p class="rule">這是佐菲狐根據自己長年累月自寫劇本和開團後，對於原創團劇本編寫的一部分心得經驗的總結。</p>
+<p class="rule">首先，原創團可以分爲三種：</p>
+<p class="rule">第一種是完全原創類型，這屬於從劇本的世界觀、npc設定方面都是st自己獨立製作的類型，當然，根據st和pc們的個人喜好可能會有個別角色亂入，例如佐菲狐就喜歡在一些自寫劇本里亂入艾爾之光的艾拉這一角色。</p>
+<p class="rule">這種劇本的優點在於劇本除了st或者極個別人外無人得知，所以pc們跑起來會有新鮮感而且有很高的探索成分，當故事出現漏洞後st可以即時彌補。缺點在於由於劇本的世界觀設定無人得知，所以pc們跑團的時候會兩眼一摸黑，當pc們探索無果後很容易削減pc們的跑團慾望。</p>
+<p class="rule">第二種是部分原創類，這一類型屬於劇本的世界觀或者npc依靠另一或者多個其他劇本、故事製作而成，例如st依靠着刀劍神域的世界觀再創作編寫了一部分的故事，但是這部分故事並不需要依靠原本的故事的主線劇情，可以有一定的交集亦或者完全無交集。</p>
+<p class="rule">這種劇本的優點在於世界觀或者npc爲pc們所熟知，開團的時候pc們並不會兩眼一摸黑。缺點在於，由於這種劇本的世界背景爲pc所熟知，pc很有可能使用合理的理由接觸原本故事主角或者重要配角從而搶奪他們的資源亦或者嘗試將其直接殺害以獲得大量的支線與積分（需要注意的是，雖然爲很多人所不喜，但是元祖無限獲得支線或者積分的條件就是改變原本故事劇情，所以這種殺害主角或者主要配角的行爲意外的合理），這種情況很容易導致戰力崩壞以及pc與pc或者與st間的撕逼導致團直接報銷。</p>
+<p class="rule">第三種其實已經不算原創，這種情況屬於st依靠已有故事進行小範圍的修改得出的劇本。這種劇本的優先在於方便製作，其餘的優點和缺點和第二種其實基本上一模一樣，而且pc可以更加多的接觸已經熟悉的npc，但是缺點更加明顯。首先由於st並不是故事原本的作者，所以並不清楚原有故事角色的行動模式，即使讀過原作也看過原作改編動畫或者漫畫，但是始終無法和原著作者相比，再加上現在的開團類型基本上爲文字，導致缺乏動畫CV的參與，導致原著已有角色缺乏靈動性，說白了點就是走樣了，與原來的角色不一樣。</p>
+<p class="rule">以上爲3種原創團的優劣點，下面我會分享一些我的劇本製作心得，但是由於本人的實際情況，只有第一和第二種原創劇本的心得，所以請各位諒解。</p>
+<p class="rule">劇本的創作：</p>
+<p class="rule">劇本的分類：劇本的來源都是st們的靈機一動，這個時候st們基本上都會以這個靈感爲原地進行拓展，隨後想出“啊。這個故事該xxx結尾，大概可以這麼來”，這便是主線劇情以及劇本的原始雛形，這個時候就需要設定好世界觀以及主要的npc，這些npc包括但不限於：任務發佈者、boss、特殊任務觸發者、指引者（在pc們卡關或者剛剛進入的時候給予線索的npc，也可以和任務發佈者爲同一角色）。</p>
+<p class="rule">需要注意的是，既然決定開團那麼就需要爲劇本、npc、pc們以及團負責，這便需要一個可以拿來開、邏輯沒有太多問題的劇本，這便需要st有足夠的腦洞在原有的靈感上進行拓展，這就會形成大綱，這個時候st們就需要面臨一個問題，是繼續以大綱進行拓展從而進一步的製作與豐富劇本，還是就依照大綱即興發揮，這兩種情況各有優劣，下面爲各位分析說明。</p>
+<p class="rule">繼續拓展：以大綱進行拓展從而進一步的製作與豐富劇本需要st有足夠的靈感以及腦洞，這其實並不需要多少的文筆來撰寫多麼華麗的辭藻，這個時候其實最主要的工作在於完整各種分支任務和主線任務，讓它們變得豐滿以及稍微可控。這需要更多的靈感，st需要先爲這些任務製作npc，這些npc的數量根據st爲這個劇本準備的任務的數量變化而變化，但是通常數量都不會少，一個小型的支線任務的主要npc可能就需要3個以及以上的數量。這些npc需要st進行大致的設定，包括但不限於他們的人際關係以及活到現在大概經歷了什麼並且根據任務難度以及世界觀設定從而給他們設定能力，這是一項很繁雜的工作，其次st需要自己代入pc進行模擬“如果我是pc我會幹嘛”，模擬2次以上，推薦次數3-4次，這會讓你的任務因爲你模擬的“pc”的選擇而變成樹形分支，這樣做的好處在於可以更加有效的控制劇本的走向以及收束因爲各位pc行動從而走歪（脫離主線）的任務走向，但是這是一個複雜的工作，並且因爲千人千面，所以還是會出現pc超出掌控的情況，所以這種劇本需要st有着很好的心理素質以及活躍的思路。</p>
+<p class="rule">即興發揮：即興發揮類的劇本沒有很多繁雜的準備工序，只需要一個大綱甚至一個靈感便可以開團，但是我依舊是那一句老話：“既然決定開團那麼就需要爲劇本、npc、pc們以及團負責。”。當一位st準備即興發揮開團的時候，我個人認爲，他創作劇本的時候需要注意以下幾點。</p>
+<p class="rule">1.因爲你的這個團爲即興發揮類型，所以你的靈感並不一定可以保證你這個團可以開很久，這個時候你可以將它記錄下來，並且以短團爲開團的標準，因爲你沒有準備詳細的劇本以便pc們進行探索，思維的發散性並不能保證你可以搞定任何的pc。</p>
+<p class="rule">2.支線以及主線任務在即興發揮類劇本里是沒有太多的差別的，你很有可能因爲某種原因從而結團，所以不要太過於期待pc們根據你想好的思路跑，所以任務的主次不要定的太過於分明，這需要st爲每個任務準備一個合理的收尾以便應付各種突發情況。</p>
+<p class="rule">3.即興發揮類的劇本大多數情況下都沒有準備npc的卡以及對npc進行設定，這需要st注意，你安排的npc不能太過於離經叛道，例如在一個科技類世界出現一個魔法師，亦或者城市的普通巡邏士兵的力量有100點，再例如一個標準的騎士姬其實是一個婊子，當然，有的特例可以除外。</p>
+<p class="rule">4.即興發揮類的劇本最關鍵的還有一點，那便是由於你沒有準備劇本，所以一個人的思維閃光無法契合所有的pc們，亦或者根本只有st一個可以搞懂並且喜歡現有劇情，所以即興發揮不等於現場口胡瞎來，也需要一個大綱和一定程度上設定好的任務。</p>
+<p class="rule">以上是劇本創作時的一些心得，以下是任務製作時的心得。</p>
+<p class="rule">不管是哪一類劇本，任務都是必不可少的重要組成部分，任務的多寡決定了劇本的長度以及pc可探索區域的大小，通常來說任務量少的劇本基本上就是一條路走到底沒有其餘分支可以尋找，這種情況下st可以很好的把控劇本的脈絡以及走向，但是缺點便在於這種團極有可能變成踢門團，導致團顯得單調。而任務多的劇本雖然量大，但是有可能會導致由於任務量過大，從而讓劇本變得臃腫，pc們不知道該先處理哪一個任務從而止步不前。</p>
+<p class="rule">我個人總結了一些經驗，以避免這些情況的發生。</p>
+<p class="rule">1.首先st根據主線的長度安排一條主線任務，主線任務可能由1-X個小任務所組成，X最好不要超過3，隨後爲每2個小任務安排一個支線任務，這些支線任務的難度可以不高但是也可以很高，但是不推薦很簡單，這些支線任務可以用來給pc指引正確的前進方向以免pc在一條死衚衕走到黑直至卡關，也可以用來給pc們補足戰力以免他們在boss戰時過於艱辛。如果劇本的類型爲即興發揮類，也可以設定爲支線任務全部完成，boss便會直接嗝屁，這也不失爲一種趣味。</p>
+<p class="rule">2.如果主線任務的小任務過多，大於3而小於5，那麼st可以爲這個劇本設置一條暗線，也就是說將這些小任務設定一個關鍵要素，一旦pc們觸發這些關鍵要素的量達到一定情況時，劇本的主線便會偏移，這意味着你需要爲這個故事設定另外的一個結局，一般來說故事的結局無非是boss死亡pc們滿載而過亦或者pc們全數死亡，這另一個結局或者說暗線的用處在於：因爲pc們的選擇過於特殊，導致故事按照原定流程前進會過於突兀亦或者過於死板，從而然團或者劇情變得非常變扭。這樣看設置暗線的好處頗多，但是需要注意的是，暗線的存在會導致支線任務可能無法觸發亦或者觸發支線任務會變得不合理，所以需要st額外設定支線任務，這會導致st的工作量加大，並且劇本的大小會擴大不少，所以暗線的存在與否以及合理性就需要st自己進行考量。</p>
+<p class="rule">3.任務的合理性是st的一門必修課，所有的任務的安排並不一定要非常死板，可以因爲某種特殊情況提前觸發亦或者無法觸發，這個時候便需要st優先彌補故事邏輯上的漏洞以及讓故事變得合理，最簡單粗暴的解決方式便是多安排任務發佈者類型的npc，但是這也會導致因爲任務觸發過於簡單，從而導致pc們失去衝勁，所以任務發佈者npc的數量需要st自行把控。</p>
+<p class="rule">如果劇本類型爲繼續拓展類，那麼任務的合理性便更加需要得到重視，爲了任務的合理性，在考慮pc可能行動的同時，我建議st爲每個支線任務準備1到2個儲備任務，當支線任務因爲某種狀況而不能觸發或者無法觸發的時候，便可以使用儲備任務來處理，這樣的好處在於可以控制故事走向從而不至於讓劇情脫離st的掌控，而且也不會太過於生硬從而導致違和感。</p>
+<p class="rule">以上是任務製作的心得，最後需要處理的便是pc的挑選，每一個st所需要面臨的pc選擇都是難題，但是當一位st已經不再是新手的時候，他都會有一批熟悉的pc，從而不再需要挑選。這裏需要提醒一下的就是，不是和你談得來的人便適合做你的pc，但是和你談不來的人永遠不適合做你的pc。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

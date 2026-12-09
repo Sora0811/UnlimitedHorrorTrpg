@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>載具規則 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/戰鬥相關/載具規則</div>
+
+
+<p class="rule">載具的通用規則</p>
+<p class="rule">載具分爲兩種：機械類載具和動物類載具。</p>
+<p class="rule">我們將使用機械類載具統稱爲駕駛載具進行戰鬥，將使用動物類載具統稱爲騎乘戰鬥。</p>
+<p class="rule">載具的本質：載具本質分爲自然、科技、魔幻，特異四種。</p>
+<p class="rule">自然本質一般就是戰馬，或者製造出來的現實世界存在的生物。</p>
+<p class="rule">科技本質可以製造，但容易遭到影片的科技無效，一般是指使用科技手段製造出來的機械類載具。只要載具有用到超自然的部分，它便不再是科技載具，例如，高達是科技載具，但是使用精神力框架驅動浮游炮的 Z 高達不是。</p>
+<p class="rule">魔幻本質可以是源自魔幻本質世界的載具，可以是機械類的（如龍神丸）也可以是生物類的（如夢魘馬）。</p>
+<p class="rule">特異本質是指所有非魔幻和科技本質的載具，比如使用精神力框架驅動浮游炮的 Z 高達。</p>
+<p class="rule">駕駛載具進行戰鬥：</p>
+<p class="rule">【物體】：除非另有說明，否則載具一般被視爲物體而不是生物。 
+ 【載具封閉】：除非另有說明，否則除了輕型載具之外的載具一般是封閉的，它具有<span class="tref" data-t="封閉" data-v="" role="button" tabindex="0">封閉</span>特性，數值相當於它的裝甲值，載具外的生物對載具內的生物既沒有視線，也沒有效果線，反之亦然，因此絕大多數效果，無論是否有益，是無法隔着載具影響到駕駛員的。</p>
+<p class="rule">【獨立】： 除非另有說明，否則駕駛員的能力和載具的能力基本無關，除非該能力或載具有特殊說明，否則駕駛員能進行二刀連擊既不意味着他可以用載具這麼做，也不意味着那個載具能這麼做，使用載具進行生理技能相關判定時，無論原本使用什麼技能，現在總是使用駕駛技能來判定。</p>
+<p class="rule">使用載具上的武器進行攻擊，一般來說並不視爲人物所進行的攻擊檢定（因此，爲人物的攻擊檢定提供加值的效果並不會產生作用 ―― 除非明確提出可以對載具生效），也不視爲使用槍械射擊（因此“槍俠”稱號、“槍鬥術”或類似能力無效），雖然其在進行檢定時可能使用槍械技能作爲關鍵技能以決定其 DP 與附加成功。但無論如何，單純 “ 爲相關技能檢定或相關屬性檢定提供加值或減值 ” 的能力仍然會對其產生效果。</p>
+<p class="rule">【供能】：除非另有說明，否則 D 級載具可以用一個標準能量電池或同等分數的燃料來驅動一天， C 級載具需要大型能量電池或同等分數的燃料來驅動一天， B 級載具需要一塊核融能量電池來驅動兩天， A 級載具需要一塊核融能量電池來驅動一天， S 級載具視爲有無限動力源，無需額外支付。</p>
+<p class="rule">【固定速度】：影響移動速度的能力無法影響載具速度。</p>
+<p class="rule">使用載具進行移動不視爲人物本身的移動，因此無法受相應的能力影響。（舉例來說，身法效果無法對使用載具進行移動產生影響，也無法因載具的移動獲得影響） .</p>
+<p class="rule">【傷害上限】：載具武器的傷害上限不按照“戰鬥規則”而是所有都爲其武器傷害 *3 ，其武器所附帶的附加成功皆不計入傷害上限。</p>
+<p class="rule">【燃料與彈藥】：若載具中包括需要分數和 / 或支線購買的燃料或武器彈藥，則在購買載具的同時會附贈有裝滿的燃料和相當於最大載彈量的彈藥，在此之外的部分需自行購買。</p>
+<p class="rule">機械類載具的基本屬性：</p>
+<p class="rule">【體積】：載具的體積一般根據原典大小對照設定，載具通常是原本就被設計成較大的人造物，在考慮體積帶來的效應時獲得一定優勢，載具的體積每比 10 大 10 點（到達 20,30,40 以此類推）則在基礎防禦上 -1 ，在護甲值上 +1 。若載具體積高於 10 ，則使用載具武器攻擊體積小於 10 的目標時，每比 10 小 1 點，就承受 -1DP 減值，這類由於體積差異引起的減值只承受一次，因此即使體積 50 的扎古用對 MS 用火箭筒轟擊體積 5 的人類，也只承受 -5 減值。</p>
+<p class="rule">【結構值（生命）】：結構值（生命）表示載具在被摧毀之前能承受的最大傷害。 
+ 【裝甲值】：裝甲值相當於載具在防禦上的天生防禦，會受到破甲效果影響。</p>
+<p class="rule">【硬度】：硬度表示載具抵擋傷害的能力， 每 1 點硬度則可以抵消 1 點單次攻擊的傷害， 破甲在穿透裝甲值的同時會穿透等額硬度。</p>
+<p class="rule">【速度】：速度表示載具的最大移動速度。</p>
+<p class="rule">【加速度】：加速度表示載具每回合能提供的速度，一般總是最大速度的 1/5 ，在最大速度提升時同步等比例提升。</p>
+<p class="rule">【機動性】：即使是地面載具通常也無法像人一般轉動自如，因此地面載具和飛行單位一樣具有機動性，靈活性會影響載具的移動方式，也會改變載具的基礎防禦。載具的標準靈活性爲普通。</p>
+<p class="rule">【出力】：載具的出力表示載具所能提供的最大力量，駕駛員使用載具的行爲若依賴力量進行（例如近戰攻擊，衝撞，擒抱等），則駕駛員能應用的屬性值不超過載具的出力，包括附加成功。</p>
+<p class="rule">【機動（限界）】：載具的機動表示載具所能提供的最大敏捷，駕駛員使用載具的行爲若依賴敏捷進行（例如反射和基礎防禦等），則駕駛員能應用的屬性值不超過載具的機動，包括附加成功。</p>
+<p class="rule">機械類載具的三豁免：</p>
+<p class="rule">強韌豁免：由於載具的耐力值爲 - ，所以載具免疫所有需要強韌豁免的檢定，並且若其對非生物也有效的話， 直接將硬度作爲強韌結果。</p>
+<p class="rule">反射檢定：載具的反射爲駕駛員 敏捷與智力中較低者 （並且無論如何數值無法超過機動） + 駕駛（對應載具類型） 。 
+ 意志豁免：由於載具的決心值和沉着值皆爲 - ，所以載具免疫所有需要意志豁免的檢定。若針對駕駛員，則駕駛員使用其意志進行豁免。</p>
+<p class="rule">特殊：若你在主神空間通過正常方式購買機械類載具，則你可以獲得一個對應的變形膠囊，這個變形膠囊自動與該載具綁定。如果是自行製造或者其他方式獲得載具，則無法獲得膠囊。</p>
+<p class="rule">沒有註明出力、機動、限界的載具以及戰鬥機器人若需要用到出力或者機動則遵守以下：</p>
+<p class="rule">D 級載具，出力 6 ，機動 / 限界 6</p>
+<p class="rule">C 級載具，出力 11 ，機動 / 限界 11</p>
+<p class="rule">B 級載具，出力 16 ，機動 / 限界 16</p>
+<p class="rule">A 級載具，出力 21 ，機動 / 限界 21</p>
+<p class="rule">S 級載具，出力 31 ，機動 / 限界 31</p>
+<p class="rule">機械類載具分爲輕型載具，重型載具與戰鬥機器人三種。</p>
+<p class="rule">輕型載具</p>
+<p class="rule">輕型載具一般具有以下特質：</p>
+<p class="rule">只需單人就可操縱駕駛。除了駕駛員外最多攜帶 1 ～ 2 名與駕駛員同種族或更小的生物。</p>
+<p class="rule">擁有 非載具封閉（正負特性）特性：不具備【載具封閉】特性，駕駛員和乘客可以直接受到攻擊，採用他們自身的防禦能力。</p>
+<p class="rule">你可以使用載具之外的移動方式，此時載具被視爲你所攜帶的物品，你必須用相應的攜帶方式並具有足夠的力量。</p>
+<p class="rule">基本防禦：載具的基本防禦爲駕駛員敏捷與感知中較低者（而且不能超過機動 ，這稱爲“限界” ），獲得傳奇敏捷與傳奇感知之和的防禦附加成功。</p>
+<p class="rule">你無法使用輕型載具進行擒抱，闖越，摔絆，衝撞，虛招，格擋，全力防禦，全力攻擊等動作。</p>
+<p class="rule">重型載具</p>
+<p class="rule">重型載具一般具有以下特質：</p>
+<p class="rule">往往需要多人才能使用其全部功能。並且可以搭載很多乘客或運載大量貨物。</p>
+<p class="rule">可以爲駕駛者提供完善的防護。</p>
+<p class="rule">你無法在身處載具內時用自身的移動方式移動帶着載具移動。</p>
+<p class="rule">基本防禦：載具的基本防禦爲駕駛員敏捷與感知中較低者，（而且不能超過機動 ，這稱爲“限界” ），獲得傳奇敏捷與傳奇感知較低的防禦附加成功。</p>
+<p class="rule">你無法使用重型載具進行擒抱，闖越，摔絆，衝撞，虛招，格擋，全力防禦，全力攻擊等動作。</p>
+<p class="rule">戰鬥機器人</p>
+<p class="rule">戰鬥機器人下特質：</p>
+<p class="rule">一般來說只需單人即可操縱駕駛，並且無法攜帶更多乘員。</p>
+<p class="rule">可以爲駕駛員提供完善的防護。</p>
+<p class="rule">戰鬥機器人的防禦能力取決於駕駛員的本身能力，但亦有其性能上限。</p>
+<p class="rule">你無法在操縱戰鬥機器人時，使用本身具有的移動方式攜帶戰鬥機器人移動。</p>
+<p class="rule">戰鬥機器人的基礎防禦值爲駕駛員的敏捷 或 感知值取低，再加上他駕駛技能等級的一半 ，獲得傳奇敏捷，傳奇感知與正常駕駛技能附加成功之和的防禦附加成功 。戰鬥機器人的基礎防禦值不能超過它的機動值，這稱爲“限界”。</p>
+<p class="rule">你可以使用戰鬥機器人進行擒抱，闖越，摔絆，衝撞，虛招，格擋，全力防禦，全力攻擊等動作。做這些檢定時，若需要計算屬性，則屬性全部改爲智力，並且不得超過機器人的出力或者機動（全力攻擊和衝鋒計算變爲出力），這稱爲“限界”，使用的技能變爲原本技能與駕駛技能中的較低者。</p>
+<p class="rule">駕駛機械載具的常用動作：</p>
+<p class="rule">特殊動作：</p>
+<p class="rule">輕型載具和重型載具的駕駛相關：</p>
+<p class="rule">載具的速度需要在每回合開始時決定。</p>
+<p class="rule">在載具回合開始時先進行“維持速度”判斷。然後人物確定是否“加速”還是“剎車”。完成檢定後，則進行“拐彎”判斷。之後載具將按照設定好的情況開始行動，在行動的過程中，若角色還有剩餘動作則可以繼續行動。</p>
+<p class="rule">加速：以一個移動動作，進行一個 敏捷 與 智力取低 + 駕駛（對應載具類型） 的檢定。若有成功，則可以使載具本回合移動速度提高一個加速度，成功數每再有 3 點 ，則可以使載具本回合的速度再增加一個加速度，最高達到其基本速度。</p>
+<p class="rule">進行此動作則無法進行“剎車”動作。</p>
+<p class="rule">維持速 度：載具會始終維持在上輪的速度保持不變。若載具的速度超過其速度的一半，在此之後，駕駛者每回合開始時都要進行一個 敏捷 與 智力取低 + 駕駛（對應載具類型） 的檢定，若沒有成功，則載具本回合的移動速度降低一個加速度。</p>
+<p class="rule">剎車：以一個迅捷動作，進行一個 敏捷 + 駕駛（對應載具類型） 的檢定，每一個成功數可以使載具下一輪或者當輪的移動距離減少一個加速度的數值，最多減少到 0 。</p>
+<p class="rule">進行此動作則無法進行“加速”動作。</p>
+<p class="rule">拐彎：</p>
+<p class="rule">載具每回合速度決定好後，載具會以該速度進行直線移動，這無需動作。若你需要改變當前方向（包括繞過某個目標），則你可以花費一個迅捷動作，本迅捷動作支付意味着你本回合可以遵循自己載 具的機動性改變任意次方向，而不是每次改變方向都支付一個迅捷動作。</p>
+<p class="rule">緊急規避： 以一個標準動作，你駕駛的載具本輪防禦增加相當於你駕駛技能的閃避加值，反射豁免檢定獲得等額的閃避加值。</p>
+<p class="rule">戰鬥機器人：</p>
+<p class="rule">戰鬥機器人如同人物一般進行動作。</p>
+<p class="rule">戰鬥機器人以一個移動動作只能移動其速度的一半。</p>
+<p class="rule">通用動作：</p>
+<p class="rule">進入載具 ：對於體積不高於 10 的載具而言，你在載具邊進入和開始操作載具分別是一個移動動作，對於體積高於 10 的載具而言，每比 10 大 20 點，額外需要一個移動動作。</p>
+<p class="rule">使用載具上的武器進行攻擊：操縱載具的每一組武器進行攻擊都是標準動作。使用載具的武器進行攻擊所需的技能爲相關技能與駕駛員的駕駛技能中的較低者。關鍵屬性爲駕駛員的敏捷和智力中的較低者。</p>
+<p class="rule">碾壓 / 撞擊： 載具在移動途中若遇到障礙物，障礙物體積高於載具一半時觸發撞擊，否則觸發碾壓。無論撞擊還是碾壓，對同一個障礙物一回閤中只生效一次。</p>
+<p class="rule">撞擊：載具和障礙物同時受到當前速度 /10 的墜落傷害（因此上限 20 點），這個傷害無視載具的護甲值，但載具的硬度如常生效，載具中的乘員受到載具受到傷害一半的物理嚴重傷害。</p>
+<p class="rule">障礙物若是活物，其可以以反射豁免減少傷害，每有 3 點成功豁免 1 點傷害。若其用反射豁免減少了傷害，則載具也減少等額傷害。</p>
+<p class="rule">然後雙方進行力量 / 出力 + 駕駛的對抗檢定，若目標失敗，則目標被撞退他失敗數 / 米，若你失敗，則你立即停止。</p>
+<p class="rule">同樣，若撞擊對象也擁有速度並且打算對撞，則將雙方的速度相加計算撞擊傷害，然後雙方進行力量 / 出力 + 駕駛的對抗檢定，失敗方被勝利方撞退他失敗數 / 米。</p>
+<p class="rule">撞退時。若失敗方無法後退，則每有 1 米差值再對失敗方造成 1 點物理嚴重傷害。</p>
+<p class="rule">最後，載具撞擊完畢後當前速度變爲 0 。</p>
+<p class="rule">碾壓：障礙物受到雙方體積差的墜落物傷害（因此上限 20 點），障礙物若是活物，其可以以反射豁免減少傷害，每有 3 點成功豁免 1 點傷害。</p>
+<p class="rule">若載具最終停留在被碾壓的障礙物上，且對象減少的傷害不到一半，對象視同被擒抱並壓制，要脫離擒抱，難度相當於載具的體積值。</p>
+<p class="rule">機械類載具爆炸與癱瘓</p>
+<p class="rule">當載具的生命值歸 0 時，駕駛員需投擲一個機運骰，若成功，則該載具進入癱瘓狀態。若失敗，則該載具會在 1D10 輪 後發生爆炸。</p>
+<p class="rule">癱瘓狀態下的載具失去任何動作和效果，失去基礎防禦，閃避防禦，洞察防禦，格擋防禦，但是可以回收，且不會爆炸，其在癱瘓狀態每次收到攻擊都需投擲一次機運，若出現大失敗，則依然會爆炸。</p>
+<p class="rule">當載具爆炸時，對載具周圍，包括其內部，所有目標造成等同於該載具結構值上限的範圍傷害，範圍爲載具體積 / 米，範圍內所有目標可以通過反射檢定來豁免。而對此時還在載具內的單位無法進行反射豁免。</p>
+<p class="rule">爆炸後的載具無法回收，徹底報廢。</p>
+<p class="rule">對付載具：</p>
+<p class="rule">攻擊機械類載具的特定位置：</p>
+<p class="rule">從外部攻擊油箱（動力爐等裝置）：首先花費一個整輪動作觀察其要害的位置，使用你的 智力 + 科學 進行判定，根據載具的圖紙支線等級你的屬性和科學技能必須達到製造的前置要求。</p>
+<p class="rule">DC 爲該載具的支線等級 * 分數 /500 ， 小數點向上取整，無支線物品自動成功。若成功，則你發現敵人的要害，你可以承受 5 點特性部位減值來發動正常攻擊。若成功造成傷害則投擲一個機運骰，若結果成功，則無視該載具剩餘生命值，且該載具無需爆炸檢定直接被摧毀並爆炸。 若你已經解讀過該載具的圖紙，則無需進行判定即可知道要害。</p>
+<p class="rule">從外部攻擊駕駛員：</p>
+<p class="rule">首先花費一個整輪動作觀察其要害的位置，使用你的 智力 + 科學 進行判定，根據載具的圖紙支線等級你的屬性和科學技能必須達到製造的前置要求。</p>
+<p class="rule">DC 爲該載具的支線等級 * 分數 /500 ，小數點向上取整，無支線物品自動成功。若成功，則你發現敵人駕駛員的位置 . 進行此攻擊遠程武器必須擁有<span class="tref" data-t="貫穿" data-v="" role="button" tabindex="0">貫穿</span>特性，近戰武器體積必須超過 4. 你可以承受 5 點特性部位減值來發動正常攻擊，駕駛員在這次防禦中額外獲得載具的護甲作爲額外的盔甲加值，並獲得載具的硬度作爲額外的減傷能力。 若你已經解讀過該載具的圖紙，則無需進行判定即可知道要害。</p>
+<p class="rule">在載具內戰鬥：</p>
+<p class="rule">有些大型的載人載具可以讓敵人從外部破壞，然後進入其內部進行作戰。</p>
+<p class="rule">只有傷害模式爲【爆炸】或【揮砍】或【鈍擊】的武器纔可以成功破壞外部裝甲。破壞外部的裝甲是一個攻擊動作，正常投擲攻擊骰，但是並不真正的造成傷害，當造成的最終傷害超過其載具的裝甲值時，每超過 1 點則造成一個體積 1 的缺口，最大不超過你的武器體積（如果使用肉搏攻擊，則不超過你的人物體積）。</p>
+<p class="rule">進去之後，玩家可以通過破壞其內部結構來破壞其載具。如同外部，但是無視其載具的基本防禦。且載具本身無法再對該單位進行任何意義上的攻擊。 載具內部有敵人的場合，如常進行戰鬥。</p>
+<p class="rule">騎乘戰鬥（本規則只適用於動物類載具）</p>
+<p class="rule">你的坐騎將在你的先攻位上行動，坐騎與你分別具備自身的迅捷動作，移動動作和標準動作。然而你每回合必須花費迅捷動作來操控你的坐騎。</p>
+<p class="rule">你在你的回合可以同時使用坐騎和你的動作來進行動作，由於你騎乘該坐騎，所以當該坐騎的移動時會同時帶你一起移動，並且這只需要坐騎使用它自己的對應動作。</p>
+<p class="rule">由於你處在騎乘狀態，你的部分行動受限，若無特殊說，你無法使用身法。</p>
+<p class="rule">騎乘戰鬥沒有特殊說明的動作則與基礎戰鬥動作相同。</p>
+<p class="rule">當坐騎使用了移動動作進行移動後，那麼騎手無法以移動動作進行正常的陸行移動，但是可以進行特技移動（如跳躍，瞬移，飛行等）。同時，一旦本輪坐騎展開行動，則騎手本輪不能進行全回合動作。同時，騎手不能使坐騎進行準備動作和反射動作。</p>
+<p class="rule">請注意：若你將你的隊友或者其他某些生物作爲“坐騎”來使用的話， ST 有權修改某些規則以適應你們的行動。</p>
+<p class="rule">騎乘戰鬥的常見動作：</p>
+<p class="rule">上下坐騎</p>
+<p class="rule">上下坐騎通常是一個移動動作。</p>
+<p class="rule">你可以通過一個 敏捷 + 動物溝通（騎術） 的檢定， DC 爲 5 ，若成功，則可以以一個迅捷動作上下坐騎。</p>
+<p class="rule">騎乘衝鋒</p>
+<p class="rule">騎乘衝鋒會使用你和你的坐騎同時消耗一個整輪動作。</p>
+<p class="rule">如果你的坐騎發動衝鋒，那麼你坐騎的防禦會承受因衝鋒而帶來的減值，並且在衝鋒後其攻擊獲得增強加值，如同“衝鋒”一般。</p>
+<p class="rule">如果你在坐騎衝鋒後發動攻擊，那麼你也可以獲得等額的近戰攻擊增強加值。但是這不會減少你的防禦。</p>
+<p class="rule">揀起物品</p>
+<p class="rule">揀起物品是一個移動動作。</p>
+<p class="rule">你可以在坐騎移動的過程中揀起物品。</p>
+<p class="rule">但是當你高高坐在坐騎上時 , 想從地上抓起東西通常很難，需要通過一個 DC 等於坐騎體積的敏捷 + 運動（平衡感）檢定，若成功則拾取成功，若失敗且成功數低於 DC 的一半，則騎手落馬。</p>
+<p class="rule">騎手落馬</p>
+<p class="rule">如果騎手落馬，則根據高度（一般通過坐騎的體積計算，或者飛行高度計算） +3 米計算墜落傷害，可以反射豁免，如同墜落傷害規則， 或者如同載具撞擊規則一般騎手受到傷害，這二者傷害取高。</p>
+<p class="rule">無論如何，只要你因此受到 1 點傷害，則你都會處在倒地狀態。</p>
+<p class="rule">如果你在坐騎上失去意識，你有 50% 的幾率會繼續留在鞍上，否則你將如常墜落。</p>
+<p class="rule">在失去騎手以後，你的坐騎會立刻脫離戰鬥，除非其有自我戰鬥意識。</p>
+<p class="rule">坐騎倒下</p>
+<p class="rule">如果你的坐騎倒下，那麼“騎手落馬”。</p>
+<p class="rule">受到特殊攻擊</p>
+<p class="rule">當你在騎乘狀態時，對手只能以你或者你的坐騎爲擒抱，摔絆，衝撞的目標，使用你自身的屬性與對手進行對抗。</p>
+<p class="rule">當你在騎乘狀態時你或你的坐騎被擒抱、摔絆、衝撞（如果可以的話）時，體積均視爲騎手體積 + 坐騎體積。</p>
+<p class="rule">若你或者你的坐騎被摔絆、衝撞成功時，你會“騎手落馬”。</p>
+<p class="rule">當你被擒抱時，則你進去被擒抱狀態，若此時你被對手移動，則你會“騎手落馬”。</p>
+<p class="rule">當坐騎被擒抱時，你會“騎手落馬”。</p>
+<p class="rule">施法</p>
+<p class="rule">你在騎乘狀態施法，需要進行專注檢定。</p>
+<p class="rule">操縱載具進行跳躍</p>
+<p class="rule">這會消耗騎手一個移動動作，然後視作坐騎移動中的一部分。</p>
+<p class="rule">坐騎如常進行跳躍檢定，然而騎手進行一次敏捷 + 動物溝通（騎術）的檢定， DC 爲 2 ，若失敗，則“騎手落馬”。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

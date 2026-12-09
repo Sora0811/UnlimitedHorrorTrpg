@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生命、意志力與能量池 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/戰鬥相關/生命、意志力與能量池</div>
+
+
+<p class="rule">生命值</p>
+<p class="rule">一個人物的生命值代表了他的生命頑強程度和當前的健康狀態。每1點生命值有四種傷勢狀況，分別是“完好”，“衝擊傷害（簡寫爲B）”，“嚴重傷害（簡寫爲L）”，“惡性傷害（簡寫爲A）”。</p>
+<p class="rule">因傷勢嚴重（惡劣）而昏迷：</p>
+<p class="rule">當人物不再有“完好”的生命值，並且生命值中最壞的狀態沒有“A”，那麼人物便會昏迷，直到有1點生命值恢復爲“完好”。</p>
+<p class="rule">這種昏迷一般會持續到人物回覆1點完好生命值之後就會醒來。或者人物在此狀態下回復1點意志力也會醒來。</p>
+<p class="rule">當然也可以受到某種特別的外界刺激而甦醒，如澆冷水，這類情況由ST酌情判斷。</p>
+<p class="rule">傷勢惡化：</p>
+<p class="rule">當人物不再有“完好”的生命值，並且生命值中最壞的狀態是“A”，那麼人物在因爲傷勢嚴重（惡劣）而昏迷的同時，傷勢還會不斷惡化。人物的每一輪結束時，都會有1點生命值由非“A”轉化爲“A”（優先轉化“L”），這一過程持續到人物的所有生命值都變爲“A”，或直到有1點生命值恢復爲“完好”。</p>
+<p class="rule">此外，只要人物在此期間受到任何治療類能力並回復了生命值，或者受到成功的“急救”，則會停止傷勢惡化。</p>
+<p class="rule">人物在停止傷勢惡化之後，如果再次受到傷害，則需要重新判斷是否會因傷勢嚴重而昏迷，並且重新判斷是否會傷勢惡化。</p>
+<p class="rule">生命狀態：</p>
+<p class="rule">有一些強化或能力使玩家可以直接判斷其他生物的生命狀態。如果這些能力沒有特殊說明，則玩家受到的反饋通常是以下幾種，而不是生命值的確切數值與狀態：</p>
+<p class="rule">毫髮無損：該生物沒有受傷。</p>
+<p class="rule">輕微受傷：將該生物所受的所有傷害折算成衝擊傷害（1點嚴重=2點衝擊，1點惡性=3點衝擊）後，沒有超過其生命值。</p>
+<p class="rule">中度受傷：將該生物所受的所有傷害折算成衝擊傷害（1點嚴重=2點衝擊，1點惡性=3點衝擊）後，超過其生命值的一倍，但沒有超過其生命值的兩倍。</p>
+<p class="rule">嚴重受傷：將該生物所受的所有傷害折算成衝擊傷害（1點嚴重=2點衝擊，1點惡性=3點衝擊）後，超過其生命值的兩倍，但沒有超過其生命值的三倍。</p>
+<p class="rule">瀕死：生物的所有生命值都是惡性傷害，但是因爲某些情況尚未死亡。</p>
+<p class="rule">死亡：生物已經死亡。</p>
+<p class="rule">可選規則：在人物擁有嚴重傷害時，所有能力都會下降。人物在全檢定中受到（3-完好生命值）*1DP的傷勢減值，並且在防禦上受到（3-完好生命值）*1點傷勢減值。這個規則產生的減值最少爲0。這個減值類型只會因本規則而存在。</p>
+<p class="rule">受傷：</p>
+<p class="rule">當人物受到傷害時，視傷害嚴重程度的不同，可能會受到三種不同程度的傷害，分別是衝擊傷害（簡寫爲B）、嚴重傷害（簡寫爲L）與惡性傷害（簡寫爲A）。</p>
+<p class="rule">當人物受到B傷時，對於每1點傷害，若人物尚有完好的生命值，優先將完好的生命值轉換爲B；若人物不再有完好的生命值，優先將B的生命值轉換爲L；若人物也不再有B的生命值，則將L的生命值轉換爲A。</p>
+<p class="rule">當人物受到L傷時，對於每1點傷害，若人物尚有完好的生命值，優先將完好的生命值轉換爲L；若人物不再有完好的生命值，優先將B的生命值轉換爲L；若人物也不再有B的生命值，則將L的生命值轉換爲A。</p>
+<p class="rule">當人物受到A傷時，對於每1點傷害，若人物尚有完好的生命值，優先將完好的生命值轉換爲A；若人物不再有完好的生命值，優先將B的生命值轉換爲A；若人物也不再有B的生命值，則將L的生命值轉換爲A。</p>
+<p class="rule">當人物同時受到多種不同程度的傷害時，從程度最低的開始計算。</p>
+<p class="rule">*******對於物體（包括載具等），不需要區分B、L、A，當傷害填滿物體的生命值時物體就會報廢。</p>
+<p class="rule">範例：</p>
+<p class="rule">人物A擁有20點生命值，他受到第一次攻擊造成了3點衝擊傷害。</p>
+<p class="rule">――此時他的生命值記做17完好+3B。</p>
+<p class="rule">接着他踩到了一個陷阱，受到了4點嚴重傷害。</p>
+<p class="rule">――此時他的生命值記做13完好+3B+4L。</p>
+<p class="rule">然後他被BOSS轟了一記大招，造成了5點惡性傷害。</p>
+<p class="rule">――此時他的生命值記做8完好+3B+4L+5A。</p>
+<p class="rule">接着，他以對自己造成10點衝擊傷害和10點嚴重傷害爲代價，發出了一個大招。</p>
+<p class="rule">優先處理程度較輕的10點衝擊傷害，由於他的完好生命值只剩下8，只有8點B傷可以將完好轉換爲B。</p>
+<p class="rule">――處理完畢後，他的生命值是0完好+11B+4L+5A。</p>
+<p class="rule">他仍需受到2點B傷和10點L傷。</p>
+<p class="rule">繼續處理2點B傷，將2點B轉化至L。</p>
+<p class="rule">――此時他的生命值是0完好+9B+6L+5A。</p>
+<p class="rule">他仍需受到10點L傷。</p>
+<p class="rule">他的B生命只有9，因此有9點L傷可以將B轉換爲L。</p>
+<p class="rule">――此時他的生命值是0完好+0B+15L+5A。</p>
+<p class="rule">他仍需受到1點L傷。</p>
+<p class="rule">將1點L轉化爲A。</p>
+<p class="rule">――最終他的生命值爲0完好+0B+14L+6A，所有生命值都被傷害填滿，最壞的狀態爲A，因此他昏了過去，並且每輪傷勢都會繼續惡化。</p>
+<p class="rule">死亡：</p>
+<p class="rule">沒有特殊能力的情況下，當人物所有生命值都變爲A時，人物便會死亡。</p>
+<p class="rule">有些能力無需使生命值都變爲A，就可以讓人死亡，如“即死”“生命值上限降低爲0”等。</p>
+<p class="rule">一些能力會在人物死亡時自動觸發。</p>
+<p class="rule">如果一個角色擁有多個死亡時觸發的效果，則在死亡時由玩家自行選擇一個生效，其他所有死亡觸發的能力都無法生效。（如奎託斯的死亡復仇，殺生石，新恐變化等）。</p>
+<p class="rule">自然恢復：</p>
+<p class="rule">每進行一次至少15分鐘的短休息（不能做其他行動），可以將1點狀態爲B的生命值恢復爲完好。</p>
+<p class="rule">每兩天（至少要包括兩次8小時以上長休息），可以將1點狀態爲L的生命值恢復爲完好。</p>
+<p class="rule">每七天（至少要包括七次8小時以上長休息），可以將1點狀態爲A的生命值恢復爲完好。</p>
+<p class="rule">這種恢復並不共存，這意味你如果你休息了7天，你可以選擇1點惡性傷害恢復爲完好。但是你不能同時選擇1點惡性傷害與3點嚴重傷害恢復爲完好。</p>
+<p class="rule">另一方面，你可以把一段8小時的長休息拆開，例如拆成32次15分鐘的短休息，這種情況下，你獲得短休息的好處而不再獲得長休息的好處。</p>
+<p class="rule">如果因爲任何原因連續睡眠了24小時，在恢復生命的層面上算作3個8小時的長休息。</p>
+<p class="rule">一些藥物或者超自然能力可以加快回復的速度，或立即恢復一些生命值。</p>
+<p class="rule">除了生命以外，通過休息還可以獲得以下的好處：</p>
+<p class="rule">每進行一次至少15分鐘的短休息（不能做其他行動），可以選擇自己擁有的一種不良點數，獲得一次豁免的機會。</p>
+<p class="rule">每進行至少8小時的長休息（不進行任何行動，而是用於睡眠之類），人物可以恢復1點意志力。</p>
+<p class="rule">每連續進行至少24小時的長休息（不進行任何行動，而是用於睡眠之類），恢復1點屬性傷害。</p>
+<p class="rule">這些效果與生命恢復的效果可以疊加。</p>
+<p class="rule">加快自然恢復：</p>
+<p class="rule">有些能力會讓你有更快的自然恢復速度，若你擁有兩倍自然恢復速度，以上自然恢復所需時間和休息次數以及單次休息時間均減半（向上取整，以分鐘爲單位）。</p>
+<p class="rule">通過醫療回覆：</p>
+<p class="rule">詳情查看“醫療”技能規則。</p>
+<p class="rule">藉助主神恢復傷勢：</p>
+<p class="rule">人物可以支付一定的代價，在主神空間時，讓主神直接修復其身上的傷勢。</p>
+<p class="rule">對於人物的B和L狀態的生命值，無需任何花費即可恢復。</p>
+<p class="rule">對於人物的A狀態的生命值，每恢復1點需要200分。</p>
+<p class="rule">快速醫療與再生：</p>
+<p class="rule">在資源中，快速醫療與再生可以幫助人物快速恢復生命。</p>
+<p class="rule">人物擁有1點快速醫療，則每輪開始時可以恢復1點B傷或者L傷。</p>
+<p class="rule">人物擁有4點快速醫療，則每輪開始時可以恢復累計4點的B或L傷，或者回復1點A傷。</p>
+<p class="rule">快速醫療不可疊加，但是可以共同生效。</p>
+<details class="ex"><summary>範例 1　<span class="pv">玩家通過不同的能力分別獲得了快速醫療3以及快速醫…</span></summary><div class="exbody">玩家通過不同的能力分別獲得了快速醫療3以及快速醫療2，則玩家每回合可以恢復累計5點B傷或者L傷，但是無法恢復惡性傷害，因爲沒有任何一項快速醫療到達4。</div></details>
+<p class="rule">人物擁有1點再生，則每輪開始時可以恢復1點B傷或者L傷。</p>
+<p class="rule">人物擁有4點再生，則每輪開始時可以恢復累計4點的B或L傷，或者回復1點A傷。</p>
+<p class="rule">再生不可疊加，與快速醫療也不疊加，但是可以共同生效。</p>
+<p class="rule">在此之外，再生擁有將斷肢再生的效果。若玩家失去了一個肢體，則先判斷其體積，將其失去肢體的體積乘以100，然後除以再生點數，最後得出的數字即爲再生出該肢體需要的小時數。</p>
+<p class="rule">注：某些過於小的肢體（如眼睛、單顆牙齒等）在判斷時至少視爲體積1。</p>
+<p class="rule">注：如擁有接續斷肢的能力，並且該斷肢存在並允許接續，則將上述的小時變爲分鐘。</p>
+<p class="rule">臨時生命：</p>
+<p class="rule">臨時生命如同護盾一般，當受到傷害時，無論傷害類型（能量、物理、力場等），無論傷害級別（B、L、A）直接減少該傷害的點數。優先扣除傷害級別最高的傷害。臨時生命在傷害減免、抵消、吸收等能力生效之後，最後生效。並且若一次攻擊帶有附加效果，若沒有超過臨時生命則不會對角色造成任何影響。若該附加效果是根據造成的傷害點數來計算，則附加的部分扣除臨時生命值的對應部分。</p>
+<p class="rule">臨時生命無法對“對自身造成不可避免的XX傷害”或者“自身XX點生命值轉爲XX”等類似的能力生效。</p>
+<p class="rule">臨時生命也無法對對自身生命值轉化的效果生效，如“目標身上的傷害提升1級。”</p>
+<p class="rule">臨時生命一般無法疊加，同一個技能若沒有特殊說明，其若提供臨時生命的效果每場景則只生效1次。</p>
+<p class="rule">臨時生命若沒有特殊說明，則一般維持一個場景。</p>
+<p class="rule">臨時的生命上限變動：</p>
+<p class="rule">這種情況在於臨時獲得一些生命值，如獲得臨時的耐力屬性，這時會由於耐力的原因，你會額外獲得生命值。</p>
+<p class="rule">這些生命值在你獲得時候，全部作爲完好生命值。</p>
+<p class="rule">而當你失去這些臨時的生命值時，以完好―&gt;B―&gt;L―&gt;A的順序來移除你的當前生命值狀態。若移除後，你的生命值被惡性填滿，在沒有特殊能力的說明下，你依然死去。</p>
+<details class="ex"><summary>範例 2　<span class="pv">若你臨時獲得1點耐力，則對應的生命上限+1，同時…</span></summary><div class="exbody">若你臨時獲得1點耐力，則對應的生命上限+1，同時獲得1點完好生命值。</div></details>
+<p class="rule">若你失去1點耐力，則降低1點生命值上限，同時失去1點完好生命值，若沒有完好生命值，則按照衝擊-嚴重-惡性的順序失去，若失去後，生命值被惡性填滿，若沒有特殊能力即宣告死亡。</p>
+<p class="rule">若你在該情況下因爲任何效果降低了生命上限，則在你增加臨時的生命上限的能力失去後，你如常獲得上限削減的效果。</p>
+<details class="ex"><summary>範例 3　<span class="pv">你的生命爲8，你臨時獲得了3點上限變爲11，在持…</span></summary><div class="exbody">你的生命爲8，你臨時獲得了3點上限變爲11，在持續時間內你損失了1點上限，則變爲了10，當持續時間結束時，你的生命爲7。</div></details>
+<p class="rule">第二生命值：</p>
+<p class="rule">有一些特殊能力，使玩家在生命值全部變爲惡性傷害時，可以將意志力或者某個其他能量池或者其他某個數值作爲第二條生命值，繼續存活。</p>
+<p class="rule">在這類能力生效時，以生效的時間點的意志力上限或能量池上限或者該數值爲基準，建立一個新的生命值，這就是“第二生命值”。</p>
+<p class="rule">如果沒有特殊說明，第二生命值依然區分衝擊、嚴重與惡性傷害，並且在支付意志力或能量，或者該數值進行變動，或者臨時增減意志力上限或能量池上限等情況時，不會影響到第二生命值。</p>
+<p class="rule">任何治療類能力，包括不限於藥水，其他目標的治療法術，自身的快速醫療等，優先治癒第二生命值的生命，只有當第二生命值的生命全部爲完好時，溢出的部分將治療第一生命值。</p>
+<p class="rule">意志力</p>
+<p class="rule">意志力的初始上限爲意志值。意志力不是能量池，也不視爲能量池，因此資源部分中有關能量池的強化或者針對能量池的能力，只要沒有特殊說明，對意志力都無效。</p>
+<p class="rule">意志力的基本用法：</p>
+<p class="rule">人物在進行一個行動時（無論回合外還是回合內），若該行動不是延長動作且只需一次判定（包括並不限於攻擊、技能判定、對抗、防禦等）可以無需任何動作直接支付1點意志力，在該行動上獲得3DP的完美加值，這種用法對一次行動只能使用一次。或者人物在受到攻擊時，可以支付1點意志力，針對該次攻擊在防禦上獲得3點完美加值。</p>
+<p class="rule">有些能力可以增加意志力的基本用法帶來的加值數值。</p>
+<p class="rule">意志力的其他用法：</p>
+<p class="rule">當人物因傷勢過重而昏迷時，可以支付1點意志力，使自己保持清醒1輪（戰鬥中）或者1小時（戰鬥後）。這個行爲不需要消耗動作，持續時間結束後其可以決定是否繼續花費意志力清醒還是選擇昏迷。</p>
+<details class="ex"><summary>範例 4　<span class="pv">玩家A的生命爲5點，他受到一次數值爲5L的傷害。</span></summary><div class="exbody">玩家A的生命爲5點，他受到一次數值爲5L的傷害。</div></details>
+<p class="rule">玩家A的生命變爲5L，因爲傷勢過重昏迷。玩家A在遭受攻擊之後立即支付1意志力維持清醒。</p>
+<p class="rule">輪到玩家A的回合時，玩家A可以正常操作，但是從下一個回合開始，每個回合初玩家A都要再支付1意志力，才能開始自己的回合。</p>
+<p class="rule">當人物因飢渴或類似情況而失去知覺時，可以支付1意志力，使自己保持清醒3小時，這種用法每個場景只能使用一次，不需要任何動作。如果你這麼做了，當保持清醒的時間結束你會立刻暈厥，即使你已經脫離了讓你失去知覺的狀態。</p>
+<p class="rule">即，就算你在3小時內酒飽飯足，你依舊會在3小時計時結束後“餓昏過去”。</p>
+<p class="rule">並且，若當人物因某種原因失去知覺後使用意志力保持了清醒，在這之後又因傷勢加重等原因再次觸發昏迷的條件，則人物仍然會陷入昏迷，除非再次支付意志力。</p>
+<details class="ex"><summary>範例 5　<span class="pv">玩家A的生命爲5點，他受到一次數值爲6L的傷害。</span></summary><div class="exbody">玩家A的生命爲5點，他受到一次數值爲6L的傷害。</div></details>
+<p class="rule">玩家A的生命變爲4L1A，因爲傷勢過重昏迷。玩家A在遭受攻擊之後立即支付1意志力維持清醒。</p>
+<p class="rule">輪到玩家A的回合時，由於傷勢惡化，生命變成了3L2A，這時玩家A需要再支付1意志力，才能開始自己的回合。</p>
+<p class="rule">在那之後，如果玩家A再受到一次攻擊並且仍然存活，他需要在那次攻擊結算完成後再支付1意志力，或者不支付意志力選擇昏迷。</p>
+<p class="rule">除非有特殊說明，否則人物無法在進行延長判定時，使用意志力。</p>
+<p class="rule">需要注意的是，人物只有在保有自我意識的情況下可以使用意志力。換言之，處於睡眠、昏迷等類似不良狀態時，無法使用意志力。</p>
+<p class="rule">臨時意志力</p>
+<p class="rule">臨時意志力無視意志力的上限而獲得。</p>
+<p class="rule">獲得臨時意志力後，下次角色在消耗意志力時，必須優先消耗臨時意志力。</p>
+<p class="rule">當人物受到損失意志力的能力時，臨時意志力優先損耗。</p>
+<p class="rule">臨時意志力一般無法疊加，同一個技能若沒有特殊說明，其若提供臨時意志力的效果每場景則只生效1次。</p>
+<p class="rule">人物只要擁有臨時意志力，其意志力就不視爲0。</p>
+<p class="rule">獲得臨時意志力不是回覆意志力，所以無法觸發某些效果和能力，也無法讓人物從“因傷勢嚴重而昏迷”中甦醒。</p>
+<p class="rule">臨時意志力若沒有特殊說明，則一般維持一場景。</p>
+<p class="rule">選開規則：若角色剩餘的意志力因爲任何原因成爲0，會立刻失去意識，並且暈倒在原地，直到角色恢復了至少1點意志力纔會醒來。</p>
+<p class="rule">臨時的意志值變動，臨時的意志力上限變動：</p>
+<p class="rule">特殊情況下，會讓角色的意志值獲得變化，由於意志力是由於意志值衍生而來，所以當意志值出現變化時，對應的意志力池也會發生變化。</p>
+<p class="rule">當然也有一些能力可以直接影響意志力上限。</p>
+<p class="rule">若你臨時獲得意志值增加的能力，比如獲得1點屬性，這種情況下不僅增加意志值，還會增加意志力上限，但是這不會增加你可以使用的意志力，除非你有回覆意志力的能力。</p>
+<details class="ex"><summary>範例 6　<span class="pv">若你臨時獲得1點決心，則對應的意志值增加1點，同…</span></summary><div class="exbody">若你臨時獲得1點決心，則對應的意志值增加1點，同時你的意志力上限增加1點，但是這是1點空的上限，並不會讓你獲得1點可使用的意志力。</div></details>
+<p class="rule">若你遭受意志值減少的能力，比如失去1點屬性，這種情況下意志值下降，對應意志力上限也會減少，同時若此時你當前的意志力大於你的意志力池上限，則失去超過的部分，若之後意志力上限回覆，你不會將失去的意志力補還。</p>
+<details class="ex"><summary>範例 7　<span class="pv">若你失去1點決心，則降低1點意志值，同時降低1點…</span></summary><div class="exbody">若你失去1點決心，則降低1點意志值，同時降低1點意志力上限，若此時你當前的意志力大於意志力上限，則丟失超出上限的部分。之後當你的決心值回覆時，你的意志值回覆，意志力上限也恢復，但是之前因爲超出上限而失去的意志力不會返還。</div></details>
+<p class="rule">需要注意的是某些隻影響意志檢定或者意志豁免的能力並不影響意志值，所以也就不會影響到意志力上限。</p>
+<p class="rule">能量池</p>
+<p class="rule">能量池的大分類</p>
+<p class="rule">資源部分中的能量池分爲通用能量池和特殊能量池。</p>
+<p class="rule">通用能量池通常又分爲東方能量池、西方能量池。一些通用能量池同時屬於東方與西方能量池，這種情況下它們被稱作東西方皆有的能量池。</p>
+<p class="rule">特殊能量池既不是東方也不是西方能量池。</p>
+<p class="rule">每個能量池都對於其大分類有所註解。如果沒有，請上報規則書發佈人。</p>
+<p class="rule">能量池的關鍵屬性</p>
+<p class="rule">能量池一般都擁有自己的關鍵屬性。關鍵屬性決定了能量池的上限。</p>
+<p class="rule">關鍵屬性一般爲2個屬性，這2個屬性之和即爲該能量池大小的基礎上限。</p>
+<details class="ex"><summary>範例 8　<span class="pv">假設某一個能量池，其關鍵屬性爲耐力+風度，若耐力…</span></summary><div class="exbody">假設某一個能量池，其關鍵屬性爲耐力+風度，若耐力爲3，風度爲4，則該能量池的基礎上限爲7。</div></details>
+<p class="rule">所有對於該能量池關鍵屬性的檢定，指以關鍵屬性之和爲DP進行的檢定。</p>
+<p class="rule">能量池的小分類</p>
+<p class="rule">基於關鍵屬性，可以將能量池細分爲生理系能量池、心智系能量池、互動系能量池。</p>
+<p class="rule">對於兩個關鍵屬性分別包含在2個屬性類別中的能量池而言，其具備兩種能量池特性，在計算某些能力的前置時，你視爲滿足，而當你面對某些對抗效果時，對方視爲也滿足。</p>
+<details class="ex"><summary>範例 9　<span class="pv">比如你具備內力能量池，其相關屬性爲耐力+感知，所…</span></summary><div class="exbody">比如你具備內力能量池，其相關屬性爲耐力+感知，所以在判定上既屬於生理系能量池，也屬於心智系能量池。</div></details>
+<details class="ex"><summary>範例 10　<span class="pv">你在學習無限拳時，內力作爲生理系能量池，滿足無限…</span></summary><div class="exbody">你在學習無限拳時，內力作爲生理系能量池，滿足無限拳的條件。但是當你的對手爲巨龍時，由於巨龍無視心智系能量池卻不基於生理屬性造成的效果，內力同時屬於心智系和生理系，所以如常對巨龍生效。</div></details>
+<p class="rule">能量池的獲得</p>
+<p class="rule">能量池一般有三種獲得方法：</p>
+<p class="rule">直接購買：有些能量池可以直接購買，他們會在各自的頁面進行標價。</p>
+<p class="rule">隨資源附送：有些能量池沒有標價，只能通過其他資源來贈送。比如魔力能量池無法直接購買，必須購買某些血統、稱號或改造才能獲得。</p>
+<p class="rule">晉級：有些能量池，如真元力，無法通過與“購買”相關的方法來獲得。必須通過特殊的手段讓其他能量池晉級爲真元力能量池。具體的方法會在各個能量池頁面詳述。</p>
+<p class="rule">能量池的使用</p>
+<p class="rule">每個能量池都會在其頁面提及該能量的具體使用方法。在此之外，一些稱號、改造、血統等可能會在玩家購買後提供某些能量池的其他用法。</p>
+<p class="rule">有些能力可以讓玩家自行選擇某個能量池，在這種情況下，只要沒有特殊說明，玩家只能選擇通用能量池。</p>
+<details class="ex"><summary>範例 11　<span class="pv">無限拳要求玩家選擇生理系能量池，但是其無法選擇波…</span></summary><div class="exbody">無限拳要求玩家選擇生理系能量池，但是其無法選擇波紋功，因爲波紋是特殊能量池。</div></details>
+<details class="ex"><summary>範例 12　<span class="pv">釘拳要求玩家支付1點能量。因此玩家無法支付卡路里…</span></summary><div class="exbody">釘拳要求玩家支付1點能量。因此玩家無法支付卡路里，因爲卡路里是特殊能量池。當釘拳可以消耗卡路里時，請督促規則書發佈人將這個舉例刪除。</div></details>
+<p class="rule">能量池的回覆</p>
+<p class="rule">每個能量池都會在其頁面提及該能量的回覆手段。在此之外，一些稱號、改造、血統等可能會在玩家購買時提供某些能量池的其它回覆方法。</p>
+<p class="rule">能量池的兼容性</p>
+<p class="rule">某些能量池之間無法互相兼容。當玩家獲得衝突的能量池時，則無豁免、不可避免地爆體而亡。</p>
+<p class="rule">一般情況下，若沒有說明，則大部分能量池都可以互相兼容。</p>
+<p class="rule">能量池的兼容模式一般可以分爲以下幾類：</p>
+<p class="rule">無排斥性：這樣的能量池自身不會排斥其他能量池，但有可能被其他能量池排斥。</p>
+<p class="rule">只兼容XX能量池：這樣的能量池只能兼容符合XX性質或分類的能量池，並且排斥其他所有類型的能量池。舉例：只兼容東方能量池；只兼容西方能量池；只兼容特殊能量池；只兼容生理系能量池。</p>
+<p class="rule">不兼容XX能量池：這樣的能量池排斥所有符合XX性質或分類的能量池，並且兼容其他所有類型的能量池。舉例：不兼容東方能量池；不兼容西方能量池；不兼容特殊能量池；不兼容心智系能量池。</p>
+<p class="rule">排斥XX刻度：這樣的能量池排斥XX性質的刻度。</p>
+<p class="rule">能量池可以有上述一種或多種兼容模式。</p>
+<p class="rule">補充說明：顯然，在“只兼容東方能量池”的情況下，東西方皆有的能量池因爲可以分類爲西方能量池，會遭到排斥；同時，在“不兼容東方能量池”的情況下，東西方皆有的能量池因爲可以分類爲東方能量池，也會遭到排斥。</p>
+<p class="rule">無法再次獲得能量池</p>
+<p class="rule">無法再次獲得某一性質的能量池是一個立足於時間點的效果。從某一個特定時間點後，玩家會開始不兼容這一性質的能量池。</p>
+<details class="ex"><summary>範例 13　<span class="pv">玩家獲得真元力後無法再次獲得東方通用能量池。這意…</span></summary><div class="exbody">玩家獲得真元力後無法再次獲得東方通用能量池。這意味着從玩家凝練出第一點真元力時開始，除了參與凝練真元力的東方通用能量池之外，再獲得任何東方通用能量池都會死亡。</div></details>
+<details class="ex"><summary>範例 14　<span class="pv">玩家甲將提升到A級的內力凝鍊爲真元力，參與凝練的…</span></summary><div class="exbody">玩家甲將提升到A級的內力凝鍊爲真元力，參與凝練的能量池只有內力。在凝鍊到一半時，玩家甲通過另一個方式獲取了內力，試圖通過重複獲取能量池來提升內力上限。此時他爆體而亡了。</div></details>
+<details class="ex"><summary>範例 15　<span class="pv">玩家乙將提升到A級的內力凝鍊爲真元力，參與凝練的…</span></summary><div class="exbody">玩家乙將提升到A級的內力凝鍊爲真元力，參與凝練的能量池只有內力。在凝鍊到一半時，玩家乙購買了佛力，試圖將佛力也納入凝練列表。此時他爆體而亡了。</div></details>
+<p class="rule">攻擊能量池</p>
+<p class="rule">任何針對其他角色其能量池使用造成負面效果的能力都被定義爲攻擊能量池。</p>
+<details class="ex"><summary>範例 16　<span class="pv">封印該能量池，使該能量池降低上限，使該能量池損失…</span></summary><div class="exbody">封印該能量池，使該能量池降低上限，使該能量池損失能量等。</div></details>
+<p class="rule">節能消耗</p>
+<p class="rule">有些資源允許你在消耗某些能量池時，減少一部分消耗。</p>
+<p class="rule">若其消耗被降低，則對應的效果不會發生改變，如常計算其原本的效果。</p>
+<p class="rule">如果某些能力是消耗全部能量，則不觸發任何減耗能力。</p>
+<details class="ex"><summary>範例 17　<span class="pv">某能力持續消耗的能量*1輪，此時你消耗5點能量，…</span></summary><div class="exbody">某能力持續消耗的能量*1輪，此時你消耗5點能量，並且你擁有可以使你能量消耗減少2點的能力，則該能力持續7輪。</div></details>
+<p class="rule">能量池的重複開啓</p>
+<p class="rule">當人物因爲任何來源而開啓能量池時，若之前已經擁有了相同的能量池，那麼作爲補償，他可以在這個能量池上獲得一定程度的提升。</p>
+<p class="rule">這個來源必須是完全不同的，例如血統、稱號或技能。第一次重複獲得時，可以獲得額外的 5 點上限；第二次則是 
+3 點，第三次和第四次則是 1點，之後再次重複獲得相同能量池將不會再獲得提升。</p>
+<details class="ex"><summary>範例 18　<span class="pv">，玩家歐陽選擇了寶石人血統，並且因此而獲得了魔力…</span></summary><div class="exbody">，玩家歐陽選擇了寶石人血統，並且因此而獲得了魔力能量池。接着，他又選擇了魔術師稱號，並且再一次獲得了魔力能量池，因此他的魔力池上限提升 
+5點。之後他又購買了一本《死靈之書》並且因此而再次獲得了魔力能量池，因爲之前他已經獲得過一次額外提升，所以此時他的魔力池上限只會提升 3 點。</div></details>
+<p class="rule">能量池的擴容</p>
+<p class="rule">除了重複開啓之外，一切通用能量池都可以通過技藝中的“能量池強化”或輪迴隊專長中的“能量池強化”來提升上限。</p>
+<p class="rule">臨時的能量池上限變動</p>
+<p class="rule">若你臨時獲得能量上限增加的能力，比如獲得1點屬性點，這種情況下僅僅增加上限，不會增加能量，除非你有回覆能量的能力。</p>
+<details class="ex"><summary>範例 19　<span class="pv">若你臨時獲得1點智力，則對應的魔力池上限+1，但…</span></summary><div class="exbody">若你臨時獲得1點智力，則對應的魔力池上限+1，但是這是一點空的魔力池上限，你不會獲得額外的可供消耗的魔力值。</div></details>
+<p class="rule">若你遭受能量池上限失去的能力，比如失去1點屬性，這種情況下對應的能量池上限-1，同時若此時你當前的能量大於你的能量池上限，則失去超過的部分，若之後能量池上限回覆，你不會將失去的能量補還。</p>
+<details class="ex"><summary>範例 20　<span class="pv">若你失去1點智力，則降低1點魔力池上限，同時若你…</span></summary><div class="exbody">若你失去1點智力，則降低1點魔力池上限，同時若你當前的魔力值大於魔力池上限，則失去超出上限的部分。之後若你的智力回覆，則你的魔力池上限回覆，但是因爲超出上限而失去的魔力不會返還。</div></details>
+<p class="rule">變種能量池</p>
+<p class="rule">一些資源會提供一些能量池的變種。</p>
+<p class="rule">如果沒有特殊說明，則變種能量池在做各類判斷時，按照原型能量池處理。</p>
+<p class="rule">如果沒有特殊說明，則變種能量池可以代替原型能量池作爲消耗，但原型能量池不能代替變種能量池作爲消耗。例如，天魔勁作爲內力的變種，可以代替內力作爲消耗推動內力通用武功，但內力不能代替天魔勁來推動天魔功的技法。</p>
+<p class="rule">如果沒有特殊說明，則變種能量池與原型能量池各自獨立存在。獲得變種能量池不會與原型能量池合併，因而不會產生重複獲得能量池的上限提升，反之亦然。</p>
+<p class="rule">不視爲能量池</p>
+<p class="rule">一些能量池具有“不視爲能量池”的特性，因此，這類能量池相比起其他能量池，還會出現以下變化：</p>
+<p class="rule">如果沒有特殊說明，“不視爲能量池”的能量池無法通過“能量池強化”來擴充上限。</p>
+<p class="rule">如果沒有特殊說明，“不視爲能量池”的能量池無法被選擇用於某個可以自由選擇能量池的能力的消耗。</p>
+<p class="rule">如果沒有特殊說明，“不視爲能量池”的能量池無法被某些需要綁定能量池的強化所綁定。</p>
+<p class="rule">如果沒有特殊說明，“不視爲能量池”的能量池不會受到攻擊能量池的效果。</p>
+<p class="rule">如果沒有特殊說明，“不視爲能量池”的能量池在判斷兼容性時，不會被其他能量池排斥。</p>
+<p class="rule">除此之外的部分與其他能量池規則相同。</p>
+<p class="rule">老舊資源的寫法</p>
+<p class="rule">一些尚未進行修復或更正的老舊資源中會出現千奇百怪的寫法。</p>
+<p class="rule">一些老舊資源會將能量池誤寫爲“能量槽”或“槽”。</p>
+<p class="rule">一些老舊資源會忘記爲通用能量池進行大分類。</p>
+<p class="rule">一些老舊資源會爲特殊能量池進行東西方的分類。</p>
+<p class="rule">除此之外可能還有其他各式各樣的問題。</p>
+<p class="rule">如果在遊戲中遇到無論如何都要使用這些老舊資源的情況，請彙報給規則書發佈人，並且在對應的老舊資源得到翻新之前，由ST對這些資源做出解釋或更改。</p>
+<p class="rule">刻度</p>
+<p class="rule">刻度是另一種計量角色相關能力的數據。刻度不是能量池。</p>
+<p class="rule">刻度的獲得</p>
+<p class="rule">刻度能且只能隨資源附送。一些血統、改造或稱號提供了專屬於各自的刻度。</p>
+<p class="rule">刻度的上限</p>
+<p class="rule">有些刻度有上限。上限的數值可能基於屬性、技能，也可能是固定值。</p>
+<p class="rule">也有一些刻度完全沒有上限。</p>
+<p class="rule">這些都在對應的資源頁面有各自的詳細說明。如果沒有，請上報規則書發佈人。</p>
+<p class="rule">刻度的使用與回覆方式</p>
+<p class="rule">有些刻度在獲得時，可供消耗的刻度數值是滿上限，另一些刻度在獲得時，可供消耗的初始數值爲0，或者是其他某個數值。</p>
+<p class="rule">提供刻度的資源必定提及了刻度的使用方法或會帶來的影響，並且也提供了刻度的回覆方式或降低方式。</p>
+<p class="rule">這些都在對應的資源頁面有各自的詳細說明。如果沒有，請上報規則書發佈人。</p>
+<p class="rule">刻度之間的兼容性</p>
+<p class="rule">通常情況下，刻度互相之間都可以兼容。在極稀少的情況下，可能會有某些刻度排斥另一些刻度。無論如何，當玩家擁有的刻度產生衝突時，則無豁免、不可避免地爆體而亡。</p>
+<p class="rule">刻度與能量池的兼容性</p>
+<p class="rule">通常情況下，玩家擁有刻度不影響玩家獲取能量池，反之亦然。在極稀少的情況下，可能會有某些能量池排斥刻度，或某些刻度排斥特定類型的能量池。無論如何，當玩家擁有的刻度與能量池產生衝突時，則無豁免、不可避免地爆體而亡。</p>
+<p class="rule">臨時的刻度上限變動：</p>
+<p class="rule">一般情況下，刻度的上限不會輕易改變。有些上限與屬性或技能（乃至傳奇屬性與技能附加成功）掛鉤的刻度，會因爲臨時提升或丟失屬性與技能等級，導致刻度上限出現變化。</p>
+<p class="rule">若你臨時獲得刻度上限增加的能力，比如獲得1點屬性或傳奇屬性，這種情況下僅僅增加上限，不會增加刻度值，除非你有回覆刻度的能力。</p>
+<details class="ex"><summary>範例 21　<span class="pv">某刻度上限是傳奇敏捷。若角色臨時獲得1點敏捷，使…</span></summary><div class="exbody">某刻度上限是傳奇敏捷。若角色臨時獲得1點敏捷，使自身的敏捷從30提升到31，則傳奇敏捷提升了1點，該刻度的上限+1，但是這是1點空的上限，角色不會因此獲得1點額外的可供消耗的刻度。</div></details>
+<p class="rule">若你遭受刻度上限失去的能力，比如失去1點屬性或傳奇屬性，這種情況下對應的刻度上限-1，同時若此時你當前的刻度數值大於你的刻度上限，則失去超過的部分，若之後刻度上限回覆，你不會將失去的能量補還。</p>
+<details class="ex"><summary>範例 22　<span class="pv">某刻度上限是傳奇風度。若角色臨時丟失1點風度，使…</span></summary><div class="exbody">某刻度上限是傳奇風度。若角色臨時丟失1點風度，使自身的風度從16降低到15，則傳奇風度降低了1點，該刻度的上限-1，同時若角色當前的刻度數值大於刻度上限，則失去超出上限的部分。之後若角色的風度回覆，則角色的刻度上限回覆，但是因爲超出上限而失去的刻度不會返還。</div></details>
+<p class="rule">同名刻度</p>
+<p class="rule">極稀少的情況下，可能會有多個不同的強化提供了同名的刻度。在沒有特殊說明的情況下，這些同名刻度各自獨立存在，並且每一個強化只能依據其自身提供的刻度來發動能力。角色不能跨強化計算同名刻度值。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

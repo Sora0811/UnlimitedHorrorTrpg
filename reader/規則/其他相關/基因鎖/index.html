@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>基因鎖 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/其他相關/基因鎖</div>
+
+
+<p class="rule">基因鎖規則</p>
+<p class="rule">所謂的基因鎖，是指人體內所隱藏着的最基本的潛能，人的基因中有很大一部分片段並沒有被使用，這些基因是地球生命體曾經進化道路的寫照，從最原始的單細胞生命體，到魚類、爬行類，到人類，很多種類的基因片段都可以在其中找到，甚至還有一些人類尚不知其用處和來歷的基因，所謂的開啓基因鎖，就是指將這些沉睡着的基因片段給啓用起來，將人體內的潛能破開極限的使用。而所謂過猶不及，當一個限度被打破時，必定會受到打破這個限度所帶來的懲罰 …… 開啓基因鎖的懲罰就是生命 本身 ……</p>
+<p class="rule">平均而言，八成以上的人其實都有開啓基因鎖的潛質，那就是感受危險，並且藉着這種危險來刺激身體的潛能，如果沒有死在危險之中，那麼這個人就離開啓基因鎖很近了，如果素質更好些，那麼這個人就很可能在生死關頭開啓基因鎖，也就是所謂緊急情況中的潛能爆發，現實裏很多就有很多例子，比如老人爲了救孫兒而抬起了卡車，比如地震中母親爲了自己的孩子一直扛着半根柱子，此種事情其實極多，但是這些人普遍都在爆發之後死亡了，在醫學上的猜測認爲是身體猝死，事實上雖不近，亦不遠，正是人體無法承受住這股超越極限的爆發，所以接着就死亡了 ……</p>
+<p class="rule">注：基因鎖檢定雖然名爲檢定，但是其不是一個檢定，不受到任何增加檢定結果，或者檢定 DP 能力的影響，除非特別說明。</p>
+<p class="rule">開啓基因鎖的條件包括：</p>
+<p class="rule">1 ）單次受到的嚴重傷害等於或超過自身最大生命值的一半時。</p>
+<p class="rule">2 ）受到惡性傷害時。</p>
+<p class="rule">3 ）自身珍重的人或者隊友受到致死傷害時。</p>
+<p class="rule">4 ）自身受到致死傷害時。</p>
+<p class="rule">5 ）全神灌注做一件非常緊急且重要的事情時。（此條 ST 選開）</p>
+<p class="rule">補充 1 ：無論如何，受到衝擊傷害無法開啓基因鎖。</p>
+<p class="rule">補充 2 ：當玩家處於生命值上限減少的狀態時，計算條件按照當前的生命值上限來計算。</p>
+<p class="rule">補充 3 ：任何自自殘技能或者招式等類似能力無法讓你開啓基因鎖，哪怕會讓你死亡。</p>
+<p class="rule">補充 4 ：無論任何條件，隊友以及友軍等類似的誤傷或者有意的行爲，不得讓你開啓基因鎖。</p>
+<p class="rule">舉例說明：</p>
+<p class="rule">情況 1 ）當玩家 10 血完好，受到 10B 傷害時，這種情況下無法開啓基因鎖。</p>
+<p class="rule">情況 2 ）當玩家 10 血完好，受到 15B 傷害時，經過轉化，最終玩家受到的傷害爲 5L5B ，這種情況下，一次性受到嚴重傷害等於自身生命值的一半，可以開啓基因鎖。</p>
+<p class="rule">情況 3 ）當玩家 10 血，生命值已經受到 4L 傷害，再次受到 4L 傷害，這種情況下一次受到的傷害沒有到達總生命值的一半，則無法開啓基因鎖。</p>
+<p class="rule">情況 4 ）當玩家 7 完好 3L ，受到 5L 傷害時，這種情況下可以開啓基因鎖。</p>
+<p class="rule">情況 5 ）當玩家 11 血完好，受到 5L 傷害時，這種情況下無法開啓基因鎖，但是若受到 6L 傷害，則可以開啓基因鎖。</p>
+<p class="rule">情況 6 ）當玩家 2 完好 8L ，受到 3L 傷害時，經過轉化，最終玩家受到的傷害爲 1A9L ，這種情況下，造成了惡性傷害，可以開啓基因鎖。</p>
+<p class="rule">情況 7 ）當玩家 4 完好 6L ，受到 6L 傷害時，經過轉化，最終玩家受到的傷害爲 8L2A ，這種情況下傷害過半並且造成了惡性傷害，可以開啓基因鎖，雖然同時滿足了兩條但是隻有一次開啓基因鎖的機會。</p>
+<p class="rule">情況 8 ）當玩家 10 血完好，受到了 1A 傷害時，這種情況下可以開啓基因鎖。</p>
+<p class="rule">超常表現：</p>
+<p class="rule">首次開啓基因鎖一般會有超常表現獎勵。</p>
+<p class="rule">超常表現代表了人物在潛能爆發之下做出的驚人舉動，一般可以在以下範疇內進行選擇：</p>
+<p class="rule">無視實力差距，一擊秒殺對手。（視情況， ST 可能將其降級爲攻擊骰全部取 10 但無加骰）</p>
+<p class="rule">一個行動無需檢定，直接成功。（視情況， ST 可能將其降級爲檢定骰全部取 10 但無加骰）</p>
+<p class="rule">免除本次傷害。</p>
+<p class="rule">將重傷的隊友從敵人的包圍中帶出，期間片葉不沾身。</p>
+<p class="rule">一個超常表現只能被另一個超常表現抵消。</p>
+<p class="rule">ST 可能會根據其劇情與設定，爲開啓基因鎖的玩家帶來超常表現以外的其他獎勵。關於這些內容，可以在“常用俗語”頁查找“房規”條目。</p>
+<p class="rule">ST 也可以根據劇情與設定，額外增減超常表現的內容。</p>
+<p class="rule">一階基因鎖：</p>
+<p class="rule">一階基因鎖的開啓，意味着生物進化潛能的釋放。從此，只要你需要，你就可以成爲任何一個領域的天才。解開第一階基因鎖後，你可以解放遠古人類時的戰鬥本能，你的智力決定了你引導戰鬥本能的能力，你的感知決定了你能動用多大程度的戰鬥本能，被動用的戰鬥本能將體現在你的集中力上。</p>
+<p class="rule">被動開啓：</p>
+<p class="rule">任何時候，當你或你重視甚至超過自己的人的生命處於極度的危險之中時（見上文說明），你將獲得一次開啓基因鎖的機會。擲一個 D10 ，若結果在 10 或 10 以上，則你成功開啓了基因鎖。你每成功的開啓一次一階基因鎖，你在下一次開啓一階基因鎖的的結果就會 +2 ，這被稱作基因鎖熟練度 。若你已經開啓一階基因鎖，則每場恐怖片結束時，熟練度自動 +2 。</p>
+<p class="rule">主動開啓：</p>
+<p class="rule">你可以在你開啓1階且熟練度沒滿時嘗試主動去開啓基因鎖，這是一個移動動作，同時支付 1 點意志，以及支付 3 點 XP 。若成功開啓基因鎖，那麼所支付的 XP 就不會被消耗掉。但若失敗，則立刻受到 1 點耐力傷害，並且承受無法豁免的，等同於你自身耐力值的劇痛點數影響，所支付的 XP 也不會返還。</p>
+<p class="rule">完全熟練：</p>
+<p class="rule">當你熟練度已滿時，你可以隨時通過一個移動動作，並且支付 1 點意志力，來開啓一階基因鎖，獲得一階基因鎖的開啓效果。</p>
+<p class="rule">解除：</p>
+<p class="rule">解除一階基因鎖是一個自由動作。</p>
+<p class="rule">效果：</p>
+<p class="rule">當你處於解開一階基因鎖狀態時，你可以將你 傳奇感知和傳奇智力中較低者 作爲完美加值加到你的任何檢定上。</p>
+<p class="rule">你在使用意志力的基礎用法時，可以獲得等於 感知和智力中較低者 的額外加值。</p>
+<p class="rule">同時，你在使用任何技能時都視爲擁有 1/2 級。也就是說，無論使用任何技能，你都視爲擁有該技能一般而不會受到檢定上的罰值，但不會獲得來自技能等級的 DP 加值。同樣的，你也視爲擁有所有技能上的所有專業，但同樣也不會獲得你並不具有的專業加值，只是不會受到沒有專業懲罰。</p>
+<p class="rule">這是來自於基因層面的記憶，因此不會被任何負面效果抵消。</p>
+<p class="rule">持續時間：</p>
+<p class="rule">你可以維持一階基因鎖開啓狀態的輪數等於你在 耐力、沉着和決心中的最低值 。若超過此數值，則每多出 1 輪，會使你受到 2 點不可減免的劇痛點數，並且每三輪再受到 2 點耐力傷害。你在維持基因鎖開啓狀態時並不會受到劇痛和耐力傷害的影響，而是累積到你解除基因鎖狀態的瞬間再獲得。但若劇痛點數累計達到了毀滅性後果，則基因鎖開啓狀態將立刻結束。</p>
+<p class="rule">你在基因鎖狀態結束時還會再受到等於開啓輪數的劇痛點數，但這個效果是可以豁免的。同時若你的基因鎖熟練度已滿，則不會受到基因鎖狀態結束時產生的劇痛點數。</p>
+<p class="rule">基因鎖帶來的劇痛點數是可以疊加的。</p>
+<p class="rule">額外獎勵：</p>
+<p class="rule">只有第一次，當成功開啓一階基因鎖時， ST 應當給予玩家一次超常表現獎勵。</p>
+<details class="ex"><summary>範例 1　<span class="pv"></span></summary><div class="exbody"></div></details>
+<p class="rule">玩家 A 在生化危機電影中，先被喪屍打得遍體鱗傷，並且成功開啓一階基因鎖。他下一次開啓基因鎖的時候，最終結果 +2 。</p>
+<p class="rule">接下來，他又被暴君錘了一頓，又一次開啓了一階基因鎖。他下一次開啓基因鎖的時候，最終結果 +4 。</p>
+<p class="rule">再接下來，他被 BOSS 一招從滿血打到瀕死，又一次開啓了一階基因鎖。他下一次開啓基因鎖的時候，最終結果 +6 。</p>
+<p class="rule">影片結束了，玩家 A 成功地活着回來了。他的基因鎖熟練度再次增加，下次開啓基因鎖的時候，最終結果 +8 。</p>
+<p class="rule">只要他再成功開啓一次基因鎖，或者再活過一部影片，那麼他一階基因鎖的最終結果 +10 ，也就是一階基因鎖完全熟練。他決定進行一次嘗試。他在主神空間花費了 1 個移動動作，支付了 1 點意志力，還支付了 3XP ，投擲了一次 D10 ，得到的結果是 1 。 1+8=9 ，所以他開啓基因鎖失敗了，他受到了 1 點耐力傷害，並且還承受了等於自身耐力數值的劇痛點數，而且 3XP 也打了水漂。下次他開啓一階基因鎖的結果依舊是 +8 。</p>
+<p class="rule">二階基因鎖：</p>
+<p class="rule">基因鎖的第二階段意味着生物能從細胞層級控制自己的身體，最大程度的減少行動時被白白耗費的體力。</p>
+<p class="rule">被動開啓：</p>
+<p class="rule">當你一階基因鎖完全熟練之後，你在面臨相似的情況時，可以獲得一次提升基因鎖層級的機會。你擲一個 2D10 ，若結果在 18 或 18 以上，則你成功的開啓了第二階的基因鎖。你每成功開啓一次二階基因鎖，你在下一次開啓二階基因鎖的結果 +2 ，這被稱作基因鎖熟練度。同時若你已經開啓二階基因鎖，則每場恐怖片結束時，熟練度自動 +2 。</p>
+<p class="rule">主動開啓：</p>
+<p class="rule">同樣的，你也可以嘗試主動的開啓二階基因鎖。你需要 先進入一階基因鎖 的狀態，然後花費一個整輪動作，支付 1 點意志力和 7 XP 。若成功， 7XP 會返還給你。若開啓失敗，你會受到 2 點耐力傷害，並且受到等於耐力數值的劇痛點數。</p>
+<p class="rule">完全熟練：</p>
+<p class="rule">當你二階基因鎖的熟練度也滿了之後（也就是最終結果 +18 ），你可以自由地開啓二階基因鎖。你現在可以花費一個整輪動作，同時解開一階和二階基因鎖。你不再需要支付意志力。</p>
+<p class="rule">解除：</p>
+<p class="rule">解除二階基因鎖是一個自由動作。注意你會直接解除所有基因鎖，而不是從二階退回一階。</p>
+<p class="rule">效果：</p>
+<p class="rule">當你處於解開二階基因鎖狀態時，你保留一階基因鎖的全部效果。</p>
+<p class="rule">此外，你選擇一項生理屬性，在這個屬性上你獲得 6 點完美 加值，並且該屬性的相關檢定獲得 2 個額外的附加成功。你可以以一個迅捷動作變更所選的屬性。</p>
+<p class="rule">你在使用意志力的基礎用法時，一階基因鎖的效果改爲獲得等於 感知和智力中較高者 的額外加值。</p>
+<p class="rule">在成功開啓了二階基因鎖之後，你可以維持一階基因鎖的時間提升一倍。</p>
+<p class="rule">持續時間：</p>
+<p class="rule">你可以維持二階基因鎖開啓狀態的輪數等於你在 耐力、沉着和決心中的最低值 。若超過此數值，則每多出 1 輪，會使你受到 2 點不可減免的劇痛點數，並且每三輪再受到 2 點耐力傷害。你在維持基因鎖開啓狀態時並不會受到劇痛和耐力傷害的影響，而是累積到你解除基因鎖狀態的瞬間再獲得。但若劇痛點數累計達到了毀滅性後果，則基因鎖開啓狀態將立刻結束。</p>
+<p class="rule">你在基因鎖狀態結束時還會再受到等於開啓輪數的劇痛點數，但這個效果是可以豁免的。同時若你的基因鎖熟練度已滿，則不會受到基因鎖狀態結束時產生的劇痛點數。</p>
+<p class="rule">基因鎖帶來的劇痛點數是可以疊加的。</p>
+<p class="rule">額外獎勵：</p>
+<p class="rule">只有第一次，當成功開啓二階基因鎖時， ST 應當給予玩家一次超常表現獎勵。</p>
+<p class="rule">三階基因鎖：</p>
+<p class="rule">基因鎖的第三階段開始從外轉內，它允許你不斷的開發自己的腦域，或者是模擬他人的思維模式。</p>
+<p class="rule">主動開啓：</p>
+<p class="rule">當你二階基因鎖熟練度已滿，並且從第一次開啓二階基因鎖算起經歷過三場恐怖片之後（不包含開啓二階的那場），你獲得開啓三階的權利。</p>
+<p class="rule">你必須 在維持二階基因鎖的情況下 才能嘗試開啓三階基因鎖，並且你只能嘗試主動開啓，這需要一個自由動作。</p>
+<p class="rule">和一、二階基因鎖不同，三階基因鎖並不存在“失敗”一說，但是它的效果也是不確定的。</p>
+<p class="rule">解除：</p>
+<p class="rule">解除三階基因鎖是一個自由動作。注意你會直接解除所有基因鎖，而不是退回二階或者一階。</p>
+<p class="rule">效果：</p>
+<p class="rule">當你處於解開三階基因鎖狀態時，你保留一、二階基因鎖帶來的效果。此外，你可以模擬一個你熟悉的生命體的心智、社交屬性，以及任何技能、專業和專長。但是你必須爲你和目標之間的每點屬性、技能差值、每個你不具有的專業、或每個你不具有的專長等級支付 1XP ，你只能將屬性和技能模擬到對方的數值 -3 的程度。只要你曾經支付過一次經驗，你就無需爲此數值之內的差值再度支付經驗，但這個經驗在你的屬性、技能和專長提升之後是不會返還的。你不能將你的屬性和技能模擬到你原本的兩倍以上。</p>
+<p class="rule">這個熟悉的生命體一般視爲與你經歷過 3 場恐怖片以上的人員。（不限於輪迴隊員）</p>
+<p class="rule">在成功開啓了三階基因鎖之後。你維持二階基因鎖的時間提升一倍，這使得你維持 1 階和 2 階的時間相同。</p>
+<p class="rule">當你累計爲三階基因鎖投入了 21XP 之後，你獲得開啓四階基因鎖的權利。</p>
+<p class="rule">持續時間：</p>
+<p class="rule">你能維持三階基因鎖的時間等於你在 沉着、決心和智力中最低者 。每超過這個數字一輪，你就會受到等於你和目標之間差距最大的屬性或技能上的差值的眩暈點數，不可減免，並且每維持二輪還會受到 2 點智力傷害。和一、二階的基因鎖不同，你在維持三階基因鎖狀態時就會受到這個負面效果的影響。無論如何，當你解除三階基因鎖的開啓狀態時，你都會受到等於開啓輪數的眩暈點數的影響，但這個效果是可以豁免的。</p>
+<p class="rule">說明：</p>
+<p class="rule">你模擬的目標屬性和你自身的起步屬性只計算起基本屬性，內在屬性和修行屬性等，簡單而言，這些屬性都必須是持續時間爲永久並且不可因爲某些情況改變（比如 SEED 、恆定、僞神獎勵等），屬性傷害和吸取不在此範疇內。</p>
+<details class="ex"><summary>範例 2　<span class="pv">你智力 4+ 毒品 2+ 恆定 5+SEED5</span></summary><div class="exbody">你智力 4+ 毒品 2+ 恆定 5+SEED5</div></details>
+<p class="rule">模擬對象智力 6+ 血統內在 5+ 魔導書修行 4+ 毒品 2+ 概念武裝 3+ 恆定 10 。</p>
+<p class="rule">這種情況下，由於毒品和概念武裝和 SEED 全部爲有持續時間的，所以不再計算內。</p>
+<p class="rule">也就是說你的智力爲 4 ，目標的智力爲 15 ，你最大可以模擬爲 12 （目標的屬性 -3 ），但是由於你自身屬於爲 4 ，你不能將你的屬性和技能模擬到你原本的二倍以上，所以最終你模擬的結果爲 8 。智力模擬需要你支付4 XP 。並且從此之後，只要你模擬的對象智力（如上所述，永久智力）在 15 以內，你都不需要支付智力模擬的 XP 。</p>
+<p class="rule">然後再計算你的加值，毒品 2 ，恆定 5 ， SEED5 ，所以你最終的智力爲 20 。</p>
+<p class="rule">如果下一個模擬對象的智力（永久智力）爲 16 ，鑑於你已經支付過 11XP ，你模擬這個對象的智力只需要 1XP 。</p>
+<p class="rule">四階基因鎖：</p>
+<p class="rule">四階基因鎖分爲初、中、高三級。</p>
+<p class="rule">四階基因鎖初級：</p>
+<p class="rule">被動開啓：</p>
+<p class="rule">當你累計爲三階基因鎖投入了 21XP 之後，則你上文所述的危急關頭，可以獲得一次提升基因鎖層級的機會。你擲一個 4 D10 ，若結果在 36 或 36 以上，則你成功開啓了四階基因鎖初級。你每成功開啓一次四階基因鎖初級，你在下一次開啓四階基因鎖的結果就 +2 ，這被稱作基因鎖熟練度。這個熟練度最高到 36 。</p>
+<p class="rule">主動開啓：</p>
+<p class="rule">同樣的，你也可以嘗試主動的開啓四階基因鎖。你需要 先進入三階基因鎖 的狀態，然後花費一個迅捷動作，支付 1 點意志力和 15 XP 。若成功， 15XP 會返還給你。若開啓失敗，你會受到 2 點耐力傷害，並且受到等於耐力數值的劇痛點數。</p>
+<p class="rule">解除：</p>
+<p class="rule">你可以用一個自由動作解除全部基因鎖。你不可以從某個高階基因鎖退回某個低階基因鎖狀態。</p>
+<p class="rule">效果：</p>
+<p class="rule">當你處於解開四階基因鎖狀態時，你保留一、二、三階基因鎖帶來的效果。在此之外，你獲得如下兩種能力：</p>
+<p class="rule">自身基因控制：你可以以一個自由動作，消耗 X 點意志力，或者調整自己的屬性值，選擇一個屬性獲得 X 點完美加值，另一個屬性受到 X 點完美減值。單項屬性上升的值不能超過你使用前最低的那項屬性。</p>
+<p class="rule">入微：這個能力體現在對能量的控制上，大致同樣有兩種用法，控制自己的能量和引導他人的能量。</p>
+<p class="rule">當你使用消耗能量的能力時，能耗的基本消耗下降一半，若基本消耗本身不是一個定值，那麼在確定後下降一半，最低到 1 。並且若該能力可以增幅，每增幅 1 點能量視爲 2 點能量，但仍然只佔用 1 點增幅上限。</p>
+<p class="rule">當有人對你使用消耗能量的能力時，你自動得知他所使用的能量以及消耗數量，如果他所使用的能力投入了基本消耗外的額外能量增幅，該額外增幅的部分對你無效。</p>
+<p class="rule">在成功開啓了四階基因鎖之後，你維持三階基因鎖的時間提升一倍，這使得你維持一階、二階和三階的時間相同</p>
+<p class="rule">持續時間：</p>
+<p class="rule">你能維持四階基因鎖的時間等於你在 沉着、決心和智力中最低者 。若超過此數值，則每多出 1 輪，會使你受到 2 點不可減免的劇痛點數，並且每三輪再受到 2 點耐力傷害。你在維持基因鎖開啓狀態時並不會受到劇痛和耐力傷害的影響，而是累積到你解除基因鎖狀態的瞬間再獲得。但若劇痛點數累計達到了毀滅性後果，則基因鎖開啓狀態將立刻結束。</p>
+<p class="rule">無論如何，你在基因鎖狀態結束時還會再受到等於開啓輪數的劇痛點數，但這個效果是可以豁免的。同時若你的基因鎖熟練度已滿，則不會受到基因鎖狀態結束時產生的劇痛點數。</p>
+<p class="rule">基因鎖帶來的劇痛點數是可以疊加的。</p>
+<p class="rule">四階基因鎖中級：</p>
+<p class="rule">主動開啓：</p>
+<p class="rule">當你可以熟練開啓四階基因鎖初級時（即熟練度 +36 ），則你越過初級直接進入四階基因鎖中級。</p>
+<p class="rule">效果：</p>
+<p class="rule">你獲得以下能力：</p>
+<p class="rule">免疫抹殺：你從此免疫主神抹殺。</p>
+<p class="rule">心靈壁障：你免疫任何影響你的基於心靈的效果，在判定上屬於 S 級免疫能力，不過你也可以自願接受那個效果，並且在任何時候以自由動作打破它。除非這個效果的發動者同樣到了四階中級，否則即使那個能力本身可以打破免疫心靈影響，也會由於基因鎖的差距而被無效化。</p>
+<p class="rule">你獲得心靈之光，視爲立即獲得一個 S+8000 的自創技能，只能在開啓四階基因鎖的前提下纔可以使用。</p>
+<p class="rule">心靈之光：心靈之光是獨屬每一位輪迴者的專屬能力。你需要自定自己的心靈之光效果，並且與 ST 協商直到達成一致。以下是部分能力數值化的結果：</p>
+<p class="rule">潛龍變：（ 4 階上）原著本體鄭吒</p>
+<p class="rule">前提：力量 30+ ，敏捷 30+ ，耐力 30+</p>
+<p class="rule">5 點意志開啓，開啓後持續時間爲你耐力值 / 輪，持續時間結束後，你可以花費 1 點意志繼續維持本狀態，重新計時。</p>
+<p class="rule">屬性增幅：你獲得 10 點力量完美加值， 10 點敏捷完美加值， 10 點耐力完美加值，這些加值在計算某些效果時視作通過 XP 獲得。</p>
+<p class="rule">龍之翼：你獲得等於基礎路行速度的完美飛行能力。</p>
+<p class="rule">龍之鱗：你獲得等於你耐力值的天生防禦。</p>
+<p class="rule">寸芒：（ 4 階中）原著趙綴空</p>
+<p class="rule">前提：敏捷 40+</p>
+<p class="rule">5 點意志開啓，開啓後持續你意志值 / 輪，持續時間結束後，你可以花費 1 點意志繼續維持本狀態，重新計時。</p>
+<p class="rule">屬性增幅：你獲得 20 點敏捷完美加值，這些加值在計算某些效果時視作通過 XP 獲得。</p>
+<p class="rule">永遠比你快一點：你在面對攻擊時，你如同移動出了對手的攻擊範圍一般基礎防禦翻倍。面對範圍攻擊時也有這個效果。並且你免疫措手不及，免疫高速以及多次攻擊減值，這是一個 S 級效果。同時，面對你的攻擊，目標處於措手不及狀態，這是一個 S 級措手不及的效果。</p>
+<p class="rule">絕對速度：你使用敏捷值來計算你的基礎防禦。</p>
+<p class="rule">鏡：（ 4 階中）原著趙櫻空</p>
+<p class="rule">前提：精神異常：精神分裂</p>
+<p class="rule">在自己回合自由動作， 1 點意志啓動一次。</p>
+<p class="rule">分身：你召喚一個分身，範圍爲你的敏感範圍內，該分身屬性與你自己完全相同，擁有全部的動作，並且可以使用你的全部招式與技能。並且目標面對你分身第一次攻擊的時候，視爲措手不及。你可以在回合結束時選擇維持該分身或者解消他。</p>
+<p class="rule">持續時間：</p>
+<p class="rule">你能維持四階基因鎖的時間等於你在 沉着、決心和智力中最低者 。若超過此數值，則每多出 1 輪，會使你受到 2 點不可減免的劇痛點數，並且每三輪再受到 2 點耐力傷害。你在維持基因鎖開啓狀態時並不會受到劇痛和耐力傷害的影響，而是累積到你解除基因鎖狀態的瞬間再獲得。但若劇痛點數累計達到了毀滅性後果，則基因鎖開啓狀態將立刻結束。</p>
+<p class="rule">四階基因鎖高級：</p>
+<p class="rule">主動開啓：</p>
+<p class="rule">從四階基因鎖中級提升到四階基因鎖高級的過程中，角色必須度過心魔。</p>
+<p class="rule">每場恐怖片一次，你可以選擇挑戰心魔。</p>
+<p class="rule">挑戰心魔時你進入你自身的心靈幻境中，但外界時間同步流逝，你在幻境中經過多久時間，外界也會經過同樣的時間，在戰鬥中觸發會是極端危險的狀況，此時針對外界而言，你無法控制你的角色，但是你可以依本能行動。 
+ 這種兇險的形式對各人表現不一，通常心魔本身聯繫人物的惡德和背景，度過心魔的方式則聯繫人物的美德。具體的表現形式和通過判斷由 ST 掌握。 ST 可以爲角色設計獨立故事，源於其無限中的經歷或背景設定，也可以簡單的複製角色自身，與其進行完全公平的對戰。</p>
+<p class="rule">效果：</p>
+<p class="rule">除了保留上述的全部效果以外，你還會額外獲得以下能力：</p>
+<p class="rule">你獲得神格，這視爲超凡神聖 0 級。</p>
+<p class="rule">你的心靈之光獲得升級，該技能變爲一個 SS+16000 的技能。</p>
+<p class="rule">任何情況下，心靈之光不可被任何其他目標複製，學習。</p>
+<p class="rule">持續時間：</p>
+<p class="rule">本級別效果爲被動，所以沒有持續時間。</p>
+<p class="rule">五階基因鎖：</p>
+<p class="rule">基因鎖第五階能力是控制能量，即所謂聖人層次，在無限恐怖設定中已經需要“聖位”才能進入，其獲得方式，效果皆由ST設定，在此不再贅述。</p>
+<p class="rule">本質上，聖位是有限的，生物只有在劇情中獲得聖位纔行，也就是獲得相應的神域或道，最簡單直接的方式就是在擁有神格和四階的能力下弒神，通過神格吸收那個神的神域。</p>
+<p class="rule">注意，雖然有許多能力提供神格讓你能夠容納聖位，但沒有四階高級，即便你擁有極高的神格也不會開啓第五階，因爲你對這樣的力量空能運用卻缺乏理解</p>
+<p class="rule">主動開啓：</p>
+<p class="rule">只有在四階基因鎖高級的狀態下才能進入五階基因鎖。</p>
+<p class="rule">具體要求尚不明確。</p>
+<p class="rule">效果：</p>
+<p class="rule">見超凡神聖規則所述。</p>
+<p class="rule">持續時間：</p>
+<p class="rule">尚不明確。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

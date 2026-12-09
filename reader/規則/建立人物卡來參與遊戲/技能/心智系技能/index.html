@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>心智系技能 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../../index.html?page=guide/">首頁</a> ／ <a href="../../../../index.html?page=tips/">閱讀提示</a> ／ 規則/建立人物卡來參與遊戲/技能/心智系技能</div>
+
+
+<p class="rule">技能詳細說明：</p>
+<p class="rule">需要注意的是，本技能詳述說明的皆爲自然本質導致的情況：</p>
+<p class="rule">學識 (Academics) ：哲學、歷史、文學等等，廣泛的各種知識。</p>
+<p class="rule">寫在前面的話：</p>
+<p class="rule">由於玩家與角色是兩個完全不同的單位，所以他們掌握的知識也是不同的，比如一個電腦領域專家的 PC 在遊戲中可能是一個擅長搏擊的拳擊手。但是由於玩家熟知一些電腦上的知識可能會帶入遊戲中，這與角色定義不符。</p>
+<p class="rule">這種情況下，有的 ST 鼓勵玩家使用自身經驗來處理問題。而有的 ST 則希望 PC 的扮演能夠儘可能貼近角色的信息。大部分 ST 介於兩者之間。在這個問題上，玩家與 ST 必須共同協商解決。</p>
+<p class="rule">常見用法和對應專業：</p>
+<p class="rule">文件解讀：</p>
+<p class="rule">文件解讀：智力 + 學識（文件解讀）</p>
+<p class="rule">本技能可以解析密碼，藏寶圖上文字，神祕壁畫，象形文字，古代文獻的意義。</p>
+<p class="rule">動作：根據文件內容的長短有所調整。</p>
+<p class="rule">使用：解讀隱祕信息。</p>
+<p class="rule">角色可以嘗試解讀完全不熟悉的文字所寫成的信息，或者用已有的文字編寫的密碼，或者將不全的信息不全。</p>
+<p class="rule">文件情況</p>
+<p class="rule">難度</p>
+<p class="rule">文件變化</p>
+<p class="rule">難度調整</p>
+<p class="rule">簡單的訊息</p>
+<p class="rule">DC4</p>
+<p class="rule">擁有對應語言專長 5 級</p>
+<p class="rule">DC-1</p>
+<p class="rule">困難的訊息</p>
+<p class="rule">DC6</p>
+<p class="rule">沒有對應語言專長</p>
+<p class="rule">DC+2</p>
+<p class="rule">複雜，怪異的訊息</p>
+<p class="rule">DC8</p>
+<p class="rule">文件損毀，模糊達 10%</p>
+<p class="rule">DC+1</p>
+<p class="rule">文件損毀，模糊達 20%</p>
+<p class="rule">DC+3</p>
+<p class="rule">文件損毀，模糊達 30%</p>
+<p class="rule">DC+6</p>
+<p class="rule">以此類推</p>
+<p class="rule">以此類推</p>
+<p class="rule">在本檢定中，角色每有 1 個成功數，則意味着花費了 1 輪的時間來進行解讀。若角色沒有到達 DC ，則解讀失敗，但是時間照常花費。</p>
+<p class="rule">若角色解讀失敗，且成功數小於 DC 的一半（向下取整），則角色有可能誤解文件的意義。（由 ST 判斷）</p>
+<p class="rule">知識：</p>
+<p class="rule">知識：智力 + 學識（對應的知識專業）</p>
+<p class="rule">知識就是對某一學問的研究，由於科學的存在，所有本學識下的專業全部都是 “ 文科 ” 學問。</p>
+<p class="rule">動作：一般情況下，知識檢定無需動作。</p>
+<p class="rule">使用：獲得對應領域的一些信息。</p>
+<p class="rule">諸如：</p>
+<p class="rule">地理：土壤，地質，地形，氣候，人文，動物，季節輪替，氣候等相關。</p>
+<p class="rule">歷史：皇室，神話，宗教，戰爭，殖民，王朝等相關。</p>
+<p class="rule">玩家可以通過知識檢定來獲得一些信息。</p>
+<p class="rule">這是一個主動檢定，並且玩家必須具備該領域知識的專業纔可以進行主動檢定。</p>
+<p class="rule">也就是說，一個不具備 “ 地理 ” 專業的角色無法進行智力 + 學識（地理）檢定來獲得任何有關地理的相關信息。</p>
+<p class="rule">知識點</p>
+<p class="rule">難度</p>
+<p class="rule">簡單問題（人盡皆知的常識）</p>
+<p class="rule">DC2</p>
+<p class="rule">一般問題（基礎問題）</p>
+<p class="rule">DC3</p>
+<p class="rule">困難問題（有相當難度的問題）</p>
+<p class="rule">DC4</p>
+<p class="rule">冷門問題（該領域的專業問題）</p>
+<p class="rule">DC6</p>
+<p class="rule">如果你的知識檢定失敗，則你無法對同一的時間再次進行知識檢定。</p>
+<p class="rule">怪物</p>
+<p class="rule">知識：智力 + 學識（怪物）</p>
+<p class="rule">本技能可以幫助角色得知一些神話中，電影中的怪物信息。</p>
+<p class="rule">動作：一般情況下，知識檢定無需動作。</p>
+<p class="rule">使用：角色可以通過學識技能來辨識某些電影，神話中常見的怪物，知曉其特殊能力或者弱點。</p>
+<p class="rule">若如此做， DC 等於該怪物的支線等級的平方。（ D1,C2,B3.A4.S5.SS6 ）</p>
+<p class="rule">若 PC 檢定成功，則可以獲得對應怪物的一些信息，可能是弱點，可能是特性，可能是習性（行爲模式），可能是屬性，可能是背景等。</p>
+<p class="rule">並且角色的檢定每比 DC 多出來相當於該怪物支線等級的成功數，則可以再得知一條信息。</p>
+<details class="ex"><summary>範例 1　<span class="pv">C 級怪物，檢定成功數爲 10 ，則基礎 DC …</span></summary><div class="exbody">C 級怪物，檢定成功數爲 10 ，則基礎 DC 爲 4 ，多出來 6 點，也就是可以再得知 3 個信息。</div></details>
+<p class="rule">電腦 (Computer) ：能夠自由運用現代最高科技電腦及其各種相關係統、軟體等的知識。</p>
+<p class="rule">常見用法和對應專業：</p>
+<p class="rule">黑客入侵：</p>
+<p class="rule">黑客入侵：智力 + 電腦（黑客）</p>
+<p class="rule">本技能可以幫助角色入侵其他目標的電子設備。</p>
+<p class="rule">備註：由於版本問題， 規則和資源中提到的 “ 入侵 ” 等於 “ 黑客 ” 。</p>
+<p class="rule">動作：若沒有特殊說明，這是一個 15 分鐘的週期對抗檢定，對抗過程中雙方皆需要保持專注。</p>
+<p class="rule">使用：入侵他人的計算器，達成某些特定效果。</p>
+<p class="rule">使用本專業意味着使用者正在利用一套電腦以入侵的方式，進入另外一臺電子設備，企圖干擾，影響它。以達成使其停止運轉，監視該電子設備，操控該電子設備等結果。</p>
+<p class="rule">你想入侵一臺電子設備，兩臺電子設備必須以有線或者無線的形式進行連接纔可以，否則無法入侵。</p>
+<p class="rule">一般的電子設備自帶防火牆，若沒有特殊說，則防火牆等級相當於其支線等級 +1 的平方。</p>
+<p class="rule">你若進行入侵檢定，目標電子設備的使用者可以進行智力 + 電腦（防火牆）的檢定。</p>
+<p class="rule">若你的成功數大於目標的成功數二倍，則目標沒有發現你的入侵。</p>
+<p class="rule">若你的成功數大於目標的成功數，但是沒有大於目標成功數的二倍，則將目標的成功數加在防火牆上，判斷你是否入侵成功。</p>
+<p class="rule">一旦目標發現你的入侵，無論你的入侵是否成功。則目標可以立即對你展開智力 + 電腦（黑客）檢定進行入侵，按照上述規則進行檢定，這被稱爲反入侵。</p>
+<p class="rule">入侵和反入侵的檢定可以同時進行。</p>
+<p class="rule">需要注意的是：由於電子設備一般具備電源和開關，所以一旦其直接停止運轉，則入侵或者反入侵直接打斷，最終結果由 ST 判斷。</p>
+<p class="rule">防火牆：</p>
+<p class="rule">防火牆：智力 + 電腦（防火牆）</p>
+<p class="rule">本技能可以防止其他角色入侵你的電子設備。</p>
+<p class="rule">本技能的使用方法詳見 “ 黑客入侵 ” 技能說明，除此之外，還有一種用法。</p>
+<p class="rule">建立防火牆：</p>
+<p class="rule">你可以通過本技能爲自己的電子設備建立一個防火牆。</p>
+<p class="rule">你進行一個智力 + 電腦（防火牆）檢定，然後將該檢定的成功數替代原本電子設備的防火牆等級作爲新的防火牆等級。</p>
+<p class="rule">在本檢定中每有 1 個成功數，則需要花費 1 天的時間。</p>
+<p class="rule">你需要分別爲自己的每一個電子設備建立一個防火牆。</p>
+<p class="rule">打遊戲：</p>
+<p class="rule">打遊戲：智力 + 電腦（電子遊戲）</p>
+<p class="rule">本技能可以幫助你打通電子遊戲，或者在 PVP 電子遊戲中擊敗對手。</p>
+<p class="rule">動作：每個遊戲分別有自己的遊戲時長。</p>
+<p class="rule">單機遊戲：一般的單機遊戲都有一個固定的 DC ，由 ST 設定，檢定成功皆可通關。每次失敗，皆需要耗費一個遊戲時長的時間。</p>
+<p class="rule">PVP 遊戲：雙方進行智力 + 電腦（電子遊戲）進行對抗檢定，若一方成功，則成功的一方獲得遊戲勝利。若平手，則雙方平局。</p>
+<p class="rule">若是多人遊戲，則將所有參賽者的成功數相加在進行比拼。</p>
+<p class="rule">使用電腦（編程，控制電子設備等）：</p>
+<p class="rule">編程：智力 + 電腦（電腦使用）</p>
+<p class="rule">本技能可以讓你使用電子設備。</p>
+<p class="rule">本技能的使用方法一般針對每個設備都單獨的說明，在此並不做詳細說明。</p>
+<p class="rule">手藝 (Crafts) ：人物熟悉某項工藝、謀生技能或藝術。例如鍊金術、製造防具、製造武器、切割寶石、製造載具等。</p>
+<p class="rule">常見用法和對應專業：</p>
+<p class="rule">手藝是一個子分類的技能，子技能之間互不影響。由於手藝的特殊性，所有擁有 “ 全專業 ” 等類似能力無法影響手藝技能。</p>
+<p class="rule">當你進行一項手藝檢定時，若你沒有對應的子技能，則你無法使用手藝進行檢定，除非其有特殊說明。</p>
+<p class="rule">當你習得手藝技能時，必須同時選擇一個子技能，然後才能提升手藝技能。</p>
+<p class="rule">寫作手藝 - 對應子技能。</p>
+<p class="rule">在升級的時候，你需要選擇對應子技能的手藝來進行升級，使用的時候使用對應的子技能來進行使用。</p>
+<details class="ex"><summary>範例 2　<span class="pv">一個角色可以擁有手藝 - 製作科技遠程武器 2 …</span></summary><div class="exbody">一個角色可以擁有手藝 - 製作科技遠程武器 2 級，手藝 - 製作科技盔甲 5 級。當角色製作科技本質防具時，則使用對應的手藝 - 製作科技盔甲 5 級來進行檢定，而當角色製作科技本質武器時，則需要使用手藝 - 製作科技武器 2 級來進行檢定。</div></details>
+<p class="rule">若一個檢定只需要 “ 手藝 ” 參與檢定，而沒有說明技能，則選擇你所有手藝子技能中最高的技能進行檢定。</p>
+<p class="rule">製作科技系列物品：</p>
+<p class="rule">製作科技系列物品：智力 + 手藝 - 對應子技能</p>
+<p class="rule">具體的檢定請去查看 “ 造物規則 ” 。</p>
+<p class="rule">子技能列舉：</p>
+<p class="rule">製作科技本質遠程武器：子技能 - 製作科技遠程武器（分爲了遠程槍械，炮類的科技武器）</p>
+<p class="rule">製作科技本質近戰武器：子技能 - 製作科技近戰武器（分類爲近戰冷兵器的科技武器）</p>
+<p class="rule">製作科技本質盔甲：子技能 - 製作科技本質盔甲（分類爲輕甲或者重甲的科技物品）</p>
+<p class="rule">製作科技本質盾牌：子技能 - 製作科技本質盾牌（分類爲盾牌的科技物品）</p>
+<p class="rule">製作科技本質裝置：子技能 - 製作科技本質裝置（分類爲裝置的科技物品）</p>
+<p class="rule">製作科技本質物品：子技能 - 製作科技本質物品（分類爲非裝置的科技物品，頭盔，披風等）</p>
+<p class="rule">製作科技本質爆炸物：子技能 - 製作科技本質爆炸物（分類爲爆炸物的科技物品，還有彈藥也是通過本專業）</p>
+<p class="rule">製作科技本質藥品：子技能 - 製作科技本質藥品（分類爲爲毒品，藥水等類似的科技物品）</p>
+<p class="rule">製作科技本質輕型載具：子技能 - 製作科技本質輕型載具（分類爲輕型載具的科技載具）</p>
+<p class="rule">製作科技本質重型載具：子技能 - 製作科技本質重型載具（分類爲重型載具的科技載具）</p>
+<p class="rule">製作科技本質戰鬥機器人：子技能 - 製作科技本質戰鬥機器人（分類爲戰鬥機器人的科技載具）</p>
+<p class="rule">製作科技本質的食物：子技能-料理（分類爲料理，食物的科技或自然本質的食物）</p>
+<p class="rule">製造科技本質的物品改造：子技能-製作科技本質的物品改造（分類爲物品改造的物品改造）</p>
+<p class="rule">注：當一個物品具備 2 個分類或者 2 個特性時，則 2 個技能取低進行檢定。</p>
+<p class="rule">注：分類爲系統的無法制作。</p>
+<p class="rule">注：生物類載具無法制作。</p>
+<p class="rule">注：某些物品需要修理時，則根據其製作該物品類型使用對應的子技能進行維修。</p>
+<p class="rule">某些特殊的自然本質的專業：如手藝 - 園丁，手藝 - 廚藝，這種對應的檢定會有說明，若沒有則請 ST 酌情判斷。</p>
+<p class="rule">特殊專業：</p>
+<p class="rule">以下子技能無法自然獲得，必須通過購買某些特殊能力之後纔可以開啓購買</p>
+<p class="rule">製作魔幻系列物品：</p>
+<p class="rule">製作魔幻系列物品：智力 + 手藝 - 對應子技能</p>
+<p class="rule">製作魔幻系列物品的規則與製作科技系列物品的規則相同，只有 “ 丹道 ” 和 “ 仙工 ” 兩個子技能不同。</p>
+<p class="rule">專業列舉：</p>
+<p class="rule">製作魔幻本質遠程武器：子技能 - 製作魔幻遠程武器（分爲了遠程槍械，炮類的科技武器）</p>
+<p class="rule">製作魔幻本質近戰武器：子技能 - 製作魔幻近戰武器（分類爲近戰冷兵器的魔幻武器）</p>
+<p class="rule">製作魔幻本質盔甲：子技能 - 製作魔幻本質盔甲（分類爲輕甲或者重甲的魔幻物品）</p>
+<p class="rule">製作魔幻本質盾牌：子技能 - 製作魔幻本質盾牌（分類爲盾牌的魔幻物品）</p>
+<p class="rule">製作魔幻本質法器：子技能 - 製作魔幻本質法器（分類爲法器的魔幻物品）</p>
+<p class="rule">製作魔幻本質物品：子技能 - 製作魔幻本質物品（分類爲非法器的魔幻物品，鞋，腰帶，道具等）</p>
+<p class="rule">製作魔幻本質裝飾品：子技能 - 魔幻珠寶切割（分類爲戒指，護符，項鍊的魔幻物品）</p>
+<p class="rule">製作魔幻本質藥水：子技能 - 鍊金術（分類爲藥水，神油，毒藥的魔幻物品）</p>
+<p class="rule">製作魔幻本質輕型載具：子技能 - 製作魔幻本質輕型載具（分類爲輕型載具的魔幻載具）</p>
+<p class="rule">製作魔幻本質重型載具：子技能 - 製作魔幻本質重型載具（分類爲重型載具的魔幻載具）</p>
+<p class="rule">製作魔幻本質戰鬥機器人：子技能 - 製作科魔幻本質戰鬥機器人（分類爲戰鬥機器人的魔幻載具）</p>
+<p class="rule">製作魔幻本質的附魔：子技能-製作魔幻本質附魔（分類爲魔幻本質的附魔）</p>
+<p class="rule">注：當一個物品具備 2 個分類或者 2 個特性時，則 2 個技能取低進行檢定。</p>
+<p class="rule">注：可以製作升級物品，但是無法制作帶有<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性的物品，除非有特殊說明。</p>
+<p class="rule">注：概念武裝無法制作。</p>
+<p class="rule">注：生物類載具無法制作。</p>
+<p class="rule">注：某些物品需要修理時，則根據其製作該物品類型使用對應的子技能進行維修。</p>
+<p class="rule">丹道製作：</p>
+<p class="rule">丹道：智力 + 手藝 - 丹道</p>
+<p class="rule">本專業用以製作丹藥。相關規則請查看 “ 丹道造物 ” 規則。</p>
+<p class="rule">仙工製作：</p>
+<p class="rule">仙工：智力 + 手藝 - 仙工</p>
+<p class="rule">本專業用以製作法寶。相關規則請查看 “ 仙工造物 ” 規則。</p>
+<p class="rule">調查 (Investigation) 
+ ：可以觀察到常人容易忽略的線索，對於同樣的事物會比常人發現更多情報。</p>
+<p class="rule">常見用法和對應專業：</p>
+<p class="rule">搜索：</p>
+<p class="rule">搜索：智力 + 調查（搜索）</p>
+<p class="rule">本技能可以尋找物品，蒐集線索，隱藏的寶物，密室或者其他被藏起來的 “ 東西 ” 。</p>
+<p class="rule">動作：每搜索 2 立方米或者 2 平法米的空間，視爲一個整輪動作。</p>
+<p class="rule">搜索的優點在於，如果你搜索失敗了，你可以針對該區域繼續進行搜索，直至你放棄爲止。</p>
+<p class="rule">搜索一般情況下，需要手腳並用，所以搜索的區域一般只能是你的觸及範圍之內。</p>
+<p class="rule">搜索不是一個週期檢定，必須搜索達到 DC 纔可以宣告成功。</p>
+<p class="rule">搜索內容</p>
+<p class="rule">難度</p>
+<p class="rule">環境變化</p>
+<p class="rule">難度</p>
+<p class="rule">雜物箱子中翻找特定物品</p>
+<p class="rule">DC1</p>
+<p class="rule">體積小於 1</p>
+<p class="rule">DC+2</p>
+<p class="rule">在垃圾箱中翻找特定物品</p>
+<p class="rule">DC2</p>
+<p class="rule">體積 1-3</p>
+<p class="rule">正常</p>
+<p class="rule">尋找簡單陷阱</p>
+<p class="rule">DC4 以上</p>
+<p class="rule">體積 4-6</p>
+<p class="rule">DC-1</p>
+<p class="rule">尋找隱藏密門</p>
+<p class="rule">DC5 以上</p>
+<p class="rule">體積 7-9</p>
+<p class="rule">DC-2</p>
+<p class="rule">尋找精良陷阱</p>
+<p class="rule">DC7 以上</p>
+<p class="rule">以此類推</p>
+<p class="rule">以此類推</p>
+<p class="rule">尋找精良密門</p>
+<p class="rule">DC8 以上</p>
+<p class="rule">注：所有帶有 “ 以上 ” 的皆由 ST 酌情判斷，這裏給出的只是一般情況下的最低 DC 。</p>
+<p class="rule">聆聽：</p>
+<p class="rule">聆聽：感知 + 調查（聆聽）</p>
+<p class="rule">本技能可以聽到細小的聲音，察覺腳步聲以及偷聽其他人的談話，還有一些奇怪的聲音。</p>
+<p class="rule">動作：一般情況下，被動的聆聽無需動作，這是別的東西發出聲音，由你聽到。但是若你想主動的進行聆聽，比如靠近門邊偷聽裏面談話等，則需要花費一個移動動作。</p>
+<p class="rule">聲音的源頭必須在你的模糊範圍內，並且角色必須擁有聽覺纔可以進行本檢定。</p>
+<p class="rule">並且角色每有 1 點耳鳴點數，則在檢定結果上失去 1 個成功數。</p>
+<p class="rule">聆聽的難度取決於聲源的強度。一般而言，只要超過 DC 就可以聽到該聲音。</p>
+<p class="rule">但是聽到的聲音若爲交談，則你的成功數必須超過 DC 的一倍，纔可以聽清說的是什麼。</p>
+<p class="rule">一般分爲固定 DC 和對抗 DC 。</p>
+<p class="rule">以下是固定 DC ：</p>
+<p class="rule">聆聽內容</p>
+<p class="rule">難度</p>
+<p class="rule">環境變化</p>
+<p class="rule">難度調整</p>
+<p class="rule">戰鬥</p>
+<p class="rule">DC-2</p>
+<p class="rule">每與聲源超過 15 米</p>
+<p class="rule">DC+1</p>
+<p class="rule">正常談話</p>
+<p class="rule">DC 爲 0</p>
+<p class="rule">隔着一扇正常門</p>
+<p class="rule">DC+1</p>
+<p class="rule">移動</p>
+<p class="rule">DC1</p>
+<p class="rule">隔着一扇金庫門</p>
+<p class="rule">DC+3</p>
+<p class="rule">貓走路</p>
+<p class="rule">DC3</p>
+<p class="rule">聆聽者在睡覺</p>
+<p class="rule">DC+5</p>
+<p class="rule">貓頭鷹俯衝</p>
+<p class="rule">DC6</p>
+<p class="rule">當目標聲源採取隱藏聲音的行動時，如悄聲說話，慢慢潛行等行爲。</p>
+<p class="rule">則目標將要與你的感知 + 調查（聆聽）進行對抗，並且目標獲得對應的環境變化調整值。</p>
+<p class="rule">偵查：</p>
+<p class="rule">偵查：感知 + 調查（偵查）</p>
+<p class="rule">本技能可以讓你發現遠處的敵人，躲起來的目標，察覺目標的易容，陰影中的怪物。</p>
+<p class="rule">動作：一般情況下，被動的偵查無需動作，這是別的東西由於行動產生的環境變化由你被動發覺。但是若你要仔細的偵查四周的情況，這種情況下，則需要花費一個移動動作。</p>
+<p class="rule">你只能偵查你模糊範圍內的情況，並且你必須有對應的偵查手段。這意味着若你是一個瞎子，則你無法用視覺來偵查遠處。</p>
+<p class="rule">一般情況下，偵查特定的目標或者情況，有 1 個成功數即可看見。其體積越大越容易被發現（具體參考 “ 敏感範圍規則 ” 。）</p>
+<p class="rule">但是有一些難度調整：</p>
+<p class="rule">難度調整</p>
+<p class="rule">難度調整</p>
+<p class="rule">偵查時，目標身邊有大量所要偵查目標的類似目標存在</p>
+<p class="rule">DC+2</p>
+<p class="rule">目標距離你每超過 15 米</p>
+<p class="rule">DC+1</p>
+<p class="rule">若對方有意對抗，則具體相關查看 “ 偵測與定位規則 ” 。</p>
+<p class="rule">讀脣</p>
+<p class="rule">讀脣：感知 + 調查（讀脣）</p>
+<p class="rule">本技能可以讓你不通過聽覺，即可判斷出目標所說的是什麼內容。</p>
+<p class="rule">動作：你必須先集中精神一整分鐘，之後做一次偵察檢定，在這一分鐘內你不能做其他任何動作（除了以至多半速的速度移動）。</p>
+<p class="rule">要通過讀脣來理解他人所說的話，說話者必須處於你的敏感範圍內，並且你必須擁有視覺能力，同時能夠看見他說話，還必須懂得該說話者的語言。（該技能這種的用法是依賴於語言的。）基礎 DC 是 3 ，但是複雜的語句或口齒不清的講話者都會增加 DC （由 ST 判斷）。你必須保持看見對方嘴脣的視線。</p>
+<p class="rule">醫學 (Medicine) ：從急救處置到外科手術，到人體相關的所有知識。</p>
+<p class="rule">特殊：需要注意的是，醫學檢定只能對正常生物體進行治療，任何非正常生物，如不死生物，黑暗生物，光明生物，集羣生物，靈體，虛體，構裝體，元素，植物等若沒有特殊說明，都無法受到醫療技能所有相關檢定的任何好處。</p>
+<p class="rule">特殊的是，由於醫學需要專業的醫療器材和器械，所以不同的環境會對醫學的相關檢定帶來影響：</p>
+<p class="rule">次世代醫院：醫療檢定獲得8DP環境加值。</p>
+<p class="rule">醫院無菌室：醫療檢定獲得4DP環境加值。</p>
+<p class="rule">普通的戶外大街：沒有加值和減值。</p>
+<p class="rule">野外叢林：醫療檢定承受4DP環境加值。</p>
+<p class="rule">不知道有多少細菌的泥潭：醫療檢定承受8DP環境減值。</p>
+<p class="rule">常見用法和對應專業：</p>
+<p class="rule">急救：</p>
+<p class="rule">急救：敏捷 + 醫學（急救）</p>
+<p class="rule">本技能可以讓目標的傷勢不再惡化，免於死亡。</p>
+<p class="rule">動作：通常而言，急救是一個標準動作。</p>
+<p class="rule">急救的目標一般是生命值不再有完好，且最壞的狀態是惡性傷害，且傷勢還在不停惡化的目標。</p>
+<p class="rule">其必須在你的觸及範圍之內，然後你對其進行一次接觸攻擊檢定（若昏迷則無需本檢定），若你成功，則你進行一次敏捷 + 醫療（急救）檢定，只要有 1 個成功數，則目標的傷勢則不會繼續惡化，除非目標之後又受到了傷害。</p>
+<p class="rule">除了上述用法之外，急救還可以用於治療流血，這種用法與上述方法的用法相同。區別在於，每有 1 點成功數則可以解除 1 點流血狀態。</p>
+<p class="rule">長線治療：（又名護理）</p>
+<p class="rule">長線治療：智力 + 醫學（長線治療）</p>
+<p class="rule">本技能可以讓目標的自然恢復加快，加速傷勢的回覆。</p>
+<p class="rule">動作：這是一個週期性質檢定。週期爲小時，在週期時間內，患者（目標）與你都無法進行除了本動作以爲的動作。</p>
+<p class="rule">長線治療是提升目標自身的回覆能力。這被視爲一種自然恢復。</p>
+<p class="rule">針對每個患者，每 24 小時只能進行一次。</p>
+<p class="rule">若要進行長線治療，則你需要在檢定之前選擇以下 2 個目標之一作爲你本次的治療目標，然後再進行檢定：</p>
+<p class="rule">― 當累積成功數達到 5 時，將目標 1 點狀態爲【 L 】的生命值轉化爲【 B 】</p>
+<p class="rule">― 當累積成功數達到 10 時，將目標 1 點狀態爲【 A 】的生命值轉化爲【 L 】</p>
+<p class="rule">手術：</p>
+<p class="rule">手術專業十分特殊。</p>
+<p class="rule">一般情況下，不會用到本專業。</p>
+<p class="rule">本專業是針對某些的情況下或者資源纔會使用的專業。</p>
+<p class="rule">具體的用法和要求會在相關資源或者情況下說明，在此僅僅將其作爲一個單獨的專業列出。</p>
+<p class="rule">對其具體用法不做說明。</p>
+<p class="rule">診斷：</p>
+<p class="rule">診斷：智力 + 醫學（診斷）</p>
+<p class="rule">本技能可以讓你得知目標的身體情況。</p>
+<p class="rule">動作：你必須先集中精神一整分鐘，之後做一次診斷檢定，在這一分鐘內你不能做其他任何動作。</p>
+<p class="rule">診斷一般是用來診斷目標的身體情況，你只能診斷在你敏感範圍內的目標。</p>
+<p class="rule">若你無法接觸到目標，且擁有視覺，則你的檢定成功數失去一半。</p>
+<p class="rule">若你可以接觸到目標，但是沒有視覺，則你的檢定成功數失去一半。</p>
+<p class="rule">若你無法接觸到目標，且沒有視覺，則你無法進行本檢定。</p>
+<p class="rule">診斷傷勢情況的 DC 一般爲 1 。</p>
+<p class="rule">・ 毫髮無損：生物沒有受傷。</p>
+<p class="rule">・ 輕微受傷：將生物所受的所有傷害折算成衝擊傷害（ 1 點嚴重 =2 點衝擊， 1 點惡性 =3 點）後，沒有超過目標的生命值。</p>
+<p class="rule">・ 中度受傷：將生物所受的所有傷害折算成衝擊傷害（ 1 點嚴重 =2 點衝擊， 1 點惡性 =3 點）後，沒有超過目標的生命值的兩倍。</p>
+<p class="rule">・ 嚴重受傷：將生物所受的所有傷害折算成衝擊傷害（ 1 點嚴重 =2 點衝擊， 1 點惡性 =3 點）後，沒有超過目標的生命值的三倍。</p>
+<p class="rule">・ 死亡：生物已經死亡。</p>
+<p class="rule">診斷毒素和疾病的 DC 爲其（支線等級 +1 ）的平方。若成功，則可以詳細得知該毒素或者疾病的內容，豁免檢定，豁免 DC ，解決方法（若有）等全部信息。</p>
+<p class="rule">治療：</p>
+<p class="rule">治療：智力 + 醫學（治療）</p>
+<p class="rule">本技能可以讓你幫助目標對抗疾病和毒素，回覆健康。</p>
+<p class="rule">動作：這是一個特殊的檢定，一般該檢定的動作取決於該疾病或者毒素的發作週期，你必須在發作週期期間花費最少一半的時間纔可以進行本檢定。（若發作週期爲 1 輪，則需要一個標準動作）</p>
+<p class="rule">你進行一次治療檢定，目標下次疾病或者毒素的發作時的豁免檢定或者對抗檢定獲得相當於你成功數的增強加值。</p>
+<p class="rule">神祕學 (Occult) ：詛咒、魔法、傳說、黑暗世界等等（不管是真是假）的相關知識。</p>
+<p class="rule">常見用法和對應專業：</p>
+<p class="rule">施法檢定：智力 + 神祕學（對應專業）</p>
+<p class="rule">詳情請看戰鬥章節，對應專業請去查看法術概述章節。</p>
+<p class="rule">需要注意的是，如果一個法術所需要的專業爲多個，則必須全部滿足，否則就要承受沒有專業的懲罰。</p>
+<p class="rule">若一個法術沒有專業，則無需承受沒有專業的懲罰。</p>
+<p class="rule">也有一些其他的施法能力允許你用其他屬性進行施法檢定。</p>
+<p class="rule">法術辨識：</p>
+<p class="rule">法術辨識：智力 + 神祕學（法術辨識）</p>
+<p class="rule">本技能可以讓你辨識施展，或者正在作用中的法術及其效果。</p>
+<p class="rule">動作：本能力分爲兩種使用方法，第一種爲辨識正在施展的法術，這種無需動作。第二種爲檢定正在生效的法術，這種需要一分鐘。</p>
+<p class="rule">辨識正在施展的法術時，目標必須在你的敏感範圍內，且是可以正常觀測目標。</p>
+<p class="rule">檢定正在生效的法術，則意味着目標必須在你的觸及範圍之內，你可以檢定魔法卷軸，藥水，魔法物品，一個結界等。</p>
+<p class="rule">辨識正</p>
+<p class="rule">在施展的法術，若檢定失敗，則無法再次檢定。</p>
+<p class="rule">辨識正在生效的法術，若檢定失敗，則可以再次進行檢定，但是需要再次花費同樣的時間。</p>
+<p class="rule">如果你所辨識的法術中包括你不會的施法專業，則你的檢定結果失去一半成功數。</p>
+<p class="rule">辨識正在施展的法術 DC 爲：其法術的原本支線等級的平方 + 當前階級數。</p>
+<details class="ex"><summary>範例 3　<span class="pv">一個原本等級爲 C 的法術，升級到了 B 級，則…</span></summary><div class="exbody">一個原本等級爲 C 的法術，升級到了 B 級，則是 2 的平方 +3=7.</div></details>
+<p class="rule">辨識正在作用的法術 DC 爲：其法術的（原本支線等級 +1 ）的平方 + 當前階級數。</p>
+<details class="ex"><summary>範例 4　<span class="pv">一個原本等級爲 C 的法術，沒有進行升階，則是 …</span></summary><div class="exbody">一個原本等級爲 C 的法術，沒有進行升階，則是 2+1 的平方 +2=11.</div></details>
+<p class="rule">道術：</p>
+<p class="rule">道術專業十分特殊。</p>
+<p class="rule">所有東方的道術法術，全部默認需要 “ 道術 ” 專業，並且某些特定的資源也需要 “ 道術 ” 專業。</p>
+<p class="rule">具體的用法和要求會在相關資源或者情況下說明，在此僅僅將其作爲一個單獨的專業列出。</p>
+<p class="rule">相關道術的施法檢定請參考本技能詳述下的施法檢定。</p>
+<p class="rule">解讀魔幻本質物品圖紙的前置條件：</p>
+<p class="rule">由於解讀圖紙需求關鍵技能的對應專業數量，所以我們列出一些對應的專業，這些專業除了作爲解讀圖紙相關的關鍵專業外，還會有特定的用法，在此不一一列舉，具體由 ST 判斷：</p>
+<p class="rule">附魔：本身就是施法專業。</p>
+<p class="rule">創造：本身就是施法專業。</p>
+<p class="rule">星象：除了前置專業外，還可以通過星星辨別時間，日期以及方向等。</p>
+<p class="rule">鍊金：可以對植物的功用進行一些檢定，如魔法效果，是否有害等。</p>
+<p class="rule">道術：解讀東方系必須需要，參考 “ 道術 ” 專業。</p>
+<p class="rule">鍛鐵：可以對金屬的功用進行一些檢定，如質地，冶煉方法，魔法效果，硬度等。</p>
+<p class="rule">珠寶：可以對珠寶的功能進行一些檢定，如質地，魔法效果，硬度等。</p>
+<p class="rule">法術辨識：參考 “ 法術辨識 ” 專業。</p>
+<p class="rule">科學 (Science) ：對於物理、化學、生物、地質等等理科相關的知識，不但熟知而且懂得如何運用。</p>
+<p class="rule">寫在前面的話：</p>
+<p class="rule">由於玩家與角色是兩個完全不同的單位，所以他們掌握的知識也是不同的，比如一個電腦領域專家的 PC 在遊戲中可能是一個擅長搏擊的拳擊手。但是由於玩家熟知一些電腦上的知識可能會帶入遊戲中，這與角色定義不符。</p>
+<p class="rule">這種情況下，有的 ST 鼓勵玩家使用自身經驗來處理問題。而有的 ST 則希望 PC 的扮演能夠儘可能貼近角色的信息。大部分 ST 介於兩者之間。在這個問題上，玩家與 ST 必須共同協商解決。</p>
+<p class="rule">常見用法和對應專業：</p>
+<p class="rule">知識：</p>
+<p class="rule">知識：智力 + 科學（對應的科學專業）</p>
+<p class="rule">科學就是對某一理科的研究，由於學識的存在，所有本科學下的專業全部都是 “ 理科 ” 學問。</p>
+<p class="rule">動作：一般情況下，知識檢定無需動作。</p>
+<p class="rule">使用：獲得對應領域的一些信息。</p>
+<p class="rule">諸如：</p>
+<p class="rule">經典物理：又名：物理。只包括最簡單的力學，光學等相關領域。</p>
+<p class="rule">光學：特定的光譜學。</p>
+<p class="rule">力學：特定的力學，包括浮力，重力，引力等。</p>
+<p class="rule">量子物理：研究微觀的物理學。</p>
+<p class="rule">化學：研究物質的組成，結構，變化，用途等。</p>
+<p class="rule">生物學：研究生物的種類，結構，行爲，功能，起源等。</p>
+<p class="rule">數學：研究數量，結構，變化等概念的學科。</p>
+<p class="rule">大部分的科學學科每個大分類下還有自己的子分類，在此並不做詳述。</p>
+<p class="rule">玩家可以通過知識檢定來獲得一些信息。</p>
+<p class="rule">這是一個主動檢定，並且玩家必須具備該領域知識的專業纔可以進行主動檢定。</p>
+<p class="rule">也就是說，一個不具備 “ 數學 ” 專業的角色無法進行智力 + 科學（數學）檢定來獲得任何有關數學的相關信息。</p>
+<p class="rule">知識點</p>
+<p class="rule">難度</p>
+<p class="rule">簡單問題（人盡皆知的常識）</p>
+<p class="rule">DC2</p>
+<p class="rule">一般問題（基礎問題）</p>
+<p class="rule">DC3</p>
+<p class="rule">困難問題（有相當難度的問題）</p>
+<p class="rule">DC4</p>
+<p class="rule">冷門問題（該領域的專業問題）</p>
+<p class="rule">DC6</p>
+<p class="rule">如果你的知識檢定失敗，則你無法對同一的時間再次進行知識檢定。</p>
+<p class="rule">解讀圖紙：</p>
+<p class="rule">解讀圖紙：智力 + 科學（對應的科學專業）</p>
+<p class="rule">具體的檢定請去查看 “ 造物規則 ” 中的解讀圖紙部分。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

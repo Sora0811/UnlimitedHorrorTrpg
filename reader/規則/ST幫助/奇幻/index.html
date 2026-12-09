@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>奇幻 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/ST幫助/奇幻</div>
+
+
+<p class="rule">薩茹曼 
+安格瑪</p>
+<p class="rule">魔君索倫（有至尊魔戒狀態） SSS 級怪物 出自《指環王》 BOSS 級 
+邁雅種族（類神）</p>
+<p class="rule">力量 56 敏捷 56 耐力 66 
+ 智力 66 感知 56 決心 36 風度 36 操控 36 
+ 沉着 36</p>
+<p class="rule">運動： 15 （全專業）</p>
+<p class="rule">學識： 15 （全專業）</p>
+<p class="rule">馴獸： 5</p>
+<p class="rule">肉搏： 15 （全專業）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 15 （全專業）</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝： 15 （全專業）</p>
+<p class="rule">表達： 5</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 15 （全專業）</p>
+<p class="rule">脅迫： 15 （全專業）</p>
+<p class="rule">盜竊： 10 （全專業）</p>
+<p class="rule">醫學： 5</p>
+<p class="rule">交際：15（全專業）</p>
+<p class="rule">躲藏： 10 （全專業）</p>
+<p class="rule">神祕學： 15 （全專業）</p>
+<p class="rule">掩飾：15</p>
+<p class="rule">求生： 15 （全專業）</p>
+<p class="rule">政治： 15 （全專業）</p>
+<p class="rule">白刃： 15 （全專業）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭： 5</p>
+<p class="rule">專長：黑夜 5 閃避與格擋 5 重甲戰士 4 
+ 巨武戰士 5 死硬 5 精通先攻 3</p>
+<p class="rule">S 級 BOSS 模板</p>
+<p class="rule">魔力池：無限</p>
+<p class="rule">生命： 112
+ 體型： 8 索隆沒有體積調整 
+ 意志： 84
+ 先攻： 103
+ 速度：單移動，索倫可以任意出現在自己視線內的任意一點，包括空中，完美漂浮。</p>
+<p class="rule">攻擊：</p>
+<p class="rule">武器： 50L 重錘，體積 6 ，攻擊時目標體積每有 1 點，則攻擊檢定獲得 3 點附加成功，擁有<span class="tref" data-t="破甲" data-v="15" role="button" tabindex="0">破甲 15</span><span class="tref" data-t="破魔" data-v="35" role="button" tabindex="0">破魔 35</span><span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>【 8 加骰】【黑暗】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>。額外附加 31 點電擊 / 灼燒 / 寒冰傷害。命中後目標以進行強韌檢定， DC 爲受到的傷害，每失敗 1 點，則 1 點傷害提升 1 級。</p>
+<p class="rule">必中：當索倫進行攻擊檢定時若沒有命中，則視爲該次攻擊強行命中，視爲在計算目標的防禦附加成功後剩餘 1 個成功，如常計算索倫的攻擊附加成功。</p>
+<p class="rule">擴展：索倫的近戰攻擊觸及擴大 5 米。</p>
+<p class="rule">濺射：當索倫對一個目標造成物理傷害時，以目標爲中心，範圍 20 米範圍的內的所有目標受到等額物理傷害（電擊 / 灼熱 / 寒冰不濺射），反射豁免。</p>
+<p class="rule">擊飛：當索倫命中一個目標時，目標以力量 / 敏捷 + 運動對抗索隆的攻擊成功數，每失敗 1 ，則額外受到 1 點嚴重傷害，並擊退 1 米。</p>
+<p class="rule">防禦：</p>
+<p class="rule">盔甲： 43/43 點重甲，沒有重甲防禦減值，擁有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="20" role="button" tabindex="0">封閉 20</span><span class="tref" data-t="神器" data-v="" role="button" tabindex="0">神器</span>特性。抵 16 點破甲，擁有 57 點能量抗力， 20DR/- ， 20 點全傷害吸收， 8 點快速醫療。</p>
+<p class="rule">天生防禦： 38 點天生防禦</p>
+<p class="rule">力場：索倫擁有 31 點力場防禦。</p>
+<p class="rule">偏斜：索倫擁有 16 點偏斜防禦。</p>
+<p class="rule">反射：受到任何範圍傷害，在索倫反射檢定與傷害減免計算之前，直接減半。</p>
+<p class="rule">重複：索倫的防禦附加成功不會消耗。</p>
+<p class="rule">特性：</p>
+<p class="rule">施法者：索倫是 S 級施法者。你可以再爲其選擇 4 個 S 級通用法術來使用，不可選擇外放輸出類法術（如火球術，烈陽光束）一個 S 級可以轉化爲 2 個 A 級法術，依次類推。並且由於至尊魔戒索倫所施展的所有法術全部已經升階爲 S 級，且自動增幅至滿。</p>
+<p class="rule">恐懼光環：面對索倫時，所有可以看到索倫的目標每回合進行意志檢定， DC 爲索倫的風度，若失敗，則震懾一輪，若成功，則其全檢定受到索倫風度值的士氣減值，這是一個影響心靈的效果，計算等級時爲 S 級。</p>
+<p class="rule">真實視覺：索倫擁有真實視覺，在計算時，視爲 S 級。</p>
+<p class="rule">織法者：神祕會在更強的神祕面前無效，以心智屬性爲關鍵屬性的能量或者類能量對索倫造成的效果無效化，索倫可以選擇那個效果是否生效，能量包括但不限於魔法力和原力，類能量如良知等由 ST 自行判斷。此能力只使你免疫影響到你的效果，而不限制對手對自身或環境運用這種能量，舉例而言，魔法飛彈對你無效，你與幻像發生互動時立刻能識破，你無視護盾及類似法術帶來的防禦或掩蔽防禦，但你的攻擊不會導致對手對自己施展的飛行術失效，也不能擋下爆裂火球對你的隊友造成的傷害。</p>
+<p class="rule">至尊魔戒：擁有至尊魔戒，索倫的全部檢定獲得 160 點能量加值，視爲恆定真知術，擁有動物交談。索倫所有屬性帶來的附加成功翻倍。索隆擁有 A 級法術恆定術，可以將任何自己會的法術恆定。</p>
+<p class="rule">機運：當索倫進行機運檢定時，必定出 10 ，但是不會帶來加骰。</p>
+<p class="rule">超魔：視爲擁有所有超魔專長，並且超魔無需花費額外代價。</p>
+<p class="rule">裝備認主：索倫的所有裝備只有索倫可以使用，當其離開索倫時，自動消失。索倫可以以一個自由動作召喚其武器和盔甲。</p>
+<p class="rule">魔君索倫（無至尊魔戒狀態） S 級怪物 出自《指環王》 BOSS 級 邁雅種族（類神）</p>
+<p class="rule">力量 26 敏捷 26 耐力 36 
+ 智力 36 感知 26 決心 16 風度 16 操控 16 
+ 沉着 16</p>
+<p class="rule">運動： 15 （全專業）</p>
+<p class="rule">學識： 15 （全專業）</p>
+<p class="rule">馴獸： 5</p>
+<p class="rule">肉搏： 15 （全專業）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 15 （全專業）</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝： 15 （全專業）</p>
+<p class="rule">表達： 5</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 15 （全專業）</p>
+<p class="rule">脅迫： 15 （全專業）</p>
+<p class="rule">盜竊： 10 （全專業）</p>
+<p class="rule">醫學： 5</p>
+<p class="rule">交際：15（全專業）</p>
+<p class="rule">躲藏： 10 （全專業）</p>
+<p class="rule">神祕學： 15 （全專業）</p>
+<p class="rule">掩飾：1 5</p>
+<p class="rule">求生： 15 （全專業）</p>
+<p class="rule">政治： 15 （全專業）</p>
+<p class="rule">白刃： 15 （全專業）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭： 5</p>
+<p class="rule">專長：黑夜 5 閃避與格擋 5 重甲戰士 4 
+ 巨武戰士 5 死硬 5 精通先攻 3</p>
+<p class="rule">S 級 BOSS 模板</p>
+<p class="rule">魔力池： 152</p>
+<p class="rule">生命： 72
+ 體型： 8
+ 意志： 38
+ 先攻： 50
+ 速度：單移動，索倫可以任意出現在自己敏感範圍內的任意一點，包括空中，完美漂浮。</p>
+<p class="rule">攻擊：</p>
+<p class="rule">武器： 50L 重錘，體積 6 ，擁有<span class="tref" data-t="破甲" data-v="7" role="button" tabindex="0">破甲 7</span><span class="tref" data-t="破魔" data-v="17" role="button" tabindex="0">破魔 17</span><span class="tref" data-t="眩暈" data-v="" role="button" tabindex="0">眩暈</span><span class="tref" data-t="威猛" data-v="" role="button" tabindex="0">威猛</span>【 9 加骰】【黑暗】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>。命中後目標以進行強韌檢定， DC 爲受到的傷害，每失敗 1 點，則 1 點傷害提升 1 級。</p>
+<p class="rule">擊飛：當索倫命中一個目標時，目標以力量 / 敏捷 + 運動對抗索隆的攻擊成功數，每失敗 1 ，則額外受到 1 點嚴重傷害，並擊退 1 米。</p>
+<p class="rule">防禦：</p>
+<p class="rule">盔甲： 43/43 點重甲，沒有重甲防禦減值，擁有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="封閉" data-v="10" role="button" tabindex="0">封閉 10</span><span class="tref" data-t="神器" data-v="" role="button" tabindex="0">神器</span>特性。抵 8 點破甲，擁有 29 點能量抗力， 10DR/- ， 10 點全傷害吸收， 4 點快速醫療。</p>
+<p class="rule">天生防禦： 19 點天生防禦</p>
+<p class="rule">力場：索倫擁有 15 點力場防禦。</p>
+<p class="rule">偏斜：索倫擁有 8 點偏斜防禦。</p>
+<p class="rule">重複：索倫的防禦附加成功不會消耗。</p>
+<p class="rule">特性：</p>
+<p class="rule">施法者：索倫是 S 級施法者。你可以再爲其選擇 4 個 S 級通用法術來使用，不可選擇外放輸出類法術（如火球術，烈陽光束）一個 S 級可以轉化爲 2 個 A 級法術，依次類推。</p>
+<p class="rule">恐懼光環：面對索倫時，所有可以看到索倫的目標每回合進行意志檢定， DC 爲索倫的風度，若失敗，則震懾一輪，若成功，則其全檢定受到索倫風度值的士氣減值，這是一個影響心靈的效果，計算等級時爲 S 級。</p>
+<p class="rule">機運：當索倫進行機運檢定時，必定出 10 ，但是不會帶來加骰。</p>
+<p class="rule">超魔：視爲擁有所有超魔專長。</p>
+<p class="rule">裝備認主：索倫的所有裝備只有索倫可以使用，當其離開索倫時，自動消失。索倫可以以一個自由動作召喚其武器和盔甲。至尊魔戒除外。</p>
+<p class="rule">薩茹曼 A 級怪物 出自《指環王》 BOSS 級 邁雅種族（類神）</p>
+<p class="rule">力量 11 敏捷 21 耐力 11 
+ 智力 26 感知 26 決心 21 風度 21 操控 11 
+ 沉着 11</p>
+<p class="rule">運動： 15 （全專業）</p>
+<p class="rule">學識： 15 （全專業）</p>
+<p class="rule">馴獸： 5</p>
+<p class="rule">肉搏： 15 （全專業）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 15 （全專業）</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝： 15 （全專業）</p>
+<p class="rule">表達： 5</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 15 （全專業）</p>
+<p class="rule">脅迫： 15 （全專業）</p>
+<p class="rule">盜竊： 10 （全專業）</p>
+<p class="rule">醫學： 5</p>
+<p class="rule">交際： 15 （全專業）</p>
+<p class="rule">躲藏： 10 （全專業）</p>
+<p class="rule">神祕學： 15 （全專業）</p>
+<p class="rule">掩飾：1 5</p>
+<p class="rule">求生： 15 （全專業）</p>
+<p class="rule">政治： 15 （全專業）</p>
+<p class="rule">白刃： 15 （全專業）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭： 5</p>
+<p class="rule">專長：閃避與格擋 5 
+ 輕靈戰士 4 健步如飛 3 精通先攻 3 
+ 警覺 3</p>
+<p class="rule">A 級 BOSS 模板</p>
+<p class="rule">魔力： 102</p>
+<p class="rule">生命： 19
+ 體型： 5
+ 意志： 38
+ 先攻： 39
+ 速度： 42 米</p>
+<p class="rule">攻擊：</p>
+<p class="rule">聖白法杖：可以作爲 18L 的白刃武器，視爲長棍，擁有<span class="tref" data-t="破甲" data-v="3" role="button" tabindex="0">破甲 3</span><span class="tref" data-t="破魔" data-v="12" role="button" tabindex="0">破魔 12</span>【 9 加骰】<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，施展神祕學檢定時獲得 +10DP 器械加值，並且視爲已經增幅 3 點。</p>
+<p class="rule">防禦：</p>
+<p class="rule">法袍： 18/18 盔甲防禦，擁有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="神器" data-v="" role="button" tabindex="0">神器</span>特性。擁有 10 點能量抗力， 5DR/- ， 5 點全傷害吸收， 4 點快速醫療。</p>
+<p class="rule">力場：擁有 12 點力場防禦。</p>
+<p class="rule">特性：</p>
+<p class="rule">薩茹曼必然習得以下法術：</p>
+<p class="rule">暗示術：整輪動作， 7 點魔力，薩茹曼以施法檢定對抗目標的意志檢定，射程爲薩茹曼的視線範圍且目標可以聽到薩茹曼說話，若薩茹曼成功，則目標下回合執行你的一個簡單命令（如攻擊 XX ，這個命令必須在一回合內可以完成），這是一個心靈效果。</p>
+<p class="rule">閃電風暴：等於同名法術。</p>
+<p class="rule">法師之手：以一個標準動作，射程 10 米 * 智力，施法檢定對抗目標力量 / 
+ 敏捷取高 + 運動，若目標失敗則受到差值的力場嚴重傷害，並且每受到 1 點傷害則被迫移動 1 米。</p>
+<p class="rule">施法者：薩茹曼是 A 級施法者。你可以再爲其選擇 2 個 A 級通用法術來使用，一個 A 級可以轉化爲 2 個 B 級法術，依次類推。</p>
+<p class="rule">真知術： 薩茹曼擁有真實視覺，在計算時，視爲 A 級。</p>
+<p class="rule">艾辛格之塔：若薩茹曼在艾辛格，則其施法者等級提升 1 級，並且其所有檢定獲得 +10DP 環境加值，同時所有處於艾辛格的敵對目標受到薩茹曼智力附加成功 + 感知附加成功數的精神束縛。</p>
+<p class="rule">爆炸：薩茹曼是中土大陸第一個研究出炸藥的巫師，薩茹曼在施展造成傷害的單體法術上可以額外花費 3 點魔力，使以目標爲中心，半徑智力 * 米範圍內的所有目標受到目標傷害數的傷害，傷害類型與原本相同，反射豁免。</p>
+<p class="rule">超魔：視爲擁有所有超魔專長。</p>
+<p class="rule">裝備認主：薩茹曼的所有裝備只有薩茹曼可以使用，當其離開薩茹曼時，自動消失。薩茹曼可以以一個自由動作召喚其武器和盔甲。</p>
+<p class="rule">白袍甘道夫 A 級怪物 
+出自《指環王》 BOSS 級 邁雅種族（類神）</p>
+<p class="rule">力量 26 敏捷 21 耐力 26 智力 21 
+ 感知 21 決心 11 風度 11 
+ 操控 11 沉着 11</p>
+<p class="rule">運動： 15 （全專業）</p>
+<p class="rule">學識： 15 （全專業）</p>
+<p class="rule">馴獸： 5</p>
+<p class="rule">肉搏： 15 （全專業）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 15 （全專業）</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝： 15 （全專業）</p>
+<p class="rule">表達： 5</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 15 （全專業）</p>
+<p class="rule">脅迫： 15 （全專業）</p>
+<p class="rule">盜竊： 10 （全專業）</p>
+<p class="rule">醫學： 5</p>
+<p class="rule">交際： 15 （全專業）</p>
+<p class="rule">躲藏： 10 （全專業）</p>
+<p class="rule">神祕學： 15 （全專業）</p>
+<p class="rule">掩飾：1 5</p>
+<p class="rule">求生： 15 （全專業）</p>
+<p class="rule">政治： 15 （全專業）</p>
+<p class="rule">白刃： 15 （全專業）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭： 5</p>
+<p class="rule">專長：閃避與格擋 5 
+ 輕靈戰士 4 健步如飛 3 精通先攻 3 
+ 警覺 3 雙武器戰鬥 5 劍術 5</p>
+<p class="rule">A 級 BOSS 模板</p>
+<p class="rule">魔力： 92</p>
+<p class="rule">生命： 46
+ 體型： 5
+ 意志： 26
+ 先攻： 39
+ 速度： 61 米</p>
+<p class="rule">攻擊：</p>
+<p class="rule">敵擊劍： 15L 長劍，擁有<span class="tref" data-t="破甲" data-v="8" role="button" tabindex="0">破甲 8</span><span class="tref" data-t="破魔" data-v="6" role="button" tabindex="0">破魔 6</span>【 9 加骰】<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，攻擊黑暗生物時，武器傷害的部分轉爲惡性。</p>
+<p class="rule">橡木法杖：可以作爲 15L 的白刃武器，視爲長棍，擁有<span class="tref" data-t="破甲" data-v="3" role="button" tabindex="0">破甲 3</span><span class="tref" data-t="破魔" data-v="12" role="button" tabindex="0">破魔 12</span>【 9 加骰】<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，施展神祕學檢定時獲得 +10DP 器械加值，並且視爲已經增幅 3 點。</p>
+<p class="rule">防禦：</p>
+<p class="rule">法袍： 18/18 盔甲防禦，擁有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span><span class="tref" data-t="神器" data-v="" role="button" tabindex="0">神器</span>特性。擁有 10 點能量抗力， 5DR/- ， 5 點全傷害吸收， 4 點快速醫療。</p>
+<p class="rule">力場：擁有 12 點力場防禦。</p>
+<p class="rule">特性：</p>
+<p class="rule">甘道夫必然習得以下法術：</p>
+<p class="rule">驅邪術：整輪動作開啓，標準動作維持，只對黑暗生物有效，施法檢定對抗目標意志，若成功，則目標無法靠近你的風度 *10 米內。</p>
+<p class="rule">法師之手：標準動作，施法檢定對抗目標力量 / 
+ 敏捷取高 + 運動，造成失敗數的力場傷害。</p>
+<p class="rule">隱形：相當於 D 級隱形術，視爲升階爲 B 級。</p>
+<p class="rule">施法者：甘道夫是 A 級施法者。你可以再爲其選擇 2 個 A 級通用法術來使用，一個 A 級可以轉化爲 2 個 B 級法術，依次類推。</p>
+<p class="rule">真知術：甘道夫 擁有真實視覺，在計算時，視爲 A 級。</p>
+<p class="rule">雙武戰士：甘道夫可以以一個標準動作，用左手武器和右手武器分別攻擊，可以攻擊同一目標或者兩個目標，這視爲兩次攻擊。並且甘道夫擁有所有白刃專業。</p>
+<p class="rule">火之戒：甘道夫的任何檢定，包括防禦獲得其決心值的加值。</p>
+<p class="rule">超魔：視爲擁有所有超魔專長。</p>
+<p class="rule">裝備認主：甘道夫的所有裝備只有甘道夫可以使用，當其離開甘道夫時，自動消失。甘道夫可以以一個自由動作召喚其武器和盔甲。敵擊劍除外。</p>
+<p class="rule">恩特人 C 級怪物 
+出自《指環王》 法貢森林的樹人</p>
+<p class="rule">力量11 敏捷 4 耐力 11 智力 4 
+ 感知 6 決心 6 風度 4 
+ 操控 4 沉着 6</p>
+<p class="rule">運動： 8 （重武器投擲）</p>
+<p class="rule">學識： 3</p>
+<p class="rule">馴獸： 5</p>
+<p class="rule">肉搏： 8 （擒抱 肉搏）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 3</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 3</p>
+<p class="rule">脅迫： 1</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：3</p>
+<p class="rule">躲藏： 5 （潛行 躲藏）</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 8 （強韌）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：警覺 2</p>
+<p class="rule">植物特性</p>
+<p class="rule">生命： 53
+ 體型： 40</p>
+<p class="rule">意志： 14
+ 先攻： 11
+ 速度： 72 米</p>
+<p class="rule">攻擊：</p>
+<p class="rule">樹幹：恩特人視爲擁有 8L 的木質天生武器。</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 29 點， 10DR/ 揮砍，閃避防禦 -17 ，這會讓閃避防禦降低到 0 以下，但是無論如何，這不會使你的防禦降低到 0 以下。</p>
+<p class="rule">特性：</p>
+<p class="rule">行動遲緩：恩特人每回合只有一個標準動作。</p>
+<p class="rule">巨力拋摔：當你需要投擲的時候，大地會在你腳下生成大小合適的岩石。花費一個自由動作，你的腳邊可以生成一塊適宜投擲的石塊，體積等於你的力量的一半，傷害等於其體積，但是你依然需要花費動作來將它撿起來。</p>
+<p class="rule">踐踏：恩特人移動的時候會對其觸及範圍內的所有體積小於其實體積一半的生物進行踩踏，對其造成恩特人體積的範圍衝擊傷害，反射豁免。</p>
+<p class="rule">森林之友：恩特人在森林的潛行和隱藏檢定獲得 10 點附加成功，並且當恩特人爲了森林的利益（如保護森林）作戰時，其所有檢定獲得 10 點士氣加值，當恩特人在森林中作戰時，其所有檢定獲得 10 點神聖加值。</p>
+<p class="rule">火焰易傷：恩特人在受到火焰傷害時，傷害翻倍並受到等額的燃燒點數。</p>
+<p class="rule">安格瑪巫王 A 級怪物 
+出自《指環王》 BOSS 級 九大戒靈之首</p>
+<p class="rule">力量 26 敏捷 21 耐力 26 智力 11 
+ 感知 21 決心 26 風度 6 
+ 操控 6 沉着 16</p>
+<p class="rule">運動： 13 （自我保護）</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸： 4 （墮落妖獸 夢魘）</p>
+<p class="rule">肉搏： 8 （肉搏）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 4</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 13 （找人，找地點）</p>
+<p class="rule">脅迫： 8</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際： 8</p>
+<p class="rule">躲藏： 4 （潛行 躲藏）</p>
+<p class="rule">神祕學： 4</p>
+<p class="rule">掩飾： 4</p>
+<p class="rule">求生： 13 （追蹤 強韌）</p>
+<p class="rule">政治： 4</p>
+<p class="rule">白刃： 13 （劍 格擋 特定部位）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：精通先攻 3 
+ 警覺 3 健步如飛 3 騎乘戰鬥 5 
+ 功夫 2 閃避與格擋 5 劍術 5 
+ 鋼鐵意志 5</p>
+<p class="rule">A 級 BOSS 模板，靈體生物</p>
+<p class="rule">體積： 5
+ 生命： 92
+ 意志： 55
+ 先攻： 45
+ 速度：單移動 57 米完美飛行</p>
+<p class="rule">攻擊：</p>
+<p class="rule">魔古爾之刃， 21L 的長劍，擁有<span class="tref" data-t="破甲" data-v="10" role="button" tabindex="0">破甲 10</span><span class="tref" data-t="破魔" data-v="10" role="button" tabindex="0">破魔 10</span>【 8 加骰】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>【黑暗】<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，命中後對目標造成 1D4 點耐力傷害， 1D4 點決心傷害，目標每天進行一次強韌檢定和意志檢定， DC 爲 6 ，每天增加 1 點，若失敗，則再受到 1D4 點耐力傷害， 1D4 點決心傷害，如此往復，這是一個 A 級詛咒。</p>
+<p class="rule">防禦：</p>
+<p class="rule">戒靈盔甲， 18/18 點盔甲防禦，重甲， 4 點抵破甲，擁有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性， 8 點全傷害吸收， 4 點快速醫療，</p>
+<p class="rule">特性：</p>
+<p class="rule">魔戒護體：安格瑪巫王擁有魔戒的守護之力，攻擊和防禦以及豁免檢定獲得 15 點褻瀆加值，同時受到能量傷害減半。</p>
+<p class="rule">奮力衝鋒：安格瑪巫王騎衝時可以減少坐騎的防禦增加自己的 DP ，如同自己衝鋒。</p>
+<p class="rule">不會被男人殺死：安格瑪巫王任何免疫形式的男性（雄性，公的）造成的致死傷害。</p>
+<p class="rule">往日榮光：每有一個戒靈與安格瑪巫王處於同一場景下，安格瑪巫王的攻擊，防禦以及豁免檢定獲得 5 點士氣加值。</p>
+<p class="rule">裝備認主：戒靈的所有裝備只有戒靈可以使用，當其離開戒靈時，自動消失。戒靈可以以一個整輪動作召喚其武器和盔甲。</p>
+<p class="rule">戒靈 B 級怪物 
+出自《指環王》</p>
+<p class="rule">力量 16 敏捷 11 耐力 16 智力 6 
+ 感知 11 決心 11 風度 6 
+ 操控 6 沉着 6</p>
+<p class="rule">運動： 10 （自我保護）</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸： 4 （墮落妖獸 夢魘）</p>
+<p class="rule">肉搏： 5</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 2</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 5</p>
+<p class="rule">脅迫： 4</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際： 4</p>
+<p class="rule">躲藏： 4</p>
+<p class="rule">神祕學： 2</p>
+<p class="rule">掩飾： 2</p>
+<p class="rule">求生： 10 （追蹤 強韌）</p>
+<p class="rule">政治： 2</p>
+<p class="rule">白刃： 10 （劍 格擋 特定部位）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：精通先攻 3 
+ 警覺 3 健步如飛 3 騎乘戰鬥 5 
+ 功夫 2 閃避與格擋 5 劍術 5</p>
+<p class="rule">體積： 5
+ 生命： 54
+ 意志： 21
+ 先攻： 23
+ 速度： 37 米</p>
+<p class="rule">攻擊：</p>
+<p class="rule">戒靈之劍： 14L 的長劍，擁有<span class="tref" data-t="破甲" data-v="6" role="button" tabindex="0">破甲 6</span><span class="tref" data-t="破魔" data-v="6" role="button" tabindex="0">破魔 6</span>【 9 加骰】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>【黑暗】特性，命中後對目標造成 1 點耐力傷害， 1 點決心傷害，目標每天進行一次強韌檢定和意志檢定， DC 爲 6 ，每天增加 1 點，若失敗，則再受到 1 點耐力傷害， 1 點決心傷害，如此往復，這是一個 B 級詛咒。</p>
+<p class="rule">防禦：</p>
+<p class="rule">戒靈盔甲， 18/18 點盔甲防禦，重甲， 4 點抵破甲，擁有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性， 8 點全傷害吸收， 4 點快速醫療，</p>
+<p class="rule">特性：</p>
+<p class="rule">魔戒護體：戒靈擁有魔戒的守護之力，攻擊和防禦以及豁免檢定獲得 15 點褻瀆加值，同時受到能量傷害減半。</p>
+<p class="rule">奮力衝鋒：戒靈騎衝時可以減少坐騎的防禦增加自己的 DP ，如同自己衝鋒。</p>
+<p class="rule">不會死亡：當戒靈死亡後，會在 1D10 天后復活，安格瑪巫王死亡後，所有戒靈失去本效果。</p>
+<p class="rule">免疫心靈：戒靈免疫心靈負面效果。</p>
+<p class="rule">裝備認主：戒靈的所有裝備只有戒靈可以使用，當其離開戒靈時，自動消失。戒靈可以以一個整輪動作召喚其武器和盔甲。</p>
+<p class="rule">墮落妖獸 ―― 戒靈的飛行坐騎 
+B 級怪物 出自《指環王》</p>
+<p class="rule">力量 16 敏捷 11 耐力 16 智力 6 
+ 感知 11 決心 11 風度 6 
+ 操控 6 沉着 6</p>
+<p class="rule">運動： 10 （平衡感 自我保護）</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸： 5</p>
+<p class="rule">肉搏： 10 （擒抱 爪擊）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 1</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 5 （找人，找地點）</p>
+<p class="rule">脅迫： 5</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際： 1</p>
+<p class="rule">躲藏： 5</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：1</p>
+<p class="rule">求生： 10 （強韌）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：健步如飛 3 
+ 擒抱 5 死硬 5 警覺 3 
+ 精通先攻 3</p>
+<p class="rule">靈體生物</p>
+<p class="rule">生命： 128
+ 體型： 40</p>
+<p class="rule">意志： 20
+ 先攻： 23
+ 速度：單移動 300 米完美飛行</p>
+<p class="rule">攻擊：</p>
+<p class="rule">爪子： 15L ，<span class="tref" data-t="破甲" data-v="10" role="button" tabindex="0">破甲 10</span>【 9 加骰】<span class="tref" data-t="破魔" data-v="6" role="button" tabindex="0">破魔 6</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>【黑暗】，命中後目標會受到黑暗力量纏繞，每小時進行一次 DC 爲 4 的意志檢定，每次成功後 DC+1 ，若失敗，則接下來所有行動受到 1 點褻瀆減值，然後 DC 變爲 4 繼續檢定，無限循環，這是一個 B 級詛咒。</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 29 點， 10DR/ 神聖，閃避防禦 -17 ，這會讓閃避防禦降低到 0 以下，但是無論如何，這不會使你的防禦降低到 0 以下。</p>
+<p class="rule">特性：</p>
+<p class="rule">靈敏嗅覺：墮落妖獸以嗅覺追蹤，搜索目標時獲得 +6DP 加值。</p>
+<p class="rule">護主：當主人受到傷害時，墮落妖獸可以分擔一半傷害。</p>
+<p class="rule">無敵：主人不死，墮落妖獸免疫致死攻擊。</p>
+<p class="rule">心靈免疫：免疫負面心靈效果 .</p>
+<p class="rule">恐懼光環：看到墮落妖獸的目標進行一個意志檢定， DC 爲墮落妖獸的風度，若失敗，則受到差值的恐懼點數。</p>
+<p class="rule">夢魘――戒靈的陸行坐騎 
+C 級怪物 出自《指環王》</p>
+<p class="rule">力量 11 敏捷 6 耐力 11 智力 4 
+ 感知 6 決心 6 風度 4 
+ 操控 4 沉着 6</p>
+<p class="rule">運動： 8 （平衡感 自我保護）</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸： 4</p>
+<p class="rule">肉搏： 4 （擒抱 爪擊）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 1</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 2 （找人，找地點）</p>
+<p class="rule">脅迫：</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏： 4</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 8 （強韌）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：健步如飛 3 
+ 死硬 5 警覺 3 精通先攻 3</p>
+<p class="rule">靈體生物</p>
+<p class="rule">生命： 44
+ 體型： 8</p>
+<p class="rule">意志： 14
+ 先攻： 18
+ 速度：單移動 150 米完美飛行</p>
+<p class="rule">攻擊：</p>
+<p class="rule">馬蹄：視爲 6L 天生武器，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性。</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 12 點， 5DR/ 神聖，閃避防禦 -1 ，這會讓閃避防禦降低到 0 以下，但是無論如何，這不會使你的防禦降低到 0 以下。</p>
+<p class="rule">特性：</p>
+<p class="rule">護主：當主人受到傷害時，夢魘馬可以分擔一半傷害。</p>
+<p class="rule">無敵：主人不死，夢魘馬免疫致死攻擊。</p>
+<p class="rule">心靈免疫：免疫負面心靈效果 .</p>
+<p class="rule">特殊坐騎：雖然爲靈體，但是夢魘馬只能陸行，但是可以攀爬任何斜角小於 80 °的平面並且可以在液體表面前進。</p>
+<p class="rule">史矛革 SSS 級怪物 
+出自《指環王》 BOSS 級</p>
+<p class="rule">山下之王，萬惡之首，黃金史矛革，華麗史矛革，暴君史矛革，君王史矛革，頑固的史矛革，巨大的史矛革，強大的史矛革，可怕的史矛革，偉大的史矛革，令人恐懼的惡龍，無盡財富的史矛革</p>
+<p class="rule">力量 51 敏捷 26 耐力51 智力 16 
+ 感知 26 決心 16 風度 36 
+ 操控 16 沉着 16</p>
+<p class="rule">運動： 15 （全專業 ）</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸： 10 （全專業）</p>
+<p class="rule">肉搏： 15 （全專業）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 10 （全專業）</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 6 （找人，找地點）</p>
+<p class="rule">脅迫： 10 （全專業）</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏： 6</p>
+<p class="rule">神祕學： 15 （全專業）</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 15 （強韌 追蹤）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：健步如飛 3 
+ 死硬 5 警覺 3 精通先攻 3</p>
+<p class="rule">S 級 BOSS 模板，巨龍</p>
+<p class="rule">生命： 910
+ 體型： 423 
+ 體積調整已計入 
+ 意志： 38
+ 先攻： 50
+ 速度：單移動 600 米良好飛行</p>
+<p class="rule">攻擊：</p>
+<p class="rule">爪子：擁有 30L 的天生武器，<span class="tref" data-t="破甲" data-v="16" role="button" tabindex="0">破甲 16</span><span class="tref" data-t="破魔" data-v="16" role="button" tabindex="0">破魔 16</span>【 9 加骰】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
+<p class="rule">牙齒：擁有 40L 的天生武器，<span class="tref" data-t="破甲" data-v="26" role="button" tabindex="0">破甲 26</span><span class="tref" data-t="破魔" data-v="6" role="button" tabindex="0">破魔 6</span>【 9 加骰】<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span></p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 209 點， 40DR/- ，全傷害吸收 40 ，全能量抗力 80 ，閃避防禦 -209 ，這會讓閃避防禦降低到 0 以下，但是無論如何，這不會使你的防禦降低到 0 以下。</p>
+<p class="rule">特性：</p>
+<p class="rule">靈敏嗅覺：史矛革沒有針對隱形的看破能力，其在利用嗅覺的追蹤和搜索檢定上獲得 +3DP 加值。</p>
+<p class="rule">致命弱點：史矛革之前曾經遭受過致命傷，攻擊致命傷需要進行一個偵察檢定（感知 + 調查）， DC 爲 25 ，如發現纔可以攻擊，承受 10 點特定攻擊減值，無視史矛革的天生防禦以及一切防禦效果，並且額外造成最終傷害的 10 倍傷害，範圍攻擊無法攻擊致命弱點 .</p>
+<p class="rule">噴塗：史矛革可以噴塗火焰，每 3 輪一次，基礎射程 135 米，不分敵我的造成力量附加成功數 + 耐力附加成功數的火焰褻瀆嚴重傷害，反射豁免，攻擊判定爲力量 + 運動（吐息），成功數爲反射減值，每超出一倍射程則傷害降低 1 點。</p>
+<p class="rule">踐踏：史矛革可以以一個整輪動作進行一次單移動，同時對你本次移動範圍的觸及範圍內，總體型至多不超過你體型值，且任何單個體型值須小於你一半的一個或數個建築物進行踐踏，對該些建築物造成其與你之間體型差值一半的嚴重傷害。</p>
+<p class="rule">龍威：所有面對史矛革的非龍生物所有檢定，包括防禦會受到其風度值一半的環境減值，這是一個心靈效果。</p>
+<p class="rule">強獸人 D 級怪物 
+出自《指環王》</p>
+<p class="rule">力量 6 敏捷 4 耐力 6 智力 1 
+ 感知 2 決心 4 風度 2 
+ 操控 1 沉着 1</p>
+<p class="rule">運動： 3</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸： 1</p>
+<p class="rule">肉搏： 3</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受：</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 1</p>
+<p class="rule">脅迫： 1</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏： 1</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 3 （強韌 追蹤）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃： 5 （刀）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：健步如飛 1 
+ 死硬 2 警覺 1 精通先攻 1</p>
+<p class="rule">生命： 16
+ 體型： 5
+ 意志： 5
+ 先攻： 6
+ 速度： 16</p>
+<p class="rule">攻擊：</p>
+<p class="rule">刀： 5L 人造武器</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 2 點，盔甲 4/4 輕甲，</p>
+<p class="rule">特性：</p>
+<p class="rule">靈敏嗅覺：強獸人在利用嗅覺的追蹤和搜索檢定上獲得 +3DP 加值。</p>
+<p class="rule">健壯：強獸人擁有額外 3 點生命值。</p>
+<p class="rule">強壯：強獸人可以忽略 3 點疲乏。</p>
+<p class="rule">黑暗視覺：強獸人擁有黑暗視覺。</p>
+<p class="rule">半獸人 無支線怪物 出自《指環王》</p>
+<p class="rule">力量 6 敏捷 4 耐力 6 智力 1 
+ 感知 2 決心 4 風度 2 
+ 操控 1 沉着 1</p>
+<p class="rule">運動： 3</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸： 1</p>
+<p class="rule">肉搏： 3</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受：</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 1</p>
+<p class="rule">脅迫： 1</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏： 1</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 3 （強韌 追蹤）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃： 5 （刀）</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：健步如飛 1 
+ 死硬 2 警覺 1 精通先攻 1</p>
+<p class="rule">生命： 13
+ 體型： 5
+ 意志： 5
+ 先攻： 6
+ 速度： 16</p>
+<p class="rule">攻擊：</p>
+<p class="rule">刀： 5L 人造武器</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 2 點，盔甲 4/4 輕甲，</p>
+<p class="rule">特性：</p>
+<p class="rule">靈敏嗅覺：強獸人在利用嗅覺的追蹤和搜索檢定上獲得 +3DP 加值。</p>
+<p class="rule">懼怕陽光：半獸人處於陽光照射下時，全檢定包括防禦受到 5 點減值。</p>
+<p class="rule">黑暗視覺：半獸人擁有黑暗視覺。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

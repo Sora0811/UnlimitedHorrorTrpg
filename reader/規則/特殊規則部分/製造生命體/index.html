@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>製造生命體 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/特殊規則部分/製造生命體</div>
+
+
+<p class="rule">製造生命體</p>
+<p class="rule">在主神空間裏，每個人可以擁有一個自己製造的生命體――同一時間只有一個。只有當自己製造的生命體遺失或死亡後，纔可以開始製造下一個。</p>
+<p class="rule">在根據輪迴小隊的實力調整影片難度時，不會將輪迴隊員製造的生命體的實力計入團隊實力，同樣的，它們也不會獲得人均皆有的獎勵。製造者需要爲其製造的生命體的一切行爲負責，若其因爲任何因素而滿足了獲得某些獎勵或懲罰的條件時，則視爲由製造者本人所滿足，一切獎勵和懲罰由製造者所承擔。</p>
+<p class="rule">當製造者 死亡時，所製造的生命體若仍存活，則也會同時被抹殺；當製造者復活時它也會一併被複活。</p>
+<p class="rule">輪迴隊員所製造的生命體必須和製造者一起參與輪迴世界的歷程，除非他願意爲該生命體支付每場影片1個D級支線，來將其留在主神空間。</p>
+<p class="rule">製造人類：</p>
+<p class="rule">若製造者的身份是小隊的隊長，那麼其製造的第一個人類免費。其他人制造人類需要支付500分。</p>
+<p class="rule">製造者可以自由指定人造人類的外形，例如是長翅膀的鳥人或者是狼頭人身。但是其必須基於人類的外形，基本的能力按照普通人類來計算，多餘的肢體只會是擺設。</p>
+<p class="rule">被製造出來的人造人類，其記憶、性格和行爲方式將完全基於製造者的記憶資料形成。製造者可以指定一個有所認知的人物作爲目標，但如果製造者所指定的目標過於強大，主神可能會額外向其收取分數。例如，角色可以要求主神製造寒羽良，但由於寒羽良的強度遠遠超過了凡人的程度，因此所超過的部分需要支付積分和支線進行補齊。</p>
+<p class="rule">屬性：在製造人造人類時，先將其所有屬性基本值設置爲1，然後將5點/4點/3點的點數任意分別分配給生理、心智、互動三類屬性，然後將點數加在各項屬性上。然後，將4點自由點數任意加在想要提高的屬性上。另外，將一項已經加到4的屬性提升到5，需要耗費2點點數。人造人類的屬性上限是5點。</p>
+<p class="rule">技能：在製造人造人類時，先將其所有技能基本值設爲0。將11/7/4點的點數任意分別分配給生理、心智、互動三類技能，然後將各自的點數加在各項技能上。然後，將7點自由點數任意加在需要的技能上。人造人類的技能等級上限爲製造者所擁有的最高技能，若該最高技能不到5，則人造人類的技能上限爲5。另外，人造人類可以獲得3個專業，人物可以將這些專業放在一個或多個至少1級的技能下。</p>
+<p class="rule">專長 ：將5個點數分配在專長上，每個點數可以換取1個專長等級。若專長有多個等級，你需要爲每個等級花費1點專長點數。人造人類無法擁有特殊身份專長。此外，人造人類每有1點智力，則可以獲得2點語言專長點，只能加在語言專長上。語言專長不會被智力屬性限制上限。</p>
+<p class="rule">人造人類的用途：</p>
+<p class="rule">製造科技本質物品：人造人類可以按照科技物品製造規則製造C級或以下科技本質物品。</p>
+<p class="rule">發動BUFF類效果：人造人類在進行強化後，可以用一些能力爲你的某些判定提供加值，或者增強你的一部分能力。</p>
+<p class="rule">協同作戰：人造人類可以與你一同作戰。</p>
+<p class="rule">契約作用：人造人類可以作爲你一些契約或合作行動的另一方，但人造人類仍需對應的滿足條件。</p>
+<p class="rule">傳承（選開）：開啓本選開規則後，人造人類可以如同其製造者一樣，獲取主神空間提供的各類強化，一切價格由製造者支付。當玩家控制的角色死亡後，玩家參與遊戲的下一張人物卡可以繼承前一個角色在人造人類上投入的所有支線、分數與XP，這包括製造人造人類的基礎價格。</p>
+<p class="rule">製造動物夥伴：</p>
+<p class="rule">若製造者的身份是小隊的隊長，那麼其製造的第一個動物夥伴免費。其他人制造人類需要支付200分。若選擇製造的動物在現實世界中是珍稀品種，或早已滅絕，那麼改爲支付500分。</p>
+<p class="rule">製造者你所製造的動物，其屬性完全基於普通品種。玩家不能製造現實世界未曾存在或未曾被確認的物種。</p>
+<p class="rule">被製造出來的動物夥伴，其記憶、性格和行爲方式將完全基於製造者的記憶資料形成。製造者可以指定一個有所認知的動物作爲目標，但如果製造者所指定的目標過於強大，主神可能會額外向其收取分數。例如，角色可以要求主神製造霸王龍，但由於霸王龍的強度遠遠超過了一般動物的程度，並且是已經滅絕的物種，因此價格先提升爲500分，然後霸王龍超出一般動物的強度的部分需要支付積分和支線進行補齊。</p>
+<p class="rule">屬性：在製造動物夥伴時，先將其所有屬性基本值設置爲1，然後將8點自由屬性點分配給生理屬性，將3點自由屬性點分配給心智屬性，將3點自由屬性點分配給互動屬性，然後將點數加在各項屬性上。然後，將4點自由點數任意加在想要提高的屬性上。另外，將一項已經加到4的屬性提升到5，需要耗費2點點數。動物夥伴的屬性上限是5點。</p>
+<p class="rule">技能：在製造動物夥伴時，先將其所有技能基本值設爲0，然後將15點自由技能點分配給生理系技能，將2點自由技能點分配給心智系技能，將2點自由技能點分配給互動系技能，然後將各自的點數加在各項技能上。然後，將7點自由點數任意加在需要的技能上。動物夥伴的技能等級上限爲製造者所擁有的最高技能，若該最高技能不到5，則動物夥伴的技能上限爲5。另外，動物夥伴可以獲得2個專業，可以將這些專業放在一個或多個至少1級的技能下。</p>
+<p class="rule">專長：將2個點數分配在專長上，每個點數可以換取1個專長等級。若專長有多個等級，你需要爲每個等級花費1點專長點數。動物夥伴無法擁有特殊身份專長。動物夥伴沒有語言專長點，即便要製造的動物是鸚鵡等可以發出或模擬人聲的物種也沒有。</p>
+<p class="rule">體積：動物夥伴的初始體積最大爲5，最小爲1。如果需要製造體積超出5的動物夥伴，先決定動物夥伴的最終體積，然後從5開始，每提升1點體積就花費（當前體積-5）*200分。例：玩家甲想要製造一隻體積8的大型老虎，則從體積5開始，提升到6花費200分，提升到7花費400分，提升到8花費600分，共計花費1200分。</p>
+<p class="rule">動物夥伴由於某些肢體的原因，無法進行某些檢定，若你將一隻恐龍的手上功夫技能點到5，其也無法進行開鎖檢定。這一點由ST判斷。</p>
+<p class="rule">製造者可以爲動物夥伴兌換各種能力，它也可以通過修煉來成長。但是製造者不能爲動物直接兌換主神提供的強化（因爲那些幾乎都是爲人類設計的）。動物夥伴所用的兌換，包括但不限於血統、改造、技藝、物品等，都需要使用兼容了該生物物種的特殊變體，這種變體需要通過ST的審覈。</p>
+<p class="rule">製造的動物夥伴針對製造者的態度視爲服從，並且不會以任何原因改變，這包括了任何影響心靈的能力。</p>
+<p class="rule">製造的動物夥伴針對製造者而言，習得所有命令，這些命令可以在“互動系技能”頁的動物溝通技能下進行查詢。</p>
+<p class="rule">考慮到動物夥伴可以有大量不同的物種，製造者在製造動物夥伴時，自動獲得該物種對應的特性。其中第一個特性免費，更多的特性按照下列的特性列表進行購買。</p>
+<details class="ex"><summary>範例 1　<span class="pv">製造一隻鷹，則自動且免費獲得飛行特性。</span></summary><div class="exbody">製造一隻鷹，則自動且免費獲得飛行特性。</div></details>
+<details class="ex"><summary>範例 2　<span class="pv">製造一個蝙蝠，則自動獲得哺乳以及飛行特性，其中一…</span></summary><div class="exbody">製造一個蝙蝠，則自動獲得哺乳以及飛行特性，其中一個免費，另一個按照下述價格進行支付。</div></details>
+<details class="ex"><summary>範例 3　<span class="pv">製造一個老虎，則自動獲得哺乳與貓科特性，其中一個…</span></summary><div class="exbody">製造一個老虎，則自動獲得哺乳與貓科特性，其中一個免費，另一個按照下述價格進行支付。製造者無法爲老虎添加飛行特性。</div></details>
+<p class="rule">特性列表：</p>
+<p class="rule">爬行：</p>
+<p class="rule">價格：1000</p>
+<p class="rule">效果：擁有本特性的動物夥伴，其陸行速度爲基礎速度的一半，且該生物在陸地上移動無需任何檢定，並且可以在大氣環境下正常呼吸。</p>
+<p class="rule">衝突：哺乳、蟲類、水生</p>
+<details class="ex"><summary>範例 4　<span class="pv">蜥蜴</span></summary><div class="exbody">蜥蜴</div></details>
+<p class="rule">兩棲：</p>
+<p class="rule">前提：爬行</p>
+<p class="rule">價格：D+1000</p>
+<p class="rule">效果：擁有本特性的動物夥伴，其陸行速度爲基礎速度的一半，游泳速度爲基礎速度，且該生物在陸地上與水下移動皆無需任何檢定，並且可以在大氣環境下與水下正常呼吸。在判斷特性衝突時，視爲擁有一個與“爬行”可以兼容的“水生”特性。</p>
+<details class="ex"><summary>範例 5　<span class="pv">蟾蜍</span></summary><div class="exbody">蟾蜍</div></details>
+<p class="rule">哺乳：</p>
+<p class="rule">價格：1000</p>
+<p class="rule">效果：擁有本特性的動物夥伴，陸行速度爲基礎速度，且該生物在陸地上移動無需任何檢定，並且可以在大氣環境下正常呼吸。</p>
+<p class="rule">衝突：爬行、蟲類、水生</p>
+<details class="ex"><summary>範例 6　<span class="pv">貓、狗</span></summary><div class="exbody">貓、狗</div></details>
+<p class="rule">貓科：</p>
+<p class="rule">前提：哺乳</p>
+<p class="rule">價格：1000</p>
+<p class="rule">效果：擁有本特性的動物夥伴，每回合可以使用一個整輪動作，對一個目標進行兩次近戰肉搏攻擊，每次攻擊承受5DP的無名減值。這兩次攻擊在判定上視爲1次攻擊。</p>
+<p class="rule">衝突：靈長、犬科、熊科</p>
+<details class="ex"><summary>範例 7　<span class="pv">獅、虎、豹</span></summary><div class="exbody">獅、虎、豹</div></details>
+<p class="rule">靈長：</p>
+<p class="rule">前提：哺乳</p>
+<p class="rule">價格：1000</p>
+<p class="rule">效果：擁有本特性的動物夥伴，再獲得基礎速度一半的攀爬速度，在進行攀爬時無需檢定。</p>
+<p class="rule">衝突：貓科、犬科、熊科</p>
+<details class="ex"><summary>範例 8　<span class="pv">猩猩、猿猴</span></summary><div class="exbody">猩猩、猿猴</div></details>
+<p class="rule">犬科：</p>
+<p class="rule">前提：哺乳</p>
+<p class="rule">價格：1000</p>
+<p class="rule">效果：擁有本特性的動物夥伴，其近戰肉搏攻擊命中後，可以使用一個移動動作展開一次摔絆，並且視爲已經通過了接觸命中的檢定。</p>
+<p class="rule">衝突：貓科、靈長、熊科</p>
+<details class="ex"><summary>範例 9　<span class="pv">狼、狐、狗</span></summary><div class="exbody">狼、狐、狗</div></details>
+<p class="rule">熊科：</p>
+<p class="rule">前提：哺乳</p>
+<p class="rule">價格：D+2000</p>
+<p class="rule">效果：擁有本特性的動物夥伴，其近戰肉搏攻擊命中後，可以使用一個移動動作展開一次擒抱，並且視爲已經通過了接觸命中的檢定。</p>
+<p class="rule">衝突：貓科、靈長、犬科</p>
+<details class="ex"><summary>範例 10　<span class="pv">灰熊</span></summary><div class="exbody">灰熊</div></details>
+<p class="rule">蟲類：</p>
+<p class="rule">禁止：主神無法制造或不願製造蟲類生物</p>
+<p class="rule">目盲：</p>
+<p class="rule">價格：1000</p>
+<p class="rule">效果：擁有本特性的動物夥伴，一般處於無光環境，所以這類生物一般沒有眼睛，選擇黑暗視覺、盲感、顫動感知中的一種，使該動物夥伴獲得。</p>
+<details class="ex"><summary>範例 11　<span class="pv">鼴鼠-盲感、蜘蛛-顫動感知</span></summary><div class="exbody">鼴鼠-盲感、蜘蛛-顫動感知</div></details>
+<p class="rule">飛行：</p>
+<p class="rule">價格：D+1500</p>
+<p class="rule">效果：擁有本特性的動物夥伴，擁有飛行能力，飛行速度爲基礎速度。飛行能力的初始機動性由動物夥伴所屬的種族決定。</p>
+<p class="rule">特殊：僅在製造動物夥伴時，製造者可以選擇：</p>
+<p class="rule">每將該動物夥伴的飛行速度提高一倍，需要額外支付D+500分；</p>
+<p class="rule">每將該動物夥伴的飛行機動性提高一級，需要額外支付D+500分，最高提升到完美。</p>
+<details class="ex"><summary>範例 12　<span class="pv">狐猴-笨拙、麻雀-普通、獵鷹-靈活、蜂鳥-完美</span></summary><div class="exbody">狐猴-笨拙、麻雀-普通、獵鷹-靈活、蜂鳥-完美</div></details>
+<p class="rule">水生：</p>
+<p class="rule">價格：1000</p>
+<p class="rule">效果：擁有本特性的動物夥伴，其游泳速度爲基礎速度，且該生物在水下移動無需任何檢定，並且可以在水下正常呼吸。但是當其離開水下環境後，則無法行動，並且陷入窒息狀態。</p>
+<p class="rule">特殊：鯨魚和海豚等特殊的海洋哺乳類動物可以無衝突獲得水生特性，但是無法在水下呼吸，改爲閉氣的時間延長100倍。</p>
+<p class="rule">衝突：爬行、哺乳、蟲類</p>
+<details class="ex"><summary>範例 13　<span class="pv">魚類</span></summary><div class="exbody">魚類</div></details>
+<p class="rule">動物夥伴的用途：</p>
+<p class="rule">騎乘：動物夥伴可以被用作坐騎，進行騎乘戰鬥。</p>
+<p class="rule">協助作戰：動物夥伴可以與你一同作戰。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

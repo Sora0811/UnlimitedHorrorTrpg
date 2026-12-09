@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>團乙己 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/傳奇輪迴者/團乙己</div>
+
+
+<p class="rule">無限恐怖星光版的審覈組，是和馮德那邊不同的：這是建了一個審覈羣，裏面預備着投稿，可以隨時發作業。審覈組的人，工作結束有了空，每每交 4 份修正稿，換一份作業， ―― 這是幾個版本前的事，現在星光不等你審完就發新作業了， ―― 在羣裏聊天，細心地審了交掉；倘肯多交一份，便可以多一份物品，或者技藝，換換心思了，如果交了十幾份，那就能延長一些時限，但這些審覈員，多是在職人員，大抵沒有這樣的閒暇時間。只有學生黨放假的，才溜達進審覈羣裏，要來大量的作業，慢慢地審批 。</p>
+<p class="rule">我從貳貳玖版本起，便在星光的審覈組裏打雜，星光說，不夠熟練，怕對付不了長篇資源投稿，就在羣裏打個雜罷。投稿的短篇資源，雖然容易看懂，但語焉不詳含糊不清的也很不少。我們往往要瞪眼看着每一行文字，看過污了特性沒有，又親自把特性給算一遍，然後放心：在這嚴重監督下，摸魚 也很爲難。所以過了幾天，星光又說我幹不了這事。幸虧我是星光親自招攬來的，辭退不得，便改爲專管校對的一種無聊職務了。</p>
+<p class="rule">我從此便整天的潛水在羣裏，專管我的職務。雖然沒有什麼失職，但總覺得有些單調，有些無聊。星光經常不在線，資源也沒有好語法，教人活潑不得；只有苟團到羣裏，纔可以笑幾聲，所以至今還記得。</p>
+<p class="rule">苟團是作爲學生黨而不怎麼交作業的唯一的人。他身材很小巧；嫩白臉色，髮梢時常彆着花瓣髮卡；鬍鬚腋毛腿毛都剃得乾乾淨淨。穿的確實是女裝，而且每天都不重樣，似乎十多年每次都有新衣服。他對人說話，總是滿口 RUA ，教人半懂不懂的。因爲他叫魂魄妖團，別人便從推廣羣裏的 “ 輪迴者天災賣友求 Gay 狗頭人羅蘭 ” 這長得要死的頭銜裏，替他取下一個綽號，叫作苟團。苟團一出現，所有審覈員便都看着他笑，有的叫道， “ 苟團，你又摸魚了！ ” 他不回答，對星光說， “ 來兩份作業，再來一份物品。 ” 便交出九份修正稿。他們又故意的高聲嚷道， “ 你一定又瞎瘠薄改人家的東西了！ ” 苟團嬌嗔說， “ 你怎麼這樣憑空污人清白 ……”“ 什麼清白？我前天親眼見你改了灰燼的投稿，掛着婊。 ” 苟團便漲紅了臉，額上的青筋條條綻出，爭辯道， “ 修正不能算改 …… 修正！ …… 審覈員的事，能算改麼？ ” 接連便是難懂的話，什麼 “ 有二五仔啊 ” ，什麼 “ 摸了 ” 之類，引得衆人都鬨笑起來：羣內外充滿了快活的空氣。</p>
+<p class="rule">聽人家背地裏談論，苟團原來也玩過踢爾屁吉，但全部都是傳奇操作，又不會隱藏自己；於是愈過愈出名，弄到將要聲名遠揚了。幸而算得一手好特性，便替星光改改資源，韜光養晦。可惜他又有一樣壞脾氣，便是喜好摸魚。坐不到幾天，便連人和審覈資源，一齊失蹤。如是幾次，星光也不叫他審覈了。苟團沒有法，便免不了偶然做些女裝的事。但他在我們羣裏，品行卻比別人都好，就是從不食言；雖然間或沒有新衣服，暫時記在公告上，但不出一月，定然穿着亮相，從公告上刪去了苟團的名字。</p>
+<p class="rule">苟團摸禿了半條魚，漲紅的臉色漸漸復了原，旁人便又問道， “ 苟團，你當真會審覈投稿麼？ ” 苟團看着問他的人，顯出不屑置辯的神氣。他們便接着說道， “ 你怎的連半個作業也不交呢？ ” 苟團立刻顯出頹唐不安模樣，臉上籠上了一層灰色，嘴裏說些話；這回可是全是咕咕咕之類，一些不懂了。在這時候，衆人也都鬨笑起來：羣內外充滿了快活的空氣。</p>
+<p class="rule">在這些時候，我可以附和着笑，星光是決不責備的。而且星光見了苟團，也每每這樣問他，引人發笑。苟團自己知道不能和他們談天，便只好向萌新說話。有一回對我說道， “ 你讀過建卡頁麼？ ” 我略略點一點頭。他說， “ 讀過， …… 我便考你一考。白卡的技能，怎樣配的？ ” 我想，鴿子一樣的人，也配考我麼？便回過臉去，不再理會。苟團等了許久，很懇切的說道， “ 不會配罷？ …… 我教給你，記着！這些知識應該記着。將來像蠻子一樣的時候，污 DP 要用。 ” 我暗想我和蠻子的等級還很遠呢，而且蠻子也從不白卡參團；又好笑，又不耐煩，懶懶的答他道， “ 誰要你教，不是 6/5/4+5 ，再加上 3 個專業麼？ ” 苟團顯出極高興的樣子，將兩個指頭的美甲敲着鍵盤，點頭說， “ 對呀對呀！ …… 白卡 30DP 有四種 BD ，你知道麼？ ” 我愈不耐煩了，努着嘴下線。苟團剛打開一張白卡，想算一遍，見我毫不熱心，便又嘆一口氣，顯出極惋惜的樣子。</p>
+<p class="rule">有幾回，新來的萌新聽得笑聲，也趕熱鬧，圍住了苟團。他便跟他們 PVP ，一人一局。萌新打贏了苟團，仍然不散，一臉躍躍欲試。苟團着了慌，抱緊雙臂捂住胸口，彎腰下去說道， “ 不多了，我已經不多了。 ” 直起身又看一看領口，自己搖頭說， “ 摸了摸了！這裏有二五仔啊。 ” 於是這一羣萌新都在笑聲裏走散了。</p>
+<p class="rule">苟團是這樣的使人快活，可是沒有他，別人也便這麼過。</p>
+<p class="rule">有一天，大約是聖誕前的兩三天，星光正在慢慢的收作業，看了公告，忽然說， “ 苟團長久沒有來了。還欠十九個 M 的作業呢！ ” 我才也覺得他的確長久沒有來了。一個組裏的人說道， “ 他怎麼會來？ …… 他摸了。 ” 星光說， “ 哦！ ”“ 他總仍舊是瞎瘠薄改。這一回，是自己發昏，竟把自創規則改作 50 分 1XP 了。核心規則的東西，改得的麼？ ”“ 後來怎麼樣？ ”“ 怎麼樣？先被叉出去，後來是打，打了大半夜，再吸引來了蠻子。 ”“ 後來呢？ ”“ 後來蠻子來了。 ”“ 蠻子來了怎樣呢？ ”“ 怎樣？ …… 誰曉得？許是援了。 ” 星光也不再問，仍然慢慢的發佈他的規則書。</p>
+<p class="rule">聖誕之後，雪花是一天大過一天，看看將近過年；我整天的靠着火，也須穿上棉襖了。一天的下半天，沒有一個投稿，我正合了眼坐着。忽然間聽得一個入羣申請， “ 新版本啥時候？ ” 這名稱雖然嶄新，頭像卻很眼熟。看時又全不認識。點開個人資料來一望，那苟團便在入了羣。他臉上依舊嫩得不像凡人；這次是哥特風格，黑色的小皮鞋，裏面是溼淋淋的過膝襪，用吊帶在腰上掛住；見了我，又說道， “ 新版本啥時候？ ” 星光也上線了，一面說， “ 苟團麼？你還欠十九個 M 的作業呢！ ” 苟團很無辜的仰面答道， “ 誒 …… 你給我發過作業嗎？我可是萌新，不要騙我。 ” 星光仍然同平常一樣，笑着對他說， “ 苟團，你又瞎瘠薄改人家的投稿了！ ” 但他這回卻不十分分辯，單說了一句 “ 不要取笑！ ”“ 取笑？要是不改，怎麼會招來蠻子？ ” 狗團低聲說道， “ 美色，美，美 ……” 他的眼色，很像懇求星光，不要再提。此時已經聚集了幾個人，便和星光都笑了。我招來新版本內部先行版，上傳到羣裏。他從裙子下面摸出四份修正稿，放在我手裏，見他滿手白漿，也不知道他遇到了什麼。不一會，他讀完規則書，便又在旁人的說笑聲中，雙腿顫抖着慢慢走去了。</p>
+<p class="rule">自此以後，又長久沒有看見苟團。到了情人節，星光看了公告說， “ 苟團還欠十九個 M 的作業呢！ ” 到第二年的可汗大會，又說 “ 苟團還欠十九個 M 的作業呢！ ” 到聖誕可是沒有說，再到新年也沒有看見他 。</p>
+<p class="rule">我到現在終於沒有見 ―― 大約苟團的確援了。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

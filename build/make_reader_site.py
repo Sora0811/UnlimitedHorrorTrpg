@@ -149,6 +149,14 @@ ul{{padding-left:22px}} ul li{{margin:4px 0}}
 .toc{{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}}
 .toc b{{display:block;margin-bottom:6px}}
 .toc a{{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}}
+.rule{{margin:10px 0}}
+details.ex{{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}}
+details.ex summary{{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}}
+details.ex summary::-webkit-details-marker{{display:none}}
+details.ex summary::before{{content:"▸";font-size:11px;margin-right:6px}}
+details.ex[open] summary::before{{content:"▾"}}
+details.ex summary .pv{{color:#7f8fa6;font-size:12px;font-weight:400}}
+details.ex .exbody{{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}}
 @media (max-width:600px){{.wrap{{padding:18px 14px 60px}}h1{{font-size:22px}}h2{{font-size:19px}}.toc a{{display:inline-block;margin:0 10px 4px 0}}}}
 </style>
 </head>
@@ -436,6 +444,45 @@ def build():
         clean = re.sub(r"\s+", " ", clean).strip()
         search.append({"t": name, "p": rel_noext + "/", "x": clean[:400]})
 
+    # ── 規則書（64 頁）：轉成同一套閱讀器格式 ──
+    EX_RE = re.compile(r"^(例\s*\d*\s*[：:]|舉例\s*[：:]|例如[：:]?|如[：:]|比如)")
+    rule_root = ROOT / "Resource" / "規則"
+    rule_pages = sorted(str(x.parent.relative_to(ROOT / "Resource")).replace("\\", "/")
+                        for x in rule_root.rglob("index.html") if x.parent != rule_root)
+    import rule_digest as RD
+    for rel_rule in rule_pages:
+        try:
+            blocks = RD.parse_blocks(rel_rule)
+        except Exception:
+            continue
+        parts, nex = [], 0
+        for _, _, text in blocks:
+            t = text.strip()
+            if not t:
+                continue
+            safe = mark_terms(html.escape(t), TERMS)[0]
+            if EX_RE.match(t):
+                nex += 1
+                t2 = EX_RE.sub("", t, count=1).lstrip(" ：:")
+                safe = mark_terms(html.escape(t2), TERMS)[0]
+                prev = t2[:24] + ("…" if len(t2) > 24 else "")
+                parts.append(
+                    f'<details class="ex"><summary>範例 {nex}　<span class="pv">{html.escape(prev)}</span></summary>'
+                    f'<div class="exbody">{safe}</div></details>')
+            else:
+                parts.append(f'<p class="rule">{safe}</p>')
+        depth = rel_rule.count("/")
+        up = "../" * (depth + 1)
+        crumb = (f'<div class="crumb"><a href="{up}index.html?page=guide/">首頁</a> ／ '
+                 f'<a href="{up}index.html?page=tips/">閱讀提示</a> ／ {html.escape(rel_rule)}</div>')
+        target = OUT / rel_rule / "index.html"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(page_html(rel_rule.split("/")[-1], crumb, "\n".join(parts),
+                                    termsurl=up + "terms.json"), encoding="utf-8")
+        search.append({"t": "規則・" + rel_rule.split("/")[-1],
+                       "p": rel_rule + "/", "x": re.sub(r"\s+", " ", " ".join(p for p in parts))[:300]})
+    rule_count = len(rule_pages)
+
     (OUT / "search-index.json").write_text(json.dumps(search, ensure_ascii=False), encoding="utf-8")
 
     # 標籤資料與標籤頁（實驗中）
@@ -462,8 +509,9 @@ def build():
              'd.add(1,0,"規則閱讀指南","guide/");',
              'd.add(2,0,"資源頁閱讀提示","tips/");',
              'd.add(3,0,"標籤篩選（實驗中）","tags.html");',
-             'd.add(4,0,"原文規則書（另開）","../Resource/index.html");']
-    nid = 5
+             'd.add(4,0,"規則書（新版排版）","");',
+             'd.add(5,0,"原文規則書（另開）","../Resource/index.html");']
+    nid = 6
 
     def walk(node):
         nonlocal nid
@@ -483,6 +531,18 @@ def build():
 
     parent_holder = [0]
     walk(tree)
+
+    # 規則書子樹（掛在 id=4）
+    rtree: dict = {}
+    for rel_rule in rule_pages:
+        segs = rel_rule.split("/")[2:]  # 去掉 規則/<分類>
+        node = rtree.setdefault(rel_rule.split("/")[1], {})
+        for seg in segs[:-1]:
+            node = node.setdefault(seg, {})
+        node.setdefault("__files__", []).append(
+            {"t": rel_rule.split("/")[-1], "p": rel_rule + "/"})
+    parent_holder = [4]
+    walk(rtree)
     lines += ["document.write(d);", "//--></script>", "</div></body></html>"]
     (OUT / "left.htm").write_text("\n".join(lines), encoding="utf-8")
 

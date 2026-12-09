@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>其他 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/ST幫助/其他</div>
+
+
+<p class="rule">狗頭人 
+無支線怪物 出自《範海辛》</p>
+<p class="rule">力量 4 敏捷 4 耐力 2 
+ 智力 1 感知 3 決心 1 風度 1 操控 1 
+ 沉着 3</p>
+<p class="rule">運動： 3</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏： 3 （噬咬，爪擊）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 1</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 3 （搜索）</p>
+<p class="rule">脅迫： 1</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏：</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：1</p>
+<p class="rule">求生： 2 （強韌）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃： 3</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：健步如飛 2 ，鋼鐵胃袋 1 ，精通先攻 2</p>
+<p class="rule">黑暗生物</p>
+<p class="rule">生命： 6</p>
+<p class="rule">體型： 4</p>
+<p class="rule">意志： 4</p>
+<p class="rule">先攻： 10</p>
+<p class="rule">速度： 15 米</p>
+<p class="rule">攻擊：</p>
+<p class="rule">人造武器：任何近戰冷兵器</p>
+<p class="rule">防禦：</p>
+<p class="rule">破皮甲：提供 1/1 盔甲防禦，視爲輕甲</p>
+<p class="rule">特性：</p>
+<p class="rule">人多力量大：同一場景下，每有 10 個狗頭人，則狗頭人的攻擊和防禦，以及意志檢定獲得 +1DP 士氣加值，上限爲狗頭人的意志值。</p>
+<p class="rule">集體行動：當狗頭人受到攻擊，威脅，不良效果時，狗頭人會在其回合以迅捷動作大喊，召喚 1D10 個狗頭人前來幫忙。</p>
+<p class="rule">潰敗：當同一場景下的狗頭人死亡數量超過 100 時，其餘狗頭人會立即放棄戰鬥，以最快的方法逃走。 
+=============================================================================================== ============</p>
+<p class="rule">魔窟變異體 D 級怪物 出自《魔窟》</p>
+<p class="rule">力量 6 敏捷 4 耐力 6 
+ 智力 2 感知 4 決心 2 風度 2 操控 2 
+ 沉着 4</p>
+<p class="rule">運動： 5 （飛行，自我保護）</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏： 5 （噬咬，爪擊，擒抱）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 1</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 3 （搜索）</p>
+<p class="rule">脅迫： 1</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏：</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：1</p>
+<p class="rule">求生： 5 （強韌 追蹤）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：死硬 2 ，健步如飛 3 ，鋼鐵胃袋 1 ，精通先攻 3 ，擒抱 2</p>
+<p class="rule">生命： 13</p>
+<p class="rule">體型： 6</p>
+<p class="rule">意志： 6</p>
+<p class="rule">先攻： 13</p>
+<p class="rule">速度： 20 米，單移動 20 米的良好飛行</p>
+<p class="rule">攻擊：</p>
+<p class="rule">天生武器： 3L 爪子，適合擒抱</p>
+<p class="rule">天生武器： 4L 牙齒</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 4 點</p>
+<p class="rule">特性：</p>
+<p class="rule">盲感：變異體獲得盲感。</p>
+<p class="rule">洞穴敏銳：當變異體處於洞穴中時，其攻擊，防禦以及求生和調查檢定獲得 +3DP 環境加值。</p>
+<p class="rule">傳染：當變異體成功對目標造成傷害後，目標受到感染， X 天后目標會變成變異體， X 等於目標的耐力。從第一天開始，目標獲得“洞穴敏銳”特性，並且當其要離開洞穴或者幫助他人離開洞穴時，需進行一個 DC 等於感染天數的意志檢定，若失敗，則其不會離開洞穴並且不會幫助他人離開洞穴。</p>
+<p class="rule">泛用性狼人（已變身） 
+B 級怪物 出自需要狼人的電影，如《範海辛》《林中小屋》</p>
+<p class="rule">力量 17 敏捷 16 耐力 16 智力 4 
+ 感知 11 決心 11 風度 6 
+ 操控 1 沉着 4</p>
+<p class="rule">運動： 10 （奔跑 自我保護 平衡感）</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸： 3</p>
+<p class="rule">肉搏： 10 （爪擊 噬咬 擒抱）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 3</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 5 （找人，找線索，搜索）</p>
+<p class="rule">脅迫： 5</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏： 5 （躲藏 潛行）</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 5 （強韌 追蹤）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：死硬 5 ，健步如飛 3 ，精通先攻 3 ，警覺 3 ，忍耐力 3 ，輕靈戰士 4 ，功夫 5</p>
+<p class="rule">黑暗生物</p>
+<p class="rule">生命： 30</p>
+<p class="rule">體型： 8</p>
+<p class="rule">意志： 17</p>
+<p class="rule">先攻： 25</p>
+<p class="rule">速度： 50</p>
+<p class="rule">攻擊 :</p>
+<p class="rule">天生武器： 12L 爪子，擁有<span class="tref" data-t="破甲" data-v="10" role="button" tabindex="0">破甲 10</span><span class="tref" data-t="破魔" data-v="2" role="button" tabindex="0">破魔 2</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>【 8 加骰】【黑暗】<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性</p>
+<p class="rule">被狼人傷害到的目標需要進行一個 DC=16 （狼人體質）的強韌檢定，未通過則在下一個月圓之夜變成狼人</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 17 點，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>， DR6/ 銀 神聖，再生 4 ， 4 點全能量抗力，閃避防禦 -1 ，這會讓閃避防禦降低到 0 以下，但是無論如何，這不會使你的防禦降低到 0 以下</p>
+<p class="rule">特性：</p>
+<p class="rule">靈敏嗅覺：狼人獲得基於嗅覺的盲感，並且其用嗅覺追蹤，搜索檢定時獲得 +6DP 加值。</p>
+<p class="rule">黑暗視覺：狼人獲得黑暗視覺。</p>
+<p class="rule">狼人詛咒：狼人在攻擊、防禦以及豁免檢定上獲得相當於體型 + 體質一半的褻瀆加值。</p>
+<p class="rule">瘋狂心智：在狼人形態狼人是沒有理智的，因此免疫任何影響心靈的效果。</p>
+<p class="rule">血之飢渴：你現在可以自動感知周圍敵人的傷勢情況。當你向着一個沒有完好生命值的目標移動時，你的基礎速度翻倍。</p>
+<p class="rule">瘋狂撕咬：在你進行攻擊之後，若你的攻擊投骰取得的成功數超過了對手的體型值，你可以嘗試撕裂對手。以你的力量對抗對方的耐力，你每勝出 1 點，則可以將本次傷害中的一點向上轉化 1 級或者無視對方該點數的 DR 。</p>
+<p class="rule">嗜血：狼人十分嗜血，每殺死一個目標後，狼人的攻擊即可獲得 +2DP 士氣加值，無限疊加，持續一個場景。</p>
+<p class="rule">小丑本體（蜘蛛） C 級怪物 
+出自《小丑回魂》 BOSS 級</p>
+<p class="rule">力量 13 敏捷 6 耐力 4 智力 4 
+ 感知 6 決心 11 風度 1 
+ 操控 1 沉着 6</p>
+<p class="rule">運動： 5 （自我保護）</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏： 5 （擒抱，噬咬）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受：</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 5</p>
+<p class="rule">脅迫： 5</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏： 5 （躲藏）</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 5 （強韌，追蹤）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：警覺 
+3 ，鋼鐵意志 5 ，精通先攻 3 ，健步如飛 3</p>
+<p class="rule">C 級 BOSS 模板，黑暗生物</p>
+<p class="rule">生命： 14</p>
+<p class="rule">體型： 10</p>
+<p class="rule">意志： 20</p>
+<p class="rule">先攻： 17</p>
+<p class="rule">速度： 34</p>
+<p class="rule">攻擊：</p>
+<p class="rule">天生武器： 5L 爪子，適合擒抱，擁有<span class="tref" data-t="破甲" data-v="5" role="button" tabindex="0">破甲 5</span>【 9 加骰】特性</p>
+<p class="rule">天生武器： 8L 牙齒，擁有<span class="tref" data-t="破甲" data-v="8" role="button" tabindex="0">破甲 8</span>【 9 加骰】特性</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 10 點，擁有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>， DR10/ 魔法</p>
+<p class="rule">特性：</p>
+<p class="rule">死光：小丑的本體可以召喚一個小丑的幻象，在擊敗小丑幻想之前，你無法發現本體，這是一個 C 級的幻覺效果，幻覺被消滅後，可以花費 1 點意志和 10 分鐘進行重生</p>
+<p class="rule">吞食：其每小時可以吞食掉體積 1 的人類肉量，吞食的人類必須處於無助的情況下，若其完整喫掉一個目標，則小丑本體（蜘蛛 ) 全部屬性 +1 ，無限疊加 .</p>
+<p class="rule">小丑幻覺</p>
+<p class="rule">力量 4 敏捷 4 耐力 - 智力 2 
+ 感知 6 決心 4 風度 6 
+ 操控 6 沉着 4</p>
+<p class="rule">運動： 3</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏： 3 （噬咬）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 5</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達： 5</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 5</p>
+<p class="rule">脅迫： 5</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際： 5</p>
+<p class="rule">躲藏： 3</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾： 5</p>
+<p class="rule">求生： 3 （追蹤）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">幻覺：非真實生物，不死生物，靈體</p>
+<p class="rule">生命： 15</p>
+<p class="rule">體型： 5</p>
+<p class="rule">意志： 8</p>
+<p class="rule">先攻： 8</p>
+<p class="rule">速度： 13</p>
+<p class="rule">攻擊：</p>
+<p class="rule">天生武器： 3L 牙齒</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 10 點，擁有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>， DR10/ 魔法</p>
+<p class="rule">特性：</p>
+<p class="rule">死靈：獲得靈體生物特性。由於其沒有耐力值，所以針對耐力值的效果，如需強韌對抗的效果全部免疫，由於其本身爲幻覺，所以其免疫任何心靈效果。。</p>
+<p class="rule">說服：小丑可以以一個標準動作對一個目標施展幻覺，以操控 + 說服進行檢定，對抗目標的決心 + 感受，若成功，目標受到 1 點魅惑點數，當魅惑點數積累到目標意志時，目標徹底陷入幻覺，身體則視爲無助，可被小丑帶走。</p>
+<p class="rule">瞬移：小丑以一個移動動作，可以在其敏感範圍內進行瞬間移動。</p>
+<p class="rule">地獄領主 SS 級怪物 
+出自《養鬼喫人》 BOSS 級</p>
+<p class="rule">力量 31 敏捷 26 耐力 26 智力 26 
+ 感知 26 決心 26 風度 26 
+ 操控 26 沉着 26</p>
+<p class="rule">運動： 15 （全專業）</p>
+<p class="rule">學識： 15 （全專業）</p>
+<p class="rule">馴獸： 15 （全專業）</p>
+<p class="rule">肉搏： 15 （全專業）</p>
+<p class="rule">電腦： 15 （全專業）</p>
+<p class="rule">感受： 15 （全專業）</p>
+<p class="rule">駕駛： 15 （全專業）</p>
+<p class="rule">手藝： 15 （全專業）</p>
+<p class="rule">表達： 15 （全專業）</p>
+<p class="rule">槍械： 15 （全專業）</p>
+<p class="rule">調查： 15 （全專業）</p>
+<p class="rule">脅迫： 15 （全專業）</p>
+<p class="rule">盜竊： 15 （全專業）</p>
+<p class="rule">醫學： 15 （全專業）</p>
+<p class="rule">交際： 15 （全專業）</p>
+<p class="rule">躲藏： 15 （全專業）</p>
+<p class="rule">神祕學： 15 （全專業）</p>
+<p class="rule">掩飾： 15 （全專業）</p>
+<p class="rule">求生： 15 （全專業）</p>
+<p class="rule">政治： 15 （全專業）</p>
+<p class="rule">白刃： 15 （全專業）</p>
+<p class="rule">科學： 15 （全專業）</p>
+<p class="rule">弓箭： 15 （全專業）</p>
+<p class="rule">專長：警覺 3 ，鋼鐵意志 5 ，精通先攻 
+3 ，健步如飛 3</p>
+<p class="rule">S 級 BOSS 模板，黑暗生物，</p>
+<p class="rule">生命： 51</p>
+<p class="rule">體型： 15</p>
+<p class="rule">意志： 62</p>
+<p class="rule">先攻： 62</p>
+<p class="rule">速度： 72 ，可以以陸地速度五倍完美飛行</p>
+<p class="rule">攻擊：</p>
+<p class="rule">天生武器： 30L 爪子，擁有<span class="tref" data-t="破甲" data-v="24" role="button" tabindex="0">破甲 24</span><span class="tref" data-t="破魔" data-v="24" role="button" tabindex="0">破魔 24</span><span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>【黑暗】<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>【 8 加骰】特性。每次攻擊額外造成相當於風度附加成功的褻瀆惡性傷害，如果對方沒有任何以神祕學作爲檢定的魔法防護，則視爲攻擊防禦爲 0 的目標，同時其攻擊無視 5 點 
+DR 和 5 點傷害吸收</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 45 點，擁有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span><span class="tref" data-t="防能量武器" data-v="" role="button" tabindex="0">防能量武器</span>特性， 30DR/ 魔法， 20DR/ 神聖， 15DR/- ，再生 15 ，全傷害吸收 10 點，全能量抗力 20 點，免疫火焰，毒素傷害。閃避防禦減少 5 點，這會讓閃避防禦降低到 0 以下，但是無論如何，這不會使你的防禦降低到 0 以下</p>
+<p class="rule">特性：</p>
+<p class="rule">地獄而來：地獄領主是地獄之王，獲得相當於風度的褻瀆加值在攻擊、防禦、三豁免以及對抗性檢定上；獲得相當於智力的洞察加值在攻擊、防禦、三豁免及對抗性檢定上，如果他在自己的位面中戰鬥，則再額外獲得 30 的環境加值在上述檢定中。</p>
+<p class="rule">黑暗視覺：地獄領主獲得黑暗視覺。</p>
+<p class="rule">真知術：地獄領主獲得真知術。</p>
+<p class="rule">死靈掌握：地獄領主可以以一個整輪動作，復活自己敏感範圍內所有已死目標成爲不死生物，復活後的不死生物失去心智系屬性以及技能和社交系屬性以及技能，其他保留生前能力。</p>
+<p class="rule">施法者：地獄領主是 S 級施法者。你可以再爲其選擇 2 個 S 級通用法術來使用，一個 S 級可以轉化爲 
+2 個 
+A 級法術，依次類推，並且其已經學會解除魔法，火球術以及隱身術，並且升階爲 S 級，同時其施法檢定 8 加骰。</p>
+<p class="rule">心靈感應：地域領主可以與模糊視距內的任意目標進行心靈感應，與地獄領主進行意志對抗成功的目標可以免疫該項能力。</p>
+<p class="rule">樹妖 C 級怪物 
+出自《鬼玩人》</p>
+<p class="rule">力量 11 敏捷 6 耐力 11 智力 4 
+ 感知 6 決心 6 風度 6 
+ 操控 1 沉着 6</p>
+<p class="rule">運動： 5 （自我保護）</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏： 5 （擒抱）</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受：</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 5 （搜索）</p>
+<p class="rule">脅迫：</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏：</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 5 （強韌 追蹤）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：死硬 5 ，健步如飛 3 ，精通先攻 3 ，警覺 3 ，忍耐力 3 ，強健背肌 2</p>
+<p class="rule">植物生物</p>
+<p class="rule">生命： 34</p>
+<p class="rule">體型： 20</p>
+<p class="rule">意志： 20</p>
+<p class="rule">先攻： 14</p>
+<p class="rule">速度： 49</p>
+<p class="rule">攻擊：</p>
+<p class="rule">天生武器： 12L 天生武器，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="破甲" data-v="4" role="button" tabindex="0">破甲 4</span>【 9 加骰】特性</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 19 點，擁有<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>【防能量傷害】特性，硬度 8 ， DR5/- ，閃避防禦減少 7 點，這會讓閃避防禦降低到 
+0 以下，但是無論如何，這不會使你的防禦降低到 0 以下。</p>
+<p class="rule">特性：</p>
+<p class="rule">火焰易傷：樹妖受到火焰傷害時，該火焰傷害無視硬度，並且翻倍。</p>
+<p class="rule">緊勒：當樹妖壓制一個目標時，每回合可以自動對其造成相當於樹妖體積一半的嚴重物理傷害。</p>
+<p class="rule">改變地形：其可以改變附近的森林地形，若有目標在森林中試圖移動或者到達某個目標區域，則目標的追蹤，搜索檢定失去其風度值的成功。</p>
+<p class="rule">森林惡鬼：其免疫森林造成的困難地形，並且其在森林中，攻擊，防禦，以及對抗檢定獲得 4DP 環境加值。</p>
+<p class="rule">===========================================================================================================
+ 稻草人 
+B 級怪物出自《稻草人的黑夜》 BOSS 模板</p>
+<p class="rule">力量 16 敏捷 11 耐力 - 智力 6 
+ 感知 11 決心 6 風度 6 
+ 操控 6 沉着 6</p>
+<p class="rule">運動： 10 （自我保護，平衡感）</p>
+<p class="rule">學識：</p>
+<p class="rule">馴獸：</p>
+<p class="rule">肉搏： 10</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受：</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 10 （搜索）</p>
+<p class="rule">脅迫：</p>
+<p class="rule">盜竊：</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際：</p>
+<p class="rule">躲藏：</p>
+<p class="rule">神祕學：</p>
+<p class="rule">掩飾：</p>
+<p class="rule">求生： 10 （強韌 追蹤）</p>
+<p class="rule">政治：</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學：</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：健步如飛 3 ，精通先攻 3 ，警覺 3</p>
+<p class="rule">B 級 BOSS 模板</p>
+<p class="rule">生命： 34</p>
+<p class="rule">體型： 6</p>
+<p class="rule">意志： 14</p>
+<p class="rule">先攻： 23</p>
+<p class="rule">速度： 38 米</p>
+<p class="rule">攻擊：</p>
+<p class="rule">天生武器： 12L 天生武器，擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>【黑暗】特性，稻草人的攻擊無視你的基礎防禦以及閃避防禦。</p>
+<p class="rule">防禦：</p>
+<p class="rule">天生防禦： 14 點， DR5/- ， 4 點快速醫療</p>
+<p class="rule">特性：</p>
+<p class="rule">構裝體：獲得構裝體特性。</p>
+<p class="rule">神出鬼沒：當稻草人不在你的敏感範圍且你處於他的模糊範圍內時，其可以以一個移動動作立即移動到你的面前。</p>
+<p class="rule">稻草：免疫普通物理攻擊，只有帶有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>或者<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>或者<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，以及能量武器可以對其造成傷害。</p>
+<p class="rule">火焰易傷：稻草人受到火焰傷害時，該火焰傷害無視硬度，並且翻倍。</p>
+<p class="rule">復仇：任何對稻草人造成任何不良點數，傷害等一系列負面效果時，針對該目標，稻草人的全部檢定獲得對應點數（傷害）的無名加值，持續一場恐怖片。</p>
+<p class="rule">以稻草人作爲模板，可以修改爲雪人，出自《白色殺機》</p>
+<p class="rule">所有數據皆與稻草人相同，除了以下部分：</p>
+<p class="rule">特性：</p>
+<p class="rule">移除復仇特性，獲得寒霜特性。</p>
+<p class="rule">寒霜：雪人的每次攻擊無論是否名字都會額外造成 5 點寒冷傷害，目標若受到 1 點寒冷傷害，則受到等額的凍結點數，無法豁免，並且該點數無限疊加，持續一場影片。</p>
+<p class="rule">蛇母</p>
+<p class="rule">力量 6 敏捷 11 耐力 6 智力 16 
+ 感知 16 決心 11 風度 11 
+ 操控 6 沉着 6</p>
+<p class="rule">運動： 5 （平衡感 自我保護）</p>
+<p class="rule">學識： 3 （歷史 地理）</p>
+<p class="rule">馴獸： 3 （蛇）</p>
+<p class="rule">肉搏： 5</p>
+<p class="rule">電腦：</p>
+<p class="rule">感受： 1</p>
+<p class="rule">駕駛：</p>
+<p class="rule">手藝：</p>
+<p class="rule">表達：</p>
+<p class="rule">槍械：</p>
+<p class="rule">調查： 3</p>
+<p class="rule">脅迫： 10 （威嚇）</p>
+<p class="rule">盜竊： 3</p>
+<p class="rule">醫學：</p>
+<p class="rule">交際： 1</p>
+<p class="rule">躲藏： 5 （潛行 躲藏）</p>
+<p class="rule">神祕學： 10 （死靈 變化 附魔）</p>
+<p class="rule">掩飾： 1</p>
+<p class="rule">求生： 5 （追蹤 野外求生 強韌）</p>
+<p class="rule">政治： 3</p>
+<p class="rule">白刃：</p>
+<p class="rule">科學： 3</p>
+<p class="rule">弓箭：</p>
+<p class="rule">專長：施法天才 2 
+ 健步如飛 3 警覺 3 精通先攻 3 
+ 傾城之貌 5 洞察人心 2 魔鬼律師 2</p>
+<p class="rule">B 級 BOSS 模板，植物特性</p>
+<p class="rule">體積： 7</p>
+<p class="rule">生命： 15</p>
+<p class="rule">意志： 21</p>
+<p class="rule">先攻： 23</p>
+<p class="rule">速度： 29 米</p>
+<p class="rule">防禦能力：</p>
+<p class="rule">天生防禦： 8 點，<span class="tref" data-t="防彈" data-v="" role="button" tabindex="0">防彈</span>，全能量抗力 2 點， DR2/ 精金</p>
+<p class="rule">特性：</p>
+<p class="rule">羣蛇之母：蛇母可以與自己敏感範圍內的所有蛇類進行心靈鏈接，並且下令。</p>
+<p class="rule">植物之軀：蛇母擁有 4 個植物生成的爪子，蛇母每回合可以以一個標準動作控制一個爪子，整輪動作控制兩個爪子，全回合動作控制三個爪子，每個爪子擁有力量 12 ，肉搏 8 （肉搏全專業）以及 20 點生命值，擒抱後每回合開始時對目標造成 3 點耐力傷害，無豁免，可疊加，這是一個 C 級超自然毒素，攻擊爪子等於攻擊蛇母，承受特定部位 5 的減值，若爪子死亡則蛇母失去該爪子。</p>
+<p class="rule">操控磁場：若蛇母處於在腳下的熔岩喉管被破壞之前視爲擁有一個 DR10 全能量吸收 5 的護盾</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

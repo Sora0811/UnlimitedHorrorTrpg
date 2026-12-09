@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>屬性概述 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/建立人物卡來參與遊戲/屬性概述</div>
+
+
+<p class="rule">屬性概述：</p>
+<p class="rule">屬性代表了人物自身具有的能力，這些能力基於天生，並且可以後天鍛鍊，或者用來自主神空間的各項資源進行強化。任何正常人的每一項屬性值都至少爲 1 。</p>
+<p class="rule">人物的絕大多數判定都需要依據自身的屬性，因此屬性就相當於人物的主動能力和行爲的可能性，並且有時也等同於你保持自身不被幹擾或侵害的能力。若人物擁有某種超自然的本質或特性，屬性也可能以超自然的形式發生作用。</p>
+<p class="rule">屬性值表示人物在這一方面的能力如何。一般而言，屬性值 2 是現代人類的平均水準，而屬性值 5 差不多是正常人類所能達到的極限。從屬性值 6 開始，角色獲得了超越凡人的力量，達到了傳說中英雄們的水準，而屬性超過 15 的人則踏入了半神的領域，超過 25 之後，在凡人眼中他們就是神祗一般的存在了。</p>
+<p class="rule">九個屬性被歸類爲生理、心智、互動 3 大類：</p>
+<p class="rule">生理屬性</p>
+<p class="rule">力量</p>
+<p class="rule">敏捷</p>
+<p class="rule">耐力</p>
+<p class="rule">心智屬性</p>
+<p class="rule">智力</p>
+<p class="rule">感知</p>
+<p class="rule">決心</p>
+<p class="rule">互動屬性</p>
+<p class="rule">風度</p>
+<p class="rule">操控</p>
+<p class="rule">沉着</p>
+<p class="rule">屬性概念：</p>
+<p class="rule">力量：</p>
+<p class="rule">推拉物體、舉起重物等的相關屬性，包括了爆發力和負重能力，因此也影響奔走或揮動物體的速度、擊打時所能造成的傷害程度。</p>
+<p class="rule">任何能夠對物體施加物理作用的存在都擁有力量值。</p>
+<p class="rule">由於大多數物品都未設定重量作爲數據，因此規則並不建議以負重來限制玩家可攜帶的物品數量，如有需要，可參照裝備與裝備位中攜帶物品一節考慮其攜帶上限。</p>
+<p class="rule">敏捷：</p>
+<p class="rule">全身的協調能力、動作的精確性和靈活性、反應神經等，快速有效運動身體的能力。</p>
+<p class="rule">任何能夠活動和移動的物體都擁有敏捷值。</p>
+<p class="rule">耐力：</p>
+<p class="rule">身體的健康程度和抵抗力、新陳代謝的活躍度等，抵擋傷病的能力。</p>
+<p class="rule">任何活着的東西都擁有耐力值。</p>
+<p class="rule">智力：</p>
+<p class="rule">邏輯思維的能力、計算能力、分析能力和記憶力等，有時也代表了人物對超自然能量的分配和控制。</p>
+<p class="rule">任何能夠理解語言並且能進行分析和推理的存在都擁有智力值。</p>
+<p class="rule">感知：</p>
+<p class="rule">留意環境並查覺變化的能力，洞察力、直覺、快速分辨細節的能力。這一屬性代表人物的注意力和對信息的分辨能力，因此近視眼不一定感知就低。</p>
+<p class="rule">任何能夠感知外界的存在都擁有感知值。</p>
+<p class="rule">決心：</p>
+<p class="rule">人物果敢的決斷力和決定的堅定程度，也代表了人物頑固的程度。在超自然意義上，代表了人物的精神的強度。</p>
+<p class="rule">任何能夠有目的行動的存在都擁有決心值。</p>
+<p class="rule">風度：</p>
+<p class="rule">人物的氣質、風度和存在感，不由地引起旁人興趣的能力。在超自然意義上，也代表了人物在多大程度上超脫了自然本質。雖然與相貌有關，但數值高並不意味着長得帥或美麗，數值低也不一定是醜八怪。</p>
+<p class="rule">任何能夠將自己與環境區分開的存在都擁有風度值。</p>
+<p class="rule">操控：</p>
+<p class="rule">影響他人的能力，言行的感染力，煽動別人、讓別人依你的想法行事的能力。</p>
+<p class="rule">任何能夠表達自己意願的存在都擁有操控值。任何操控值達到 2 或更高的個體，都應該具有某種明確、主動、自覺表達自己意圖的手段，如語言。</p>
+<p class="rule">沉着：</p>
+<p class="rule">鎮定自若的能力，頭腦的反應速度，在壓力下或緊急情況下保持冷靜的能力。在超自然意義上，代表了人物心智的活力。</p>
+<p class="rule">任何有意願應對外界刺激的存在都擁有沉着值。</p>
+<p class="rule">屬性值爲 0</p>
+<p class="rule">屬性值降低代表人物在某些方面受到了損傷，可能是身體，也可能是精神或靈魂。若屬性值降爲 0 ，則人物會失去自主行動力 ―― 在遊戲進行中，玩家失去了對人物的控制權。</p>
+<p class="rule">力量爲 0 的人物不能移動，無法承受自身的重量也無法移動肢體。他將會倒在地上。</p>
+<p class="rule">敏捷爲 0 的人物不能活動，關節僵死。若他的姿勢恰當，他會僵硬無助地站着或蹲着，否則他會倒地。</p>
+<p class="rule">耐力爲 0 的人物會直接死亡。</p>
+<p class="rule">智力爲 0 的人物失去自主行動能力，會依原始本能行動，不記得任何東西也無法使用任何技能（除了移動身體和逃避危險）。</p>
+<p class="rule">感知爲 0 的人物失去對現實的感應，陷入無法醒來的迷夢。</p>
+<p class="rule">決心爲 0 的人物失去行爲能力，只會漫無目地的呆坐或徘徊，無法使用任何技能並失去對現實的反應（包括對危險的反應）。</p>
+<p class="rule">風度爲 0 的人物失去意識。</p>
+<p class="rule">操控爲 0 的人物會完全精神失常並瘋狂，無法進行任何可理解或有意義的行爲。</p>
+<p class="rule">沉着爲 0 的人物失去行爲能力和自制力，完全精神失常，不做任何行動且失去對現實的反應。</p>
+<p class="rule">空屬性</p>
+<p class="rule">有些存在天生沒有某些屬性，這稱爲空屬性。空屬性的存在無法進行相關判定，也不會受到屬性降低的效果，針對該屬性進行的豁免檢定其直接免疫。</p>
+<p class="rule">以下是空屬性的一些範例：</p>
+<p class="rule">普通的物品沒有任何屬性。機械裝置擁有力量值，其敏捷值取決於操縱者的敏捷或技能。預編程和可以自行工作的電腦等設備擁有智力值。</p>
+<p class="rule">機械沒有耐力值，所以機械不會中毒，對於強韌豁免檢定其直接免疫。</p>
+<p class="rule">生化危機中的大部分殭屍，喪屍沒有智力值，它們沒有理解語言和進行邏輯思維的能力，所以這些殭屍，喪屍針對心智打擊是免疫的。</p>
+<p class="rule">普通的植物只有耐力值。它們同時擁有硬度值，但生命值依耐力值而決定。某些超自然的植物可能擁有其他屬性。</p>
+<p class="rule">無法影響現世的靈體和虛體沒有力量值。</p>
+<p class="rule">傳奇屬性</p>
+<p class="rule">在那些超自然力量潛伏在暗流中的世界裏，對於普通人們而言， 5 的屬性在大多數時候已經是極限；但對於生活在裏世界的強者而言，屬性達到 5 只是一個起步；而在那些有巨龍翱翔，惡魔和天使在大地上廝殺的世界，也許普通戰士的屬性就已經超過了 5 ，而頂尖強者更是達到了不可思議的地步，在凡人眼中，他們跟神祗已經沒有太大差異。</p>
+<p class="rule">當你的力量每次突破極限時，都會得到一些超凡的力量，這就是傳奇屬性。</p>
+<p class="rule">當角色的屬性（包括永久加值和臨時加值）增加到 6 點的時候，自動獲得 1 點傳奇屬性，之後每增加 5 點屬性（ 11 ， 16 ， 21 ， 26 ， 31 ，以此類推）就可以獲得 1 點傳奇屬性。</p>
+<p class="rule">每一點傳奇屬性會增加相關屬性判定時的附加成功數，但它不會直接增加你的判定 DP 。增加的附加成功數見列表。注意，隨附加成功數而提供的列表，若沒有特殊說明，每級都是替換而不是累加。</p>
+<p class="rule">並且每一點傳奇屬性會帶來給你額外的效果。</p>
+<p class="rule">牢記：傳奇屬性 n= （屬性 -1 ） /5 ，小數點後捨去。</p>
+<p class="rule">傳奇力量</p>
+<p class="rule">傳奇力量通用效果：在力量相關的檢定上獲得 n 個附加成功，人物獲得額外 500*2^(n-1) 公斤的負重，基礎投擲距離 n+1 倍，進行力量相關的檢定時 獲得 nDP 加值，以力量進行攻擊時，你的傷害上限提升 n(n+1)/2 。</p>
+<details class="ex"><summary>範例 1　<span class="pv"></span></summary><div class="exbody"></div></details>
+<p class="rule">1 點：在力量相關的檢定上獲得 1 個附加成功，人物的負重增加 500 公斤，基礎投擲距離 2 倍，進行力量相關的檢定時獲得 1DP完美 加值，以力量進行攻擊時，你的傷害上限提升 1 。</p>
+<p class="rule">2 點：在力量相關的檢定上獲得 2 個附加成功，人物的負重增加 1000 公斤，基礎投擲距離 3 倍，進行力量相關的檢定時獲得 2DP完美 加值，以力量進行攻擊時，你的傷害上限再提升 2 ，即共計提升（ 1+2= ） 3 。</p>
+<p class="rule">3 點：在力量相關的檢定上獲得 3 個附加成功，人物的負重增加 2000 公斤，基礎投擲距離 4 倍，進行力量相關的檢定時獲得 3DP完美 加值，以力量進行攻擊時，你的傷害上限再提升 3 ，即共計提升（ 1+2+3= ） 6 。</p>
+<p class="rule">4 點：在力量相關的檢定上獲得 4 個附加成功，人物的負重增加 4000 公斤，基礎投擲距離 5 倍，進行力量相關的檢定時獲得 4DP完美 加值，以力量進行攻擊時，你的傷害上限再提升 4 ，即共計提升（ 1+2+3+4= ） 10 。</p>
+<p class="rule">5 點：在力量相關的檢定上獲得 5 個附加成功，人物的負重增加 8000 公斤，基礎投擲距離 6 倍，進行力量相關的檢定時獲得 5DP完美 加值，以力量進行攻擊時，你的傷害上限再提升 5 ，即共計提升（ 1+2+3+4+5= ） 15 。</p>
+<p class="rule">以此類推。</p>
+<p class="rule">傳奇敏捷</p>
+<p class="rule">傳奇敏捷通用效果：在敏捷相關的檢定上獲得 n 個附加成功，獲得 n 點防禦附加成功，閃避防禦增加 n ，基礎移動速度提高 3n 米，在判斷基礎速度翻倍的時候，這個加值加在翻倍之前。</p>
+<details class="ex"><summary>範例 2　<span class="pv"></span></summary><div class="exbody"></div></details>
+<p class="rule">1 點：在敏捷相關的檢定上獲得 1 個附加成功，獲得 1 點防禦附加成功，閃避防禦增加 1 ，基礎移動速度提 高 3 米，在判斷基礎速度翻倍的時候，這個加值加在翻倍之前。</p>
+<p class="rule">2 點：在敏捷相關的檢定上獲得 2 個附加成功，獲得 2 點防禦附加成功，閃避防禦增加 2 ，基礎移動速度提高 6 米 ，在判斷基礎速度翻倍的時候，這個加值加在翻倍之前 。</p>
+<p class="rule">3 點：在敏捷相關的檢定上獲得 3 個附加成功，獲得 3 點防禦附加成功，閃避防禦增加 3 ，基礎移動速度提高 9 米 ，在判斷基礎速度翻倍的時候，這個加值加在翻倍之前 。</p>
+<p class="rule">4 點：在敏捷相關的檢定上獲得 4 個附加成功，獲得 4 點防禦附加成功，閃避防禦增加 4 ，基礎移動速度提高 12 米 ，在判斷基礎速度翻倍的時候，這個加值加在翻倍之前 。</p>
+<p class="rule">5 點：在敏捷相關的檢定上獲得 5 個附加成功，獲得 5 點防禦附加成功，閃避防禦增加 5 ，基礎移動速度提高 15 米 ，在判斷基礎速度翻倍的時候，這個加值加在翻倍之前 。</p>
+<p class="rule">以此類推。</p>
+<p class="rule">傳奇耐力</p>
+<p class="rule">傳奇耐力通用效果：在耐力相關的檢定上獲得 n 個附加成功，生命值額外增加 n(n+1)/2 點，角色可以 2^(n-1) 周不喫不喝不睡，屏息時間 2^n 倍。</p>
+<details class="ex"><summary>範例 3　<span class="pv"></span></summary><div class="exbody"></div></details>
+<p class="rule">1 點：在耐力相關的檢定上獲得 1 個附加成功，生命值額外增加 1 點，角色可以 1 周不喫不喝不睡。屏息時間 2 倍。</p>
+<p class="rule">2 點：在耐力相關的檢定上獲得 2 個附加成功，生命值再外增加 2 點，即總計額外增加（ 1+2= ） 3 點，角色可以 2 周不喫不喝不睡。屏息時間 4 倍。</p>
+<p class="rule">3 點：在耐力相關的檢定上獲得 3 個附加成功，生命值再外增加 3 點，即總計額外增加（ 1+2+3= ） 6 點，角色可以 4 周不喫不喝不睡。屏息時間 8 倍。</p>
+<p class="rule">4 點：在耐力相關的檢定上獲得 4 個附加成功，生命值再額外增加 4 點，即總計額外增加（ 1+2+3+4= ） 10 點，角色可以 8 周不喫不喝不睡。屏息時間 12 倍。</p>
+<p class="rule">5 點：在耐力相關的檢定上獲得 5 個附加成功，生命值再額外增加 5 點，即總計額外增加（ 1+2+3+4+5= ） 15 點，角色可以 16 周不喫不喝不睡。屏息時間 32 倍。</p>
+<p class="rule">以此類推。</p>
+<p class="rule">傳奇智力</p>
+<p class="rule">傳奇智力通用效果：在智力相關的檢定上獲得 n 個附加成功。在每次影片結束結算經驗時，你根據本場恐怖片中你最低的傳奇智力數獲得額外的 3*n 點經驗紅利，任何情況下，紅利無法產生紅利。可以使人物將 n 種語言提升 1 級。</p>
+<details class="ex"><summary>範例 4　<span class="pv"></span></summary><div class="exbody"></div></details>
+<p class="rule">1 點：在智力相關的檢定上獲得 1 個附加成功。在每次影片結束結算經驗時，可以得到額外的 3 點經驗紅利，任何情況下，紅利無法產生紅利。可以使人物將一種語言提升 1 級。</p>
+<p class="rule">2 點：在智力相關的檢定上獲得 2 個附加成功。在每次影片結束結算經驗時，可以得到額外的 6 點經驗紅利，任何情況下，紅利無法產生紅利。可以再使人物將一種語言提升 1 級。</p>
+<p class="rule">3 點：在智力相關的檢定上獲得 3 個附加成功。在每次影片結束結算經驗時，可以得到額外的 9 點經驗紅利，任何情況下，紅利無法產生紅利。可以再使人物將一種語言提升 1 級。</p>
+<p class="rule">4 點：在智力相關的檢定上獲得 4 個附加成功。在每次影片結束結算經驗時，可以得到額外的 12 點經驗紅利，任何情況下，紅利無法產生紅利。可以再使人物將一種語言提升 1 級。</p>
+<p class="rule">5 點：在智力相關的檢定上獲得 5 個附加成功。在每次影片結束結算經驗時，可以得到額外的 15 點 經驗紅利，任何情況下，紅利無法產生紅利。可以再使人物將一種語言提升 1 級。</p>
+<p class="rule">以此類推。</p>
+<p class="rule">注：傳奇智力提供的額外經驗不往前追溯，在製作人物卡時也不會因爲高智力而讓你得到額外的經驗。</p>
+<p class="rule">傳奇感知</p>
+<p class="rule">傳奇感知通用效果：在感知相關的檢定上獲得 n 個附加成功，獲得 n 點防禦附加成功，獲得可以疊加的 n 點洞察防禦，可以和其它來源的洞察加值疊加，基礎敏感範圍增加 20n 米。</p>
+<details class="ex"><summary>範例 5　<span class="pv"></span></summary><div class="exbody"></div></details>
+<p class="rule">1 點：在感知相關的檢定上獲得 1 個附加成功，獲得 1 點防禦附加成功，獲得可以疊加的 1 點洞察防禦，可以和其他來源的洞察加值疊加，基礎敏感範圍增加 20 米。</p>
+<p class="rule">2 點：在感知相關的檢定上獲得 2 個附加成功，獲得 2 點防禦附加成功，獲得可以疊加的 2 點洞察防禦，可以和其他來源的洞察加值疊加，基礎敏感範圍增加 40 米。</p>
+<p class="rule">3 點：在感知相關的檢定上獲得 3 個附加成功，獲得 3 點防禦附加成功，獲得可以疊加的 3 點洞察防禦，可以和其他來源的洞察加值疊加，基礎敏感範圍增加 60 米。</p>
+<p class="rule">4 點：在感知相關的檢定上獲得 4 個附加成功，獲得 4 點防禦附加成功，獲得可以疊加的 4 點洞察防禦，可以和其他來源的洞察加值疊加，基礎敏感範圍增加 80 米。</p>
+<p class="rule">5 點：在感知相關的檢定上獲得 5 個附加成功，獲得 5 點防禦附加成功，獲得可以疊加的 5 點洞察防禦，可以和其他來源的洞察加值疊加，基礎敏感範圍增加 100 米。</p>
+<p class="rule">以此類推。</p>
+<p class="rule">傳奇決心</p>
+<p class="rule">傳奇決心通用效果：在決心相關的檢定上獲得 n 個附加成功，意志值提升 n ，意志檢定獲得 nDP 加值。</p>
+<details class="ex"><summary>範例 6　<span class="pv"></span></summary><div class="exbody"></div></details>
+<p class="rule">1 點：在決心相關的檢定上獲得 1 個附加成功，意志值提升 1 ，意志檢定 獲得 1DP 加值 。</p>
+<p class="rule">2 點：在決心相關的檢定上獲得 2 個附加成功，意志值 提升 2 ，意志檢定 獲得 2DP 加值 。</p>
+<p class="rule">3 點：在決心相關的檢定上獲得 3 個附加成功，意志值 提升 3 ，意志檢定 獲得 3DP 加值 。</p>
+<p class="rule">4 點：在決心相關的檢定上獲得 4 個附加成功，意志值 提升 4 ，意志檢定 獲得 4DP 加值 。</p>
+<p class="rule">5 點：在決心相關的檢定上獲得 5 個附加成功，意志值 提升 5 ，意志檢定 獲得 5DP 加值 。</p>
+<p class="rule">以此類推。</p>
+<p class="rule">傳奇風度</p>
+<p class="rule">傳奇風度通用效果：在風度相關的檢定上獲得 n 個附加成功，角色在進行基因鎖解鎖檢定或任何機運骰檢定時，在檢定結果上 +n ，但是這不會讓你獲得機運骰的加骰。</p>
+<details class="ex"><summary>範例 7　<span class="pv"></span></summary><div class="exbody"></div></details>
+<p class="rule">1 點：在風度相關的檢定上獲得 1 個附加成功，角色在進行基因鎖解鎖檢定或任何機運骰檢定時在檢定結果上 +1 ，但是這不會讓你獲得機運骰的加骰 。</p>
+<p class="rule">2 點：在風度相關的檢定上獲得 2 個附加成功，角色在進行基因鎖解鎖檢定或任何機運骰檢定時在檢定結果上 +2 ，但是這不會讓你獲得機運骰的加骰。</p>
+<p class="rule">3 點：在風度相關的檢定上獲得 3 個附加成功，角色在進行基因鎖解鎖檢定或任何機運骰檢定時在檢定結果上 +3 ，但是這不會讓你獲得機運骰的加骰。</p>
+<p class="rule">4 點：在風度相關的檢定上獲得 4 個附加成功，角色在進行基因鎖解鎖檢定或任何機運骰檢定時在檢定結果上 +4 ，但是這不會讓你獲得機運骰的加骰。</p>
+<p class="rule">5 點：在風度相關的檢定上獲得 5 個附加成功，角色在進行基因鎖解鎖檢定或任何機運骰檢定時在檢定結果上 +5 ，但是這不會讓你獲得機運骰的加骰。</p>
+<p class="rule">以此類推。</p>
+<p class="rule">傳奇操控</p>
+<p class="rule">傳奇操控通用效果：在操控相關的檢定上獲得 n 個附加成功，角色每部電影獲得 n 次重骰機會，可以在投骰結束後對結果不滿意再使用，取較好的結果。</p>
+<details class="ex"><summary>範例 8　<span class="pv"></span></summary><div class="exbody"></div></details>
+<p class="rule">1 點：在操控相關的檢定上獲得 1 個附加成功，角色每部影片獲得 1 次重骰機會， 可以在投骰結束後對結果不滿意再使用， 取較好的結果。</p>
+<p class="rule">2 點：在操控相關的檢定上獲得 2 個附加成功，角色每部影片獲得 2 次重骰機會， 可以在投骰結束後對結果不滿意再使用， 取較好的結果。</p>
+<p class="rule">3 點：在操控相關的檢定上獲得 3 個附加成功，角色每部影片獲得 3 次重骰機會， 可以在投骰結束後對結果不滿意再使用， 取較好的結果。</p>
+<p class="rule">4 點：在操控相關的檢定上獲得 4 個附加成功，角色每部影片獲得 4 次重骰機會， 可以在投骰結束後對結果不滿意再使用， 取較好的結果。</p>
+<p class="rule">5 點：在操控相關的檢定上獲得 5 個附加成功，角色每部影片獲得 5 次重骰機會， 可以在投骰結束後對結果不滿意再使用， 取較好的結果。</p>
+<p class="rule">以此類推。</p>
+<p class="rule">傳奇沉着</p>
+<p class="rule">傳奇沉着通用效果：在沉着相關的檢定上獲得 n 個附加成功，意志值提升 n ，先攻提升 n 。</p>
+<details class="ex"><summary>範例 9　<span class="pv"></span></summary><div class="exbody"></div></details>
+<p class="rule">1 點：在沉着相關的檢定上獲得 1 個附加成功，意志值 提升 1 ，先攻 提升 1 。</p>
+<p class="rule">2 點：在沉着相關的檢定上獲得 2 個附加成功，意志值 提升 2 ，先攻 提升 2 。</p>
+<p class="rule">3 點：在沉着相關的檢定上獲得 3 個附加成功，意志值 提升 3 ，先攻 提升 3 。</p>
+<p class="rule">4 點：在沉着相關的檢定上獲得 4 個附加成功，意志值 提升 4 ，先攻 提升 4 。</p>
+<p class="rule">5 點：在沉着相關的檢定上獲得 5 個附加成功，意志值 提升 5 ，先攻 提升 5 。</p>
+<p class="rule">以此類推。</p>
+<p class="rule">屬性值的增減</p>
+<p class="rule">永久性的增加某項屬性</p>
+<p class="rule">通常而言，永久增加某項屬性有三種辦法：</p>
+<p class="rule">1 ） 兌換某個提供永久屬性加值的能力。</p>
+<p class="rule">2 ） 用獎勵點數兌換屬性，屬性提升 1 點的價格爲當前屬性值 *200 分，因此將力量從 1 提升到 5 需要 200+400+600+800=2000 分，這種情況下提升的屬性稱之爲基礎屬性。</p>
+<p class="rule">3 ） 用經驗值兌換屬性，屬性提升 1 點的價格爲當前屬性值 *4XP ，因此將力量從 1 提升到 5 需要 4+8+12+16=40 XP，這種情況下提升的屬性稱之爲基礎屬性 。</p>
+<p class="rule">4） 當你將一個基礎屬性從 0 買至 1 時，花費的價格與從 1 買到 2 的價格相同。</p>
+<p class="rule">特殊的，在使用分數和經驗兌換屬性時，不計算購買的能力，受到的屬性傷害，只計算屬性基礎值進行購買。</p>
+<details class="ex"><summary>範例 10　<span class="pv">當你擁有 4 點基礎力量和 2 點力量內在加值時…</span></summary><div class="exbody">當你擁有 4 點基礎力量和 2 點力量內在加值時，你在購買時，所花費的分數爲 800 分，而非 1200 分。若你購買則你的力量變爲 5 點基礎力量和 2 點力量內在加值，總計爲 7 點力量。</div></details>
+<details class="ex"><summary>範例 11　<span class="pv">當你擁有 4 點基礎沉着和 2 點沉着內在減值時…</span></summary><div class="exbody">當你擁有 4 點基礎沉着和 2 點沉着內在減值時，你在購買時，所花費的分數依然爲 800 分，而非 400 分。若你購買則你的沉着變爲 5 點基礎沉着和 2 點沉着內在減值，總計爲 3 點沉着。</div></details>
+<p class="rule">臨時性的增加某項屬性</p>
+<p class="rule">臨時增加屬性的辦法有許多種。</p>
+<p class="rule">增加後的屬性若使你滿足某些能力的前提條件，你可以以當前的屬性來兌換這些能力，當你不再滿足這些前提條件時，你不會失去這些能力，但是它們暫時無法生效，包括傳奇屬性在內。注意，那些能力帶來的負面效果依舊會持續生效。</p>
+<p class="rule">例 1 ，一個力量 5 的人物穿着 +2 增強加值的力量腰帶，他的力量會達到 7 ，並能使用傳奇屬性。當他換下力量腰帶後，這 1 點傳奇屬性則暫時無法生效，直到他將力量重新兌換爲 6 ，這 1 點傳奇屬性纔會重新生效。</p>
+<p class="rule">例 2 ，人物的角色操控爲 7 ，此時他使用了傳奇操控重投的能力，這之後他的操控降低爲了 5 ，他失去了傳奇屬性，之後他的屬性變回了 7 ，雖然其獲得的傳奇屬性，但是其操控重投的能力已經使用過了，無法再次使用。</p>
+<p class="rule">對於臨時屬性和永久屬性的判斷</p>
+<p class="rule">永久屬性是當購買了一個東西 然後直接給XX就是永久的，
+例1：血統、改造給予的模板屬性，智力+2，感知+2。
+例2：堅持不懈：你的力量再獲得3點修行加值。</p>
+<p class="rule">臨時屬性是而當你購買了一個東西 
+你需要滿足某個條件 再獲得XXX 就是臨時的 哪怕 臨時的持續時間是 n/a，
+例1：非人魅力：你每有一點傳奇操控，你的風度便獲得1點內在加值；你 每有一點傳奇風度，你的操控便獲得1點內在加值，該加值可與本血統提供 的內在加值疊加計算。
+例2：本源之力：當你腳踏實地時，你每有1點傳奇力量，你的力量就獲得一點內 在加值。</p>
+<p class="rule">當屬性進行變動時，先進行所有永久屬性的計算，然後再計算臨時加值。若某些能力會因爲計算順序造成不同的結果時，按照最差結果判斷，若沒有最差結果，則選擇其中之一。</p>
+<p class="rule">同時，衍生的屬性無法繼續衍生。如上述的“非人魅力”特性得到的屬性，無法再通過類似能力獲得新的屬性。</p>
+<p class="rule">降低某項屬性</p>
+<p class="rule">降低屬性的辦法有許多種。</p>
+<p class="rule">降低屬性的效果至多隻能將人物的屬性降低到 0 。若屬性降低導致你不再滿足某些已有能力的前提條件，你仍然有這些能力，但它們暫時無法生效，包括傳奇屬性在內。</p>
+<p class="rule">通常而言，降低某項屬性只有四種情況：</p>
+<p class="rule">1 ）兌換某個永久會降低某項屬性的能力。</p>
+<p class="rule">兌換此類能力時，必須降低後的屬性仍然高於 1 才能進行兌換，若兌換後屬性會降低至 0 ，兌換不能進行。</p>
+<p class="rule">2 ）獲得某個狀態，在持續時間內降低某項屬性的能力。</p>
+<p class="rule">這類能力一般都是由自身的某個能力或者其他角色的某個能力帶來的，這種情況下，對應的能力會有具體的說明。</p>
+<p class="rule">3 ）屬性傷害。</p>
+<p class="rule">屬性傷害是一種較緩合的、暫時性的效果，若沒有特殊說明，則所有屬性傷害則視爲暫時性的。每一點屬性傷害效果會使相應屬性在持續時間內視爲比真實值少 1 ，這會即時影響到與該屬性相關的所有方面。如無特別說明， 每持續 
+24 小時不進行任何行動，而是用於睡眠之類的長休息，恢復 1 點屬性傷害。 若爲某些特殊能力造成的（如不良點數），則對應的點數移除後，纔可以緩慢恢復。</p>
+<p class="rule">4 ）屬性丟失（屬性吸取）</p>
+<p class="rule">屬性丟失是一種永久性的對於屬性的傷害，其作用在基礎屬性上，可以變爲負值，當永久性屬性歸0時，若其有臨時屬性加值使屬性依然處於正值，則其不會受到屬性歸0的影響。</p>
+<p class="rule">當角色受到屬性丟失時，直接根據屬性丟失的點數，對應屬性永久減少等同於該點數的值。這會即時影響到與該屬性相關的所有方面，並且該屬性無法通過休息或者修復等方式回覆，視爲玩家從未獲得過。</p>
+<p class="rule">若你在購買或者使用某一個能力使你的基礎屬性降低至 0 以下，則你無法購買或者使用它。</p>
+<p class="rule">若玩家在以經驗或者分數提升相應屬性（或類似）行爲時，視爲其減少後的當前基礎屬性一般支付經驗值或者分數。</p>
+<p class="rule">若屬性降低導致你不再滿足某些已有能力的前提條件，你仍然有這些能力，但它們暫時無法生效，包括屬性大能在內。注意，那些能力帶來的負面效果依舊會持續生效。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

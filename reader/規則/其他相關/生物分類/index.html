@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生物分類 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/其他相關/生物分類</div>
+
+
+<p class="rule">生物</p>
+<p class="rule">某些資源將給予玩家一些特殊生物類型。</p>
+<p class="rule">得到對應生物類型的人物一般都是通過主神兌換或者某種特殊能力，這些能力都是由主神經過修正的，所以當獲得該生物類型之後，你不會獲得對應生物的“生命值調整”和“怪物獨有”特性，除非有特殊說明。</p>
+<p class="rule">若一個生物同時具備了無法共存的生物特性，則無豁免，不可避免的直接爆體而亡。</p>
+<p class="rule">黑暗生物： 
+ 這是個較爲寬泛的概念。在無限世界中，所有在邪惡的魔法和超自然力量下誕生，或者血脈中含有這種力量的生物，都被視爲黑暗生物。它包括但不限於不死生物、某些妖類和被特殊註明的生物。除了少數血統、修行和法術會給玩家帶來這個特性之外，通常持有該特性的都是劇情生物，這一般需要特別給予標註。</p>
+<p class="rule">受到神聖傷害時，受到的神聖傷害提升一級。</p>
+<p class="rule">受到<span class="tref" data-t="神聖" data-v="" role="button" tabindex="0">神聖</span>特性武器造成的傷害時，其相當於武器傷害部分的傷害提升 1 級。</p>
+<p class="rule">一個生物不可能既是光明生物又是黑暗生物。</p>
+<p class="rule">光明生物： 
+ 所有在善良的魔法和超自然的力量下誕生，或者血脈中含有這種力量的生物，都被視爲光明生物。這一般是指天界生物，或者其他帶有神聖血脈的生物。除了某些兌換會給玩家帶來這個特性之外，通常持有該特性的都是劇情生物。</p>
+<p class="rule">受到褻瀆傷害時，受到的褻瀆傷害提升一級。</p>
+<p class="rule">受到<span class="tref" data-t="褻瀆" data-v="" role="button" tabindex="0">褻瀆</span>特性武器造成的傷害時，其相當於武器傷害部分的傷害提升 1 級。</p>
+<p class="rule">一個生物不可能既是光明生物又是黑暗生物。</p>
+<p class="rule">不死生物： 
+ 在無限恐怖的世界中遍佈着各種不死生物，從 DND 世界到神話世界，特色各有不同，但如無特殊說明，它們在規則上都視爲有以下特性 ： 
+ 生命值調整：不死生物 沒有惡性傷害槽，但是其生命值翻倍。所有造成惡性傷害的特性對它們都造成嚴重傷害。只要被嚴重傷害填滿生命槽，它們就立即被摧毀。</p>
+<p class="rule">怪物獨有 ：不死生物沒有智力值，不會受到智力值加減的影響，同時這意味着當其面對某些智力對抗或者豁免的能力免疫，這也意味着其免疫心靈效果。注意：若一個不死生物擁有智力值（如巫妖），則其失去本特性。</p>
+<p class="rule">不死生物免疫毒素、麻痹、震懾、疾病、噁心、即死效果。</p>
+<p class="rule">不死生物無需睡眠，這也意味着他免疫睡眠。同時也無需進食以及呼吸。</p>
+<p class="rule">不死生物的所有免疫能力皆爲 C 級。</p>
+<p class="rule">不死 生物一旦死亡，無法復活 ，除非時間回溯類能力。 
+ 一般不死生物都擁有黑暗生物特性。</p>
+<p class="rule">虛體： 
+ 虛體指並沒有實際形體，不會受到普通物理影響，也無法對其他事物施加任何物理影響，不能被聞到，聽到，但卻可以被看到，並且實際存在的事物。 
+ 虛體具有以下效果：</p>
+<p class="rule">生命值調整：虛體生物只有一條生命槽，但是其生命值增加相當其意志值的數量 。所有造成惡性傷害的特性對它們都造成嚴重傷害。只要被嚴重傷害填滿生命槽，它們就立即被摧毀。 
+ 虛體與虛體之間正常影響。</p>
+<p class="rule">虛體不會被普通物理行爲影響或傷害到。擁有<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性的行爲會正常影響虛體。擁有<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性的行爲會直接對虛體造成惡性傷害並且正常影響虛體。除此之外【能量傷害】【力場傷害】【精神傷害】也可以正常傷害虛體。擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性的行爲在面對虛體時，只有一半的概率可以傷害到虛體。</p>
+<p class="rule">虛體免疫毒素和疾病，這是C級免疫。</p>
+<p class="rule">永久的虛體生物無需食物，水和睡眠。但是臨時變爲虛體的生物則需要。 
+ 虛體不受重力影響也沒有重量，可以以基礎速度一半的速度進行飛行，機動性爲完美。</p>
+<p class="rule">虛體生物可以穿透普通的固體，液體等，但在固體中時虛體生物沒有視覺，並且免疫墜落傷害，免疫環境影響。</p>
+<p class="rule">虛體生物無法穿越帶有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>、<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>、<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>或者力場性質的阻礙。 
+ 虛體生物故意的發聲會被一般人聽到。</p>
+<p class="rule">虛體攻擊時無視沒有<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性的盔甲，盾牌帶來的盔甲防禦和盾牌防禦。 
+對於帶有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性的盔甲和盾牌，其帶來的盔甲防禦和盾牌防禦有一半的概率生效。 
+ 虛體生物會失去自己的天生防禦值。穿戴的盔甲，盾牌，使用的物品若沒有<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，則無法使用。</p>
+<p class="rule">虛體生物 失去基因鎖，若其原本有基因鎖，變成虛體後無法開啓基因鎖，也無法嘗試開啓基因鎖。</p>
+<p class="rule">靈體 ：</p>
+<p class="rule">從本質上說，靈體並不算實際存在的事物，或者說靈體並不屬於這個世界或位面，靈體不但無法施加或受到物理影響，不能被聞到，聽到，甚至無法被看到。 
+ 靈體具有以下效果： 
+ 生命值調整：靈體生物只有一條生命槽，但是其生命值增加相當其意志值的數量 。所有造成惡性傷害的特性對它們都造成嚴重傷害。只要被嚴重傷害填滿生命槽，它們就立即被摧毀。</p>
+<p class="rule">靈體與靈體之間正常影響。</p>
+<p class="rule">靈體不會被普通物理行爲影響或傷害到。擁有<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性的行爲會正常影響靈體。擁有<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>特性的行爲會直接對靈體造成惡性傷害並且正常影響靈體。除此之外【能量傷害】【力場傷害】【精神傷害】也可以正常傷害靈體。擁有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>特性的行爲在面對靈體時，只有一半的概率可以傷害到靈體。</p>
+<p class="rule">虛體免疫毒素和疾病，這是C級免疫。</p>
+<p class="rule">永久的靈體生物無需食物，水和睡眠。但是臨時變爲靈體的生物則需要。</p>
+<p class="rule">靈體生物可以穿透普通的固體，液體等，但在固體中時靈體生物沒有視覺，並且免疫墜落傷害，免疫環境影響。</p>
+<p class="rule">靈體不受重力影響也沒有重量，可以以基礎速度一半的速度進行飛行，機動性爲完美。</p>
+<p class="rule">靈體生物無法穿越帶有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span>、<span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span>、<span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>或者力場性質的阻礙。 
+ 靈體可以隱形，切換隱形與顯形是一個自由動作，在偵查上視爲 C 級反偵測能力，魔幻本質。針對於靈感視覺，該隱形直接無效，並不按照偵測與反偵察規則對抗。</p>
+<p class="rule">靈體 攻擊時無視沒有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性的盔甲，盾牌帶來的盔甲防禦和盾牌防禦。</p>
+<p class="rule">靈體生物會失去自己的天生防禦值。穿戴的盔甲，盾牌，使用的物品若沒有<span class="tref" data-t="魔法" data-v="" role="button" tabindex="0">魔法</span><span class="tref" data-t="幽冥" data-v="" role="button" tabindex="0">幽冥</span><span class="tref" data-t="神兵" data-v="" role="button" tabindex="0">神兵</span>特性，則無法使用。</p>
+<p class="rule">靈體生物 失去基因鎖，若其原本有基因鎖，變成靈體後無法開啓基因鎖，也無法嘗試開啓基因鎖。</p>
+<p class="rule">構裝體： 
+ 構裝體生物一般是指機器人、魔像等一系列人造的機械體。這些機械體如同物品一般，但是卻又有一些不同。如果沒有特殊說明，構裝體一般不視爲生命。 
+ 構裝體具有以下效果：</p>
+<p class="rule">生命值調整：構裝體生物沒有耐力值，不會受到耐力值加減的影響，同時這意味着當其面對某些耐力對抗或者強韌對抗的能力免疫。構裝體一般情況下視爲物品，只有一條生命槽，但是其生命值翻倍。構裝體的生命值在其獲得構裝時確定。注意：若一個構裝體生物擁有耐力值，則其失去本特性。</p>
+<p class="rule">構裝體生物擁有黑暗視覺。</p>
+<p class="rule">構裝體免疫毒素，疾病，心靈影響。</p>
+<p class="rule">構裝體免疫疲乏點數，力竭，欲眠點數。</p>
+<p class="rule">構裝體免疫措手不及。</p>
+<p class="rule">構裝體免疫 8 加骰和 9 加骰。</p>
+<p class="rule">構裝體生物無需睡眠，這也意味着他免疫睡眠。同時也無需進食以及呼吸，這意味着其沒有消化系統和呼吸。</p>
+<p class="rule">構裝體的所有免疫能力皆爲 C 級。</p>
+<p class="rule">構裝體生物無法自行恢復傷害和不良狀態。只有自身具備快速醫療以及再生效果纔可以生效。</p>
+<p class="rule">構裝體生物 失去基因鎖，若其原本有基因鎖，變成構裝體後無法開啓基因鎖，也無法嘗試開啓基因鎖。</p>
+<p class="rule">構裝體生物一旦死亡，無法復活 ，除非時間回溯類能力。</p>
+<p class="rule">構裝體生物受到 EMP 效果時，其不會癱瘓，但是會在持續時間內陷入定身狀態。並且 若能造成傷害，則最終傷害翻倍。</p>
+<p class="rule">幻想魔法生物： 
+ 這裏的幻想魔法生物指的是出自人類幻想中的奇幻生物。</p>
+<p class="rule">包括西方奇幻巨龍，諸如史矛革，《龍騎士》，不包括東方的神龍。</p>
+<p class="rule">其他諸如鳳凰，獅鷲，蠍獅，鯤鵬都是此類：</p>
+<p class="rule">幻想魔法生物一般具有以下效果：</p>
+<p class="rule">幻想魔法生物擁有黑暗視覺。</p>
+<p class="rule">幻想魔法生物除非會擬人，否則只能使用其自身的天生武器。</p>
+<p class="rule">幻想魔法生物免疫睡眠和麻痹點數。</p>
+<p class="rule">幻想魔法的所有免疫能力皆爲 C 級。</p>
+<p class="rule">元 素生物 ： 
+ 這裏的元素生物一般指的是天地間自然而成（東方）的元素，比如金木水火土。或者元素界的一種生物（西方）比如地水火風這四類元素生物。</p>
+<p class="rule">元素生物一般具有以下效果：</p>
+<p class="rule">元素生物擁有黑暗視覺。</p>
+<p class="rule">元素生物免疫毒素，疾病， 麻痹，震懾 。</p>
+<p class="rule">元素生物免疫 8 加骰和 9 加骰。</p>
+<p class="rule">元素生物免疫多次攻擊減值。</p>
+<p class="rule">元素生物除非會擬人，否則只能使用其自身的天生武器。</p>
+<p class="rule">元素生物無需睡眠，這也意味着他免疫睡眠。同時也無需進食以及呼吸，這意味着其沒有消化系統和呼吸。</p>
+<p class="rule">元素生物的所有免疫能力皆爲 C 級。</p>
+<p class="rule">元素生物 失去基因鎖，若其原本有基因鎖，變成元素生物後無法開啓基因鎖，也無法嘗試開啓基因鎖。</p>
+<p class="rule">元素生物一旦死亡，無法復活，除非時間回溯類能力。</p>
+<p class="rule">泥型生物 ： 
+ 泥型生物是一種非常少見的生物類型，這種生物最爲常見的是史萊姆。</p>
+<p class="rule">泥型生物一般具有以下效果：</p>
+<p class="rule">怪物獨有：泥型生物沒有決心值，不會受到決心值加減的影響，同時這意味着當其面對某些決心對抗或者意志對抗的能力免疫，這也意味着其免疫心靈效果。注意：若一個泥型生物擁有決心值，則其失去本特性。</p>
+<p class="rule">泥型生物擁有陷入目盲，其視爲沒有眼睛。但是獲得相當於敏感範圍的盲視。</p>
+<p class="rule">泥型生物免疫毒素，疾病， 麻痹，震懾，變形 。</p>
+<p class="rule">泥型生物無需睡眠，這也意味着他免疫睡眠。</p>
+<p class="rule">泥型生物免疫 8 加骰和 9 加骰。</p>
+<p class="rule">泥型生物免疫多次攻擊減值。</p>
+<p class="rule">泥型生物的所有免疫能力皆爲 C 級。</p>
+<p class="rule">泥型生物只能使用其自身的天生武器，以及無法穿戴和使用任何盾牌和盔甲。</p>
+<p class="rule">泥型生物 失去基因鎖，若其原本有基因鎖，變成泥型生物後無法開啓基因鎖，也無法嘗試開啓基因鎖。</p>
+<p class="rule">植物生物 ： 
+ 植物是一種比較常見的生物類型，在電影中也有。如地獄男爵黃金軍團中出現的那個大樹，以及指環王中的樹胡，他們都是植物。</p>
+<p class="rule">植物生物一般具有以下效果： 
+
+ 怪物獨有：植物生物沒有智力值，不會受到智力值加減的影響，同時這意味着當其面對某些智力豁免或者對抗的能力免疫，這也意味着其免疫心靈效果。注意：若一個植物生物擁有智力值，則其失去本特性。</p>
+<p class="rule">植物生物擁有昏暗視覺。</p>
+<p class="rule">植物生物免疫 8 加骰和 9 加骰。</p>
+<p class="rule">植物生物免疫 麻痹，震懾，變形 。</p>
+<p class="rule">植物生物無需睡眠，這也意味着他免疫睡眠。</p>
+<p class="rule">植物生物的所有免疫能力皆爲 C 級。</p>
+<p class="rule">植物生物只能使用其自身的天生武器，以及無法穿戴和使用任何盾牌和盔甲。</p>
+<p class="rule">植物生物 失去基因鎖，若其原本有基因鎖，變成植物生物後無法開啓基因鎖，也無法嘗試開啓基因鎖。</p>
+<p class="rule">集羣生物 ： 
+ 一個集羣是一些超微型（真菌或細菌）、微型（蟑螂等昆蟲）或超小型生物（老鼠、蝙蝠等）的集合，它們在行動方式上看作是一個生物。一個集羣具有組成它的個體種類的性質。</p>
+<p class="rule">集羣生物一般具有以下效果：</p>
+<p class="rule">集羣生物有統一的生命值，統一的先攻，統一的移動速度以及統一的防禦。集羣在進行豁免檢定時亦和單個生物一樣。 
+ 集羣沒有明顯的前胸後背也不存在明確的生理結構，所以它免疫針對特定部位的攻擊， 免疫 8 加骰和 9 加骰，以及免疫多次攻擊減值。</p>
+<p class="rule">由體積 1 的生物組成的集羣生物羣 對於造成穿刺或者揮砍傷害的單體攻擊所造成的傷害只承受一半。（在計算傷害之後，在計算傷害減免類能力之前）</p>
+<p class="rule">由體積小於 1 的生物組成的集羣生物羣對於單體物理傷害免疫。</p>
+<p class="rule">集羣生物再面對針對範圍內所有單位分別進行攻擊時，視爲一個單位，只會受到一次攻擊。</p>
+<p class="rule">集羣免疫針對具體數目生物的法術，能力以及效果。影響區域的法術，能力以及效果若爲傷害可對集羣生物傷害翻倍。</p>
+<p class="rule">集羣生物沒有佔據空間，其可以與其他生物處於同一位置。若該生物在與集羣生物處於同一位置的情況下施法，則其需要專注檢定。</p>
+<p class="rule">集羣生物沒有觸及範圍，其只能攻擊與其處於同一位置的目標。</p>
+<p class="rule">集羣生物的攻擊無視掩蔽，基礎防禦，閃避防禦以及格擋防禦。</p>
+<p class="rule">集羣生物無法被摔絆，擒抱，衝撞。集羣生物也無法擒抱其他目標。</p>
+<p class="rule">若羣體潰敗，視爲羣體中 30% 成員死亡， 30% 昏迷。對特定個體進行判斷時投一次 D100 ：結果爲 1~30 時視爲死亡， 31~60 時視爲傷勢嚴重導致的昏迷， 61~100 時代表受害者逃脫了沒有受傷。 
+ 當體型更大的單位組成羣體時亦可被視爲類集羣生物（例如軍隊），由 ST 自行判斷。</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>

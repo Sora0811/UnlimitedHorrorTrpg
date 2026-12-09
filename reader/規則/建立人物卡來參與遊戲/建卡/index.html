@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>建卡 — Unlimited Horror TRPG</title>
+<style>
+:root{--fg:#222;--muted:#666;--line:#e2e2e2;--bg:#fff;--accent:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+.crumb a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;line-height:1.4;margin:6px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+h2{font-size:21px;margin:28px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+h4{font-size:16px;margin:18px 0 6px;color:#333}
+p{margin:10px 0}
+hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
+blockquote{margin:14px 0;padding:10px 14px;background:#faf7f2;border-left:3px solid var(--accent);color:#4a4a4a;font-size:15px}
+code{background:#f4f4f4;padding:1px 5px;border-radius:3px;font-size:.92em}
+pre{background:#f7f7f7;padding:12px;overflow:auto;border-radius:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f6f3ee}
+ul{padding-left:22px} ul li{margin:4px 0}
+.tref{background:#efe9dd;border-bottom:1px dashed #b9a582;padding:0 3px;border-radius:3px;cursor:pointer}
+.tref:hover{background:#e6dbc6}
+.trefhint{font-size:12px;color:#9a917f;margin-top:28px}
+.tpop{position:absolute;z-index:99;width:300px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px}
+.tpop .tpclose{position:absolute;top:4px;right:6px;border:0;background:none;font-size:16px;color:#a99b86;cursor:pointer}
+.tpop .tname{font-size:14px;font-weight:600;color:#8a5a2b;margin-bottom:6px}
+.tpop p{margin:3px 0;font-size:12px;line-height:1.55;color:#3a3a3a}
+.tpop p.tn{color:#5a5142}
+.tpop .tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
+.hint{margin:0 0 18px;padding:10px 14px;background:#eef5ff;border:1px solid #cfe2ff;border-radius:6px;font-size:14px}
+.hint a{color:#1b5fb0}
+.toc{margin:18px 0 26px;padding:12px 16px;background:#fafafa;border:1px solid var(--line);border-radius:6px;font-size:14px}
+.toc b{display:block;margin-bottom:6px}
+.toc a{color:var(--accent);text-decoration:none;margin-right:12px;white-space:normal}
+.rule{margin:10px 0}
+details.ex{margin:8px 0;background:#eef4ff;border-left:3px solid #4a7bd0;border-radius:0 6px 6px 0}
+details.ex summary{cursor:pointer;padding:7px 12px;list-style:none;color:#2f5ba8;font-size:13px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::before{content:"▸";font-size:11px;margin-right:6px}
+details.ex[open] summary::before{content:"▾"}
+details.ex summary .pv{color:#7f8fa6;font-size:12px;font-weight:400}
+details.ex .exbody{padding:8px 12px 10px;font-size:14px;line-height:1.8;color:#2c3e57}
+@media (max-width:600px){.wrap{padding:18px 14px 60px}h1{font-size:22px}h2{font-size:19px}.toc a{display:inline-block;margin:0 10px 4px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../../index.html?page=guide/">首頁</a> ／ <a href="../../../index.html?page=tips/">閱讀提示</a> ／ 規則/建立人物卡來參與遊戲/建卡</div>
+
+
+<p class="rule">要參與無限恐怖 TRPG ，首先你需要創造一張屬於你的、符合遊戲規則的人物卡。</p>
+<p class="rule">一張無限恐怖 TRPG 的人物卡分爲六個大段，分別是“概念段 ” ， “ 屬性段 ” ， “ 技能段 ” ， “ 專長段 ” ， “ 衍生屬性段 ” ， “ 能力段 ” 。下面將詳細敘述每一段中的數據及數據的意義。</p>
+<p class="rule">概念段</p>
+<p class="rule">人物概念定義了人物的形象，背景，性格特徵等扮演要素。我們取一張人物卡的概念段作爲參考：</p>
+<p class="rule">姓名：羅蘭</p>
+<p class="rule">性別：男</p>
+<p class="rule">年齡： 20</p>
+<p class="rule">身高 / 體重： 180cm/56kg</p>
+<p class="rule">種族 / 國籍：人類 / 英國</p>
+<p class="rule">語言：</p>
+<p class="rule">外貌 / 特徵：金色的燦爛的長髮</p>
+<p class="rule">性格 / 個性：總而言之，算是個濫好人吧。</p>
+<p class="rule">概述：我的父母給我起了古代聖騎士的名字。</p>
+<p class="rule">在很長的一段時間裏，我都沒有弄明白那個名字的含義。</p>
+<p class="rule">聖騎士什麼的啊，真是距離我們的生活很遙遠吶。</p>
+<p class="rule">遠到 …… 有些遙不可及。</p>
+<p class="rule">但是平靜的生活也沒什麼不好，我不討厭這樣的生活，甚至可以說是有點喜歡這樣的生活，我的人生也許就是這樣的東西那，平淡但又不失趣味。</p>
+<p class="rule">但是那一天的我，有點衝動了吶。（笑）</p>
+<p class="rule">明明知道的，如果把炸彈從車上移走的話，肯定會死。</p>
+<p class="rule">但是身體還是沒有受到自己的控制就動起來了。</p>
+<p class="rule">“啊啊，我真的是啊。”我這樣的感慨到，拼近全力的朝着遠方跑去。</p>
+<p class="rule">“這種事情不該由我這樣的平民區做啊。”我一邊跑一邊哭着，但是卻沒有後悔，如果犧牲我一個可以拯救更多的話，那麼犧牲了也無妨。</p>
+<p class="rule">至少最後一刻，我還是沒有愧對自己的名字嘛。</p>
+<p class="rule">美德 / 惡德（角色特性）：正義 / 暴怒</p>
+<p class="rule">缺陷：無</p>
+<p class="rule">天賦：無</p>
+<p class="rule">怪癖：無</p>
+<p class="rule">（本卡取材自傳奇輪迴者羅蘭）</p>
+<p class="rule">美德與惡德最初是傳承自 WOD 的概念，每部影片一次，玩家的扮演符合美德時，他能將意志力恢復到最大值（意志力會在下文衍生屬性段詳細介紹），每場景一次，玩家的扮演符合惡德時，他能將意志力恢復 1 點（場景的定義詳見“場景與動作規則”頁）。注意，具有一項美德並沒有必要一直展現它，只是偶爾的閃光點同樣能作爲美德。</p>
+<p class="rule">WOD 中可選的七項美德和惡德分別如下：</p>
+<p class="rule">美德：</p>
+<p class="rule">慈愛（ Charity ）：當角色冒險幫助人時，觸發慈愛，回覆所有意志力。</p>
+<p class="rule">信念（ Faith ）：當角色從混亂與悲傷中確立出其意義時，觸發信念，回覆所有意志力。</p>
+<p class="rule">剛毅（ Fortitude ）：當角色成功對抗阻力與引誘時，觸發剛毅，回覆所有意志力。</p>
+<p class="rule">希望（ Hope ）：當角色令其他人從絕望中回覆過來時，觸發希望，回覆所有意志力。</p>
+<p class="rule">正義（ Justice ）：當角色爲正義而冒險時，觸發正義，回覆所有意志力。</p>
+<p class="rule">穩重（ Prudence ）：當角色棄快捷方式而選穩妥時，觸發穩重，回覆所有意志力。</p>
+<p class="rule">節制（ Temperance ）：當角色有機會放縱（不論好壞）而不受誘惑時，觸發節制，回覆所有意志力。</p>
+<p class="rule">惡德：</p>
+<p class="rule">妒忌（ Envy ）：當角色從他人處拿到好東西，或令他人失去好東西時，觸發妒忌，回覆 1 點意志力。</p>
+<p class="rule">放縱（ Gluttony ）：當角色爲放縱自己的慾望而不顧其他事情時，觸發放縱，回覆 1 點意志力。</p>
+<p class="rule">貪婪（ Greed ）：當角色爲得到想要的東西而冒險時，觸發貪婪，回覆 1 點意志力。</p>
+<p class="rule">縱慾（ Lust ）：當角色向他人泄慾而不顧對方感受時，觸發縱慾，回覆 1 點意志力。</p>
+<p class="rule">驕傲（ Pride ）：當角色爲表現自己的想法而冒險時，觸發驕傲，回覆 1 點意志力。</p>
+<p class="rule">懶惰（ Sloth ）：當角色逃避需要做的事，事件卻完成了的話，觸發懶惰，回覆 1 點意志力。</p>
+<p class="rule">憤怒（ Wrath ）：當角色無視危險來發泄憤怒時，觸發憤怒，回覆 1 點意志力。</p>
+<p class="rule">角色特性：若 ST 和 PC 都認爲美德與惡德並不適合於展現人物的不同扮演特性，因此採用角色特性來代替原先的美德和惡德。</p>
+<p class="rule">如果使用角色特性規則，則由每位 PC 爲自己的人物設置 2~4 個角色特性，由 ST 根據這些角色特性的表現難度，決定每個角色特性的 “ 表現分 ” 。每個場景一次，當玩家成功表現出角色特性時，人物將恢復相當於表現分的意志力。</p>
+<p class="rule">此係統可以與美德 / 惡德系統兼容，將美德和惡德統一視爲表現分爲 1 的角色特性即可。</p>
+<p class="rule">一些過於容易表現的角色特性，可能被 ST 判定其表現分爲 0 ，例如“三無”這樣的角色特性，但“傲嬌”可能被認爲表現分是 1 。</p>
+<p class="rule">缺陷、天賦與怪癖是進階玩法的一部分，詳見“缺陷、天賦與怪癖”頁。</p>
+<p class="rule">羅蘭認爲自己的目標是成爲一名宣揚正義的聖騎士。他選擇了正義作爲自己的美德，並且選擇了暴怒作爲自己的惡德——路見不平一聲吼。</p>
+<p class="rule">羅蘭認爲一名高潔的聖騎士是不該存在缺陷或者怪癖的，因此，他沒有選擇任何的缺陷、天賦或怪癖。</p>
+<p class="rule">屬性段</p>
+<p class="rule">人物的屬性定義了人物先天所具備的最爲基本的能力。不同於無限恐怖原著的“智力，精神力，細胞活力，神經反應速度，肌肉組織強度，免疫力強度”這六項屬性，在無限 TRPG 的規則裏，人物屬性分爲九項，它們分別是對應三大類屬性（生理屬性，心智屬性，互動屬性）的三個分支（強度，機動，耐久）。</p>
+<p class="rule">強度</p>
+<p class="rule">機動</p>
+<p class="rule">耐久</p>
+<p class="rule">生理屬性</p>
+<p class="rule">力量</p>
+<p class="rule">敏捷</p>
+<p class="rule">耐力</p>
+<p class="rule">心智屬性</p>
+<p class="rule">智力</p>
+<p class="rule">感知</p>
+<p class="rule">決心</p>
+<p class="rule">互動屬性</p>
+<p class="rule">風度</p>
+<p class="rule">操控</p>
+<p class="rule">沉着</p>
+<p class="rule">建立一張新人卡</p>
+<p class="rule">首先，將人物的所有屬性基本值設置爲 1 。將 3 點 /2 點 /1 點的點數任意分別分配給生理、心智、互動三類屬性，然後將點數加在各項屬性上。然後，將 3 點自由點數任意加在想要提高的屬性上。另外，將一項已經加到 4 的屬性提升到 5 ，需要耗費 2 點點數。</p>
+<p class="rule">舉例 1 ：路人甲首先將 3 點分配給了生理，將 2 點分配給了心智，將 1 點分配給了互動。接着在生理上，他將力量、敏捷、耐力分別提升到 2 ，花去 3 點，在心智上，他將智力感知分別提升到 2 ，花去 2 點，在互動上，他將風度提升到 2 ，花去 1 點。</p>
+<p class="rule">此時他的屬性是：力量 2/ 敏捷 2/ 耐力 2/ 智力 2/ 感知 2/ 決心 1/ 風度 2/ 操控 1/ 沉着 1 。</p>
+<p class="rule">他覺得有所偏重的不太好看，將剩下的 3 點分別分配給決心、操縱、沉着，並將它們提升到 2 ，於是結果，他的所有屬性都是 2 。</p>
+<p class="rule">舉例 2 ：路人乙首先將 3 點分類給了心智，將 2 點分配給了互動，將 1 點分配給了生理。接着在生理上，他將耐力提升到 2 ，花去 1 點，在心智上，他將智力、感知、決心分別提升到 2 ，花去 3 點，在互動上，他將沉着提升到 3 ，花去 2 點。</p>
+<p class="rule">此時他的屬性是：力量 1/ 敏捷 1/ 耐力 2/ 智力 2/ 感知 2/ 決心 2/ 風度 1/ 操控 1/ 沉着 3 。</p>
+<p class="rule">他覺得應該偏重先攻與防禦（這將會在下文的 “ 衍生屬性段 ” 進行解釋），於是他將剩餘的 3 點全部分配給了敏捷，將敏捷提升到 4 。</p>
+<p class="rule">於是他的屬性變成了力量 1/ 敏捷 4/ 耐力 2/ 智力 2/ 感知 2/ 決心 2/ 風度 1/ 操控 1/ 沉着 3 。</p>
+<p class="rule">普通人的平均屬性是 2 ，上限屬性是 5 。</p>
+<p class="rule">關於每項屬性的詳細說明，超凡屬性，提升 / 降低屬性等，見 “ 屬性概述 ” 頁的單獨說明。</p>
+<p class="rule">作爲一名騎士，身體素質是不可或缺的。羅蘭將 3 點屬性點分配到生理屬性上， 2 點分配到心智屬性上， 1 點分配到了互動屬性上。他將 2 點屬性加到力量上， 1 點加到了耐力上；將 2 點屬性全部加到了決心上，然後將 1 點屬性加到了沉着上。他的屬性變成了這樣：</p>
+<p class="rule">力量 3</p>
+<p class="rule">敏捷 
+1</p>
+<p class="rule">耐力 2</p>
+<p class="rule">智力 
+1</p>
+<p class="rule">感知 
+1</p>
+<p class="rule">決心 
+3</p>
+<p class="rule">風度 
+1</p>
+<p class="rule">操控 
+1</p>
+<p class="rule">沉着 
+2</p>
+<p class="rule">然後他將 2 點自由屬性分配給了耐力， 1 點自有屬性分配給了決心，完成了屬性段的建卡。現在他的屬性變成了這樣：</p>
+<p class="rule">力量 3</p>
+<p class="rule">敏捷 
+1</p>
+<p class="rule">耐力 4</p>
+<p class="rule">智力 
+1</p>
+<p class="rule">感知 
+1</p>
+<p class="rule">決心 4</p>
+<p class="rule">風度 
+1</p>
+<p class="rule">操控 
+1</p>
+<p class="rule">沉着 
+2</p>
+<p class="rule">技能段</p>
+<p class="rule">人物的技能定義了人物後天學習所得的，做某件具體事情的能力和技巧。</p>
+<p class="rule">與屬性一樣，它分爲三大類技能，也就是生理技能，心智技能，互動技能。</p>
+<p class="rule">生理技能：運動、肉搏、駕駛、槍械、手上功夫、隱藏、求生、白刃、弓箭</p>
+<p class="rule">心智技能：學識、電腦、手藝 ** 、調查、醫學、神祕學、科學</p>
+<p class="rule">互動技能：動物溝通、感受、表達 ** 、脅迫、交際、掩飾</p>
+<p class="rule">除了技能之外，每項技能下還細分無數個“專業”，表現以特定方式使用技能。</p>
+<p class="rule">“ 專業 ” 通常也由 ST 和 PC 協商決定，在技能子節中，我們列出了一些常用專業。</p>
+<p class="rule">當玩家在技能下擁有專業時，在該技能符合該專業的用法時會獲得 1DP 的專業加值。若沒有對應專業，則受到“沒有專業懲罰”，詳情請查閱“技能”章節。由於所獲爲 DP 加值，專業加值無法讓你在不進行判定的用法上獲益。</p>
+<p class="rule">* 手藝技能並不是一項技能，而是一類技能的統稱。手藝可以有無數的技能子項，“手藝 - 烹飪”和“手藝 - 鍛造”顯然是兩項完全不同的技能，此技能的技能子項，以及子項對應的專業均由 ST 和 PC 協商確定。</p>
+<p class="rule">** 同樣的，表達技能也不是一項技能，而是一類技能的統稱。表達也可以有無數的技能子項，“表達 - 演講”和“表達 - 演奏”顯然是兩項完全不同的技能，此技能的技能子項，以及子項對應的專業均由 ST 和 PC 協商確定。</p>
+<p class="rule">建立一張新人卡</p>
+<p class="rule">首先將人物的所有技能基本值設爲 0 。將 6/5/4 點的點數任意分別分配給生理、心智、互動三類技能，然後將各自的點數加在各項技能上。然後，將 5 點自由點數任意加在需要的技能上。一般情況下，初始人物卡的技能等級上限爲 3 。另外，人物可以免費獲得三個專業，人物可以將這些專業放在一個或多個至少 1 級的技能下。</p>
+<p class="rule">與屬性相同，人物可以將 6/5/4 點分配給生理、心智、互動，也可以分配給心智、互動、生理，也可以分配給生理、互動、心智。一切取決於玩家的需求。</p>
+<p class="rule">關於技能的提升、附加成功的獲得、經驗減免獎勵、專業使用方法等，詳見“技能概述”頁和各項技能的詳述頁面。</p>
+<p class="rule">作爲一名騎士怎麼可能不會舞槍弄劍。羅蘭將 6 點技能點分配給了生理技能， 5 點分配給了互動技能， 4 點分配給了心智技能。</p>
+<p class="rule">接着，他將肉搏與白刃分別提升到 3 級。將交際提升到 3 級，將感受提升到 1 級，在表達技能中選擇了詩歌子項，並且提升到了 1 級。他把調查技能提升到了 3 級，然後將神祕學技能提升到了 1 級。</p>
+<p class="rule">現在他的技能列表是這樣的：</p>
+<p class="rule">運動</p>
+<p class="rule">肉搏 3</p>
+<p class="rule">駕駛</p>
+<p class="rule">槍械</p>
+<p class="rule">手上功夫</p>
+<p class="rule">隱藏</p>
+<p class="rule">求生</p>
+<p class="rule">白刃 3</p>
+<p class="rule">弓箭</p>
+<p class="rule">學識</p>
+<p class="rule">電腦</p>
+<p class="rule">手藝</p>
+<p class="rule">調查 3</p>
+<p class="rule">醫學</p>
+<p class="rule">神祕學 1</p>
+<p class="rule">科學</p>
+<p class="rule">動物溝通</p>
+<p class="rule">感受 1</p>
+<p class="rule">表達 - 詩歌 1</p>
+<p class="rule">脅迫</p>
+<p class="rule">交際 3</p>
+<p class="rule">掩飾</p>
+<p class="rule">他還有 5 個自由技能點。他將運動提升到了 3 級，並且將求生提升到了 2 級。</p>
+<p class="rule">現在他的技能列表變成了這樣：</p>
+<p class="rule">運動 3</p>
+<p class="rule">肉搏 3</p>
+<p class="rule">駕駛</p>
+<p class="rule">槍械</p>
+<p class="rule">手上功夫</p>
+<p class="rule">隱藏</p>
+<p class="rule">求生 2</p>
+<p class="rule">白刃 3</p>
+<p class="rule">弓箭</p>
+<p class="rule">學識</p>
+<p class="rule">電腦</p>
+<p class="rule">手藝</p>
+<p class="rule">調查 3</p>
+<p class="rule">醫學</p>
+<p class="rule">神祕學 1</p>
+<p class="rule">科學</p>
+<p class="rule">動物溝通</p>
+<p class="rule">感受 1</p>
+<p class="rule">表達 - 詩歌 1</p>
+<p class="rule">脅迫</p>
+<p class="rule">交際 3</p>
+<p class="rule">掩飾</p>
+<p class="rule">最後，他還要選擇 3 個專業。羅蘭決定在運動技能下獲得“游泳”與“輕投擲武器”，並且在白刃技能下獲得“重劍”專業。</p>
+<p class="rule">以下是羅蘭完成的技能段建卡：</p>
+<p class="rule">運動 3 （游泳、輕投擲武器）</p>
+<p class="rule">肉搏 3</p>
+<p class="rule">駕駛</p>
+<p class="rule">槍械</p>
+<p class="rule">手上功夫</p>
+<p class="rule">隱藏</p>
+<p class="rule">求生 2</p>
+<p class="rule">白刃 3 （重劍）</p>
+<p class="rule">弓箭</p>
+<p class="rule">學識</p>
+<p class="rule">電腦</p>
+<p class="rule">手藝</p>
+<p class="rule">調查 3</p>
+<p class="rule">醫學</p>
+<p class="rule">神祕學 1</p>
+<p class="rule">科學</p>
+<p class="rule">動物溝通</p>
+<p class="rule">感受 1</p>
+<p class="rule">表達 - 詩歌 1</p>
+<p class="rule">脅迫</p>
+<p class="rule">交際 3</p>
+<p class="rule">掩飾</p>
+<p class="rule">專長段</p>
+<p class="rule">專長定義了人物一些特殊能力，它會讓人物在某些行動中獲益。</p>
+<p class="rule">建立一張新人卡</p>
+<p class="rule">將 5 個點數分配在專長上，每個點數可以換取 1 個專長等級。若專長有多個等級，你需要爲每個等級花費 1 點專長點數。</p>
+<details class="ex"><summary>範例 1　<span class="pv">一個專長有 1~3 級，則你可以花費 3 個點數…</span></summary><div class="exbody">一個專長有 1~3 級，則你可以花費 3 個點數獲得全部的 3 級，或者 2 個點數獲得 2 級，當然你也可以花費 1 點點數只獲得 1 級。</div></details>
+<p class="rule">許多高級專長可能需要較高的點數來獲取，若一個專長在購買的時候直接是一個 2 級專長，則需要花費 2 點專長點數。</p>
+<p class="rule">角色每有1點智力，則可以獲得2點語言專長點，只能加在語言上專長。</p>
+<p class="rule">部分專長在一開始受到一定的購買限制。</p>
+<p class="rule">具體的專長見“專長概述”頁。</p>
+<p class="rule">羅蘭認爲一名騎士理應挺身而出，守衛自己的隊友，痛擊自己的敵人。他認爲“死硬”專長完美體現了騎士的耐打性能。“死硬”專長要求玩家耐力 3 ，決心 3 ，羅蘭的耐力和決心都是 4 ，符合要求，因此他將“死硬”專長提升到了 4 級。</p>
+<p class="rule">羅蘭還有 1 個專長點，他決定換取“特殊身份”專長 1 級。根據“特殊身份”專長 1 級的效果，他可以將一個技能的上限提升到 4 級。羅蘭決定將白刃技能的上限提升，並且重新分配技能點數，將肉搏技能的 1 點轉移到白刃技能下。</p>
+<p class="rule">“特殊身份”專長 1 級還允許他攜帶一些常見物品進入影片。羅蘭和自己的 ST 協商後（主要是確認 ST 承認的常見物品的範疇），決定攜帶一把輕型佩劍入場。</p>
+<p class="rule">最後，因爲羅蘭的智力值爲 1 ，因此他獲得了 2 個語言專長點。他將英語提升到了 2 級。</p>
+<p class="rule">到現在爲止，基本的建卡工序完成了。接下來羅蘭要做的就是根據下文的衍生屬性段，來計算自己的每一個衍生屬性。然後他就可以參與跑團了。</p>
+<p class="rule">以下是完成狀態的羅蘭人物卡：</p>
+<p class="rule">姓名：羅蘭</p>
+<p class="rule">性別：男</p>
+<p class="rule">年齡： 20</p>
+<p class="rule">身高 / 體重： 180cm/56kg</p>
+<p class="rule">種族 / 國籍：人類 / 英國</p>
+<p class="rule">語言：</p>
+<p class="rule">外貌 / 特徵：金色的燦爛的長髮</p>
+<p class="rule">性格 / 個性：總而言之，算是個濫好人吧。</p>
+<p class="rule">概述：我的父母給我起了古代聖騎士的名字。</p>
+<p class="rule">在很長的一段時間裏，我都沒有弄明白那個名字的含義。</p>
+<p class="rule">聖騎士什麼的啊，真是距離我們的生活很遙遠吶。</p>
+<p class="rule">遠到 …… 有些遙不可及。</p>
+<p class="rule">但是平靜的生活也沒什麼不好，我不討厭這樣的生活，甚至可以說是有點喜歡這樣的生活，我的人生也許就是這樣的東西那，平淡但又不失趣味。</p>
+<p class="rule">但是那一天的我，有點衝動了吶。（笑）</p>
+<p class="rule">明明知道的，如果把炸彈從車上移走的話，肯定會死。</p>
+<p class="rule">但是身體還是沒有受到自己的控制就動起來了。</p>
+<p class="rule">“啊啊，我真的是啊。”我這樣的感慨到，拼近全力的朝着遠方跑去。</p>
+<p class="rule">“這種事情不該由我這樣的平民區做啊。”我一邊跑一邊哭着，但是卻沒有後悔，如果犧牲我一個可以拯救更多的話，那麼犧牲了也無妨。</p>
+<p class="rule">至少最後一刻，我還是沒有愧對自己的名字嘛。</p>
+<p class="rule">美德 / 惡德（角色特性）：正義 / 暴怒</p>
+<p class="rule">缺陷：無</p>
+<p class="rule">天賦：無</p>
+<p class="rule">怪癖：無</p>
+<p class="rule">專長：</p>
+<p class="rule">死硬（ 4 ）：</p>
+<p class="rule">角色用身體支配頭腦，可以忍受傷痛和睏倦的襲擊。</p>
+<p class="rule">人物在進行強韌豁免檢定時獲得此專長等級點加值。</p>
+<p class="rule">人物的生命值 +2 。</p>
+<p class="rule">人物忽視此專長等級點疲勞點數。並且人物不會因生命槽被衝擊傷害填滿而失去意識；當人物的生命槽被嚴重傷害填滿時，只要被惡性傷害所填滿的生命槽沒有達到或超過人物耐力值的一半，人物就不會失去意識。</p>
+<p class="rule">4 級：在爲毒素 / 藥物、疾病或創傷效果所帶來的不良狀態而進行對抗、豁免或移除它們時，視爲你的相應屬性比原本的要高出此專長等級的數值。</p>
+<p class="rule">特殊身份（ 1 ）：</p>
+<p class="rule">1 級：羅蘭是一位憧憬着成爲騎士的少年。</p>
+<p class="rule">建立人物卡時，白刃技能的上限提升爲 4 級。在進入影片時可以攜帶一把輕型佩劍。</p>
+<p class="rule">你可能注意到了這裏的專長文字與“專長”條目下的各個專長文字描述並不完全相同，比如“死硬”專長在這裏沒有填寫 5 級的部分。這是因爲羅蘭只獲得了 4 級死硬，因此他無法享受“死硬”專長 5 級所帶來的好處。如果他後來將“死硬”專長提升到了 5 級，他就需要將 5 級的部分複製進來。</p>
+<p class="rule">同樣的方法也適用於血統、改造、瞳術、物品等。不要只在人物卡中留下關鍵詞，而是將規則書中需要應用到的部分都複製如人物卡。</p>
+<p class="rule">這種撰寫人物卡的方法一方面方便 ST 與 PC 查閱角色所具有的能力，另一方面也提高了人物卡的觀賞性。</p>
+<p class="rule">選擇規則書中有用的部分複製人物卡，是每一位 PC 必備的素質。</p>
+<p class="rule">屬性段：</p>
+<p class="rule">力量 3</p>
+<p class="rule">敏捷 
+1</p>
+<p class="rule">耐力 4</p>
+<p class="rule">智力 
+1</p>
+<p class="rule">感知 
+1</p>
+<p class="rule">決心 4</p>
+<p class="rule">風度 
+1</p>
+<p class="rule">操控 
+1</p>
+<p class="rule">沉着 
+2</p>
+<p class="rule">技能段：</p>
+<p class="rule">運動 3 （游泳、輕投擲武器）</p>
+<p class="rule">肉搏 2</p>
+<p class="rule">駕駛</p>
+<p class="rule">槍械</p>
+<p class="rule">手上功夫</p>
+<p class="rule">隱藏</p>
+<p class="rule">求生 2</p>
+<p class="rule">白刃 4 （重劍）</p>
+<p class="rule">弓箭</p>
+<p class="rule">學識</p>
+<p class="rule">電腦</p>
+<p class="rule">手藝</p>
+<p class="rule">調查 3</p>
+<p class="rule">醫學</p>
+<p class="rule">神祕學 1</p>
+<p class="rule">科學</p>
+<p class="rule">動物溝通</p>
+<p class="rule">感受 1</p>
+<p class="rule">表達 - 詩歌 1</p>
+<p class="rule">脅迫</p>
+<p class="rule">交際 3</p>
+<p class="rule">掩飾</p>
+<p class="rule">物品：</p>
+<p class="rule">突刺劍</p>
+<p class="rule">本質：科技本質</p>
+<p class="rule">武器基本屬性：武器傷害 3L ，破甲 1</p>
+<p class="rule">衍生屬性段</p>
+<p class="rule">衍生屬性通常由人物的屬性、專長等決定。注意以下提及的數值都是初始值，可能 會因爲玩家兌換的各種強化而產生變化。</p>
+<p class="rule">體積：普通成年人體積爲 5 。通過選擇對應的專長或缺陷，你可以將體積擴大到 6 或降低到 4 。體積的具體定義會在“一些其他規則”頁中提到。</p>
+<p class="rule">當你通過任何方法將體積改變時，你會在各方面受到一定影響。這簡稱爲體積補正。 詳細的體積補正規則可以在“一些其他規則”中找到。</p>
+<p class="rule">有些資源雖然可以讓你改變體積，但是不遵循體積補正，或者寫着“本體積的改變不會帶來屬性改變”，這個情況下改變的體積只會影響到生命值和速度。</p>
+<p class="rule">速度：</p>
+<p class="rule">速度分爲三種：</p>
+<p class="rule">基礎速度：基礎速度表示人物用一次移動動作能移動多遠的距離，初始值爲 力量 + 敏捷 + 體積 ，單位是米。</p>
+<p class="rule">陸行速度：這種速度爲角色在陸地上移動的速度，初始一般爲基礎速度，但是可能會因爲某些能力而改變。</p>
+<p class="rule">飛行速度：這種速度爲角色在天空中移動的速度，角色必須擁有特殊能力纔可以飛行，在獲得能力時，能力會說明角色的飛行速度。</p>
+<p class="rule">先攻：用於決定戰鬥中的行動順序，初始值爲 敏捷 + 沉着 。</p>
+<p class="rule">基礎防禦：用於決定人物的防禦值，初始值爲 敏捷和感知中較低者 。基礎防禦是可以與其他能力帶來的基礎防禦疊加的。</p>
+<p class="rule">生命值：大小爲 耐力 + 體積 。</p>
+<p class="rule">敏感範圍：敏感範圍是指玩家可以清晰感覺到的範圍，比如在這個範圍之內玩家可以清楚看到對面角色的面容，以及清晰聽到他們的對話等，角色的敏感範圍初始值爲 感知 *10 米 ，一般情況下，大部分生物都是使用視覺纔可以精確定位，若沒有特殊能力的話，一個以視覺精確定位的生物通過聽覺只能進行模糊定位。只有擁有 “ 敏感嗅覺 ” 的生物纔可以通過嗅覺進行模糊定位。</p>
+<p class="rule">模糊敏感範圍：這個範圍下，角色只能觀察到那裏有一個目標，但是無法看清楚樣貌，角色的模糊敏感範圍初始值爲 敏感範圍 *10 米 。一般而言，在沒有特殊能力的情況下，模糊範圍只有視距存在。</p>
+<p class="rule">由於目標體積的區別（體積越大越容易被發現）所以在針對觀察某一個目標時，敏感範圍可能會進行動態的調整，調整的規則如下：</p>
+<p class="rule">目標的體積每比 5 大 1 ，人物對該目標的感知視爲比原先高 1 ，目標的體積每比 5 小 
+1 ，人物對該目標的感知視爲比原先低 1 。</p>
+<p class="rule">這裏說的敏感範圍並不關注感知方式（因此它包括了視覺，聽覺，甚至直覺），超出敏感範圍並不意味着人物一定無法完全感知，在規則上視爲無法攻擊特定部位，也無法看清楚目標身上的裝飾，文字等。而超出模糊範圍的目標一定無法感知，這導致無法確立其爲戰鬥目標。</p>
+<p class="rule">某些能力會給予角色感知超出敏感範圍和模糊範圍的感知能力，這會在對應的能力中做出說明。</p>
+<p class="rule">同時，某些能力會提升單獨某個感官的敏感範圍，比如望遠鏡可以提升視距，這些能力只將視覺範圍擴大，並沒有擴大敏感範圍本身。</p>
+<p class="rule">在寫法上，如視覺，可以單獨寫作視覺，也可以寫爲以視覺作爲感官的敏感範圍。</p>
+<p class="rule">這種場合下，只有對應的感官才能使用較大的範圍，其他感官依然使用正常範圍。並且某些以敏感範圍或者模糊範圍定義的能力，其範圍不會有任何變化。</p>
+<p class="rule">意志值：意志值是象徵人物心志堅定程度的參數，基礎數值爲 決心 + 沉着 。</p>
+<p class="rule">意志力的基礎用法：人物在進行一個行動時（無論回合外還是回合內），若該行動不是延長動作且只需一次判定（包括並不限於攻擊、技能判定、對抗、防禦）可以無需任何動作直接花費 1 點意志力，在該行動上獲得 3DP 的完美加值，這種用法對一次行動只能使用一次。或者人物在受到攻擊時可以花費 1 點意志力，針對該次攻擊在防禦上獲得 3 點完美加值。</p>
+<p class="rule">關於意志力的更多用法與回覆，詳見“意志力規則”頁。</p>
+<p class="rule">意志：有些規則中的其他場合會使用意志檢定或意志豁免，即此項，常用於抵禦心靈影響或精神傷害，意志判定的初始 DP 等於 意志值 。注意“意志檢定”與“意志豁免”屬於包含關係，一個強化可能會提升意志豁免的 DP ，而不提升意志檢定的 DP 。 
+ 需要注意的是，由於意志是由決心和沉着組成的，所以任何增加決心檢定或者沉着檢定的加值或者附加成功，同樣作用於本檢定。</p>
+<p class="rule">反射：有些規則中的其他場合會使用反射檢定，即此項，常用於迴避範圍攻擊，反射判定的初始 DP 等於 敏捷 + 運動（自我保護） 。</p>
+<p class="rule">強韌：有些規則中的其他場合會使用強韌檢定，即此項，常用於抵抗生理影響，強韌判定的初始 DP 等於 耐力 + 求生（自我保護） 。</p>
+<p class="rule">上述三項通常被合稱爲三豁免。</p>
+<p class="rule">能力段</p>
+<p class="rule">包括各種物品，特殊能力等。</p>
+<p class="rule">建立新人卡時，需要和 ST 協商帶入影片的物品，一般來說不能攜帶對應背景無法獲得的東西。</p>
+<p class="rule">強化人物卡的方式</p>
+<p class="rule">在無限恐怖 TRPG 中，有三種主要貨幣：</p>
+<p class="rule">支線：支線分爲 5 種，從低到高分別爲 DCBAS 。多數情況下，一個標價爲 C 的能力幾乎一定會比一個標價爲 D 的能力要強大，而一個標價爲 B 的能力也會相應比 C 能力更強。擁有一整套 S 級能力並且用他們打出一套華麗的連鎖是每一個輪迴者的夢想。支線可以自由地拆分或組裝。 3 個 D 可以拼成一個 C ，然後 3 個 C 可以拼成一個 B ，以此類推。同樣的，反向的拆解也是可以進行的，一個 C 可以被拆開來購買 3 個不同的 D 支線資源。</p>
+<p class="rule">獎勵點數：又被稱作分數，是無限恐怖世界觀裏最爲常見的貨幣。一般情況下，你所能購買的資源都需要支付一定的支線 和 獎勵點數。比如一杆高能粒子脈衝步槍的標價爲 D+500 ，這就意味着你需要支付一個 D 支線和 500 獎勵點數來換取這一昂貴的未來科技武器。</p>
+<p class="rule">XP ：即經驗。 XP 對應表現在影片中通過歷練提升自己的實力。顯而易見地，一個人獲得的 XP 不可能轉讓給另外一個人。 XP 也不可能用來從無到有地生成某項能力，而是必須要在有一定基礎的情況下進行“鑽研”或“訓練”來提升。更多的內容可以在“經驗值系統”與“自學能力規則”這兩頁進行查詢。</p>
+<p class="rule">通常情況下，每經歷一場影片，一個輪迴者至少會獲得 D+1000 作爲通關獎勵。這個數值可能會因爲不同的 ST 而產生變化。</p>
+<p class="rule">在“資源部分”，你可以找到各式各樣的能力與物品，每一個都有各自的標價。你可以花費對應的支線、獎勵點數與經驗來購買並且學習他們。提升一名角色的屬性與技能也需要花費獎勵點數或經驗。</p>
+<p class="rule">人物卡樣板</p>
+<p class="rule">以下是一個較爲簡略的人物卡樣板。你也可以到各個無限恐怖 TRPG 的羣中尋找空白人物卡。</p>
+<p class="rule">姓名：</p>
+<p class="rule">性別：</p>
+<p class="rule">年齡：</p>
+<p class="rule">身高 / 體重：？？ / ？？</p>
+<p class="rule">種族 / 國籍：？？ / ？？</p>
+<p class="rule">語言：</p>
+<p class="rule">外貌 / 特徵：</p>
+<p class="rule">性格 / 個性：</p>
+<p class="rule">概述：</p>
+<p class="rule">美德 / 惡德（角色特性）：</p>
+<p class="rule">缺陷：</p>
+<p class="rule">天賦：</p>
+<p class="rule">怪癖：</p>
+<p class="rule">專長：</p>
+<p class="rule">▓▓▓▓屬性：</p>
+<p class="rule">▓力量：基礎（ 0 ）傳奇（ 0 ）</p>
+<p class="rule">▓敏捷：基礎（ 0 ）傳奇（ 0 ）</p>
+<p class="rule">▓耐力：基礎（ 0 ）傳奇（ 0 ）</p>
+<p class="rule">▓智力：基礎（ 0 ）傳奇（ 0 ）</p>
+<p class="rule">▓感知：基礎（ 0 ）傳奇（ 0 ）</p>
+<p class="rule">▓決心：基礎（ 0 ）傳奇（ 0 ）</p>
+<p class="rule">▓風度：基礎（ 0 ）傳奇（ 0 ）</p>
+<p class="rule">▓操控：基礎（ 0 ）傳奇（ 0 ）</p>
+<p class="rule">▓沉着：基礎（ 0 ）傳奇（ 0 ）</p>
+<p class="rule">▓▓▓▓技能：</p>
+<p class="rule">▓▓生理系技能：</p>
+<p class="rule">▓運動：（專業：）</p>
+<p class="rule">▓肉搏：（專業：）</p>
+<p class="rule">▓駕駛：（專業：）</p>
+<p class="rule">▓槍械：（專業：）</p>
+<p class="rule">▓手上功夫：（專業：）</p>
+<p class="rule">▓隱藏：（專業：）</p>
+<p class="rule">▓求生：（專業：）</p>
+<p class="rule">▓白刃：（專業：）</p>
+<p class="rule">▓弓箭：（專業：）</p>
+<p class="rule">▓▓心智系技能：</p>
+<p class="rule">▓學識：（專業：）</p>
+<p class="rule">▓電腦：（專業：）</p>
+<p class="rule">▓手藝 - 子項 A ：</p>
+<p class="rule">▓手藝 - 子項 B ：</p>
+<p class="rule">▓手藝 - 子項 C ：</p>
+<p class="rule">▓調查：（專業：）</p>
+<p class="rule">▓醫學：（專業：）</p>
+<p class="rule">▓神祕學：（專業：）</p>
+<p class="rule">▓科學：（專業：）</p>
+<p class="rule">▓▓互動系技能：</p>
+<p class="rule">▓動物溝通：（專業：）</p>
+<p class="rule">▓感受：（專業：）</p>
+<p class="rule">▓表達 - 子項 A ：</p>
+<p class="rule">▓表達 - 子項 B ：</p>
+<p class="rule">▓表達 - 子項 C ：</p>
+<p class="rule">▓脅迫：（專業：）</p>
+<p class="rule">▓交際：（專業：）</p>
+<p class="rule">▓掩飾：（專業：）</p>
+<p class="rule">▓▓▓▓衍生屬性：</p>
+<p class="rule">▓體積 = 標準（ 5 ）</p>
+<p class="rule">▓基礎速度 = 
+ 體積（ 5 ） + 敏捷（ 0 ） + 力量（ 0 ） + 傳奇敏捷（ 0 ） =0</p>
+<p class="rule">陸行速度 =</p>
+<p class="rule">飛行速度 =</p>
+<p class="rule">▓先攻 = 敏捷（ 0 ） + 
+ 沉着（ 0 ） =0</p>
+<p class="rule">▓生命值上限 = 耐力（ 0 ） + 體型（ 5 ） =0</p>
+<p class="rule">▓意志值 = 決心（ 0 ） + 沉着（ 0 ） + 傳奇決心（ 0 ） + 傳奇沉着（ 0 ） =0</p>
+<p class="rule">▓敏感範圍 = 感知（ 0 ）× 10 米 + 傳奇感知（ 0 ）× 20 米 =0</p>
+<p class="rule">▓▓▓▓檢定速查：</p>
+<p class="rule">▓意志檢定 = 意志值（ 0 ） + 傳奇決心（ 0 ） + 其他來源（ 0 ） =0+0</p>
+<p class="rule">▓意志豁免 = 意志值（ 0 ） + 傳奇決心（ 0 ） + 其他來源（ 0 ） =0+0</p>
+<p class="rule">▓反射豁免 = 敏捷（ 0 ） + 運動（ 0 ） + 其他來源（ 0 ） =0+0</p>
+<p class="rule">▓強韌豁免 = 耐力（ 0 ） + 求生（ 0 ） + 其他來源（ 0 ） =0+0</p>
+<p class="rule">▓偵查 = 感知（ 0 ） + 調查（ 0 ） + 其他來源（ 0 ） =0+0</p>
+<p class="rule">▓攻擊預設：</p>
+<p class="rule">攻擊方式：</p>
+<p class="rule">攻擊模式 = 對應屬性（ 0 ） + 對應技能（ 0 ） + 其他來源（ 0 ） =0</p>
+<p class="rule">攻擊附加成功 = 對應傳奇屬性（ 0 ） + 對應技能附加成功（ 0 ） + 其他來源（ 0=0</p>
+<p class="rule">攻擊特殊屬性：破甲 0 ，破魔 0 ，高速 0 ， 10 加骰</p>
+<p class="rule">命中額外特效：</p>
+<p class="rule">▓防禦預設：</p>
+<p class="rule">基礎防禦 = 敏捷（ 0 ） / 感知（ 0 ） =0</p>
+<p class="rule">閃避防禦 = 傳奇敏捷（ 0 ） =0</p>
+<p class="rule">全力防禦 = 基礎防禦（ 0 ） =0</p>
+<p class="rule">洞察防禦 = 傳奇感知（ 0 ） =0</p>
+<p class="rule">白刃格擋 = 白刃（ 0 ） =0</p>
+<p class="rule">盾牌防禦 = 裝備體積（ 0 ） =0</p>
+<p class="rule">肉搏格擋 = 肉搏（ 0 ） =0</p>
+<p class="rule">盔甲防禦 = 來源（ 0 ） =0</p>
+<p class="rule">天生防禦 = 來源（ 0 ） =0</p>
+<p class="rule">防禦附加成功 = 傳奇敏捷（ 0 ） + 傳奇感知（ 0 ） + 其他來源（ 0 ） =0</p>
+<p class="rule">防禦特殊屬性：</p>
+<p class="rule">其他防禦模式：</p>
+<p class="rule">▓▓▓▓計量槽：</p>
+<p class="rule">生命值：上限 0</p>
+<p class="rule">0 完好</p>
+<p class="rule">0B</p>
+<p class="rule">0L</p>
+<p class="rule">0A</p>
+<p class="rule">意志力： 0/0</p>
+<p class="rule">能量池： 0/0</p>
+<p class="rule">▓▓▓▓血統：</p>
+<p class="rule">▓▓▓▓改造：</p>
+<p class="rule">▓▓▓▓瞳術：</p>
+<p class="rule">▓▓▓▓修真功法：</p>
+<p class="rule">▓▓▓▓魔導書：</p>
+<p class="rule">▓▓▓▓稱號：</p>
+<p class="rule">▓▓▓▓技藝：</p>
+<p class="rule">▓▓▓▓能量池：</p>
+<p class="rule">▓▓▓▓施法者職能：</p>
+<p class="rule">▓▓▓▓裝備物品：</p>
+<p class="rule">▓▓▓▓包裹物品：</p>
+<p class="rule">▓▓▓▓購買記錄：</p>
+<p class="rule">▓▓▓▓錢包：</p>
+<p class="trefhint">標有 <span class="tref">灰底字</span> 的關鍵字可點開規則卡。</p>
+</div>
+<div id="tpop" class="tpop" hidden>
+  <button class="tpclose" aria-label="關閉">×</button>
+  <div class="tpbody"></div>
+</div>
+<script>
+(function(){
+  var terms=null,pop=document.getElementById('tpop'),body=pop.querySelector('.tpbody');
+  function load(){
+    if(terms) return Promise.resolve(terms);
+    return fetch(new URL('../../../terms.json', location.href)).then(function(r){return r.json();})
+      .then(function(d){terms={};d.forEach(function(t){terms[t.term]=t;});return terms;});
+  }
+  function card(t,v){
+    var lines=[t.card].concat((t.notes||[]).slice(0,2)).filter(Boolean);
+    var src='出處 '+t.source.page+(t.source.p?' p'+t.source.p:'');
+    return '<div class="tname">'+t.term+(v?' '+v:'')+'</div>'+
+      lines.map(function(l,i){return '<p class="'+(i?'tn':'tm')+'">'+l+'</p>';}).join('')+
+      '<div class="tsrc">'+src+' ｜ '+(t.pages||0)+' 頁使用</div>';
+  }
+  function show(el){
+    load().then(function(map){
+      var t=map[el.dataset.t]; if(!t) return;
+      body.innerHTML=card(t,el.dataset.v);
+      var r=el.getBoundingClientRect();
+      pop.hidden=false;
+      var top=r.bottom+window.scrollY+8, left=Math.min(r.left+window.scrollX, window.innerWidth-320);
+      pop.style.top=top+'px'; pop.style.left=Math.max(8,left)+'px';
+      el.scrollIntoView({block:'center'});
+    });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('.tref');
+    if(el && !el.closest('#tpop')){e.preventDefault();show(el);}
+    else if(!e.target.closest('#tpop')){pop.hidden=true;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')pop.hidden=true;});
+  pop.querySelector('.tpclose').onclick=function(){pop.hidden=true;};
+  // 深連結：?t=破甲 自動開啟第一個符合的規則卡
+  var want=new URLSearchParams(location.search).get('t');
+  if(want){
+    var hit=document.querySelector('.tref[data-t="'+want+'"]');
+    if(hit) show(hit);
+  }
+})();
+</script>
+</body>
+</html>
