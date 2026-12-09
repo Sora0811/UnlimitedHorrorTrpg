@@ -18,6 +18,7 @@
 | 想直接查資源 | [md-v2/INDEX.md](md-v2/INDEX.md)（1,019 頁）＋[md-v2/閱讀提示.md](md-v2/閱讀提示.md) |
 | 想在網頁上讀 | <https://sora0811.github.io/UnlimitedHorrorTrpg/>（整理版 `/reader/`、原文站 `/Resource/`） |
 | **要複查資料（協作者／Agent）** | **本文件 §0.5**（資料地圖、驗收命令、已知問題、禁止事項） |
+| 想規劃規則書重寫 | [RULES-OUTLINE-v2.md](work/rules-research/RULES-OUTLINE-v2.md)（六部大綱）、[RULES-FROM-RESOURCES.md](work/rules-research/RULES-FROM-RESOURCES.md)（資源書裡的 26 條規則） |
 | 想了解工程與驗收 | [DELIVERY-2026-12-07.md](DELIVERY-2026-12-07.md)、[ACCEPTANCE-REPORT.md](work/rules-research/ACCEPTANCE-REPORT.md) |
 | 想接續研究 | [work/rules-research/](work/rules-research/)（規則基準、改造結構、交叉研究、原文問題、標籤設計） |
 
