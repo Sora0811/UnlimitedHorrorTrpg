@@ -53,7 +53,7 @@ def split_head(text: str) -> tuple[str, str]:
     if not cands:
         return text, ""
     i = min(cands)
-    return text[:i], text[i + 1:].lstrip("\u3000 ")
+    return text[:i], text[i + 1:]
 
 
 def level_of(kind: str) -> int:
