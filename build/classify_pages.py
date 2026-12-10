@@ -79,6 +79,9 @@ def features(nodes, info):
 
 
 def classify(f):
+    # 高欄位卻幾乎沒有條目 → 結構失效（複雜頁常態）
+    if f["f"] >= 80 and f["entries"] <= 1:
+        return 2
     if not f["anoms"]:
         if f["entries"] >= 2 or (f["f"] >= 3 and f["h"] >= 2):
             return 1
