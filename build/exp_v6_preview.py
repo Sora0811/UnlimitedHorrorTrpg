@@ -13,7 +13,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = ROOT / "work" / "experiment" / "v6"
-OUT = ROOT / "reader" / "v6-preview" / "index.html"
+import sys
+CAT = sys.argv[1] if len(sys.argv) > 1 else "瞳術"
+OUT = ROOT / "reader" / "v6-preview" / CAT / "index.html"
 
 
 def md_to_html(md: str) -> str:
@@ -75,9 +77,9 @@ def mark(text: str) -> str:
 
 def main():
     pages = []
-    for f in sorted((BASE / "out").glob("資源_瞳術_*.md")):
+    for f in sorted((BASE / "out").glob(f"資源_{CAT}_*.md")):
         md = f.read_text(encoding="utf-8")
-        name = f.stem.replace("資源_瞳術_", "")
+        name = f.stem.replace(f"資源_{CAT}_", "")
         body = md.split("## 段號對照")[0]
         body = re.sub(r"(?m)^#\s+.*\n?", "", body, count=1)
         pages.append({"name": name, "html": md_to_html(body),
@@ -94,7 +96,7 @@ def main():
     html_doc = f"""<!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>v6 預覽：瞳術</title>
+<title>v6 預覽：{CAT}</title>
 <style>
 body{{margin:0;background:#faf9f7;color:#222;font:16px/1.85 -apple-system,"Noto Sans TC","Microsoft JhengHei",sans-serif}}
 header{{position:sticky;top:0;background:#fff;border-bottom:1px solid #e4e4e4;padding:10px 16px;display:flex;gap:12px;align-items:center;z-index:9}}
@@ -116,7 +118,7 @@ th,td{{border:1px solid #e4e4e4;padding:6px 8px;text-align:left}}
 #pop b{{color:#8a5a2b;font-size:13px}}
 #pop .src{{color:#9a8f7c;font-size:11px;margin-top:5px}}
 </style></head><body>
-<header><h1>v6 預覽：瞳術</h1><input id="q" placeholder="搜尋條目／內文（例如：寫輪眼、輪墓、破甲）"><span id="cnt"></span></header>
+<header><h1>v6 預覽：{CAT}</h1><input id="q" placeholder="搜尋條目／內文（例如：寫輪眼、輪墓、破甲）"><span id="cnt"></span></header>
 <main id="list"></main>
 <div id="pop" hidden></div>
 <script>

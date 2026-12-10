@@ -14,21 +14,26 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BASE = ROOT / "work" / "experiment" / "v6"
 OUT = BASE / "out"
+import sys
+CAT = sys.argv[1] if len(sys.argv) > 1 else "瞳術"
 
-QUERIES = [
-    "寫輪眼", "六道輪迴眼", "白眼", "直死魔眼", "十字眼",
-    "瞳術", "萬花筒", "輪墓", "破甲", "高速",
-]
+QUERIES_BY_CAT = {
+    "瞳術": ["寫輪眼", "六道輪迴眼", "白眼", "直死魔眼", "十字眼",
+              "瞳術", "萬花筒", "輪墓", "破甲", "高速"],
+    "魔導書": ["魔導書", "法術", "施法", "專業", "威力值",
+                "能耗", "價格", "咒文", "爆裂", "治癒"],
+}
+QUERIES = QUERIES_BY_CAT.get(CAT, QUERIES_BY_CAT["瞳術"])
 
 
 def load_pages():
     pages = {}
-    for f in sorted(OUT.glob("資源_瞳術_*.md")):
+    for f in sorted(OUT.glob(f"資源_{CAT}_*.md")):
         text = f.read_text(encoding="utf-8")
         title = re.search(r"(?m)^#\s+(.+)$", text)
         entries = re.findall(r"(?m)^#{2,3}\s+(.+)$", text)
         body = text.split("段號對照")[0]
-        pages[f.stem.replace("資源_瞳術_", "")] = {
+        pages[f.stem.replace(f"資源_{CAT}_", "")] = {
             "title": title.group(1).strip() if title else f.stem,
             "entries": [e.strip() for e in entries],
             "text": body,
@@ -92,9 +97,9 @@ def main():
           f"- 【】標籤可在詞典查到：{hit}/{tot}" if tot else "- 無標籤",
           ]
 
-    (BASE / "TEST-RESULT.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+    (BASE / f"TEST-RESULT-{CAT}.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print(f"pages={len(pages)} queries={len(QUERIES)} hit={ok} tags={hit}/{tot}")
-    print("→ TEST-RESULT.md")
+    print(f"→ TEST-RESULT-{CAT}.md")
 
 
 if __name__ == "__main__":
