@@ -34,9 +34,10 @@ def check(name: str) -> dict:
     out_p = BASE / "out" / f"{name}.md"
     if not out_p.is_file():
         return {"name": name, "missing_file": True}
-    out_text = out_p.read_text(encoding="utf-8")
-    # 去掉附錄（段號對照）再比對內容
-    out_text = out_text.split("段號對照")[0]
+    full = out_p.read_text(encoding="utf-8")
+    has_map = "段號對照" in full
+    # 去掉附錄（標題列整行）再比對內容
+    out_text = full.split(chr(10) + "## 段號對照")[0]
     out = norm(out_text)
 
     missing = src - out
@@ -44,7 +45,7 @@ def check(name: str) -> dict:
 
     h = {f"h{i}": len(re.findall(rf"(?m)^{'#' * i}\s", out_text)) for i in (1, 2, 3, 4)}
     fields = len(re.findall(r"(?m)^[^\s#|>-][^：:\n]{0,12}[：:]", out_text))
-    has_map = "段號對照" in out_text
+
     # 每個 h2 底下是否有欄位
     blocks = re.split(r"(?m)^##\s", out_text)[1:]
     no_field = sum(1 for b in blocks if not re.search(r"(?m)^[^\s#|>-][^：:\n]{0,12}[：:]", b))
