@@ -70,10 +70,13 @@ def build(name: str, spec: list[tuple]) -> dict:
     conv = 0
 
     def path_label(extra: str | None = None) -> str:
-        parts = [hpath[k] for k in sorted(hpath)]
+        """對照表用的短位置標籤：最深一層標題／欄位名（頁名層不再重複）。"""
+        deep_lv = max(hpath) if hpath else 1
+        deep = hpath[deep_lv]
+        parts = [] if deep_lv == 1 else [deep]
         if extra:
             parts.append(extra)
-        return "／".join(parts)
+        return "／".join(parts) if parts else "（頁首）"
 
     for b in spec:
         kind = b[0]
@@ -107,7 +110,7 @@ def build(name: str, spec: list[tuple]) -> dict:
             heads[lv] += 1
             levels.append(lv)
             block = "#" * lv + " " + left + (("\n\n" + right) if right else "")
-            chunks.append((block, path_label(), [p]))
+            chunks.append((block, "#" * lv + " " + left, [p]))
 
         elif kind == "F":
             p = b[1]
