@@ -90,7 +90,8 @@ def main():
 
     cards = {k: {"term": t["term"], "card": t["card"],
                  "notes": (t.get("notes") or [])[:2],
-                 "src": t["source"]["page"] + (f" p{t['source']['p']}" if t["source"].get("p") else "")}
+                 "src": t["source"]["page"] + (f" p{t['source']['p']}" if t["source"].get("p") else ""),
+                 "url": "../../" + t["source"]["page"] + "/"}
              for k, t in tmap.items()}
 
     html_doc = f"""<!DOCTYPE html>
@@ -106,7 +107,10 @@ header h1{{font-size:16px;margin:0;color:#8a5a2b}}
 main{{max-width:900px;margin:0 auto;padding:20px}}
 section{{background:#fff;border:1px solid #e8e2d6;border-radius:8px;padding:16px 18px;margin-bottom:16px}}
 section.hide{{display:none}}
-h2{{font-size:20px;margin:18px 0 8px;padding-left:9px;border-left:4px solid #8a5a2b}}
+section > h2:first-of-type{{font-size:23px;margin:4px 0 14px;padding-left:10px;border-left:5px solid #8a5a2b;color:#7a4a1e}}
+section h2:not(:first-of-type){{font-size:19px;margin:16px 0 8px;padding-left:9px;border-left:4px solid #c9a96a;background:#fdfaf4}}
+section h3{{font-size:17px}}
+section h4{{font-size:15px;color:#555}}
 h3{{font-size:17px;margin:14px 0 6px}}
 h4{{font-size:15px;margin:12px 0 4px;color:#444}}
 blockquote{{margin:10px 0;padding:8px 12px;background:#eef4ff;border-left:3px solid #4a7bd0;font-size:14px;color:#2c3e57}}
@@ -144,7 +148,8 @@ document.addEventListener('click', e => {{
   if (el && !el.closest('#pop')) {{
     const t = CARDS[el.dataset.t];
     pop.innerHTML = t ? `<b>${{t.term}}${{el.dataset.v ? ' ' + el.dataset.v : ''}}</b><p>${{t.card}}</p>` +
-      (t.notes.length ? `<p>${{t.notes.join('<br>')}}</p>` : '') + `<div class="src">${{t.src}}</div>`
+      (t.notes.length ? `<p>${{t.notes.join('<br>')}}</p>` : '') + `<div class="src">${{t.src}}</div>` +
+        (t.url ? `<div style="margin-top:6px"><a href="${{encodeURI(t.url)}}" style="color:#8a5a2b">→ 進入完整規則</a></div>` : '')
       : `<b>${{el.dataset.t}}</b><p>（此詞未在詞典中）</p>`;
     const r = el.getBoundingClientRect();
     pop.hidden = false;
