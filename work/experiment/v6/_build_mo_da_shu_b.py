@@ -76,6 +76,16 @@ def P(*pns: int):
     return ("P", list(pns))
 
 
+def L(*pns: int):
+    """逐行清單：段與段之間只換行、不空行（原文為列舉行時使用）"""
+    return ("L", list(pns))
+
+
+def R(label: str):
+    """段號對照表的分列：下一個內容區塊另起一列（不併入上一個標題的列）"""
+    return ("R", label)
+
+
 def build(name: str, spec: list[tuple]) -> dict:
     paras = load(name)
     n = len(paras)
@@ -83,12 +93,12 @@ def build(name: str, spec: list[tuple]) -> dict:
 
     used: list[int] = []
     blocks: list[tuple[str, str, list[int]]] = []   # (kind, text, pns)
-    rows: list[tuple[str, list[int]]] = []
+    rows: list[list] = []                            # [label, pns]
     hpath: dict[int, str] = {}
     heads = {1: 0, 2: 0, 3: 0, 4: 0}
     levels: list[int] = []
     conv = 0
-    row_open = False
+    pending: list[str | None] = [None]
 
     def path_label(extra: str | None = None) -> str:
         parts = [hpath[k] for k in sorted(hpath)]
@@ -96,19 +106,22 @@ def build(name: str, spec: list[tuple]) -> dict:
             parts.append(extra)
         return "／".join(parts)
 
-    def open_row(label: str, pns: list[int]) -> None:
-        nonlocal row_open
-        rows.append((label, list(pns)))
-        row_open = True
-
     def add_row_pns(pns: list[int]) -> None:
-        nonlocal row_open
-        if not row_open:
-            open_row("（頁首）", [])
+        if pending[0] is not None:
+            rows.append([path_label(pending[0]), list(pns)])
+            pending[0] = None
+            return
+        if not rows or rows[-1][0] == "（頁名）":
+            rows.append(["（頁首）", list(pns)])
+            return
         rows[-1][1].extend(pns)
 
     for b in spec:
         kind = b[0]
+
+        if kind == "R":
+            pending[0] = b[1]
+            continue
 
         if kind == "TEDIT":                      # 頁名 → #（編輯部新增）
             text = b[1]
@@ -116,7 +129,7 @@ def build(name: str, spec: list[tuple]) -> dict:
             heads[1] += 1
             levels.append(1)
             blocks.append(("H", f"# {text}", []))
-            open_row("（頁名）", [])
+            rows.append(["（頁名）", []])
 
         elif kind == "H":                        # 標題
             _, lv, p, mode = b
@@ -138,7 +151,8 @@ def build(name: str, spec: list[tuple]) -> dict:
             levels.append(lv)
             block = "#" * lv + " " + left + (("\n\n" + right) if right else "")
             blocks.append(("H", block, [p]))
-            open_row(path_label(), [p])
+            rows.append([path_label(), [p]])
+            pending[0] = None
 
         elif kind in ("F", "FR"):                # 欄位行（原樣，冒號保留）
             if kind == "F":
@@ -150,11 +164,12 @@ def build(name: str, spec: list[tuple]) -> dict:
             blocks.append(("F", text, ps))
             add_row_pns(ps)
 
-        elif kind == "P":                        # 敘述段落（可多段）
+        elif kind in ("P", "L"):                 # 敘述段落／逐行清單
             ps = b[1]
             used.extend(ps)
-            text = "\n\n".join(paras[p] for p in ps)
-            blocks.append(("P", text, ps))
+            sep = "\n" if kind == "L" else "\n\n"
+            text = sep.join(paras[p] for p in ps)
+            blocks.append((kind, text, ps))
             add_row_pns(ps)
 
         else:
@@ -243,13 +258,14 @@ PAGES["資源_魔導書_魔導書總綱"] = {
         H(3, 42, "whole"),                      # S 級： S+16000
         F(43), F(44), F(45),
         H(4, 46),                               # 基本加成
+        R("（特性條文）"),
         F(47),                                  # 鬼械神：對於沒有寫明…
         H(4, 48, "whole"),                      # 鬼械神（能力規格區塊）
         P(49), P(50), P(51), P(52), P(53), P(54), P(55), P(56), P(57), P(58),
         H(2, 59),                               # 請注意
     ],
     "notes": """- 本頁是魔導書的**共通規則頁**，不是單一可購買資源：`##` 是規則區塊（「不同的魔導書」「魔導書系統」「請注意」），D–S 五階是「魔導書系統」內的同一本魔導書的升級階梯（`###`），各階中有獨立說明的特性再降一層（`####`）。依據是 p10「你從主神空間買到的魔法書都各自不同，你只能擁有一本魔法書」與 p59「魔導書必須花費分數和支線購買」——階級不是五個獨立兌換單位，故 `##` 數（3）不等於階級數（5）。
-- `#` 頁名「魔導書總綱」四字中「總綱」二字原文全頁未出現（原文首段即「不同的魔導書」），為編輯部新增，僅此 2 字，已在轉換記帳標明；其餘一字未改。
+- `#` 頁名「魔導書總綱」是編輯部新增的標題行：原文全頁沒有頁標題（首段即「不同的魔導書」），故字元多重集多出 5（頁名 5 字各多計 1 次，見轉換記帳）。正文本身一字未改、未增、未刪。
 - p47「鬼械神：對於沒有寫明特殊能力的魔導書，可以視爲 S 級能力是鬼械神。」與 p48「鬼械神」同名。p47 屬特性列表中的定義句，保留為欄位行（冒號保留、未拆）；p48 才是鬼械神的能力規格區塊，升為 `#### 鬼械神`。兩處同名並存，未合併也未改名。
 - p59「請注意：…」是適用於所有魔導書的通用規則，原文置於頁尾；維持原位置但另立頂層 `## 請注意`，避免被誤讀為 S 級專屬。
 - 各階的欄位次序照原文（D 級「描述」在「基本加成」之前），未調整為統一欄序。
@@ -273,7 +289,8 @@ PAGES["資源_魔導書_劍魔魔導書"] = {
         H(4, 20),                               # 劍之精靈：
         H(2, 21, "whole"),                      # 劍魔法術書
         P(22),
-        P(23), P(24), P(25), P(26), P(27),
+        L(23, 24, 25, 26),                      # 法術分級列表
+        P(27),
         H(3, 28, "whole"),                      # 魔力爆發： D+500
         P(29), P(30), P(31), P(32),
         H(3, 33, "whole"),                      # 劍之精靈： DD+1000
@@ -315,7 +332,7 @@ PAGES["資源_魔導書_影靈衣魔導書"] = {
         P(35),
         H(4, 36),                               # 影靈無雙：
         H(2, 37),                               # 法術列表：
-        P(38), P(39), P(40), P(41),
+        L(38, 39, 40, 41),
         H(3, 42, "whole"),                      # 輝劍鳥之影靈衣
         FR(43, 55),
         H(3, 56, "whole"),                      # 尤尼科之影靈衣
@@ -372,6 +389,7 @@ PAGES["資源_魔導書_槍火之章"] = {
         FR(6, 12),
         H(4, 13, "whole"),                      # 天
         FR(14, 20),
+        R("（並列說明）"),
         P(21),
         H(4, 22, "whole"),                      # 天地（步槍）
         FR(23, 29),
@@ -391,7 +409,8 @@ PAGES["資源_魔導書_槍火之章"] = {
         H(2, 64, "whole"),                      # D 級：構造，超負荷
         H(3, 69, "whole"),                      # 構造
         FR(70, 77),
-        P(78), P(79), P(80), P(81), P(82), P(83), P(84),
+        P(78), P(79),
+        L(80, 81, 82, 83, 84),                  # 各槍種可兌換的威力值效果
         H(3, 85, "whole"),                      # 超負荷
         FR(86, 93),
         P(94), F(95),
@@ -436,7 +455,7 @@ PAGES["資源_魔導書_槍火之章"] = {
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     print(f"{'頁面':26s} {'段':>4s} {'冒':>3s} {'#':>3s}{'##':>3s}{'###':>4s}{'####':>5s} "
-          f"{'缺':>3s}{'多':>3s} 多出字元")
+          f"{'缺':>3s}{'多':>3s}")
     for name, cfg in PAGES.items():
         res = build(name, cfg["spec"])
         out = res["body"]
@@ -444,16 +463,16 @@ def main() -> None:
         extra = norm(out) - norm(src_body(name))
         assert sum(missing.values()) == 0, f"{name}：缺字 {missing.most_common(10)}"
         chars = ""
-        note = "- 字元守恆：缺失 0、多出 0（全頁字元多重集與原文一致）"
+        note = "字元守恆：缺失 0、多出 0（全頁字元多重集與原文一致）"
         if extra:
-            chars = "".join(sorted(extra.elements()))
-            note = (f"- 字元守恆：缺失 0；多出 {sum(extra.values())} 字"
-                    f"（「{chars}」）＝ `#` 頁名新增字元，原文無此字")
+            title = cfg["spec"][0][1]
+            note = (f"字元守恆：缺失 0；多出 {sum(extra.values())} 字"
+                    f"（`#` 頁名「{title}」整行為編輯部新增，故其 {len(title)} 字各多計 1 次）")
         text = render(res, cfg["notes"], note)
         (OUT / f"{name}.md").write_text(text, encoding="utf-8")
         h = res["heads"]
         print(f"{name:26s} {res['n']:4d} {res['conv']:3d} {h[1]:3d}{h[2]:3d}{h[3]:4d}{h[4]:5d} "
-              f"{sum(missing.values()):3d}{sum(extra.values()):3d} {chars if extra else ''}")
+              f"{sum(missing.values()):3d}{sum(extra.values()):3d}")
     print("\n4 頁已寫入", OUT)
 
 

@@ -29,7 +29,7 @@ for name in NAMES:
     body = full.split("\n## 段號對照")[0]
     got_lines = []
     for line in body.split("\n"):
-        if not line.strip():
+        if not line.strip() or set(line.strip()) == {"-"}:
             continue
         if line.startswith("#"):
             got_lines.append(re.sub(r"^#+\s*", "", line))
@@ -37,14 +37,27 @@ for name in NAMES:
             got_lines.append(line)
     got = "".join(got_lines)
 
-    same = src == got
-    print(f"{name}: 逐字串接相同={same}  src={len(src)}字 / out={len(got)}字")
+    # got 必須是 src 刪掉「N 個分隔冒號」後的結果：兩指標比對，只准在冒號處刪字
+    i = j = 0
+    dropped = []
+    while i < len(src) and j < len(got):
+        if src[i] == got[j]:
+            i += 1
+            j += 1
+        elif src[i] in "：:":
+            dropped.append((i, src[max(0, i - 8):i + 8]))
+            i += 1
+        else:
+            break
+    rest_src, rest_got = src[i:], got[j:]
+    same = (not rest_got) and all(c in "：:" for c in rest_src)
+    if same:
+        remaining = [c for c in rest_src]
+        dropped += [(None, c) for c in remaining]
+    print(f"{name}: 逐字串接(僅刪分隔冒號)={same}  src={len(src)}字 / out={len(got)}字 / 刪除冒號={len(dropped)}")
     if not same:
         ok = False
-        for i, (a, b) in enumerate(zip(src, got)):
-            if a != b:
-                print(f"  首個差異 @{i}: src={src[i-30:i+30]!r} / out={got[i-30:i+30]!r}")
-                break
+        print(f"  src 剩餘={rest_src[:60]!r}  out 剩餘={rest_got[:60]!r}")
 
 # 標題層級不跳階
 for name in NAMES:
