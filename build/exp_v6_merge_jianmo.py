@@ -89,6 +89,9 @@ def main():
     for level in ("D", "C", "B", "A"):
         d = lv[level]
         bonus = to_jianmo(d["bonus"])
+        parts_b = [x.strip("。 .") for x in re.split(r"[，,]", bonus) if x.strip()]
+        attr_line = "、".join(x for x in parts_b if "提升" not in x)
+        skill_line = "、".join(x for x in parts_b if "提升" in x)
         traits = [t for t in d["traits"] if t not in ARMOR_TRAITS]
         replaced = [t for t in d["traits"] if t in ARMOR_TRAITS]
         own_names = [n for n, _ in own[level]]
@@ -97,7 +100,8 @@ def main():
 
         rows = [
             ("價格", d["head"], "《魔導書總綱》"),
-            ("屬性／技能", bonus or "（總綱未列）", "總綱＋p5（智力→敏捷、神祕學→白刃）"),
+            ("屬性", attr_line or "（總綱未列）", "總綱＋p5（智力→敏捷）"),
+            ("技能", skill_line or "（總綱未列）", "總綱＋p5（神祕學→白刃）"),
             ("能量池", "魔力（p9：獲得白刃技能值提升；冥想一小時回復白刃技能值／點）", "總綱＋p9"),
             ("技能樹", "開啓劍魔專有技能樹（p3）", "總綱＋p3"),
             ("特性", trait_html + ("；原「" + "、".join(replaced) + "」依 p7 改為每級額外附贈一個特性" if replaced else ""),
