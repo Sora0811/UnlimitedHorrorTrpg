@@ -1,43 +1,55 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""魔導書共通資訊回流：把《魔導書總綱》的階級骨架，接到個別魔導書。
+"""魔導書共通資訊回流 v2：依各書實際規格替換，不無條件套五階。
 
-輸出：
-  work/experiment/v6/out_merged/<書>.md   （原文＋回流區塊）
-  reader/v6-preview/魔導書回流/index.html （單頁預覽，標示跨頁引用）
+裁定（2026-12-11）：
+  - 不提供甲冑者，回流區塊不保留甲冑敘述，改列「實際差異」
+  - 能量池非「魔力」者，改用該書的能量池
+  - 無法升至 S 級者，不列 S 級
 """
 from __future__ import annotations
 
 import html
-import json
 import re
-import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = ROOT / "work" / "experiment" / "v6"
 OUT_MD = BASE / "out_merged"
 
-BOOKS = ["資源_魔導書_劍魔魔導書", "資源_魔導書_夜天之書"]
+ALL = ["D", "C", "B", "A", "S"]
 
-# 個別書的實際適用（依原文，不套用五階）
-LEVEL_FILTER = {
-    "資源_魔導書_劍魔魔導書": (["D", "C", "B", "A"],
-        ["劍魔魔導書無法提升至S級（p8）"],
-        ["劍魔魔導書不提供魔術甲冑，改為每等級額外附贈一個特性（p7）"]),
+OVERRIDES = {
+    "資源_魔導書_劍魔魔導書": {
+        "levels": ["D", "C", "B", "A"],
+        "notes": ["不提供魔術甲冑，改為每等級額外附贈一個特性（p7）",
+                  "無法提升至 S 級（p8）",
+                  "專有法術：D 級魔力爆發、C 級劍之精靈（p23–p24）"],
+    },
+    "資源_魔導書_十三夜書": {"notes": ["沒有魔術甲冑，且具有特殊的鬼械神"]},
+    "資源_魔導書_奧術神座": {"notes": ["沒有魔術甲冑，且不具有鬼械神"]},
+    "資源_魔導書_第七之書": {"notes": ["魔術甲冑：沒有魔術甲冑，而是使持有者產生永久的變化"]},
+    "資源_魔導書_火之滅龍魔導書": {
+        "levels": ["B", "A"],
+        "notes": ["屬性全都替換成相同數值的風度屬性；決心屬性替換成相同數值的耐力屬性"],
+    },
+    "資源_魔導書_鐵之魔龍魔導書": {"levels": ["B", "A"], "notes": ["屬性全都替換（同火之滅龍系列）"]},
+    "資源_魔導書_天之滅龍魔導書": {"levels": ["B", "A"], "notes": ["屬性全都替換（同系列）"]},
+    "資源_魔導書_恩至尊魔法師手札": {"notes": ["屬性全都替換成相同數值的決心屬性"]},
+    "資源_魔導書_阿爾特水晶-ALTOCRYSTARIUM": {
+        "energy": "朱雀魔力",
+        "notes": ["屬性全都替換成相同數值的感知屬性"],
+    },
 }
-COMMON = {"基本加成", "法術記錄", "物品本質", "認主", "施法者", "獨佔"}
 
 
-def level_blocks(text: str):
-    """從總綱抽出 D/C/B/A/S 各級：標題、欄位、特性說明。"""
-    body = text.split("## 段號對照")[0]
+def levels_from(common_md: str) -> dict:
+    body = common_md.split("## 段號對照")[0]
     parts = re.split(r"(?m)^###\s+([A-S] 級[^\n]*)$", body)
     out = {}
     for i in range(1, len(parts), 2):
         head = parts[i].strip()
         chunk = parts[i + 1]
-        level = head[0]
         fields, traits = [], []
         for line in chunk.split("\n"):
             s = line.strip()
@@ -48,53 +60,50 @@ def level_blocks(text: str):
                 traits.append((m.group(1), m.group(2)))
             elif re.match(r"^[^\s#]{1,8}[：:]", s):
                 fields.append(s)
-            elif not s.startswith("#"):
+            elif not s.startswith("###"):
                 fields.append(s)
-        out[level] = {"head": head, "fields": fields, "traits": traits}
+        out[head[0]] = {"head": head, "fields": fields, "traits": traits}
     return out
 
 
-def merge(book: str, levels: dict) -> str:
+def build(book: str, levels: dict) -> tuple[str, str]:
     src = (BASE / "out" / f"{book}.md").read_text(encoding="utf-8")
     title = re.search(r"(?m)^#\s+(.+)$", src).group(1)
-    body = src.split("## 段號對照")[0]
+    cfgs = OVERRIDES.get(book, {})
+    allowed = cfgs.get("levels", ALL)
+    energy = cfgs.get("energy")
+    body = src.split("## 段號對照")[0].rstrip()
+    body = re.sub(r"(?m)^#\s+.*$", "", body, count=1)
 
-    allowed, notes, exceptions = LEVEL_FILTER.get(book, (["D", "C", "B", "A", "S"], [], []))
-    blocks = []
-    if notes or exceptions:
-        rows = ["## 本書的適用範圍", ""]
-        for n in notes + exceptions:
-            rows += [f"- {n}", ""]
-        blocks.append("\n".join(rows))
-    for lv in ("D", "C", "B", "A", "S"):
-        if lv not in allowed:
-            continue
-        if lv not in levels:
+    blocks = ["## 階級規格（依《魔導書總綱》回流）", ""]
+    if cfgs.get("notes"):
+        blocks += ["### 本書的實際差異", ""]
+        blocks += [f"- {n}" for n in cfgs["notes"]]
+        blocks.append("")
+
+    for lv in ALL:
+        if lv not in allowed or lv not in levels:
             continue
         d = levels[lv]
-        rows = [f"## {d['head']}", "",
-                f"> 跨頁引用：《魔導書總綱》§魔導書系統 {lv} 級（本頁原文未載，依總綱回流）", ""]
+        blocks += [f"## {d['head']}", "",
+                   f"> 跨頁引用：《魔導書總綱》§魔導書系統 {lv} 級（文字同總綱，本頁未載）", ""]
         for f in d["fields"]:
-            rows.append(f)
-            rows.append("")
+            if energy and f.startswith("能量池："):
+                f = f"能量池：{energy}"
+            blocks += [f, ""]
         if d["traits"]:
-            names = "、".join(n for n, _ in d["traits"])
-            rows += [f"特性：{names}", ""]
+            blocks += ["特性：" + "、".join(n for n, _ in d["traits"]), ""]
             for n, v in d["traits"]:
-                rows += [f"### {n}", "", v, ""]
-        blocks.append("\n".join(rows))
+                blocks += [f"### {n}", "", v, ""]
 
-    merged = (body.rstrip() + "\n\n---\n\n"
-              + "## 階級規格（依《魔導書總綱》回流）\n\n"
-              + "\n".join(blocks))
-    merged += """
+    merged = body + "\n\n---\n\n" + "\n".join(blocks) + """
 
 ## 段號對照
 
 | 輸出位置 | 來源 |
 |---|---|
 | 本頁內容 | 資源頁原文 |
-| 階級規格（D–S） | 《魔導書總綱》§魔導書系統（跨頁引用，非本頁原文） |
+| 階級規格 | 《魔導書總綱》§魔導書系統（跨頁引用） |
 """
     OUT_MD.mkdir(parents=True, exist_ok=True)
     (OUT_MD / f"{book}.md").write_text(merged, encoding="utf-8")
@@ -105,15 +114,12 @@ def md_to_html(md: str) -> str:
     out, lines, i = [], md.split("\n"), 0
     while i < len(lines):
         s = lines[i].rstrip()
-        if not s:
-            i += 1
-            continue
-        if s.strip() == "---":
+        if not s or s.strip() == "---":
             i += 1
             continue
         m = re.match(r"^(#{1,6})\s+(.*)$", s)
         if m:
-            lv = len(m.group(1)) + 1  # 頁名為 h2，內文自 h3 起
+            lv = min(len(m.group(1)) + 1, 6)
             out.append(f"<h{lv}>{html.escape(m.group(2))}</h{lv}>")
             i += 1
             continue
@@ -122,22 +128,15 @@ def md_to_html(md: str) -> str:
             while i < len(lines) and lines[i].strip().startswith(">"):
                 buf.append(lines[i].strip().lstrip("> ").strip())
                 i += 1
-            inner = "<br>".join(html.escape(b) for b in buf)
             cls = ' class="xref"' if "跨頁引用" in buf[0] else ""
-            out.append(f"<blockquote{cls}>{inner}</blockquote>")
+            out.append(f'<blockquote{cls}>' + "<br>".join(html.escape(b) for b in buf) + "</blockquote>")
             continue
-        if s.startswith("|"):
-            rows = []
-            while i < len(lines) and lines[i].strip().startswith("|"):
-                rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
+        if s.startswith("- "):
+            items = []
+            while i < len(lines) and lines[i].strip().startswith("- "):
+                items.append(html.escape(lines[i].strip()[2:]))
                 i += 1
-            out.append("<table>")
-            for ri, r in enumerate(rows):
-                if re.match(r"^[-: ]+$", "".join(r)):
-                    continue
-                tag = "th" if ri == 0 else "td"
-                out.append("<tr>" + "".join(f"<{tag}>{html.escape(c)}</{tag}>" for c in r) + "</tr>")
-            out.append("</table>")
+            out.append("<ul>" + "".join(f"<li>{x}</li>" for x in items) + "</ul>")
             continue
         out.append(f"<p>{html.escape(s)}</p>")
         i += 1
@@ -146,44 +145,43 @@ def md_to_html(md: str) -> str:
 
 def main():
     gz = (BASE / "out" / "資源_魔導書_魔導書總綱.md").read_text(encoding="utf-8")
-    levels = level_blocks(gz)
+    levels = levels_from(gz)
+    books = [p.stem for p in sorted((BASE / "out").glob("資源_魔導書_*.md")) if "總綱" not in p.stem]
 
-    sections = []
-    for book in BOOKS:
-        title, merged = merge(book, levels)
-        body_md = merged.split("## 段號對照")[0]
-        body_md = re.sub(r'(?m)^#\s+.*$', '', body_md, count=1)
-        sections.append(f'<section><h2>{html.escape(title)}</h2>{md_to_html(body_md)}</section>')
+    secs, nav = [], []
+    for book in books:
+        title, merged = build(book, levels)
+        secs.append(f'<section id="{html.escape(book)}"><h2>{html.escape(title)}</h2>'
+                    f'{md_to_html(merged.split("## 段號對照")[0])}</section>')
+        nav.append(f'<a href="#{html.escape(book)}">{html.escape(title)}</a>')
 
-    doc = f"""<!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="utf-8">
+    doc = f"""<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>魔導書資訊回流預覽</title>
-<style>
+<title>魔導書資訊回流預覽</title><style>
 body{{margin:0;background:#faf9f7;color:#222;font:16px/1.85 -apple-system,"Noto Sans TC","Microsoft JhengHei",sans-serif}}
 header{{position:sticky;top:0;background:#fff;border-bottom:1px solid #e4e4e4;padding:10px 16px;z-index:9}}
 header h1{{font-size:16px;margin:0;color:#8a5a2b}}
-main{{max-width:920px;margin:0 auto;padding:20px}}
-section{{background:#fff;border:1px solid #e8e2d6;border-radius:8px;padding:16px 18px;margin-bottom:24px}}
-h2{{font-size:21px;margin:6px 0 14px;padding-left:9px;border-left:4px solid #8a5a2b}}
-h3{{font-size:18px;margin:18px 0 8px;padding-left:8px;border-left:3px solid #c9a96a;background:#fdfaf4}}
-h4{{font-size:16px;margin:14px 0 6px;color:#5a4630}}
-h5{{font-size:15px;margin:12px 0 4px;color:#6b5a45}}
+#nav{{max-width:940px;margin:0 auto;padding:10px 16px;font-size:13px;line-height:2}}
+#nav a{{display:inline-block;margin-right:12px;color:#7a5a22}}
+main{{max-width:940px;margin:0 auto;padding:6px 16px 40px}}
+section{{background:#fff;border:1px solid #e8e2d6;border-radius:8px;padding:16px 18px;margin-bottom:22px}}
+section>h2{{font-size:23px;margin:4px 0 14px;padding-left:10px;border-left:5px solid #8a5a2b;color:#7a4a1e}}
+section h2:not(:first-of-type){{font-size:19px;margin:16px 0 8px;padding-left:9px;border-left:4px solid #c9a96a;background:#fdfaf4}}
+section h3{{font-size:16px;margin:10px 0 5px;color:#5a4630;background:#f6f1e6;padding:4px 8px;border-radius:3px;display:inline-block}}
 blockquote{{margin:10px 0;padding:8px 12px;background:#eef4ff;border-left:3px solid #4a7bd0;font-size:14px;color:#2c3e57}}
 blockquote.xref{{background:#fdf3e3;border-left-color:#c98b2b;color:#7a5a22}}
-table{{border-collapse:collapse;width:100%;font-size:14px;margin:10px 0}}
-th,td{{border:1px solid #e4e4e4;padding:6px 8px;text-align:left}}
-p{{margin:9px 0}}
+p{{margin:9px 0}}ul{{margin:8px 0 8px 22px}}
 </style></head><body>
-<header><h1>魔導書資訊回流預覽：階級骨架來自《魔導書總綱》，其餘為各書原文</h1></header>
+<header><h1>魔導書資訊回流預覽（21 本）</h1></header>
+<div id="nav">{''.join(nav)}</div>
 <main>
-<p style="color:#666;font-size:14px">橘色框＝跨頁引用（來源：《魔導書總綱》）。黑色內文＝該書原文。</p>
-{''.join(sections)}
+<p style="color:#666;font-size:14px">橘色框＝跨頁引用（《魔導書總綱》）；黑色＝該書原文；每本書開頭有「本書的實際差異」。</p>
+{''.join(secs)}
 </main></body></html>"""
     out = ROOT / "reader" / "v6-preview" / "魔導書回流" / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(doc, encoding="utf-8")
-    print("levels:", list(levels), "→", out)
+    print(f"books={len(books)} → {out}")
 
 
 if __name__ == "__main__":
