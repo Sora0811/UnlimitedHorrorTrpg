@@ -172,7 +172,7 @@ blockquote{{margin:10px 0;padding:8px 12px;background:#eef4ff;border-left:3px so
 blockquote.xref{{background:#fdf3e3;border-left-color:#c98b2b;color:#7a5a22}}
 p{{margin:9px 0}}ul{{margin:8px 0 8px 22px}}
 </style></head><body>
-<header><h1>魔導書資訊回流預覽（21 本）</h1></header>
+<header><h1>魔導書資訊回流預覽（20 本＋總綱）</h1></header>
 <div id="nav">{''.join(nav)}</div>
 <main>
 <p style="color:#666;font-size:14px">橘色框＝跨頁引用（《魔導書總綱》）；黑色＝該書原文；每本書開頭有「本書的實際差異」。</p>
