@@ -529,6 +529,8 @@ def build():
             me = nid
             nid += 1
             lines.append(f'd.add({me},{parent_holder[0]},"{key}","");')
+            if key == "建立人物卡來參與遊戲":
+                card_node[0] = me
             prev = parent_holder[0]
             parent_holder[0] = me
             walk(node[key])
@@ -553,6 +555,8 @@ def build():
         node.setdefault("__files__", []).append(
             {"t": rel_rule.split("/")[-1], "p": rel_rule + "/"})
 
+    card_node = [0]
+
     def walk_ordered(node):
         nonlocal nid
         for key in node:
@@ -564,6 +568,8 @@ def build():
             me = nid
             nid += 1
             lines.append(f'd.add({me},{parent_holder[0]},"{key}","");')
+            if key == "建立人物卡來參與遊戲":
+                card_node[0] = me
             prev = parent_holder[0]
             parent_holder[0] = me
             walk_ordered(node[key])
@@ -571,6 +577,20 @@ def build():
 
     parent_holder = [1]
     walk_ordered(rtree)
+
+    if card_node[0]:
+        me = nid
+        nid += 1
+        lines.append(f'd.add({me},{card_node[0]},"專長（資源）","");')
+        base_holder = me
+        spec_root = OUT / "資源" / "專長"
+        for sub_dir in sorted(spec_root.iterdir() if spec_root.is_dir() else []):
+            if not sub_dir.is_dir():
+                continue
+            sub = sub_dir.name
+            sid = nid
+            nid += 1
+            lines.append(f'd.add({sid},{base_holder},"{sub}","資源/專長/{sub}/");')
     if r_other:
         me = nid
         nid += 1
