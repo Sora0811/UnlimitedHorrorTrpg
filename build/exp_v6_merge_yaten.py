@@ -81,6 +81,8 @@ def main():
             a, b = ARMOR_RANGE[lv]
             player.append("<h3>魔術甲冑（本書實際內容）</h3>")
             player += [f"<p>{html.escape(p[i])}</p>" for i in range(a, b) if i in p]
+        if lv == "A":
+            player.append("<p class=\"note\">風雲四騎士：原文僅 p7 提及「到達 A 級後可召喚」，未見獨立資源頁，召喚細則以原文為準。</p>")
         if lv in SHUMASHI_RANGE:
             a, b = SHUMASHI_RANGE[lv]
             player.append("<h3>書魔使：夜天之書管制人格</h3>")
@@ -90,7 +92,6 @@ def main():
             player.append("<h3>鬼械神：夜天之書自動防禦程式</h3>")
             player += [f"<p>{html.escape(p[i])}</p>" for i in range(a, b) if i in p]
 
-    player.append("<p class=\"note\">風雲四騎士：原文僅 p7 提及「到達 A 級後可召喚」，未見獨立資源頁，召喚細則以原文為準。</p>")
     player.append("<h2>法術名錄</h2>")
     player += [f"<p>{html.escape(p[i])}</p>" for i in (33, 34, 35, 36, 37, 38)]
 
@@ -114,9 +115,10 @@ def main():
           "| 項目 | 內容 | 依據 |", "|---|---|---|",
           "| 書本階級 | D–S（總綱） | 總綱 p11/p22/p28/p35/p42 |",
           "| B 級甲冑 | p8–p15（白色金邊短褂＋騎士甲冑） | 本書 p8 |",
-          "| A 級甲冑 | p16–p32（含管制人格） | 本書 p16 |",
+          "| A 級甲冑 | p16–p22（甲冑規格本體） | 本書 p16 |",
+          "| A 級書魔使 | p23–p30（人型：夜天之書管制人格） | 本書 p23 |",
+          "| S 級鬼械神 | p31–p32（自動防禦程式） | 本書 p31 |",
           "| A 級特殊 | p7：到達 A 級可召喚風雲四騎士 | 本書 p7 |",
-          "| S 級鬼械神 | p31：夜天之書自動防禦程式 | 本書 p31 |",
           "", "## 二、16 個專有法術", "", "| 級 | 法術 | 段號 | 價格 |", "|---|---|---|---|"]
     for lv, items in SPELL_LISTS.items():
         for name, sp in items:

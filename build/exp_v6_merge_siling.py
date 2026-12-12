@@ -79,12 +79,13 @@ def main():
             a, b = ARMOR[lv]
             player.append("<h3>魔術甲冑（本書實際內容）</h3>")
             player += [f"<p>{html.escape(p[i])}</p>" for i in range(a, b) if i in p]
+        if lv == "A":
+            player.append("<h3>書魔使：AL.AZIF 的本體</h3>")
+            player += [f"<p>{html.escape(p[i])}</p>" for i in range(*BODY) if i in p]
+        if lv == "S":
+            player.append("<h3>鬼械神：艾恩（Aion）</h3>")
+            player += [f"<p>{html.escape(p[i])}</p>" for i in range(*GHOST) if i in p]
 
-    player.append("<h3>書魔使：AL.AZIF 的本體</h3>")
-    player += [f"<p>{html.escape(p[i])}</p>" for i in range(*BODY) if i in p]
-
-    player.append("<h3>鬼械神：艾恩（Aion）</h3>")
-    player += [f"<p>{html.escape(p[i])}</p>" for i in range(*GHOST) if i in p]
 
     player.append("<h2>特有法術</h2>")
     player += [f"<p>{html.escape(p[i])}</p>" for i in range(34, 40)]
@@ -92,9 +93,14 @@ def main():
         player.append(f"<h3>{lv} 級法術</h3>")
         for name, s in SPELLS[lv]:
             player.append(f"<h4>{html.escape(p[s])}</h4>")
+            sub_open = False
             for i in range(s + 1, end[s]):
                 txt = p.get(i, "")
                 if not txt:
+                    continue
+                if txt.startswith("＝＝＝") or txt == name:
+                    player.append(f"<h5>{'召喚物數值' if txt.startswith('＝＝＝') else html.escape(txt) + '（規格）'}</h5>")
+                    sub_open = True
                     continue
                 m = FIELD.match(txt)
                 if m:
@@ -108,7 +114,7 @@ def main():
           "| 書本階級 | — | D–S（總綱） |",
           "| B 級甲冑 | p4–p12 | 輕甲 10/10、真實視覺、力敏 +2 |",
           "| A 級甲冑 | p13–p21 | 輕甲 13/13、神兵、法術抗力 6、魔術之翼、力敏 +6 |",
-          "| 書魔使 | p22–p27 | AL.AZIF 本體（少女形態） |",
+          "| A 級書魔使 | p22–p27 | AL.AZIF 本體（少女形態） |",
           "| 鬼械神 | p28–p33 | 艾恩（Aion），特殊裝備：對靈狙擊炮、飛行裝置 |",
           "| 特有法術 | p34–p39 | 名錄；13 個法術 |",
           "", "## 二、13 個特有法術", "", "| 級 | 法術 | 段號 | 價格 |", "|---|---|---|---|"]
