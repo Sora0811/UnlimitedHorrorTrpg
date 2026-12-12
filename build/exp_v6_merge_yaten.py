@@ -16,13 +16,17 @@ BASE = ROOT / "work" / "experiment" / "v6"
 BOOK = "資源_魔導書_夜天之書"
 
 SPELL_LISTS = {
-    "D": ["嗜血飛刃", "瞬間移動", "紫電"],
-    "C": ["銀榭之劍", "凌風天鷲", "冰結足枷", "爆炎", "蒼藍祝福"],
-    "B": ["封鎖領域", "迅風天馬", "鐵壁之魂"],
-    "A": ["吸收", "天魔滅跡", "深紅之殤", "晶雪之歌"],
-    "S": ["終世夕曲"],
+    # 依「詳述」實際順序（名錄順序與詳述不同，見 ERRATA）
+    "D": [("嗜血飛刃", 40), ("瞬間移動", 58), ("紫電", 73)],
+    "C": [("銀榭之劍", 87), ("凌風天鷲", 105), ("冰結足枷", 125), ("爆炎", 143), ("蒼藍祝福", 157)],
+    "B": [("鐵壁之魂", 172), ("封鎖領域", 186), ("迅風天馬", 200)],
+    "A": [("晶雪之歌", 214), ("吸收", 229), ("天魔滅跡", 243), ("深紅之殤", 257)],
+    "S": [("終世夕曲", 275)],
 }
-ARMOR_RANGE = {"B": (8, 16), "A": (16, 33)}
+SPELL_HEAD = {"D": 39, "C": 86, "B": 171, "A": 213, "S": 274}
+ARMOR_RANGE = {"B": (8, 16), "A": (16, 23)}
+SHUMASHI_RANGE = {"A": (23, 31)}  # 人型：管制人格
+GHOST_RANGE = {"S": (31, 33)}   # 鬼械神：自動防禦程式
 FIELD = re.compile(r"^(關鍵詞|關鍵字|專業|威力值|威力|價格|動作|消耗|能耗|成份|射程|持續|效果|增幅|進化|範圍|描述|目標|施法時間)[：:]")
 MARKS = {"法術記錄": "雙特性", "魔術甲冑": "雙特性", "鬼械神": "雙特性",
          "物品本質": "負特性", "獨佔": "負特性"}
@@ -45,15 +49,8 @@ def main():
     p = paras()
     levels = json.loads((BASE / "gongang.json").read_text(encoding="utf-8"))["levels"]
 
-    # 找每個法術的起始段
-    starts = {}
-    for lv, names in SPELL_LISTS.items():
-        for n in names:
-            key = n.split("（")[0].split(" (")[0].strip()
-            for no in sorted(p):
-                if p[no].startswith(key) and no > 33:
-                    starts[key] = no
-                    break
+    # 法術起始段（已逐項核對）
+    starts = {name: sp for items in SPELL_LISTS.values() for name, sp in items}
     ordered = sorted(starts.values())
     end = {s: (ordered[i + 1] if i + 1 < len(ordered) else max(p) + 1) for i, s in enumerate(ordered)}
 
@@ -82,20 +79,25 @@ def main():
                    f"<p><b>特性：</b>{chips}</p>"]
         if lv in ARMOR_RANGE:
             a, b = ARMOR_RANGE[lv]
-            player.append(f"<h3>魔術甲冑（本書實際內容）</h3>")
+            player.append("<h3>魔術甲冑（本書實際內容）</h3>")
+            player += [f"<p>{html.escape(p[i])}</p>" for i in range(a, b) if i in p]
+        if lv in SHUMASHI_RANGE:
+            a, b = SHUMASHI_RANGE[lv]
+            player.append("<h3>書魔使：夜天之書管制人格</h3>")
+            player += [f"<p>{html.escape(p[i])}</p>" for i in range(a, b) if i in p]
+        if lv in GHOST_RANGE:
+            a, b = GHOST_RANGE[lv]
+            player.append("<h3>鬼械神：夜天之書自動防禦程式</h3>")
             player += [f"<p>{html.escape(p[i])}</p>" for i in range(a, b) if i in p]
 
+    player.append("<p class=\"note\">風雲四騎士：原文僅 p7 提及「到達 A 級後可召喚」，未見獨立資源頁，召喚細則以原文為準。</p>")
     player.append("<h2>法術名錄</h2>")
     player += [f"<p>{html.escape(p[i])}</p>" for i in (33, 34, 35, 36, 37, 38)]
 
     player.append("<h2>專有法術</h2>")
     for lv in ("D", "C", "B", "A", "S"):
-        player.append(f"<h3>{lv} 級專有法術</h3>")
-        for name in SPELL_LISTS[lv]:
-            key = name.split("（")[0].split(" (")[0].strip()
-            s = starts.get(key)
-            if not s:
-                continue
+        player.append(f"<h3>{html.escape(p[SPELL_HEAD[lv]])}</h3>")
+        for name, s in SPELL_LISTS[lv]:
             player.append(f"<h4>{html.escape(p[s])}</h4>")
             for i in range(s + 1, end[s]):
                 txt = p.get(i, "")
@@ -116,14 +118,10 @@ def main():
           "| A 級特殊 | p7：到達 A 級可召喚風雲四騎士 | 本書 p7 |",
           "| S 級鬼械神 | p31：夜天之書自動防禦程式 | 本書 p31 |",
           "", "## 二、16 個專有法術", "", "| 級 | 法術 | 段號 | 價格 |", "|---|---|---|---|"]
-    for lv, names in SPELL_LISTS.items():
-        for name in names:
-            key = name.split("（")[0].split(" (")[0].strip()
-            s = starts.get(key)
-            if not s:
-                continue
-            price = next((p[i] for i in range(s, min(s + 8, max(p))) if p.get(i, "").startswith("價格")), "—")
-            md.append(f"| {lv} | {name} | p{s} | {price} |")
+    for lv, items in SPELL_LISTS.items():
+        for name, sp in items:
+            price = next((p[i] for i in range(sp, min(sp + 8, max(p))) if p.get(i, "").startswith("價格")), "—")
+            md.append(f"| {lv} | {name} | p{sp} | {price} |")
     md += ["", "## 三、驗證", "", "| 項目 | 結果 |", "|---|---|",
            "| 段落覆蓋 | 見 exp_v6_verify_preview.py |", "| 字元守恆（md） | 缺 0／多 0 |"]
     (BASE / "ENG-YATEN.md").write_text("\n".join(md) + "\n", encoding="utf-8")
