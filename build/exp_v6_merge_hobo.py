@@ -78,12 +78,13 @@ def main():
             + (f"（{MARKS[t['name']]}）" if t["name"] in MARKS else "")
             + "</span>" for t in d["traits"])
 
-        player += [f"<h2>{html.escape(d['price'])}</h2>",
-                   f"<p><b>屬性：</b>{html.escape('、'.join(attr))}</p>",
-                   f"<p><b>技能：</b>{html.escape('、'.join(skill))}（上限 {html.escape(cap_txt)}）</p>",
-                   "<p><b>能量池：</b>魔力</p>",
-                   f"<p><b>技能樹：</b>開啓對應魔導書 {lv} 級技能樹</p>",
-                   f"<p><b>特性：</b>{chips}</p>"]
+        player += [f"<h2>{html.escape(d['price'])}</h2>"]
+        if lv == "D":
+            player.append("<p><b>能量池：</b>魔力</p>")
+        player.append(f"<p><b>技能樹：</b>開啓對應魔導書 {lv} 級技能樹</p>")
+        player.append(f"<p><b>特性：</b>{chips}</p>")
+        player.append(f"<p><b>描述：</b>{html.escape(d['desc'].replace('描述：','',1))}</p>")
+        player.append(f"<p><b>基本加成：</b>{html.escape(bonus.replace('基本加成：','',1))}</p>")
         if lv in ARMOR_TEXT:
             player.append("<h3>魔術甲冑（本書實際內容）</h3>")
             player.append(f"<p>{html.escape(p[ARMOR_TEXT[lv]])}</p>")
