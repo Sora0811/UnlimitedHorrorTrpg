@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巫師路線（玩家版）</title><style>
+body{margin:0;background:#faf9f7;color:#222;font:16px/1.85 -apple-system,"Noto Sans TC","Microsoft JhengHei",sans-serif}
+main{max-width:820px;margin:0 auto;padding:22px 18px 60px}
+h1{font-size:24px;margin:6px 0 16px;padding-left:10px;border-left:5px solid #8a5a2b;color:#7a4a1e}
+h2{font-size:20px;margin:26px 0 10px;padding:6px 10px;background:#f6f1e6;border-radius:4px;color:#6b4a1f}
+h3{font-size:16px;margin:16px 0 6px;border-bottom:1px dashed #d8c9ab;padding-bottom:3px;color:#5a4630}
+h4{font-size:15px;margin:12px 0 4px;color:#4a3a28}
+.k{color:#7a5a22;border-bottom:1px dashed #b9a582;cursor:pointer}
+.k:hover{background:#f0e6d2}
+.ow{color:#2f5ba8;border-bottom-color:#8fa9d6}
+#pop{position:absolute;z-index:99;width:330px;background:#fffdf8;border:1px solid #ddd2be;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);padding:12px 14px;font-size:13px;line-height:1.7}
+#pop b{color:#8a5a2b}#pop a{color:#8a5a2b;font-size:12px}
+#bsel{padding:4px 8px;font-size:14px}
+.branchbar{background:#f6f1e6;border:1px solid #e0d3bb;border-radius:6px;padding:8px 12px;margin:8px 0 16px;font-size:14px}
+</style></head><body><main><section data-kind="section" data-branch="*"><h2>主體（等級軸）</h2><h3 class="entry">當你以法師路線升級後，你選擇以下巫師訓練或者牧師訓練，一旦選擇不可更改，其決定你後續的升級路線</h3><h4 data-kind="level">B 級：</h4><p>巫師訓練</p><p>技能樹：無</p><p>特性：魔力掌握，雙倍投擲（三特性），自由詠唱</p><p>特殊：由於沒有技能樹，額外獲得 1 個特性。</p><p>魔力掌握：你的神祕學檢定變爲【 8 加骰】。</p><p>雙倍投擲：智者能在施法時令法術效果成倍發生，將這視爲一個 A 級超魔技巧，你在施法時消耗雙倍魔力（或 7 點，取高，有增幅的話包括增幅一併加倍），施法完成後，該效果重複兩次，若這個法術原本需要指定目標，範圍，效果等，自動指向同一目標，範圍，選擇同一效果（這不會讓同名的增益效果生效兩次）。若這個法術原本需要進行施法檢定，則進行一次施法檢定，兩次都應用同一結果，但兩次法術的傷害上限獨立計算。</p><p>自由詠唱：賢者可以自由的爲其施展的法術附加【無表徵施法】超魔專長，不會產生額外消耗，也不需要學習其他前置。</p><h4 data-kind="level">A 級</h4><p>超魔導士訓練</p><p>技能樹：無</p><p>特性：魔力增幅，汲取魔力（雙特性），怪物情報（雙特性）</p><p>特殊：由於沒有技能樹，額外獲得 1 個特性。</p><p>魔力增幅：當你進行施法檢定時，你可以投入額外的魔力進行增幅，每投入 1 點魔力使你的施法檢定獲得 1DP 增強加值，每投入 5 點額外增加 1 個附加成功，單次能投入的魔力不超過你施法檢定相關屬性中的較高者。</p><p>汲魂術：若你進行了一個能對對手造成傷害的施法檢定，你能撕裂其靈魂並從中汲取魔力，你造成的傷害恢復難度提升一級，若原本造成的就是惡性傷害，現在這個惡性傷害無法回覆，這視爲一個 A 級詛咒效果，同時你恢復相當於你造成傷害的魔力，但是不能超過該法術的消耗的魔力（含增幅消耗），也不能超過受害者的耐力值。</p><p>怪物情報：你從訓練中學會了用魔力查探對手強度的技巧，以一個移動動作消耗 5 點魔力，你可以探查到對手當前靜態的屬性值，防禦值（含防禦附加，吸收減免能力），攻擊值（含攻擊附加，天生武器特性，如果有）和豁免值，若其還有超常的特殊弱點，你可以一併識破，該效果如同智識，但你用神祕取代白刃進行檢定，檢定 DP 不減半並且可以將加值共享給敏感感知範圍內的隊友。</p></section></main>
+<div id="pop" hidden></div>
+<script>
+const CARDS = {};
+const pop = document.getElementById('pop');
+document.addEventListener('click', e => {
+  const el = e.target.closest('.k');
+  if (el) {
+    const c = CARDS[el.dataset.t + '@' + (el.dataset.lv || 'D')];
+    pop.innerHTML = c
+      ? `<b>${el.dataset.t}（${c.lv} 級）</b><p>${c.text}</p><a href="../../資源/魔導書/魔導書總綱/index.html">→ 完整原文（${c.p}）</a>`
+      : `<b>${el.dataset.t}</b><p>（本書專有，見下方展開）</p>`;
+    const r = el.getBoundingClientRect();
+    pop.hidden = false;
+    pop.style.top = (r.bottom + scrollY + 8) + 'px';
+    pop.style.left = Math.max(8, Math.min(r.left + scrollX, innerWidth - 350)) + 'px';
+  } else if (!e.target.closest('#pop')) pop.hidden = true;
+});
+</script>
+<script>
+(function(){
+  const sel = document.getElementById('bsel');
+  const sections = [...document.querySelectorAll('section[data-kind=section]')];
+  const q = new URLSearchParams(location.search).get('branch');
+  if (q) sel.value = q;
+  function apply(){
+    const v = sel.value;
+    sections.forEach(s => {
+      const b = s.dataset.branch;
+      s.hidden = !(b === '*' || v === '*' || b === v);
+    });
+  }
+  sel.addEventListener('change', apply);
+  apply();
+})();
+</script></body></html>
