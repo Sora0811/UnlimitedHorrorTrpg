@@ -1,0 +1,33 @@
+{
+ "resource": "資源/稱號/戰士類/戰士",
+ "sections": [
+  {
+   "name": "戰士通用技能樹",
+   "start": 64,
+   "end": 135,
+   "branch": true
+  },
+  {
+   "name": "防護戰技能樹",
+   "start": 136,
+   "end": 197,
+   "branch": true
+  },
+  {
+   "name": "武器戰技能樹",
+   "start": 198,
+   "end": 250,
+   "branch": true
+  },
+  {
+   "name": "狂暴戰技能樹",
+   "start": 251,
+   "end": 313,
+   "branch": true
+  }
+ ],
+ "main": {
+  "start": 1,
+  "end": 63
+ }
+}

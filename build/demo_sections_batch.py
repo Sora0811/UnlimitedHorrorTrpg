@@ -56,6 +56,8 @@ def build(folder: str, rel: str, main_rng, sections):
     branches = [s for s in sections if s[3]]
     body = []
     if branches:
+        if folder.startswith("CO"):
+            body.append('<p class="note">CO 風格數量上限：D 級 2（同陣營）／C 級 3（2 陣營）／B 級 4（3 陣營）／A 級 5（4 陣營）／AA 無限；同一時間只有 1 個風格起效，A 級可用迅捷動作切換。以下為全部風格，可用上方選單分類顯示。</p>')
         body.append('<div class="branchbar">顯示分支：<select id="bsel"><option value="*">全部</option>')
         for name, *_rest in branches:
             body.append(f'<option value="{html.escape(name)}">{html.escape(name)}</option>')
@@ -63,9 +65,13 @@ def build(folder: str, rel: str, main_rng, sections):
     body.append('<section data-kind="section" data-branch="*"><h2>主體（等級軸）</h2>')
     body.append(render(p, *main_rng))
     body.append("</section>")
+    is_co = folder.startswith("CO")
     for name, a, b, is_branch in sections:
         attr = f' data-branch="{html.escape(name)}"' if is_branch else ' data-branch="*"'
-        body.append(f'<section data-kind="section"{attr}><h2>{html.escape(name)}</h2>')
+        if is_co:
+            attr += f' data-faction="{html.escape(name)}"'
+        badge = f'<span class="faction">陣營</span>' if is_co else ''
+        body.append(f'<section data-kind="section"{attr}><h2>{badge}{html.escape(name)}</h2>')
         body.append(render(p, a, b))
         body.append("</section>")
 
@@ -89,6 +95,12 @@ def build(folder: str, rel: str, main_rng, sections):
     d = ROOT / "reader" / "v6-preview" / folder
     d.mkdir(parents=True, exist_ok=True)
     (d / "index.html").write_text(page, encoding="utf-8")
+    import json
+    idx = {"resource": rel, "sections": [
+        {"name": name, "start": a, "end": b - 1, "branch": bool(is_branch)}
+        for name, a, b, is_branch in sections]}
+    idx["main"] = {"start": main_rng[0], "end": main_rng[1] - 1}
+    (d / "sections.json").write_text(json.dumps(idx, ensure_ascii=False, indent=1), encoding="utf-8")
 
     plain = html.unescape(re.sub(r"\s+", "", re.sub(r"<[^>]+>", "", page.split("<main>")[1].split("</main>")[0])))
     miss = [no for no, t in paras if html.unescape(re.sub(r"\s+", "", t))[:12] not in plain]

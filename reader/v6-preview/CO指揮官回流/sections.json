@@ -1,0 +1,39 @@
+{
+ "resource": "資源/稱號/技巧類/CO指揮官",
+ "sections": [
+  {
+   "name": "紅色恆星",
+   "start": 22,
+   "end": 37,
+   "branch": true
+  },
+  {
+   "name": "藍色月亮",
+   "start": 38,
+   "end": 45,
+   "branch": true
+  },
+  {
+   "name": "黃色彗星",
+   "start": 46,
+   "end": 54,
+   "branch": true
+  },
+  {
+   "name": "綠色大地",
+   "start": 55,
+   "end": 62,
+   "branch": true
+  },
+  {
+   "name": "黑洞軍團",
+   "start": 63,
+   "end": 74,
+   "branch": true
+  }
+ ],
+ "main": {
+  "start": 1,
+  "end": 21
+ }
+}
