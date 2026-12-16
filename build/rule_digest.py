@@ -45,9 +45,69 @@ def parse_blocks(rel):
     return blocks
 
 
+def parse_strays(rel):
+    """回傳不在任何 <p>…</p> 內的 HTML 游離文字：[(錨段號, 子序, 字元位移, 文字), ...]。
+
+    子段號寫作 p{錨}+{子序}；錨段號為該游離文字之前最後一個 <p> 的段號（0 = 在第一個 <p> 之前）。
+    游離文字以 <br> 及區塊收尾標籤切成多行，每行一個片段。
+    """
+    path = RES / rel / "index.html"
+    raw = io.open(path, "rb").read()
+    html = raw.decode("utf-8", "replace")
+    spans = [(m.start(), m.end()) for m in re.finditer(r"(?is)<p[^>]*>(.*?)</p\s*>", html)]
+    # 有效段落（與 parse_blocks 同編號）：只用於錨定段號
+    valid = []
+    for m in re.finditer(r"(?is)<p[^>]*>(.*?)</p\s*>", html):
+        body = m.group(1)
+        text = re.sub(r"(?is)<br\s*/?>", "\n", body)
+        text = re.sub(r"(?is)<[^>]+>", " ", text)
+        text = (text.replace("&nbsp;", " ").replace("&amp;", "&")
+                    .replace("&lt;", "<").replace("&gt;", ">").replace("&quot;", '"'))
+        text = re.sub(r"[ \t\u3000]+", " ", text).strip()
+        if not text or re.fullmatch(r"[=\-—_·．.\s]+", text):
+            continue
+        valid.append((len(valid) + 1, m.start()))
+    head_end = html.lower().find("</head>")
+    body_start = html.lower().find("<body")
+    start0 = max(head_end + 7, body_start if body_start >= 0 else 0)
+    covered = [False] * len(html)
+    for a, b in spans:
+        for k in range(a, b):
+            covered[k] = True
+    # 取游離區間
+    gaps = []
+    pos = start0
+    for a, b in spans:
+        if a > pos:
+            gaps.append((pos, a))
+        pos = max(pos, b)
+    if pos < len(html):
+        gaps.append((pos, len(html)))
+    out = []
+    for ga, gb in gaps:
+        seg = "".join(html[k] if (k < len(covered) and not covered[k]) else " " for k in range(ga, gb))
+        seg = re.sub(r"(?is)<(script|style|title)[^>]*>.*?</\1>", "", seg)
+        # 去掉標籤但保留換行
+        seg = re.sub(r"(?is)<br\s*/?>", "\n", seg)
+        seg = re.sub(r"(?is)</(div|td|tr|p|li|h[1-6])\s*>", "\n", seg)
+        seg = re.sub(r"(?is)<[^>]+>", " ", seg)
+        seg = (seg.replace("&nbsp;", " ").replace("&amp;", "&")
+                   .replace("&lt;", "<").replace("&gt;", ">").replace("&quot;", '"'))
+        anchor = max([n for n, a in valid if a < ga], default=0)
+        k = 0
+        for line in seg.split("\n"):
+            line = re.sub(r"[ \t\u3000]+", " ", line).strip()
+            if not line or re.fullmatch(r"[=\-—_·．.\s]+", line):
+                continue
+            k += 1
+            out.append((anchor, k, ga, line))
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("path")
+    ap.add_argument("--strays", action="store_true", help="另列 HTML 游離文字（子段號 pN+k）")
     ap.add_argument("--limit", type=int, default=0, help="每段最大字數；0=全文")
     ap.add_argument("--p", type=int, help="只顯示第 N 段（附前後各 1 段）")
     ap.add_argument("--context", type=int, default=1, help="搭配 --p 的前後段數")
@@ -57,6 +117,12 @@ def main():
     blocks = parse_blocks(args.path)
     total_chars = sum(len(t) for _, _, t in blocks)
     print(f"== {args.path} | {len(blocks)} 段 / {total_chars} 字 ==")
+    if args.strays:
+        strays = parse_strays(args.path)
+        print(f"-- HTML 游離文字 {len(strays)} 段（子段號 pN+k）--")
+        for a, k, off, t in strays:
+            print(f"[p{a}+{k}] {t}")
+        print("-- end --")
 
     sel = blocks
     if args.p:
