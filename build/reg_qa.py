@@ -16,7 +16,20 @@ sys.path.insert(0, str(ROOT / 'build'))
 import rule_digest as R  # noqa: E402
 
 CATS = {'裁定', '原文疑誤', '變體待補', '備註'}
+# 各類型 §2 應有欄（前綴 -> 欄位）
+REQ_BY_PREFIX = {
+    'title': ['等級', '價格', '能量池', '技能樹', '特性', '特殊', '描述'],
+    'bloodline': ['等級', '價格', '屬性', '能量池', '技能樹', '特性', '特殊', '描述'],
+    'doujutsu': ['等級', '價格', '屬性', '能量池', '技能樹', '特性', '特殊', '描述'],
+    'xiuzhen': ['等級', '價格', '屬性', '能量池', '技能樹', '特性', '特殊', '描述'],
+    'grimoire': ['等級', '價格', '能量池', '技能樹', '特性', '特殊', '描述', '基本加成'],
+}
 REQ = ['等級', '價格', '屬性', '能量池', '技能樹', '特性', '特殊', '描述']
+
+
+def req_for(stem: str):
+    prefix = stem.split('_')[0]
+    return REQ_BY_PREFIX.get(prefix)
 
 
 def cells(line):
@@ -34,9 +47,11 @@ def check(path: Path):
     sec2 = s[s.find('## 2.'):s.find('## 3.')]
     lines = [l for l in sec2.split('\n') if l.startswith('|')]
     hdr = cells(lines[0]) if lines else []
-    for c in REQ:
-        if not any(c in h for h in hdr):
-            issues.append(f'§2 缺欄 {c}')
+    req = req_for(name)
+    if req is not None or name.split('_')[0] in REQ_BY_PREFIX:
+        for c in (req or []):
+            if not any(c in h for h in hdr):
+                issues.append(f'§2 缺欄 {c}')
     # §7
     sec7 = s[s.find('## 7.'):s.find('## 8.')]
     rows = [l for l in sec7.split('\n') if l.startswith('|')]
