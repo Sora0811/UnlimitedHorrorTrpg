@@ -1,0 +1,10 @@
+== �귽/�ٸ�/�Ԥh��/�y�H�ٸ� | 558 �q / 19007 �r ==
+[p1 @318] �y�H�ٸ��]�ӷ��G��¾�y�H�^
+[p2 @501] ����G�S������
+[p3 @586] �@�̡G����
+Traceback (most recent call last):
+  File "D:\Codex\UHTRPG rulebook\build\rule_digest.py", line 150, in <module>
+    main()
+  File "D:\Codex\UHTRPG rulebook\build\rule_digest.py", line 143, in main
+    print(f"[p{no} @{off}] {body}")
+UnicodeEncodeError: 'cp950' codec can't encode character '\u7232' in position 224: illegal multibyte sequence
