@@ -84,6 +84,7 @@ def parse_strays(rel):
     if pos < len(html):
         gaps.append((pos, len(html)))
     out = []
+    cnt = {}  # 同一錨段的子序號跨 gap 累加（修：同錨多段游離不再都叫 pN+1）
     for ga, gb in gaps:
         seg = "".join(html[k] if (k < len(covered) and not covered[k]) else " " for k in range(ga, gb))
         seg = re.sub(r"(?is)<(script|style|title)[^>]*>.*?</\1>", "", seg)
@@ -94,12 +95,13 @@ def parse_strays(rel):
         seg = (seg.replace("&nbsp;", " ").replace("&amp;", "&")
                    .replace("&lt;", "<").replace("&gt;", ">").replace("&quot;", '"'))
         anchor = max([n for n, a in valid if a < ga], default=0)
-        k = 0
+        k = cnt.get(anchor, 0)
         for line in seg.split("\n"):
             line = re.sub(r"[ \t\u3000]+", " ", line).strip()
             if not line or re.fullmatch(r"[=\-—_·．.\s]+", line):
                 continue
             k += 1
+            cnt[anchor] = k
             out.append((anchor, k, ga, line))
     return out
 
