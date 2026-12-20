@@ -1,0 +1,95 @@
+# UHTRPG 資源 JSON 格式 v1（程式抽取用）
+
+主檔：`data/title/<id>.json`（UTF-8、純 JSON、無註解）。渲染器 `build/render_resource.py` 吃 JSON 產出玩家閱讀版 HTML（`reader/samples/<id>.html`）。
+
+## 頂層
+
+```json
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_死靈法師",
+  "type": "稱號",
+  "name": "死靈法師",
+  "source": "資源/稱號/施法類/死靈法師",
+  "essence": "魔幻本質",
+  "prerequisite": "智力2，神祕學2",
+  "oncePrice": null,
+  "summary": "總描述（原文照錄，可合併成多段，用 \\n\\n 分段；不要放原文沒有的總結）",
+  "sections": [ ... ],
+  "notes": ["可選的玩家向附註（原文依據）"]
+}
+```
+
+- `essence`／`prerequisite`／`oncePrice`：原文無此欄 → `null`。
+- `summary`：原文頁首總描述全文（可去掉開頭「描述：」）。
+- 不要放段號表格、§7、原文疑誤、待裁定、核算、模板、`原文無此欄` 等內部欄位（`ref` 可選保留段號）。
+
+## sections[]（依玩家閱讀順序）
+
+### 1. `levels` 等級表
+
+```json
+{ "kind": "levels", "title": "主體等級",
+  "rows": [ { "level": "D", "label": "D 級", "price": "D+1000",
+              "pool": "魔力", "trees": ["死靈法師D級技能樹"],
+              "traits": [ {"name": "神之本源", "rank": "雙特性"},
+                          {"name": "死者身軀", "rank": "負特性"} ],
+              "special": null, "text": null, "branch": null } ] }
+```
+
+- `level`：D/C/B/A/AA/S 或原文自訂軸（照原文短字）；`label` 原文等級名（替換名照原文）。
+- `pool`：原文該級能量池名；無 → `null`。`trees`：該級開啓的樹名清單；無 → `[]`。
+- `rank`：`無`／`雙特性`／`三特性`／`四特性`／`八特性`／`負特性`／`雙負特性`／`正負特性`／`三正一負特性`／`雙特性（提升）` 等原文標記；語意登錄者寫 `無`。
+- `special`／`text`：原文特殊欄／該級描述（沒有 → `null`）。
+- `branch`：分支名稱（主體 → `null`）。
+
+### 2. `features` 特性詳述
+
+```json
+{ "kind": "features", "title": "特性詳述", "items": [
+  { "name": "神之本源", "level": "D", "rank": "雙特性",
+    "text": "完整特性內文（原文照錄；段落用 \\n\\n）", "ref": "p9、p11" } ] }
+```
+
+### 3. `skills` 技能
+
+```json
+{ "kind": "skills", "title": "技能", "branch": null, "items": [
+  { "name": "骨矛", "level": "D", "price": "D+1000", "branch": "主體",
+    "action": "標準動作", "cost": "1 點魔力", "range": "10 米",
+    "area": null, "target": "單體", "duration": "立即",
+    "text": "原文描述（可省略 → null）", "effect": "效果全文", "note": null, "ref": "p…" } ] }
+```
+
+- 無此欄 → `null`；`text`/`effect` 有哪個填哪個（原文「描述」「效果」分欄；只有一段者放 `effect` 或 `text` 均可，另一為 `null`）。
+- 成群：可用多個 `skills` section（一樹一 section）或單一 section＋每 item 的 `branch`／`level`；渲染器會分組。
+- 技能「產生實體」有名字時可放 `produces`（可選）。
+
+### 4. `attachments` 附屬／生成物
+
+```json
+{ "kind": "attachments", "title": "附屬", "items": [
+  { "name": "幽魂狼", "relation": "生成", "text": "規格全文（可 \n\n）", "ref": "p…" } ] }
+```
+
+### 5. `matrix` 矩陣表
+
+```json
+{ "kind": "matrix", "title": "路線→技能樹開啓矩陣",
+  "headers": ["路線", "D 級開啓", "C 級開啓", "互斥"],
+  "rows": [ ["元素信徒", "…", "…", "…"] ] }
+```
+
+### 6. `prose` 區塊
+
+```json
+{ "kind": "prose", "title": "…", "text": "…" }
+```
+
+## 原則
+
+- 玩家向：不放「原文無此欄／缺級／§7 #N／依 M-01 結案／段號自檢」等內部資料。
+- 原文照錄；有錯字照原文（不要自行更正）；不加原文沒有的規則。
+- 分支（呼吸法前綴、路線、風格）用 `branch` 或各 section 的 `title` 呈現；不要丟掉任何分支。
+- 完整：所有等級、特性（含負特性）、技能、附屬都要在（原文沒有的不用造）。
+- 檔案寫好後跑 `python build/check_resource_json.py data/title/<id>.json` 驗證 PASS。

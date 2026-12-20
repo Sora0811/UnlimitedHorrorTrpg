@@ -1,0 +1,263 @@
+# -*- coding: utf-8 -*-
+"""uhtrpg-resource/1 JSON → 玩家閱讀版 HTML（自帶樣式、可離線開）。
+用法：python build/render_resource.py data/title/xxx.json [...]
+輸出：reader/samples/<id>.html
+"""
+import html
+import io
+import json
+import os
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT_DIR = os.path.join(ROOT, 'reader', 'samples')
+
+
+def esc(v):
+    return html.escape('' if v is None else str(v))
+
+
+def paras(text):
+    if not text:
+        return ''
+    ps = [p.strip() for p in str(text).replace('\r', '').split('\n') if p.strip()]
+    return ''.join(f'<p>{esc(p)}</p>' for p in ps) if len(ps) > 1 else f'<p>{esc(ps[0])}</p>' if ps else ''
+
+
+def chip(label, value=None, kind=''):
+    v = esc(value) if value is not None else esc(label)
+    return f'<span class="chip {kind}">{v}</span>'
+
+
+def render_levels(sec):
+    out = [f'<section id="sec-{abs(hash(sec.get("title","")))}" class="block"><h2>{esc(sec.get("title", "等級"))}</h2><div class="levels">']
+    for r in sec.get('rows', []):
+        badge = r.get('level') or ''
+        label = r.get('label') or ''
+        price = r.get('price')
+        out.append('<article class="level-card">')
+        out.append(f'<div class="lv-head"><span class="lv-badge">{esc(badge)}</span>')
+        if label and label not in (badge, f'{badge} 級', f'{badge}級'):
+            out.append(f'<span class="lv-label">{esc(label)}</span>')
+        if price:
+            out.append(f'<span class="price">{esc(price)}</span>')
+        out.append('</div>')
+        if r.get('branch'):
+            out.append(f'<div class="lv-branch">{esc(r["branch"])}</div>')
+        marks = []
+        if r.get('pool'):
+            marks.append(f'<span class="mark pool">能量池：{esc(r["pool"])}</span>')
+        if r.get('trees'):
+            for t in r['trees']:
+                marks.append(f'<span class="mark tree">技能樹：{esc(t)}</span>')
+        if marks:
+            out.append('<div class="marks">' + ''.join(marks) + '</div>')
+        tr = r.get('traits') or []
+        if tr:
+            out.append('<ul class="traits">')
+            for t in tr:
+                rk = t.get('rank') or ''
+                rk_html = '' if (not rk or rk == '無') else f'<span class="rank">{esc(rk)}</span>'
+                out.append(f'<li>{esc(t.get("name",""))}{rk_html}</li>')
+            out.append('</ul>')
+        if r.get('special'):
+            out.append(f'<p class="special"><b>特殊：</b>{esc(r["special"])}</p>')
+        if r.get('text'):
+            out.append(f'<div class="lv-text">{paras(r["text"])}</div>')
+        out.append('</article>')
+    out.append('</div></section>')
+    return '\n'.join(out)
+
+
+def render_features(sec):
+    out = [f'<section class="block"><h2>{esc(sec.get("title", "特性"))}</h2><div class="features">']
+    for it in sec.get('items', []):
+        rk = it.get('rank') or ''
+        rk_html = '' if (not rk or rk == '無') else f' <span class="rank">{esc(rk)}</span>'
+        lv = f'<span class="lv-mini">{esc(it.get("level"))}</span>' if it.get('level') else ''
+        ref = f'<span class="ref">{esc(it["ref"])}</span>' if it.get('ref') else ''
+        out.append('<article class="feature">')
+        out.append(f'<h3>{lv}{esc(it.get("name",""))}{rk_html}{ref}</h3>')
+        out.append(f'<div class="ftext">{paras(it.get("text",""))}</div>')
+        out.append('</article>')
+    out.append('</div></section>')
+    return '\n'.join(out)
+
+
+def render_skills(sec):
+    items = sec.get('items', [])
+    out = [f'<section class="block"><h2>{esc(sec.get("title", "技能"))}</h2>']
+    # group by branch (sec-level branch overrides) then level
+    groups = {}
+    for it in items:
+        br = it.get('branch') or sec.get('branch') or ''
+        groups.setdefault(br, {}).setdefault(it.get('level') or '', []).append(it)
+    for br in groups:
+        if br:
+            out.append(f'<h3 class="branch-h">{esc(br)}</h3>')
+        for lv in groups[br]:
+            if lv:
+                out.append(f'<div class="skill-lv">{esc(lv)}</div>')
+            out.append('<div class="skills">')
+            for it in groups[br][lv]:
+                price = f'<span class="price">{esc(it["price"])}</span>' if it.get('price') else ''
+                out.append('<article class="skill">')
+                out.append(f'<h4>{esc(it.get("name",""))}{price}</h4>')
+                meta = []
+                for lab, key in (('動作', 'action'), ('消耗', 'cost'), ('射程', 'range'), ('範圍', 'area'),
+                                 ('目標', 'target'), ('持續', 'duration')):
+                    if it.get(key):
+                        meta.append(f'<span><b>{lab}</b>{esc(it[key])}</span>')
+                if meta:
+                    out.append('<div class="smeta">' + ''.join(meta) + '</div>')
+                body = []
+                if it.get('text'):
+                    body.append(paras(it['text']))
+                if it.get('effect'):
+                    body.append(f'<div class="effect">{paras(it["effect"])}</div>')
+                if body:
+                    out.append(''.join(body))
+                if it.get('note'):
+                    out.append(f'<p class="snote">{esc(it["note"])}</p>')
+                out.append('</article>')
+            out.append('</div>')
+    out.append('</section>')
+    return '\n'.join(out)
+
+
+def render_attachments(sec):
+    out = [f'<section class="block"><h2>{esc(sec.get("title", "附屬"))}</h2><div class="features">']
+    for it in sec.get('items', []):
+        rel = f'<span class="rank">{esc(it["relation"])}</span>' if it.get('relation') else ''
+        ref = f'<span class="ref">{esc(it["ref"])}</span>' if it.get('ref') else ''
+        out.append(f'<article class="feature"><h3>{esc(it.get("name",""))}{rel}{ref}</h3><div class="ftext">{paras(it.get("text",""))}</div></article>')
+    out.append('</div></section>')
+    return '\n'.join(out)
+
+
+def render_matrix(sec):
+    out = [f'<section class="block"><h2>{esc(sec.get("title", "表"))}</h2><div class="tablewrap"><table><thead><tr>']
+    for h in sec.get('headers', []):
+        out.append(f'<th>{esc(h)}</th>')
+    out.append('</tr></thead><tbody>')
+    for r in sec.get('rows', []):
+        out.append('<tr>' + ''.join(f'<td>{esc(c)}</td>' for c in r) + '</tr>')
+    out.append('</tbody></table></div></section>')
+    return '\n'.join(out)
+
+
+def render_prose(sec):
+    title = f'<h2>{esc(sec["title"])}</h2>' if sec.get('title') else ''
+    return f'<section class="block">{title}<div class="prose">{paras(sec.get("text",""))}</div></section>'
+
+
+CSS = r'''
+:root{--ink:#1c1916;--muted:#6b6258;--paper:#f7f1e5;--card:#fffdf7;--line:#d9cfbc;--accent:#8c2f21;--gold:#b8862b;--blue:#2f5d7c;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif TC","Source Han Serif TC","Songti TC","Microsoft JhengHei",serif;line-height:1.85;font-size:16.5px;background-image:radial-gradient(rgba(140,47,33,.03) 1px,transparent 1px);background-size:6px 6px}
+main{max-width:880px;margin:0 auto;padding:48px 28px 90px}
+header.kicker{letter-spacing:.35em;font-size:.78rem;color:var(--accent);text-transform:uppercase;margin-bottom:6px}
+h1{font-size:2.5rem;line-height:1.25;margin:0 0 10px;letter-spacing:.04em}
+h1::after{content:"";display:block;width:72px;height:3px;background:var(--accent);margin-top:14px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 6px;font-size:.92rem;color:var(--muted)}
+.meta b{color:var(--ink);font-weight:600;margin-right:6px}
+.summary{margin:18px 0 8px;padding:16px 20px;border-left:3px solid var(--gold);background:linear-gradient(90deg,rgba(184,134,43,.08),transparent 70%)}
+.summary p{margin:.45em 0}
+nav.toc{margin:26px 0 8px;font-size:.88rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 16px}
+nav.toc a{color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--line)}
+section.block{margin:46px 0 0}
+h2{font-size:1.45rem;letter-spacing:.08em;margin:0 0 16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h2::before{content:"◆";color:var(--accent);font-size:.7em;margin-right:10px;vertical-align:middle}
+.levels{display:flex;flex-direction:column;gap:14px}
+.level-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px 22px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.lv-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.lv-badge{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;padding:0 10px;border-radius:50%;background:var(--accent);color:#fff;font-size:1.05rem;letter-spacing:.02em;font-weight:700}
+.lv-label{font-size:1.12rem;font-weight:700;letter-spacing:.03em}
+.price{margin-left:auto;font-family:Georgia,"Times New Roman",serif;font-size:1rem;font-weight:700;color:var(--accent);background:#fbf1df;border:1px solid #e8d3a9;border-radius:999px;padding:2px 14px;white-space:nowrap}
+.lv-branch{font-size:.85rem;color:var(--muted);margin-top:4px}
+.marks{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
+.mark{font-size:.86rem;padding:2px 10px;border-radius:3px;background:#edf2f4;border:1px solid #cfdde3;color:var(--blue)}
+.mark.tree{background:#eef5ee;border-color:#cfdfcf;color:#3b5a38}
+ul.traits{margin:10px 0 2px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+ul.traits li{font-weight:600}
+.rank{display:inline-block;font-size:.74rem;font-weight:600;color:var(--accent);border:1px solid #dcb2a8;background:#fbeeea;border-radius:3px;padding:0 7px;margin-left:8px;vertical-align:1px}
+.special,.lv-text{margin:10px 0 0;font-size:.95rem}
+.features{display:flex;flex-direction:column;gap:16px}
+.feature h3{margin:0 0 6px;font-size:1.08rem;letter-spacing:.02em}
+.lv-mini{display:inline-block;font-size:.74rem;color:#fff;background:var(--accent);border-radius:3px;padding:0 7px;margin-right:8px;vertical-align:1px;font-weight:400}
+.ref{float:right;font-size:.74rem;color:#a59a8b;font-weight:400;font-family:Georgia,serif;letter-spacing:.02em}
+.ftext p{margin:.35em 0}
+.branch-h{margin:26px 0 6px;font-size:1.12rem;letter-spacing:.06em;color:var(--accent);border-left:4px solid var(--accent);padding-left:10px}
+.skill-lv{font-size:.82rem;letter-spacing:.25em;color:var(--muted);margin:16px 0 6px;border-bottom:1px dashed var(--line);padding-bottom:3px}
+.skills{display:flex;flex-direction:column;gap:10px}
+.skill{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px;padding:10px 16px}
+.skill h4{margin:0 0 4px;font-size:1.03rem;letter-spacing:.02em}
+.skill h4 .price{font-size:.82rem;padding:0 10px;margin-left:10px;vertical-align:1px}
+.smeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.84rem;color:var(--muted);margin:2px 0 4px}
+.smeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.skill p{margin:.3em 0;font-size:.95rem}
+.effect{margin:.2em 0}
+.snote{color:var(--muted);font-size:.86rem}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:.92rem}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f0e6d2;letter-spacing:.05em}
+.prose p{margin:.5em 0}
+footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+@media print{body{background:#fff}main{padding:0}.level-card,.skill,.feature{break-inside:avoid}}
+@media (max-width:620px){h1{font-size:2rem}main{padding:28px 16px 60px}.price{margin-left:0}}
+'''
+
+
+def render(d):
+    out = []
+    out.append('<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">')
+    out.append('<meta name="viewport" content="width=device-width,initial-scale=1">')
+    out.append(f'<title>{esc(d.get("name"))} — UHTRPG 資源</title>')
+    out.append(f'<script type="application/json" id="uhtrpg-resource">{json.dumps(d, ensure_ascii=False)}</script>')
+    out.append(f'<style>{CSS}</style></head><body><main>')
+    out.append(f'<header><div class="kicker">{esc(d.get("type",""))}</div><h1>{esc(d.get("name",""))}</h1>')
+    meta = []
+    if d.get('essence'):
+        meta.append(f'<span><b>本質</b>{esc(d["essence"])}</span>')
+    if d.get('prerequisite'):
+        meta.append(f'<span><b>前提</b>{esc(d["prerequisite"])}</span>')
+    if d.get('oncePrice'):
+        meta.append(f'<span><b>取得價格</b>{esc(d["oncePrice"])}</span>')
+    if meta:
+        out.append('<div class="meta">' + ''.join(meta) + '</div>')
+    if d.get('summary'):
+        out.append('<div class="summary">' + paras(d['summary']) + '</div>')
+    out.append('</header>')
+    secs = d.get('sections') or []
+    # TOC
+    anchors = []
+    for i, s in enumerate(secs):
+        if s.get('title'):
+            anchors.append(f'<a href="#s{i}">{esc(s["title"])}</a>')
+    if anchors:
+        out.append('<nav class="toc">' + ' '.join(anchors) + '</nav>')
+    fns = {'levels': render_levels, 'features': render_features, 'skills': render_skills,
+           'attachments': render_attachments, 'matrix': render_matrix, 'prose': render_prose}
+    for i, s in enumerate(secs):
+        html_s = fns[s['kind']](s)
+        # inject anchor id
+        html_s = html_s.replace('<section ', f'<section id="s{i}" ', 1)
+        out.append(html_s)
+    out.append(f'<footer><span>來源：{esc(d.get("source",""))}</span><span>UHTRPG 資源資料 v1</span></footer>')
+    out.append('</main></body></html>')
+    return '\n'.join(out)
+
+
+def main():
+    os.makedirs(OUT_DIR, exist_ok=True)
+    for p in sys.argv[1:]:
+        d = json.load(open(p, encoding='utf-8'))
+        out = os.path.join(OUT_DIR, d['id'] + '.html')
+        io.open(out, 'w', encoding='utf-8').write(render(d))
+        print('rendered', out, len(render(d)), 'chars')
+
+
+if __name__ == '__main__':
+    main()
