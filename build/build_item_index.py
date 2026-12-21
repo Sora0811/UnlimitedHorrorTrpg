@@ -65,7 +65,7 @@ def build_cards(d, is_child=False):
     for it in features:
         name = it.get('name', '')
         level = it.get('level')
-        acq = 'upgrade' if name.startswith('提升') else 'direct'
+        acq = 'upgrade' if name.startswith('提升') else ('tree' if it.get('tree') else 'direct')
         card = {
             'id': f'{rid}/feature/{level or "x"}/{slug(name)}',
             'name': name,

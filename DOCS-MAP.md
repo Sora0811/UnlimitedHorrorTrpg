@@ -11,7 +11,7 @@
 | [work/rules-research/CATALOG-GAP.md](work/rules-research/CATALOG-GAP.md) | 對現有站台的**唯讀盤點報告**（Q49/Q50 B 方案）：可沿用模組、最早缺口、抽驗清單、依賴順序、工作量（2026-12-21，修訂：索引瘦身＋死靈法師＋子資料來源） |
 | [data/SCHEMA.md](data/SCHEMA.md)、[data/README.md](data/README.md) | **新資料層 `uhtrpg-resource/1` JSON**：sections（levels/features/skills/attachments/matrix/prose/children）、子資料來源（parent/relation）、樣張用法 |
 | [data/title/](data/title/) 、[data/child/](data/child/) | 3 份主樣張（死靈法師／薩滿祭司／鬼滅之刃）＋死靈法師 22 個子資料（風月等） |
-| [reader/samples/](reader/samples/) | 新 JSON 渲染的玩家版樣張（`title_死靈法師.html` 等 25 檔；含子資源頁） |
+| [reader/samples/index.html](reader/samples/index.html) | **樣張首頁**（6 主資源卡＋死靈法師 22 子資料連結）；線上：<https://sora0811.github.io/UnlimitedHorrorTrpg/reader/samples/> 。單一頁面可直接分享，如 `…/reader/samples/title_機裝體.html` |
 | [data/index/items.json](data/index/items.json)、[data/index/README.md](data/index/README.md) | **item 級搜尋卡索引**（瘦身；2026-12-21 首批 340 張：6 主資源＋22 子資源；由 `build/build_item_index.py` 產生） |
 | 正式站 [reader/](reader/) | 舊版閱讀站（md-v2 → HTML；每頁 400 字搜尋索引，見 CATALOG-GAP 缺口） |
 | [reader/v6-preview/](reader/v6-preview/) | v6 預覽 25 目錄（未被正式站連結；重建注意事項見 rebuild_previews.py） |
@@ -43,7 +43,9 @@
 
 | 工具 | 用途 |
 |---|---|
-| `build/render_resource.py` | JSON → 玩家版 HTML（含 children 連結、子資源回連、複製本級） |
+| `build/render_resource.py` | JSON → 玩家版 HTML（含 children 連結、子資源回連、複製本級；技能樹特性分組） |
+| `build/annotate_tree_traits.py` | 標 `features[].tree`：沒對上等級表的特性＝技能樹特性（2026-12-21；機裝體 26 條） |
+| `build/make_samples_index.py` | 產生 `reader/samples/index.html` 樣張首頁 |
 | `build/check_resource_json.py` | 驗 `uhtrpg-resource/1` JSON（含 children 子資源） |
 | `build/split_deathmage_children.py` | 死靈法師 22 召喚物拆分為子資料來源（已執行） |
 | `build/make_reader_site.py` | md-v2 → 正式 reader 站（2026-12-21 已修：搜尋索引全文不截；重建會清空 reader/） |

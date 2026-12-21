@@ -77,6 +77,8 @@
     "text": "完整特性內文（原文照錄；段落用 \\n\\n）", "ref": "p9、p11" } ] }
 ```
 
+- **技能樹特性**（不屬主體等級表 `levels[].traits` 的特性，例如機裝體的「產能」「電力強化」「自動維修」）：加 `"tree": "D級技能樹"`。`build/annotate_tree_traits.py` 會自動把沒對上等級表的 features 標上該級樹名；渲染器放到「技能樹特性」區分組；item 索引 `acquisition` 用 `tree`。
+
 ### 3. `skills` 技能
 
 ```json

@@ -8,6 +8,7 @@
 - 修訂（2026-12-21，維護者回饋）：① item 索引瘦身（分析用短卡片；詳細欄位留在詳情）；② 首批加入 **死靈法師**；③ 試行「子資料來源」：風月等 22 個召喚物／生成物由母資源分離（`data/child/`，母檔 `children` 連結）。
 - 施工（2026-12-21）：已修 `build/make_reader_site.py` 截斷並以 `build/rebuild_search_index.py` 原地重建 `reader/search-index.json`（全頁全文；1,083 條、12.6 MB）。深處查詢恢復命中：滋養死靈→死靈法師 1、毒藥大師→唐門 1、納米維修機器人→機裝體 1、鈦合金零件→機裝體 1、提升-二類生命→太陽階梯 1、封鎖領域→3、鐵壁之魂→夜天之書 1、冷鋼太刀→死侍 1、特種手槍→2。仍為頁級結果、提及與取得混合（快速醫療由 21→228 筆，更明顯）→ 待 item 級索引。
 - 施工（2026-12-21，item 索引首批）：新增 `build/build_item_index.py` → `data/index/items.json`（瘦身卡片；**340 張**：特性 94／技能 219／附屬 5／子資源 22；6 主資源＋22 子資源）。新 JSON：唐門（levels 4／features 8／skills 11／attachments 1）、機裝體（3／32／16）、太陽階梯（5／15／24）。驗證：滋養死靈 C C+1000 tree；納米維修機器人 D D+500；鈦合金零件 B 但 D+500；提升-二類生命 C、A 兩張。**未接 UI**（下一步：reader/script.js 讀 items.json）。
+- 修正（2026-12-21）：機裝體 26 條技能樹特性（產能、電力強化、自動維修…）原本落在頁尾「其他特性」；已加 `features[].tree`（D 級 5、C 級 17、B 級 4；`build/annotate_tree_traits.py`），渲染器改為「技能樹特性」分組，頁尾「其他特性」消失；item 索引 acquisition 改 `tree`（tree 245／direct 62／attached 27／upgrade 6）。另新增樣張首頁 `reader/samples/index.html`（6 主資源＋子資料連結）與腳本 `build/make_samples_index.py`。
 
 ---
 

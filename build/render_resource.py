@@ -7,6 +7,7 @@ import html
 import io
 import json
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -27,6 +28,33 @@ def paras(text):
 def chip(label, value=None, kind=''):
     v = esc(value) if value is not None else esc(label)
     return f'<span class="chip {kind}">{v}</span>'
+
+
+def render_tree_features(items):
+    """技能樹特性（features.tree）：依樹分組，排在技能樹區之前。"""
+    out = ['<section id="tree-traits" class="block"><h2>技能樹特性</h2>']
+    groups = {}
+    for it in items:
+        groups.setdefault(it.get('tree') or '技能樹', []).append(it)
+    order = ['D', 'C', 'B', 'A', 'AA', 'S']
+
+    def tkey(t):
+        m = re.match(r'^(AA|S|A|B|C|D)', t)
+        return order.index(m.group(1)) if m else 99
+    for tree in sorted(groups, key=tkey):
+        out.append(f'<h3 class="branch-h">{esc(tree)}</h3><div class="features">')
+        for it in groups[tree]:
+            rk = it.get('rank') or ''
+            rk_html = '' if (not rk or rk == '無') else f' <span class="rank">{esc(rk)}</span>'
+            lv = f'<span class="lv-mini">{esc(it.get("level"))}</span>' if it.get('level') else ''
+            ref = f'<span class="ref">{esc(it["ref"])}</span>' if it.get('ref') else ''
+            out.append('<article class="feature">')
+            out.append(f'<h3>{lv}{esc(it.get("name",""))}{rk_html}{ref}</h3>')
+            out.append(f'<div class="ftext">{paras(it.get("text",""))}</div>')
+            out.append('</article>')
+        out.append('</div>')
+    out.append('</section>')
+    return '\n'.join(out)
 
 
 def render_levels(sec, featmap=None):
@@ -287,6 +315,8 @@ def render(d):
                     used_keys.add((r.get('level'), t.get('name')))
     leftover = [it for s in secs if s.get('kind') == 'features' for it in s.get('items', [])
                 if (it.get('level'), it.get('name')) not in used_keys]
+    tree_leftover = [it for it in leftover if it.get('tree')]
+    other_leftover = [it for it in leftover if not it.get('tree')]
     # TOC
     anchors = []
     for i, s in enumerate(secs):
@@ -294,16 +324,22 @@ def render(d):
             continue
         if s.get('title'):
             anchors.append(f'<a href="#s{i}">{esc(s["title"])}</a>')
-    if leftover:
+    if tree_leftover:
+        anchors.append('<a href="#tree-traits">技能樹特性</a>')
+    if other_leftover:
         anchors.append('<a href="#extra-features">其他特性</a>')
     if anchors:
         out.append('<nav class="toc">' + ' '.join(anchors) + '</nav>')
     fns = {'levels': render_levels, 'features': render_features, 'skills': render_skills,
            'attachments': render_attachments, 'matrix': render_matrix, 'prose': render_prose,
            'children': render_children}
+    tree_rendered = False
     for i, s in enumerate(secs):
         if s.get('kind') == 'features':
             continue
+        if s.get('kind') == 'skills' and tree_leftover and not tree_rendered:
+            out.append(render_tree_features(tree_leftover))
+            tree_rendered = True
         if s.get('kind') == 'levels':
             html_s = render_levels(s, featmap)
         else:
@@ -311,8 +347,11 @@ def render(d):
         # inject anchor id
         html_s = html_s.replace('<section ', f'<section id="s{i}" ', 1)
         out.append(html_s)
-    if leftover:
-        html_s = render_features({'kind': 'features', 'title': '其他特性', 'items': leftover})
+    if tree_leftover and not tree_rendered:
+        out.append(render_tree_features(tree_leftover))
+        tree_rendered = True
+    if other_leftover:
+        html_s = render_features({'kind': 'features', 'title': '其他特性', 'items': other_leftover})
         html_s = html_s.replace('<section ', '<section id="extra-features" ', 1)
         out.append(html_s)
     out.append(f'<footer><span>來源：{esc(d.get("source",""))}</span><span>UHTRPG 資源資料 v1</span></footer>')

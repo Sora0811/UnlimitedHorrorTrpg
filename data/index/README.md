@@ -14,7 +14,7 @@
 | `parent_id` | 母資源 id（子資源的項目指回母資源） |
 | `level` | D/C/B/A/AA/S 或原文自訂級；子資源 null |
 | `price` | 該級價格（特性）或技能自身價格（技能）；原文未標 null |
-| `acquisition` | `direct`（隨資源特性）／`tree`（技能樹）／`upgrade`（提升-…）／`attached`（子資源・生成物） |
+| `acquisition` | `direct`（隨資源特性）／`tree`（技能樹；含 `features.tree` 技能樹特性）／`upgrade`（提升-…）／`attached`（子資源・附屬） |
 | `prerequisite` | 資源級前提（一句；日後可加項目級） |
 | `summary` | 原文前 1–2 句（≤~110 字，供結果卡；非改寫） |
 | `ref` | 段號（可選） |
@@ -32,6 +32,8 @@
 | title_太陽階梯 | 39 | 15 特性＋24 技能 |
 | title_薩滿祭司 | 77 | 14 特性＋63 技能 |
 | title_鬼滅之刃 | 61 | 8 特性＋53 技能 |
+
+- 機裝體：6 主體特性＋**26 技能樹特性**（`features[].tree`：D 級 5、C 級 17、B 級 4）；item 索引中技能樹特性 `acquisition: tree`（例 產能、電力強化、自動維修…）。
 
 **驗證示例**（items.json 內查 summary/name）：
 - `滋養死靈` → 1 張：死靈法師技能、C、C+1000、tree
