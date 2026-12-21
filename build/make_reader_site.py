@@ -443,7 +443,7 @@ def build():
         clean = re.sub(r"^\s*\|[-: |]+\|\s*$", " ", clean, flags=re.M)
         clean = clean.replace("|", " ")
         clean = re.sub(r"\s+", " ", clean).strip()
-        search.append({"t": name, "p": rel_noext + "/", "x": clean[:400]})
+        search.append({"t": name, "p": rel_noext + "/", "x": clean})
 
     # ── 規則書（64 頁）：轉成同一套閱讀器格式 ──
     EX_RE = re.compile(r"^(例\s*\d*\s*[：:]|舉例\s*[：:]|例如[：:]?|如[：:]|比如)")
@@ -480,8 +480,9 @@ def build():
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(page_html(rel_rule.split("/")[-1], crumb, "\n".join(parts),
                                     termsurl=up + "terms.json"), encoding="utf-8")
+        rule_text = re.sub(r"\s+", " ", " ".join(t.strip() for _, _, t in blocks if t and t.strip()))
         search.append({"t": "規則・" + rel_rule.split("/")[-1],
-                       "p": rel_rule + "/", "x": re.sub(r"\s+", " ", " ".join(p for p in parts))[:300]})
+                       "p": rel_rule + "/", "x": rule_text})
     rule_count = len(rule_pages)
 
     (OUT / "search-index.json").write_text(json.dumps(search, ensure_ascii=False), encoding="utf-8")
