@@ -159,6 +159,17 @@ def render_prose(sec):
     return f'<section class="block">{title}<div class="prose">{paras(sec.get("text",""))}</div></section>'
 
 
+def render_children(sec):
+    out = [f'<section class="block"><h2>{esc(sec.get("title", "子資料來源"))}</h2><div class="children">']
+    for it in sec.get('items', []):
+        href = esc(str(it.get('id', '')).replace('/', '__') + '.html')
+        rel = f'<span class="rank">{esc(it["relation"])}</span>' if it.get('relation') else ''
+        ref = f'<span class="ref">{esc(it["ref"])}</span>' if it.get('ref') else ''
+        out.append(f'<a class="child-card" href="{href}"><span class="child-name">{esc(it.get("name", ""))}</span>{rel}{ref}<span class="child-go">前往 →</span></a>')
+    out.append('</div></section>')
+    return '\n'.join(out)
+
+
 CSS = r'''
 :root{--ink:#1c1916;--muted:#6b6258;--paper:#f7f1e5;--card:#fffdf7;--line:#d9cfbc;--accent:#8c2f21;--gold:#b8862b;--blue:#2f5d7c;}
 *{box-sizing:border-box}
@@ -224,6 +235,15 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#1c1916;color:#fff;padding:8px 18px;border-radius:4px;font-size:.85rem;opacity:0;transition:opacity .2s;pointer-events:none;z-index:99}
 .toast.show{opacity:.92}
 @media print{.copy{display:none}}
+.parent-link{font-size:.85rem;color:var(--muted);margin:0 0 6px}
+.parent-link a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,47,33,.3)}
+.rel-pill{display:inline-block;font-size:.72rem;border:1px solid #dcb2a8;background:#fbeeea;color:var(--accent);border-radius:3px;padding:0 7px;margin-left:6px}
+.children{display:flex;flex-direction:column;gap:8px}
+.child-card{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px;padding:9px 14px;color:var(--ink);text-decoration:none}
+.child-card:hover{border-color:var(--accent);background:#fff}
+.child-name{font-weight:700;font-size:1.02rem}
+.child-go{margin-left:auto;font-size:.8rem;color:var(--muted)}
+.child-card .ref{float:none;margin-left:auto}
 '''
 
 
@@ -234,7 +254,12 @@ def render(d):
     out.append(f'<title>{esc(d.get("name"))} — UHTRPG 資源</title>')
     out.append(f'<script type="application/json" id="uhtrpg-resource">{json.dumps(d, ensure_ascii=False)}</script>')
     out.append(f'<style>{CSS}</style></head><body><main>')
-    out.append(f'<header><div class="kicker">{esc(d.get("type",""))}</div><h1>{esc(d.get("name",""))}</h1>')
+    out.append(f'<header><div class="kicker">{esc(d.get("type",""))}</div>')
+    if d.get('parent'):
+        pname = d.get('parent_name') or d.get('parent', '')
+        prel = f' <span class="rel-pill">{esc(d.get("relation", ""))}</span>' if d.get('relation') else ''
+        out.append(f'<div class="parent-link">子資料來源 · <a href="{esc(str(d["parent"]).replace("/", "__"))}.html">← {esc(pname)}</a>{prel}</div>')
+    out.append(f'<h1>{esc(d.get("name",""))}</h1>')
     meta = []
     if d.get('essence'):
         meta.append(f'<span><b>本質</b>{esc(d["essence"])}</span>')
@@ -274,7 +299,8 @@ def render(d):
     if anchors:
         out.append('<nav class="toc">' + ' '.join(anchors) + '</nav>')
     fns = {'levels': render_levels, 'features': render_features, 'skills': render_skills,
-           'attachments': render_attachments, 'matrix': render_matrix, 'prose': render_prose}
+           'attachments': render_attachments, 'matrix': render_matrix, 'prose': render_prose,
+           'children': render_children}
     for i, s in enumerate(secs):
         if s.get('kind') == 'features':
             continue
@@ -310,7 +336,7 @@ def main():
     os.makedirs(OUT_DIR, exist_ok=True)
     for p in sys.argv[1:]:
         d = json.load(open(p, encoding='utf-8'))
-        out = os.path.join(OUT_DIR, d['id'] + '.html')
+        out = os.path.join(OUT_DIR, str(d['id']).replace('/', '__') + '.html')
         io.open(out, 'w', encoding='utf-8').write(render(d))
         print('rendered', out, len(render(d)), 'chars')
 

@@ -24,6 +24,32 @@
 - `summary`：原文頁首總描述全文（可去掉開頭「描述：」）。
 - 不要放段號表格、§7、原文疑誤、待裁定、核算、模板、`原文無此欄` 等內部欄位（`ref` 可選保留段號）。
 
+## 子資料來源（child resource）
+
+母資源內可獨立說明的項目（召喚物／生成物等）可以拆成獨立 JSON（放 `data/child/`），母檔只留清單：
+
+```json
+// data/child/title_死靈法師__風月.json
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_死靈法師/風月",
+  "type": "子資源",
+  "subtype": "召喚物・生成物",
+  "name": "風月（含蛻變 I–III）",
+  "parent": "title_死靈法師",
+  "parent_name": "死靈法師",
+  "relation": "生成",
+  "essence": null, "prerequisite": null, "oncePrice": null,
+  "summary": "",
+  "sections": [ /* prose / skills … */ ]
+}
+```
+
+- `id` 用 `母資源id/子名稱`（渲染檔名把 `/` 換成 `__`）。
+- 母檔用 `children` section 指向它們；母頁不重複放全文。
+- 子資源可有自己的 `levels / features / skills / prose` 等 sections（如風月有專屬技能樹）。
+- 只能透過母資源取得者，子資源 `relation` 記「生成」等；搜尋時應帶 parent 與取得方式。
+
 ## sections[]（依玩家閱讀順序）
 
 ### 1. `levels` 等級表
@@ -71,6 +97,16 @@
 { "kind": "attachments", "title": "附屬", "items": [
   { "name": "幽魂狼", "relation": "生成", "text": "規格全文（可 \n\n）", "ref": "p…" } ] }
 ```
+
+### 4b. `children` 子資料來源清單（母檔用）
+
+```json
+{ "kind": "children", "title": "附屬與生成物（子資料來源）", "items": [
+  { "name": "風月（含蛻變 I–III）", "id": "title_死靈法師/風月", "relation": "生成", "ref": "p…" } ] }
+```
+
+- `items[].id` 指向 `data/child/` 的 JSON；渲染器會生成連結卡片（開新頁）。
+- 子資源的正文不再重複放在母檔。
 
 ### 5. `matrix` 矩陣表
 

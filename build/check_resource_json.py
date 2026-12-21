@@ -6,7 +6,7 @@ import json
 import sys
 
 TOP = ['schema', 'id', 'type', 'name', 'source', 'essence', 'prerequisite', 'oncePrice', 'summary', 'sections']
-KINDS = {'levels', 'features', 'skills', 'attachments', 'matrix', 'prose'}
+KINDS = {'levels', 'features', 'skills', 'attachments', 'matrix', 'prose', 'children'}
 
 
 def check(path):
@@ -24,7 +24,7 @@ def check(path):
     if not isinstance(secs, list) or not secs:
         errs.append('sections empty')
         return errs, None
-    n = dict(levels=0, features=0, skills=0, attachments=0, matrix=0, prose=0)
+    n = dict(levels=0, features=0, skills=0, attachments=0, matrix=0, prose=0, children=0)
     for i, s in enumerate(secs):
         k = s.get('kind')
         if k not in KINDS:
@@ -91,6 +91,15 @@ def check(path):
                     if not isinstance(r, list) or len(r) != len(s['headers']):
                         errs.append(f'sections[{i}] matrix row width mismatch')
             n['matrix'] += 1
+        elif k == 'children':
+            items = s.get('items')
+            if not isinstance(items, list) or not items:
+                errs.append(f'sections[{i}] children.items empty')
+                continue
+            for j, it in enumerate(items):
+                if not it.get('name') or not it.get('id'):
+                    errs.append(f'sections[{i}].items[{j}] children item needs name/id')
+            n['children'] += len(items)
         elif k == 'prose':
             if not str(s.get('text', '')).strip():
                 errs.append(f'sections[{i}] prose empty text')
