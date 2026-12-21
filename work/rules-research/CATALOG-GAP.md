@@ -1,0 +1,143 @@
+# 資源書型錄規劃｜現況缺口盤點（CATALOG-GAP）
+
+- 日期：2026-12-21
+- 倉庫：`D:\Codex\UHTRPG rulebook`，分支 `main`，HEAD `8baf36f3`（另含未推送工作樹？無；工作樹乾淨）
+- 依據：`UHTRPG 2.34 資源書設計與功能規劃`（訪談整理版 1.0，2026-12-21）
+- 方式：**唯讀盤點**（未改 `reader/`、`md-v2/`、v6-preview、build 產物）；本報告為唯一新增檔案。
+- 未做實機瀏覽器操作（無點擊、無手機實測）；UI 相關結論來自檔案與程式碼閱讀，標為「待驗」者需重建／實測確認。
+
+---
+
+## 0　結論摘要
+
+### 可沿用的模組（概要）
+
+| 模組 | 內容 | 可沿用點 |
+|---|---|---|
+| 原文與 md-v2 | `Resource/` 1,212 檔；`md-v2/` 1,023 個 md | 全文來源；閱讀頁 HTML 由 md-v2 轉出 |
+| 正式閱讀站 `reader/` | 1,019 資源頁＋64 規則頁；左側樹、每頁目錄（扁平）、章節錨點、terms 詞條卡小窗、搜尋面板 | 站體、導覽、詞條卡、原文入口 |
+| 索引 | `reader/search-index.json` 1,083 條（1,019 資源＋64 規則）；`reader/tags.json` 1,019 條 facets | 可作為第一版資料源；欄位需重做 |
+| v6 登錄 | `work/experiment/v6/reg/` 255 檔（含 README；稱號 168、魔導書 21、瞳術 30、修真 17、血統 7、technique 7、item 2、spell 1、specialty 1） | 語意登錄、價格、分支、裁定已整理的部分 |
+| v6 預覽 | `reader/v6-preview/` 25 目錄；9 個 `sections.json`；6 個頁面有複製 | 分區段／複製的先行樣板 |
+| 新 JSON 樣張 | `data/title/*.json`（死靈法師／薩滿祭司／鬼滅之刃）＋`build/render_resource.py` | 機器可讀章節結構、等級卡含特性全文、複製本級 |
+| 工具 | `rule_digest.py`、`reg_qa.py`、`make_reader_site.py`、`rebuild_previews.py`、`extract_tags.py`、`render_resource.py`、`check_resource_json.py` | 重生流程已存在 |
+
+### 最早缺口（依錯誤發生順序）
+
+1. **索引在生成時被截斷**：`build/make_reader_site.py` 的 `search.append({"t": name, "p": ..., "x": clean[:400]})` —— 每頁只索引前 400 字。深處內容搜不到：`滋養死靈` 0 筆（md-v2 死靈法師 110 KB 內有）、`毒藥大師` 0、`納米維修機器人` 0、`鈦合金零件` 0、`提升-二類生命` 0、`封鎖領域` 0、`鐵壁之魂` 0、`冷鋼太刀` 0、`特種手槍` 0（僅 `韋德裝備包` 因在前 400 字而命中 1 筆 死侍）。
+2. **索引粒度＝頁**（1,083 條），不是條目：沒有技能／特性／法術級的記錄；查不到單項價格、前提、等級、能耗、動作、取得方式，也不能分「直接取得 vs 條件提升 vs 規則提及」。
+3. **tags.json 欄位太粗**：每頁一筆；`price` 只取每頁第一個「價格：」；`feats` 只收前 8 個；`grades` 由頁面全域推得。CO 指揮官 `price=""`、`feats=[]`；死靈法師 `feats` 只 8 個（實際 17 特性＋多技能）。
+4. **資料層沒有條目 ID／替換關係**：v6 REG 與新 JSON 都無 item 級穩定 ID、無 `replaces/replaced_by`、無取得方式欄；章節錨點為 `s{序號}-{標題slug}`（太陽階梯 `s8-提升-二類生命`（C）與 `s12-提升-二類生命`（A）同名不同序號，順序一改就漂）。
+5. **玩家畫面**：只有整頁閱讀（md-v2 全文），無「查看特定等級→列先前各級與本級、被替換句標刪線」、無分支勾選／衝突提示（CO 指揮官預覽只有分區 range，無 checkbox、無衝突提示、無複製）、正式站無複製（僅 v6-preview 6 個頁面有複製）、無附屬物獨立面板；預覽目錄未被正式站 shell 連結（`reader/index.html`、`script.js`、`left.htm` 皆無 `v6-preview`）。
+6. **維護**：無「提交改善」表單（reader 全站搜無 `提交改善`／Google 表單）、無「未整理」狀態標記、無批次替換流程。
+7. **覆蓋**：v6 登錄資源約 254 檔 / 1,019 頁（以稱號、魔導書、瞳術、修真、血統為主）；**改造 178、物品、技藝、法術、專長、能量池、總綱**大多未登錄；v6-preview 25 目錄。
+
+### 分開報告（原文／登錄／整合／畫面）
+
+| 案例 | 原文 | 登錄 | 整合／預覽 | 介／索引 | 玩家畫面 | 最早缺口 |
+|---|---|---|---|---|---|---|
+| 滋養死靈（死靈法師技能） | 有（md-v2 110 KB） | 有（`title_死靈法師.md`） | `v6-preview/死靈回流` 存在 | 搜尋 0 筆（x 截 400） | reader 頁有、搜無 | **索引**（截斷） |
+| 機裝體（快速醫療／鈦合金零件） | 有 | **無**（改造未登錄） | 無 | 快速醫療 21 筆，機裝體不在其中；鈦合金零件 0 | reader 頁有 23 KB | **登錄**（改造未做）＋索引 |
+| 太陽階梯（二類生命 D→C） | 有 | **無**（改造未登錄） | 無 | `二類生命` 1 筆（在頁首）；`提升-二類生命` 0 | reader 頁 42 KB，錨點 s3/s8/s12 | **登錄**（替換關係資料） |
+| 韋德裝備包（死侍改造） | 有（死侍頁） | **無**（改造未登錄） | 無 | `韋德裝備包` 1 筆（死侍）；`冷鋼太刀` 0 | 死侍頁錨點 s8/s9/s11 | **登錄＋索引**（附屬物無獨立面板） |
+| CO 指揮官 | 有 | 有（`title_CO指揮官.md`） | `v6-preview/CO指揮官回流`＋`sections.json`（5 分支 range） | tags `price=""`、`feats=[]`；搜尋有標題 | reader 頁有；預覽無勾選／衝突／複製 | **登錄→tags 抽取**＋**預覽功能** |
+| 劍魔／夜天之書 | 有 | 有（`grimoire_*.md`） | `劍魔回流`／`夜天回流`（夜天有複製） | 劍魔 1 筆、夜天 2 筆；`封鎖領域` 0、`鐵壁之魂` 0 | reader 頁有 | **索引**（截斷） |
+| 任一未整理頁（例：物品／改造） | 有 | 無 | 無 | 搜尋命中僅就前 400 字 | reader 頁有（無狀態） | **維護／發布流程**（無改善表單／狀態） |
+
+---
+
+## 1　功能逐列對照表（依文件第 1 節格式）
+
+| 需求與題號 | 案例及操作 | 現況證據（檔案、段號或網址） | 達成程度 | 可沿用部分 | 最早缺口與建議改動 | 複驗方式 |
+|---|---|---|---|---|---|---|
+| 價格與取得 Q05（含 Q29 效果搜尋） | 開啟有價技能（例：死靈法師「滋養死靈」C+1000；唐門技能價），比原文與搜尋摘要 | 原文：`Resource/資源/稱號/黑暗類/死靈法師/index.html`（md-v2 110,734 B 有滋養死靈）；`work/experiment/v6/reg/title_死靈法師.md`（§5 技能表有價）；reader 頁 134,677 B；search-index 死靈法師條目 x 長度 400（無滋養死靈），查 `滋養死靈` 0 筆；tags 死靈法師 price `D+1000`、feats 8 個 | **缺少** | md-v2 全文、v6 REG 技能表（含價格欄）、reader 站體 | 最早：**索引生成截 400 字**（`build/make_reader_site.py`）。其次：無 item 級索引、搜尋摘要不顯價格／前提（`reader/script.js` renderSearch 只顯標題＋x 前 80 字）。建議先由 JSON/REG 建 item 索引（price、level、action、effect、source、parent） | 搜 `滋養死靈`→期望命中 死靈法師技能並顯 C+1000、前提；對照原文；同查 唐門 技能 |
+| 型錄與子型錄 Q01–02、07–09、19–20、42–45 | 打開稱號目錄→唐門（子型錄）→查技能樹／未擁有也能看；魔導書總綱按用途 | `reader/資源/` 11 個類型目錄（血統、技藝、改造、物品、修真、能量池、專長、稱號、瞳術、總綱、魔導書）＋`left.htm` 樹；reader 唐門頁 18,849 B；唐代條目僅頁級；無獨立技能樹 URL（技能樹只為頁內章節）；`reader/tags.json` 有 cats 可分類；`v6-preview/CO指揮官回流/sections.json` 有分支 range | **部分符合** | 類型目錄、左側樹、頁內目錄、tags.cats、v6 分支資料 | 頁＝原文頁，無「稱號子型錄」概念；未擁有可查已有（全站可查）但無「某稱號技能樹／稱號特性」標記與回母資源連結；技能樹無獨立網址；總綱無按用途首頁（只有原文總綱頁）。建議：型錄頁由 `data/*.json` 的 levels/sections 生成；技能樹路由 `resource/{id}/tree/{level}` | 開唐門→應見 D–A 級子目錄與技能樹入口；未擁有查技能→標母資源；查魔導書總綱頁→書目／用途入口 |
+| 搜尋：字面與效果全文 Q03–06、17–19、29–34 | 查「快速醫療」「滋養死靈」「納米維修機器人」「鈦合金零件」「封鎖領域」 | `reader/search-index.json` 1,083 條（1019 資源＋64 規則）；`make_reader_site.py` `clean[:400]`（規則 300 字）；`script.js`：`SEARCH_DATA.filter` 子字串比對＋標題優先 `.sort`、`hits.slice(0,30)`、文案「實驗功能」；快速醫療 21 命中（狂戰士、夜行神龍、人偶、循環系統、金剛狼、死侍…）、滋養死靈 0、納米維修機器人 0、鈦合金零件 0、封鎖領域 0 | **缺少**（僅頁級、前 400 字子字串） | 搜尋面板 UI、`mark()`、載入器、terms 詞條卡 | 最早：索引截斷與粒度（`make_reader_site.py`）。無類型篩選、無母資源分組、無「最容易取得」預覽、無取得/提及區分、無排序（只標題命中優先）。建議索引每 item 全文（不截）、fields kind/acquisition/price/level/prereq；前端加類型 filter＋分組 | 同上；另查 快速醫療→機裝體「納米維修機器人」應為 direct acquire，構裝體規則「只有自身具備快速醫療…」只列內文提及或排除 |
+| 搜尋：摘要欄位與排序 Q05–06、17–19、33 | 看搜尋結果摘要是否有來源、類型、價格、前提；排序是否限制少→易取得→價格 | `script.js` renderSearch：`<b>標題</b><span>x 前 80 字…</span>`；無類型 filter（search panel 只 head + links）；`tags.json` 有 price/grades 但搜尋未使用 | **缺少** | tags.json（可補作摘要來源）、search UI | 最早：索引欄位不足（x 無結構）。建議 hits 帶 `price/prereq/grade/kind/parent`；排序按 物品→能力、無前置→有前置、同前置再價格；同類衝突先列實例 | 同查「快速醫療」→列出 機裝體直得與構裝體提及分開；檢查摘要含類型/價格/前提提示 |
+| 閱讀與手機 Q22–28、33 | 手機開「滋養死靈」：見 C+1000、動作、消耗、射程、範圍、目標、持續、B/A 升階、專業、威力值、成分；規則/風味分區；頁首大綱／回到頁首 | reader 死靈法師頁：`class="toc"` 扁平目錄（60+ 連結）、`viewport` 有、章節 `<h3 id="sN-…">`；md-v2 為原文線性全文（110 KB）；無 `<details>`、無「回到頁首」（script 只有 iframe scrollTo）、正式站頁無「複製」；v6-preview 25 目錄中 6 個有複製、0 個 `<details>`；新樣張（`reader/samples/title_死靈法師.html`）有等級卡、特性全文、複製本級 | **部分符合**（有頁面/目錄/行動 viewport；內容未結構化，手機實測待驗） | reader CSS/JS、詞條卡小窗（terms.json）、md-v2 全文、新 renderer 的等級卡與技能卡版式 | 最早：資料未分欄（原文線性）；其後：目錄扁平無折疊、無回頁首、無複製（正式站）、規則與風味未視覺分區。建議：item 頁以 JSON section 渲染（價格欄→屬性列→效果→升階），加折疊目錄、回頁首、複製 | 手機寬度 375px 開 死靈法師→檢查 滋養死靈 C+1000/消耗 3/目標/持續/B-A 升階；按複製→貼山角色卡文字完整 |
+| 總覽與選級 Q10–12、35 | 太陽階梯 選 C 級：列 D 與 C 全部特性；二類生命 D→C 被替換句段刪線、新效果接續；局部修改只劃受影響句 | `reader/資源/改造/特異本質改造/太陽階梯/index.html` 42,111 B，anchor `s3-二類生命`、`s8-提升-二類生命`（C）、`s12-提升-二類生命`（A）；無 REG（改造未登錄）、無 v6-preview；reader 頁無選級／刪線／複製 | **缺少** | 章節錨點、md-v2 全文、太陽階梯 tags（feats 含二類生命／提升-二類生命） | 最早：無 item 級 ID 與替換關係（連「提升-二類生命」的 source/target 都只靠文字）；無資料能支援句段級替換。建議先登錄 改造（178 項未開始）＋為 提升- 項目建 `{replaces, replaces_scope(whole/sentence)}` | 以太陽階梯 C 選級：應見 D 的二類生命被刪線、C 新光合支出 3；對照原文三句（呼吸作用、兩段狀態並存） |
+| 分支勾選／衝突預覽 Q13、Q16–19、Q39 | CO 指揮官互斥陣營／路線：勾選→預覽最終內容；衝突提示；自由預覽 | `reader/v6-preview/CO指揮官回流/sections.json`（main range 1–21、5 分支 start/end、branch=true）；頁面有「切換」3 次但無 `<input>`／checkbox／`衝突`／複製；正式站無分區段檢視 | **缺少**（僅有 range 元資料） | sections.json 分支 range、v6-preview 頁、REG CO（M-04 分支資料） | 最早：分支選定狀態與互斥關係無資料化（range 只切顯示，不是可勾選選項；無 conflict matrix）；預覽未連正式站。建議：branch/option 實體（id、parent、exclusive_with、level）、預覽器 checkbox＋衝突提示＋「自由預覽」旗 | 開 CO 預覽→勾 紅色恆星＋藍色月亮→應提示衝突且可回自由閱讀；複製時各路線分開 |
+| 複製到角色卡 Q15–16 | 選定等級／分支後複製：只留仍有效之前級＋當級文字，去失效舊文、按鈕、工程註記；保留使用條件與限制 | 正式站頁無「複製」（太陽階梯頁 `複製`=False；reader/index 亦無）；`v6-preview` 6 頁有複製（自動_獵人稱號、夜天回流、荷布回流、瞳術、魔導書、魔導書回流）；新 renderer 有「複製本級」（只複製該級 raw text，未做選級/替換） | **缺少**（正式站）；樣板存在 | v6-preview 複製 JS、新 renderer `copyCard`（整張等級卡純文字） | 最早：無「目前有效內容」模型（替換關係、前級承接）。建議複製由預覽狀態生成 active content tree（去 replaced_by、留 prereq/限制），提供「複製本級／複製角色卡」 | 開太陽階梯 C→複製→文字只含 D 未被替之物＋C 新二類生命，無按鈕、無 §7 |
+| 附屬物獨立面板 Q13?（Q35–39 相關） | 韋德裝備包：冷鋼太刀／特種手槍各自展開，保留由裝備包取得關係；不在母資源搜尋或限條件 | 原文 死侍頁；reader 死侍頁 anchors `s8-韋德裝備包`、`s9-冷鋼太刀`、`s11-特種手槍`（22 KB 頁）；search `韋德裝備包` 1 筆（死侍）、`冷鋼太刀` 0；無 REG（改造未登錄）；新 JSON 死靈法師 attachments 22（樣張） | **缺少**（僅頁內標題） | 頁內錨點、attachments 資料模型（新 JSON 樣張）、死侍 tags | 最早：附屬物沒有獨立實體/面板與來源關係（「由裝備包取得」只在文字）。建議 attachments 實體（id、parent、relation、searchable:false、條件）＋母頁面板 | 開死侍→韋德裝備包面板列出 2 件；查冷鋼太刀→可查到但標「附屬」並回裝備包；不以單買價計 |
+| 資料要求：穩定 ID／同名／替換 Q10–16、Q35、Q39 | 太陽階梯「提升-二類生命」D/C/A 三項各自身分；僅明確替換刪線；不明保留兩段 | 全站無 item ID；reader anchor `s3-二類生命`、`s8-提升-二類生命`、`s12-提升-二類生命`（slug 帶序號，重名依位置）；v6 REG 特性名／段號有但無 ID；`data/title/*.json` 3 份無 id/per-item 欄（僅 name/level） | **缺少** | reader 錨點、v6 段號、JSON section 結構 | 最早：資料模型無 ID。建議 `id = resource_id/kind/level/name-slug`（穩定、重名帶 level），加 `replaces[]/replaced_by`、`ref`、`status`；生成時保留舊 id 對照 | 檢查 太陽階梯 三個 提升-二類生命 id 不同且不依序號；改排序後 id 不變；複製時未明關係不刪 |
+| 維護：填寫／整合／複查 Q21、Q35–38、Q46–48 | 維護者依「填寫→整合→複查→發布後維護」流程；工具檢查覆蓋、重複、ID、連結、漏價；閱讀者判斷價格屬誰、效果給誰 | v6 REG 254 檔（稱號 168、魔導書 21、瞳術 30、修真 17、血統 7、technique 7、item 2、spell 1、specialty 1）；`reg_qa.py` 檢查表結構／§7 等；`rule_digest.py` 段號解析；`check_resource_json.py` 驗 3 份 JSON；無 status、無表單 | **部分符合**（有工具/登錄底稿；無完整流程） | v6 REG＋reg_qa＋rule_digest＋新 validator＋v6 報告 | 最早：v6 REG 無 item ID／status、且大部分類型未登錄；無改善表單。建議：資料層加 `status`（未整理/已登錄/待複核/已發布）、表單連結（預填 resource/url/item id）、複查 checklist 接上 ID/price 抽取 | 任選未整理頁：應可看到狀態→原文連結→改善表單預填；無需送出 |
+| 發布後維護 Q46–48 | 未整理頁標狀態、留原文入口、依批次替換 | `reader/` 每頁有首頁/指南/提示 breadcrumb 與「原文」？(reader 資源頁 breadcrumb 有 guide/tips；原文另站 `Resource/`）；無「未整理」字樣；`v6-preview` 未被正式站連結；`rebuild_previews.py` 備註「reader 重建清空 reader/，預覽必須重跑」 | **缺少** | preview 生成流程、build 腳本 | 最早：無 status／批次替換機制，preview 為孤島。建議 preview 從正式站路由掛入、版本化（批次 id），正式頁標 status | 開啟任一未整理頁→狀態徽章／原文連結／改善表單；重建 reader 後 preview 仍可重建（rebuild_previews） |
+| 需先備資料 Q23、Q27、Q30、Q32 | 規則錨點、各類重點欄位、效果詞彙表 | `reader/terms.json` 101,745 B 詞條卡（script.js termCard 顯示 card／aka／參數）；無「規則錨點」資料、無各類重點欄位清單、無效果詞彙表；`resource/` 規則頁 64 檔可作錨點來源 | **部分符合**（詞條表有） | terms.json、rules 頁、`work/rules-research/` 既有詞彙研究檔 | 待專題：規則頁標題→穩定錨點表、依類型欄位表、效果詞彙/同義 | （待研究） |
+| 專題 Q39–41 | 人機改造／縫合怪生體改造按系統／部位分篇；全站首頁另議 | 未做（本報告僅盤點） | **待研究** | — | 需另案：分篇目錄、前置／部位限制、跨篇組合 | （另案） |
+| 延後 Q13、Q16–19、Q30、Q38（部分） | 角色已有能力、角卡匯入、完整比較器、多條件篩選、AI 搜尋、平衡補丁 | 未做（預期） | **不在首輪** | — | 依文件延後 | — |
+| Q49／Q50：B 方案盤點與最小試用 | 本報告＋首批 唐門、機裝體、太陽階梯 | 本檔 | **本輪完成** | 上述可沿用模組 | 建議先做：item 索引＋唐門/機裝體搜尋（價/前置）→太陽階梯選級/複製 | 重走第 6 節案例 |
+
+---
+
+## 2　第 6 節抽驗清單走查（原文→登錄→整合→索引→畫面）
+
+| 案例 | 原文 | 登錄（v6 REG） | 整合／預覽 | 索引（search／tags） | 玩家畫面（reader） | 最早缺口／備註 |
+|---|---|---|---|---|---|---|
+| 唐門 | 有（`Resource/資源/稱號/刺客類/唐門/`） | 有（`work/experiment/v6/reg/title_唐門.md`，168 稱號之一；AC 後） | 無唐門 preview 目錄 | search 唐門 1 筆（x 400）；`毒藥大師` 0 筆；tags price D+1000、grades D–A、feats 8 | `reader/資源/稱號/刺客類/唐門/index.html` 18,849 B；無複製 | **索引截斷**：技能詳述在 400 字後；無條目級價格；複製未做 |
+| 機裝體 | 有（`Resource/資源/改造/科技本質改造/機裝體/`） | **無**（改造未登錄；`reg/` 無 改造 prefix） | 無 preview | 快速醫療 21 筆但 機裝體 不在內；納米維修機器人 0；鈦合金零件 0；tags 機裝體 8 feats（無納米維修機器人） | `reader/資源/改造/科技本質改造/機裝體/index.html` 23,572 B | **登錄最早缺**（改造未做）；其次索引；條件提升（高強度仿生陶瓷）亦無索引 |
+| 滋養死靈 | 有（死靈法師頁；md-v2 110,734 B） | 有（`title_死靈法師.md`；§5 52 技能含滋養死靈） | `reader/v6-preview/死靈回流` 存在（待實測內容） | `滋養死靈` 0（死靈法師 x 400 無此詞） | `reader/資源/稱號/黑暗類/死靈法師/index.html` 134,677 B；扁平目錄、無折疊/複製/回頂 | **索引截斷**（make_reader_site.py clean[:400]）；畫面版式仍線性 |
+| 太陽階梯 | 有（`Resource/資源/改造/特異本質改造/太陽階梯/`） | **無**（改造未登錄） | 無 preview | `二類生命` 1 筆（太陽階梯，D 級在前 400 字內）；`提升-二類生命` 0；tags feats 含 二類生命／提升-二類生命 | reader 42,111 B；anchors s3-二類生命、s8-提升-二類生命（C）、s12-提升-二類生命（A）；無選級/刪線/複製 | **登錄最早缺**（替換關係、ID）；錨點同名依序號不穩 |
+| 韋德裝備包 | 有（死侍頁；`Resource/資源/改造/特異本質改造/X戰警系列/死侍/`） | **無**（改造未登錄） | 無 preview | `韋德裝備包` 1 筆（死侍）；`冷鋼太刀` 0、`特種手槍` 0；tags 死侍 5 feats 無裝備包 | 死侍 reader 頁 anchors `s8-韋德裝備包`、`s9-冷鋼太刀`、`s11-特種手槍`；無附屬面板 | **登錄最早缺**（附屬物實體）；索引截斷；無獨立面板 |
+| 劍魔 | 有（`Resource/資源/魔導書/劍魔魔導書/`） | 有（`grimoire_劍魔魔導書.md`） | `reader/v6-preview/劍魔回流` | search 劍魔 1 筆（劍魔魔導書，x 400）；tags feats 0、grades D/DD/C/B/A | `reader/資源/魔導書/劍魔魔導書/index.html` 存在 | 深處搜不到（待實測「魔術甲冑」等）；待驗 B/A 級與書止於 A 的畫面 |
+| 夜天之書 | 有（`Resource/資源/魔導書/夜天之書/`） | 有（`grimoire_夜天之書.md`） | `reader/v6-preview/夜天回流`（有複製） | search 夜天之書 2 筆（魔導書總綱、夜天之書）；`封鎖領域` 0、`鐵壁之魂` 0 | `reader/資源/魔導書/夜天之書/index.html` 存在 | **索引截斷**：法術名逐一對詳述／價格目前做不到；待驗 A 級書魔使／S 級鬼械神 |
+| CO 指揮官 | 有（`Resource/資源/稱號/技巧類/CO指揮官/`） | 有（`title_CO指揮官.md`；M-04 分支） | `v6-preview/CO指揮官回流`＋`sections.json`（main 1–21、5 分支 range）；頁有「切換」但無 checkbox／衝突／複製 | tags：price ""、feats []、grades D–AA（抽取缺口）；search 標題命中 | `reader/資源/稱號/技巧類/CO指揮官/index.html` 存在 | **tags 抽取**（`extract_tags.py` 未抓到 price/feats）＋**分支勾選/衝突預覽未做** |
+| 任一未整理頁 | 有（1,019 頁） | 多數無（v6 REG 254 檔） | 25 preview | search 僅前 400 字；tags 每頁粗標 | reader 有頁、無「未整理」狀態、無「提交改善」 | **維護/發布流程未做**；例：改造/物品/大部分技藝 |
+
+---
+
+## 3　可沿用模組與相依順序（建議）
+
+### 可沿用
+
+1. `Resource/`（原文）、`md-v2/`（全文）、`reader/`（站體、左側樹、頁內目錄、錨點、terms 小窗、搜尋面板）
+2. `work/experiment/v6/reg/`（254 檔語意登錄：稱號 168、魔導書 21、瞳術 30、修真 17、血統 7 等）
+3. `reader/v6-preview/`（25 目錄；9 個 sections.json；6 個有複製的頁）
+4. `data/title/*.json` 3 份樣張＋`build/render_resource.py`（等級卡含特性全文、技能分組、複製本級）
+5. 工具：`rule_digest.py`（段落）、`reg_qa.py`（結構檢查）、`make_reader_site.py`（站台生成）、`rebuild_previews.py`、`extract_tags.py`、`check_resource_json.py`
+6. 已完工文件：`work/experiment/v6/TITLE-AC-REWORK-2026-12-20.md`、`SPEC-RESOURCE-v7.md`§28 AD、`REMAINING-RULINGS-TITLE-2026-12-20.md`
+
+### 首批需補的資料（建議最小可行）
+
+1. **item 級索引**：由 REG §3/§5 與 `data/*.json` 產出每條目（特性、技能、法術、附屬）欄位：
+   `id, resource_id, parent_id, kind, name, level, rank, price, currency, acquisition(direct/tree/apex/gift/attached/upgrade/mention), prerequisite, action, cost, range, area, target, duration, branch, replaces, replaced_by, ref, text`。
+   全文不截斷（至少覆蓋週內熱門頁；全站可先 index 全部 md-v2 全文、分段）。
+2. **穩定 ID**：`{type}_{資源名}/{kind}/{level}/{name slug}`（重名以 level 區分；同名跨級不共用；保留 `提升-` 前綴）；舊章節錨點對照表。
+3. **取得／替換關係**：至少 3 個抽驗頁（唐門、機裝體、太陽階梯）＋ 劍魔／夜天（魔導書）；「提升－X」建 replaces；分支（CO、薩滿、鬼滅）建 branch/option。
+4. **摘要欄位**：price（逐級／逐項）、prereq、type、grade、parent resource、acquisition；tags 由 item 級 aggregate（修正 feats[:8]、price 第一個）。
+5. **狀態與表單**：每資源 `status`（未整理／已登錄／已複核／已整合／已發布）、「提交改善」表單連結（預填 resource/url/id）。
+6. **各類重點欄位表**：先由已登錄的 5 類（稱號、魔導書、瞳術、修真、血統）＋改造（Q39–41 分篇）定義。
+
+### 相依順序（估）
+
+| 順序 | 工作 | 依賴 | 粗估依據 |
+|---|---|---|---|
+| 0 | 本報告（唯讀盤點） | — | 0.5 日（已完成） |
+| 1 | item 索引 v0：由 `md-v2` 全文不截斷重建 search（立即可修 400 字）；再由 3 份 JSON 樣張＋唐門/機裝體/太陽階梯 建 item 級 | data 結構決策 | make_reader_site.py 索引產生器小改＋重建；search UI 小改 |
+| 2 | 詳情頁改版（等級卡、特性全文、技能卡）：先 3 個樣張路由／型錄 | 新 renderer、JSON | JSON 3 份已有；站整合 1–2 日 |
+| 3 | 搜尋分組／摘要／排序／類型 filter | item 索引 | 前端 1–2 日 |
+| 4 | 選級預覽＋替換刪線＋分支勾選＋複製 | ID/替換/分支資料 | 先太陽階梯、CO；前端 2–4 日 |
+| 5 | 其他類型登錄（改造 178 起） | 流程/工具 | 每 20 頁一批約 20–40 分鐘代理；改造 178 項需數日 |
+| 6 | 其餘 165 稱號轉 JSON（REG 已有） | schema 定案 | 3 份樣張每份約 20–40 分鐘代理；可批次 |
+| 7 | 發布後維護：狀態、提交改善表單、批次替換 | 資料層 status | 依表單服務而定 |
+
+### 工作量依據（現有數字）
+
+- 資源頁 1,019（11 類目錄）；規則頁 64；md-v2 1,023 檔；search-index 1,083 條（頁級、截 400）；tags 1,019 條
+- v6 REG 254 檔：稱號 168（AC 後 completion：§7 裁定 39、疑誤 288、變補 144、備註 1077）；魔導書 21、瞳術 30、修真 17、血統 7、technique 7、item 2、spell 1、specialty 1
+- v6-preview 25 目錄（34 檔）；sections.json 9；有複製 6；details 0
+- 改造未登錄約 178 項；稱號之外多數類型未登錄
+- 新 JSON 樣張 3 份：死靈法師 137 KB（levels 4、features 17、skills 52、attachments 22、prose 1）；薩滿祭司 84 KB（levels 8、features 14、skills 63、attachments 4、matrix 1、prose 1）；鬼滅之刃 68 KB（levels 4、features 8、skills 53、prose 1）
+
+---
+
+## 4　附錄：待研究／待驗（需重建或實測才能確認）
+
+1. **瀏覽器實測**：本次未開瀏覽器；搜尋 UI（`script.js`）互動、手機斷點、複製 fallback（file:// / http）、term 小窗點擊皆「待驗」。複驗：開 `reader/index.html` 於本機站台，手機 emulation 375px。
+2. **重建後驗證**：`make_reader_site.py` 重建會覆蓋 `reader/`（需 `rebuild_previews.py` 重跑預覽）；重建後須重測 1,083→新索引。本次未重建。
+3. **v6-preview 狀態**：25 目錄中 9 個有 `sections.json`、6 個有複製；其餘（如 唐門無 preview）待逐頁確認內容；`死靈回流` 是否等於 死靈法師 頁待目視確認。
+4. **魔導書細節**：劍魔「魔術甲冑」B/A 不誤授、書止於 A；夜天 A 級書魔使 vs S 級鬼械神；封鎖領域／鐵壁之魂價格；需逐項對原文與頁面。
+5. **tags 抽取器**：`extract_tags.py` 的 `feats[:8]`、price 取第一個、grades 粗略——需決定是否保留舊 tags 兼容或改由 item index 生成。
+6. **規則錨點 Q23**：目前只有 terms.json 小窗；規則頁（64 頁）尚未建穩定錨點表。
+7. **Q39–41 專題**：人機改造／縫合怪生體改造按系統／部位分篇；全站首頁布局；另案。
+8. **搜尋正則／成本 Q32**：未評估；先估正則與普通搜尋成本。
+9. **向量／AI 搜尋**：延後，不在首輪。
