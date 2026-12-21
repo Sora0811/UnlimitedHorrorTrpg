@@ -58,27 +58,54 @@ th{background:#f0e6d2;letter-spacing:.05em}
 footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
 @media print{body{background:#fff}main{padding:0}.level-card,.skill,.feature{break-inside:avoid}}
 @media (max-width:620px){h1{font-size:2rem}main{padding:28px 16px 60px}.price{margin-left:0}}
+.trait-blocks{margin-top:12px;border-top:1px dashed var(--line);padding-top:8px;display:flex;flex-direction:column;gap:10px}
+.tb-name{font-weight:700;font-size:1.02rem;letter-spacing:.01em}
+.tb-text{margin-top:2px;font-size:.95rem}
+.tb-text p{margin:.3em 0}
+.copy{margin-left:auto;font-size:.78rem;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:4px;padding:3px 10px;font-family:inherit;line-height:1.6}
+.copy:hover{border-color:var(--accent);color:var(--accent)}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#1c1916;color:#fff;padding:8px 18px;border-radius:4px;font-size:.85rem;opacity:0;transition:opacity .2s;pointer-events:none;z-index:99}
+.toast.show{opacity:.92}
+@media print{.copy{display:none}}
 </style></head><body><main>
 <header><div class="kicker">稱號</div><h1>死靈法師</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span><span><b>前提</b>智力2，神祕學2</span></div>
 <div class="summary"><p>遠方的天際是的黑色的無盡虛空。天空永遠是一片混濁的灰色，如同一個最陰暗的黃昏。天上的灰色在不停的翻滾着，卻看不出是雲是霧。</p><p>這裏沒有晝夜，沒有時間，只有灰暗的天空和死寂的大地。</p><p>森林，早已在億萬年前就已經失去一切生機的森林。參天的樹木只剩下軀體和較粗大的枝幹。樹上掛着絲絲縷縷的蛛網狀的東西，卻又不可能是蛛網。沒有蜘蛛能在這裏生存。</p><p>地上到處分佈着泥沼，灰色的泥漿中不時冒出一兩個氣泡。不知是什麼生物的骷髏偶爾會浮上來，旋又被泥漿吞沒。</p><p>風帶着溼冷的氣息，時時一股惡臭撲面而來。</p><p>這裏是異界，死靈和魔鬼的樂園。</p><p>但曾經充滿有盎然生命的世界，曾經有未來風景的世界，曾經有四季分明的世界，曾經有陽光明朗的世界，那是曾經美好的世界，那是曾經被人熱愛過的世界。</p><p>只是不知從何時起，在豐饒之極的大地上游蕩的生命只剩下狂熱和不由自主，他們漫無目的的在大地上漫遊着，隨時可以獲得食物和水，不受飢寒侵擾。當兩性相遇，即會交配以繁衍後代。他們生長迅速，新生的嬰兒無需多少照顧，即可自行出，在大地上游蕩。沒有意識，沒有思想，他們靈魂的全部內容就是奉獻信仰，他們存在的全部意義就是奉獻信仰，他們唯一的價值就是奉獻信仰。他們一切依從本能行事，進食、繁衍都是爲了能夠儘快的擴大數量。他們生存的全部意義就是汲取整個位面的信仰之源，並且將之奉獻給諸主神。</p><p>只是位面的信仰源頭終有枯萎的盡頭，當整個大地上佈滿了這些新生代時，當有限的信仰之源被汲取殆盡之後，被諸神遺棄的土地和子民啊，你們可曾後悔過曾經的選擇嗎？</p></div>
 </header>
-<nav class="toc"><a href="#s0">主體等級</a> <a href="#s1">特性詳述</a> <a href="#s2">主體技能樹</a> <a href="#s3">風月專屬技能樹</a> <a href="#s4">風月技能學習說明</a> <a href="#s5">附屬與生成物</a></nav>
-<section id="s0" id="sec-3785639520749584670" class="block"><h2>主體等級</h2><div class="levels">
+<nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">主體技能樹</a> <a href="#s3">風月專屬技能樹</a> <a href="#s4">風月技能學習說明</a> <a href="#s5">附屬與生成物</a></nav>
+<section id="s0" id="sec-2604161933372019422" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">魔法學徒</span>
 <span class="price">D+1000</span>
-</div>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：魔力</span><span class="mark tree">技能樹：D級死靈法師技能樹</span></div>
-<ul class="traits">
-<li>死靈法術</li>
-<li>遺棄之地</li>
-<li>神之本源<span class="rank">雙特性</span></li>
-<li>死屍製作<span class="rank">雙特性</span></li>
-<li>死者身軀<span class="rank">負特性</span></li>
-<li>褻瀆信仰<span class="rank">負特性</span></li>
-</ul>
+<div class="trait-blocks">
+<div class="tb">
+<div class="tb-name">死靈法術</div>
+<div class="tb-text"><p>得到了羅德里格斯魔法傳承的你，每天不是埋首於圖書館的故紙堆中，就是關在房裏冥想。隨着魔力的緩慢增加，終於在一個雪花飄起的日子，你的魔力達到了三級魔法師的水準。</p><p>你獲得相當於本稱號等級的施法者等級，你可以學習並使用通用魔法。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">遺棄之地</div>
+<div class="tb-text"><p>你溝通了那片毫無生機的厄運之土，那是被諸神壓榨了最後一滴價值的悲慘世界。那裏雖然是生者的厄土，卻是死者的家園。</p><p>你獲得一個隨身空間，只能用於存放你的死靈士兵和屍體。存放的上限個數爲你的智力值。將死靈士兵和屍體收入與放出空間爲一個標準動作。死靈士兵在空間中受到溫養，視爲獲得休息狀態。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">神之本源<span class="rank">雙特性</span></div>
+<div class="tb-text"><p>你的導師羅格里格斯摧毀了光天使奧黛雷赫的精神和意志，奪取了天界主神——創造之主提拉忒彌斯用於製造光天使的一部分神之本源的力量。藉助這一部分本源，你製造出了一個永恆服從於你的不死生物魔寵，此時的她還只是一個骨軀破爛斑駁，背後有着纖細骨翼的骷髏兵，她名叫“風月”，那是源於死靈大魔導師羅德里格斯曾經一名弟子的名字。風月視爲你的造人，會佔據你的造人位置，所殺死的目標或者完成的任務若可以獲得支線和分數，則計入你的分數和支線上，你需要爲你製造的風月的一切行爲負責，若其因爲任何因素而滿足了獲得獎勵或懲罰的條件，則視爲由你本人所滿足的，一切獎勵和懲罰由你所承擔。</p><p>以一個標準動作並消耗1/3/5/7點魔力（分別在風月爲D級/C級/B級/A級時），你可以將風月從遺棄之地召喚至你身邊，持續你神祕學等級輪/分鐘/小時/天（分別在你稱號等級爲D級/C級/B級/A級時）。</p><p>風月在具備“不死生物”特性的同時具備如下基本能力：</p><p>力量6 智力2 風度2</p><p>敏捷4 感知4 操控2</p><p>耐力6 決心2 沉着4</p><p>白刃5（鐮刀、白刃格擋）</p><p>運動5（自我保護）</p><p>生存5（自我保護）</p><p>肉搏3（擒抱，手）</p><p>調查3（偵查）</p><p>脅迫3（咆哮）</p><p>神祕學3（法術辨析）</p><p>躲藏1（潛行）</p><p>學識1</p><p>感受1</p><p>掩飾1</p><p>馴獸1</p><p>專長：巨武戰士3，閃避與格擋2</p><p>體積：5</p><p>攻擊：</p><p>武器：4L，3破甲的巨鐮，具備【黑暗】【魔法】特性，並獲得基礎冷兵器模板中對應武器形態的特殊屬性</p><p>防禦：3點天生防禦</p><p>自律行動：與大多數毫無智力的不死生物不同，風月具備極高的智能，可以和人正常溝通，會利用戰術來爲自己獲得優勢，甚至在戰況不利時還會裝死來找尋機會。風月擁有完全獨立的行動輪，無需你額外花費動作進行控制，在輪到風月行動時，你可以如同操控自己一般操控風月的行動。在無需風月戰鬥時，你可以將風月送返至遺棄之地。</p><p>吞噬成長：風月源自神之本源，具備諸神才擁有的可怖能力——吞噬。每當戰鬥中風月參與擊殺一名支線等級不低於風月支線等級的單位時（無須親手擊殺，只要風月參與此次擊殺目標的戰鬥並且於戰場上留存至目標死亡便可滿足該條件），便會當前場景結束後獲得目標支線等級/點XP，在視覺畫面上，這表現爲一團淡淡的白霧從敵人碎裂的頭骨中飄出來，被風月從原本是鼻子的空洞中吸進去。</p><p>風月單場影片所獲取XP 的上限不超過你傳奇智力*3/點</p><p>沉默的溫柔：風月對你具備崇敬級的好感，並且免疫D級以下影響心靈的負面效果。你可以感受到風月的狀態，這是一種模糊的感應，只能大致知曉風月在某處是否遭遇到危險。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">死屍製作<span class="rank">雙特性</span></div>
+<div class="tb-text"><p>你獲得手藝——製造亡靈，並且該技能提升1級。</p><p>你可以將一具體積最少爲5的屍體製作成死靈士兵，製造流程參考自制科技物品的“製造與修復”步驟，價格下述。</p><p>目前你能製造的死靈士兵爲無支線強化等級的活屍，製造成功後，屍體變爲你的死靈士兵，獲得不死生物特性。</p><p>每具屍體只能製造一個死靈士兵，你只能同時控制相當於你操控值/個死靈士兵,且與你本體的最大距離爲你的操控值*10米，若超出該距離，屍體會無法控制原地發呆。</p><p>進入戰鬥後，每回合你需要耗費1個自由動作來維持對死靈士兵的操控。這些死靈士兵每輪擁有迅捷，移動，標準動作，但是隻能用於移動、攻擊、格擋、防禦。你無法使用死靈士兵進行更精細的行爲，如擒抱，騎乘，施法等。</p><p>你無法選擇將陣亡的死靈士兵進行重新制造，死靈士兵持續時間爲永久。</p><p>無論你的原材料有多強大，你製造出來的死靈士兵的屬性如下：</p><p>特別的，你能從主神空間100分/每具的價格購買標準屍體（體積5）。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">死者身軀<span class="rank">負特性</span></div>
+<div class="tb-text"><p>你成爲黑暗生物。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">褻瀆信仰<span class="rank">負特性</span></div>
+<div class="tb-text"><p>死靈法師對靈魂這一領域的探尋和研究，是對天界諸神最大的褻瀆，也是數百年來諸神追殺死靈法師的根源。</p><p>你強化死靈法師稱號後，會立即失去一切基於信仰導向的能力；並且你強化本稱號後，也無法再強化其他任何基於信仰導向的能力。一切對任何神明具備信仰（包括但不限於光明類別諸神、黑暗類別諸神，東方的佛祖、三清，希臘的奧林匹斯諸神等）的信徒，見到你時初始好感下降兩級。</p></div>
+</div>
+</div>
 <p class="special"><b>特殊：</b>無</p>
 <div class="lv-text"><p>三百年來最強大的死靈法師羅德里格斯，已經太多的烙上了這個世界的印記，所能做到的只是毀滅，但也許對這個世界來說，創造纔是最重要的。當一個蘋果跳入棋盤，並開始橫衝直撞時，對整局棋的影響，比一個跳出棋盤的棋子，要大的多。幸運亦或不幸，儘管在諸神的追殺中東躲西藏的老法師終究倒在了天界主神的怒火之下，但是他已經爲這個諸神博弈的棋盤擺上了一個最大的變數——你。</p></div>
 </article>
@@ -86,13 +113,22 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">正級魔法師</span>
 <span class="price">C+2000</span>
-</div>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：C級死靈法師技能樹</span></div>
-<ul class="traits">
-<li>死靈法術</li>
-<li>死亡奔行</li>
-<li>死屍製作</li>
-</ul>
+<div class="trait-blocks">
+<div class="tb">
+<div class="tb-name">死靈法術</div>
+<div class="tb-text"><p>當你在施展專業爲“死靈”的法術時，你的施法檢定獲得4DP修行加值，同時施法檢定獲得【9加骰】，若已經是9加骰，則獲得2點附加成功。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">死亡奔行</div>
+<div class="tb-text"><p>諸神不是萬能的，而謊言無所不能。你施展法術時的法術威力值提升1點。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">死屍製作</div>
+<div class="tb-text"><p>你現在能製作D級死靈士兵：骷髏</p></div>
+</div>
+</div>
 <p class="special"><b>特殊：</b>無</p>
 <div class="lv-text"><p>我們都知道高空中的風很烈，但這種烈風只有參天的古樹才能感覺得到。若沒有風，落葉自然會落在地上，最後塵歸塵，土歸土。可是風是不願意停的…因爲你真正的夢想，一直就在你的身邊。</p></div>
 </article>
@@ -100,14 +136,26 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">大魔法師</span>
 <span class="price">B+4000</span>
-</div>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：B級死靈法師技能樹</span></div>
-<ul class="traits">
-<li>死靈法術</li>
-<li>提升——死亡奔行</li>
-<li>捨身護主</li>
-<li>死屍製作</li>
-</ul>
+<div class="trait-blocks">
+<div class="tb">
+<div class="tb-name">死靈法術</div>
+<div class="tb-text"><p>當你在施展專業爲“死靈”的法術時，施法檢定獲得【8加骰】，若已經是8加骰，則獲得4點附加成功，同時，施法上限增加傳奇智力/點。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">提升——死亡奔行</div>
+<div class="tb-text"><p>每一個大死靈法師都是操縱靈魂的大師，這一點，大概就是神族追殺死靈法師的最重要理由。你施法時的法術威力值再提升2點。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">捨身護主</div>
+<div class="tb-text"><p>每次死靈法師受到傷害時，可以將50%的傷害（向下取整）轉移到相鄰的一名自己操控的不死生物身上，最多隻能轉移不超過該不死生物生命值的傷害。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">死屍製作</div>
+<div class="tb-text"><p>你現在能製作C級死靈士兵：殭屍</p></div>
+</div>
+</div>
 <p class="special"><b>特殊：</b>無</p>
 <div class="lv-text"><p>當光離開了暗，當海上有了天空，我惟願以身軀化爲大地，承載你疲累的雙足，萬載不變。有晚上，有早晨。</p></div>
 </article>
@@ -115,86 +163,28 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">大魔導師</span>
 <span class="price">A+8000</span>
-</div>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：A級死靈法師技能樹</span></div>
-<ul class="traits">
-<li>死靈法術</li>
-<li>死亡奔行</li>
-<li>軀體改造</li>
-<li>死屍製作</li>
-</ul>
+<div class="trait-blocks">
+<div class="tb">
+<div class="tb-name">死靈法術</div>
+<div class="tb-text"><p>一切從始處來，又向歸處去。爲了追求更爲強大的力量，你拋棄了繁冗的慾望來擁抱死亡的吻痕，成爲大魔導師的你已經幾乎站在了格羅里亞大陸的最頂端。但是遙望着遠方，羅德里格斯依舊如同一座橫亙於天地間的山嶺，不知何時你才能走到那山腳下，仰望山巔，更不知要多久你才能攀登至山頂，看到他所看過的風景。</p><p>戰鬥開始時，所有可以感知到你的敵對目標立即受到等同你智力值的恐懼點數，意志豁免，可以疊加。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">死亡奔行</div>
+<div class="tb-text"><p>天正暗下，夜已到來，天會復明，而晨在前方，有晚上，便有早晨。曾經存在的，未必會繼續發生；那從未出現的，未始不會到來。</p><p>你施法時的法術威力值再提升傳奇智力值/點。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">軀體改造</div>
+<div class="tb-text"><p>通過對強大生物的屍體的解剖，使得你對於麾下死靈士兵的構造有着新的靈感。你每有1點傳奇智力，你所操控的所有不死生物的屬性提升1點。你神祕學技能等級每有1點附加成功，則你所操控的所有不死生物當前擁有的技能提升1級，最大15級。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">死屍製作</div>
+<div class="tb-text"><p>你現在能製作B級死靈士兵：幽靈</p></div>
+</div>
+</div>
 <p class="special"><b>特殊：</b>無</p>
 <div class="lv-text"><p>那高高在上的父神啊，你宣稱爲衆生之父，你身爲慈愛祥和之身，聖光照耀之下，衆生莫不分享你的榮光。無人敢大聲頌念你的名，只會全心意的聆聽你的教誨，遵從你的指示，將你的福音帶至每一個角落。只要信仰你的名，那苦痛的，必得救贖；那飢餓的，必會飽食；那寒冷的，必將溫暖。這種種恩賜之下，何以容不下一點點的異端呢？</p></div>
-</article>
-</div></section>
-<section id="s1" class="block"><h2>特性詳述</h2><div class="features">
-<article class="feature">
-<h3><span class="lv-mini">D</span>死靈法術<span class="ref">p20–p21</span></h3>
-<div class="ftext"><p>得到了羅德里格斯魔法傳承的你，每天不是埋首於圖書館的故紙堆中，就是關在房裏冥想。隨着魔力的緩慢增加，終於在一個雪花飄起的日子，你的魔力達到了三級魔法師的水準。</p><p>你獲得相當於本稱號等級的施法者等級，你可以學習並使用通用魔法。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">D</span>遺棄之地<span class="ref">p22–p23</span></h3>
-<div class="ftext"><p>你溝通了那片毫無生機的厄運之土，那是被諸神壓榨了最後一滴價值的悲慘世界。那裏雖然是生者的厄土，卻是死者的家園。</p><p>你獲得一個隨身空間，只能用於存放你的死靈士兵和屍體。存放的上限個數爲你的智力值。將死靈士兵和屍體收入與放出空間爲一個標準動作。死靈士兵在空間中受到溫養，視爲獲得休息狀態。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">D</span>神之本源 <span class="rank">雙特性</span><span class="ref">p24–p50</span></h3>
-<div class="ftext"><p>你的導師羅格里格斯摧毀了光天使奧黛雷赫的精神和意志，奪取了天界主神——創造之主提拉忒彌斯用於製造光天使的一部分神之本源的力量。藉助這一部分本源，你製造出了一個永恆服從於你的不死生物魔寵，此時的她還只是一個骨軀破爛斑駁，背後有着纖細骨翼的骷髏兵，她名叫“風月”，那是源於死靈大魔導師羅德里格斯曾經一名弟子的名字。風月視爲你的造人，會佔據你的造人位置，所殺死的目標或者完成的任務若可以獲得支線和分數，則計入你的分數和支線上，你需要爲你製造的風月的一切行爲負責，若其因爲任何因素而滿足了獲得獎勵或懲罰的條件，則視爲由你本人所滿足的，一切獎勵和懲罰由你所承擔。</p><p>以一個標準動作並消耗1/3/5/7點魔力（分別在風月爲D級/C級/B級/A級時），你可以將風月從遺棄之地召喚至你身邊，持續你神祕學等級輪/分鐘/小時/天（分別在你稱號等級爲D級/C級/B級/A級時）。</p><p>風月在具備“不死生物”特性的同時具備如下基本能力：</p><p>力量6 智力2 風度2</p><p>敏捷4 感知4 操控2</p><p>耐力6 決心2 沉着4</p><p>白刃5（鐮刀、白刃格擋）</p><p>運動5（自我保護）</p><p>生存5（自我保護）</p><p>肉搏3（擒抱，手）</p><p>調查3（偵查）</p><p>脅迫3（咆哮）</p><p>神祕學3（法術辨析）</p><p>躲藏1（潛行）</p><p>學識1</p><p>感受1</p><p>掩飾1</p><p>馴獸1</p><p>專長：巨武戰士3，閃避與格擋2</p><p>體積：5</p><p>攻擊：</p><p>武器：4L，3破甲的巨鐮，具備【黑暗】【魔法】特性，並獲得基礎冷兵器模板中對應武器形態的特殊屬性</p><p>防禦：3點天生防禦</p><p>自律行動：與大多數毫無智力的不死生物不同，風月具備極高的智能，可以和人正常溝通，會利用戰術來爲自己獲得優勢，甚至在戰況不利時還會裝死來找尋機會。風月擁有完全獨立的行動輪，無需你額外花費動作進行控制，在輪到風月行動時，你可以如同操控自己一般操控風月的行動。在無需風月戰鬥時，你可以將風月送返至遺棄之地。</p><p>吞噬成長：風月源自神之本源，具備諸神才擁有的可怖能力——吞噬。每當戰鬥中風月參與擊殺一名支線等級不低於風月支線等級的單位時（無須親手擊殺，只要風月參與此次擊殺目標的戰鬥並且於戰場上留存至目標死亡便可滿足該條件），便會當前場景結束後獲得目標支線等級/點XP，在視覺畫面上，這表現爲一團淡淡的白霧從敵人碎裂的頭骨中飄出來，被風月從原本是鼻子的空洞中吸進去。</p><p>風月單場影片所獲取XP 的上限不超過你傳奇智力*3/點</p><p>沉默的溫柔：風月對你具備崇敬級的好感，並且免疫D級以下影響心靈的負面效果。你可以感受到風月的狀態，這是一種模糊的感應，只能大致知曉風月在某處是否遭遇到危險。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">D</span>死屍製作 <span class="rank">雙特性</span><span class="ref">p51–p58</span></h3>
-<div class="ftext"><p>你獲得手藝——製造亡靈，並且該技能提升1級。</p><p>你可以將一具體積最少爲5的屍體製作成死靈士兵，製造流程參考自制科技物品的“製造與修復”步驟，價格下述。</p><p>目前你能製造的死靈士兵爲無支線強化等級的活屍，製造成功後，屍體變爲你的死靈士兵，獲得不死生物特性。</p><p>每具屍體只能製造一個死靈士兵，你只能同時控制相當於你操控值/個死靈士兵,且與你本體的最大距離爲你的操控值*10米，若超出該距離，屍體會無法控制原地發呆。</p><p>進入戰鬥後，每回合你需要耗費1個自由動作來維持對死靈士兵的操控。這些死靈士兵每輪擁有迅捷，移動，標準動作，但是隻能用於移動、攻擊、格擋、防禦。你無法使用死靈士兵進行更精細的行爲，如擒抱，騎乘，施法等。</p><p>你無法選擇將陣亡的死靈士兵進行重新制造，死靈士兵持續時間爲永久。</p><p>無論你的原材料有多強大，你製造出來的死靈士兵的屬性如下：</p><p>特別的，你能從主神空間100分/每具的價格購買標準屍體（體積5）。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">D</span>死者身軀 <span class="rank">負特性</span><span class="ref">p79</span></h3>
-<div class="ftext"><p>你成爲黑暗生物。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">D</span>褻瀆信仰 <span class="rank">負特性</span><span class="ref">p80–p81</span></h3>
-<div class="ftext"><p>死靈法師對靈魂這一領域的探尋和研究，是對天界諸神最大的褻瀆，也是數百年來諸神追殺死靈法師的根源。</p><p>你強化死靈法師稱號後，會立即失去一切基於信仰導向的能力；並且你強化本稱號後，也無法再強化其他任何基於信仰導向的能力。一切對任何神明具備信仰（包括但不限於光明類別諸神、黑暗類別諸神，東方的佛祖、三清，希臘的奧林匹斯諸神等）的信徒，見到你時初始好感下降兩級。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">C</span>死靈法術<span class="ref">p88</span></h3>
-<div class="ftext"><p>當你在施展專業爲“死靈”的法術時，你的施法檢定獲得4DP修行加值，同時施法檢定獲得【9加骰】，若已經是9加骰，則獲得2點附加成功。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">C</span>死亡奔行<span class="ref">p89</span></h3>
-<div class="ftext"><p>諸神不是萬能的，而謊言無所不能。你施展法術時的法術威力值提升1點。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">C</span>死屍製作<span class="ref">p90</span></h3>
-<div class="ftext"><p>你現在能製作D級死靈士兵：骷髏</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">B</span>死靈法術<span class="ref">p118</span></h3>
-<div class="ftext"><p>當你在施展專業爲“死靈”的法術時，施法檢定獲得【8加骰】，若已經是8加骰，則獲得4點附加成功，同時，施法上限增加傳奇智力/點。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">B</span>提升——死亡奔行<span class="ref">p120</span></h3>
-<div class="ftext"><p>每一個大死靈法師都是操縱靈魂的大師，這一點，大概就是神族追殺死靈法師的最重要理由。你施法時的法術威力值再提升2點。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">B</span>捨身護主<span class="ref">p119</span></h3>
-<div class="ftext"><p>每次死靈法師受到傷害時，可以將50%的傷害（向下取整）轉移到相鄰的一名自己操控的不死生物身上，最多隻能轉移不超過該不死生物生命值的傷害。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">B</span>死屍製作<span class="ref">p121</span></h3>
-<div class="ftext"><p>你現在能製作C級死靈士兵：殭屍</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">A</span>死靈法術<span class="ref">p148–p149</span></h3>
-<div class="ftext"><p>一切從始處來，又向歸處去。爲了追求更爲強大的力量，你拋棄了繁冗的慾望來擁抱死亡的吻痕，成爲大魔導師的你已經幾乎站在了格羅里亞大陸的最頂端。但是遙望着遠方，羅德里格斯依舊如同一座橫亙於天地間的山嶺，不知何時你才能走到那山腳下，仰望山巔，更不知要多久你才能攀登至山頂，看到他所看過的風景。</p><p>戰鬥開始時，所有可以感知到你的敵對目標立即受到等同你智力值的恐懼點數，意志豁免，可以疊加。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">A</span>死亡奔行<span class="ref">p150–p151</span></h3>
-<div class="ftext"><p>天正暗下，夜已到來，天會復明，而晨在前方，有晚上，便有早晨。曾經存在的，未必會繼續發生；那從未出現的，未始不會到來。</p><p>你施法時的法術威力值再提升傳奇智力值/點。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">A</span>軀體改造<span class="ref">p152</span></h3>
-<div class="ftext"><p>通過對強大生物的屍體的解剖，使得你對於麾下死靈士兵的構造有着新的靈感。你每有1點傳奇智力，你所操控的所有不死生物的屬性提升1點。你神祕學技能等級每有1點附加成功，則你所操控的所有不死生物當前擁有的技能提升1級，最大15級。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">A</span>死屍製作<span class="ref">p153</span></h3>
-<div class="ftext"><p>你現在能製作B級死靈士兵：幽靈</p></div>
 </article>
 </div></section>
 <section id="s2" class="block"><h2>主體技能樹</h2>
@@ -642,4 +632,16 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <article class="feature"><h3>格里高利（含三次改造）<span class="rank">生成</span><span class="ref">p1317–p1427</span></h3><div class="ftext"><p>格里高利的前世是魔界的深淵魔龍，雖然實力在族中的成年龍中得倒着數起，但是身爲天生高貴的魔龍一族，格利高裏的實力在任何其它種族中都算得上是強者。身爲一頭魔龍，雖然實力相對低微，一矣成年，格利高裏也得以受到魔族皇帝的重用，成爲魔族皇帝貼身的一等侍衛。但它被這等殊榮樂昏了頭，從未曾出過地獄火盆地魔龍谷的它，一時被魔族皇宮裏如雲的美人們迷花了眼，竟試圖去貼身護衛皇帝寵愛的一位暗黑女妖。結果盛怒之下的魔族皇帝將格利高裏投入了魔域聖地――暗黑魔淵裏。魔淵里長年不滅的輪迴之火瞬間焚滅了它的身軀，然而它的靈魂卻奇蹟般的保存了下來，飄蕩到了遺棄之地，變成了四肢粗短，骨翼漏風，身軀黏滿水珠、粘液還有碎腐肉的骨龍：</p><p>力量6 智力2 風度2</p><p>敏捷4 感知4 操控2</p><p>耐力6 決心2 沉着4</p><p>運動5（自我保護）</p><p>肉搏5（擒抱、爪子）</p><p>求生5（自我保護）</p><p>調查3（偵查）</p><p>脅迫3（咆哮）</p><p>神祕學3（法術辨析）</p><p>學識3（文件辨析）</p><p>感受1</p><p>掩飾1</p><p>馴獸1</p><p>躲藏1</p><p>專長：死硬3，精通先攻3，健步如飛3</p><p>體積6</p><p>攻擊：天生武器4L牙齒和爪子</p><p>防禦：3點天生防禦</p><p>生命值：28（已計入體積調整值和不死生物生命值調整）</p><p>意志力：6</p><p>先攻：13</p><p>速度：20米 機動性笨拙的飛行能力</p><p>自律行動：與大多數沒有智慧的不死生物不同，格里高利保留着前世的一部分記憶，這帶來了較爲出色的行動力。格里高利有着完全獨立的行動輪，格里高利行動時，你可以如同操控自己一般操控格里高利行動（這並不包括要求格里高利執行自殺、送死一類完全不合理的行動；格里高利是一條膽小而虛榮的骨龍，你也不能命令其在沒有掩護的情況下單獨面對數量較多或者支線等級高於格里高利的敵人）。</p><p>膽小的虛榮心：格里高利是一條虛榮的骨龍，格里高利在和風月處於同一場景下時，攻擊檢定和防禦分別獲得3DP士氣加值。</p><p>第一次改造</p><p>描述：格里高利周身變成墨綠色，頭骨裏卻有隱隱的血紅色在流動的兇狠骨龍跳了出來。它的頭上有三根巨大、錐形的尖角，三根巨角中間分佈着十餘根較小的錐形角，眼眶裏燃燒的是血紅的火焰。整個身體比以前長了一半不止，粗大的尾巴上多生出了五六根巨大、短粗的骨刺。被改造後的格里高利有着如下屬性：</p><p>力量11 智力4 風度4</p><p>敏捷6 感知6 操控4</p><p>耐力11 決心4 沉着6</p><p>運動8（自我保護、噴吐）</p><p>肉搏8（擒抱、爪子）</p><p>求生8（自我保護）</p><p>調查4（偵查）</p><p>脅迫4（咆哮）</p><p>神祕學4（法術辨析）</p><p>學識4（文件辨析）</p><p>感受2</p><p>掩飾2</p><p>馴獸2</p><p>躲藏2</p><p>專長：死硬5，精通先攻3，健步如飛3</p><p>體積8</p><p>攻擊：天生武器6L牙齒和爪子</p><p>防禦：6點天生防禦</p><p>生命值：32（已計入體積調整值和不死生物生命值調整）</p><p>意志力：11</p><p>先攻：18</p><p>速度：60米 機動性普通的飛行能力</p><p>自律行動：與大多數沒有智慧的不死生物不同，格里高利保留着前世的一部分記憶，這帶來了較爲出色的行動力。格里高利有着完全獨立的行動輪，格里高利行動時，你可以如同操控自己一般操控格里高利行動（這並不包括要求格里高利執行自殺、送死一類完全不合理的行動；格里高利是一條膽小而虛榮的骨龍，你也不能命令其在沒有掩護的情況下單獨面對數量較多或者支線等級高於格里高利的敵人）。</p><p>膽小的虛榮心：格里高利在和風月處於同一場景下時，攻擊檢定和防禦分別獲得8DP士氣加值；若並不與風月處於同一場景下的格里高利在面對任何支線級別高於其的敵人時，受到6點不可避免的恐懼點數。</p><p>吐息：格里高利可以以標準動作進行噴吐攻擊，選擇一個目標，射程爲20米，以力量+運動（噴吐）進行遠程攻擊檢定，造成毒素嚴重傷害。</p><p>第二次改造</p><p>描述：格里高利終於有了些骨龍的樣子，而不是以前類似鱷魚一樣的生物，人立起來時足有八米多高，粗大的後腿骨、強勁有力的尾巴以及鼻孔中時時噴出的淡青色霧氣，使它看起來充滿了壓迫感。周身已經變成墨綠色，頭骨裏卻有隱隱的血紅色在流動的兇狠骨龍跳了出來。它的頭上有三根巨大、錐形的尖角，三根巨角中間分佈着十餘根較小的錐形角，眼眶裏燃燒的是血紅的火焰。整個身體比以前長了一半不止，粗大的尾巴上多生出了五六根巨大、短粗的骨刺。被改造後的格里高利有着如下屬性：</p><p>力量16 智力6 風度6</p><p>敏捷11 感知11 操控6</p><p>耐力16 決心6 沉着6</p><p>運動10（全專業）</p><p>肉搏10（擒抱、爪子）</p><p>求生10（自我保護）</p><p>調查5（偵查）</p><p>脅迫5（咆哮）</p><p>神祕學5（法術辨析）</p><p>學識5（文件辨析）</p><p>感受3</p><p>掩飾3</p><p>馴獸3</p><p>躲藏3</p><p>專長：死硬5，鋼鐵意志5，盲鬥4，精通先攻3，健步如飛3</p><p>體積12</p><p>攻擊：天生武器10L牙齒和爪子</p><p>防禦：12點天生防禦</p><p>生命值：72（已計入體積調整值和不死生物生命值調整）</p><p>意志力：16</p><p>先攻：23</p><p>速度：180米 機動性完美的飛行能力</p><p>自律行動：與大多數沒有智慧的不死生物不同，格里高利保留着前世的一部分記憶，這帶來了較爲出色的行動力。格里高利有着完全獨立的行動輪，格里高利行動時，你可以如同操控自己一般操控格里高利行動（這並不包括要求格里高利執行自殺、送死一類完全不合理的行動；格里高利是一條膽小而虛榮的骨龍，你也不能命令其在沒有掩護的情況下單獨面對數量較多或者支線等級高於格里高利的敵人）。</p><p>膽小的虛榮心：格里高利在和風月處於同一場景下時，攻擊檢定和防禦分別獲得16DP士氣加值；若並不與風月處於同一場景下的格里高利在面對任何支線級別高於其的敵人時，受到8點不可避免的恐懼點數。</p><p>吐息：格里高利可以以標準動作進行噴吐攻擊，選擇一個目標，射程爲50米，以力量+運動（噴吐）做攻擊檢定，武器傷害等同天生武器傷害，造成毒素嚴重傷害。</p><p>龍威：格里高利現在有了天然的淡淡龍威，所有場景內第一次感知到格里高利存在的敵方目標，承受10點不可疊加的恐懼點數，意志豁免。</p><p>第三次改造</p><p>描述：通過對星空鬥氣的探查，風月也掌握了一定星空鬥氣的性質，以此爲機，風月將格里高利進行的第三次改造使得骨龍的吐息威力大增，儘管縮小了一些體型使得肉搏能力被削弱了些許，但是格里高利的速度卻因此提升了很多倍，而吐息也由原先的風毒變爲了星空鬥氣的特性，骨骼也變成了藍黑色。被改造後的格里高利有着如下屬性：</p><p>力量21 智力8 風度8</p><p>敏捷16 感知16 操控11</p><p>耐力21 決心8 沉着8</p><p>運動13（全專業）</p><p>肉搏13（全專業）</p><p>求生13（全專業）</p><p>調查8（偵查）</p><p>脅迫8（咆哮）</p><p>神祕學8（法術辨析）</p><p>學識8（文件辨析）</p><p>感受4</p><p>掩飾4</p><p>馴獸4</p><p>躲藏4</p><p>專長：死硬5，鋼鐵意志5，盲鬥4，精通先攻3，健步如飛3，聽我怒吼3</p><p>體積20</p><p>攻擊：天生武器16L牙齒和爪子</p><p>防禦：24點天生防禦和4DR/-以及3點全能量抗力</p><p>生命值：106（已計入體積調整值和不死生物生命值調整）</p><p>意志力：20</p><p>先攻：30</p><p>速度：540米 單移動飛行 機動性完美</p><p>自律行動：與大多數沒有智慧的不死生物不同，格里高利保留着前世的一部分記憶，這帶來了較爲出色的行動力。格里高利有着完全獨立的行動輪，格里高利行動時，你可以如同操控自己一般操控格里高利行動（這並不包括要求格里高利執行自殺、送死一類完全不合理的行動；格里高利是一條膽小而虛榮的骨龍，你也不能命令其在沒有掩護的情況下單獨面對數量較多或者支線等級高於格里高利的敵人）。</p><p>膽小的虛榮心：格里高利在和風月處於同一場景下時，全檢定獲得20DP表現加值並且免疫A級以下負面心靈影響效果；若並不與風月處於同一場景下的格里高利在面對任何支線級別高於其的敵人時，受到8點不可避免的恐懼點數。</p><p>吐息：格里高利可以以標準動作進行噴吐攻擊，選擇一個目標，射程爲200米，以力量+運動（噴吐）做攻擊檢定，武器傷害等同天生武器傷害，造成火焰物理混合嚴重傷害，若成功造成傷害，則目標還會受到與傷害等額的可疊加的晶化點數，晶化點數以強韌豁免。</p><p>龍威：格里高利現在有了天然的淡淡龍威，所有本場景內第一次感知到格里高利存在的敵方目標，承受15點不可疊加的恐懼點數，意志豁免。</p></div></article>
 </div></section>
 <footer><span>來源：資源/稱號/黑暗類/死靈法師</span><span>UHTRPG 資源資料 v1</span></footer>
-</main></body></html>
+</main><div id="toast" class="toast"></div>
+<script>
+function copyCard(btn){
+  var card = btn.closest('.level-card');
+  var clone = card.cloneNode(true);
+  clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+  var text = clone.innerText.replace(/\n{3,}/g, '\n\n').trim();
+  function done(){ var t = document.getElementById('toast'); if(!t) return; t.textContent = '已複製本級內容'; t.classList.add('show'); setTimeout(function(){ t.classList.remove('show'); }, 1400); }
+  function fallback(){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(e) {} document.body.removeChild(ta); }
+  if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
+}
+</script>
+</body></html>

@@ -29,7 +29,8 @@ def chip(label, value=None, kind=''):
     return f'<span class="chip {kind}">{v}</span>'
 
 
-def render_levels(sec):
+def render_levels(sec, featmap=None):
+    featmap = featmap or {}
     out = [f'<section id="sec-{abs(hash(sec.get("title","")))}" class="block"><h2>{esc(sec.get("title", "等級"))}</h2><div class="levels">']
     for r in sec.get('rows', []):
         badge = r.get('level') or ''
@@ -41,7 +42,7 @@ def render_levels(sec):
             out.append(f'<span class="lv-label">{esc(label)}</span>')
         if price:
             out.append(f'<span class="price">{esc(price)}</span>')
-        out.append('</div>')
+        out.append('<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>')
         if r.get('branch'):
             out.append(f'<div class="lv-branch">{esc(r["branch"])}</div>')
         marks = []
@@ -54,12 +55,19 @@ def render_levels(sec):
             out.append('<div class="marks">' + ''.join(marks) + '</div>')
         tr = r.get('traits') or []
         if tr:
-            out.append('<ul class="traits">')
+            out.append('<div class="trait-blocks">')
             for t in tr:
-                rk = t.get('rank') or ''
+                nm = t.get('name', '')
+                it = featmap.get((r.get('level'), nm)) or {}
+                rk = it.get('rank') or t.get('rank') or ''
                 rk_html = '' if (not rk or rk == '無') else f'<span class="rank">{esc(rk)}</span>'
-                out.append(f'<li>{esc(t.get("name",""))}{rk_html}</li>')
-            out.append('</ul>')
+                out.append('<div class="tb">')
+                out.append(f'<div class="tb-name">{esc(nm)}{rk_html}</div>')
+                txt = it.get('text')
+                if txt:
+                    out.append(f'<div class="tb-text">{paras(txt)}</div>')
+                out.append('</div>')
+            out.append('</div>')
         if r.get('special'):
             out.append(f'<p class="special"><b>特殊：</b>{esc(r["special"])}</p>')
         if r.get('text'):
@@ -207,6 +215,15 @@ th{background:#f0e6d2;letter-spacing:.05em}
 footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
 @media print{body{background:#fff}main{padding:0}.level-card,.skill,.feature{break-inside:avoid}}
 @media (max-width:620px){h1{font-size:2rem}main{padding:28px 16px 60px}.price{margin-left:0}}
+.trait-blocks{margin-top:12px;border-top:1px dashed var(--line);padding-top:8px;display:flex;flex-direction:column;gap:10px}
+.tb-name{font-weight:700;font-size:1.02rem;letter-spacing:.01em}
+.tb-text{margin-top:2px;font-size:.95rem}
+.tb-text p{margin:.3em 0}
+.copy{margin-left:auto;font-size:.78rem;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:4px;padding:3px 10px;font-family:inherit;line-height:1.6}
+.copy:hover{border-color:var(--accent);color:var(--accent)}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#1c1916;color:#fff;padding:8px 18px;border-radius:4px;font-size:.85rem;opacity:0;transition:opacity .2s;pointer-events:none;z-index:99}
+.toast.show{opacity:.92}
+@media print{.copy{display:none}}
 '''
 
 
@@ -231,22 +248,61 @@ def render(d):
         out.append('<div class="summary">' + paras(d['summary']) + '</div>')
     out.append('</header>')
     secs = d.get('sections') or []
+    # 特性全文 lookup：(level, name) → feature item
+    featmap = {}
+    for s in secs:
+        if s.get('kind') == 'features':
+            for it in s.get('items', []):
+                featmap.setdefault((it.get('level'), it.get('name')), it)
+    used_keys = set()
+    for s in secs:
+        if s.get('kind') == 'levels':
+            for r in s.get('rows', []):
+                for t in r.get('traits') or []:
+                    used_keys.add((r.get('level'), t.get('name')))
+    leftover = [it for s in secs if s.get('kind') == 'features' for it in s.get('items', [])
+                if (it.get('level'), it.get('name')) not in used_keys]
     # TOC
     anchors = []
     for i, s in enumerate(secs):
+        if s.get('kind') == 'features':
+            continue
         if s.get('title'):
             anchors.append(f'<a href="#s{i}">{esc(s["title"])}</a>')
+    if leftover:
+        anchors.append('<a href="#extra-features">其他特性</a>')
     if anchors:
         out.append('<nav class="toc">' + ' '.join(anchors) + '</nav>')
     fns = {'levels': render_levels, 'features': render_features, 'skills': render_skills,
            'attachments': render_attachments, 'matrix': render_matrix, 'prose': render_prose}
     for i, s in enumerate(secs):
-        html_s = fns[s['kind']](s)
+        if s.get('kind') == 'features':
+            continue
+        if s.get('kind') == 'levels':
+            html_s = render_levels(s, featmap)
+        else:
+            html_s = fns[s['kind']](s)
         # inject anchor id
         html_s = html_s.replace('<section ', f'<section id="s{i}" ', 1)
         out.append(html_s)
+    if leftover:
+        html_s = render_features({'kind': 'features', 'title': '其他特性', 'items': leftover})
+        html_s = html_s.replace('<section ', '<section id="extra-features" ', 1)
+        out.append(html_s)
     out.append(f'<footer><span>來源：{esc(d.get("source",""))}</span><span>UHTRPG 資源資料 v1</span></footer>')
-    out.append('</main></body></html>')
+    out.append('</main><div id="toast" class="toast"></div>')
+    out.append('''<script>
+function copyCard(btn){
+  var card = btn.closest('.level-card');
+  var clone = card.cloneNode(true);
+  clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+  var text = clone.innerText.replace(/\\n{3,}/g, '\\n\\n').trim();
+  function done(){ var t = document.getElementById('toast'); if(!t) return; t.textContent = '已複製本級內容'; t.classList.add('show'); setTimeout(function(){ t.classList.remove('show'); }, 1400); }
+  function fallback(){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(e) {} document.body.removeChild(ta); }
+  if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
+}
+</script>''')
+    out.append('</body></html>')
     return '\n'.join(out)
 
 

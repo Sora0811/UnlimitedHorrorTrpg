@@ -58,12 +58,21 @@ th{background:#f0e6d2;letter-spacing:.05em}
 footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
 @media print{body{background:#fff}main{padding:0}.level-card,.skill,.feature{break-inside:avoid}}
 @media (max-width:620px){h1{font-size:2rem}main{padding:28px 16px 60px}.price{margin-left:0}}
+.trait-blocks{margin-top:12px;border-top:1px dashed var(--line);padding-top:8px;display:flex;flex-direction:column;gap:10px}
+.tb-name{font-weight:700;font-size:1.02rem;letter-spacing:.01em}
+.tb-text{margin-top:2px;font-size:.95rem}
+.tb-text p{margin:.3em 0}
+.copy{margin-left:auto;font-size:.78rem;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:4px;padding:3px 10px;font-family:inherit;line-height:1.6}
+.copy:hover{border-color:var(--accent);color:var(--accent)}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#1c1916;color:#fff;padding:8px 18px;border-radius:4px;font-size:.85rem;opacity:0;transition:opacity .2s;pointer-events:none;z-index:99}
+.toast.show{opacity:.92}
+@media print{.copy{display:none}}
 </style></head><body><main>
 <header><div class="kicker">稱號</div><h1>薩滿祭司</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span><span><b>前提</b>神祕學技能等級3級</span></div>
 <div class="summary"><p>薩滿是氏族與部落的精神領袖。他們和靈魂溝通，有預知未來的能力，並在黑暗的年代裏指引他們的人民渡過難關。許多人將他們的智慧和平靜誤解爲和平主義者的天性。事實上，當受到挑戰的時候，薩滿擁有強大的能力來對付擾亂自然秩序的傢伙。</p><p>作爲風火水土四種元素的溝通者和維護者而存在，同時薩滿要尊重先祖和元素的尊嚴。不能侮辱他們同時也因爲在艾澤拉斯有了一套很明確的規定也不用擔心遭到惡用。</p></div>
 </header>
-<nav class="toc"><a href="#s0">薩滿教義</a> <a href="#s1">路線→技能樹開啓矩陣</a> <a href="#s2">主體等級</a> <a href="#s3">特性詳述</a> <a href="#s4">通用技能樹</a> <a href="#s5">元素系技能樹</a> <a href="#s6">增強系技能樹</a> <a href="#s7">恢復系技能樹</a> <a href="#s8">圖騰與召喚物</a></nav>
+<nav class="toc"><a href="#s0">薩滿教義</a> <a href="#s1">路線→技能樹開啓矩陣</a> <a href="#s2">主體等級</a> <a href="#s4">通用技能樹</a> <a href="#s5">元素系技能樹</a> <a href="#s6">增強系技能樹</a> <a href="#s7">恢復系技能樹</a> <a href="#s8">圖騰與召喚物</a></nav>
 <section id="s0" class="block"><h2>薩滿教義</h2><div class="prose"><p>薩滿教義：“薩滿教義告誡我們要救死扶傷， 黑鴉藏獒也會讓你懂得珍惜生命!”</p><p>這是一個信仰導向的能力。</p></div></section>
 <section id="s1" class="block"><h2>路線→技能樹開啓矩陣</h2><div class="tablewrap"><table><thead><tr>
 <th>路線</th>
@@ -75,158 +84,142 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <tr><td>野外獵者</td><td>通用D；增強系D、C</td><td>通用C；增強系B；恢復系D</td><td>與元素信徒、元素醫者互斥，三路線 3 選 1，選定後不得變更</td></tr>
 <tr><td>元素醫者</td><td>通用D；恢復系D、C</td><td>通用C；恢復系B；元素系D</td><td>與元素信徒、野外獵者互斥，三路線 3 選 1，選定後不得變更</td></tr>
 </tbody></table></div></section>
-<section id="s2" id="sec-6660558949012272311" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s2" id="sec-2604161933372019422" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
-</div>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：魔力池</span><span class="mark tree">技能樹：D級薩滿祭司通用技能樹</span></div>
-<ul class="traits">
-<li>溝通元素</li>
-<li>派系選擇<span class="rank">雙特性</span></li>
-<li>施法者</li>
-<li>製作圖騰</li>
-</ul>
+<div class="trait-blocks">
+<div class="tb">
+<div class="tb-name">溝通元素</div>
+<div class="tb-text"><p>薩滿們相信萬物皆有靈，能與大地，火焰，風暴，水流溝通。很多人認爲薩滿信奉元素力量，實際上，他們處於平等的溝通狀態。</p><p>當你處於安穩的環境，並且該場景內存在該元素時</p><p>以一個整輪動作進行一個神祕學檢定，與一種元素溝通，DC如下，建立起聯繫：</p><p>微量元素：dc8</p><p>少量元素：dc4</p><p>大量元素：dc2</p><p>溝通成功後，你獲得對應的效果，持續時間爲一個世界，同一時間只能有一種聯繫生效，除非你重新與其它元素建立聯繫，那會使得你之前溝通的元素效果失效</p><p>地：只要你站立在大地上，天生防禦增加4點。</p><p>水：你獲得3點偏斜防禦。</p><p>火：你獲得2點火焰抗力。</p><p>氣：你的基礎移動速度增加5米，先攻增加3點。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">派系選擇<span class="rank">雙特性</span></div>
+<div class="tb-text"><p>你再習得薩滿祭司時，必須在路線中選擇一條，不得變更。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">施法者</div>
+<div class="tb-text"><p>你獲得相當於本稱號等級的施法者等級，你可以學習並使用通用魔法。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">製作圖騰</div>
+<div class="tb-text"><p>你獲得技能手藝-圖騰製作，並提升1級。</p><p>當你符合條件（木頭，製作工具，安靜的環境，顏料）時，</p><p>你可以通過智力+手藝進行一個週期爲小時，DC爲5的檢定製作圖騰</p><p>圖騰：它是一根硬度爲2，結構值爲5，1。2m高，體積3，頂端帶有花紋裝飾的木棍。</p><p>放置圖騰是一個標準動作，你將攜帶着的圖騰取下，插進地面（或是用支架使其豎立在堅硬或不平整的地面上）。</p><p>請注意，插入圖騰僅僅是一個畫面效果，這不會使被插的平面收到任何傷害和造成任何影響。(如將圖騰插在載具上不會對載具造成傷害，更不會造成缺口)</p><p>圖騰不能插在生物身上。</p><p>- 圖騰可以被攻擊。</p><p>- 圖騰是固定的，不會跟隨你移動。</p><p>- 圖騰放置好之後，你才能施法激活它。</p><p>- 除非特殊說明，不然每一個圖騰上只能激活一種圖騰能力，激活第二種能力時則自動抵消第一種，同時只有放置好的圖騰才能觸發圖騰能力</p><p>- 如果沒受到任何損害，則一個圖騰可以多次使用。</p><p>- 在同一時刻，施展帶有關鍵詞的圖騰時，你只能使用每種圖騰類型中的一種。例如，你可以立刻施放4種圖騰；地系圖騰，火系圖騰，水系圖騰以及氣系圖騰各一個。如果你施放了一個火系圖騰，那麼再施放一個其它的火系圖騰將會取消掉第一個。</p></div>
+</div>
+</div>
 <p class="special"><b>特殊：</b>無</p>
 <div class="lv-text"><p>作爲一個薩滿的受苦或者說崇高的旅途開始了，現在你必須學習如何與元素進行溝通請求對方的幫助，以及滿足元素的要求。但在他們看來你現在還是太弱了。</p></div>
 </article>
 <article class="level-card">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級路線</span>
-</div>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">元素信徒</div>
 <div class="marks"><span class="mark tree">技能樹：D級薩滿祭司通用技能樹</span><span class="mark tree">技能樹：D級元素系技能樹</span><span class="mark tree">技能樹：C級元素系技能樹</span></div>
-<ul class="traits">
-<li>元素射程</li>
-<li>元素精通</li>
-</ul>
+<div class="trait-blocks">
+<div class="tb">
+<div class="tb-name">元素射程</div>
+<div class="tb-text"><p>出自你手的元素法術比起其他流派可以說是又遠又長，彷彿元素就在尋找敵人一樣。當你使用關鍵字爲【地】【水】【火】【風】的法術時，若該法術有射程，則射程增加你神祕學*稱號等級/米。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">元素精通</div>
+<div class="tb-text"><p>當你使用關鍵字爲【地】【水】【火】【風】的法術時，該法術的施法檢定獲得4DP修行加值。</p></div>
+</div>
+</div>
 <div class="lv-text"><p>相對於其他兩個分支來說崇尚遠程使用傷害性的元素力量讓敵人被轟殺在近戰範圍外，同時也是唯一一個分支裏面較爲擅長風元素操縱的分支</p></div>
 </article>
 <article class="level-card">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級路線</span>
-</div>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">野外獵者</div>
 <div class="marks"><span class="mark tree">技能樹：D級薩滿祭司通用技能樹</span><span class="mark tree">技能樹：D級增強系技能樹</span><span class="mark tree">技能樹：C級增強系技能樹</span></div>
-<ul class="traits">
-<li>幽魂步<span class="rank">雙特性</span></li>
-</ul>
+<div class="trait-blocks">
+<div class="tb">
+<div class="tb-name">幽魂步<span class="rank">雙特性</span></div>
+<div class="tb-text"><p>薩滿的步法猶如鬼魂一般無法阻攔而且就像個鬼一樣能夠穿越腳下的障礙物，如風一樣席捲而過。你獲得“行動自如”法術，該法術的施法者體系爲薩滿祭祀。</p></div>
+</div>
+</div>
 <div class="lv-text"><p>擅長於使用近戰武器附着元素的力量，幫助自己殺敵並且召喚出幫手進行戰鬥的輔助和殺敵。在三個分支中屬於在近身格鬥的派系</p></div>
 </article>
 <article class="level-card">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級路線</span>
-</div>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">元素醫者</div>
 <div class="marks"><span class="mark tree">技能樹：D級薩滿祭司通用技能樹</span><span class="mark tree">技能樹：D級恢復系技能樹</span><span class="mark tree">技能樹：C級恢復系技能樹</span></div>
-<ul class="traits">
-<li>靈魂淨化<span class="rank">雙特性</span></li>
-</ul>
+<div class="trait-blocks">
+<div class="tb">
+<div class="tb-name">靈魂淨化<span class="rank">雙特性</span></div>
+<div class="tb-text"><p>長期置於溫和的元素之中作爲薩滿祭司很少有願意生氣的，怒火會干擾他們的治療效果。你施展可以恢復生命值，降低不良狀態點數的主動法術時，該法術的威力值提升3點。</p></div>
+</div>
+</div>
 <div class="lv-text"><p>最爲擅長使用水元素和土元素的溫柔流派，對於殺敵幾乎沒有任何的研究。專精於給予傷者保護和治療以及如何安撫亡魂，其他兩個分支都是暴力戰鬥的流派這種大任就自然的落到了他們身上</p></div>
 </article>
 <article class="level-card">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+2000</span>
-</div>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：C級薩滿祭司通用技能樹</span></div>
-<ul class="traits">
-<li>溝通元素<span class="rank">雙特性</span></li>
-<li>派系選擇<span class="rank">雙特性</span></li>
-</ul>
+<div class="trait-blocks">
+<div class="tb">
+<div class="tb-name">溝通元素<span class="rank">雙特性</span></div>
+<div class="tb-text"><p>你現在可以通過溝通，同時與兩種元素建立起聯繫了。並且你的效果獲得進一步的增強：</p><p>地：當你站在大地上時，你獲得傳奇耐力一半的DR/神兵的傷害減免。</p><p>水：你獲得1點的快速治療。</p><p>火：你的圖騰生效範圍增加一倍。</p><p>氣：你的攻擊與防禦獲得3DP速度加值。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">派系選擇<span class="rank">雙特性</span></div>
+<div class="tb-text"><p>根據你在D級的選擇，你對應在路線進行了提升：</p></div>
+</div>
+</div>
 <p class="special"><b>特殊：</b>無</p>
 <div class="lv-text"><p>現在作爲一個薩滿祭司，你已經是個合格的成員。能夠擔任村莊或者小鎮的主祭來祈求一下風調雨順一切正常。但是如果小鎮裏還有一些亂來的傢伙你還要負責給他們擦屁股，當然你現在可是小鎮上最不可缺的人咯！</p></div>
 </article>
 <article class="level-card">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級路線</span>
-</div>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">元素信徒</div>
 <div class="marks"><span class="mark tree">技能樹：C級薩滿祭司通用技能樹</span><span class="mark tree">技能樹：B級元素系技能樹</span><span class="mark tree">技能樹：D級增強系技能樹</span></div>
-<ul class="traits">
-<li>元素充能</li>
-<li>元素節能</li>
-</ul>
+<div class="trait-blocks">
+<div class="tb">
+<div class="tb-name">元素充能</div>
+<div class="tb-text"><p>有了一定的地位某些元素幫助你進行着能量的強化，讓你的施法能量獲得更多的寬裕而不是要節約着用。你的魔力能量池上限增加10點。</p></div>
+</div>
+<div class="tb">
+<div class="tb-name">元素節能</div>
+<div class="tb-text"><p>四種元素的要求也很嚴格了，必須要用了什麼一次之後同樣使用對應的相反元素。這導致讓你看起來的確很麻煩。施展一種元素法術後施展相對立的元素法術時獲得相當於稱號等級/點的法術耗能減少。【水】對【火】、【土】對【風】。</p></div>
+</div>
+</div>
 <div class="lv-text"><p>至少在不瞭解薩滿的人嚴重你開始充滿着威嚴，身上環繞着閃電的力量！抬手就是一發閃電箭轟過去隨後召喚出其他的元素繼續轟炸，同時你似乎也成爲了擦屁股好手哪裏的元素被惹怒了你還得屁顛屁顛的跑過去安撫。</p></div>
 </article>
 <article class="level-card">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級路線</span>
-</div>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">野外獵者</div>
 <div class="marks"><span class="mark tree">技能樹：C級薩滿祭司通用技能樹</span><span class="mark tree">技能樹：B級增強系技能樹</span><span class="mark tree">技能樹：D級恢復系技能樹</span></div>
-<ul class="traits">
-<li>祝福武器<span class="rank">雙特性</span></li>
-</ul>
+<div class="trait-blocks">
+<div class="tb">
+<div class="tb-name">祝福武器<span class="rank">雙特性</span></div>
+<div class="tb-text"><p>當你溝通元素並建立起聯繫之後，你可以消耗3點魔力，以一個標準動作爲自己敏感範圍內友方單位的一件近戰武器附上該元素的祝福。</p><p>同一件武器只能受到一種祝福，持續時間爲一個場景。</p><p>同一時間最大祝福數量爲稱號等級/個。</p><p>受到祝福的武器獲得【魔法】【幽冥】特性，除此之外根據不同的祝福還獲得以下效果：</p><p>石齒：該武器增加6點破甲。</p><p>霜凍：該武器命中後附加可與其他來源疊加的4點凍結點數，強韌豁免。</p><p>烈焰：該武器命中後附加可與其他來源疊加的4點燃燒點數，強韌豁免。</p><p>風怒：使用該武器攻擊獲得8點高速優勢。</p></div>
+</div>
+</div>
 <div class="lv-text"><p>合格的戰場生存者，近戰最爲擅長操縱着元素的力量進行對方很難應付的特殊效果攻擊，同時稍稍的會一些治療法術和遠程法術。不過說到這個流派最爲擅長的就是你可以給自己和盟友的武器附上元素之力！</p></div>
 </article>
 <article class="level-card">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級路線</span>
-</div>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">元素醫者</div>
 <div class="marks"><span class="mark tree">技能樹：C級薩滿祭司通用技能樹</span><span class="mark tree">技能樹：B級恢復系技能樹</span><span class="mark tree">技能樹：D級元素系技能樹</span></div>
-<ul class="traits">
-<li>先祖靈魂<span class="rank">雙特性</span></li>
-</ul>
+<div class="trait-blocks">
+<div class="tb">
+<div class="tb-name">先祖靈魂<span class="rank">雙特性</span></div>
+<div class="tb-text"><p>當元素醫者的治療到達一定的極限之後先祖的靈魂就會出現賜予祝福，在一次治療中，每當元素醫者治療4點對應的傷害後，將額外再治癒一點，不得切換目標。</p><p>例1：你對一個目標治療了4點嚴重傷害，3點惡性傷害，此時可以再額外對該目標治癒1點嚴重傷害。</p><p>例2：你對一個目標治療了9點嚴重傷害，4點惡性傷害，此時可以再額外對該目標治癒2點嚴重傷害，1點惡性傷害。若目標不再有惡性傷害，則額外治癒1點惡性傷害被浪費。</p></div>
+</div>
+</div>
 <div class="lv-text"><p>救人的好醫師戰場的好幫手，不過這個階段你也僅限是好幫手而已戰場上的受傷者太多而你的圖騰和法術也就只是杯水車薪，遠遠止不住渴。</p></div>
-</article>
-</div></section>
-<section id="s3" class="block"><h2>特性詳述</h2><div class="features">
-<article class="feature">
-<h3><span class="lv-mini">D</span>溝通元素<span class="ref">p12、p15–p25</span></h3>
-<div class="ftext"><p>薩滿們相信萬物皆有靈，能與大地，火焰，風暴，水流溝通。很多人認爲薩滿信奉元素力量，實際上，他們處於平等的溝通狀態。</p><p>當你處於安穩的環境，並且該場景內存在該元素時</p><p>以一個整輪動作進行一個神祕學檢定，與一種元素溝通，DC如下，建立起聯繫：</p><p>微量元素：dc8</p><p>少量元素：dc4</p><p>大量元素：dc2</p><p>溝通成功後，你獲得對應的效果，持續時間爲一個世界，同一時間只能有一種聯繫生效，除非你重新與其它元素建立聯繫，那會使得你之前溝通的元素效果失效</p><p>地：只要你站立在大地上，天生防禦增加4點。</p><p>水：你獲得3點偏斜防禦。</p><p>火：你獲得2點火焰抗力。</p><p>氣：你的基礎移動速度增加5米，先攻增加3點。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">D</span>派系選擇 <span class="rank">雙特性</span><span class="ref">p12、p40</span></h3>
-<div class="ftext"><p>你再習得薩滿祭司時，必須在路線中選擇一條，不得變更。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">D</span>施法者<span class="ref">p12、p26</span></h3>
-<div class="ftext"><p>你獲得相當於本稱號等級的施法者等級，你可以學習並使用通用魔法。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">D</span>製作圖騰<span class="ref">p12、p27–p39</span></h3>
-<div class="ftext"><p>你獲得技能手藝-圖騰製作，並提升1級。</p><p>當你符合條件（木頭，製作工具，安靜的環境，顏料）時，</p><p>你可以通過智力+手藝進行一個週期爲小時，DC爲5的檢定製作圖騰</p><p>圖騰：它是一根硬度爲2，結構值爲5，1。2m高，體積3，頂端帶有花紋裝飾的木棍。</p><p>放置圖騰是一個標準動作，你將攜帶着的圖騰取下，插進地面（或是用支架使其豎立在堅硬或不平整的地面上）。</p><p>請注意，插入圖騰僅僅是一個畫面效果，這不會使被插的平面收到任何傷害和造成任何影響。(如將圖騰插在載具上不會對載具造成傷害，更不會造成缺口)</p><p>圖騰不能插在生物身上。</p><p>- 圖騰可以被攻擊。</p><p>- 圖騰是固定的，不會跟隨你移動。</p><p>- 圖騰放置好之後，你才能施法激活它。</p><p>- 除非特殊說明，不然每一個圖騰上只能激活一種圖騰能力，激活第二種能力時則自動抵消第一種，同時只有放置好的圖騰才能觸發圖騰能力</p><p>- 如果沒受到任何損害，則一個圖騰可以多次使用。</p><p>- 在同一時刻，施展帶有關鍵詞的圖騰時，你只能使用每種圖騰類型中的一種。例如，你可以立刻施放4種圖騰；地系圖騰，火系圖騰，水系圖騰以及氣系圖騰各一個。如果你施放了一個火系圖騰，那麼再施放一個其它的火系圖騰將會取消掉第一個。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">D</span>元素射程<span class="ref">p43、p45</span></h3>
-<div class="ftext"><p>出自你手的元素法術比起其他流派可以說是又遠又長，彷彿元素就在尋找敵人一樣。當你使用關鍵字爲【地】【水】【火】【風】的法術時，若該法術有射程，則射程增加你神祕學*稱號等級/米。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">D</span>元素精通<span class="ref">p43、p46</span></h3>
-<div class="ftext"><p>當你使用關鍵字爲【地】【水】【火】【風】的法術時，該法術的施法檢定獲得4DP修行加值。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">D</span>幽魂步 <span class="rank">雙特性</span><span class="ref">p49、p51</span></h3>
-<div class="ftext"><p>薩滿的步法猶如鬼魂一般無法阻攔而且就像個鬼一樣能夠穿越腳下的障礙物，如風一樣席捲而過。你獲得“行動自如”法術，該法術的施法者體系爲薩滿祭祀。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">D</span>靈魂淨化 <span class="rank">雙特性</span><span class="ref">p54、p56</span></h3>
-<div class="ftext"><p>長期置於溫和的元素之中作爲薩滿祭司很少有願意生氣的，怒火會干擾他們的治療效果。你施展可以恢復生命值，降低不良狀態點數的主動法術時，該法術的威力值提升3點。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">C</span>溝通元素 <span class="rank">雙特性</span><span class="ref">p60、p63–p67</span></h3>
-<div class="ftext"><p>你現在可以通過溝通，同時與兩種元素建立起聯繫了。並且你的效果獲得進一步的增強：</p><p>地：當你站在大地上時，你獲得傳奇耐力一半的DR/神兵的傷害減免。</p><p>水：你獲得1點的快速治療。</p><p>火：你的圖騰生效範圍增加一倍。</p><p>氣：你的攻擊與防禦獲得3DP速度加值。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">C</span>派系選擇 <span class="rank">雙特性</span><span class="ref">p60、p68</span></h3>
-<div class="ftext"><p>根據你在D級的選擇，你對應在路線進行了提升：</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">C</span>元素充能<span class="ref">p71、p73</span></h3>
-<div class="ftext"><p>有了一定的地位某些元素幫助你進行着能量的強化，讓你的施法能量獲得更多的寬裕而不是要節約着用。你的魔力能量池上限增加10點。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">C</span>元素節能<span class="ref">p71、p74</span></h3>
-<div class="ftext"><p>四種元素的要求也很嚴格了，必須要用了什麼一次之後同樣使用對應的相反元素。這導致讓你看起來的確很麻煩。施展一種元素法術後施展相對立的元素法術時獲得相當於稱號等級/點的法術耗能減少。【水】對【火】、【土】對【風】。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">C</span>祝福武器 <span class="rank">雙特性</span><span class="ref">p77、p79–p86</span></h3>
-<div class="ftext"><p>當你溝通元素並建立起聯繫之後，你可以消耗3點魔力，以一個標準動作爲自己敏感範圍內友方單位的一件近戰武器附上該元素的祝福。</p><p>同一件武器只能受到一種祝福，持續時間爲一個場景。</p><p>同一時間最大祝福數量爲稱號等級/個。</p><p>受到祝福的武器獲得【魔法】【幽冥】特性，除此之外根據不同的祝福還獲得以下效果：</p><p>石齒：該武器增加6點破甲。</p><p>霜凍：該武器命中後附加可與其他來源疊加的4點凍結點數，強韌豁免。</p><p>烈焰：該武器命中後附加可與其他來源疊加的4點燃燒點數，強韌豁免。</p><p>風怒：使用該武器攻擊獲得8點高速優勢。</p></div>
-</article>
-<article class="feature">
-<h3><span class="lv-mini">C</span>先祖靈魂 <span class="rank">雙特性</span><span class="ref">p89、p91–p93</span></h3>
-<div class="ftext"><p>當元素醫者的治療到達一定的極限之後先祖的靈魂就會出現賜予祝福，在一次治療中，每當元素醫者治療4點對應的傷害後，將額外再治癒一點，不得切換目標。</p><p>例1：你對一個目標治療了4點嚴重傷害，3點惡性傷害，此時可以再額外對該目標治癒1點嚴重傷害。</p><p>例2：你對一個目標治療了9點嚴重傷害，4點惡性傷害，此時可以再額外對該目標治癒2點嚴重傷害，1點惡性傷害。若目標不再有惡性傷害，則額外治癒1點惡性傷害被浪費。</p></div>
 </article>
 </div></section>
 <section id="s4" class="block"><h2>通用技能樹</h2>
@@ -817,4 +810,16 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <article class="feature"><h3>火元素<span class="rank">生成</span><span class="ref">p871–p897</span></h3><div class="ftext"><p>激活後，在你的本輪結束後，召喚出一個只能聽懂“進攻”“防禦”的火元素。召喚結束後圖騰自己就會被火焰燃燒殆盡成爲一堆灰燼。火元素屬性如下：</p><p>力量14 敏捷18 耐力14 智力10 感知16 決心11 風度8 操縱2 沉着3</p><p>技能</p><p>肉搏11（拳）</p><p>求生11（自我保護）</p><p>運動11（輕投擲武器）</p><p>神祕學5（塑能）</p><p>專長：輕靈戰士4、閃避與格擋5、健步如飛3、精通先攻2、</p><p>元素生物特性</p><p>生命值：25</p><p>體型：6</p><p>意志：20</p><p>先攻：40</p><p>速度：120米</p><p>攻擊：</p><p>天生武器：6L火爪，擁有【魔法】【幽冥】【破甲8】【破魔2】特性，造成火焰嚴重傷害。</p><p>天生防禦：6點，【防彈】【防能量武器】【法術抗力4】DR10/魔法</p><p>特性</p><p>圖騰招來之物：火元素無法離開以圖騰位置爲中心，200米半徑範圍內，不然他就會被取消召喚回到火元素世界當中。</p><p>焚身爆！：火元素受到致命一擊後立即自爆，對以火元素爲中心，半徑火元素體積/米爲半徑的範圍內造成相當於其本次所受傷害的火焰嚴重傷害，目標反射豁免。</p><p>火焰鏢：火元素可以以一個迅捷動作，以智力+神祕學（塑能）進行檢定，每有1個成功數，則可以製造一枚火焰飛鏢。</p><p>火焰飛鏢</p><p>分類：暗器</p><p>武器基礎屬性：武器傷害6L，破魔2</p><p>武器特殊屬性：【魔法】【短點射】</p><p>火焰飛鏢：使用本飛鏢將造成火焰傷害。</p><p>用後摧毀：火焰飛鏢只能火元素使用，任何其他目標無法使用，火焰飛鏢使用後立即摧毀，無法再次使用。</p></div></article>
 </div></section>
 <footer><span>來源：資源/稱號/施法類/薩滿祭司</span><span>UHTRPG 資源資料 v1</span></footer>
-</main></body></html>
+</main><div id="toast" class="toast"></div>
+<script>
+function copyCard(btn){
+  var card = btn.closest('.level-card');
+  var clone = card.cloneNode(true);
+  clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+  var text = clone.innerText.replace(/\n{3,}/g, '\n\n').trim();
+  function done(){ var t = document.getElementById('toast'); if(!t) return; t.textContent = '已複製本級內容'; t.classList.add('show'); setTimeout(function(){ t.classList.remove('show'); }, 1400); }
+  function fallback(){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(e) {} document.body.removeChild(ta); }
+  if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
+}
+</script>
+</body></html>
