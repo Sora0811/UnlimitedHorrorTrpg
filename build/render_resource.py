@@ -25,6 +25,24 @@ def paras(text):
     return ''.join(f'<p>{esc(p)}</p>' for p in ps) if len(ps) > 1 else f'<p>{esc(ps[0])}</p>' if ps else ''
 
 
+def child_links(it):
+    kids = it.get('children') or []
+    if not kids:
+        return ''
+    parts = []
+    for k in kids:
+        if isinstance(k, str):
+            cid, name = k, k
+        else:
+            cid, name = k.get('id', ''), k.get('name', k.get('id', ''))
+        if not cid:
+            continue
+        parts.append(f'<a class="child-link" href="{esc(str(cid).replace("/", "__"))}.html">→ 子資料來源：{esc(name)}</a>')
+    if not parts:
+        return ''
+    return '<div class="trait-children">' + ' '.join(parts) + '</div>'
+
+
 def chip(label, value=None, kind=''):
     v = esc(value) if value is not None else esc(label)
     return f'<span class="chip {kind}">{v}</span>'
@@ -94,6 +112,7 @@ def render_levels(sec, featmap=None):
                 txt = it.get('text')
                 if txt:
                     out.append(f'<div class="tb-text">{paras(txt)}</div>')
+                out.append(child_links(it))
                 out.append('</div>')
             out.append('</div>')
         if r.get('special'):
@@ -115,6 +134,7 @@ def render_features(sec):
         out.append('<article class="feature">')
         out.append(f'<h3>{lv}{esc(it.get("name",""))}{rk_html}{ref}</h3>')
         out.append(f'<div class="ftext">{paras(it.get("text",""))}</div>')
+        out.append(child_links(it))
         out.append('</article>')
     out.append('</div></section>')
     return '\n'.join(out)
@@ -272,6 +292,9 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .child-name{font-weight:700;font-size:1.02rem}
 .child-go{margin-left:auto;font-size:.8rem;color:var(--muted)}
 .child-card .ref{float:none;margin-left:auto}
+.trait-children{margin-top:5px;font-size:.86rem}
+.trait-children a.child-link{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,47,33,.35);padding-bottom:1px}
+.trait-children a.child-link:hover{border-bottom-color:var(--accent)}
 '''
 
 

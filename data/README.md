@@ -9,7 +9,7 @@
 | id | 段數 | levels | features | skills | attachments | prose/matrix |
 |---|---:|---:|---:|---:|---:|---|
 | title_死靈法師 | 1427 | 4 | 17 | 44（母檔；風月 8 在子資源） | **22 子資源**（`children` 連結；全文在 `data/child/`） | prose 1 |
-| title_薩滿祭司 | 1090 | 8 | 14 | 63（通用15＋元素17＋增強19＋恢復12） | 4 | prose 1＋matrix 1（路線矩陣） |
+| title_薩滿祭司 | 1090 | 8 | 14 | 63（通用15＋元素17＋增強19＋恢復12） | **4 子資源**（圖騰、幽魂狼、土元素、火元素） | prose 1＋matrix 1（路線矩陣） |
 | title_鬼滅之刃 | 655 | 4 | 8 | 53（呼吸法前綴分組） | 0 | prose 1 |
 | title_唐門 | — | 4 | 8 | 11 | 1（龍鬚針） | prose 1 |
 | title_機裝體 | — | 3 | 32 | 16 | 0 | prose 3 |
@@ -18,12 +18,14 @@
 - HTML：`reader/samples/title_死靈法師.html`／`title_薩滿祭司.html`／`title_鬼滅之刃.html`
 - JSON 已內嵌一份在 HTML 的 `<script type="application/json" id="uhtrpg-resource">`（同資料，整頁抽取用）
 
-## 子資料來源（試行：死靈法師）
+## 子資料來源（試行：死靈法師、薩滿祭司）
 
-- 死靈法師的 22 個附屬／生成物（風月、死靈士兵、骷髏、殭屍、幽靈…）已從母檔分離到 `data/child/title_死靈法師__*.json`。
-- 母檔 `title_死靈法師.json` 只留 `children` 清單（name/id/relation/ref）；母頁 `reader/samples/title_死靈法師.html` 有 22 張連結卡片，點進去是各自的子資源頁（`reader/samples/title_死靈法師__風月.html` 等）；子頁有「← 母資源」回連。
-- **風月**的子資源含：說明（p 全文）、風月專屬技能樹（8 技能）、風月技能學習說明。
-- 工具：`build/split_deathmage_children.py`（拆檔；可重跑）。
+- **死靈法師**：22 個附屬／生成物（風月、死靈士兵、骷髏、殭屍、幽靈…）已從母檔分離到 `data/child/title_死靈法師__*.json`。母檔只留 `children` 清單（name/id/relation/ref）；母頁有 22 張連結卡片；子頁有「← 母資源」回連。
+  - **風月**的子資源含：說明（召喚＋屬性＋能力）、風月專屬技能樹（8 技能）、風月技能學習說明。
+  - **特性內嵌拆出**：`神之本源` 原本夾帶整個風月規格 → 現在只留特性本身規則（276 字），後面顯示「→ 子資料來源：風月」連結；詳述在風月子頁。`死屍製作` D/C/B/A 也加了對應召喚物（死靈士兵／骷髏／殭屍／幽靈）的連結。
+  - 工具：`build/split_deathmage_children.py`、`build/split_embedded_children.py`（可重跑）。
+- **薩滿祭司**：4 個附屬（圖騰、幽魂狼、土元素、火元素）已分離到 `data/child/title_薩滿祭司__*.json`；`製作圖騰` 特性只留製造規則（80 字）＋「→ 子資料來源：圖騰」連結。工具：`build/split_shaman_children.py`。
+- 掃描其他「特性內嵌子資料」候選：`build/scan_embedded_children.py` → [work/rules-research/EMBEDDED-CHILDREN-CANDIDATES.md](../work/rules-research/EMBEDDED-CHILDREN-CANDIDATES.md)。
 
 ## 結構（`data/SCHEMA.md` 為完整規格）
 

@@ -2193,7 +2193,7 @@
   "price": null,
   "acquisition": "attached",
   "prerequisite": "智力2，神祕學2",
-  "summary": "你的導師羅格里格斯摧毀了光天使奧黛雷赫的精神和意志，奪取了天界主神——創造之主提拉忒彌斯用於製造光天使的一部分神之本源的力量。…",
+  "summary": "以一個標準動作並消耗1/3/5/7點魔力（分別在風月爲D級/C級/B級/A級時），你可以將風月從遺棄之地召喚至你身邊，持續你神祕學等級輪/分鐘/小時/天（分別在你稱號等級爲D級/C級/B級/A級時）。…",
   "ref": "p24–p50、p1163–p1257"
  },
  {
@@ -2518,7 +2518,7 @@
   "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": "神祕學技能等級3級",
-  "summary": "你獲得技能手藝-圖騰製作，並提升1級。…",
+  "summary": "你獲得技能手藝-圖騰製作，並提升1級。當你符合條件（木頭，製作工具，安靜的環境，顏料）時， 你可以通過智力+手藝進行一個週期爲小時，DC爲5的檢定製作圖騰…",
   "ref": "p12、p27–p39"
  },
  {
@@ -3471,10 +3471,10 @@
   "ref": "p1075–p1090"
  },
  {
-  "id": "title_薩滿祭司/attachment/圖騰",
+  "id": "title_薩滿祭司/圖騰",
   "name": "圖騰",
-  "kind": "附屬",
-  "resource_id": "title_薩滿祭司",
+  "kind": "子資源",
+  "resource_id": "title_薩滿祭司/圖騰",
   "parent_id": "title_薩滿祭司",
   "level": null,
   "price": null,
@@ -3484,10 +3484,10 @@
   "ref": "p30–p39"
  },
  {
-  "id": "title_薩滿祭司/attachment/幽魂狼",
+  "id": "title_薩滿祭司/幽魂狼",
   "name": "幽魂狼",
-  "kind": "附屬",
-  "resource_id": "title_薩滿祭司",
+  "kind": "子資源",
+  "resource_id": "title_薩滿祭司/幽魂狼",
   "parent_id": "title_薩滿祭司",
   "level": null,
   "price": null,
@@ -3497,10 +3497,10 @@
   "ref": "p697–p711"
  },
  {
-  "id": "title_薩滿祭司/attachment/土元素",
+  "id": "title_薩滿祭司/土元素",
   "name": "土元素",
-  "kind": "附屬",
-  "resource_id": "title_薩滿祭司",
+  "kind": "子資源",
+  "resource_id": "title_薩滿祭司/土元素",
   "parent_id": "title_薩滿祭司",
   "level": null,
   "price": null,
@@ -3510,10 +3510,10 @@
   "ref": "p832–p854"
  },
  {
-  "id": "title_薩滿祭司/attachment/火元素",
+  "id": "title_薩滿祭司/火元素",
   "name": "火元素",
-  "kind": "附屬",
-  "resource_id": "title_薩滿祭司",
+  "kind": "子資源",
+  "resource_id": "title_薩滿祭司/火元素",
   "parent_id": "title_薩滿祭司",
   "level": null,
   "price": null,

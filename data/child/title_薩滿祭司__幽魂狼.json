@@ -1,0 +1,24 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_薩滿祭司/幽魂狼",
+  "type": "子資源",
+  "subtype": "召喚物・附屬",
+  "name": "幽魂狼",
+  "parent": "title_薩滿祭司",
+  "parent_name": "薩滿祭司",
+  "relation": "生成",
+  "source": "資源/稱號/施法類/薩滿祭司",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "你召喚一匹幽魂狼，其屬性如下：\n\n力量11 敏捷11 耐力- 智力2 感知6 決心4 風度6操縱1 沉着4\n\n技能\n\n求生8（野外求生 自我保護）\n\n運動8（自我保護 平衡感）\n\n肉搏8（噬咬 爪抓）\n\n專長：閃避與格擋4、精通先攻3、健步如飛3\n\n靈體生物\n\n生命值：20\n\n體型：5\n\n意志：8\n\n先攻：20\n\n速度：50\n\n天生武器：牙齒視爲6L，破甲6，爪子視爲4L，破甲4，天生武器獲得【魔法】【幽冥】【褻瀆】特性。\n\n防禦：天生防禦6，擁有【防彈】特性",
+      "ref": "p697–p711"
+    }
+  ],
+  "notes": []
+}

@@ -78,6 +78,7 @@
 ```
 
 - **技能樹特性**（不屬主體等級表 `levels[].traits` 的特性，例如機裝體的「產能」「電力強化」「自動維修」）：加 `"tree": "D級技能樹"`。`build/annotate_tree_traits.py` 會自動把沒對上等級表的 features 標上該級樹名；渲染器放到「技能樹特性」區分組；item 索引 `acquisition` 用 `tree`。
+- **特性內嵌生成物／物品／招式**（例：神之本源內嵌風月、製作圖騰內嵌圖騰、死屍製作→死靈士兵）：配合 `children` 清單，特性的 `text` 只留本身規則，加 `"children": [{"id": "title_死靈法師/風月", "name": "風月（含蛻變 I–III）"}]`。渲染器在特性文字下顯示「→ 子資料來源：…」連結，詳述在子資源頁。掃描候選：`build/scan_embedded_children.py` → `work/rules-research/EMBEDDED-CHILDREN-CANDIDATES.md`。
 
 ### 3. `skills` 技能
 

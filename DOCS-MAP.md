@@ -46,6 +46,9 @@
 | `build/render_resource.py` | JSON → 玩家版 HTML（含 children 連結、子資源回連、複製本級；技能樹特性分組） |
 | `build/annotate_tree_traits.py` | 標 `features[].tree`：沒對上等級表的特性＝技能樹特性（2026-12-21；機裝體 26 條） |
 | `build/make_samples_index.py` | 產生 `reader/samples/index.html` 樣張首頁 |
+| `build/split_embedded_children.py` | 死靈法師：神之本源內嵌風月拆出（特性→276 字＋children 連結）；死屍製作 4 連結 |
+| `build/split_shaman_children.py` | 薩滿祭司：4 附屬→子資料；製作圖騰內嵌規格拆出＋連結 |
+| `build/scan_embedded_children.py` | 掃描 features 內嵌召喚物／物品／招式候選（→ `work/rules-research/EMBEDDED-CHILDREN-CANDIDATES.md`） |
 | `build/check_resource_json.py` | 驗 `uhtrpg-resource/1` JSON（含 children 子資源） |
 | `build/split_deathmage_children.py` | 死靈法師 22 召喚物拆分為子資料來源（已執行） |
 | `build/make_reader_site.py` | md-v2 → 正式 reader 站（2026-12-21 已修：搜尋索引全文不截；重建會清空 reader/） |
