@@ -11,6 +11,9 @@
 | title_死靈法師 | 1427 | 4 | 17 | 44（母檔；風月 8 在子資源） | **22 子資源**（`children` 連結；全文在 `data/child/`） | prose 1 |
 | title_薩滿祭司 | 1090 | 8 | 14 | 63（通用15＋元素17＋增強19＋恢復12） | 4 | prose 1＋matrix 1（路線矩陣） |
 | title_鬼滅之刃 | 655 | 4 | 8 | 53（呼吸法前綴分組） | 0 | prose 1 |
+| title_唐門 | — | 4 | 8 | 11 | 1（龍鬚針） | prose 1 |
+| title_機裝體 | — | 3 | 32 | 16 | 0 | prose 3 |
+| title_太陽階梯 | — | 5 | 15 | 24 | 0 | — |
 
 - HTML：`reader/samples/title_死靈法師.html`／`title_薩滿祭司.html`／`title_鬼滅之刃.html`
 - JSON 已內嵌一份在 HTML 的 `<script type="application/json" id="uhtrpg-resource">`（同資料，整頁抽取用）

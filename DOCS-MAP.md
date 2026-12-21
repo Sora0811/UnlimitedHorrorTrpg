@@ -12,6 +12,7 @@
 | [data/SCHEMA.md](data/SCHEMA.md)、[data/README.md](data/README.md) | **新資料層 `uhtrpg-resource/1` JSON**：sections（levels/features/skills/attachments/matrix/prose/children）、子資料來源（parent/relation）、樣張用法 |
 | [data/title/](data/title/) 、[data/child/](data/child/) | 3 份主樣張（死靈法師／薩滿祭司／鬼滅之刃）＋死靈法師 22 個子資料（風月等） |
 | [reader/samples/](reader/samples/) | 新 JSON 渲染的玩家版樣張（`title_死靈法師.html` 等 25 檔；含子資源頁） |
+| [data/index/items.json](data/index/items.json)、[data/index/README.md](data/index/README.md) | **item 級搜尋卡索引**（瘦身；2026-12-21 首批 340 張：6 主資源＋22 子資源；由 `build/build_item_index.py` 產生） |
 | 正式站 [reader/](reader/) | 舊版閱讀站（md-v2 → HTML；每頁 400 字搜尋索引，見 CATALOG-GAP 缺口） |
 | [reader/v6-preview/](reader/v6-preview/) | v6 預覽 25 目錄（未被正式站連結；重建注意事項見 rebuild_previews.py） |
 
@@ -54,7 +55,7 @@
 ## 5. 待辦（下一步施工）
 
 1. ~~修 `build/make_reader_site.py` 搜尋索引截斷（`clean[:400]`／規則 `[:300]`），重建 search-index 並驗證深處關鍵詞。~~ **已完成（2026-12-21）**：`make_reader_site.py` 已改全文；`reader/search-index.json` 已重建（1,083 條、12.6 MB），深處查詢命中（滋養死靈→死靈法師；納米維修機器人→機裝體；提升-二類生命→太陽階梯；封鎖領域→3；冷鋼太刀→死侍）。
-2. item 級索引（瘦身：id/name/kind/resource/level/price/acquisition/prereq/summary/ref）——首批 唐門、機裝體、太陽階梯、死靈法師。
-3. 搜尋結果卡片（來源／價格／前提）、分組排序、類型篩選。
+2. ~~item 級索引（瘦身：id/name/kind/resource/level/price/acquisition/prereq/summary/ref）——首批 唐門、機裝體、太陽階梯、死靈法師。~~ **已完成（2026-12-21）**：6 主資源＋22 子資源 → 340 張卡（`data/index/items.json`；`build/build_item_index.py`）。JSON 新增：唐門、機裝體、太陽階梯。
+3. 搜尋結果卡片（來源／價格／前提）、分組排序、類型篩選（**下一步**：reader/script.js 接 `data/index/items.json`）。
 4. 選級預覽＋替換劃線＋複製（太陽階梯、CO 指揮官）。
 5. 之後：改造 178 登錄 → 其他類型 → 165 稱號轉 JSON → 狀態／改善表單／批次替換。
