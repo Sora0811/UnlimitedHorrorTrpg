@@ -1,0 +1,55 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_西鬥月拳",
+  "type": "稱號",
+  "name": "西鬥月拳",
+  "source": "資源/稱號/肉搏類/西鬥月拳",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "skills",
+      "title": "技能",
+      "branch": null,
+      "items": [
+        {
+          "name": "操孔針",
+          "level": "C",
+          "price": "C+2000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "西鬥月拳對穴道的位置無比熟悉，即使隔着十多米也能準確打中，由此開發出隔空打穴的招數。",
+          "effect": "所有點穴打擊的減值減少 2，還可用弓、弩或針類投擲武器，對一個不超過你感知*3 米內的敵人發動點穴打擊。",
+          "note": null,
+          "ref": "p6–p8",
+          "prerequisite": "醫學 5，武學知識 4"
+        },
+        {
+          "name": "奧義 相雷掌",
+          "level": "A",
+          "price": "A+6000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "西鬥爲實戰拳法，在戰場上很難保證自己不被擊中，所以最佳的戰術就是在對方擊中自己的同時還擊，並將對手一擊必殺。",
+          "effect": "在遭受一次近戰攻擊的時候，你可消耗 5 點能量宣佈發動本招；本招在面對本次攻擊時你失去基礎防禦，但在被擊中後可瞬間還擊，對方失去閃避與格擋防禦。",
+          "note": null,
+          "ref": "p10–p12",
+          "prerequisite": "北斗神拳稱號 A 級"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

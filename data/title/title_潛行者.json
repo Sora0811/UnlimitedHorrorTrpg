@@ -1,0 +1,386 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_潛行者",
+  "type": "稱號",
+  "name": "潛行者",
+  "source": "資源/稱號/刺客類/潛行者",
+  "essence": "特異本質",
+  "prerequisite": "需求敏捷3，需求躲藏技能等級2",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "D",
+          "label": "",
+          "price": "D+1000",
+          "pool": null,
+          "trees": [
+            "開啓D級潛行者技能樹"
+          ],
+          "traits": [
+            {
+              "name": "隱匿精通",
+              "rank": "無"
+            },
+            {
+              "name": "刺殺本能",
+              "rank": "無"
+            },
+            {
+              "name": "神速消失",
+              "rank": "雙特性"
+            },
+            {
+              "name": "高速",
+              "rank": "無"
+            }
+          ],
+          "special": "由於沒有能量池，額外獲得1個特性",
+          "text": "來自於黑暗中的攻擊,總是最致命的。"
+        },
+        {
+          "level": "C",
+          "label": "",
+          "price": "C+2000",
+          "pool": null,
+          "trees": [
+            "開啓C級潛行者技能樹"
+          ],
+          "traits": [
+            {
+              "name": "提升-刺殺本能",
+              "rank": "無"
+            },
+            {
+              "name": "毒藥精通",
+              "rank": "無"
+            },
+            {
+              "name": "躲藏高手",
+              "rank": "無"
+            },
+            {
+              "name": "突刺",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": "無"
+        },
+        {
+          "level": "B",
+          "label": "",
+          "price": "B+4000",
+          "pool": null,
+          "trees": [
+            "開啓B級潛行者技能樹"
+          ],
+          "traits": [
+            {
+              "name": "陰影跳躍",
+              "rank": "無"
+            },
+            {
+              "name": "精準",
+              "rank": "無"
+            },
+            {
+              "name": "不存在之法",
+              "rank": "雙特性"
+            }
+          ],
+          "special": null,
+          "text": "刺客的極致就是一擊致命。"
+        }
+      ]
+    },
+    {
+      "kind": "features",
+      "title": "特性詳述",
+      "items": [
+        {
+          "name": "隱匿精通",
+          "level": "D",
+          "rank": "無",
+          "text": "你的躲藏技能提升1級並獲得“潛行”專業，最高提升至4級。",
+          "ref": "p9、p12"
+        },
+        {
+          "name": "刺殺本能",
+          "level": "D",
+          "rank": "無",
+          "text": "當你進行特定部位攻擊時，你可以忽略3點特定部位攻擊減值。",
+          "ref": "p9、p13"
+        },
+        {
+          "name": "神速消失",
+          "level": "D",
+          "rank": "雙特性",
+          "text": "每次在進行先攻檢定時，你可以消耗一個反射動作進行潛行檢定，如果成功，視爲你開始戰鬥時處於潛行狀態。",
+          "ref": "p9、p14"
+        },
+        {
+          "name": "高速",
+          "level": "D",
+          "rank": "無",
+          "text": "當你進行潛行時，你的基礎移動速度不會再因此下降，也無須因此承受潛行檢定成功數減半的懲罰。",
+          "ref": "p9、p15"
+        },
+        {
+          "name": "提升-刺殺本能",
+          "level": "C",
+          "rank": "無",
+          "text": "當你進行特定部位攻擊時，你可以忽略3點特定部位攻擊減值。",
+          "ref": "p19、p22"
+        },
+        {
+          "name": "毒藥精通",
+          "level": "C",
+          "rank": "無",
+          "text": "你淬毒時DC下降稱號等級/點，並且當你製作毒藥時，你可以選擇支付3倍的製作分數並使毒藥的使用次數減半，若你這麼做，則該毒藥造成的不良狀態點數和毒素傷害會提升你的傳奇智力+2點（請注意，這是指毒藥本身對應的效果提升X點，而非對方豁免後所需承受的不良點數與傷害提升X點）。",
+          "ref": "p19、p23"
+        },
+        {
+          "name": "躲藏高手",
+          "level": "C",
+          "rank": "無",
+          "text": "你在躲藏技能相關檢定上獲得【9加骰】。",
+          "ref": "p19、p24"
+        },
+        {
+          "name": "突刺",
+          "level": "C",
+          "rank": "無",
+          "text": "若你的敏捷值比目標當前的敏捷或者感知高，則你的攻擊若成功命中，則額外對目標造成相當於你傳奇敏捷的嚴重物理傷害。",
+          "ref": "p19、p25"
+        },
+        {
+          "name": "陰影跳躍",
+          "level": "B",
+          "rank": "無",
+          "text": "如果你處在潛行狀態中並位於黑暗環境下，你可以花費一個移動動作傳送不超你躲藏技能等級*10米的距離，但傳送的位置必須同樣位於黑暗環境下。",
+          "ref": "p28、p31"
+        },
+        {
+          "name": "精準",
+          "level": "B",
+          "rank": "無",
+          "text": "當你針對陷入措手不及的單位進行攻擊時，你該次攻擊獲得B級接觸攻擊的效果。",
+          "ref": "p28、p32"
+        },
+        {
+          "name": "不存在之法",
+          "level": "B",
+          "rank": "雙特性",
+          "text": "現在當你針對一個或多個目標進行潛行，併成功潛行時，對方必須能夠免疫B級以下的影響心靈效果才能夠對你進行精確定位，否則最多隻能對你模糊定位，持續至你脫離該潛行狀態爲止。\n此外，即使你正在被目標關注，你也可以如常針對該目標進行潛行。",
+          "ref": "p28、p33–p34"
+        }
+      ]
+    },
+    {
+      "kind": "skills",
+      "title": "技能",
+      "branch": null,
+      "items": [
+        {
+          "name": "奇襲",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "來自於黑暗中的攻擊,總是最致命的。",
+          "effect": "攻擊時可進行敏捷＋躲藏（潛行）檢定，對抗目標感知＋調查（偵查）；勝出則目標對本次攻擊措手不及",
+          "note": "相當於稱號等級的措手不及效果",
+          "ref": "p36–p40"
+        },
+        {
+          "name": "目標鎖定",
+          "level": "D",
+          "price": "D+1000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": "對目標使用標記能力後，凡在標記持續期間，對該目標的攻擊與對抗檢定獲得傳奇沉着＋傳奇決心表現加值",
+          "note": null,
+          "ref": "p41–p44"
+        },
+        {
+          "name": "偷襲高手",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": "購買時在近戰白刃與近戰肉搏中擇一（不可改）；用該方式攻擊措手不及目標時可用敏捷代替力量作關鍵屬性",
+          "note": null,
+          "ref": "p46–p49"
+        },
+        {
+          "name": "暗影遁行",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "迅捷動作",
+          "cost": "無",
+          "range": "無",
+          "area": "無",
+          "target": "自身",
+          "duration": "立即",
+          "text": "無",
+          "effect": "近戰攻擊成功命中後，立即發動本能力潛行，並立刻移動不超過基礎移動速度的距離",
+          "note": null,
+          "ref": "p50–p59"
+        },
+        {
+          "name": "迷蹤步伐",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": "在潛行狀態下受攻擊時，該次攻擊防禦獲得潛行檢定成功數一半的環境加值",
+          "note": null,
+          "ref": "p60–p63"
+        },
+        {
+          "name": "盜賊的浪漫/刺客的宣言",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "整輪動作",
+          "cost": null,
+          "range": "見下",
+          "area": "無",
+          "target": "一個目標/物品",
+          "duration": "見下",
+          "text": null,
+          "effect": "需先指定具體物品或目標並於 24 至 48 小時內行動；符合時間後相關檢定加骰＋1（上限 8加骰）；成功回復全部意志力，失敗失去加骰一場影片",
+          "note": "標記能力；不得中途改目標",
+          "ref": "p64–p76"
+        },
+        {
+          "name": "風住塵香花已盡",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "反射動作",
+          "cost": "1點意志力",
+          "range": "無",
+          "area": "無",
+          "target": "自身",
+          "duration": "立即",
+          "text": "移形換影。",
+          "effect": "受到攻擊後（不論傷害）進入隱形狀態 1 輪（C級特異本質反偵測），並可移動不超過傳奇敏捷×5 米",
+          "note": null,
+          "ref": "p77–p86"
+        },
+        {
+          "name": "湮甲",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "1點意志力",
+          "range": "觸及",
+          "area": "無",
+          "target": "一個目標",
+          "duration": "立即",
+          "text": "護甲都是紙。",
+          "effect": "近戰白刃攻擊獲 B 級接觸攻擊、8DP 招式加值與 4 點【破甲】",
+          "note": "研發：21XP 得「狼心」",
+          "ref": "p87–p97"
+        },
+        {
+          "name": "擾亂",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": "發動奇襲後，目標格擋／閃避／基礎防禦依序降低奇襲檢定成功數，總和為 0 仍視為措手不及供某些能力發動",
+          "note": "此措手不及不使目標陷入措手不及",
+          "ref": "p99–p104",
+          "prerequisite": "奇襲"
+        },
+        {
+          "name": "窒息之刃",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": null,
+          "range": "觸及",
+          "area": "無",
+          "target": "一個目標",
+          "duration": "立即",
+          "text": null,
+          "effect": "近戰白刃攻擊造成傷害後，目標以傷害值為 DC 意志豁免；依失敗程度下輪失去迅捷／移動／標準動作",
+          "note": null,
+          "ref": "p105–p115"
+        },
+        {
+          "name": "一擊",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": null,
+          "range": "觸及",
+          "area": "無",
+          "target": "一個目標",
+          "duration": "立即",
+          "text": "刺客的極致就是一擊致命。",
+          "effect": "每場景一次，太陽穴特定部位攻擊；目標以本次傷害值為 DC 強韌，失敗立刻死亡（A級即死）；免疫特定部位則不受即死",
+          "note": null,
+          "ref": "p116–p125"
+        },
+        {
+          "name": "瞬殺",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "一個目標",
+          "duration": "立即",
+          "text": "你自信滿滿的發動了必殺的一擊，只有最強大的對手纔有可能在這種攻擊中倖免，對你來說，你的第一次攻擊往往也將是這場戰鬥的最後一擊。",
+          "effect": "僅能對無法定位你的目標施展；每場景一次，近戰白刃攻擊，該次為致命攻擊",
+          "note": null,
+          "ref": "p126–p136"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

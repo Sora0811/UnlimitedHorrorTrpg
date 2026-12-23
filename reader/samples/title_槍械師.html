@@ -1,0 +1,252 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>槍械師 — UHTRPG 資源</title>
+<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "title_槍械師", "type": "稱號", "name": "槍械師", "source": "資源/稱號/遠程類/槍械師", "essence": "科技本質", "prerequisite": "需求槍械技能等級4，並擁有最少3個專業，專長：狙擊大師、火力手、雙槍射擊與重甲大師1級以上。", "oncePrice": null, "summary": "", "sections": [{"kind": "prose", "title": "全頁特殊規則", "text": "本稱號下提及的“重武器”是指所有體積達到3以上的槍械武器以及發射類武器。載具和器械上的武器只要符合條件並且能夠手動操作，通常都算作重武器，例如坦克上的機槍或的軌道炮，具體可由ST裁定。"}, {"kind": "levels", "title": "主體等級", "rows": [{"level": "D", "label": "", "price": "D+1000", "pool": null, "trees": ["開啓 D 級槍械師技能樹"], "traits": [{"name": "重武器專攻", "rank": "三特性"}, {"name": "槍械專精", "rank": "無"}, {"name": "重武器精準", "rank": "無"}], "special": "由於沒有能量池，額外獲得 1 個特性。", "text": "每當被捲入肉搏戰時，槍械師們總會用貿然衝向自己的笨蛋給觀衆們上一堂生動的實驗課：六千五百磅重的火炮砸在人身上的威力絕不比一把刺刀差。這只是許多槍械師拔出武器時的習慣動作，但是經常被認爲是一種惡毒的攻擊。"}, {"level": "C", "label": "", "price": "C+2000", "pool": null, "trees": ["開啓 C 級槍械師技能樹"], "traits": [{"name": "重武器專精", "rank": "三特性"}, {"name": "重武器嫺熟", "rank": "無"}], "special": "無。", "text": "要塞不僅意味着最強的防禦力，還意味着最強勁的火力。"}]}, {"kind": "features", "title": "特性詳述", "items": [{"name": "重武器專攻", "level": "D", "rank": "三特性", "text": "當你持用重武器時，其武器傷害與【破甲】分別提升3點。", "ref": "p7"}, {"name": "槍械專精", "level": "D", "rank": "無", "text": "你的槍械技能提升1級，最高到5級。", "ref": "p7"}, {"name": "重武器精準", "level": "D", "rank": "無", "text": "當你使用重武器進行遠程槍械攻擊時，若受到任何帶有[目標體積每比X小Y點就要承受Z點減值]及類似描述的效果所影響，你可以忽略等同於自身槍械技能等級一半的該類減值。", "ref": "p7"}, {"name": "重武器專精", "level": "C", "rank": "三特性", "text": "當你持用重武器時，其武器傷害再提升4點，並獲得【火力壓制】【眩暈】與【貫穿】特性。", "ref": "p11、p14"}, {"name": "重武器嫺熟", "level": "C", "rank": "無", "text": "如何使用一把大槍轟翻對手？首先你需要把它亮出來。\n這表現爲只要重武器不是被置於難以收取的位置（如上了十把大鎖的箱子裏），你便只需要花費1個自由動作就可取出或收起最多2把重武器。", "ref": "p11、p15"}]}, {"kind": "skills", "title": "技能", "branch": null, "items": [{"name": "重武器拔擊", "level": "D", "price": "D+500", "branch": null, "action": "迅捷動作", "cost": "無", "range": "觸及", "area": "無", "target": "一個目標", "duration": "立即", "text": "每當被捲入肉搏戰時，槍械師們總會用貿然衝向自己的笨蛋給觀衆們上一堂生動的實驗課：六千五百磅重的火炮砸在人身上的威力絕不比一把刺刀差。這只是許多槍械師拔出武器時的習慣動作，但是經常被認爲是一種惡毒的攻擊。", "effect": "被動效果：你能夠將重武器作爲分類爲“長棍”，武器傷害3L，能夠造成鈍擊嚴重傷害的白刃武器使用。 每輪1次，當你拔出一把重武器時，你可以用迅捷動作施展本招式，隨後使用該武器對目標進行一次近戰白刃攻擊，該次攻擊不會造成傷害，但目標需要通過1個DC爲你該次檢定成功數的強韌檢定，若其檢定未通過則會被擊退差值*1米。", "note": "研發：支付12XP進行研發，隨後你在施展本招式時可以宣言將目標朝空中垂直擊退，若你這麼做則每將目標擊退1米便能使目標失去1點基礎防禦，目標最多因此失去8點基礎防禦，持續1輪。", "ref": "p18–p29"}, {"name": "軍火商", "level": "D", "price": "D+500分", "branch": null, "action": "被動", "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": "黑客帝國1里尼奧掀開風衣的鏡頭看過了嗎？那個不行，完全不行。", "effect": "僅在判斷物品攜帶狀況時，你攜帶的所有重武器體積值視爲原本的一半，向下取整，至少爲1。 這意味着槍械師能夠從夾克衫裏抽出狙擊步槍，將40毫米機關炮藏在大衣之下――並且不只一把。", "note": null, "ref": "p30–p35"}, {"name": "人形地堡", "level": "D", "price": "D+500分", "branch": null, "action": "移動動作", "cost": "無", "range": "無", "area": "無", "target": "自身", "duration": "見下", "text": "你知道如何最有效的利用環境爲自己取得優勢，當你站定時，你就是一個地堡般穩定而又難以攻陷的火力平臺。", "effect": "只要腳踏實地（包括置身於大型飛行器內和海洋上，以站穩爲準），你便可以花費1個移動動作進入“站定”狀態，在該狀態下，你在會擊倒或強制你移動的效果的對抗與豁免檢定上，以及防禦上分別獲得4點掩蔽加值。 該效果持續至你進行移動，被強制移動或倒地爲止。", "note": null, "ref": "p36–p47", "prerequisite": "專長：重甲大師2級以上"}, {"name": "豪腕", "level": "D", "price": "D+500分", "branch": null, "action": "被動", "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": "槍械師長手的原因就是爲了持槍。", "effect": "在判斷你持用重武器的力量需求時，你的力量視爲比原本高4點。 此外，只要你的力量達到了重武器力量需求的1.5倍，你便可以無視雙槍射擊專長對武器體積的要求來使用重武器應用該專長。", "note": null, "ref": "p48–p53"}, {"name": "一人小組", "level": "D", "price": "500分（升級 D+500／C+1000／B+2000）", "branch": null, "action": "被動", "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": "你一個人就能編成火力支援小組，平常需要兩個人共同攜行，用沙袋固定才能開火的重武器，你可以提在手中自如使用。如果每個師團的炮兵連都是這樣的傢伙，想必國家的軍事開銷會節省許多。", "effect": "當你持用重武器時，其獲得【支架】特性，並且始終視爲處於架設狀態。", "note": "升級：支付D+500將本能力升級爲“一人小組”，獲得以下能力：僅在操作必須多人合作使用的重武器時，你每輪獲得一個額外的整輪動作，這些動作僅能用於對重武器的裝填、校準及復位調整類行爲。 ／ 升級：支付C+1000將本能力升級爲“一人連隊”，隨後“一人小組”提供的額外整輪動作再增加3個。 ／ 升級：支付B+2000將“一人連隊”升級爲“一人軍團”，隨後在“一人連隊”能力基礎上提供整輪動作再額外增加9個。", "ref": "p54–p62", "prerequisite": "掌握豪腕"}, {"name": "彈藥專家", "level": "D", "price": "D+1000分", "branch": null, "action": "被動", "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": "只有外行人才僅僅看重槍械，子彈的力量一樣重要。", "effect": "你可以無視因使用特種彈藥而帶來的器械減值、武器傷害降低與【破甲】降低效果，但每項分別只能無視4點。", "note": null, "ref": "p63–p67"}, {"name": "人形要塞", "level": "C", "price": "C+1000分", "branch": null, "action": "被動", "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": "要塞不僅意味着最強的防禦力，還意味着最強勁的火力。", "effect": "“站定”狀態提供的掩蔽加值再增加4點，並且在該狀態下，你持用的重武器只要沒有射擊間隔或者其只能單發，則其速射等級便提升2級（單發－短點射－長點射－連射）。", "note": null, "ref": "p69–p74", "prerequisite": "人形地堡"}, {"name": "強制重武器拔擊", "level": "C", "price": "C+2000", "branch": null, "action": "反射動作", "cost": "無", "range": "觸及", "area": "無", "target": "一個目標", "duration": "立即", "text": "無", "effect": "當你受到攻擊且攻擊放位於你觸及範圍內，又或是任意單位進入你的觸及範圍時，你可以花費反射動作拔出一把重武器並對該目標施展一次“重武器拔擊”，該次行動視作在目標攻擊之前，但不會打斷對方的動作（這意味着如果你在對方移動過程中施展本能力，則只要對方在被擊退後仍有足夠的移動距離，其還是可以繼續進行移動），如果對方在攻擊時因此被你擊退至無法觸及你的距離，則視同你與被攻擊者移出了對方的攻擊範圍。", "note": null, "ref": "p75–p85", "prerequisite": "重武器拔擊"}]}], "notes": []}</script>
+<style>
+:root{--ink:#1c1916;--muted:#6b6258;--paper:#f7f1e5;--card:#fffdf7;--line:#d9cfbc;--accent:#8c2f21;--gold:#b8862b;--blue:#2f5d7c;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif TC","Source Han Serif TC","Songti TC","Microsoft JhengHei",serif;line-height:1.85;font-size:16.5px;background-image:radial-gradient(rgba(140,47,33,.03) 1px,transparent 1px);background-size:6px 6px}
+main{max-width:880px;margin:0 auto;padding:48px 28px 90px}
+header.kicker{letter-spacing:.35em;font-size:.78rem;color:var(--accent);text-transform:uppercase;margin-bottom:6px}
+h1{font-size:2.5rem;line-height:1.25;margin:0 0 10px;letter-spacing:.04em}
+h1::after{content:"";display:block;width:72px;height:3px;background:var(--accent);margin-top:14px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 6px;font-size:.92rem;color:var(--muted)}
+.meta b{color:var(--ink);font-weight:600;margin-right:6px}
+.summary{margin:18px 0 8px;padding:16px 20px;border-left:3px solid var(--gold);background:linear-gradient(90deg,rgba(184,134,43,.08),transparent 70%)}
+.summary p{margin:.45em 0}
+nav.toc{margin:26px 0 8px;font-size:.88rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 16px}
+nav.toc a{color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--line)}
+section.block{margin:46px 0 0}
+h2{font-size:1.45rem;letter-spacing:.08em;margin:0 0 16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h2::before{content:"◆";color:var(--accent);font-size:.7em;margin-right:10px;vertical-align:middle}
+.levels{display:flex;flex-direction:column;gap:14px}
+.level-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px 22px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.lv-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.lv-badge{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;padding:0 10px;border-radius:50%;background:var(--accent);color:#fff;font-size:1.05rem;letter-spacing:.02em;font-weight:700}
+.lv-label{font-size:1.12rem;font-weight:700;letter-spacing:.03em}
+.price{margin-left:auto;font-family:Georgia,"Times New Roman",serif;font-size:1rem;font-weight:700;color:var(--accent);background:#fbf1df;border:1px solid #e8d3a9;border-radius:999px;padding:2px 14px;white-space:nowrap}
+.lv-branch{font-size:.85rem;color:var(--muted);margin-top:4px}
+.marks{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
+.mark{font-size:.86rem;padding:2px 10px;border-radius:3px;background:#edf2f4;border:1px solid #cfdde3;color:var(--blue)}
+.mark.tree{background:#eef5ee;border-color:#cfdfcf;color:#3b5a38}
+ul.traits{margin:10px 0 2px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+ul.traits li{font-weight:600}
+.rank{display:inline-block;font-size:.74rem;font-weight:600;color:var(--accent);border:1px solid #dcb2a8;background:#fbeeea;border-radius:3px;padding:0 7px;margin-left:8px;vertical-align:1px}
+.special,.lv-text{margin:10px 0 0;font-size:.95rem}
+.features{display:flex;flex-direction:column;gap:16px}
+.feature h3{margin:0 0 6px;font-size:1.08rem;letter-spacing:.02em}
+.lv-mini{display:inline-block;font-size:.74rem;color:#fff;background:var(--accent);border-radius:3px;padding:0 7px;margin-right:8px;vertical-align:1px;font-weight:400}
+.ref{float:right;font-size:.74rem;color:#a59a8b;font-weight:400;font-family:Georgia,serif;letter-spacing:.02em}
+.ftext p{margin:.35em 0}
+.branch-h{margin:26px 0 6px;font-size:1.12rem;letter-spacing:.06em;color:var(--accent);border-left:4px solid var(--accent);padding-left:10px}
+.skill-lv{font-size:.82rem;letter-spacing:.25em;color:var(--muted);margin:16px 0 6px;border-bottom:1px dashed var(--line);padding-bottom:3px}
+.skills{display:flex;flex-direction:column;gap:10px}
+.skill{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px;padding:10px 16px}
+.skill h4{margin:0 0 4px;font-size:1.03rem;letter-spacing:.02em}
+.skill h4 .price{font-size:.82rem;padding:0 10px;margin-left:10px;vertical-align:1px}
+.smeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.84rem;color:var(--muted);margin:2px 0 4px}
+.smeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.skill p{margin:.3em 0;font-size:.95rem}
+.effect{margin:.2em 0}
+.snote{color:var(--muted);font-size:.86rem}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:.92rem}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f0e6d2;letter-spacing:.05em}
+.prose p{margin:.5em 0}
+footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+@media print{body{background:#fff}main{padding:0}.level-card,.skill,.feature{break-inside:avoid}}
+@media (max-width:620px){h1{font-size:2rem}main{padding:28px 16px 60px}.price{margin-left:0}}
+.trait-blocks{margin-top:12px;border-top:1px dashed var(--line);padding-top:8px;display:flex;flex-direction:column;gap:10px}
+.tb-name{font-weight:700;font-size:1.02rem;letter-spacing:.01em}
+.tb-text{margin-top:2px;font-size:.95rem}
+.tb-text p{margin:.3em 0}
+.copy{margin-left:auto;font-size:.78rem;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:4px;padding:3px 10px;font-family:inherit;line-height:1.6}
+.copy:hover{border-color:var(--accent);color:var(--accent)}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#1c1916;color:#fff;padding:8px 18px;border-radius:4px;font-size:.85rem;opacity:0;transition:opacity .2s;pointer-events:none;z-index:99}
+.toast.show{opacity:.92}
+@media print{.copy{display:none}}
+.parent-link{font-size:.85rem;color:var(--muted);margin:0 0 6px}
+.parent-link a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,47,33,.3)}
+.rel-pill{display:inline-block;font-size:.72rem;border:1px solid #dcb2a8;background:#fbeeea;color:var(--accent);border-radius:3px;padding:0 7px;margin-left:6px}
+.children{display:flex;flex-direction:column;gap:8px}
+.child-card{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px;padding:9px 14px;color:var(--ink);text-decoration:none}
+.child-card:hover{border-color:var(--accent);background:#fff}
+.child-name{font-weight:700;font-size:1.02rem}
+.child-go{margin-left:auto;font-size:.8rem;color:var(--muted)}
+.child-card .ref{float:none;margin-left:auto}
+.trait-children{margin-top:5px;font-size:.86rem}
+.trait-children a.child-link{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,47,33,.35);padding-bottom:1px}
+.trait-children a.child-link:hover{border-bottom-color:var(--accent)}
+.tb-choice p{margin:.28em 0}
+.tb-choice.chosen{background:#fbf1df;border-left:3px solid var(--gold);padding:4px 10px;border-radius:3px;margin-top:4px}
+.opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
+.opt-rule{font-size:.86rem;color:var(--muted);background:#fff;border-left:3px solid var(--line);padding:6px 12px;margin:0 0 10px}
+.opt-hint{font-size:.82rem;color:var(--muted);margin:0 0 6px}
+.opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
+.opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
+.opt-choice:hover{border-color:var(--accent)}
+.opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
+.opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
+.opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
+.options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
+.tb-choice:empty{display:none}
+</style></head><body><main>
+<header><div class="kicker">稱號</div>
+<h1>槍械師</h1>
+<div class="meta"><span><b>本質</b>科技本質</span><span><b>前提</b>需求槍械技能等級4，並擁有最少3個專業，專長：狙擊大師、火力手、雙槍射擊與重甲大師1級以上。</span></div>
+</header>
+<nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">技能</a></nav>
+<section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>本稱號下提及的“重武器”是指所有體積達到3以上的槍械武器以及發射類武器。載具和器械上的武器只要符合條件並且能夠手動操作，通常都算作重武器，例如坦克上的機槍或的軌道炮，具體可由ST裁定。</p></div></section>
+<section id="s1" id="sec-6694830542492338619" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card">
+<div class="lv-head"><span class="lv-badge">D</span>
+<span class="price">D+1000</span>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
+<div class="marks"><span class="mark tree">技能樹：開啓 D 級槍械師技能樹</span></div>
+<div class="trait-blocks">
+<div class="tb" data-trait="重武器專攻" data-level="D">
+<div class="tb-name">重武器專攻<span class="rank">三特性</span></div>
+<div class="tb-text"><p>當你持用重武器時，其武器傷害與【破甲】分別提升3點。</p></div>
+<div class="tb-choice" data-choice-level="D" data-trait="重武器專攻"></div>
+
+</div>
+<div class="tb" data-trait="槍械專精" data-level="D">
+<div class="tb-name">槍械專精</div>
+<div class="tb-text"><p>你的槍械技能提升1級，最高到5級。</p></div>
+<div class="tb-choice" data-choice-level="D" data-trait="槍械專精"></div>
+
+</div>
+<div class="tb" data-trait="重武器精準" data-level="D">
+<div class="tb-name">重武器精準</div>
+<div class="tb-text"><p>當你使用重武器進行遠程槍械攻擊時，若受到任何帶有[目標體積每比X小Y點就要承受Z點減值]及類似描述的效果所影響，你可以忽略等同於自身槍械技能等級一半的該類減值。</p></div>
+<div class="tb-choice" data-choice-level="D" data-trait="重武器精準"></div>
+
+</div>
+</div>
+<p class="special"><b>特殊：</b>由於沒有能量池，額外獲得 1 個特性。</p>
+<div class="lv-text"><p>每當被捲入肉搏戰時，槍械師們總會用貿然衝向自己的笨蛋給觀衆們上一堂生動的實驗課：六千五百磅重的火炮砸在人身上的威力絕不比一把刺刀差。這只是許多槍械師拔出武器時的習慣動作，但是經常被認爲是一種惡毒的攻擊。</p></div>
+</article>
+<article class="level-card">
+<div class="lv-head"><span class="lv-badge">C</span>
+<span class="price">C+2000</span>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
+<div class="marks"><span class="mark tree">技能樹：開啓 C 級槍械師技能樹</span></div>
+<div class="trait-blocks">
+<div class="tb" data-trait="重武器專精" data-level="C">
+<div class="tb-name">重武器專精<span class="rank">三特性</span></div>
+<div class="tb-text"><p>當你持用重武器時，其武器傷害再提升4點，並獲得【火力壓制】【眩暈】與【貫穿】特性。</p></div>
+<div class="tb-choice" data-choice-level="C" data-trait="重武器專精"></div>
+
+</div>
+<div class="tb" data-trait="重武器嫺熟" data-level="C">
+<div class="tb-name">重武器嫺熟</div>
+<div class="tb-text"><p>如何使用一把大槍轟翻對手？首先你需要把它亮出來。</p><p>這表現爲只要重武器不是被置於難以收取的位置（如上了十把大鎖的箱子裏），你便只需要花費1個自由動作就可取出或收起最多2把重武器。</p></div>
+<div class="tb-choice" data-choice-level="C" data-trait="重武器嫺熟"></div>
+
+</div>
+</div>
+<p class="special"><b>特殊：</b>無。</p>
+<div class="lv-text"><p>要塞不僅意味着最強的防禦力，還意味着最強勁的火力。</p></div>
+</article>
+</div></section>
+<section id="s3" class="block"><h2>技能</h2>
+<div class="skill-branch" data-branch="">
+<div class="skill-lv">D</div>
+<div class="skills">
+<article class="skill" data-branch="">
+<h4>重武器拔擊<span class="price">D+500</span></h4>
+<div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>無</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
+<p>每當被捲入肉搏戰時，槍械師們總會用貿然衝向自己的笨蛋給觀衆們上一堂生動的實驗課：六千五百磅重的火炮砸在人身上的威力絕不比一把刺刀差。這只是許多槍械師拔出武器時的習慣動作，但是經常被認爲是一種惡毒的攻擊。</p><div class="effect"><p>被動效果：你能夠將重武器作爲分類爲“長棍”，武器傷害3L，能夠造成鈍擊嚴重傷害的白刃武器使用。 每輪1次，當你拔出一把重武器時，你可以用迅捷動作施展本招式，隨後使用該武器對目標進行一次近戰白刃攻擊，該次攻擊不會造成傷害，但目標需要通過1個DC爲你該次檢定成功數的強韌檢定，若其檢定未通過則會被擊退差值*1米。</p></div>
+<p class="snote">研發：支付12XP進行研發，隨後你在施展本招式時可以宣言將目標朝空中垂直擊退，若你這麼做則每將目標擊退1米便能使目標失去1點基礎防禦，目標最多因此失去8點基礎防禦，持續1輪。</p>
+</article>
+<article class="skill" data-branch="">
+<h4>軍火商<span class="price">D+500分</span></h4>
+<div class="smeta"><span><b>動作</b>被動</span></div>
+<p>黑客帝國1里尼奧掀開風衣的鏡頭看過了嗎？那個不行，完全不行。</p><div class="effect"><p>僅在判斷物品攜帶狀況時，你攜帶的所有重武器體積值視爲原本的一半，向下取整，至少爲1。 這意味着槍械師能夠從夾克衫裏抽出狙擊步槍，將40毫米機關炮藏在大衣之下――並且不只一把。</p></div>
+</article>
+<article class="skill" data-branch="">
+<h4>人形地堡<span class="price">D+500分</span></h4>
+<div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>見下</span></div>
+<p>你知道如何最有效的利用環境爲自己取得優勢，當你站定時，你就是一個地堡般穩定而又難以攻陷的火力平臺。</p><div class="effect"><p>只要腳踏實地（包括置身於大型飛行器內和海洋上，以站穩爲準），你便可以花費1個移動動作進入“站定”狀態，在該狀態下，你在會擊倒或強制你移動的效果的對抗與豁免檢定上，以及防禦上分別獲得4點掩蔽加值。 該效果持續至你進行移動，被強制移動或倒地爲止。</p></div>
+</article>
+<article class="skill" data-branch="">
+<h4>豪腕<span class="price">D+500分</span></h4>
+<div class="smeta"><span><b>動作</b>被動</span></div>
+<p>槍械師長手的原因就是爲了持槍。</p><div class="effect"><p>在判斷你持用重武器的力量需求時，你的力量視爲比原本高4點。 此外，只要你的力量達到了重武器力量需求的1.5倍，你便可以無視雙槍射擊專長對武器體積的要求來使用重武器應用該專長。</p></div>
+</article>
+<article class="skill" data-branch="">
+<h4>一人小組<span class="price">500分（升級 D+500／C+1000／B+2000）</span></h4>
+<div class="smeta"><span><b>動作</b>被動</span></div>
+<p>你一個人就能編成火力支援小組，平常需要兩個人共同攜行，用沙袋固定才能開火的重武器，你可以提在手中自如使用。如果每個師團的炮兵連都是這樣的傢伙，想必國家的軍事開銷會節省許多。</p><div class="effect"><p>當你持用重武器時，其獲得【支架】特性，並且始終視爲處於架設狀態。</p></div>
+<p class="snote">升級：支付D+500將本能力升級爲“一人小組”，獲得以下能力：僅在操作必須多人合作使用的重武器時，你每輪獲得一個額外的整輪動作，這些動作僅能用於對重武器的裝填、校準及復位調整類行爲。 ／ 升級：支付C+1000將本能力升級爲“一人連隊”，隨後“一人小組”提供的額外整輪動作再增加3個。 ／ 升級：支付B+2000將“一人連隊”升級爲“一人軍團”，隨後在“一人連隊”能力基礎上提供整輪動作再額外增加9個。</p>
+</article>
+<article class="skill" data-branch="">
+<h4>彈藥專家<span class="price">D+1000分</span></h4>
+<div class="smeta"><span><b>動作</b>被動</span></div>
+<p>只有外行人才僅僅看重槍械，子彈的力量一樣重要。</p><div class="effect"><p>你可以無視因使用特種彈藥而帶來的器械減值、武器傷害降低與【破甲】降低效果，但每項分別只能無視4點。</p></div>
+</article>
+</div>
+<div class="skill-lv">C</div>
+<div class="skills">
+<article class="skill" data-branch="">
+<h4>人形要塞<span class="price">C+1000分</span></h4>
+<div class="smeta"><span><b>動作</b>被動</span></div>
+<p>要塞不僅意味着最強的防禦力，還意味着最強勁的火力。</p><div class="effect"><p>“站定”狀態提供的掩蔽加值再增加4點，並且在該狀態下，你持用的重武器只要沒有射擊間隔或者其只能單發，則其速射等級便提升2級（單發－短點射－長點射－連射）。</p></div>
+</article>
+<article class="skill" data-branch="">
+<h4>強制重武器拔擊<span class="price">C+2000</span></h4>
+<div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>無</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
+<p>無</p><div class="effect"><p>當你受到攻擊且攻擊放位於你觸及範圍內，又或是任意單位進入你的觸及範圍時，你可以花費反射動作拔出一把重武器並對該目標施展一次“重武器拔擊”，該次行動視作在目標攻擊之前，但不會打斷對方的動作（這意味着如果你在對方移動過程中施展本能力，則只要對方在被擊退後仍有足夠的移動距離，其還是可以繼續進行移動），如果對方在攻擊時因此被你擊退至無法觸及你的距離，則視同你與被攻擊者移出了對方的攻擊範圍。</p></div>
+</article>
+</div>
+</div>
+</section>
+<footer><span>來源：資源/稱號/遠程類/槍械師</span><span>UHTRPG 資源資料 v1</span></footer>
+</main><div id="toast" class="toast"></div>
+<script>
+function copyCard(btn){
+  var card = btn.closest('.level-card');
+  var clone = card.cloneNode(true);
+  clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+  var text = clone.innerText.replace(/\n{3,}/g, '\n\n').trim();
+  function done(){ var t = document.getElementById('toast'); if(!t) return; t.textContent = '已複製本級內容'; t.classList.add('show'); setTimeout(function(){ t.classList.remove('show'); }, 1400); }
+  function fallback(){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(e) {} document.body.removeChild(ta); }
+  if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
+}
+</script>
+<script>
+(function(){
+  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
+  var OPT = null;
+  RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
+  if (!OPT) return;
+  function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.applyChoice = function(){
+    var ids = [];
+    document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
+    var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    document.querySelectorAll('.tb-choice').forEach(function(el){
+      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      var lv = el.getAttribute('data-choice-level');
+      if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
+      else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }
+    });
+    document.querySelectorAll('.skill-branch').forEach(function(w){
+      var br = w.getAttribute('data-branch') || '';
+      if (!styles.length || br === '' || br === '共通') { w.style.display = ''; }
+      else { w.style.display = styles.some(function(o){ return o.name === br; }) ? '' : 'none'; }
+    });
+    var st = document.getElementById('opt-status');
+    if (st) st.textContent = styles.length ? ('目前顯示：' + styles.map(function(o){ return o.name; }).join('、') + '（已選 ' + styles.length + ' 種；僅預覽，不代表規則並存）') : '目前顯示：全部（自由預覽）';
+  };
+  window.clearChoice = function(){
+    document.querySelectorAll('input[name="uhtrpg-option"]').forEach(function(cb){ cb.checked = false; });
+    window.applyChoice();
+  };
+})();
+</script>
+</body></html>

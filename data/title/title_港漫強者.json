@@ -1,0 +1,741 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_港漫強者",
+  "type": "稱號",
+  "name": "港漫強者",
+  "source": "資源/稱號/戰士類/港漫強者",
+  "essence": "特異本質",
+  "prerequisite": "肉搏技能等級3以上、白刃技能等級3以上，運動技能等級3以上，威嚇技能等級1以上，並且在白刃技能以及肉搏技能上擁有一個專業，習得一種D級以上的能力，該技能必須要求以內力、氣、鬥氣、龍氣、劍氣、電磁力之一進行推動。",
+  "oncePrice": null,
+  "summary": "在港漫當中，永遠活躍着那麼一羣人：\n他們擁有常人無法企及的力量，思考模式更是有着區別的差異；他們從來不會估計尋常人等的眼光，只有足夠“強”的生物才能獲得他們的認同；戰鬥對於他們來說就如呼吸一般重要，將強大的對手轟敗便讓他們感到無上喜悅；他們遇強則強，就算老天爺擋在他們面前，他們也只會用一雙鐵拳悍・然・逆・天。\n――這羣傢伙或許有着各式各樣的綽號與異名。\n但如果要用一個詞語來概括這類人，那麼便是――強者！\n雖然港漫裏強者的力量來源稀奇古怪，從古武乃至生化病毒，不過發展到最後都會莫名其妙的演變成武學招式對轟。",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "D",
+          "label": "初武・萬里長城平地起",
+          "price": "D+1000",
+          "pool": null,
+          "trees": [
+            "開啓D級港漫強者技能樹"
+          ],
+          "traits": [
+            {
+              "name": "強者威嚴",
+              "rank": "雙特性"
+            },
+            {
+              "name": "武者之心",
+              "rank": "無"
+            },
+            {
+              "name": "超凡入聖",
+              "rank": "雙特性"
+            }
+          ],
+          "special": "由於沒有能量池，額外獲得一個特性",
+          "text": "內功有成的武者，即使是隨處可見的飛花落葉在他們手中也會變成可怕的兇器，這是因爲他們將自己的能量加持在物體上，暫時性的改變其性質。通過這種技巧的加持，薄軟的紙張能夠斬肉切骨，輕薄的布匹可以抵擋掃射的子彈！"
+        },
+        {
+          "level": "C",
+          "label": "低武・武林中人",
+          "price": "C+2000",
+          "pool": null,
+          "trees": [
+            "開啓港漫強者C級技能樹"
+          ],
+          "traits": [
+            {
+              "name": "強者之心",
+              "rank": "無"
+            },
+            {
+              "name": "超聖入神",
+              "rank": "雙特性"
+            },
+            {
+              "name": "強者威嚴",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": "如果在金庸筆下的武俠世界中，你大概可以混個小有名氣的綽號了。但是不要得意忘形，少林掃地僧武當張真人天山童姥或是石破天都可以輕鬆戰翻上百個你。"
+        },
+        {
+          "level": "B",
+          "label": "中武・高手",
+          "price": "B+4000",
+          "pool": null,
+          "trees": [
+            "開啓港漫強者B級技能樹"
+          ],
+          "traits": [
+            {
+              "name": "提升-強者之心",
+              "rank": "雙特性"
+            },
+            {
+              "name": "超神入化",
+              "rank": "無"
+            },
+            {
+              "name": "不寒而慄",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": null
+        },
+        {
+          "level": "A",
+          "label": "高武・破碎虛空",
+          "price": "A+8000",
+          "pool": null,
+          "trees": [
+            "開啓港漫強者A級技能樹"
+          ],
+          "traits": [
+            {
+              "name": "提升-強者之心",
+              "rank": "無"
+            },
+            {
+              "name": "超化還虛",
+              "rank": "三特性"
+            }
+          ],
+          "special": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "kind": "features",
+      "title": "特性詳述",
+      "items": [
+        {
+          "name": "強者威嚴",
+          "level": "D",
+          "rank": "雙特性",
+          "text": "你的脅迫等級提升一級（最高到4），你可以自由控制威嚇（力量/風度+脅迫）的幅度，這意味着你在威嚇中可以進行留手規則。並且，現在你的威嚇是一種自由的流露，這並不是你對別人進行了威嚇，而是強者氣勢所帶來的效果，所以不會因威嚇失敗帶來負面效果。",
+          "ref": "p13、p17"
+        },
+        {
+          "name": "武者之心",
+          "level": "D",
+          "rank": "無",
+          "text": "不屈！不泣！不退！不悔！不降！不敗！身爲一名武者，你必須要有身爲強者的自信和自傲。如果前面是山，便轟穿那山；如果前面是海，就焚盡那海；如果前面是天，那・便・逆・天！你的意志值獲得增加，數值爲稱號的等級（D1～A4）。\n但同時，你不可以做出以下有辱你武者身份的行爲。\n・在一場對你發起的挑戰中逃離或投降（意外狀況中斷不算，另外你也可以拒絕挑戰――只要理由ST認可）\n・在一對一的對決中主動投降或逃離（切磋或者交流練手不算，和對手有着絕對實力差距的也不算――那叫找死）\n・面對你應對範圍內的困境或是挑戰，選擇逃避。\n如果你違反了以上中的任何一條，你都會喪失掉武者之心帶來的一切好處（包括後面XX之心繫列）。只有達成以下條件，則會恢復“武者之心”帶來的一切好處（包括後面XX之心繫列）。\n・擊敗向你發起挑戰的傢伙。如果目標已經不在，必須擊敗一名和他同一水準的強者。\n・找到那名敵人，在一對一的戰鬥中擊敗他――就算對方要羣毆你，你也只能靠自己來迎戰。\n・主動去迎接相同或者類似的挑戰與困境，並且通過",
+          "ref": "p13、p18"
+        },
+        {
+          "name": "超凡入聖",
+          "level": "D",
+          "rank": "雙特性",
+          "text": "身爲一名靠身體喫飯的武力測人士，強悍的肉體是一切的根本。在運行在你體內的能量和每日的鍛鍊緩慢的強化着你的肉體。你的天生防禦和天生武器傷害獲得了稱號等級（D1～A4）的永久提升，你現在的天生武器可以造成嚴重傷害。",
+          "ref": "p13、p27"
+        },
+        {
+          "name": "強者之心",
+          "level": "C",
+          "rank": "無",
+          "text": "他強由他強，清風撫山岡――你的戰意熾烈如火，你的心智如鋼似鐵，想要讓你的精神有所動搖簡直就是癡心妄想。現在，你的意志檢定獲得【9加骰】。",
+          "ref": "p30、p33"
+        },
+        {
+          "name": "超聖入神",
+          "level": "C",
+          "rank": "雙特性",
+          "text": "你的肉體因爲長久鍛鍊，已經可以媲美鎧甲，獲得【防彈】特性，以【破甲】擊破你的天生防禦，即可破除你的【防彈】效果。此外，對於“戰鬥”的敏感已經刻入了你的本能，你的基礎防禦獲得同等於白刃技能等級以及肉搏技能等級帶來的附加成功數之和的修行加值。此外，你可以忽視【高速2】，本稱號B級時改成【高速5】，本稱號A級時改成【高速8】",
+          "ref": "p30、p34"
+        },
+        {
+          "name": "強者威嚴",
+          "level": "C",
+          "rank": "無",
+          "text": "你的脅迫等級提升一級（最高到4），你可以自由控制威嚇（力量/風度+脅迫）的幅度，這意味着你在威嚇中可以進行留手規則。並且，現在你的威嚇是一種自由的流露，這並不是你對別人進行了威嚇，而是強者氣勢所帶來的效果，所以不會因威嚇失敗帶來負面效果。",
+          "ref": "p30、p35"
+        },
+        {
+          "name": "提升-強者之心",
+          "level": "B",
+          "rank": "雙特性",
+          "text": "他強由他強，清風撫山岡――你的戰意熾烈如火，你的心智如鋼似鐵，想要讓你的精神有所動搖簡直就是癡心妄想。現在，你的意志檢定獲得【9加骰】。",
+          "ref": "p38、p41"
+        },
+        {
+          "name": "超神入化",
+          "level": "B",
+          "rank": "無",
+          "text": "你的肉體經過能量的長久淬鍊，已經逐漸脫離凡俗的範疇，水火不侵，穢邪難入。你獲得相當於傳奇耐力/點的全能量抗力。",
+          "ref": "p38、p42"
+        },
+        {
+          "name": "不寒而慄",
+          "level": "B",
+          "rank": "無",
+          "text": "你是強者，令人不寒而慄！你獲得相當於你脅迫技能帶來的附加成功+1/點防禦附加成功。",
+          "ref": "p38、p43"
+        },
+        {
+          "name": "提升-強者之心",
+          "level": "A",
+          "rank": "無",
+          "text": "他強由他強，清風撫山岡――你的戰意熾烈如火，你的心智如鋼似鐵，想要讓你的精神有所動搖簡直就是癡心妄想。現在，你的意志檢定獲得【9加骰】。",
+          "ref": "p46、p49"
+        },
+        {
+          "name": "超化還虛",
+          "level": "A",
+          "rank": "三特性",
+          "text": "在古代，修煉有成的武者不僅體能達到了凡軀的極限，開發出的種種肉體操控技巧亦能做出許多看上去如同仙術一般的事情。因此，矇昧的人們敬畏地稱呼其爲“陸地真仙”。抵達這一境界的你，現在你獲得了以下能力\n・你免疫A級的疾病與毒素。\n・你的天生壽命提高一倍，只有在臨死前纔會開始衰老。\n・你免疫忽視惡劣環境帶來的減值，行動自如，即使在行駛在暴風雨中的顛簸小船、有着茂密植叢的森林，陡峭的山壁當中，也行動自如。不過你無法免疫惡劣環境帶來的傷害。\n港漫強者的技能若有消耗，則可以消耗的能量池爲內力、氣、鬥氣、龍氣、劍氣、電磁力之一。\n所有技能中所述的能量池，皆爲內力、氣、鬥氣、龍氣、劍氣、電磁力。",
+          "ref": "p46、p52"
+        }
+      ]
+    },
+    {
+      "kind": "skills",
+      "title": "技能",
+      "branch": null,
+      "items": [
+        {
+          "name": "加持",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "移動動作",
+          "cost": "見下",
+          "range": "無",
+          "area": "無",
+          "target": "自身",
+          "duration": "見下",
+          "text": "內功有成的武者，即使是隨處可見的飛花落葉在他們手中也會變成可怕的兇器",
+          "effect": "你學會使用體內運行的能量強化你接觸到的武器",
+          "note": null,
+          "ref": "p59–p76"
+        },
+        {
+          "name": "灌注",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "附加在一個攻擊中",
+          "cost": "1點能量",
+          "range": "無",
+          "area": "無",
+          "target": "自身",
+          "duration": "立即",
+          "text": "在攻擊的同時將能量灌注，使之製造出更多傷害",
+          "effect": "當你使用天生武器或者手持的武器進行攻擊時，該次攻擊檢定獲得4DP能量加值",
+          "note": null,
+          "ref": "p77–p87"
+        },
+        {
+          "name": "催谷",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "迅捷動作",
+          "cost": null,
+          "range": "無",
+          "area": "無",
+          "target": "自身",
+          "duration": "立即",
+          "text": "寧死不屈，百戰不撓",
+          "effect": "你可以通過催谷承受任意數量的傷害，壓榨出生理系的能量。",
+          "note": null,
+          "ref": "p88–p105"
+        },
+        {
+          "name": "鎮壓傷勢",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "移動動作",
+          "cost": null,
+          "range": "無",
+          "area": "無",
+          "target": "自身",
+          "duration": "立即",
+          "text": "在戰鬥中，你可以壓下體內的傷勢，強行繼續戰鬥。",
+          "effect": "你可以把你生命槽的受創狀態臨時降低一級",
+          "note": null,
+          "ref": "p106–p118"
+        },
+        {
+          "name": "氣勢",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "移動動作",
+          "cost": "1點意志力",
+          "range": "無",
+          "area": "無",
+          "target": "自身",
+          "duration": "意志值/輪或者解消",
+          "text": "你逐漸凝練出了屬於自己的，獨有的氣勢。",
+          "effect": "持續時間內，你的氣勢讓你的所有攻擊的攻擊檢定獲得1點附加成功",
+          "note": null,
+          "ref": "p119–p133"
+        },
+        {
+          "name": "外放",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "被動",
+          "cost": "1點能量",
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "你體內的能量可以放出體外，隔空攻擊遠處的敵人。",
+          "effect": "當你進行近戰單體攻擊時，你可以獲得射程",
+          "note": null,
+          "ref": "p134–p145"
+        },
+        {
+          "name": "神速",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "超人的肉體素質、完美的發力技巧、精密的身體協調",
+          "effect": "你每擁有3級肉搏技能以及白刃技能，則基礎移動速度增加10米",
+          "note": null,
+          "ref": "p147–p151"
+        },
+        {
+          "name": "護體",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "現在你的能量不僅僅能強化肉體，還能覆蓋在皮膚上提供物理上的防護加成。",
+          "effect": "當你的能量池未空時，你獲得9點力場防禦。",
+          "note": null,
+          "ref": "p152–p159"
+        },
+        {
+          "name": "隔山打牛",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "即使中間隔着障礙物，你也可以使用巧妙的手法",
+          "effect": "你的攻擊可以無視（攻擊檢定關鍵技能―障礙物硬度）/米厚度的障礙物",
+          "note": null,
+          "ref": "p160–p171"
+        },
+        {
+          "name": "陽勁",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "現在，你擊出的力道更勁、更霸、更有效！",
+          "effect": "當你使用消耗能量的技能進行近戰攻擊時，你可以發動本能力。",
+          "note": null,
+          "ref": "p172–p179"
+        },
+        {
+          "name": "陰勁",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "現在你擊出的能量陰柔詭異、可以無聲無息的侵入敵人的體內",
+          "effect": "當你使用消耗能量的技能進行攻擊時，你可以發動本能力。",
+          "note": null,
+          "ref": "p180–p187"
+        },
+        {
+          "name": "凌人",
+          "level": "C",
+          "price": "無（原文無價格列）",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "你的氣勢凌厲如刀。",
+          "effect": "當你開啓氣勢後，被你攻擊的目標必須和你進行一次意志對抗",
+          "note": null,
+          "ref": "p188–p196",
+          "prerequisite": "習得“氣勢”"
+        },
+        {
+          "name": "圈境",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": null,
+          "range": "無",
+          "area": "無",
+          "target": "自身",
+          "duration": "意志值/輪",
+          "text": "你調整自己的氣勢，和周遭的環境融爲一體",
+          "effect": "啓動時，你進行意志檢定",
+          "note": null,
+          "ref": "p197–p205"
+        },
+        {
+          "name": "靈覺・超感",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "靈覺並不是特指某種感官，而是你的“戰鬥經驗”、“武者直覺”、“一切五感”",
+          "effect": "你現在學會了靈覺最基礎的一種功能――超感。",
+          "note": null,
+          "ref": "p206–p220"
+        },
+        {
+          "name": "御氣留影",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "包含在一次移動中，或者反射動作",
+          "cost": "3點能量",
+          "range": "無",
+          "area": "無",
+          "target": "自身",
+          "duration": "一個場景",
+          "text": "武學之道，博大精深。",
+          "effect": "當你在進行任何移動時",
+          "note": null,
+          "ref": "p221–p235"
+        },
+        {
+          "name": "針勁",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "被動",
+          "cost": "3點能量",
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "你學會把氣勁壓縮成無堅不破的針勁，貫穿一條直線上的所有敵人。",
+          "effect": "當你進行以白刃，肉搏作爲關鍵技能進行單體攻擊時，你可以附加本能力",
+          "note": null,
+          "ref": "p236–p246",
+          "prerequisite": "習得“陽勁”"
+        },
+        {
+          "name": "疊勁",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "移動動作",
+          "cost": "3點能量",
+          "range": "無",
+          "area": "無",
+          "target": "自身",
+          "duration": "永久，至解消",
+          "text": "所謂疊勁，簡單來說就是在體內積蓄起多重力道",
+          "effect": "你進行一次耐力檢定，每有1點成功數則作爲1點“蓄勁”保存下來。",
+          "note": null,
+          "ref": "p247–p261",
+          "prerequisite": "習得“陰勁”"
+        },
+        {
+          "name": "暴喝",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "1點意志力",
+          "range": "見下",
+          "area": "見下",
+          "target": "見下",
+          "duration": "立即",
+          "text": "“當陽橋頭一聲吼，喝斷橋樑水倒流。”",
+          "effect": "你可以對一個你風度/米射程內的目標，進行一聲暴喝。",
+          "note": null,
+          "ref": "p262–p272"
+        },
+        {
+          "name": "強者威儀",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "反射動作",
+          "cost": "1點意志力",
+          "range": "無",
+          "area": "無",
+          "target": "一個目標",
+          "duration": "立即",
+          "text": "你一個眼神，嚇得對方連刀都拿不穩。",
+          "effect": "你進行威嚇檢定，每有1點成功數，則目標該次行動承受1DP士氣減值。",
+          "note": null,
+          "ref": "p273–p283"
+        },
+        {
+          "name": "破軍",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "3點意志力",
+          "range": "以自己爲中心",
+          "area": "感知*10米",
+          "target": "所有敵對目標",
+          "duration": "風度值/輪",
+          "text": null,
+          "effect": "你毫無保留的迫發自己的氣勢",
+          "note": null,
+          "ref": "p285–p295"
+        },
+        {
+          "name": "靈覺・氣機",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "靈覺的進階運用，將你的精氣神傾注在一個目標身上",
+          "effect": "你可以對靈覺範圍內的生物進行氣機掃描。",
+          "note": null,
+          "ref": "p296–p305",
+          "prerequisite": "習得“靈覺・超感”"
+        },
+        {
+          "name": "御氣留招",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "移動動作",
+          "cost": null,
+          "range": "見下",
+          "area": "見下",
+          "target": "見下",
+          "duration": "見下",
+          "text": "在《風雲》裏，東瀛的絕世刀客皇影曾經將一道“黃金刀氣”留在無名三僕之一“龍王”的體內。",
+          "effect": "你面對一個目標進行一次以肉搏或者白刃爲關鍵技能的攻擊",
+          "note": null,
+          "ref": "p306–p322"
+        },
+        {
+          "name": "凝氣化體",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "移動動作",
+          "cost": "5點能量",
+          "range": "觸及",
+          "area": "無",
+          "target": "自身",
+          "duration": "耐力值/輪",
+          "text": "當【御氣留影】更進一步，便是凝氣成體",
+          "effect": "你製造出一個【氣勁化身】。",
+          "note": null,
+          "ref": "p323–p338",
+          "prerequisite": "習得“御氣留影”"
+        },
+        {
+          "name": "爆氣 護體",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "移動動作",
+          "cost": "X點能量",
+          "range": "以自身爲中心",
+          "area": "半徑體積/米",
+          "target": "所有目標",
+          "duration": "立即",
+          "text": "修煉有成的武者身上，時時刻刻覆蓋着一層護體氣勁",
+          "effect": "你進行一次護體氣勁爆發。",
+          "note": null,
+          "ref": "p339–p352"
+        },
+        {
+          "name": "霸氣四射",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "包含在一次攻擊動作中",
+          "cost": "5點能量",
+          "range": "無",
+          "area": "無",
+          "target": "自身",
+          "duration": "立即",
+          "text": "你是強者，霸氣四射！",
+          "effect": "你進行攻擊時，可以啓動本能力",
+          "note": null,
+          "ref": "p353–p362"
+        },
+        {
+          "name": "武道心意",
+          "level": "A",
+          "price": "A+4000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "在超凡力量的支持下，強者便可以將自身的意志與信念昇華凝結",
+          "effect": "當你發動關鍵技能爲運動、白刃、肉搏的攻擊時",
+          "note": null,
+          "ref": "p364–p372"
+        },
+        {
+          "name": "心意殘留",
+          "level": "A",
+          "price": "A+4000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "你可以通過將自身的傷害殘留在對方的傷口上",
+          "effect": "當你發動關鍵技能爲運動、白刃、肉搏的攻擊時，若成功命中",
+          "note": null,
+          "ref": "p373–p380"
+        },
+        {
+          "name": "道成肉身即爲神",
+          "level": "A",
+          "price": "A+4000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "將“武藝”修煉成“神通”的你",
+          "effect": "當你進行白刃或者肉搏攻擊時，額外獲得【魔法】【幽冥】【神兵】特性",
+          "note": null,
+          "ref": "p381–p389"
+        },
+        {
+          "name": "先天靈覺",
+          "level": "A",
+          "price": "A+4000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "你的武道境界之高，便足以讓你的精神踏入那玄妙不可思議的境界。",
+          "effect": "現在你的靈覺進化爲“先天靈覺”，並且取代了“靈覺”。",
+          "note": null,
+          "ref": "p390–p402",
+          "prerequisite": "習得“靈覺”"
+        },
+        {
+          "name": "拳意追魂",
+          "level": "A",
+          "price": "A+4000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "你正在大街上散步，忽然感到一公里外有帶着敵意的目光停留在你身上",
+          "effect": "當你的先天靈覺覺察到對方的窺視時",
+          "note": null,
+          "ref": "p403–p411",
+          "prerequisite": "習得“武道心意”"
+        },
+        {
+          "name": "虛空瞬動",
+          "level": "A",
+          "price": "A+4000",
+          "branch": null,
+          "action": "移動動作",
+          "cost": "7點能量",
+          "range": "無",
+          "area": "無",
+          "target": "自身",
+          "duration": "立即",
+          "text": "就像“時間”之於法師一般，“距離”一向是武力側需要搞定的大難題之一。",
+          "effect": "你可以立即瞬間移動到你移動範圍內的一個點。",
+          "note": null,
+          "ref": "p412–p428"
+        },
+        {
+          "name": "戰體",
+          "level": "A",
+          "price": "A+4000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "7點能量",
+          "range": "無",
+          "area": "無",
+          "target": "自身",
+          "duration": "風度值/輪",
+          "text": "爲了承載更強、更勁的極招而開發出來的特殊技巧。",
+          "effect": "你的體積+1，並且使相關的屬性改變。",
+          "note": null,
+          "ref": "p429–p443"
+        },
+        {
+          "name": "逆天",
+          "level": "A",
+          "price": "A+4000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "何謂武神？不是“證得神位”那種無聊的東西",
+          "effect": "你免疫A級因果律類能力，也免疫神聖光輝帶來的一切效果",
+          "note": null,
+          "ref": "p444–p449"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

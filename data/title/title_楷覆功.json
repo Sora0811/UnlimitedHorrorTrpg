@@ -1,0 +1,40 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_楷覆功",
+  "type": "稱號",
+  "name": "楷覆功",
+  "source": "資源/稱號/遠程類/楷覆功",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "D",
+          "label": "",
+          "price": "D+500+5XP",
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": null
+        },
+        {
+          "level": "D",
+          "label": "",
+          "price": "D+1000+5XP",
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": null
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

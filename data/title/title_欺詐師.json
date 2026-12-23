@@ -1,0 +1,134 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_欺詐師",
+  "type": "稱號",
+  "name": "欺詐師",
+  "source": "資源/稱號/技巧類/欺詐師",
+  "essence": null,
+  "prerequisite": "智力 3 、風度 3 、操控 3 、掩飾 3 、品行值 6 或 6 以下",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "D",
+          "label": "見習詐欺師",
+          "price": "D+1000",
+          "pool": null,
+          "trees": [],
+          "traits": [
+            {
+              "name": "白鷺、紅鷺、黑鷺",
+              "rank": "三選一"
+            }
+          ],
+          "special": null,
+          "text": null
+        },
+        {
+          "level": "C",
+          "label": "專業詐欺師",
+          "price": "C+2000",
+          "pool": null,
+          "trees": [],
+          "traits": [
+            {
+              "name": "白鷺、紅鷺、黑鷺",
+              "rank": "三選一"
+            }
+          ],
+          "special": null,
+          "text": null
+        },
+        {
+          "level": "B",
+          "label": "傳說的詐欺師",
+          "price": "B+4000",
+          "pool": null,
+          "trees": [],
+          "traits": [
+            {
+              "name": "白鷺、紅鷺、黑鷺",
+              "rank": "三選一"
+            }
+          ],
+          "special": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "kind": "features",
+      "title": "特性詳述",
+      "items": [
+        {
+          "name": "白鷺",
+          "level": "D",
+          "rank": "無",
+          "text": "大多以騙取錢財爲目的，最正統的詐欺師。",
+          "ref": "p8"
+        },
+        {
+          "name": "紅鷺",
+          "level": "D",
+          "rank": "無",
+          "text": "目的和白鷺大致相同，以美色佈局誘騙他人。",
+          "ref": "p9"
+        },
+        {
+          "name": "黑鷺",
+          "level": "D",
+          "rank": "無",
+          "text": "以白鷺和紅鷺爲詐欺對象，也被稱爲詐欺師獵人。",
+          "ref": "p10"
+        },
+        {
+          "name": "白鷺",
+          "level": "C",
+          "rank": "無",
+          "text": "操控 +2 ，所有操控相關的社交技能時判定變爲 9 加骰",
+          "ref": "p12"
+        },
+        {
+          "name": "紅鷺",
+          "level": "C",
+          "rank": "無",
+          "text": "風度 +2 ，免費獲得 12 點 XP 獎勵，但只能用於購買社交系專長。",
+          "ref": "p13"
+        },
+        {
+          "name": "黑鷺",
+          "level": "C",
+          "rank": "無",
+          "text": "智力 +2 ，進行社交技能判定時可以花費 1 意志用掩飾技能代替",
+          "ref": "p14"
+        },
+        {
+          "name": "白鷺",
+          "level": "B",
+          "rank": "無",
+          "text": "操控 +3 ，所有操控相關的社交技能時判定變爲 8 加骰",
+          "ref": "p16"
+        },
+        {
+          "name": "紅鷺",
+          "level": "B",
+          "rank": "無",
+          "text": "風度 +3 ，免費獲得點 24XP 獎勵，但只能用於購買社交系專長。",
+          "ref": "p17"
+        },
+        {
+          "name": "黑鷺",
+          "level": "B",
+          "rank": "無",
+          "text": "智力 +3 ，免疫所有非超自然的以及 B 級或 B 級以下超自然物品",
+          "ref": "p18"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

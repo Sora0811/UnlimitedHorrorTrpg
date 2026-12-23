@@ -1,0 +1,321 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_老惡棍",
+  "type": "稱號",
+  "name": "老惡棍",
+  "source": "資源/稱號/刺客類/老惡棍",
+  "essence": "特異本質",
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "D",
+          "label": "",
+          "price": "D+1000",
+          "pool": null,
+          "trees": [
+            "開啓D級老惡棍技能樹"
+          ],
+          "traits": [
+            {
+              "name": "隨身攜帶",
+              "rank": "無"
+            },
+            {
+              "name": "交涉-物理",
+              "rank": "無"
+            },
+            {
+              "name": "心藏刀劍",
+              "rank": "雙特性"
+            },
+            {
+              "name": "蝴蝶刀掌握",
+              "rank": "無"
+            }
+          ],
+          "special": "+1 特性（原文 p7：由於沒有能量池）",
+          "text": "“老子就是能把蝴蝶刀當迴旋鏢用。”撿起地上的麻雀後說道。利用蝴蝶刀的特殊構造配合獨門手法，你可以讓扔出去的蝴蝶刀自行回來。"
+        },
+        {
+          "level": "C",
+          "label": "",
+          "price": "C+2000",
+          "pool": null,
+          "trees": [
+            "開啓C級老惡棍技能樹"
+          ],
+          "traits": [
+            {
+              "name": "亞洲槓王",
+              "rank": "無"
+            },
+            {
+              "name": "提升-蝴蝶刀掌握",
+              "rank": "無"
+            },
+            {
+              "name": "武道巨孽/ RMB玩家",
+              "rank": "雙特性"
+            }
+          ],
+          "special": null,
+          "text": "“天下武功，唯快不破。”"
+        },
+        {
+          "level": "B",
+          "label": "",
+          "price": "B+4000",
+          "pool": null,
+          "trees": [
+            "開啓B級老惡棍技能樹"
+          ],
+          "traits": [
+            {
+              "name": "暴擊專攻",
+              "rank": "無"
+            },
+            {
+              "name": "蝴蝶刀掌握",
+              "rank": "無"
+            },
+            {
+              "name": "天運",
+              "rank": "無"
+            },
+            {
+              "name": "刀劍收藏癖",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": "“你真以爲他們怕的是這兩塊凡鐵？”扔下變了形的蝴蝶刀。"
+        }
+      ]
+    },
+    {
+      "kind": "features",
+      "title": "特性詳述",
+      "items": [
+        {
+          "name": "隨身攜帶",
+          "level": "D",
+          "rank": "無",
+          "text": "“你說的啊，我身上有啥就算我的卡有啥。我看看……蝴蝶刀、爪刀、甩棍、開信筆，哦，還有一把眼翳刀。”“……你是怎麼上的地鐵？”\n在對抗偵查你身上是否有武器的檢定中，若這些武器的體積皆不大於2，你便在相關檢定中獲得3DP的修行加值。",
+          "ref": "p6、p9"
+        },
+        {
+          "name": "交涉-物理",
+          "level": "D",
+          "rank": "無",
+          "text": "“我這個人，”蝴蝶刀劃過一個漂亮的圓弧，“講究以德服人。”\n當你使用威嚇檢定時，若你手持武器，則你可以選擇使用白刃（對應武器專業）技能替換脅迫（威嚇）技能進行檢定。",
+          "ref": "p6、p11"
+        },
+        {
+          "name": "心藏刀劍",
+          "level": "D",
+          "rank": "雙特性",
+          "text": "“刀劍纔是男人心中的浪漫，你們不懂”。\n你的白刃技能提高一級，最高到5，並且白刃技能專業帶來的專業加值提升至3DP。",
+          "ref": "p6、p13"
+        },
+        {
+          "name": "蝴蝶刀掌握",
+          "level": "D",
+          "rank": "無",
+          "text": "你在使用分類具備“匕首”的武器進行攻擊時，你該次攻擊增加3點【高速優勢】。",
+          "ref": "p6、p14"
+        },
+        {
+          "name": "亞洲槓王",
+          "level": "C",
+          "rank": "無",
+          "text": "“服了！”BY星光絕滅。你的擡槓能力無與倫比，並且善於抓住對方語言中的小漏洞窮追猛打。\n這表現爲你在的交際（說服）檢定中獲得2個附加成功。",
+          "ref": "p17、p20"
+        },
+        {
+          "name": "提升-蝴蝶刀掌握",
+          "level": "C",
+          "rank": "無",
+          "text": "你在使用分類具備“匕首”的武器進行攻擊時，你該次攻擊增加3點【高速優勢】。",
+          "ref": "p17、p21"
+        },
+        {
+          "name": "武道巨孽/ RMB玩家",
+          "level": "C",
+          "rank": "雙特性",
+          "text": "“奧義-順風車之力、必殺-大燒烤之力、超必殺-海螃蟹之力、里奧義-份子錢之力、覺醒-魔獸包場，說你錯了”“我錯了”。作爲RMB玩家，你可以消耗金錢來改善對方的態度。\n這在實際效果中表現爲，你可以支付相當於目標一週生活費的金錢，將對方針對你的友善度由從冷淡提升到友好；支付相當於對方半年生活費的金錢，你可以將對方的態度從警惕提升到冷淡；支付相當於對方兩年生活費的金錢，你可以將對方的態度從不友善提升到警惕，或從友好提升到親切。支付該金錢所需的動作根據你支付的方式而定，例如將錢打到對方銀行賬上可能就需要計算你使用網銀轉賬的時間，交付現金則需要你或你的手下與對方接觸並交付等，具體所需的時間由ST決定。\nST可以選擇關閉本能力並改爲以下能力：",
+          "ref": "p17、p22–p26"
+        },
+        {
+          "name": "暴擊專攻",
+          "level": "B",
+          "rank": "無",
+          "text": "“老子上去就是一個D20！”\n選擇一項你在白刃技能上具備對應專業的白刃武器分類，之後你在持用該武器時，該武器的加骰提升1級，最高提升至【8加骰】，如果該武器已具備【8加骰】，則你在使用該武器進行攻擊時獲得3個附加成功。",
+          "ref": "p29、p32"
+        },
+        {
+          "name": "蝴蝶刀掌握",
+          "level": "B",
+          "rank": "無",
+          "text": "你在使用分類具備“匕首”的武器進行攻擊時，你該次攻擊增加3點【高速優勢】。",
+          "ref": "p29、p33"
+        },
+        {
+          "name": "天運",
+          "level": "B",
+          "rank": "無",
+          "text": "“天投37，你多餘玩風度人啊……”BY星光絕滅。\n當你在進行基因鎖檢定時，你的解鎖結果提升2點。",
+          "ref": "p29、p35"
+        },
+        {
+          "name": "刀劍收藏癖",
+          "level": "B",
+          "rank": "無",
+          "text": "你購買支線不超過本稱號等級白刃武器時，可以額外支付等同於武器支線等級（D1C2B3，雙支線視同單支線，無支線視爲0.5）*250分，隨後使該武器獲得【認主】特性，此能力無法應用於擁有【神兵】特性及可升級物品。",
+          "ref": "p29、p36"
+        }
+      ]
+    },
+    {
+      "kind": "skills",
+      "title": "技能",
+      "branch": null,
+      "items": [
+        {
+          "name": "飛燕迴翔",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p38–p42"
+        },
+        {
+          "name": "食（xian）人（yu）魚（tu）打（ci）擊",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p43–p47"
+        },
+        {
+          "name": "快撩",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p48–p58"
+        },
+        {
+          "name": "唯快不破",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p60–p69"
+        },
+        {
+          "name": "削弱式攻擊",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p70–p74"
+        },
+        {
+          "name": "最強的自己",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p76–p86"
+        },
+        {
+          "name": "獨狼",
+          "level": "B",
+          "price": "B+4000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p87–p98"
+        },
+        {
+          "name": "雲晃旋",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p99–p109"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

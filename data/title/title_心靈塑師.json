@@ -1,0 +1,393 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_心靈塑師",
+  "type": "稱號",
+  "name": "心靈塑師",
+  "source": "資源/稱號/施法類/心靈塑師",
+  "essence": "魔幻本質",
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "「從你的失敗中學習是很不錯，但我更想從別人的失誤中學習。」\n得到心靈塑師稱號的旅法師擅長心靈魔法：幻影、欺瞞，以及讀取心靈的咒語。他的力量讓他能反擊敵對法師的魔法，或以其道反治其身。他善於分析，在任何處境下都能想出最佳方案（以及備用方案）。",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "D",
+          "label": "火花虛空",
+          "price": "D+1000",
+          "pool": "魔力",
+          "trees": [
+            "開啓D級心靈法術技能樹"
+          ],
+          "traits": [
+            {
+              "name": "讀心天賦",
+              "rank": "無"
+            },
+            {
+              "name": "心靈法師",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": "「你明知這不是真的，但當它向你揮爪，你知道些什麼可一點也不重要。」"
+        },
+        {
+          "level": "C",
+          "label": "揭祕師",
+          "price": "C+2000",
+          "pool": null,
+          "trees": [
+            "開啓C級心靈法術技能樹"
+          ],
+          "traits": [
+            {
+              "name": "幻影師謀略",
+              "rank": "無"
+            },
+            {
+              "name": "選擇性記憶",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": "「此時空的人民不需要天賦便可複製魔法技藝，令人稱奇，但也令人沮喪。」"
+        },
+        {
+          "level": "B",
+          "label": "築念師",
+          "price": "B+4000",
+          "pool": null,
+          "trees": [
+            "開啓B級心靈法術技能樹"
+          ],
+          "traits": [
+            {
+              "name": "意志交鋒",
+              "rank": "無"
+            },
+            {
+              "name": "心靈抗辯",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": "在目標身上創造一件幻象盔甲。"
+        },
+        {
+          "level": "A",
+          "label": "記憶專家",
+          "price": "A+8000",
+          "pool": null,
+          "trees": [
+            "開啓A級心靈法術技能樹"
+          ],
+          "traits": [
+            {
+              "name": "全知全能",
+              "rank": "無"
+            },
+            {
+              "name": "真僞莫辨",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": "「那迷宮本身就是一個幻象？還是如另一個迷宮般真實？也許我的心思和龍王一樣狂亂了。」"
+        },
+        {
+          "level": "S",
+          "label": "揭祕師",
+          "price": "S+16000",
+          "pool": null,
+          "trees": [
+            "開啓S級心靈法術技能樹"
+          ],
+          "traits": [
+            {
+              "name": "火花昇華",
+              "rank": "雙特性"
+            }
+          ],
+          "special": null,
+          "text": "「肆虐庫維城之疫病所引致的惡夢，在混入了圓世咒的法術殘片之後，竟爾化爲實體。」"
+        }
+      ]
+    },
+    {
+      "kind": "features",
+      "title": "特性詳述",
+      "items": [
+        {
+          "name": "讀心天賦",
+          "level": "D",
+          "rank": "無",
+          "text": "你每輪能夠以一個自由動作選定敏感範圍內的一個單位並讀取其內心的想法，每輪你所能讀取的字數最多爲你感知值。\n但由於該特性較爲含糊，難以量化，因此ST可以因應劇情需要酌情選開該能力，PC亦可主動申請觸發該效果，具體由ST與PC自行商議，並且ST具有最終解釋權。若ST取消本特性，則可以給予玩家“心靈枷鎖”能力作爲補償。",
+          "ref": "p7、p13"
+        },
+        {
+          "name": "心靈法師",
+          "level": "D",
+          "rank": "無",
+          "text": "你獲得本稱號等級的施法者等級。",
+          "ref": "p7、p16"
+        },
+        {
+          "name": "幻影師謀略",
+          "level": "C",
+          "rank": "無",
+          "text": "當你透過法術召喚出的，具備攻擊能力的幻象效果在攻擊其他單位時，對方被視作措手不及，這是一個C級措手不及效果。",
+          "ref": "p18、p21"
+        },
+        {
+          "name": "選擇性記憶",
+          "level": "C",
+          "rank": "無",
+          "text": "你可以以一個迅捷動作，選擇自己的一項強化並將其隱藏起來，這個強化必須是一個完整的整體（包括但不限於一個血統，一個改造，一個稱號，一整個獨立的技藝體系，一個瞳術等）。\n之後你視爲沒有強化過這項能力，任何效果判定中你都不被視爲擁有這個強化，你也無法使用他們或者獲得他們的好處與壞處。你可以隨時以自由動作展現這些強化，使自己重新擁有這些能力，若如此做，第一次受到這些能力造成的效果影響的單位會陷入措手不及，這是一個C級的措手不及效果。",
+          "ref": "p18、p22"
+        },
+        {
+          "name": "意志交鋒",
+          "level": "B",
+          "rank": "無",
+          "text": "當你需要針對一個目標進行意志檢定對抗時，你可以先進行一次意志檢定，並使目標在該次意志檢定對抗中承受等同於成功數的內在減值。",
+          "ref": "p25、p28"
+        },
+        {
+          "name": "心靈抗辯",
+          "level": "B",
+          "rank": "無",
+          "text": "你在施法檢定上獲得等同於你意志附加成功數的洞察加值。",
+          "ref": "p25、p29"
+        },
+        {
+          "name": "全知全能",
+          "level": "A",
+          "rank": "無",
+          "text": "現在你可以得知敏感範圍內所有單位的想法，與此同時你可以同步獲得他們的感官（包括但不限於視野，聽到的聲音等），你還能如同檢索網頁一般獲得目標心靈更深處的記憶（具體由ST裁定），這是一個A級的影響心靈效果。",
+          "ref": "p31、p34"
+        },
+        {
+          "name": "真僞莫辨",
+          "level": "A",
+          "rank": "無",
+          "text": "你透過法術召喚出的幻象效果若原本不具備攻擊能力和動作，則獲得極限射程等同於你智力*10米的遠程攻擊能力以及每回合獲得一個只能用來攻擊的標準動作，幻象在你每輪行動結束後行動，以你的施法檢定作爲其遠程攻擊檢定，以你的智力+神祕學作爲其傷害上限；若幻象效果原本已具備攻擊能力，則在攻擊檢定上獲得等同於你智力值的增強加值。",
+          "ref": "p31、p35"
+        },
+        {
+          "name": "火花昇華",
+          "level": "S",
+          "rank": "雙特性",
+          "text": "你現在每天獲得等同於你智力值*1個“眼”，這是一些隱祕的透明符文。\n你可以透過一個標準動作將它們設置在任意你能夠接觸的位置，你可以隨時具現化出對應任意指定“眼”的水鏡，它們將會反應出以“眼”爲中心半徑等同於你智力*10米的景象。\n你在施展法術時，可以額外支付7點魔力，之後以這些“眼”爲源點施展你的法術，“眼”視作隱形，具有S級魔幻本質的反偵測能力，“眼”只要受到任意1點傷害便會立刻消失。\n此外，你的自然壽命變爲無限，你免疫時間和因果律來源的效果。",
+          "ref": "p37、p42–p45"
+        }
+      ]
+    },
+    {
+      "kind": "skills",
+      "title": "技能",
+      "branch": null,
+      "items": [
+        {
+          "name": "傑斯的幻象",
+          "level": "D",
+          "price": "D+1000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p47–p64",
+          "produces": "無（幻象未具名）"
+        },
+        {
+          "name": "傑斯的覓靈影",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p65–p81",
+          "produces": "無（幻象未具名）"
+        },
+        {
+          "name": "薄紗幻象",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p82–p93",
+          "produces": "無（幻象未具名）"
+        },
+        {
+          "name": "失效",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p95–p107"
+        },
+        {
+          "name": "召喚師禁咒",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p108–p120"
+        },
+        {
+          "name": "傑斯的智謀",
+          "level": "C",
+          "price": "C+2000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p121–p133"
+        },
+        {
+          "name": "菁華離散",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p134–p146"
+        },
+        {
+          "name": "幻象鎧甲",
+          "level": "B",
+          "price": "B+3000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p148–p161",
+          "produces": "無（幻象鎧甲非獨立實體）"
+        },
+        {
+          "name": "地脈幽魅",
+          "level": "A",
+          "price": "A+6000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p163–p177"
+        },
+        {
+          "name": "轉移",
+          "level": "A",
+          "price": "A+6000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p178–p191"
+        },
+        {
+          "name": "傑斯的洞查",
+          "level": "A",
+          "price": "A+6000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p192–p204"
+        },
+        {
+          "name": "庫維城霧影",
+          "level": "S",
+          "price": "S+10000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p206–p218"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

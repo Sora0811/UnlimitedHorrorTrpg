@@ -1,0 +1,50 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_槍俠",
+  "type": "稱號",
+  "name": "槍俠",
+  "source": "資源/稱號/遠程類/槍俠",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "D",
+          "label": "第一階",
+          "price": "D+1000",
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": null
+        },
+        {
+          "level": "C",
+          "label": "第二階",
+          "price": "C+2000+5XP",
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": null
+        },
+        {
+          "level": "B",
+          "label": "第三階",
+          "price": "B+4000+10XP",
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": null
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

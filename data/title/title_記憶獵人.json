@@ -1,0 +1,260 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_記憶獵人",
+  "type": "稱號",
+  "name": "記憶獵人",
+  "source": "資源/稱號/技巧類/記憶獵人",
+  "essence": "特異本質",
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "2084 年的新巴黎，虛擬現實與記憶控制掌控着人類。人類可以數字化、販售、購買或交換個人記憶，人類的性行爲活動已消失，只是處在一個社交網絡與地理定位技術的簡單社會體。這一被稱爲“監視社會”的社會系統已被居民接受，這是一個沒人考慮挑戰的世界。\n以這樣的世界爲舞臺，一羣自稱“義勇軍”的犯罪分子以掌控這個世界的龐大商業組織「記憶之眼」爲敵人而活躍着。他們通過名爲「記憶手套」的非法工具，隨意破壞、奪取他人的記憶，而其中的佼佼者更是能肆意篡改他人的記憶，重塑他人的人生……這樣的犯罪者被平民和政府畏懼地稱爲「記憶獵人」。",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "D",
+          "label": "",
+          "price": "D+1000",
+          "pool": null,
+          "trees": [],
+          "traits": [
+            {
+              "name": "記憶共享",
+              "rank": "無"
+            },
+            {
+              "name": "數據流",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": null
+        },
+        {
+          "level": "C",
+          "label": "",
+          "price": "C+2000",
+          "pool": null,
+          "trees": [],
+          "traits": [
+            {
+              "name": "記憶竊取",
+              "rank": "無"
+            },
+            {
+              "name": "意志爆破",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": null
+        },
+        {
+          "level": "B",
+          "label": "",
+          "price": "B+4000",
+          "pool": null,
+          "trees": [],
+          "traits": [
+            {
+              "name": "記憶破壞",
+              "rank": "無"
+            },
+            {
+              "name": "記憶超載",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "kind": "features",
+      "title": "特性詳述",
+      "items": [
+        {
+          "name": "記憶共享",
+          "level": "D",
+          "rank": "無",
+          "text": "通過一次接觸（一般使用接觸攻擊檢定），你可以向目標傳輸一段你擁有的記憶，或者從目標處獲得一段其自願提供的記憶。共享的記憶長度沒有限制，但無論如何必定爲共享者認爲是真實的，且以第一人稱的形式存放在被共享者的腦海中，但是可以與原本的記憶明確區分開來。",
+          "ref": "p7、p9"
+        },
+        {
+          "name": "數據流",
+          "level": "D",
+          "rank": "無",
+          "text": "你裝備了“記憶手套”的手的觸及範圍提升 10 ＋ 1 米 / 意志，在額外的範圍中，你不能使用“記憶獵人”的能力以外的行動。",
+          "ref": "p7、p10"
+        },
+        {
+          "name": "記憶竊取",
+          "level": "C",
+          "rank": "無",
+          "text": "通過一次接觸，你可以對目標發起一次意志對抗，若你勝出，則可讀取目標任意由你指定的時間段內的記憶，最長時長爲 1 分鐘 / 勝出數。無論成功或者失敗，目標不會意識到你讀取了他的記憶。",
+          "ref": "p13、p15"
+        },
+        {
+          "name": "意志爆破",
+          "level": "C",
+          "rank": "無",
+          "text": "每當你在針對一個敵人的行動中使用了意志（如攻擊，施法等），並且該次檢定成功造成效果，則目標失去 1 點意志。",
+          "ref": "p13、p16"
+        },
+        {
+          "name": "記憶破壞",
+          "level": "B",
+          "rank": "無",
+          "text": "通過一次接觸，你可以對目標發起一次意志對抗，若你勝出，則可消除目標任意由你指定的時間段內的記憶，最長時長爲 1 分鐘 / 勝出數。你可以在同一次接觸中使用「記憶竊取」，若如此做，則兩者共享判定和指定的時間，表現爲你將記憶從目標腦海中剝離到了自己腦海中。記憶的丟失只會讓目標受到一些劇情效果，不會讓目標以往其任何學會的技能和技藝，同時若目標得到提醒，則可以回想其這部分記憶。（本效果由 ST 擁有最終解釋權）",
+          "ref": "p19、p21"
+        },
+        {
+          "name": "記憶超載",
+          "level": "B",
+          "rank": "無",
+          "text": "每當你“使用記憶手套”的手進行肉搏攻擊並對目標造成傷害的時候，你可以選擇減少任意數量的傷害，改爲對減少敵人等量的意志。每輪可造成的最高上限爲當前稱號等級 x2 。\n\n---",
+          "ref": "p19、p22"
+        }
+      ]
+    },
+    {
+      "kind": "skills",
+      "title": "技能",
+      "branch": null,
+      "items": [
+        {
+          "name": "數據脈衝－萬能鑰匙",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "標準",
+          "cost": null,
+          "range": "觸及範圍內",
+          "area": null,
+          "target": null,
+          "duration": "立即",
+          "text": null,
+          "effect": "通過向目標發送大量坈餘的垃圾數據流，使其過載",
+          "note": null,
+          "ref": "p33–p38"
+        },
+        {
+          "name": "數據脈衝－結構破壞",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "標準",
+          "cost": null,
+          "range": "觸及範圍內",
+          "area": null,
+          "target": null,
+          "duration": "立即",
+          "text": null,
+          "effect": "針對構造物的結構數據的破壞",
+          "note": null,
+          "ref": "p39–p44"
+        },
+        {
+          "name": "記憶接口 - 僞裝",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "標準",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": "自身",
+          "duration": "一個場景",
+          "text": null,
+          "effect": "選擇你擁有的一段記憶，使用整輪動作將該記憶的持有者的數據覆蓋在自身的外表",
+          "note": null,
+          "ref": "p45–p51"
+        },
+        {
+          "name": "記憶接口－暴怒",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "迅捷",
+          "cost": "2 點意志",
+          "range": null,
+          "area": null,
+          "target": "自身",
+          "duration": "三輪",
+          "text": "將大量的記憶殘片包裹在記憶手套上",
+          "effect": "迅捷動作開啓，花費 2 點意志",
+          "note": null,
+          "ref": "p53–p60"
+        },
+        {
+          "name": "邏輯炸彈",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "迅捷",
+          "cost": "3 點意志",
+          "range": "半徑 50 米",
+          "area": "半徑 50 米",
+          "target": null,
+          "duration": "立即",
+          "text": null,
+          "effect": "花費 3 點意志和一個迅捷動作進行一次意志檢定",
+          "note": null,
+          "ref": "p61–p67"
+        },
+        {
+          "name": "記憶接口－ D.o.S",
+          "level": "B",
+          "price": "B+4000",
+          "branch": null,
+          "action": "整輪動作",
+          "cost": "3 點意志",
+          "range": "10+1m/ 意志",
+          "area": "10+1m/ 意志",
+          "target": null,
+          "duration": "立即",
+          "text": "通過攻擊目標神經網絡的缺陷，讓目標的記憶系統無法提供正常的功能",
+          "effect": "花費 3 點意志和一個整輪動作，對周圍 10+1 米 / 意志範圍內的敵人發起一次意志對抗",
+          "note": null,
+          "ref": "p69–p76"
+        },
+        {
+          "name": "鏽蝕碎片",
+          "level": "B",
+          "price": "B+4000",
+          "branch": null,
+          "action": "整輪動作",
+          "cost": "2 點意志",
+          "range": "觸及範圍內",
+          "area": null,
+          "target": null,
+          "duration": "立即",
+          "text": null,
+          "effect": "選擇一個支線等級不超過稱號等級 -1 的機械 / 構裝體單位",
+          "note": null,
+          "ref": "p77–p83"
+        },
+        {
+          "name": "記憶接口－重現",
+          "level": "A",
+          "price": "A+4000",
+          "branch": null,
+          "action": "整輪動作",
+          "cost": "5 點意志",
+          "range": "觸及範圍內",
+          "area": null,
+          "target": null,
+          "duration": "立即",
+          "text": "這是將你從他人處獲得的記憶的重新再現，模擬其技術的能力。",
+          "effect": "使用一個整輪動作立刻讀取你所擁有的一段記憶",
+          "note": null,
+          "ref": "p84–p91"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

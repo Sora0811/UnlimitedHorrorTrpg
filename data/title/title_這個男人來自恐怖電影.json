@@ -1,0 +1,158 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_這個男人來自恐怖電影",
+  "type": "稱號",
+  "name": "這個男人來自恐怖電影",
+  "source": "資源/稱號/技巧類/這個男人來自恐怖電影",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "D",
+          "label": "Scream",
+          "price": "D+1000",
+          "pool": null,
+          "trees": [],
+          "traits": [
+            {
+              "name": "驚懼面具",
+              "rank": "無"
+            },
+            {
+              "name": "獨行噩夢",
+              "rank": "無"
+            },
+            {
+              "name": "鬼影重重",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": null
+        },
+        {
+          "level": "C",
+          "label": "Halloween",
+          "price": "C+2000",
+          "pool": null,
+          "trees": [],
+          "traits": [
+            {
+              "name": "當衆謀殺",
+              "rank": "無"
+            },
+            {
+              "name": "不明武器",
+              "rank": "無"
+            },
+            {
+              "name": "暗夜夢魘",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": null
+        },
+        {
+          "level": "B",
+          "label": "Friday the 13th",
+          "price": "B+4000",
+          "pool": null,
+          "trees": [],
+          "traits": [
+            {
+              "name": "驚現屠刀",
+              "rank": "無"
+            },
+            {
+              "name": "從未消亡",
+              "rank": "無"
+            },
+            {
+              "name": "恐怖鬼影",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "kind": "features",
+      "title": "特性詳述",
+      "items": [
+        {
+          "name": "驚懼面具",
+          "level": "D",
+          "rank": "無",
+          "text": "你獲得了一個概念面具，你可以定製它的形象但必須符合恐怖片的概念",
+          "ref": "p4"
+        },
+        {
+          "name": "獨行噩夢",
+          "level": "D",
+          "rank": "無",
+          "text": "當你獨自面對一個獨行的敵人時，你對他的潛行、掩飾、理解及攻擊 DP+3",
+          "ref": "p5"
+        },
+        {
+          "name": "鬼影重重",
+          "level": "D",
+          "rank": "無",
+          "text": "你在潛行的時候可以以正常速度移動並不收到減值。",
+          "ref": "p6"
+        },
+        {
+          "name": "當衆謀殺",
+          "level": "C",
+          "rank": "無",
+          "text": "現在獨行噩夢的限制取消，一個場景中，你以一個迅捷動作指定一個敵人",
+          "ref": "p8"
+        },
+        {
+          "name": "不明武器",
+          "level": "C",
+          "rank": "無",
+          "text": "在你對敵人進行近戰攻擊時，目標投擲一個偵察檢定，對抗你的潛行。",
+          "ref": "p9"
+        },
+        {
+          "name": "暗夜夢魘",
+          "level": "C",
+          "rank": "無",
+          "text": "你在潛行的時候可以奔跑並不收到減值。",
+          "ref": "p10"
+        },
+        {
+          "name": "驚現屠刀",
+          "level": "B",
+          "rank": "無",
+          "text": "在恐怖片裏，開門，過天花板時不抬頭看，靠近暗處",
+          "ref": "p12"
+        },
+        {
+          "name": "從未消亡",
+          "level": "B",
+          "rank": "無",
+          "text": "你會被關起來，你會被打中，你會受傷，但你絕不會被消滅。",
+          "ref": "p13"
+        },
+        {
+          "name": "恐怖鬼影",
+          "level": "B",
+          "rank": "無",
+          "text": "你以一個迅捷動作進行潛行判定",
+          "ref": "p14"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,427 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_死亡騎士",
+  "type": "稱號",
+  "name": "死亡騎士",
+  "source": "資源/稱號/黑暗類/死亡騎士",
+  "essence": "魔幻本質",
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "死亡騎士是天災的精英成員，只有那些最高貴的戰士纔會成爲巫妖王誘惑的獵物，和別的天災成員相比，他們既沒有喪失人格也沒有缺失技能，但他們的靈魂屬於巫妖王。\n變成一個死亡騎士並不要求你必須停止呼吸。事實上，大多數死亡騎士仍然是活物，雖然他們的皮膚蒼白慘淡，眼中寒光炯炯。然而，作爲天災中強大又高貴的一員，死亡騎士並不會因爲死亡而停止對巫妖王的服務。如果他們被殺死，他們只是加入了亡者大軍並繼續爲邪惡效力。除卻他們邪惡的天性，死亡騎士仍遵循着光榮的信條，例如接受決鬥，重視承諾等\n死亡騎士的力量源於死亡的黑暗與靈魂的寒冷，他們使用符文及釋放符文所產生的符能來作戰。\n主神處的兌換以靈魂束縛受聖光之願救贖的黯刃騎士爲藍本，因此對於巫妖王並沒有特殊的依賴。",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "D",
+          "label": "",
+          "price": "D+1000",
+          "pool": "符文能量（原文 p8：能量：符文能量）",
+          "trees": [
+            "開啓死亡騎士 D 級技能樹（原文 p10：技能：）"
+          ],
+          "traits": [
+            {
+              "name": "不死身軀 I",
+              "rank": "雙特性"
+            },
+            {
+              "name": "天譴化身",
+              "rank": "雙特性"
+            }
+          ],
+          "special": "無（原文 p11「特殊：無」）",
+          "text": null
+        },
+        {
+          "level": "C",
+          "label": "",
+          "price": "C+2000",
+          "pool": "已開（D 級 p8；符文規則 p40–p50）",
+          "trees": [
+            "開啓死亡騎士 C 級技能樹（原文 p19：技能：）"
+          ],
+          "traits": [
+            {
+              "name": "不死身軀 II",
+              "rank": "雙特性"
+            },
+            {
+              "name": "亡域意志",
+              "rank": "無"
+            },
+            {
+              "name": "瘟疫使者",
+              "rank": "無"
+            }
+          ],
+          "special": "無（原文 p20「特殊：無」）",
+          "text": null
+        },
+        {
+          "level": "B",
+          "label": "",
+          "price": "B+4000",
+          "pool": "已開（D 級 p8；符文規則 p40–p50）",
+          "trees": [
+            "開啓死亡騎士 B 級技能樹（原文 p26：技能：）"
+          ],
+          "traits": [
+            {
+              "name": "不死身軀 III",
+              "rank": "三特性"
+            },
+            {
+              "name": "天災領域",
+              "rank": "無"
+            }
+          ],
+          "special": "無（原文 p27「特殊：無」）",
+          "text": null
+        },
+        {
+          "level": "A",
+          "label": "",
+          "price": "A+8000",
+          "pool": "已開（D 級 p8；符文規則 p40–p50）",
+          "trees": [
+            "開啓死亡騎士 A 級技能樹（原文 p35：技能：）"
+          ],
+          "traits": [
+            {
+              "name": "不死身軀 IV",
+              "rank": "雙特性"
+            },
+            {
+              "name": "無盡凜冬",
+              "rank": "雙特性"
+            }
+          ],
+          "special": "無（原文 p36「特殊：無」）",
+          "text": null
+        }
+      ]
+    },
+    {
+      "kind": "features",
+      "title": "特性詳述",
+      "items": [
+        {
+          "name": "不死身軀 I",
+          "level": "D",
+          "rank": "雙特性",
+          "text": "死亡騎士是以生者的身份接受亡者力量的天災勇士，他們既是生者也是死者，在任何判斷其生物種類時取原種類和不死生物中不利的一方。作爲亡者力量的持有者，無論死亡騎士本人的意願如何，死亡騎士都被認爲是黑暗生物，並且獲得黑暗生物特性，亡者的力量也同樣爲他們帶來益處，他無需食物和水，也不需要呼吸，受到亡者力量影響的死亡騎士皮膚成爲死者的蒼白色，頭髮也會變成銀色。",
+          "ref": "p9、p12"
+        },
+        {
+          "name": "天譴化身",
+          "level": "D",
+          "rank": "雙特性",
+          "text": "作爲天災的化身，死亡騎士擁有傳播疫病的能力，每當死亡騎士使用了任何一個符能的攻擊對手的能力時就可以選擇下列三種瘟疫之一傳播到對手身上，這些瘟疫都視爲超自然的疾病。這些疾病將持續相當於死亡騎士的決心的輪數，對手可以進行一個強韌檢定定，每個成功數可以降低 1 輪，若成功數被降低到 1 輪以下，那麼這個疾病被免疫，未能產生任何影響。",
+          "ref": "p9、p13–p16"
+        },
+        {
+          "name": "不死身軀 II",
+          "level": "C",
+          "rank": "雙特性",
+          "text": "死亡騎士是以生者的身份接受亡者力量的天災勇士，他們既是生者也是死者，在任何判斷其生物種類時取原種類和不死生物中不利的一方。作爲亡者力量的持有者，無論死亡騎士本人的意願如何，死亡騎士都被認爲是黑暗生物，並且獲得黑暗生物特性，亡者的力量也同樣爲他們帶來益處，他無需食物和水，也不需要呼吸，受到亡者力量影響的死亡騎士皮膚成爲死者的蒼白色，頭髮也會變成銀色。",
+          "ref": "p18、p21"
+        },
+        {
+          "name": "亡域意志",
+          "level": "C",
+          "rank": "無",
+          "text": "當死亡騎士受到影響心靈的效果而進行的意志豁免檢定時，可以進行 2 次檢定，並取兩次中較好的作爲結果。",
+          "ref": "p18、p22"
+        },
+        {
+          "name": "瘟疫使者",
+          "level": "C",
+          "rank": "無",
+          "text": "死亡騎士造成的所有本稱號下的疾病等級隨稱號等級提高。",
+          "ref": "p18、p23"
+        },
+        {
+          "name": "不死身軀 III",
+          "level": "B",
+          "rank": "三特性",
+          "text": "死亡騎士是以生者的身份接受亡者力量的天災勇士，他們既是生者也是死者，在任何判斷其生物種類時取原種類和不死生物中不利的一方。作爲亡者力量的持有者，無論死亡騎士本人的意願如何，死亡騎士都被認爲是黑暗生物，並且獲得黑暗生物特性，亡者的力量也同樣爲他們帶來益處，他無需食物和水，也不需要呼吸，受到亡者力量影響的死亡騎士皮膚成爲死者的蒼白色，頭髮也會變成銀色。",
+          "ref": "p25、p28"
+        },
+        {
+          "name": "天災領域",
+          "level": "B",
+          "rank": "無",
+          "text": "死亡騎士即使在無意識中也能釋放亡靈之力，在 10 米半徑之內形成被亡靈之力環繞的領域，死亡騎士可以在以下三種領域中選擇一個獲得效果，切換領域，壓制領域或展開領域是一個標準動作，直到死亡騎士主動壓制領域的效果纔會消失。",
+          "ref": "p25、p29–p32"
+        },
+        {
+          "name": "不死身軀 IV",
+          "level": "A",
+          "rank": "雙特性",
+          "text": "死亡騎士是以生者的身份接受亡者力量的天災勇士，他們既是生者也是死者，在任何判斷其生物種類時取原種類和不死生物中不利的一方。作爲亡者力量的持有者，無論死亡騎士本人的意願如何，死亡騎士都被認爲是黑暗生物，並且獲得黑暗生物特性，亡者的力量也同樣爲他們帶來益處，他無需食物和水，也不需要呼吸，受到亡者力量影響的死亡騎士皮膚成爲死者的蒼白色，頭髮也會變成銀色。",
+          "ref": "p34、p37"
+        },
+        {
+          "name": "無盡凜冬",
+          "level": "A",
+          "rank": "雙特性",
+          "text": "死亡騎士可以以一個整輪動作並消耗 5 點意志力來引導源於自己靈魂深處的寒冷炸裂，這種寒冷不但能使死亡騎士自身化爲堅冰，獲得 20 點硬度，持續到下回合死亡騎士開始時，也能從物理和精神雙重意義上衝擊範圍內的其他生物。\n無盡凜冬發動後，死亡騎士所有耐力 / 米範圍內的生物都會受到無盡凜冬的衝擊，造成相當於死亡騎士耐力值的寒冷嚴重傷害和麻痹點數，以及死亡騎士決心值的精神束縛，寒冷傷害反射豁免，麻痹點數強韌豁免，精神束縛點數意志豁免。",
+          "ref": "p34、p38–p39"
+        }
+      ]
+    },
+    {
+      "kind": "skills",
+      "title": "技能",
+      "branch": null,
+      "items": [
+        {
+          "name": "死亡之握",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "移動",
+          "cost": null,
+          "range": "基本移動速度",
+          "area": "無",
+          "target": "一個目標",
+          "duration": "立即",
+          "text": null,
+          "effect": null,
+          "note": "能耗：1 點符能",
+          "ref": "p52–p60"
+        },
+        {
+          "name": "凍結之觸",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "整輪",
+          "cost": null,
+          "range": "30 米",
+          "area": null,
+          "target": "一個生物",
+          "duration": "立即",
+          "text": null,
+          "effect": null,
+          "note": "能耗：1 點符能",
+          "ref": "p61–p68"
+        },
+        {
+          "name": "瘟疫打擊",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "標準",
+          "cost": null,
+          "range": "觸及",
+          "area": null,
+          "target": "一個生物",
+          "duration": "立即",
+          "text": null,
+          "effect": null,
+          "note": "能耗：1 點符能",
+          "ref": "p69–p76"
+        },
+        {
+          "name": "死亡打擊",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "標準",
+          "cost": null,
+          "range": "觸及",
+          "area": null,
+          "target": "一個生物",
+          "duration": "立即",
+          "text": null,
+          "effect": null,
+          "note": "能耗：1 點符能",
+          "ref": "p77–p86"
+        },
+        {
+          "name": "死亡纏繞",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "迅捷",
+          "cost": null,
+          "range": "30 米",
+          "area": null,
+          "target": "一個生物或者自己",
+          "duration": "立即",
+          "text": null,
+          "effect": null,
+          "note": "能耗：1 點符能",
+          "ref": "p87–p94"
+        },
+        {
+          "name": "沸血術",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "迅捷",
+          "cost": null,
+          "range": "以自身爲中心",
+          "area": "30 米",
+          "target": "所有目標",
+          "duration": "1 輪",
+          "text": null,
+          "effect": null,
+          "note": "能耗：1 點符文",
+          "ref": "p95–p105"
+        },
+        {
+          "name": "冰霜打擊",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準",
+          "cost": null,
+          "range": "觸及",
+          "area": null,
+          "target": "一個生物",
+          "duration": "立即",
+          "text": null,
+          "effect": null,
+          "note": "能耗：3 點符能",
+          "ref": "p107–p114"
+        },
+        {
+          "name": "爆發",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "迅捷",
+          "cost": null,
+          "range": "30 米",
+          "area": null,
+          "target": "一個生物",
+          "duration": "立即",
+          "text": null,
+          "effect": null,
+          "note": "能耗：3 點符能",
+          "ref": "p115–p122"
+        },
+        {
+          "name": "亡者復生",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準",
+          "cost": null,
+          "range": "感知 *10 米",
+          "area": null,
+          "target": null,
+          "duration": "永久",
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p123–p128",
+          "produces": "無（未具名屍體，§7 #8）"
+        },
+        {
+          "name": "滅跡",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準",
+          "cost": null,
+          "range": "觸及",
+          "area": null,
+          "target": "一個生物",
+          "duration": "立即",
+          "text": null,
+          "effect": null,
+          "note": "能耗：3 點符能",
+          "ref": "p129–p136"
+        },
+        {
+          "name": "符能打擊",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "迅捷",
+          "cost": null,
+          "range": "觸及",
+          "area": null,
+          "target": "一個生物",
+          "duration": "立即",
+          "text": null,
+          "effect": null,
+          "note": "能耗：見下",
+          "ref": "p138–p145"
+        },
+        {
+          "name": "死亡凋零",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "標準",
+          "cost": null,
+          "range": "視線內",
+          "area": "30 米半徑",
+          "target": null,
+          "duration": "1 分鐘",
+          "text": null,
+          "effect": null,
+          "note": "能耗：5 點符能",
+          "ref": "p146–p153"
+        },
+        {
+          "name": "天災大軍",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "整輪",
+          "cost": null,
+          "range": "觸及",
+          "area": null,
+          "target": "無",
+          "duration": "見下",
+          "text": null,
+          "effect": null,
+          "note": "能耗：5 點符能",
+          "ref": "p154–p162",
+          "produces": "無（食屍鬼／天災士兵未具名，§7 #8）"
+        },
+        {
+          "name": "符文刃舞",
+          "level": "A",
+          "price": "A+4000",
+          "branch": null,
+          "action": "移動",
+          "cost": null,
+          "range": "見下",
+          "area": null,
+          "target": "無",
+          "duration": "見下",
+          "text": null,
+          "effect": null,
+          "note": "能耗：見下",
+          "ref": "p163–p170",
+          "produces": "符文武器（p170）"
+        },
+        {
+          "name": "死疽",
+          "level": "A",
+          "price": "A+4000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": "自身",
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p171–p178"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

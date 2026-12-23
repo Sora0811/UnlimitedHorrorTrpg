@@ -1,0 +1,30 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_黑暗操縱者",
+  "type": "稱號",
+  "name": "黑暗操縱者",
+  "source": "資源/稱號/黑暗類/黑暗操縱者",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": "D+1000",
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "D",
+          "label": "",
+          "price": "D+1000",
+          "pool": "妖力",
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": null
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

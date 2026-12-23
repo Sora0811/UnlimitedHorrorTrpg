@@ -1,0 +1,48 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_你是那樣拉風的男人",
+  "type": "稱號",
+  "name": "你是那樣拉風的男人",
+  "source": "資源/稱號/技巧類/你是那樣拉風的男人",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": "D+1000",
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "D",
+          "label": "",
+          "price": "D+1000",
+          "pool": null,
+          "trees": [],
+          "traits": [
+            {
+              "name": "強烈的存在感",
+              "rank": "語意登錄"
+            }
+          ],
+          "special": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "kind": "features",
+      "title": "特性詳述",
+      "items": [
+        {
+          "name": "強烈的存在感",
+          "level": null,
+          "rank": "無",
+          "text": "購買此稱號後，無論你在何處，無論你周圍是誰，你永遠是人羣中最亮眼的那個。",
+          "ref": "p3"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

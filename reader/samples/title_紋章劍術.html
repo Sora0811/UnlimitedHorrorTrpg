@@ -1,0 +1,235 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>紋章劍術 — UHTRPG 資源</title>
+<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "title_紋章劍術", "type": "稱號", "name": "紋章劍術", "source": "資源/稱號/施法類/紋章劍術", "essence": "魔幻本質", "prerequisite": null, "oncePrice": null, "summary": "將各種術式能力定態爲紋章的樣式固化在武器上，使用時只需要輸入少許的能量就能讓術式自動啓動，因此有着優秀的泛用性和靈活性。", "sections": [{"kind": "levels", "title": "主體等級", "rows": [{"level": "D", "label": "", "price": "D+1000", "pool": "魔力", "trees": ["開啓D級紋章繪本購買權"], "traits": [{"name": "紋章繪製", "rank": "雙特性"}], "special": null, "text": null}, {"level": "C", "label": "", "price": "C+2000", "pool": null, "trees": ["開啓C級紋章繪本購買權"], "traits": [{"name": "紋章充能、紋章掌控", "rank": "無"}], "special": null, "text": null}, {"level": "B", "label": "", "price": "B+4000", "pool": null, "trees": ["開啓B級紋章繪本購買權"], "traits": [{"name": "提升-紋章充能、二重紋章", "rank": "無"}], "special": null, "text": null}, {"level": "A", "label": "", "price": "A+8000", "pool": null, "trees": ["開啓A級紋章繪本購買權"], "traits": [{"name": "紋章連鎖強化效應、紋章劍術強化", "rank": "無"}], "special": null, "text": null}]}, {"kind": "features", "title": "特性詳述", "items": [{"name": "紋章繪製", "level": "D", "rank": "雙特性", "text": "你的神祕學技能提升1級（上限5級）並獲得專業：紋章劍術；同時，你獲得了一個新技能手藝-紋章繪製，並且將其提升1級，通常來說這個技能能且只能用來繪製紋章，且無法通過其他方式獲得。", "ref": "p6、p8"}, {"name": "紋章充能", "level": "C", "rank": "無", "text": "你可以以一個迅捷動作支付3點魔力，使你正在持握的，未進行過任何附魔的近戰白刃武器如同進行過基礎附魔一般獲得精製品與大師級附魔所帶來的好處，持續你的意志值*1輪。", "ref": "p10、p12"}, {"name": "紋章掌控", "level": "C", "rank": "無", "text": "在激活紋章時，你可以用智力代替力量且用神祕學技能代替白刃技能進行近戰白刃攻擊檢定。", "ref": "p10、p13"}, {"name": "提升-紋章充能", "level": "B", "rank": "無", "text": "你可以以一個迅捷動作支付3點魔力，使你正在持握的，未進行過任何附魔的近戰白刃武器如同進行過基礎附魔一般獲得精製品與大師級附魔所帶來的好處，持續你的意志值*1輪。", "ref": "p15、p17"}, {"name": "二重紋章", "level": "B", "rank": "無", "text": "你現在可以用一個迅捷動作同時激活兩個紋章，但你仍需爲兩個紋章分別支付激活所需的魔力。", "ref": "p15、p18"}, {"name": "紋章連鎖強化效應", "level": "A", "rank": "無", "text": "一回合一次，每當你在當前場景激活紋章的次數累計至3的倍數時（即3，6，9，12，以此類推），你便可以立刻獲得一個標準動作，該標準動作只能用來進行近戰白刃攻擊，且無法攀附任何招式與能力，但被動效果可以正常生效。", "ref": "p20、p22"}, {"name": "紋章劍術強化", "level": "A", "rank": "無", "text": "你每輪獲得兩個額外的迅捷動作，但該迅捷動作只能用來激活紋章效果；你的近戰白刃攻擊檢定獲得【8加骰】，若已爲【8加骰】，則改爲獲得3點附加成功。\n紋章規則", "ref": "p20、p23"}]}], "notes": []}</script>
+<style>
+:root{--ink:#1c1916;--muted:#6b6258;--paper:#f7f1e5;--card:#fffdf7;--line:#d9cfbc;--accent:#8c2f21;--gold:#b8862b;--blue:#2f5d7c;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif TC","Source Han Serif TC","Songti TC","Microsoft JhengHei",serif;line-height:1.85;font-size:16.5px;background-image:radial-gradient(rgba(140,47,33,.03) 1px,transparent 1px);background-size:6px 6px}
+main{max-width:880px;margin:0 auto;padding:48px 28px 90px}
+header.kicker{letter-spacing:.35em;font-size:.78rem;color:var(--accent);text-transform:uppercase;margin-bottom:6px}
+h1{font-size:2.5rem;line-height:1.25;margin:0 0 10px;letter-spacing:.04em}
+h1::after{content:"";display:block;width:72px;height:3px;background:var(--accent);margin-top:14px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 6px;font-size:.92rem;color:var(--muted)}
+.meta b{color:var(--ink);font-weight:600;margin-right:6px}
+.summary{margin:18px 0 8px;padding:16px 20px;border-left:3px solid var(--gold);background:linear-gradient(90deg,rgba(184,134,43,.08),transparent 70%)}
+.summary p{margin:.45em 0}
+nav.toc{margin:26px 0 8px;font-size:.88rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 16px}
+nav.toc a{color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--line)}
+section.block{margin:46px 0 0}
+h2{font-size:1.45rem;letter-spacing:.08em;margin:0 0 16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h2::before{content:"◆";color:var(--accent);font-size:.7em;margin-right:10px;vertical-align:middle}
+.levels{display:flex;flex-direction:column;gap:14px}
+.level-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px 22px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.lv-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.lv-badge{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;padding:0 10px;border-radius:50%;background:var(--accent);color:#fff;font-size:1.05rem;letter-spacing:.02em;font-weight:700}
+.lv-label{font-size:1.12rem;font-weight:700;letter-spacing:.03em}
+.price{margin-left:auto;font-family:Georgia,"Times New Roman",serif;font-size:1rem;font-weight:700;color:var(--accent);background:#fbf1df;border:1px solid #e8d3a9;border-radius:999px;padding:2px 14px;white-space:nowrap}
+.lv-branch{font-size:.85rem;color:var(--muted);margin-top:4px}
+.marks{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
+.mark{font-size:.86rem;padding:2px 10px;border-radius:3px;background:#edf2f4;border:1px solid #cfdde3;color:var(--blue)}
+.mark.tree{background:#eef5ee;border-color:#cfdfcf;color:#3b5a38}
+ul.traits{margin:10px 0 2px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+ul.traits li{font-weight:600}
+.rank{display:inline-block;font-size:.74rem;font-weight:600;color:var(--accent);border:1px solid #dcb2a8;background:#fbeeea;border-radius:3px;padding:0 7px;margin-left:8px;vertical-align:1px}
+.special,.lv-text{margin:10px 0 0;font-size:.95rem}
+.features{display:flex;flex-direction:column;gap:16px}
+.feature h3{margin:0 0 6px;font-size:1.08rem;letter-spacing:.02em}
+.lv-mini{display:inline-block;font-size:.74rem;color:#fff;background:var(--accent);border-radius:3px;padding:0 7px;margin-right:8px;vertical-align:1px;font-weight:400}
+.ref{float:right;font-size:.74rem;color:#a59a8b;font-weight:400;font-family:Georgia,serif;letter-spacing:.02em}
+.ftext p{margin:.35em 0}
+.branch-h{margin:26px 0 6px;font-size:1.12rem;letter-spacing:.06em;color:var(--accent);border-left:4px solid var(--accent);padding-left:10px}
+.skill-lv{font-size:.82rem;letter-spacing:.25em;color:var(--muted);margin:16px 0 6px;border-bottom:1px dashed var(--line);padding-bottom:3px}
+.skills{display:flex;flex-direction:column;gap:10px}
+.skill{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px;padding:10px 16px}
+.skill h4{margin:0 0 4px;font-size:1.03rem;letter-spacing:.02em}
+.skill h4 .price{font-size:.82rem;padding:0 10px;margin-left:10px;vertical-align:1px}
+.smeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.84rem;color:var(--muted);margin:2px 0 4px}
+.smeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.skill p{margin:.3em 0;font-size:.95rem}
+.effect{margin:.2em 0}
+.snote{color:var(--muted);font-size:.86rem}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:.92rem}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f0e6d2;letter-spacing:.05em}
+.prose p{margin:.5em 0}
+footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+@media print{body{background:#fff}main{padding:0}.level-card,.skill,.feature{break-inside:avoid}}
+@media (max-width:620px){h1{font-size:2rem}main{padding:28px 16px 60px}.price{margin-left:0}}
+.trait-blocks{margin-top:12px;border-top:1px dashed var(--line);padding-top:8px;display:flex;flex-direction:column;gap:10px}
+.tb-name{font-weight:700;font-size:1.02rem;letter-spacing:.01em}
+.tb-text{margin-top:2px;font-size:.95rem}
+.tb-text p{margin:.3em 0}
+.copy{margin-left:auto;font-size:.78rem;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:4px;padding:3px 10px;font-family:inherit;line-height:1.6}
+.copy:hover{border-color:var(--accent);color:var(--accent)}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#1c1916;color:#fff;padding:8px 18px;border-radius:4px;font-size:.85rem;opacity:0;transition:opacity .2s;pointer-events:none;z-index:99}
+.toast.show{opacity:.92}
+@media print{.copy{display:none}}
+.parent-link{font-size:.85rem;color:var(--muted);margin:0 0 6px}
+.parent-link a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,47,33,.3)}
+.rel-pill{display:inline-block;font-size:.72rem;border:1px solid #dcb2a8;background:#fbeeea;color:var(--accent);border-radius:3px;padding:0 7px;margin-left:6px}
+.children{display:flex;flex-direction:column;gap:8px}
+.child-card{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px;padding:9px 14px;color:var(--ink);text-decoration:none}
+.child-card:hover{border-color:var(--accent);background:#fff}
+.child-name{font-weight:700;font-size:1.02rem}
+.child-go{margin-left:auto;font-size:.8rem;color:var(--muted)}
+.child-card .ref{float:none;margin-left:auto}
+.trait-children{margin-top:5px;font-size:.86rem}
+.trait-children a.child-link{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,47,33,.35);padding-bottom:1px}
+.trait-children a.child-link:hover{border-bottom-color:var(--accent)}
+.tb-choice p{margin:.28em 0}
+.tb-choice.chosen{background:#fbf1df;border-left:3px solid var(--gold);padding:4px 10px;border-radius:3px;margin-top:4px}
+.opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
+.opt-rule{font-size:.86rem;color:var(--muted);background:#fff;border-left:3px solid var(--line);padding:6px 12px;margin:0 0 10px}
+.opt-hint{font-size:.82rem;color:var(--muted);margin:0 0 6px}
+.opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
+.opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
+.opt-choice:hover{border-color:var(--accent)}
+.opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
+.opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
+.opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
+.options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
+.tb-choice:empty{display:none}
+</style></head><body><main>
+<header><div class="kicker">稱號</div>
+<h1>紋章劍術</h1>
+<div class="meta"><span><b>本質</b>魔幻本質</span></div>
+<div class="summary"><p>將各種術式能力定態爲紋章的樣式固化在武器上，使用時只需要輸入少許的能量就能讓術式自動啓動，因此有着優秀的泛用性和靈活性。</p></div>
+</header>
+<nav class="toc"><a href="#s0">主體等級</a> <a href="#extra-features">其他特性</a></nav>
+<section id="s0" id="sec-6694830542492338619" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card">
+<div class="lv-head"><span class="lv-badge">D</span>
+<span class="price">D+1000</span>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
+<div class="marks"><span class="mark pool">能量池：魔力</span><span class="mark tree">技能樹：開啓D級紋章繪本購買權</span></div>
+<div class="trait-blocks">
+<div class="tb" data-trait="紋章繪製" data-level="D">
+<div class="tb-name">紋章繪製<span class="rank">雙特性</span></div>
+<div class="tb-text"><p>你的神祕學技能提升1級（上限5級）並獲得專業：紋章劍術；同時，你獲得了一個新技能手藝-紋章繪製，並且將其提升1級，通常來說這個技能能且只能用來繪製紋章，且無法通過其他方式獲得。</p></div>
+<div class="tb-choice" data-choice-level="D" data-trait="紋章繪製"></div>
+
+</div>
+</div>
+</article>
+<article class="level-card">
+<div class="lv-head"><span class="lv-badge">C</span>
+<span class="price">C+2000</span>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
+<div class="marks"><span class="mark tree">技能樹：開啓C級紋章繪本購買權</span></div>
+<div class="trait-blocks">
+<div class="tb" data-trait="紋章充能、紋章掌控" data-level="C">
+<div class="tb-name">紋章充能、紋章掌控</div>
+<div class="tb-choice" data-choice-level="C" data-trait="紋章充能、紋章掌控"></div>
+
+</div>
+</div>
+</article>
+<article class="level-card">
+<div class="lv-head"><span class="lv-badge">B</span>
+<span class="price">B+4000</span>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
+<div class="marks"><span class="mark tree">技能樹：開啓B級紋章繪本購買權</span></div>
+<div class="trait-blocks">
+<div class="tb" data-trait="提升-紋章充能、二重紋章" data-level="B">
+<div class="tb-name">提升-紋章充能、二重紋章</div>
+<div class="tb-choice" data-choice-level="B" data-trait="提升-紋章充能、二重紋章"></div>
+
+</div>
+</div>
+</article>
+<article class="level-card">
+<div class="lv-head"><span class="lv-badge">A</span>
+<span class="price">A+8000</span>
+<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
+<div class="marks"><span class="mark tree">技能樹：開啓A級紋章繪本購買權</span></div>
+<div class="trait-blocks">
+<div class="tb" data-trait="紋章連鎖強化效應、紋章劍術強化" data-level="A">
+<div class="tb-name">紋章連鎖強化效應、紋章劍術強化</div>
+<div class="tb-choice" data-choice-level="A" data-trait="紋章連鎖強化效應、紋章劍術強化"></div>
+
+</div>
+</div>
+</article>
+</div></section>
+<section id="extra-features" class="block"><h2>其他特性</h2><div class="features">
+<article class="feature">
+<h3><span class="lv-mini">C</span>紋章充能<span class="ref">p10、p12</span></h3>
+<div class="ftext"><p>你可以以一個迅捷動作支付3點魔力，使你正在持握的，未進行過任何附魔的近戰白刃武器如同進行過基礎附魔一般獲得精製品與大師級附魔所帶來的好處，持續你的意志值*1輪。</p></div>
+
+</article>
+<article class="feature">
+<h3><span class="lv-mini">C</span>紋章掌控<span class="ref">p10、p13</span></h3>
+<div class="ftext"><p>在激活紋章時，你可以用智力代替力量且用神祕學技能代替白刃技能進行近戰白刃攻擊檢定。</p></div>
+
+</article>
+<article class="feature">
+<h3><span class="lv-mini">B</span>提升-紋章充能<span class="ref">p15、p17</span></h3>
+<div class="ftext"><p>你可以以一個迅捷動作支付3點魔力，使你正在持握的，未進行過任何附魔的近戰白刃武器如同進行過基礎附魔一般獲得精製品與大師級附魔所帶來的好處，持續你的意志值*1輪。</p></div>
+
+</article>
+<article class="feature">
+<h3><span class="lv-mini">B</span>二重紋章<span class="ref">p15、p18</span></h3>
+<div class="ftext"><p>你現在可以用一個迅捷動作同時激活兩個紋章，但你仍需爲兩個紋章分別支付激活所需的魔力。</p></div>
+
+</article>
+<article class="feature">
+<h3><span class="lv-mini">A</span>紋章連鎖強化效應<span class="ref">p20、p22</span></h3>
+<div class="ftext"><p>一回合一次，每當你在當前場景激活紋章的次數累計至3的倍數時（即3，6，9，12，以此類推），你便可以立刻獲得一個標準動作，該標準動作只能用來進行近戰白刃攻擊，且無法攀附任何招式與能力，但被動效果可以正常生效。</p></div>
+
+</article>
+<article class="feature">
+<h3><span class="lv-mini">A</span>紋章劍術強化<span class="ref">p20、p23</span></h3>
+<div class="ftext"><p>你每輪獲得兩個額外的迅捷動作，但該迅捷動作只能用來激活紋章效果；你的近戰白刃攻擊檢定獲得【8加骰】，若已爲【8加骰】，則改爲獲得3點附加成功。</p><p>紋章規則</p></div>
+
+</article>
+</div></section>
+<footer><span>來源：資源/稱號/施法類/紋章劍術</span><span>UHTRPG 資源資料 v1</span></footer>
+</main><div id="toast" class="toast"></div>
+<script>
+function copyCard(btn){
+  var card = btn.closest('.level-card');
+  var clone = card.cloneNode(true);
+  clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+  var text = clone.innerText.replace(/\n{3,}/g, '\n\n').trim();
+  function done(){ var t = document.getElementById('toast'); if(!t) return; t.textContent = '已複製本級內容'; t.classList.add('show'); setTimeout(function(){ t.classList.remove('show'); }, 1400); }
+  function fallback(){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(e) {} document.body.removeChild(ta); }
+  if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
+}
+</script>
+<script>
+(function(){
+  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
+  var OPT = null;
+  RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
+  if (!OPT) return;
+  function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.applyChoice = function(){
+    var ids = [];
+    document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
+    var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    document.querySelectorAll('.tb-choice').forEach(function(el){
+      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      var lv = el.getAttribute('data-choice-level');
+      if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
+      else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }
+    });
+    document.querySelectorAll('.skill-branch').forEach(function(w){
+      var br = w.getAttribute('data-branch') || '';
+      if (!styles.length || br === '' || br === '共通') { w.style.display = ''; }
+      else { w.style.display = styles.some(function(o){ return o.name === br; }) ? '' : 'none'; }
+    });
+    var st = document.getElementById('opt-status');
+    if (st) st.textContent = styles.length ? ('目前顯示：' + styles.map(function(o){ return o.name; }).join('、') + '（已選 ' + styles.length + ' 種；僅預覽，不代表規則並存）') : '目前顯示：全部（自由預覽）';
+  };
+  window.clearChoice = function(){
+    document.querySelectorAll('input[name="uhtrpg-option"]').forEach(function(cb){ cb.checked = false; });
+    window.applyChoice();
+  };
+})();
+</script>
+</body></html>

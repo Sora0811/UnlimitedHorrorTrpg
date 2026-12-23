@@ -82,10 +82,16 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .tb-choice p{margin:.28em 0}
 .tb-choice.chosen{background:#fbf1df;border-left:3px solid var(--gold);padding:4px 10px;border-radius:3px;margin-top:4px}
 .opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
+.opt-rule{font-size:.86rem;color:var(--muted);background:#fff;border-left:3px solid var(--line);padding:6px 12px;margin:0 0 10px}
+.opt-hint{font-size:.82rem;color:var(--muted);margin:0 0 6px}
 .opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
 .opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
 .opt-choice:hover{border-color:var(--accent)}
 .opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
+.opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
+.opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
+.options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
 </style></head><body><main>
 <header><div class="kicker">子資源</div>
@@ -174,22 +180,27 @@ function copyCard(btn){
   if (!OPT) return;
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
-  window.applyChoice = function(id){
-    var style = null;
-    OPT.options.forEach(function(o){ if (o.id === id) style = o; });
+  window.applyChoice = function(){
+    var ids = [];
+    document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
+    var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
     document.querySelectorAll('.tb-choice').forEach(function(el){
       if (el.getAttribute('data-trait') !== '呼吸法') return;
       var lv = el.getAttribute('data-choice-level');
-      if (style) { el.innerHTML = pHtml(style.benefits[lv] || ''); el.className = 'tb-choice chosen'; }
+      if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
       else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }
     });
     document.querySelectorAll('.skill-branch').forEach(function(w){
       var br = w.getAttribute('data-branch') || '';
-      if (!style || br === '' || br === '共通') { w.style.display = ''; }
-      else { w.style.display = (br === style.name) ? '' : 'none'; }
+      if (!styles.length || br === '' || br === '共通') { w.style.display = ''; }
+      else { w.style.display = styles.some(function(o){ return o.name === br; }) ? '' : 'none'; }
     });
     var st = document.getElementById('opt-status');
-    if (st) st.textContent = style ? ('目前顯示：' + style.name + '（已選定；其他流派及其技能隱藏）') : '目前顯示：全部（自由預覽）';
+    if (st) st.textContent = styles.length ? ('目前顯示：' + styles.map(function(o){ return o.name; }).join('、') + '（已選 ' + styles.length + ' 種；僅預覽，不代表規則並存）') : '目前顯示：全部（自由預覽）';
+  };
+  window.clearChoice = function(){
+    document.querySelectorAll('input[name="uhtrpg-option"]').forEach(function(cb){ cb.checked = false; });
+    window.applyChoice();
   };
 })();
 </script>

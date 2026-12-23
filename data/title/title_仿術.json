@@ -1,0 +1,30 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_仿術",
+  "type": "稱號",
+  "name": "仿術",
+  "source": "資源/稱號/技巧類/仿術",
+  "essence": null,
+  "prerequisite": "擁有魔力池",
+  "oncePrice": "C+4000",
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "C",
+          "label": "",
+          "price": "C+4000",
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": null
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

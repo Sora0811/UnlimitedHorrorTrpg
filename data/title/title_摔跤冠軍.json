@@ -1,0 +1,598 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_摔跤冠軍",
+  "type": "稱號",
+  "name": "摔跤冠軍",
+  "source": "資源/稱號/肉搏類/摔跤冠軍",
+  "essence": "特異本質",
+  "prerequisite": "肉搏技能等級3",
+  "oncePrice": null,
+  "summary": "角力，指徒手相搏，較量武力。是人們用自身的力量而不借用任何工具去征服自然界的一項活動。從某種意義上說，這是人類最原始、最早的一項體育活動。並逐漸演變爲現如今的摔跤運動。",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "D",
+          "label": "摔跤手",
+          "price": "D+1000",
+          "pool": null,
+          "trees": [
+            "開啓 D級摔跤技"
+          ],
+          "traits": [
+            {
+              "name": "精通擒抱",
+              "rank": "雙特性"
+            },
+            {
+              "name": "重心調整",
+              "rank": "無"
+            },
+            {
+              "name": "忍耐力驚人",
+              "rank": "無"
+            },
+            {
+              "name": "控制力道",
+              "rank": "無"
+            }
+          ],
+          "special": "由於沒有能量池，額外獲得1個特性",
+          "text": null
+        },
+        {
+          "level": "C",
+          "label": "摔跤達人",
+          "price": "C+2000",
+          "pool": null,
+          "trees": [
+            "開啓 C級摔跤技"
+          ],
+          "traits": [
+            {
+              "name": "千錘百煉",
+              "rank": "無"
+            },
+            {
+              "name": "靈魂技藝",
+              "rank": "無"
+            },
+            {
+              "name": "劇痛忍耐",
+              "rank": "雙特性"
+            }
+          ],
+          "special": null,
+          "text": null
+        },
+        {
+          "level": "B",
+          "label": "摔跤冠軍",
+          "price": "B+4000",
+          "pool": null,
+          "trees": [
+            "開啓 B級摔跤技"
+          ],
+          "traits": [
+            {
+              "name": "角力大師",
+              "rank": "雙特性"
+            },
+            {
+              "name": "抗打擊訓練",
+              "rank": "無"
+            },
+            {
+              "name": "金腰帶得主",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "kind": "features",
+      "title": "特性詳述",
+      "items": [
+        {
+          "name": "精通擒抱",
+          "level": "D",
+          "rank": "雙特性",
+          "text": "你的“擒拿”專長等級提升1級，最高到4級。",
+          "ref": "p9、p11"
+        },
+        {
+          "name": "重心調整",
+          "level": "D",
+          "rank": "無",
+          "text": "現在你可以使用肉搏技能代替運動技能進行平衡感檢定。你在肉搏技能上的擒抱專業會爲平衡感檢定提供額外的1DP專業加值，這可以與原本的專業加值疊加。",
+          "ref": "p9、p14"
+        },
+        {
+          "name": "忍耐力驚人",
+          "level": "D",
+          "rank": "無",
+          "text": "你的強韌檢定獲得4DP的修行加值。",
+          "ref": "p9、p12"
+        },
+        {
+          "name": "控制力道",
+          "level": "D",
+          "rank": "無",
+          "text": "任何時候，當你對一個目標造成的傷害足以致其死亡時，你可以在目標的生命值被嚴重傷害填滿後，將溢出的傷害轉化爲等額的暈眩點數，目標強韌豁免。這個暈眩點數不可疊加。",
+          "ref": "p9、p13"
+        },
+        {
+          "name": "千錘百煉",
+          "level": "C",
+          "rank": "無",
+          "text": "你在進行擒抱與使用本稱號下的技能時，你的肉搏技能等級每爲你帶來2點附加成功，則你的加骰提升1級，最高 8 加骰。",
+          "ref": "p18、p20"
+        },
+        {
+          "name": "靈魂技藝",
+          "level": "C",
+          "rank": "無",
+          "text": "你的天生武器在進行擒抱與使用本稱號下的技能時，獲得【魔法】、【幽冥】特性。",
+          "ref": "p18、p19"
+        },
+        {
+          "name": "劇痛忍耐",
+          "level": "C",
+          "rank": "雙特性",
+          "text": "你的強韌檢定獲得傳奇力量/ DP 的修行加值，你的意志檢定獲得傳奇耐力/ DP 的修行加值。",
+          "ref": "p18、p21"
+        },
+        {
+          "name": "角力大師",
+          "level": "B",
+          "rank": "雙特性",
+          "text": "當你進行擒抱時，如果你擒抱的目標體積大於你，那麼你的每1點傳奇力量與傳奇耐力都可以使目標的體積視爲比原本小2點，最低將目標的體積降低到與你相同；如果你的體積大於或等於目標，你的體積視爲比原本高出傳奇力量與傳奇耐力之和的2倍的數值。",
+          "ref": "p25、p26"
+        },
+        {
+          "name": "抗打擊訓練",
+          "level": "B",
+          "rank": "無",
+          "text": "你的每1點傳奇力量與傳奇耐力都會提升你的1點天生防禦。你因爲本能力獲得的天生防禦到達6點時，你獲得基於該天生防禦的【防彈】；你因爲本能力獲得的天生防禦到達12點時，你獲得基於該天生防禦的【防能量武器】。",
+          "ref": "p25、p27"
+        },
+        {
+          "name": "金腰帶得主",
+          "level": "B",
+          "rank": "無",
+          "text": "當你進行力量相關或耐力相關的檢定時，獲得4 DP的士氣加值 。",
+          "ref": "p25、p28"
+        }
+      ]
+    },
+    {
+      "kind": "skills",
+      "title": "技能",
+      "branch": null,
+      "items": [
+        {
+          "name": "萬用擒抱",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "無",
+          "effect": "當你手中持有體積小於等於3的人造武器時",
+          "note": null,
+          "ref": "p30–p34"
+        },
+        {
+          "name": "蠍式十字鎖",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "將對手的雙腿捲曲於自己跨內，雙手勒緊其雙臂。",
+          "effect": "只有當你壓制了一個目標後才能使用本技能。",
+          "note": null,
+          "ref": "p35–p45"
+        },
+        {
+          "name": "十字手部固定",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "雙腿夾住對手的手臂，十字交叉於目標胸前",
+          "effect": "你進行一次擒抱檢定，對被壓制中的一個目標的一條手臂造成成功數/ 點 肢體妨害點數",
+          "note": null,
+          "ref": "p46–p57"
+        },
+        {
+          "name": "扣頸斷頭臺",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "抗住目標頸部，然後起跳下墜，對目標頸部咽喉造成巨大傷害。",
+          "effect": "你對被壓制或者被擒抱中的一個目標進行一次肉搏攻擊",
+          "note": null,
+          "ref": "p58–p70"
+        },
+        {
+          "name": "射手固定",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "將對手雙腿十字交叉與自己大腿之上，全力彎曲。",
+          "effect": "你對被壓制或者被擒抱中的一個目標進行一次肉搏攻擊",
+          "note": null,
+          "ref": "p71–p81"
+        },
+        {
+          "name": "擒抱反擊",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "反射動作",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "無",
+          "effect": "當你受到近戰攻擊並且被造成傷害",
+          "note": null,
+          "ref": "p83–p92"
+        },
+        {
+          "name": "腳踝鎖",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "1點意志力",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "將對手 掀翻在地，奮力扭曲其腳踝。",
+          "effect": "你對被壓制或者被擒抱中的一個目標進行一次肉搏攻擊",
+          "note": null,
+          "ref": "p93–p103"
+        },
+        {
+          "name": "剃刀十字架",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "1點意志力",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "抓住對手的臂膀反身奮力高舉，並用全力將其砸向地面。",
+          "effect": "你對被壓制或者被擒抱中的一個目標進行一次肉搏攻擊",
+          "note": null,
+          "ref": "p104–p116"
+        },
+        {
+          "name": "傑里科長城",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "將對手的雙腿夾與腋下，全力反向彎折其整條脊椎。",
+          "effect": "你對被壓制或者被擒抱中的一個目標直接造成相當於你肉搏技能等級* 1點 劇痛點數",
+          "note": null,
+          "ref": "p117–p127"
+        },
+        {
+          "name": "黑寡婦背折",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "1點意志力",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "將對手反向背在背上，然後全力摔向地面。",
+          "effect": "你對被壓制中的一個目標進行一次肉搏攻擊。",
+          "note": null,
+          "ref": "p128–p139"
+        },
+        {
+          "name": "扣頸摔",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "在不同的使用者手中，這個技能又叫做鑽石切、RKO。",
+          "effect": "你對目標發起一次擒抱。",
+          "note": null,
+          "ref": "p140–p154"
+        },
+        {
+          "name": "蛇王D DT",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "1點意志力",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "鎖住對手頭部，落下後使對手頭部撞到地面。",
+          "effect": "你對目標發起一次擒抱。",
+          "note": null,
+          "ref": "p155–p164"
+        },
+        {
+          "name": "高位踢",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "在不同的使用者手中，這個技能又叫做愛爾蘭大腳、下顎粉碎踢等。",
+          "effect": "你選擇目標的頭部、眼睛或咽喉，進行一次特定部位肉搏攻擊。",
+          "note": null,
+          "ref": "p165–p175"
+        },
+        {
+          "name": "戰神之錘",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "將對手舉起後倒轉，與目標同時砸向地面。（表蓮華！）",
+          "effect": "你對目標發起一次擒抱。",
+          "note": null,
+          "ref": "p176–p185"
+        },
+        {
+          "name": "犀牛衝撞",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "在不同的使用者手中，這個技能又叫做飛肩衝或者飛衝肩。",
+          "effect": "現在你在使用 肉搏攻擊 進行衝鋒時",
+          "note": null,
+          "ref": "p186–p190"
+        },
+        {
+          "name": "圓月彎刀",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "原地後空翻，然後砸向對手。",
+          "effect": "你對目標進行一次肉搏攻擊 。",
+          "note": null,
+          "ref": "p191–p200"
+        },
+        {
+          "name": "完美背摔",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "發動一次完美的工字型背摔，敵人將頭部着地。",
+          "effect": "你對目標發起一次擒抱。",
+          "note": null,
+          "ref": "p201–p211"
+        },
+        {
+          "name": "炸彈摔",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "將對手架在自己頭部，然後奮力摔打向地面。",
+          "effect": "只有當你壓制了一個目標後才能使用本技能。",
+          "note": null,
+          "ref": "p213–p226"
+        },
+        {
+          "name": "駱駝鎖",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "將對手反身至於胯下，將其雙臂架於自己大腿之上",
+          "effect": "只有當你擒抱或壓制了一個目標後才能使用本技能。",
+          "note": null,
+          "ref": "p227–p237"
+        },
+        {
+          "name": "魔蠍之刺",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "3點意志力",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "將對手頭部夾於腋下，然後徑直朝地面摔去。",
+          "effect": "你對被擒抱或壓制中的一個目標對頭部的特定部位進行一次肉搏攻擊。",
+          "note": null,
+          "ref": "p238–p250"
+        },
+        {
+          "name": "肌肉重摔",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "將擒抱住的對手倒轉捲曲，並扛在肩上",
+          "effect": "你對被擒抱或壓制中的一個目標進行一次肉搏攻擊",
+          "note": null,
+          "ref": "p253–p263"
+        },
+        {
+          "name": "霸王舉鼎",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "特殊",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "見下",
+          "text": "將你的對手舉起，並砸向地面，造成傷害。",
+          "effect": "只有當你擒抱了一個目標後才能使用本技能。",
+          "note": null,
+          "ref": "p264–p278"
+        },
+        {
+          "name": "封喉鎖臂",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "無",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "無",
+          "effect": "你對目標發起一次擒抱。",
+          "note": null,
+          "ref": "p279–p290"
+        },
+        {
+          "name": "捨身攻擊",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "整輪動作",
+          "cost": "無",
+          "range": "敏感範圍",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "在不同的使用者手中，這個技能又叫做超級飛肘、致命飛踏",
+          "effect": "你只能對無法移動的目標使用這個技能。",
+          "note": null,
+          "ref": "p291–p303"
+        },
+        {
+          "name": "名門攻擊",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "3點意志力",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "將對手的雙手扣在其身後，然後舉起摔在地上",
+          "effect": "只有當你擒抱或者壓制了一個目標後才能使用本技能。",
+          "note": null,
+          "ref": "p304–p314"
+        },
+        {
+          "name": "極限原子爆炸",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "整輪動作",
+          "cost": "3點意志力",
+          "range": "觸及",
+          "area": "無",
+          "target": "1個目標",
+          "duration": "立即",
+          "text": "連續進行三次背摔，然後發動一次螺旋打樁機。",
+          "effect": "你對目標發起一次擒抱。",
+          "note": null,
+          "ref": "p315–p327"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}
