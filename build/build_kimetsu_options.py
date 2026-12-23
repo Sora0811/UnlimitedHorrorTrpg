@@ -19,7 +19,8 @@ STYLE_RE = re.compile(r'^(水|炎|音|霞|雷|獸|蟲|戀)之呼吸：')
 SKILL_RE = re.compile(r'^(水|炎|音|霞|雷|獸|蟲|戀)之呼吸')
 
 
-NOTE = 'D 級時於下列呼吸法選定一項並獲得（互斥；選定後不可更換）。選定後，各級「呼吸法」特性只顯示該流派條文；技能只顯示共通與該流派招式。（本頁可勾選多項，僅供預覽比較；不代表規則並存。）'
+QUOTE = '本稱號可反覆購買，但反覆購買本稱號只能夠獲得“呼吸法”特性帶來的好處，這意味着你反覆購買本稱號時可以再選擇一項你未獲得的呼吸法獲得，若你買了多個稱號，則其“呼吸法”後續需要如常購買升級，當你有多項呼吸法時，你能夠以一個自由動作同時啓動所有你已掌握的呼吸法並獲得對應的效果，不同呼吸法提供的修行加值可以疊加計算。'
+NOTE = 'D 級選定一項並獲得（互斥）。本稱號可反覆購買，每多買一次可再選一項未獲得的呼吸法（見原文）；多項呼吸法可同時啓動、修行加值可疊加。此頁勾選多項＝預覽已掌握的多個呼吸法（不含重複購買計價）。'
 
 
 def main():
@@ -27,9 +28,11 @@ def main():
     existing = next((s for s in d['sections'] if s.get('kind') == 'options'), None)
     if existing is not None:
         existing['note'] = NOTE
+        existing['rule'] = QUOTE
+        existing['allowMulti'] = True
         existing['previewMulti'] = True
         io.open(PATH, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=2))
-        print('already built: note/previewMulti updated')
+        print('already built: note/rule/allowMulti updated')
         return
     options = {sid: {'id': sid, 'name': name, 'benefits': {}} for sid, name in STYLES}
     for s in d['sections']:
@@ -61,6 +64,8 @@ def main():
         'title': '呼吸法選擇',
         'choose': 1,
         'previewMulti': True,
+        'allowMulti': True,
+        'rule': QUOTE,
         'note': NOTE,
         'options': [options[sid] for sid, _ in STYLES],
     }

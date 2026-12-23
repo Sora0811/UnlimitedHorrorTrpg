@@ -62,6 +62,6 @@
 
 1. ~~修 `build/make_reader_site.py` 搜尋索引截斷（`clean[:400]`／規則 `[:300]`），重建 search-index 並驗證深處關鍵詞。~~ **已完成（2026-12-21）**：`make_reader_site.py` 已改全文；`reader/search-index.json` 已重建（1,083 條、12.6 MB），深處查詢命中（滋養死靈→死靈法師；納米維修機器人→機裝體；提升-二類生命→太陽階梯；封鎖領域→3；冷鋼太刀→死侍）。
 2. ~~item 級索引（瘦身：id/name/kind/resource/level/price/acquisition/prereq/summary/ref）——首批 唐門、機裝體、太陽階梯、死靈法師。~~ **已完成（2026-12-21）**：6 主資源＋22 子資源 → 340 張卡（`data/index/items.json`；`build/build_item_index.py`）。JSON 新增：唐門、機裝體、太陽階梯。
-3. 搜尋結果卡片（來源／價格／前提）、分組排序、類型篩選（**下一步**：reader/script.js 接 `data/index/items.json`）。
+3. ~~搜尋結果卡片（來源／價格／前提）、分組排序、類型篩選（reader/script.js 接 `data/index/items.json`）~~ **已完成第一版（2026-12-23）**：reader 搜尋先顯「項目命中」卡（名稱／類型／級／價／取得方式／前提／摘要）→ 依資源分組＋種類 chip 篩選；點擊開 `reader/samples/` 樣張頁（新視窗）；下方仍列頁面全文命中。`make_reader_site.py` 的 SEARCH_JS 已同步；以無頭 Edge 實測 `?q=滋養死靈` 顯示「項目 1 個、頁面 1 個」。
 4. 選級預覽＋替換劃線＋複製（太陽階梯、CO 指揮官）。
 5. 之後：改造 178 登錄 → 其他類型 → 165 稱號轉 JSON → 狀態／改善表單／批次替換。

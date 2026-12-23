@@ -229,9 +229,15 @@ def render_options(sec):
     out = [f'<section class="block options-board"><h2>{title}</h2>']
     if sec.get('note'):
         out.append(f'<p class="opt-note">{esc(sec["note"])}</p>')
+    if sec.get('rule'):
+        out.append(f'<p class="opt-rule">原文：{esc(sec["rule"])}</p>')
+    multi = bool(sec.get('allowMulti'))
+    itype = 'checkbox' if multi else 'radio'
+    if not multi:
+        out.append('<p class="opt-hint">（互斥選項：只能選一項）</p>')
     out.append('<div class="opt-bar">')
     for o in sec.get('options', []):
-        out.append(f'<label class="opt-choice"><input type="checkbox" name="uhtrpg-option" value="{esc(o.get("id",""))}" onchange="applyChoice()"> {esc(o.get("name",""))}</label>')
+        out.append(f'<label class="opt-choice"><input type="{itype}" name="uhtrpg-option" value="{esc(o.get("id",""))}" onchange="applyChoice()"> {esc(o.get("name",""))}</label>')
     out.append('<button class="opt-clear" type="button" onclick="clearChoice()">清除選擇（全部）</button>')
     out.append('</div><div class="opt-status" id="opt-status">目前顯示：全部（自由預覽）</div></section>')
     return '\n'.join(out)
@@ -317,6 +323,8 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .tb-choice p{margin:.28em 0}
 .tb-choice.chosen{background:#fbf1df;border-left:3px solid var(--gold);padding:4px 10px;border-radius:3px;margin-top:4px}
 .opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
+.opt-rule{font-size:.86rem;color:var(--muted);background:#fff;border-left:3px solid var(--line);padding:6px 12px;margin:0 0 10px}
+.opt-hint{font-size:.82rem;color:var(--muted);margin:0 0 6px}
 .opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
 .opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
 .opt-choice:hover{border-color:var(--accent)}

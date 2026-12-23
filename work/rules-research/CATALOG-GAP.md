@@ -11,6 +11,7 @@
 - 修正（2026-12-21）：機裝體 26 條技能樹特性（產能、電力強化、自動維修…）原本落在頁尾「其他特性」；已加 `features[].tree`（D 級 5、C 級 17、B 級 4；`build/annotate_tree_traits.py`），渲染器改為「技能樹特性」分組，頁尾「其他特性」消失；item 索引 acquisition 改 `tree`（tree 245／direct 62／attached 27／upgrade 6）。另新增樣張首頁 `reader/samples/index.html`（6 主資源＋子資料連結）與腳本 `build/make_samples_index.py`。
 - 擴充（2026-12-21）：**特性內嵌子資料拆出**——死靈法師「神之本源」內嵌的風月規格（原 1078 字）拆出：特性只留 276 字＋`children: [{id,name}]` 連結；風月子頁承接召喚／屬性／能力（800 字）。死屍製作 D/C/B/A 加召喚物連結（死靈士兵／骷髏／殭屍／幽靈）。薩滿祭司 4 附屬（圖騰、幽魂狼、土元素、火元素）拆成子資料來源；「製作圖騰」只留 80 字＋圖騰連結。渲染器：特性下方顯示「→ 子資料來源：…」。掃描工具 `build/scan_embedded_children.py` → `EMBEDDED-CHILDREN-CANDIDATES.md`（7 條候選）。
 - 分支選擇試行（2026-12-23，鬼滅之刃）：`options` 新 kind — 8 種呼吸法（水／炎／音／霞／雷／獸／蟲／戀）之 D/C/B/A 條文移出「呼吸法」特性（各級只留共通規則），選項區塊置於**主體等級之前**（第一次能選擇的位置上方）；列「全部（自由預覽）」狀態＋可**多選** checkbox＋清除鈕（2026-12-23 維護者回饋：位置太下面→上移；呼吸法可多選，複選方案後續再議）。選定後各級呼吸法只顯示所選流派合併條文，技能只顯示共通＋所選流派（8 個 `branch`）；狀態行列所選清單。多選僅供預覽比較（`previewMulti`），原文 D 級仍為互斥單選。53 技能 branch：共通 1／水 11／炎 5／音 3／霞 7／雷 7／獸 10／蟲 4／戀 5。工具 `build/build_kimetsu_options.py`；schema §7 options。
+- 共存／搜尋（2026-12-23）：`options` 加 `allowMulti`（預設 false＝互斥 radio；鬼滅 true＝checkbox 多選，附 `rule` 原文引句「本稱號可反覆購買…修行加值可以疊加計算」）。reader 搜尋接上 `data/index/items.json`（第一版）：項目命中卡（名稱／類型／級／價／取得方式／前提／摘要）→ 依資源分組、種類 chip 篩選；下方頁面全文命中。以無頭 Edge 實測 `reader/index.html?q=滋養死靈` → 項目 1（技能 Lv C C+1000 技能樹）＋頁面 1（死靈法師）。搜尋仍用前 400→全文的 search-index（12.6 MB）。
 
 ---
 

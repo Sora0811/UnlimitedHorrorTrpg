@@ -279,19 +279,102 @@ SEARCH_JS = r"""
     return SEARCH_DATA;
   }
 
+  let ITEM_DATA = null;
+  let ITEM_LOADING = false;
+  let SEARCH_KIND = '';
+  let SEARCH_LAST_Q = '';
+  const ACQ_LABEL = { direct: '隨資源特性', tree: '技能樹', upgrade: '提升', attached: '附屬／生成物' };
+
+  async function loadItemIndex() {
+    if (ITEM_DATA) return ITEM_DATA;
+    if (ITEM_LOADING) return null;
+    ITEM_LOADING = true;
+    try {
+      const res = await fetch(new URL('../data/index/items.json', BASE));
+      ITEM_DATA = await res.json();
+    } catch (_) {
+      ITEM_DATA = [];
+    }
+    ITEM_LOADING = false;
+    return ITEM_DATA;
+  }
+
+  function itemMatches(it, q) {
+    const ql = q.toLowerCase();
+    return (it.name || '').toLowerCase().includes(ql) || (it.summary || '').toLowerCase().includes(ql);
+  }
+
+  function renderItemHits(q, items) {
+    const wrap = document.createElement('div');
+    const kinds = [];
+    items.forEach((it) => { if (kinds.indexOf(it.kind) < 0) kinds.push(it.kind); });
+    if (items.length) {
+      const bar = document.createElement('div');
+      bar.className = 'item-filter';
+      const mkBtn = (k, label) => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'item-chip' + (SEARCH_KIND === k ? ' on' : '');
+        b.textContent = label;
+        b.addEventListener('click', () => { SEARCH_KIND = k; runSearch(SEARCH_LAST_Q); });
+        return b;
+      };
+      bar.appendChild(mkBtn('', '全部'));
+      kinds.forEach((k) => bar.appendChild(mkBtn(k, k)));
+      wrap.appendChild(bar);
+      const shown = items.filter((it) => !SEARCH_KIND || it.kind === SEARCH_KIND);
+      const groups = {};
+      shown.forEach((it) => { (groups[it.resource_id] = groups[it.resource_id] || []).push(it); });
+      Object.keys(groups).forEach((rid) => {
+        const g = document.createElement('div');
+        g.className = 'item-group';
+        const gh = document.createElement('div');
+        gh.className = 'item-group-name';
+        gh.textContent = rid.replace('title_', '') + '（' + groups[rid].length + '）';
+        g.appendChild(gh);
+        groups[rid].slice(0, 12).forEach((it) => {
+          const a = document.createElement('a');
+          a.className = 'item-hit'; a.target = '_blank'; a.rel = 'noopener';
+          a.href = 'samples/' + String(it.resource_id || '').replace('/', '__') + '.html';
+          const meta = [it.kind, it.level ? 'Lv ' + it.level : '', it.price || '', ACQ_LABEL[it.acquisition] || it.acquisition || ''].filter(Boolean);
+          a.innerHTML = '<b>' + mark(it.name || '', q) + '</b>'
+            + '<span class="imeta">' + meta.map((x) => '<em>' + mark(String(x), q) + '</em>').join('') + '</span>'
+            + (it.prerequisite ? '<span class="ipre">前提：' + mark(String(it.prerequisite), q) + '</span>' : '')
+            + (it.summary ? '<span class="isum">' + mark(String(it.summary).slice(0, 90), q) + '</span>' : '');
+          g.appendChild(a);
+        });
+        wrap.appendChild(g);
+      });
+    }
+    return wrap;
+  }
+
   function mark(text, q) {
     const i = text.toLowerCase().indexOf(q.toLowerCase());
     if (i < 0) return text;
     return text.slice(0, i) + '<mark>' + text.slice(i, i + q.length) + '</mark>' + text.slice(i + q.length);
   }
 
-  function renderSearch(q, hits, card) {
+  function renderSearch(q, hits, card, items) {
     searchPanel.innerHTML = card || '';
+    items = items || [];
     const head = document.createElement('p');
     head.id = 'search-message';
     head.className = 'tcount';
-    head.textContent = q ? (hits.length ? '找到 ' + hits.length + ' 個頁面（實驗功能）' : '沒有符合的頁面') : '搜尋為實驗功能：目前僅做子字串比對，正式版另做篩查與排序';
+    head.textContent = q ? ((items.length || hits.length) ? '項目 ' + items.length + ' 個、頁面 ' + hits.length + ' 個（實驗功能）' : '沒有符合的結果') : '搜尋為實驗功能：目前僅做子字串比對，正式版另做篩查與排序';
     searchPanel.appendChild(head);
+    if (q && items.length) {
+      const ih = document.createElement('p');
+      ih.className = 'tcount';
+      ih.textContent = '項目命中（名稱／摘要）';
+      searchPanel.appendChild(ih);
+      searchPanel.appendChild(renderItemHits(q, items));
+    }
+    if (q && hits.length) {
+      const ph = document.createElement('p');
+      ph.className = 'tcount';
+      ph.textContent = '頁面全文命中';
+      searchPanel.appendChild(ph);
+    }
     hits.slice(0, 30).forEach((h) => {
       const a = document.createElement('a');
       a.className = 'search-hit';
@@ -352,6 +435,20 @@ SEARCH_JS = r"""
     if (data === null) { return; }
     const terms = await loadTerms();
     const hit = findTerm(q);
+    const itemsAll = await loadItemIndex();
+    SEARCH_LAST_Q = q;
+    const kindRank = { '附屬': 0, '子資源': 0, '技能': 1, '特性': 2 };
+    const itemHits = (itemsAll || []).filter((it) => itemMatches(it, q)).sort((a, b) => {
+      const an = ((a.name || '').toLowerCase().includes(q.toLowerCase())) ? 0 : 1;
+      const bn = ((b.name || '').toLowerCase().includes(q.toLowerCase())) ? 0 : 1;
+      if (an !== bn) return an - bn;
+      const ap = (a.prerequisite || '').trim() ? 1 : 0;
+      const bp = (b.prerequisite || '').trim() ? 1 : 0;
+      if (ap !== bp) return ap - bp;
+      const ak = kindRank[a.kind] === undefined ? 9 : kindRank[a.kind];
+      const bk = kindRank[b.kind] === undefined ? 9 : kindRank[b.kind];
+      return ak - bk;
+    });
     const ql = q.toLowerCase();
     const base = hit ? hit.t.term : '';
     const pv = hit ? hit.param : '';
@@ -367,7 +464,7 @@ SEARCH_JS = r"""
         return hay.includes(ql) || (hit && hay.includes(base.toLowerCase()));
       })
       .sort((a, b) => (b.t.toLowerCase().includes(ql) ? 1 : 0) - (a.t.toLowerCase().includes(ql) ? 1 : 0));
-    renderSearch(q, hits, termCard(hit, q));
+    renderSearch(q, hits, termCard(hit, q), itemHits);
   }
 """
 
@@ -661,6 +758,19 @@ def build():
 .tchip{display:inline-block;font-size:11px;padding:2px 8px;margin:2px 4px 0 0;background:#fff;border:1px solid #ddd3c2;border-radius:10px;color:#7a5a30;cursor:pointer}
 .tchip:hover{background:#f3ead8}
 .tcount{font-size:12px;color:#888;margin:6px 0}
+.item-filter{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 8px}
+.item-chip{font-size:11px;border:1px solid #ddd3c2;background:#fff;color:#7a5a30;border-radius:10px;padding:2px 9px;cursor:pointer}
+.item-chip.on{background:#8a5a2b;color:#fff;border-color:#8a5a2b}
+.item-group{margin:8px 0 10px}
+.item-group-name{font-size:12px;color:#8a5a2b;font-weight:700;margin:4px 0 2px;border-bottom:1px solid #eee;padding-bottom:2px}
+.item-hit{display:block;padding:6px 8px;border-bottom:1px solid #f0ece2;text-decoration:none;color:#222}
+.item-hit:hover{background:#f7f4ee}
+.item-hit b{display:block;font-size:13px;color:#2a2a2a}
+.item-hit .imeta{display:block;font-size:11px;color:#6d6353;margin-top:1px}
+.item-hit .imeta em{font-style:normal;display:inline-block;background:#fbf1df;border:1px solid #ead9b8;border-radius:3px;padding:0 5px;margin-right:4px}
+.item-hit .ipre{display:block;font-size:11px;color:#8a5a2b;margin-top:1px}
+.item-hit .isum{display:block;font-size:11px;color:#666;line-height:1.5;margin-top:1px}
+.item-hit mark{background:#ffe9a8;color:inherit}
 """
     (OUT / "style.css").write_text(css, encoding="utf-8")
 
