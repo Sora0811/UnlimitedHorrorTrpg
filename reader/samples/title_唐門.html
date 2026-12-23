@@ -79,6 +79,14 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .trait-children{margin-top:5px;font-size:.86rem}
 .trait-children a.child-link{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,47,33,.35);padding-bottom:1px}
 .trait-children a.child-link:hover{border-bottom-color:var(--accent)}
+.tb-choice p{margin:.28em 0}
+.tb-choice.chosen{background:#fbf1df;border-left:3px solid var(--gold);padding:4px 10px;border-radius:3px;margin-top:4px}
+.opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
+.opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
+.opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
+.opt-choice:hover{border-color:var(--accent)}
+.opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
+.tb-choice:empty{display:none}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>唐門</h1>
@@ -87,7 +95,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">唐門技能樹</a> <a href="#s4">附屬</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>如無特殊說明，本稱號下所提及的毒藥皆僅指分類僅有且皆有“毒藥”與“消耗品”兩項分類的物品。</p></div></section>
-<section id="s1" id="sec-3633231355625621353" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-2532241190375358959" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">唐門子弟</span>
@@ -95,14 +103,16 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：內力</span><span class="mark tree">技能樹：D級唐門技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb">
+<div class="tb" data-trait="投擲要旨-入門" data-level="D">
 <div class="tb-name">投擲要旨-入門<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的投擲攻擊獲得本稱號等級*2點【高速優勢】與稱號等級*1DP速度加值。</p></div>
+<div class="tb-choice" data-choice-level="D" data-trait="投擲要旨-入門"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="精通毒藥" data-level="D">
 <div class="tb-name">精通毒藥<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得手藝-唐門製毒術技能並將其提升至1級，你現在能夠製作魔幻本質的毒藥並可以用本技能代替原技能進行製作毒藥和爲武器淬毒的相關檢定；此外你在該技能相關檢定上獲得2DP修行加值。</p></div>
+<div class="tb-choice" data-choice-level="D" data-trait="精通毒藥"></div>
 
 </div>
 </div>
@@ -116,14 +126,16 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：C級唐門技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb">
+<div class="tb" data-trait="投擲要旨-熟練" data-level="C">
 <div class="tb-name">投擲要旨-熟練<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你的投擲攻擊傷害上限增加6點，獲得6DP修行加值，同時增加3點【破甲】並能夠忽略3點特定部位攻擊減值。</p></div>
+<div class="tb-choice" data-choice-level="C" data-trait="投擲要旨-熟練"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="祕製解藥" data-level="C">
 <div class="tb-name">祕製解藥</div>
 <div class="tb-text"><p>你免疫C級以下的毒素與疾病效果，這在畫面效果上表現爲你在中毒的瞬間以唐門獨門解毒手法祛除病毒。</p></div>
+<div class="tb-choice" data-choice-level="C" data-trait="祕製解藥"></div>
 
 </div>
 </div>
@@ -137,14 +149,16 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：B級唐門技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb">
+<div class="tb" data-trait="投擲要旨－登峯" data-level="B">
 <div class="tb-name">投擲要旨－登峯<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的投擲攻擊傷害上限再提升12點，同時你進行投擲攻擊時，若該次攻擊需要進行檢定，你可以選擇失去最多X點附加成功並使該次攻擊獲得X*5DP無名加值，X爲你的傳奇敏捷。</p></div>
+<div class="tb-choice" data-choice-level="B" data-trait="投擲要旨－登峯"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="特製毒藥" data-level="B">
 <div class="tb-name">特製毒藥<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你製作的毒藥所能夠造成的不良狀態點數與毒素傷害分別提升8點，同時其毒素效果等級改爲等同於本稱號等級與其本身毒素效果等級取高。（請注意，這是指毒藥本身對應的效果提升8點，而非對方豁免後所需承受的不良點數與傷害提升8點）。</p></div>
+<div class="tb-choice" data-choice-level="B" data-trait="特製毒藥"></div>
 
 </div>
 </div>
@@ -158,14 +172,16 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：A級唐門技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb">
+<div class="tb" data-trait="投擲要旨－宗師" data-level="A">
 <div class="tb-name">投擲要旨－宗師<span class="rank">三特性</span></div>
 <div class="tb-text"><p>當你進行投擲攻擊時，若你以敏捷作爲關鍵屬性進行檢定，則可以將力量加入該次檢定中，若你以力量作爲關鍵屬性進行檢定，則可以將敏捷加入該次檢定中，並且你該次攻擊的傷害上限再增加你的敏捷值*1點。</p></div>
+<div class="tb-choice" data-choice-level="A" data-trait="投擲要旨－宗師"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="毒藥大師" data-level="A">
 <div class="tb-name">毒藥大師</div>
 <div class="tb-text"><p>僅限於你本人使用無支線毒藥時，該毒藥的數量視爲無限大。</p></div>
+<div class="tb-choice" data-choice-level="A" data-trait="毒藥大師"></div>
 
 </div>
 </div>
@@ -174,77 +190,85 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </article>
 </div></section>
 <section id="s3" class="block"><h2>唐門技能樹</h2>
+<div class="skill-branch" data-branch="D級唐門技能樹">
 <h3 class="branch-h">D級唐門技能樹</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill">
+<article class="skill" data-branch="D級唐門技能樹">
 <h4>內力彈射<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>結合在一次投擲攻擊中</span><span><b>消耗</b>1點內力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>灌注內力對單體目標進行一次強力的投擲攻擊。</p><div class="effect"><p>你該次投擲攻擊增加8點【高速優勢】，並獲得4DP能量加值。</p></div>
 <p class="snote">增幅：本稱號等級每有1級，你在施展本招式時便可以額外支付1點內力並使你該次投擲攻擊增加3點【高速優勢】或再獲得2DP能量加值。</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="D級唐門技能樹">
 <h4>陰險的反撲<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>無</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>你學會了如何在受到攻擊時順勢將你身上的一種毒藥塗進對方的傷口。</p><div class="effect"><p>當你受到近戰攻擊時，若攻擊方生命槽中至少有1點嚴重傷害且位於你天生武器的觸及範圍內，你可以花費反射動作進行一次敏捷+手上功夫檢定，DC爲攻擊方敏捷值，若你通過該檢定，你便能立刻消耗自身身上1份攝入方式爲“僅能通過傷口進入”的毒藥並使對方立刻受到該毒藥效果影響。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="D級唐門技能樹">
 <h4>玄毒<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>你學會了唐門獨特的用毒手法。</p><div class="effect"><p>當你使用毒藥導致其他單位中毒時，你可以選擇使其在進行該毒藥“中毒”特性中對應的豁免檢定時失去你的傳奇敏捷+2個成功數。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="D級唐門技能樹">
 <h4>用毒巧手<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>整天與毒藥爲伍的你，已經練就一雙巧妙的手。</p><div class="effect"><p>現在你能夠花費一個標準動作將一份毒藥混合在任意總體積不超過10的液體內，隨後飲用該液體的單位都會受到該毒藥的影響，你可以同時消耗多份同類型的毒藥來增加可影響的液體體積，每額外消耗1份毒藥便使可影響的液體體積增加10點或使其持續時間增加一倍，毒藥混合入液體後最多持續其支線等級（D1C2B3A4S5，無支線視爲0.5，雙支線視作單支線計算）*1小時，持續時間結束後再飲用該液體則不會受到該毒藥影響；你在以此法混入毒藥時需要進行一次敏捷+手上功夫檢定，並將該次檢定的成功數作爲DC，其他單位在看見被你混入毒藥的液體時都會被動進行一次偵查檢定，若其該次偵查檢定結果高於DC，則會發現該液體被摻入了毒藥。</p></div>
 </article>
 </div>
+</div>
+<div class="skill-branch" data-branch="C級唐門技能樹">
 <h3 class="branch-h">C級唐門技能樹</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill">
+<article class="skill" data-branch="C級唐門技能樹">
 <h4>螺旋投擲<span class="price">C+2000</span></h4>
 <div class="smeta"><span><b>動作</b>結合在一次投擲攻擊中</span><span><b>消耗</b>3點內力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>投擲的時候加上強大的旋轉力，以增加接觸後造成的傷害。</p><div class="effect"><p>你該次投擲攻擊能夠忽略目標總計X點傷害降低能力，具體忽略哪幾項由你選擇，若該次成功對目標造成傷害，則還可以對目標額外造成X點物理惡性傷害，X爲你的傳奇敏捷。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="C級唐門技能樹">
 <h4>富含正義的偷襲<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>無</span><span><b>射程</b>見下</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你習得了一邊大喊“小心暗器！”一邊趁機對敵人出手的戰法。</p><div class="effect"><p>每輪一次，你能夠以自由動作對目標進行一次投擲攻擊，僅針對你該次攻擊，目標在防禦上增加等同於其感知值的洞察加值。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="C級唐門技能樹">
 <h4>追星趕月<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>結合在一次投擲攻擊中</span><span><b>消耗</b>3點內力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>速度，纔是極致。你出手的瞬間攻擊已經抵達。</p><div class="effect"><p>受到你該次投擲攻擊影響的目標無法針對你該次攻擊使用反射動作，並且會陷入C級措手不及狀態中。</p></div>
 </article>
 </div>
+</div>
+<div class="skill-branch" data-branch="B級唐門技能樹">
 <h3 class="branch-h">B級唐門技能樹</h3>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill">
+<article class="skill" data-branch="B級唐門技能樹">
 <h4>追魂奪命閻王帖<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>用毒物煉成的純粹的毒針，是完全由形成循環的各種劇毒所形成的毒之精粹。</p><div class="effect"><p>你可以消耗三種你已擁有的毒藥並通過一個週期爲天，DC爲製作這三種毒藥所需的DC相加的智力+手藝-唐門製毒術檢定，隨後你可以將這三種毒藥混合爲一根武器傷害爲10L，基礎射程20米，武器分類爲暗器，具備【認主】特性的毒針。</p><p>當你使用該毒針作爲武器進行投擲攻擊時，該毒針會被消耗掉，但你該次投擲攻擊造成的傷害類型改爲毒素傷害，這是一個A級毒素效果，若該次攻擊成功命中目標，則還會使目標立刻受到你製作該毒針時所消耗的3種毒藥的效果所影響。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="B級唐門技能樹">
 <h4>漫天花雨<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點內力</span><span><b>射程</b>以自身爲中心</span><span><b>範圍</b>半徑等同於敏捷值*20米</span><span><b>目標</b>所有敵方目標</span><span><b>持續</b>立即</span></div>
 <p>這是投擲的高級技藝，使用雙手，一次丟出128支武器造成鋪天蓋地的攻擊。</p><div class="effect"><p>施展本能力需要消耗128支武器分類包含“暗器”在內的武器，若消耗的武器不同，則在計算武器基本屬性時取最低者，在計算武器特殊屬性與特性時取支線等級最低者（若支線等級相同，則取價格最低者，若價格也相同，則由你取其中一種暗器）。</p><p>你進行一次投擲攻擊，你在該次攻擊檢定中獲得8個附加成功，隨後對所有受影響的單位造成等同於你該次檢定成功數的嚴重傷害，受傷害上限影響，傷害類型由該次攻擊所使用的武器決定，目標以反射檢定豁免，但其需要在該次豁免檢定上承受等同於你這次檢定成功數（不受傷害上限影響）的無名減值。</p></div>
 </article>
 </div>
+</div>
+<div class="skill-branch" data-branch="A級唐門技能樹">
 <h3 class="branch-h">A級唐門技能樹</h3>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill">
+<article class="skill" data-branch="A級唐門技能樹">
 <h4>一千零一夜<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7點內力</span><span><b>射程</b>等同於你該次投擲攻擊的射程</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>這是投擲的藝術，用強勁的內力推動雙手以極快的速度進行一擊接一擊的投擲，完全鎖定一個目標。</p><div class="effect"><p>你可以對目標進行最多X次投擲攻擊，X爲你的傳奇敏捷，這不視爲同一次攻擊。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="A級唐門技能樹">
 <h4>門主附身<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>見下</span></div>
 <p>唐門人行走江湖有時候難免遇到強敵，你可以請已故的唐門創始人唐天行附在你身上幫助你戰勝強敵。</p><div class="effect"><p>啓動後，你每輪行動開始時都需要支付2點意志力維持本效果，否則本效果會立刻結束。</p><p>效果持續期間，你在力量、敏捷、感知與決心上分別獲得6點無名加值，基礎移動速度提升80米，同時你視同擁有無限根“龍鬚針”，其會在本效果持續時間結束時立刻消失，具體屬性如下：</p></div>
 </article>
+</div>
 </div>
 </section>
 <section id="s4" class="block"><h2>附屬</h2><div class="features">
@@ -262,5 +286,32 @@ function copyCard(btn){
   function fallback(){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(e) {} document.body.removeChild(ta); }
   if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
 }
+</script>
+<script>
+(function(){
+  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
+  var OPT = null;
+  RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
+  if (!OPT) return;
+  function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.applyChoice = function(id){
+    var style = null;
+    OPT.options.forEach(function(o){ if (o.id === id) style = o; });
+    document.querySelectorAll('.tb-choice').forEach(function(el){
+      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      var lv = el.getAttribute('data-choice-level');
+      if (style) { el.innerHTML = pHtml(style.benefits[lv] || ''); el.className = 'tb-choice chosen'; }
+      else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }
+    });
+    document.querySelectorAll('.skill-branch').forEach(function(w){
+      var br = w.getAttribute('data-branch') || '';
+      if (!style || br === '' || br === '共通') { w.style.display = ''; }
+      else { w.style.display = (br === style.name) ? '' : 'none'; }
+    });
+    var st = document.getElementById('opt-status');
+    if (st) st.textContent = style ? ('目前顯示：' + style.name + '（已選定；其他流派及其技能隱藏）') : '目前顯示：全部（自由預覽）';
+  };
+})();
 </script>
 </body></html>

@@ -49,6 +49,7 @@
 | `build/split_embedded_children.py` | 死靈法師：神之本源內嵌風月拆出（特性→276 字＋children 連結）；死屍製作 4 連結 |
 | `build/split_shaman_children.py` | 薩滿祭司：4 附屬→子資料；製作圖騰內嵌規格拆出＋連結 |
 | `build/scan_embedded_children.py` | 掃描 features 內嵌召喚物／物品／招式候選（→ `work/rules-research/EMBEDDED-CHILDREN-CANDIDATES.md`） |
+| `build/build_kimetsu_options.py` | 鬼滅之刃：呼吸法 8 流派拆成 `options`（D/C/B/A 條文）＋技能 `branch`（共通／8 流派） |
 | `build/check_resource_json.py` | 驗 `uhtrpg-resource/1` JSON（含 children 子資源） |
 | `build/split_deathmage_children.py` | 死靈法師 22 召喚物拆分為子資料來源（已執行） |
 | `build/make_reader_site.py` | md-v2 → 正式 reader 站（2026-12-21 已修：搜尋索引全文不截；重建會清空 reader/） |

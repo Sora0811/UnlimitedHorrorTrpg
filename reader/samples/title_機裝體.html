@@ -79,6 +79,14 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .trait-children{margin-top:5px;font-size:.86rem}
 .trait-children a.child-link{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,47,33,.35);padding-bottom:1px}
 .trait-children a.child-link:hover{border-bottom-color:var(--accent)}
+.tb-choice p{margin:.28em 0}
+.tb-choice.chosen{background:#fbf1df;border-left:3px solid var(--gold);padding:4px 10px;border-radius:3px;margin-top:4px}
+.opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
+.opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
+.opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
+.opt-choice:hover{border-color:var(--accent)}
+.opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
+.tb-choice:empty{display:none}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>機裝體</h1>
@@ -86,7 +94,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="summary"><p>機裝體是以高度的仿生學技術、電子機械科學和納米技術爲基礎，將機械裝置和電子元件整合進入人體而進行創造的人機複合體。由於人造裝置取代了血肉，因此機裝體會依改造方法和等級不同，而失去一些身體上的特性或優勢。</p><p>機裝體每一級都有不同的選項，每種選項可以兼容。</p><p>在沒有機器人之概念的影片中，劇情人物自行將你理解爲他們概念中與機器人類似的異生物，如魔像、偶人、詛咒盔甲等。</p><p>購買後，角色失去基因鎖的效果，但是這不影響你進行開鎖檢定，同時也不影響你的基因鎖開鎖表現。這表現爲，每級獲得一個同級特性。</p><p>需要注意的是，機裝體無法使用XP來學習技能。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">電力</a> <a href="#s3">基本使用方法</a> <a href="#s4">電力的恢復方法</a> <a href="#s5">技能樹</a> <a href="#tree-traits">技能樹特性</a></nav>
-<section id="s0" id="sec-3633231355625621353" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-2532241190375358959" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D級人機改造</span>
@@ -94,14 +102,16 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：電力</span><span class="mark tree">技能樹：D級技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb">
+<div class="tb" data-trait="鋼鐵義肢" data-level="D">
 <div class="tb-name">鋼鐵義肢</div>
 <div class="tb-text"><p>以機械動力裝置強化人類的肢體，獲得更強的爆發力和運動能力。你的雙拳變爲傷害2L、破甲2的天生武器。你可以造成穿刺，鈍擊傷害。</p></div>
+<div class="tb-choice" data-choice-level="D" data-trait="鋼鐵義肢"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="強化骨骼" data-level="D">
 <div class="tb-name">強化骨骼<span class="rank">三特性</span></div>
 <div class="tb-text"><p>將金屬和高強度複合材料植入體內，硬化骨骼並輔助肌肉作用，你獲得1D/-的傷害減免。</p></div>
+<div class="tb-choice" data-choice-level="D" data-trait="強化骨骼"></div>
 
 </div>
 </div>
@@ -115,19 +125,22 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：C級技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb">
+<div class="tb" data-trait="不可改變" data-level="C">
 <div class="tb-name">不可改變<span class="rank">負特性</span></div>
 <div class="tb-text"><p>對於所有C級機裝改造者來說，若任何能力（血統，稱號，能量池等）使他具有改變形態或變身等類似能力，當他變成時，它會無可避免的承受3點惡性傷害.</p></div>
+<div class="tb-choice" data-choice-level="C" data-trait="不可改變"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="移植型動力裝甲" data-level="C">
 <div class="tb-name">移植型動力裝甲<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>將人的體表嫁接用於動力裝甲的強化防護板和動力模塊，將操縱系統直接連接神經。</p><p>被改裝者視爲穿着動力裝甲，因此若他再次穿着動力裝甲（重甲），好處無法疊加。但由於模塊直接埋入體內，他可以在外邊穿着正常的衣物。其獲得8/8盔甲防禦，擁有【防彈】【封閉2】特性，你獲得1點全傷害吸收效果，由於是你自身的着裝，所以沒有盔甲減值。</p><p>爲了維持機件正常，你需要補充電力，詳情請看電力能量池部分。</p></div>
+<div class="tb-choice" data-choice-level="C" data-trait="移植型動力裝甲"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="強化型人工內臟" data-level="C">
 <div class="tb-name">強化型人工內臟<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>在人體內安裝強而有力的電子內臟，促進身體的活動和耐受力，可以將機械義肢的作用發揮到極致。</p><p>被改裝者體內植入強力人工內臟，並植入大量納米機械保護身體，因此他的身體機能與機械義肢具有高度協調，從而發揮出高度能力。納米機械可以協調身體機能和進行自我修補，因此他在運動判定上獲得3DP器械加值和1點附加成功，並且獲得1點快速醫療，你免疫C級以下的毒素與疾病。</p><p>人工內臟干擾了你體內超自然能量的運行。任何生理系能量池減少10點，並且你必須爲每一個應用此能量池的技能根據其技能的支線等級支付一定的經驗值以學習適應新身體狀態運行能量的方法：D級1，C級2，B級3，A級4，S級5。</p></div>
+<div class="tb-choice" data-choice-level="C" data-trait="強化型人工內臟"></div>
 
 </div>
 </div>
@@ -141,9 +154,10 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：B級技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb">
+<div class="tb" data-trait="半機械" data-level="B">
 <div class="tb-name">半機械<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你獲得構裝體特性，你免疫環境減值，獲得真空生存能力。並且你的身體每有1點傳奇耐力則獲得1點硬度（與物體不同，該硬度值不計入生命值）。同時你的能量供應來源於半永遠型的內置核微聚變電池，你每小時恢復10點電力。</p></div>
+<div class="tb-choice" data-choice-level="B" data-trait="半機械"></div>
 
 </div>
 </div>
@@ -267,87 +281,93 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </section>
 <section id="s5" class="block"><h2>技能樹</h2>
+<div class="skill-branch" data-branch="D級技能樹">
 <h3 class="branch-h">D級技能樹</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill">
+<article class="skill" data-branch="D級技能樹">
 <h4>氫電引擎<span class="price">D+500</span></h4>
 <div class="effect"><p>產能：你電力上限增加5點，電力在不使用的情況下每2小時恢復1點。</p><p>電力強化：你可以花費電力對自己的速度進行提升，以一個自由動作，花費1點電力，你的基礎移動速度增加10米，持續1輪，最多消耗1點。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="D級技能樹">
 <h4>納米維修機器人<span class="price">D+500</span></h4>
 <div class="effect"><p>自動維修：你獲得快速醫療1。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="D級技能樹">
 <h4>密銀之法<span class="price">D+500</span></h4>
 <div class="effect"><p>軀體附魔：你的身體被祕銀附魔，你的天生武器獲得【魔法】【銀】特性，同時你獲得法術抗力，等於你改造等級*2.</p><p>魔法本質：同時，在科技無效的影片中，你可以如常行動。</p></div>
 </article>
 </div>
+</div>
+<div class="skill-branch" data-branch="C級技能樹">
 <h3 class="branch-h">C級技能樹</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill">
+<article class="skill" data-branch="C級技能樹">
 <h4>電磁引擎<span class="price">C+1000</span></h4>
 <div class="effect"><p>產能：你電力上限再增加10點。電力在不使用的情況下每1小時恢復1點。</p><p>電力強化：你現在提升不僅包括基礎移動速度，還可以對自己的力量或者敏捷進行提升，以一個自由動作，每花費1點電力，你的基礎移動速度增加10米，力量增加1點能量加值，敏捷增加1點能量加值，持續1輪，最多消耗2點。</p><p>同時，你也可以將本能力帶來的所有屬性上的能量加值加在力量上（如消耗2點電力，力量+4），若如此做，則會導致力量過於不協調，你失去敏捷帶來的閃避防禦。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="C級技能樹">
 <h4>電鍍裝甲<span class="price">500</span></h4>
 <div class="effect"><p>盔甲增強：每次購買使你的“移植型動力裝甲”特性中的盔甲防禦增加1點，並且每增加5點，額外提升1點封閉。</p></div>
 <p class="snote">無限：可多次購買，購買的上限爲改造等級*5</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="C級技能樹">
 <h4>高強度仿生陶瓷<span class="price">C+1000</span></h4>
 <div class="effect"><p>軀體替換：你的身體不再是金屬，你失去“不可改變”特性。同時，若你擁有“納米維修機器人”能力，則你的快速醫療提升1點。</p></div>
 <p class="snote">前提：若你擁有“納米維修機器人”能力，則你的快速醫療提升1點。</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="C級技能樹">
 <h4>精金保護<span class="price">C+1000</span></h4>
 <div class="effect"><p>軀體改造：你的身體參雜了精金，你的“強化骨骼”特性中的傷害減免提升1點。並且你的天生武器獲得【精金】特性。同時，你的肉體獲得【防彈】【防能量武器】特性。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="C級技能樹">
 <h4>鋼鐵飛拳<span class="price">C+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點電力</span></div>
 <p>超級系機器人的看家本事，一邊大喊招式名字一邊將拳頭噴射出去打擊敵人。某種程度上能夠控制走向；打擊完畢後會飛回或者生長出新的拳頭（拳套不會收回）。</p><div class="effect"><p>射程增幅：消耗2點電力，你現在可以使用拳頭最遠可以攻擊到（力量+耐力）X10米，這是射程而非觸及。</p><p>鋼鐵飛拳：消耗5點電力，以一個標準動作，你進行一次力量+肉搏/運動取高的攻擊檢定，本次攻擊的傷害上限也隨之改變，武器傷害爲天生武器傷害，並且附帶天生武器的一切效果，額外增加等同於力量附加成功+1的破甲（比如，力量6的超級機器人使用它擊中對方時破甲額外造成+2）。</p><p>增幅：你可以選擇額外消耗1點電力，每消耗1點電力，你造成的傷害中有1點轉化爲惡性傷害，上限爲你在力量上的附加成功數。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="C級技能樹">
 <h4>射線發生裝置<span class="price">C+2000</span></h4>
 <div class="smeta"><span><b>消耗</b>1點電力</span><span><b>射程</b>200米</span></div>
 <p>購買此裝置後，你可以從雙眼（或者你所選擇的其他部位）發射出基本不屬於激光或者粒子流的射線。</p><p>分類：射線（裝置）</p><p>武器基本屬性：武器傷害7L，基本射程200米</p><p>武器特殊屬性：【能量武器】</p><div class="effect"><p>能耗：每次發射消耗1點電力。</p><p>射線：本武器的攻擊檢定以敏捷+運動（射線）作爲攻擊檢定，傷害上限爲武器傷害*2+運動技能。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="C級技能樹">
 <h4>業子射線發生裝置<span class="price">C+1000</span></h4>
 <p>量子力學的傑作，能夠穿透純粹的物理防護。</p><div class="effect"><p>能耗增強：現在“射線發生裝置”的能耗提升至3點。</p><p>破甲強化：現在“射線發生裝置”的武器基本屬性額外獲得4點破甲，並且獲得“超級破甲”和“增幅”特性。</p><p>超級破甲：你每有1點傳奇力量/傳奇敏捷取高則破甲再+1。</p><p>增幅：你可以額外消耗1點電力，使破甲再增加1點，增幅超過3點電力，則本次攻擊擁有【9加骰】特性，若超過5點，則擁有【8加骰】特性。增幅的上限爲你的傳奇力量/傳奇敏捷取低。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="C級技能樹">
 <h4>冰凍射線組件<span class="price">C+1000</span></h4>
 <p>你所發射出的射線接近絕對零度，能夠凍結你的敵人。</p><div class="effect"><p>能耗：使用“冰凍射線組件”時，“射線發生裝置”的能耗提升2點。</p><p>寒冷：“射線發生裝置”中的射線現在不再造成純能量傷害，改爲造成寒冷傷害，同時，被擊中的生物需要以強韌豁免，DC爲受到的傷害，若其失敗，則每點差值，則會受到1點凍結點數。該凍結點數每回合減少1點，可以疊加。</p><p>組件： “冰凍射線組件 ”與“等離子射線組件”和“力場頻率共振組件”無法同時使用，若想使用另外的組件，需要以一個移動動作進行切換。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="C級技能樹">
 <h4>等離子射線組件<span class="price">C+1000</span></h4>
 <p>灼熱無比的等離子射線能夠熔化一切擋路的廢柴！</p><div class="effect"><p>能耗：使用“等離子射線組件”時，“射線發生裝置”的能耗提升2點。</p><p>光能：“射線發生裝置”中的射線現在不再造成純能量傷害，改爲造成光能傷害，同時，現在你能量武器轉化的惡性傷害不再爲武器傷害的一半，而是全部武器傷害。</p><p>組件：“等離子射線組件 ”與“冰凍射線組件”和“力場頻率共振組件”無法同時使用，若想使用另外的組件，需要以一個移動動作進行切換。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="C級技能樹">
 <h4>力場頻率共振組件<span class="price">C+1000</span></h4>
 <p>使射線與防禦力場的頻率共振從而中和其防禦能力。</p><div class="effect"><p>能耗：使用“等離子射線組件”時，“射線發生裝置”的能耗提升4點。</p><p>力場：“射線發生裝置”中的射線現在不再造成純能量傷害，改爲造成力場傷害。</p><p>組件：“力場頻率共振組件 ”與“冰凍射線組件”和“等離子射線組件”無法同時使用，若想使用另外的組件，需要以一個移動動作進行切換。</p></div>
 </article>
 </div>
+</div>
+<div class="skill-branch" data-branch="B級技能樹">
 <h3 class="branch-h">B級技能樹</h3>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill">
+<article class="skill" data-branch="B級技能樹">
 <h4>微型核聚變引擎<span class="price">B+2000</span></h4>
 <div class="effect"><p>產能：你電力上限再增加20點，電力在不使用的情況下每15分鐘恢復1點。</p><p>電力強化：現在提升不僅包括基礎移動速度，力量，敏捷，還可以同時提升自己的耐力。以一個自由動作，花費1點電力，你的基礎移動速度增加10米，力量增加1點能量加值，敏捷增加1點能量加值，耐力增加1點能量加值，持續1輪，上限爲爲4點。</p><p>同時，你也可以將本能力帶來的所有屬性上的能量加值加在力量上（如消耗2點電力，力量+6），若如此做，則會導致力量過於不協調，你失去敏捷帶來的閃避防禦。</p><p>電力瞬移，花費10點電力，以一個反射動作，你可以立即移動不超過你敏捷值/米。每移動1米，則你受到1點不可避免的嚴重傷害，你每有1點傳奇耐力則可以降低1點該傷害。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="B級技能樹">
 <h4>鈦合金零件<span class="price">D+500</span></h4>
 <div class="effect"><p>零件替換：你的硬度增加1點。</p></div>
 <p class="snote">無限：可多次購買，上限爲5.</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="B級技能樹">
 <h4>稀土合金零件<span class="price">D+500</span></h4>
 <div class="effect"><p>零件替換：購買後你獲得1點全能量抗力。</p></div>
 <p class="snote">無限：可多次購買，上限爲5.</p>
 </article>
+</div>
 </div>
 </section>
 <footer><span>來源：資源/改造/科技本質改造/機裝體</span><span>UHTRPG 資源資料 v1</span></footer>
@@ -362,5 +382,32 @@ function copyCard(btn){
   function fallback(){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(e) {} document.body.removeChild(ta); }
   if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
 }
+</script>
+<script>
+(function(){
+  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
+  var OPT = null;
+  RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
+  if (!OPT) return;
+  function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.applyChoice = function(id){
+    var style = null;
+    OPT.options.forEach(function(o){ if (o.id === id) style = o; });
+    document.querySelectorAll('.tb-choice').forEach(function(el){
+      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      var lv = el.getAttribute('data-choice-level');
+      if (style) { el.innerHTML = pHtml(style.benefits[lv] || ''); el.className = 'tb-choice chosen'; }
+      else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }
+    });
+    document.querySelectorAll('.skill-branch').forEach(function(w){
+      var br = w.getAttribute('data-branch') || '';
+      if (!style || br === '' || br === '共通') { w.style.display = ''; }
+      else { w.style.display = (br === style.name) ? '' : 'none'; }
+    });
+    var st = document.getElementById('opt-status');
+    if (st) st.textContent = style ? ('目前顯示：' + style.name + '（已選定；其他流派及其技能隱藏）') : '目前顯示：全部（自由預覽）';
+  };
+})();
 </script>
 </body></html>

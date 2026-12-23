@@ -79,6 +79,14 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .trait-children{margin-top:5px;font-size:.86rem}
 .trait-children a.child-link{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,47,33,.35);padding-bottom:1px}
 .trait-children a.child-link:hover{border-bottom-color:var(--accent)}
+.tb-choice p{margin:.28em 0}
+.tb-choice.chosen{background:#fbf1df;border-left:3px solid var(--gold);padding:4px 10px;border-radius:3px;margin-top:4px}
+.opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
+.opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
+.opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
+.opt-choice:hover{border-color:var(--accent)}
+.opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
+.tb-choice:empty{display:none}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>死靈法師</h1>
@@ -86,7 +94,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="summary"><p>遠方的天際是的黑色的無盡虛空。天空永遠是一片混濁的灰色，如同一個最陰暗的黃昏。天上的灰色在不停的翻滾着，卻看不出是雲是霧。</p><p>這裏沒有晝夜，沒有時間，只有灰暗的天空和死寂的大地。</p><p>森林，早已在億萬年前就已經失去一切生機的森林。參天的樹木只剩下軀體和較粗大的枝幹。樹上掛着絲絲縷縷的蛛網狀的東西，卻又不可能是蛛網。沒有蜘蛛能在這裏生存。</p><p>地上到處分佈着泥沼，灰色的泥漿中不時冒出一兩個氣泡。不知是什麼生物的骷髏偶爾會浮上來，旋又被泥漿吞沒。</p><p>風帶着溼冷的氣息，時時一股惡臭撲面而來。</p><p>這裏是異界，死靈和魔鬼的樂園。</p><p>但曾經充滿有盎然生命的世界，曾經有未來風景的世界，曾經有四季分明的世界，曾經有陽光明朗的世界，那是曾經美好的世界，那是曾經被人熱愛過的世界。</p><p>只是不知從何時起，在豐饒之極的大地上游蕩的生命只剩下狂熱和不由自主，他們漫無目的的在大地上漫遊着，隨時可以獲得食物和水，不受飢寒侵擾。當兩性相遇，即會交配以繁衍後代。他們生長迅速，新生的嬰兒無需多少照顧，即可自行出，在大地上游蕩。沒有意識，沒有思想，他們靈魂的全部內容就是奉獻信仰，他們存在的全部意義就是奉獻信仰，他們唯一的價值就是奉獻信仰。他們一切依從本能行事，進食、繁衍都是爲了能夠儘快的擴大數量。他們生存的全部意義就是汲取整個位面的信仰之源，並且將之奉獻給諸主神。</p><p>只是位面的信仰源頭終有枯萎的盡頭，當整個大地上佈滿了這些新生代時，當有限的信仰之源被汲取殆盡之後，被諸神遺棄的土地和子民啊，你們可曾後悔過曾經的選擇嗎？</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">主體技能樹</a> <a href="#s3">附屬與生成物（子資料來源）</a></nav>
-<section id="s0" id="sec-3633231355625621353" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-2532241190375358959" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">魔法學徒</span>
@@ -94,34 +102,40 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：魔力</span><span class="mark tree">技能樹：D級死靈法師技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb">
+<div class="tb" data-trait="死靈法術" data-level="D">
 <div class="tb-name">死靈法術</div>
 <div class="tb-text"><p>得到了羅德里格斯魔法傳承的你，每天不是埋首於圖書館的故紙堆中，就是關在房裏冥想。隨着魔力的緩慢增加，終於在一個雪花飄起的日子，你的魔力達到了三級魔法師的水準。</p><p>你獲得相當於本稱號等級的施法者等級，你可以學習並使用通用魔法。</p></div>
+<div class="tb-choice" data-choice-level="D" data-trait="死靈法術"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="遺棄之地" data-level="D">
 <div class="tb-name">遺棄之地</div>
 <div class="tb-text"><p>你溝通了那片毫無生機的厄運之土，那是被諸神壓榨了最後一滴價值的悲慘世界。那裏雖然是生者的厄土，卻是死者的家園。</p><p>你獲得一個隨身空間，只能用於存放你的死靈士兵和屍體。存放的上限個數爲你的智力值。將死靈士兵和屍體收入與放出空間爲一個標準動作。死靈士兵在空間中受到溫養，視爲獲得休息狀態。</p></div>
+<div class="tb-choice" data-choice-level="D" data-trait="遺棄之地"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="神之本源" data-level="D">
 <div class="tb-name">神之本源<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的導師羅格里格斯摧毀了光天使奧黛雷赫的精神和意志，奪取了天界主神——創造之主提拉忒彌斯用於製造光天使的一部分神之本源的力量。藉助這一部分本源，你製造出了一個永恆服從於你的不死生物魔寵，此時的她還只是一個骨軀破爛斑駁，背後有着纖細骨翼的骷髏兵，她名叫“風月”，那是源於死靈大魔導師羅德里格斯曾經一名弟子的名字。風月視爲你的造人，會佔據你的造人位置，所殺死的目標或者完成的任務若可以獲得支線和分數，則計入你的分數和支線上，你需要爲你製造的風月的一切行爲負責，若其因爲任何因素而滿足了獲得獎勵或懲罰的條件，則視爲由你本人所滿足的，一切獎勵和懲罰由你所承擔。</p></div>
+<div class="tb-choice" data-choice-level="D" data-trait="神之本源"></div>
 <div class="trait-children"><a class="child-link" href="title_死靈法師__風月.html">→ 子資料來源：風月（含蛻變 I–III）</a></div>
 </div>
-<div class="tb">
+<div class="tb" data-trait="死屍製作" data-level="D">
 <div class="tb-name">死屍製作<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得手藝——製造亡靈，並且該技能提升1級。</p><p>你可以將一具體積最少爲5的屍體製作成死靈士兵，製造流程參考自制科技物品的“製造與修復”步驟，價格下述。</p><p>目前你能製造的死靈士兵爲無支線強化等級的活屍，製造成功後，屍體變爲你的死靈士兵，獲得不死生物特性。</p><p>每具屍體只能製造一個死靈士兵，你只能同時控制相當於你操控值/個死靈士兵,且與你本體的最大距離爲你的操控值*10米，若超出該距離，屍體會無法控制原地發呆。</p><p>進入戰鬥後，每回合你需要耗費1個自由動作來維持對死靈士兵的操控。這些死靈士兵每輪擁有迅捷，移動，標準動作，但是隻能用於移動、攻擊、格擋、防禦。你無法使用死靈士兵進行更精細的行爲，如擒抱，騎乘，施法等。</p><p>你無法選擇將陣亡的死靈士兵進行重新制造，死靈士兵持續時間爲永久。</p><p>無論你的原材料有多強大，你製造出來的死靈士兵的屬性如下：</p><p>特別的，你能從主神空間100分/每具的價格購買標準屍體（體積5）。</p></div>
+<div class="tb-choice" data-choice-level="D" data-trait="死屍製作"></div>
 <div class="trait-children"><a class="child-link" href="title_死靈法師__死靈士兵.html">→ 子資料來源：死靈士兵</a></div>
 </div>
-<div class="tb">
+<div class="tb" data-trait="死者身軀" data-level="D">
 <div class="tb-name">死者身軀<span class="rank">負特性</span></div>
 <div class="tb-text"><p>你成爲黑暗生物。</p></div>
+<div class="tb-choice" data-choice-level="D" data-trait="死者身軀"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="褻瀆信仰" data-level="D">
 <div class="tb-name">褻瀆信仰<span class="rank">負特性</span></div>
 <div class="tb-text"><p>死靈法師對靈魂這一領域的探尋和研究，是對天界諸神最大的褻瀆，也是數百年來諸神追殺死靈法師的根源。</p><p>你強化死靈法師稱號後，會立即失去一切基於信仰導向的能力；並且你強化本稱號後，也無法再強化其他任何基於信仰導向的能力。一切對任何神明具備信仰（包括但不限於光明類別諸神、黑暗類別諸神，東方的佛祖、三清，希臘的奧林匹斯諸神等）的信徒，見到你時初始好感下降兩級。</p></div>
+<div class="tb-choice" data-choice-level="D" data-trait="褻瀆信仰"></div>
 
 </div>
 </div>
@@ -135,19 +149,22 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：C級死靈法師技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb">
+<div class="tb" data-trait="死靈法術" data-level="C">
 <div class="tb-name">死靈法術</div>
 <div class="tb-text"><p>當你在施展專業爲“死靈”的法術時，你的施法檢定獲得4DP修行加值，同時施法檢定獲得【9加骰】，若已經是9加骰，則獲得2點附加成功。</p></div>
+<div class="tb-choice" data-choice-level="C" data-trait="死靈法術"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="死亡奔行" data-level="C">
 <div class="tb-name">死亡奔行</div>
 <div class="tb-text"><p>諸神不是萬能的，而謊言無所不能。你施展法術時的法術威力值提升1點。</p></div>
+<div class="tb-choice" data-choice-level="C" data-trait="死亡奔行"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="死屍製作" data-level="C">
 <div class="tb-name">死屍製作</div>
 <div class="tb-text"><p>你現在能製作D級死靈士兵：骷髏</p></div>
+<div class="tb-choice" data-choice-level="C" data-trait="死屍製作"></div>
 <div class="trait-children"><a class="child-link" href="title_死靈法師__骷髏.html">→ 子資料來源：骷髏</a></div>
 </div>
 </div>
@@ -161,24 +178,28 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：B級死靈法師技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb">
+<div class="tb" data-trait="死靈法術" data-level="B">
 <div class="tb-name">死靈法術</div>
 <div class="tb-text"><p>當你在施展專業爲“死靈”的法術時，施法檢定獲得【8加骰】，若已經是8加骰，則獲得4點附加成功，同時，施法上限增加傳奇智力/點。</p></div>
+<div class="tb-choice" data-choice-level="B" data-trait="死靈法術"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="提升——死亡奔行" data-level="B">
 <div class="tb-name">提升——死亡奔行</div>
 <div class="tb-text"><p>每一個大死靈法師都是操縱靈魂的大師，這一點，大概就是神族追殺死靈法師的最重要理由。你施法時的法術威力值再提升2點。</p></div>
+<div class="tb-choice" data-choice-level="B" data-trait="提升——死亡奔行"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="捨身護主" data-level="B">
 <div class="tb-name">捨身護主</div>
 <div class="tb-text"><p>每次死靈法師受到傷害時，可以將50%的傷害（向下取整）轉移到相鄰的一名自己操控的不死生物身上，最多隻能轉移不超過該不死生物生命值的傷害。</p></div>
+<div class="tb-choice" data-choice-level="B" data-trait="捨身護主"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="死屍製作" data-level="B">
 <div class="tb-name">死屍製作</div>
 <div class="tb-text"><p>你現在能製作C級死靈士兵：殭屍</p></div>
+<div class="tb-choice" data-choice-level="B" data-trait="死屍製作"></div>
 <div class="trait-children"><a class="child-link" href="title_死靈法師__殭屍.html">→ 子資料來源：殭屍</a></div>
 </div>
 </div>
@@ -192,24 +213,28 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：A級死靈法師技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb">
+<div class="tb" data-trait="死靈法術" data-level="A">
 <div class="tb-name">死靈法術</div>
 <div class="tb-text"><p>一切從始處來，又向歸處去。爲了追求更爲強大的力量，你拋棄了繁冗的慾望來擁抱死亡的吻痕，成爲大魔導師的你已經幾乎站在了格羅里亞大陸的最頂端。但是遙望着遠方，羅德里格斯依舊如同一座橫亙於天地間的山嶺，不知何時你才能走到那山腳下，仰望山巔，更不知要多久你才能攀登至山頂，看到他所看過的風景。</p><p>戰鬥開始時，所有可以感知到你的敵對目標立即受到等同你智力值的恐懼點數，意志豁免，可以疊加。</p></div>
+<div class="tb-choice" data-choice-level="A" data-trait="死靈法術"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="死亡奔行" data-level="A">
 <div class="tb-name">死亡奔行</div>
 <div class="tb-text"><p>天正暗下，夜已到來，天會復明，而晨在前方，有晚上，便有早晨。曾經存在的，未必會繼續發生；那從未出現的，未始不會到來。</p><p>你施法時的法術威力值再提升傳奇智力值/點。</p></div>
+<div class="tb-choice" data-choice-level="A" data-trait="死亡奔行"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="軀體改造" data-level="A">
 <div class="tb-name">軀體改造</div>
 <div class="tb-text"><p>通過對強大生物的屍體的解剖，使得你對於麾下死靈士兵的構造有着新的靈感。你每有1點傳奇智力，你所操控的所有不死生物的屬性提升1點。你神祕學技能等級每有1點附加成功，則你所操控的所有不死生物當前擁有的技能提升1級，最大15級。</p></div>
+<div class="tb-choice" data-choice-level="A" data-trait="軀體改造"></div>
 
 </div>
-<div class="tb">
+<div class="tb" data-trait="死屍製作" data-level="A">
 <div class="tb-name">死屍製作</div>
 <div class="tb-text"><p>你現在能製作B級死靈士兵：幽靈</p></div>
+<div class="tb-choice" data-choice-level="A" data-trait="死屍製作"></div>
 <div class="trait-children"><a class="child-link" href="title_死靈法師__幽靈.html">→ 子資料來源：幽靈</a></div>
 </div>
 </div>
@@ -218,10 +243,11 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </article>
 </div></section>
 <section id="s2" class="block"><h2>主體技能樹</h2>
+<div class="skill-branch" data-branch="主體">
 <h3 class="branch-h">主體</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>號令骨骸<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1</span><span><b>射程</b>智力值*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個</span><span><b>持續</b>永久</span></div>
 <p>你直面死者魂靈那讓常人無法忍受的尖叫和怨毒而無法聽懂的言語，呼喚它們從死亡的國度再度站起而爲你效力。</p><div class="effect"><p>你將一具體積不低於4點的完整屍體（這要求目標屍體至少擁有完整的頭骨，四肢和沒有被破壞超過1/3的胸腔）轉化爲你的不死戰士——骸骨士兵。</p><p>骸骨士兵擁有如下能力：</p></div>
@@ -229,7 +255,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：2
 成分：語言，姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>治療亡靈<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>1</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>敏感範圍</span><span><b>目標</b>所有你控制的不死生物</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>被動：可控制死靈士兵數量增加一半（向下取整）</p><p>你進行施法檢定，每有1點成功數獲得1點治療點數，每2點治療點數可以治療你控制的不死生物1點生命值。</p><p>研發：當本法術處於B級時，你花費23XP獲得亡靈復生。</p><p>此時，你可以將死亡時間不超過1分鐘的原本屬於你控制的不死生物滿血復活。</p></div>
@@ -237,7 +263,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力：2
 成分：姿勢，語言</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>吮屍化魔<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>1</span><span><b>射程</b>敏感範圍</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>本能力有兩種用法：</p><p>1. 你選擇一個屍體，施展本能力，則你獲得相當於威力值/點魔力。每個屍體只能產生一次效果（注意是屍體，不是不死生物）。</p><p>2. 你選擇一個目標，你進行一個施法檢定，目標意志豁免，若你成功，則目標選擇自己的一個通用能量池失去相當於你威力值/點（若目標有魔力池則必須選擇魔力池），然後你的魔力池等額魔力。若目標的能量池不足以失去，則再選擇另外的通用能量池補充，除非目標不再有其他通用能量池。</p></div>
@@ -245,7 +271,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力：2
 成分：姿勢，語言</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>鬼之面具<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>1</span><span><b>射程</b>智力值/米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>神祕學/輪</span></div>
 <p>一個常用的低階法術，可以增強魔法師對魔法傷害和物理傷害的抵抗能力。</p><div class="effect"><p>持續時間內，防禦上獲得等同本法術威力值/點褻瀆加值。</p><p>增幅：你每有1級D級以上級別的施法者等級，則你在施展本法術時可以額外支付2點魔力，每點魔力會使褻瀆加值增加1點。</p><p>升階：本法術等級提升至C級時，持續時間提高到神祕學/分鐘。</p><p>升階：本法術等級提升至B級時，持續時間提高到神祕學/小時。</p><p>升階：本法術等級提升至A級時，你施展本法術不再需要動作。</p></div>
@@ -253,7 +279,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：2
 成分：語言，姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>防禦死靈<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>1</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>神祕學/分鐘</span></div>
 <p>很多強大的召喚生物都是不甘心受控制的，更有一些會直接攻擊視線所及範圍的生物。而死靈法師本人就是最靠近這些邪惡生物的人，這個魔法可以使召喚出來的邪惡生物完全忽視掉召喚法師的存在。也可以在遭遇到一些強大的幾乎無法對抗的死靈生物時使死靈法師可以安然離開。</p><div class="effect"><p>法術持續期間內，你使敏感範圍內所有不死生物能夠無視你的存在，在這些不死生物眼裏，你就是一堆隨處可見的枯骨，這表現爲你針對他們隱形，但是這並不是一個隱形能力。</p><p>這是一個等同本法術等級的心靈影響效果。</p></div>
@@ -261,7 +287,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：2
 成分：語言，姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>麻痹術<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>神祕學/分鐘</span></div>
 <p>你進行一次施法檢定，對目標造成相當於成功數/點不可疊加的麻痹點數，目標以強韌豁免。</p><div class="effect"><p>升階：本法術等級提升至C級時，麻痹點數變得可以疊加。</p><p>升階：本法術等級提升至B級時，法術的名稱變爲“強力麻痹術”，目標強韌豁免連續失敗三次會立即進入定身狀態，持續1輪。</p></div>
@@ -269,7 +295,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：2
 成分：語言，姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>白骨矛刺<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1</span><span><b>射程</b>智力值*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>死靈法師最常用的低級法術之一，用魔力凝聚出實體化的骨矛，對敵人造成殺傷。</p><div class="effect"><p>你以施法檢定進行一次遠程攻擊檢定，這次攻擊的武器傷害爲法術威力值，並且具備破甲4和高速4，造成褻瀆嚴重傷害。</p></div>
@@ -277,7 +303,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：2
 成分：語言，姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>邪魂屍爆<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1</span><span><b>射程</b>智力值*10米</span><span><b>範圍</b>半徑智力值*米</span><span><b>目標</b>一具屍體</span><span><b>持續</b>立即</span></div>
 <p>死去的敵人不僅製造不死戰士的良好材料，也是用於殺傷餘下敵人最好彈藥。你立即引爆法術射程內一具屍體，那具屍體會爆散成滿天的碎塊，如同刀片般鋒銳的骨片會切碎所接觸到一切生靈。</p><div class="effect"><p>施展此法術首先需要一具體積不低於4的人類或者類人生物（包括但不限於精靈、獸人、牛頭人、黑暗精靈、巨人等，具體由ST裁定）屍體。</p><p>你引爆法術射程內一具屍體，對屍體範圍內的所有目標（不分敵我）造成（威力值減半+屍體體積）/點範圍褻瀆嚴重傷害，受影響的目標以反射豁免。</p><p>升階：本法術等級升階到A級時，被此法術引爆的屍體因爲屍骨無存，會使目標一切不高於本法術級別的復活能力失效。</p></div>
@@ -288,7 +314,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>召喚黑武士<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>一個</span><span><b>持續</b>神祕學/分鐘</span></div>
 <p>黑武士在前生都是光榮的、願意爲主奉獻一切的騎士。卻因爲種種原因被天界諸神拋棄，沒有能夠讓靈魂回到主的懷抱，卻在這個墮落、罪惡、骯髒的遺棄之地裏化成了最邪惡的存在：不死生物。黑武士都或多或少地保留了些生前的知識，因此黑武士一族是遺棄之地諸多不死生物中相對較爲聰慧的一種。</p><div class="effect"><p>以此法術，你召喚出一名黑武士爲你服務一小段時間。你最多同時支配不超過傳奇智力/名黑武士。它具備如下屬性：</p></div>
@@ -296,7 +322,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：4
 成分：語言、姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>召喚幽靈騎士<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>一個</span><span><b>持續</b>神祕學/分鐘</span></div>
 <p>幽靈騎士是遺棄之地成長最快速的不死生物，在異界的生物鏈中，幽靈騎士攻擊力只是中等左右，但勝在速度快、眼力好，還有着不俗的戰鬥智慧。以此法術，你召喚出一個幽靈騎士，其會爲你服務一段時間，你最多同時支配不超過傳奇智力/名幽靈騎士。它有着如下屬性：</p>
@@ -304,7 +330,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：4
 成分：語言、姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>滋養死靈<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3</span><span><b>射程</b>智力值*20米</span><span><b>範圍</b>見 下</span><span><b>目標</b>一個你支配的不死生物</span><span><b>持續</b>神祕學/輪</span></div>
 <div class="effect"><p>你選擇一個你支配的不死生物，該不死生物的三豁免檢定獲得相當於本法術威力值/點能量加值。這個法術可以對“風月”使用。</p><p>升階：本法術升階到B級時，會爲目標的攻擊和防禦檢定提供等額的加值。</p><p>升階：本法術升階到A級時，本法術的目標變爲“相當於你傳奇智力/個你只配的不死生物”。</p></div>
@@ -312,7 +338,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：4
 成分：語言、姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>絕命貢品<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>3</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>一個你支配的不死生物</span><span><b>持續</b>立即</span></div>
 <p>不死的僕役只是你預備的食糧，在需要時會以其生命化爲你的力量。</p><div class="effect"><p>你立即殺死自己奴役的一名不死生物，將其當前完好生命值轉化爲你的生命值，其當前剩餘的每2點生命值會將你的1點生命值恢復爲完好，單次恢復生命值上限爲本法術威力值。</p><p>升階：本法術升階爲B級時，單次恢復生命值的上限提升爲（傳奇智力+法術威力值）。</p><p>升階：本法術升階爲A級時，單次恢復生命值的上限提升爲（傳奇智力+法術威力值）*2。</p></div>
@@ -320,7 +346,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：4
 成分：語言、姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>死亡結界<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>見下</span><span><b>消耗</b>3</span><span><b>射程</b>見下</span><span><b>範圍</b>智力值*50米</span><span><b>目標</b>範圍內所有目標</span><span><b>持續</b>智力值/天</span></div>
 <p>這是一個由恐懼、嗜血和死亡三重結界搭建而出的恐怖法術，最初的恐懼會喚醒人們心中的絕望和無助，嗜血的衝動會自心底泛起，在廝殺中倒地的人會被死亡再度召喚，化爲不死的戰士爲這場殺戮的盛宴增添更血腥的色彩。</p><div class="effect"><p>你需要消耗至少重量超過100KG的施法材料（主要爲鮮血、人骨和內臟的碎片）和持續一小時的專注，以繪製一個複雜的無法移動和搬運的魔法陣（這意味着你在準備魔法陣之時最好找到一個你認爲足夠安全的地點），這個魔法陣大小爲方圓5米，具備10點結構值，你需要妥善保護好它。魔法陣繪製完成後，一個巨大的無形的結界會籠罩法術的範圍，範圍內所有單位每天會承受1點不可豁免的可疊加恐懼點數，當有單位承受的恐懼點數達到重度不良狀態後，則進入沒有目標來源的驚懼狀態，這體現爲目標變得坐臥不寧、無端的驚慌失措，對身邊的人抱有極爲強烈的敵意和不信任感，哪怕微小的聲音和刺激也會讓目標極度的失態和懼怕，此時，目標改爲每天承受2點不可豁免的可疊加亢奮點數，當因亢奮點數進入重度不良狀態，目標變得嗜血而衝動，會不顧一切的攻擊視線內所有生物直到看不到任何活物或者自己死亡爲止，這是一個等同本法術級別的詛咒效果；在法術範圍內死去的任何單位，都會在死後十分鐘被再度喚起，變爲骷髏兵，它們的屬性和“號令骨骸”所召喚出的骷髏兵一模一樣，並且會肆無忌憚的攻擊除你之外的任何可見活物。</p><p>魔法陣在運轉時會產生淡淡的魔力波動，發現魔法結界的存在是一個DC爲16的法術辨析檢定，當發現魔法陣存在後，發現魔法陣存在的單位可以再進行一個DC爲12/16/22/26的感知+調查（偵查）檢定（分別在法術等級在C/B/A級時），以找到魔法陣的具體位置。</p><p>增幅：你每有1點傳奇智力，可以在繪製魔法陣時額外消耗3點魔力，使每天造成的不良狀態點數增加1點。</p><p>升階：本法術升階至B級時，法術影響範圍擴大爲智力值*100米。</p><p>升階：本法術升階至A級時，法術持續時間變爲永久。</p></div>
@@ -328,7 +354,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：4
 成分：語言，姿勢，材料</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>災疫新星<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>3</span><span><b>射程</b>智力值*20米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>死靈的邪力會腐蝕一切生物的身軀，惡毒的瘟疫吞噬生命，殘忍的詛咒困擾着精神，被這個法術命中的敵人會在無盡的痛楚折磨中悽慘的死去。</p><div class="effect"><p>你對目標進行一次施法檢定，目標以強韌豁免，若豁免失敗，則立即受到本法術威力值/點毒素嚴重傷害，若其因此受到傷害，則再受到相當於傷害的精神束縛點數，精神束縛點數意志豁免，可以疊加。之後每回合開始時，目標進行一次強韌豁免，若豁免失敗則立即受到法術威力值/2點毒素嚴重傷害，直至豁免成功或者目標徹底死亡。</p></div>
@@ -336,7 +362,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：4
 成分：語言，姿勢，材料</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>哀牢之慟<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>3</span><span><b>射程</b>智力值*20米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>再強大的生命也敵不過時間的侵蝕。</p><div class="effect"><p>你進行一次施法檢定，目標以強韌豁免，但是豁免檢定會失去你法術威力值/個成功數，若目標豁免失敗，則其壽命會立即減少等同你此次施法檢定成功數/年。青蔥的容顏會迅速蒼老幹癟，若目標的壽命因此被降低到0，則目標立即死亡。這是一個等同法術級別的衰老效果。</p></div>
@@ -344,7 +370,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：4
 成分：語言，姿勢，材料</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>凋零之握<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>3</span><span><b>射程</b>智力值*20米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>你對目標以施法檢定進行一次遠程接觸攻擊，造成褻瀆嚴重傷害，並能將相當於你威力值/點傷害向上提升1級（衝擊——嚴重——惡性）。</p></div>
@@ -352,7 +378,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：4
 成分：語言，姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>女妖尖叫<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>3</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>敏感範圍</span><span><b>目標</b>所有可以感知到你的敵對生物</span><span><b>持續</b>智力值/輪</span></div>
 <div class="effect"><p>啓動後，你進行施法檢定，所有受影響的目標意志豁免，若你成功，則受影響目標的攻擊檢定，防禦，以及先攻減少相當於你威力值/點，攻擊檢定和防禦承受的減值爲士氣減值。</p></div>
@@ -360,7 +386,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力：4
 成分：姿勢，語言</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>虛弱詛咒<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>3</span><span><b>射程</b>敏感範圍</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>智力值/輪</span></div>
 <div class="effect"><p>你對一個目標進行施法檢定，目標意志豁免，若你成功，則目標以肉搏、槍械、白刃進行的攻擊檢定，造成的最終傷害在計算目標的減傷能力前下降本法術威力值/點。（這不會應該該目標攻擊是否命中）。</p><p>這是一個C級的詛咒效果。</p></div>
@@ -368,7 +394,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力：4
 成分：姿勢，語言</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>甲冑弱化<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>3</span><span><b>射程</b>敏感範圍</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>智力值/輪</span></div>
 <div class="effect"><p>你選擇一個目標的盔甲防禦、盾牌防禦或者天生防禦，你一次只能選擇一種。</p><p>選擇後，目標對應的防禦降低相當於你傳奇智力+威力值+神祕學技能等級帶來的附加成功數/點。</p><p>重複使用本能力可以累積，並刷新持續時間，直至該防禦降低爲0，降低的防禦如同被破甲擊破一般。</p><p>增幅：你每擁有1點傳奇智力，則你可以在施展本能力時額外支付3點魔力，再選擇一個目標。</p><p>增幅：你每擁有2點神祕學技能帶來的附加成功數，則你可以在施展本能力時額外支付5點魔力，再選擇一個項目。</p><p>這是一個C級的詛咒效果。</p></div>
@@ -376,7 +402,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力：4
 成分：姿勢，語言</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>悲痛欲絕<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>3</span><span><b>射程</b>敏感範圍</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>一個場景</span></div>
 <div class="effect"><p>你對一個目標進行施法檢定，你選擇強韌、反射、意志中的一項，然後目標進行意志豁免，若你成功，則接下來的持續時間內，目標進行你所選擇的項目檢定時，檢定的自然結果失去相當於威力值/點成功數。</p><p>本效果無法疊加，重複施展只會取高。</p><p>增幅：你每擁有1點傳奇智力，則你可以在施展本能力時額外支付3點魔力，再選擇一個目標。</p><p>增幅：你每擁有2點神祕學技能帶來的附加成功數，則你可以在施展本能力時額外支付5點魔力，再選擇一個項目。</p><p>這是一個C級的詛咒效果。</p></div>
@@ -384,7 +410,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力：4
 成分：姿勢，語言</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>亡靈掌控<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3</span><span><b>射程</b>智力值*20米</span><span><b>範圍</b>無</span><span><b>目標</b>一個不死生物</span><span><b>持續</b>永久</span></div>
 <p>這是每一個大死靈法師的必備法術，視法師魔力、對象和使用方法不同，這個魔法可以有多種用途。對一些低等的亡靈，這個魔法則可以被用來奴役那些亡靈，使之聽從施法者的命令。而對那些更加低等的亡靈來說，魔法奴役的效果是永久的。法術咒文爲“以吾之名，契約解除；以吾之名，令汝臣服”</p><div class="effect"><p>本法術你只能對每有心智屬性的不死生物使用。</p><p>你進行施法檢定，然後目標被你永久奴役，這是一個等同你施法者等級的心靈影響效果；</p><p>若目標爲其他單位正在召喚、支配或者控制的不死生物，則你以施法檢定對抗對方召喚、支配或者控制不死生物時的施法檢定，若對方召喚、支配或者控制該不死生物未進行施法檢定，則改爲對方的意志檢定，若你對抗成功，則你奪取此不死生物的控制權，若失敗，則沒有變化。</p><p>你只能以此法術奴役支線等級不高於本法術等級的不死生物。</p></div>
@@ -395,7 +421,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>召喚骷髏領主<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>神祕學/小時</span></div>
 <p>骷髏領主絕不同於一般的、魔法師用自身魔力就可以召喚出來的生物，這是隻有特殊強力的道具才能召喚出來的邪惡存在。當你施法完畢，一座白骨與火焰形成的異界之門會出現在面前的空地上，高達四米、周身燃燒着火焰的骷髏領主，不死生物中的超級強者，會從異界之門中踏出。它有一顆碩大的魔獸頭骨，四根巨大的彎角盤曲其上。厚達二寸的鐵甲造型古拙雄奇、佈滿了鏽跡刮痕。一把長達三米的巨劍斜斜地扛在它的肩頭，劍鋒上遍佈着缺口和鐵鏽。</p><div class="effect"><p>施展這個法術，你必須獻祭一枚價值不菲的水晶頭骨，這可以在主神處以D+500的價格購買到。隨後，骷髏領主從異界之門中走出，你進行一次施法檢定，骷髏領主進行意志豁免，若你成功，則你在持續時間內支配骷髏領主；若你失敗，則骷髏領主也不會攻擊你，但是其會肆無忌憚的攻擊除你以外的任何活物。你只能同時召喚不超過傳奇智力/只骷髏領主。</p></div>
@@ -403,12 +429,12 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：6
 成分：語言、姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>屍傀工造<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>特殊</span></div>
 <p>屍傀儡是一種用多具不同的破碎屍體拼接而成的殺戮機器，有着極爲龐大而臃腫的身軀和肥胖身軀所不相符合的迅捷，剛硬的背毛和流淌着深綠色膿液的醜陋面目，渾身腐敗而散發着惡臭氣味的爛肉裏，蘊藏着無比的劇毒。</p><div class="effect"><p>你現在能製作B級死靈士兵： 屍傀儡。</p><p>你需要至少10具體積不低於5的死亡不超過三天的新鮮屍體，並進行一個總和DC500的智力+神祕學（死靈）的延長性檢定，每小時進行一次，成功後你將這些屍體用死靈魔力重新縫合成一具全新的傀儡，持續時間爲永久，它有着如下屬性：</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>永恆虐刑<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>見下</span><span><b>消耗</b>5</span><span><b>射程</b>智力值*50米</span><span><b>範圍</b>見下</span><span><b>目標</b>一個</span><span><b>持續</b>永久</span></div>
 <p>深淵惡魔大多都掌握着僅藉助真名便能爲敵人和部下帶來恆久痛苦的恐怖能力，常年研究黑暗的死靈法師們，也同樣學會了藉由目標一部分殘留物施加詛咒的能力。</p><div class="effect"><p>施展此法術，你首先要具備目標身體的一部分（例如少量血液、一點毛髮或者是一部分肢體等），你進行一個總和DC爲100的延長性施法檢定，每半小時進行一次，當你達到總和DC後，你進行一次施法檢定，並記錄下成功數，這時候目標產生巨大的不安和心悸，他進行一次意志豁免檢定，若你成功，則你詛咒成功，目標每天午夜十二點時會受到等同法術威力值/點不可豁免的可疊加劇痛點數，持續時間爲永久。這個劇痛點數無法被自然豁免，只能通過一些解除詛咒類法術的能力解除。</p><p>目標可以通過一個DC爲你詛咒施法檢定成功數的法術辨析檢定，以透過詛咒來源鎖定你的身份。</p><p>這是一個等同法術等級的詛咒效果。</p></div>
@@ -416,7 +442,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：6
 成分：語言、材料、姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>黑暗律令<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5</span><span><b>射程</b>智力值*30米</span><span><b>範圍</b>無</span><span><b>目標</b>一個</span><span><b>持續</b>立即</span></div>
 <p>“徘徊於世間的靈魂、遊走在人界的亡者，汝等之願望可以允許，汝等之期盼可以達成，汝等之希冀可以傳遞，汝等迷惘及困惑，汝等痛苦與悲傷，汝等絕望與苦痛，將在死亡的道路上徹底解消”你以惡毒而充滿誘惑的咒文引導他人的靈魂，在無盡的折磨中將目標的靈魂徹底送往黑暗的歸途。</p><div class="effect"><p>你對目標進行一次施法檢定，造成相當於成功數的褻瀆嚴重傷害以及可疊加的沮喪點數。目標以強韌豁免豁免傷害，以意志豁免沮喪點數。</p><p>若目標因本法術造成的沮喪點數進入嚴重後果，目標以意志豁免，DC爲本法術造成的沮喪點數/點，若其失敗，則目標下輪其行動時，若該沮喪點數依然存在，則目標必須選擇最高效的方式進行自殺，這是一個等同本法術級別的心靈影響效果，本效果一旦觸發，則其身上由本法術造成的沮喪點數立即清空。</p><p>這表現爲你惡毒的法術蠱惑了目標的心神，使其對生命徹底失去了生存的慾望。若因此法術自殺，因爲靈魂的朽爛，所有不高於B級的復活能力全部失效。</p></div>
@@ -424,7 +450,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：6
 成分：語言，姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>精魂收割<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一具死亡不超過三天的屍體</span><span><b>持續</b>立即</span></div>
 <p>死靈法師最擅長的便是拘束和奴役死者的靈魂，通過折磨虐待拷打這些魂靈，來汲取力量。</p><div class="effect"><p>你對着一具新鮮的屍體試圖拘禁它飄散的靈魂，你進行施法檢定，目標以身前的屬性進行意志豁免，若你成功，則其靈魂被你拘禁於一件適合儲存魂靈的器具之中（例如人頭骨、黑水晶等，這些材料體積均爲1，可以在主神處以20分每份的價格購買到）。在你需要時，可以以一個迅捷動作捏碎儲存着魂魄的材料，點燃這份材料內全部的被你拘束的靈魂來強化的法術。這會爲你接下來施展的一個法術提供所消耗靈魂數/點法術威力值。每一輪你只能使用一份材料來強化自身的法術，每份材料可以儲存等同本法術威力值一半/個靈魂。</p><p>你只能攜帶不超過自身智力值/個靈魂，若你超額攜帶，則你無法完全控制這些魂靈，它們會瘋狂的試圖掙扎逃竄而出。這會使得任何目標，只要通過一個DC爲16的法術辨析檢定，即可發現你拘禁着靈魂的事實從而辨認出你是一名死靈法師，這可能會導致劇情上的不良後果。</p></div>
@@ -432,7 +458,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：6
 成分：語言，姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>死亡潮汐<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5</span><span><b>射程</b>以你爲中心</span><span><b>範圍</b>智力值*20米半徑</span><span><b>目標</b>範圍內全部目標</span><span><b>持續</b>立即</span></div>
 <p>你以死亡的魔力化爲無光的海濤，以自己爲中心向外噴湧而出，席捲範圍內一切生靈，使所有敵人籠罩在死亡的陰影下。強大的魔力潮汐擴展到極限後會返歸到你，再度拉扯範圍內所有生靈的魂靈。</p><div class="effect"><p>你進行施法檢定，對範圍內的所有目標造成檢定成功數/點褻瀆嚴重傷害，範圍內所有目標反射豁免，在下一回合開始時，擴張到極限的魔力再度自法術邊緣收回，對範圍內裏所有目標再次造成等額的褻瀆嚴重傷害，範圍內的所有目標反射豁免，但是本次豁免檢定會失去相當於你本法術威力值/個成功數。</p></div>
@@ -440,7 +466,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：6
 成分：語言、姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>死雲術卷軸製造<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>見下</span><span><b>消耗</b>無</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>無</span><span><b>持續</b>見下</span></div>
 <p>死雲術是一種極爲特殊的亡靈法術，擁有極強的威力，爆發時充斥着死亡魔力的雲煙會籠罩百米方圓的範圍，具備強烈毒性的負能量會使其內一切生物極爲悽慘的死去。而最重要的是這個法術性質極爲穩定，因此也尤爲適合被製造爲法術卷軸，一個製作工藝足夠精美的死雲術卷軸足以將數百名戰士送入地獄，然而它大小本身完全可以藏進女人豐滿地胸部中間，便於攜帶的它尤爲適合被用於暗殺各個國家的重臣。</p><div class="effect"><p>你需要大量的用於製造死雲術卷軸的魔法材料，一張死雲術需要的魔法原料爲在主神處可以購買到的價值500分的卷軸本體，一份生前支線級別不低於B級的生物的靈魂，和超過10KG的任意智慧生物的鮮血（包括但不限於人類、獸人、精靈、矮人等）。</p><p>隨後你進行智力+手藝子技能-製作魔幻本質物品的週期性檢定，每小時進行一次，合計總和DC爲200；繪製死雲術卷軸期間你需要以全回合動作維持專注，若你繪製過程被打斷或者你進行的週期性有一次結果低於16則死雲術卷軸製造失敗，並且你消耗的材料不會被返還。</p><p>死雲術卷軸繪製完畢後，你進行一次施法檢定，並記錄下成功數作爲該張死雲術卷軸的基準傷害，這是一張大小隻有拳頭大，體積爲1的精美卷軸。</p><p>在需要使用死雲術卷軸時，任意單位以一個標準動作撕開卷軸，會對自身周圍半徑百米範圍內除卷軸使用者外所有目標造成你此前施法檢定成功數/點範圍褻瀆毒素混合嚴重傷害，所有受影響的目標以反射豁免，但是豁免檢定會失去你法術威力值/個成功數。</p><p>使用死雲術卷軸無需檢定，也不需要施法者等級，並且死雲術卷軸沒有【認主】性質，這意味着任何人都可以使用這張卷軸（包括以某種方式盜竊了卷軸的敵人）。</p></div>
@@ -449,7 +475,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 成分：語言、姿勢、材料
 前提：要製造死雲術卷軸，你的手藝子技能-製作魔幻本質物品需要至少爲9級。</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>精神汲取<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5</span><span><b>射程</b>智力值*50米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>這是死亡系魔法中非常狠毒的一個法術，它可以抽取犧牲品的全部或部分魔力爲施法者所用。</p><div class="effect"><p>你進行一次施法檢定，目標強韌豁免，若目標失敗，目標立即選擇自身擁有的通用能量池，減少差值/點（若一個能量池減少至0時，則選擇下一個能量池，直至目標的所有通用能量池全部爲0），並且每減少3點，則其受到1點精神嚴重傷害。同時，若目標減少的能量池爲魔力池，則你立即回覆等額魔力。若目標因此減少了通用能量，則目標立即獲得相當於其減少通用能量/點精神束縛點數，可疊加，目標意志豁免。</p></div>
@@ -457,7 +483,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：6
 成分：語言、姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>死亡波紋<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>敏感範圍</span><span><b>目標</b>除你以外，所有目標</span><span><b>持續</b>每輪消耗5點魔力維持</span></div>
 <div class="effect"><p>所有處於範圍內的目標生命值上限下降你威力值一半/點，本效果對不死生物，元素生物，構裝體無效。</p><p>同時，你對所有受你影響的目標每輪開始時，造成相當於你神祕學技能等級/點褻瀆嚴重傷害。</p><p>增幅：你每擁有1點傳奇智力，則你在啓動本能力時，你可以額外花費2點魔力，使一個目標不受本效果影響。</p><p>這是一個B級的詛咒效果。</p></div>
@@ -465,7 +491,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力：6
 成分：姿勢，語言</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>腐爛詛咒<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>5</span><span><b>射程</b>智力值*20米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>一個場景</span></div>
 <div class="effect"><p>你對一個目標進行施法檢定，目標意志豁免，若你成功，則接下來的持續時間內，目標每次進行位移（包括不限於移動，傳送等），其立即受到相當於你威力值/點褻瀆嚴重傷害。</p><p>本傷害的發作時間爲位移時，每次位移無論移動多遠都會只受到一次傷害，並且只要進行位移就會立即受到傷害，無論是其主動還是被動。同時若一個行動可以使目標位移後進行一個動作然後再位移，則會受到2次傷害。</p><p>這是一個B級的詛咒效果。</p></div>
@@ -476,7 +502,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>冥海流焰<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5</span><span><b>射程</b>智力值*50米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>魔界是血與火，殺戮與死亡組成的暴虐世界，自這樣無序的混亂世界成長而出自然也是最頂級的強者。作爲魔界六大域中最前列強者之一的魔界公主艾德蕾妮的得意法術也不僅僅只有那最頂階的黑暗秩序，源自魔界的災厄之火的威力遠超尋常的火球術，出於一些不知名的原因，艾德蕾妮毫無保留的將她一切法術盡數傳授於你，其中也包括這種威力絕倫的恐怖法術。</p><div class="effect"><p>你以施法檢定進行一次遠程攻擊檢定，這次攻擊的武器傷害爲法術威力值，具備16點高速優勢，以及【能量武器】特性，可以忽略你本法術威力值/點任意種類的傷害降低能力，由你自由分配，造成褻瀆和火焰混合嚴重傷害，若成功造成傷害，則對目標額外造成相當於傷害等額的不可豁免的燃燒點數。</p></div>
@@ -484,7 +510,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：6
 成分：語言、姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>白骨傀儡<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>神祕學/分鐘</span></div>
 <p>白骨傀儡聲名不顯，卻是上古惡魔阿摩羅的頭號手下，兇暴而嗜血，獻祭上足夠的祭品，你也可以召喚出它。這是一個高近10米的巨大骷髏，粗壯的骨架上滿是歲月和戰鬥留下的創痕，森森的白骨上盡是過去被殘殺的可憐蟲噴濺出的斑斑血跡。巨大的惡魔頭骨上有着兩根彎曲的犄角，骨軀的關節扭合處，生長着一根根數寸粗細的巨大骨刺，米長的巨爪上是一根根銳利如刀鉤的指爪。</p><div class="effect"><p>你召喚出白骨傀儡，在召喚之初，你進行一次施法檢定，白骨傀儡進行一次意志豁免檢定，若你成功，則你成功支配白骨傀儡一段時間，在此期間，你可以如同控制自己一般控制它，並且隨時可以以反射動作將之遣返回不知名的位面。若你失敗，則白骨傀儡立即失控，其殘暴的天性會使它肆無忌憚的攻擊包括你在內的任何可見活物。白骨傀儡有着如下屬性：</p></div>
@@ -492,7 +518,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：10
 成分：語言、姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>死亡之指<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7</span><span><b>射程</b>智力值*50米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>大巫妖艾爾格拉的得意法術之一，這個高達八階的死靈法術，能以極強的死靈魔力瞬間引爆他人體內一切生機，自內向外將人徹底殺死。</p><div class="effect"><p>你對目標進行一次施法檢定，造成檢定成功數/點褻瀆嚴重傷害，目標強韌豁免，若成功造成傷害，則相當於本法術威力值/點傷害提升爲惡性。你也可以將力量凝聚至一點以造成更強烈的殺傷效果，你在施法檢定時可以宣言降低此次施法檢定的DP以提升更高的傷害，你每主動降低4DP，就可以額外將1點傷害提升爲惡性傷害。</p><p>若最終對目標成功造成惡性傷害，則目標以本次法術造成的惡性傷害作爲DC再進行一次強韌檢定，若檢定失敗則目標立即死亡，這是一個等同你施法者等級的即死效果。</p><p>研發：投入32XP研發死亡之指後，當你以死亡之指擊殺目標後，你使目標的一切復活能力和效果失效，這是一個等同你施法者等級的詛咒效果。</p></div>
@@ -500,7 +526,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：10
 成分：語言，姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>人偶法術<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7</span><span><b>射程</b>智力值*50米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>神祕學/輪</span></div>
 <p>這是魔界公主埃麗西斯的得意法術，以極爲深奧恐怖的法術造詣完全掌控一個人的身體，以魔力凝成一個尺許大小的圓球，不住吞吐着黑色的火焰，在隨着所有的黑焰都被圓球吸進之後，球體變得有如實質，如一個光滑無比的黑珍珠。下一刻，球體會變成全透明的，球體內出現一個小小的人偶，對於這個人偶的任何傷害都會原封不動的返歸到其本體身上。這個法術因爲需要同時念三重咒語,複雜的咒文，難以控制的魔力波動，使其難度之高不下於任何一個八階魔法。</p><div class="effect"><p>你對目標進行一次施法檢定，目標以意志豁免，若你成功，則你面前出一個體積1的透明魔力球，魔力球內是一個小巧精緻的，和目標一模一樣的人偶，懸浮於你面前一米處。</p><p>這個魔力球跟隨你的移動而移動，所有目標都可以對人偶進行攻擊。人偶免疫範圍攻擊和傷害。對人偶進行的攻擊視爲對該目標進行A級的接觸攻擊，並且無視目標的基礎防禦，閃避防禦和格擋防禦。同時，目標無法使用防禦附加成功。</p><p>若人偶受到傷害，則會等額反饋到目標身上，但是若傷害帶有非傷害外的效果，則不會反饋到目標身上。</p><p>這是一個等同你施法者等級的詛咒效果，若目標免疫詛咒或者逃離法術的射程範圍，則該法術立刻中止。</p></div>
@@ -508,7 +534,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：10
 成分：語言，姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>死亡之霧<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7</span><span><b>射程</b>智力值*50米</span><span><b>範圍</b>直徑10米的球體</span><span><b>目標</b>範圍內所有目標</span><span><b>持續</b>神祕學/輪</span></div>
 <p>八階的死靈法術——死亡之霧，一向以恐怖至極的殺傷力而爲人所知，發動時，一片深灰色、方圓十米的雲霧會跨越上千米的距離，在目標區域翻滾不定、凝聚不散，被法術籠罩其內的倒黴蛋，會迅速的身體衰敗而死，當倒下時已經徹底變成了仿若風化數千年的乾屍。</p><div class="effect"><p>你進行一次施法檢定，並記錄下成功數，然後你於指定區域製造一片死亡的雲霧，對雲霧內所有目標每輪造成你傳奇智力/點耐力屬性傷害和風度屬性傷害，範圍內所有目標以強韌進行豁免，若豁免成功則不受影響；</p><p>同時目標當前承受的屬性傷害之和若超過目標的決心值，則目標立即以自身所承受的屬性傷害之和作爲DC進行一次強韌豁免，若其失敗，則立即死亡，這是一個等同你施法者等級的即死和詛咒效果。</p></div>
@@ -516,7 +542,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：10
 成分：語言，姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>衰老<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪</span><span><b>消耗</b>7</span><span><b>射程</b>智力值*50米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>威力值/輪</span></div>
 <div class="effect"><p>你對一個目標進行施法檢定，目標分別以強韌、反射、意志豁免。</p><p>若其強韌豁免失敗，則其耐力受到傳奇智力/點屬性傷害，屬性傷害可以疊加，正常恢復。</p><p>若其反射豁免失敗，則其敏捷受到傳奇智力/點屬性傷害，屬性傷害可以疊加，正常恢復。</p><p>若其意志豁免失敗，則其力量受到傳奇智力/點屬性傷害，屬性傷害可以疊加，正常恢復。</p><p>只要目標因此受到屬性傷害，則在持續時間內目標每輪開始時進行一個機運檢定，若目標失敗，則其該輪直接被震懾1輪。</p></div>
@@ -524,12 +550,12 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力：10
 成分：姿勢，語言</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>死屍製作-精英死靈<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>現在你對於屍體的認識有着極大的提高，多次的製造死靈士兵使得你不斷蹦出靈感的火花。</p><div class="effect"><p>尋找一具強大的屍體，若其符合下列條件，你可以將其製造成更加強大的死靈士兵：</p><p>一具屍體，若其生理屬性合計大於51點，你可以將其製造成1具驚魂幽騎</p><p>一具屍體，若其心智屬性合計大於51點，你可以將其製造成1具大屍巫</p><p>一具屍體，若其社交屬性合計大於51點，你可以將其製造成1具血肉雕像</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>召喚毀滅騎士<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>無</span><span><b>持續</b>神祕學/分鐘</span></div>
 <p>毀滅騎士是高高站在遺棄之地食物鏈頂端的強橫不死生物，看上去身材極爲高大，有着類似於人類的外形和毫無表情而木然的鐵青面孔，散發着紅色血光的眼瞳僅僅遠遠注視一眼就足以讓其他不死生物恐懼的後退或臣服，通常穿着青銅鑄造的厚重鎧甲，大多手持雙手巨劍、連枷或者是重錘等重型兵器，甚至連大多數的骨龍都不是它們的對手。也只有最古老最強大的異界君王才能得到毀滅騎士的追隨。</p><div class="effect"><p>你召喚出一隻毀滅騎士，你進行施法檢定，毀滅騎士以意志豁免，若你成功，則其在持續時間內爲你服務，期間對你的命令絕對服從；若你對抗失敗，你可以立即再進行一次施法檢定與毀滅騎士的意志豁免進行對抗，若你成功，你可以將其立即送返遺棄之地，若你再次對抗失敗，則毀滅騎士立即失控，此時根據你對抗失敗差值/數獲得以下狀態：</p><p>對抗差值數5以下：毀滅騎士不會服從你的命令，但是不會攻擊你，你可以同時指定不超過自身傳奇智力/個目標，使這些目標同樣不受毀滅騎士的攻擊，但是毀滅騎士會肆無忌憚的攻擊其他一切能夠感知到的目標；</p><p>對抗差值數高於5而在10以下：毀滅騎士不會服從你的命令，但是不會攻擊你，但是會隨機攻擊包括你友軍單位在內的一切能夠感知到的目標；</p><p>對抗差值數高於10低於20：毀滅騎士會隨機攻擊連同你在內的一切能夠感知到的目標；</p><p>對抗差值數20以上：毀滅騎士會以你爲第一優先殺死的目標，只有在殺死你之後，毀滅騎士纔會去攻擊其他目標。</p><p>當你能夠控制毀滅騎士時，你可以隨時命令其返回遺棄之地，這無需動作；若你無法控制毀滅騎士，則你需要以一個標準動作消耗7點魔力進行施法檢定與毀滅騎士的意志豁免進行對抗，當你成功時才能將毀滅騎士送返遺棄之地。</p><p>你最多召喚出不超過稱號等級/只毀滅騎士，每隻被你支配的毀滅騎士會使你召喚的下一隻毀滅騎士在對抗你施法檢定的意志豁免中額外獲得10個附加成功。</p></div>
@@ -537,7 +563,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：10
 成分：語言，姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>血肉抽離<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7</span><span><b>射程</b>智力值*50米</span><span><b>範圍</b>半徑爲智力值/米</span><span><b>目標</b>範圍內所有目標</span><span><b>持續</b>立即</span></div>
 <p>血肉抽離，這個將生者直接變成不死戰士的恐怖魔法，歷來是大死靈法師最喜愛的魔法之一，也是死靈法師爲世人恐懼的根源之一。法術發動時，在劇烈到使靈魂熄滅的痛楚中會讓一團團的血霧夾雜着無數碎肉和內臟從目標的身體中猛然噴出，直至將敵人的生命徹底剝離，最終將靈魂永恆的封鎖在餘下的骨軀之中。</p><div class="effect"><p>你進行施法檢定，對範圍內的所有目標造成檢定成功數/點不可豁免的不可疊加劇痛點數。若造成的劇痛點數超過目標耐力值*2，則目標立即進行一次強韌豁免，DC爲本法術造成的劇痛點數，若豁免失敗，則目標的血肉會徹底衰朽，目標立即死亡，這是一個A級別的詛咒和即死效果。</p><p>在目標死亡的下一輪中，粘連着血絲和碎肉的骨架會在血泊中站起，變成被你奴役的骷髏兵，你將目標的靈魂永久封鎖在這個骷髏兵的身軀裏，這會使一切A級以下來源的復活類能力失效。無論被你抽離血肉的生物生前屬性如何，以其製造的新生的骷髏兵能力值等同“號令骨骸”所召喚的骸骨士兵。</p></div>
@@ -545,7 +571,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：10
 成分：語言，姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>女妖之嚎<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7</span><span><b>射程</b>以你爲中心</span><span><b>範圍</b>智力值*10米</span><span><b>目標</b>範圍內所有目標</span><span><b>持續</b>立即</span></div>
 <p>“長夜如黑色錦緞鋪展，不會再醒來，諸神的啓示如耳語風傳，白晝是永遠失去的夢想，歷史的腳步停留在今天。每一根草下都有英雄血，折斷的兵器在無人時候哭泣，帶着兄弟的屍骨，讓我們向死亡國度前行……”縹緲的歌聲在虛無中隱隱約約飄蕩，恐懼從每個人心最深處浮起，轉眼掀起狂暴的颶風，打算吞噬你身邊所有顫抖的生靈——女妖之嚎，最頂級地亡靈魔法，在魔法體系中位列九階，恐怖的嘶嚎會直接將弱小生物的靈魂徹底熄滅。</p><div class="effect"><p>你進行一次施法檢定，對範圍內所有目標造成檢定成功數/點褻瀆、音波、精神混合嚴重傷害，範圍內目標分別進行一次強韌豁免、反射豁免和意志豁免，取其最低值，承受豁免差值/點嚴重傷害；每因此承受1點傷害，目標便獲得1點不可疊加的精神束縛點數，精神束縛點數以意志豁免，若最終承受的精神束縛點數導致其進入嚴重後果，則目標以本法術造成的精神束縛點數爲DC，再進行一次意志豁免，若豁免失敗，則目標的靈魂徹底熄滅，立即死亡，這是一個等同你施法者等級的即死效果。你每有一點傳奇感知，便可以指定一名目標不受影響。</p><p>增幅：你的神祕學技能每有一個附加成功，便可以額外消耗3點魔力，使本法術的施法上限提高傳奇智力/點。</p></div>
@@ -553,7 +579,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：10
 成分：語言，姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>黑暗秩序<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7</span><span><b>射程</b>智力值*50米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>黑暗軼序，這個在死靈法術體系中佔據顯赫位置的恐怖魔法，能夠同時在目標生物體內引發腐爛、崩解、衰老和石化四種效果，有一定機率忽視目標生物魔法防禦，尤其對使用光明力量的諸生物有特殊加成效果。只是這個法術的施法難度也是驚人的可怕，哪怕將之分解爲幾部分只取其中一段效果，難度也在七階法術之上。</p><div class="effect"><p>你進行一次施法檢定，造成檢定成功數/點不可疊加的晶化點數，目標強韌豁免，若其失敗，則其身軀開始朽爛，額外對其造成你傳奇智力/點耐力傷害。最後，目標以其因本法術最終造成的晶化點數爲DC進行一次強韌豁免，若其豁免失敗，則其的身體立即崩解徹底死亡，這是一個等同你施法者等級的即死效果。每一次你對目標施展黑暗秩序，會使目標立即損失10年的壽命，這是一個等同你施法者等級的衰老效果。</p></div>
@@ -561,7 +587,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：10
 成分：語言，姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>侵蝕<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7點精神力+7點魔力</span><span><b>射程</b>智力值*50米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>依據精靈族最古老的記載，只有接近半神的死靈法師纔有可能掌握侵蝕的力量，這種力量過於恐怖，所以掌握了‘侵蝕’的死靈法師會不斷受到各種強大存在的狙殺。最近五百年來，傳說中只有一個死靈法師曾經掌握了‘侵蝕’，這個名字是個禁忌。所謂“侵蝕”，就是以精神力沿着他人的靈魂深入探索其力量的本質，瞭解其屬性後，就可以暫時控制它甚至將之徹底轉化。</p><div class="effect"><p>你進行一次施法檢定，目標以意志豁免對抗，若你成功，則你完成第一步探索靈魂，你可以選擇目標的一個通用能量池並將其徹底封印起來，持續時間爲永久，這是一個等同你施法者等級的封印效果。</p><p>若目標有因本法術封印的能量池，你再次對目標使用本法術時，除了原本的效果外，還可以選擇一個新效果：</p><p>你進行一次施法檢定，目標以意志豁免對抗，若你成功，則你完成第二步能量轉化，你選擇目標被封印的一個能量池，然後目標清空該能量池的所有能量，每失去1點，則其受到1點精神嚴重傷害。同時，目標每失去3點能量，則你回覆1點魔力。</p><p>這是一個等同你施法者等級的詛咒效果。</p></div>
@@ -570,7 +596,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：10
 成分：語言，姿勢</p>
 </article>
-<article class="skill">
+<article class="skill" data-branch="主體">
 <h4>遺棄之地<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>1小時</span><span><b>消耗</b>7點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>無</span><span><b>持續</b>24小時</span></div>
 <p>不死生物的來源無窮無盡，死亡世界的領地無邊無垠，你已經知曉了那片被諸神拋棄的廢棄土地的真正名字，也認知到了遺棄之地最古老的七大君王，它們也已經注視到了你的存在，你得到了君王的尊重，它們已經認可你。</p><div class="effect"><p>每部影片一次，你支付B+4000同時獻祭上足夠的祭品（通常來說，這意味着你至少要提供一具生前支線等級不低於A級的生物的屍體），召喚七大君王之一（七君王的具體身份和屬性見下），爲你服務24小時之久。</p><p>遺棄之地七君王</p><p>遺棄之地最古老的第一君王智慧之火和身體脆弱難以穿越空間亂流的靈魂之魔赫克託利亞爾並不會響應你的召喚。</p></div>
@@ -578,6 +604,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 威力值：10
 成分：語言，姿勢，材料</p>
 </article>
+</div>
 </div>
 </section>
 <section id="s3" class="block"><h2>附屬與生成物（子資料來源）</h2><div class="children">
@@ -616,5 +643,32 @@ function copyCard(btn){
   function fallback(){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(e) {} document.body.removeChild(ta); }
   if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
 }
+</script>
+<script>
+(function(){
+  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
+  var OPT = null;
+  RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
+  if (!OPT) return;
+  function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.applyChoice = function(id){
+    var style = null;
+    OPT.options.forEach(function(o){ if (o.id === id) style = o; });
+    document.querySelectorAll('.tb-choice').forEach(function(el){
+      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      var lv = el.getAttribute('data-choice-level');
+      if (style) { el.innerHTML = pHtml(style.benefits[lv] || ''); el.className = 'tb-choice chosen'; }
+      else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }
+    });
+    document.querySelectorAll('.skill-branch').forEach(function(w){
+      var br = w.getAttribute('data-branch') || '';
+      if (!style || br === '' || br === '共通') { w.style.display = ''; }
+      else { w.style.display = (br === style.name) ? '' : 'none'; }
+    });
+    var st = document.getElementById('opt-status');
+    if (st) st.textContent = style ? ('目前顯示：' + style.name + '（已選定；其他流派及其技能隱藏）') : '目前顯示：全部（自由預覽）';
+  };
+})();
 </script>
 </body></html>

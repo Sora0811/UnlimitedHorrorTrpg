@@ -75,8 +75,9 @@ def render_tree_features(items):
     return '\n'.join(out)
 
 
-def render_levels(sec, featmap=None):
+def render_levels(sec, featmap=None, opt_all=None):
     featmap = featmap or {}
+    opt_all = opt_all or {}
     out = [f'<section id="sec-{abs(hash(sec.get("title","")))}" class="block"><h2>{esc(sec.get("title", "等級"))}</h2><div class="levels">']
     for r in sec.get('rows', []):
         badge = r.get('level') or ''
@@ -107,11 +108,14 @@ def render_levels(sec, featmap=None):
                 it = featmap.get((r.get('level'), nm)) or {}
                 rk = it.get('rank') or t.get('rank') or ''
                 rk_html = '' if (not rk or rk == '無') else f'<span class="rank">{esc(rk)}</span>'
-                out.append('<div class="tb">')
+                out.append(f'<div class="tb" data-trait="{esc(nm)}" data-level="{esc(r.get("level") or "")}">')
                 out.append(f'<div class="tb-name">{esc(nm)}{rk_html}</div>')
                 txt = it.get('text')
                 if txt:
                     out.append(f'<div class="tb-text">{paras(txt)}</div>')
+                lvkey = r.get('level') or ''
+                pre = ''.join(paras(t) for t in opt_all.get(lvkey, [])) if (nm == '呼吸法' and opt_all) else ''
+                out.append(f'<div class="tb-choice" data-choice-level="{esc(lvkey)}" data-trait="{esc(nm)}">{pre}</div>')
                 out.append(child_links(it))
                 out.append('</div>')
             out.append('</div>')
@@ -149,6 +153,7 @@ def render_skills(sec):
         br = it.get('branch') or sec.get('branch') or ''
         groups.setdefault(br, {}).setdefault(it.get('level') or '', []).append(it)
     for br in groups:
+        out.append(f'<div class="skill-branch" data-branch="{esc(br)}">')
         if br:
             out.append(f'<h3 class="branch-h">{esc(br)}</h3>')
         for lv in groups[br]:
@@ -157,7 +162,7 @@ def render_skills(sec):
             out.append('<div class="skills">')
             for it in groups[br][lv]:
                 price = f'<span class="price">{esc(it["price"])}</span>' if it.get('price') else ''
-                out.append('<article class="skill">')
+                out.append(f'<article class="skill" data-branch="{esc(br)}">')
                 out.append(f'<h4>{esc(it.get("name",""))}{price}</h4>')
                 meta = []
                 for lab, key in (('動作', 'action'), ('消耗', 'cost'), ('射程', 'range'), ('範圍', 'area'),
@@ -177,6 +182,7 @@ def render_skills(sec):
                     out.append(f'<p class="snote">{esc(it["note"])}</p>')
                 out.append('</article>')
             out.append('</div>')
+        out.append('</div>')
     out.append('</section>')
     return '\n'.join(out)
 
@@ -215,6 +221,19 @@ def render_children(sec):
         ref = f'<span class="ref">{esc(it["ref"])}</span>' if it.get('ref') else ''
         out.append(f'<a class="child-card" href="{href}"><span class="child-name">{esc(it.get("name", ""))}</span>{rel}{ref}<span class="child-go">前往 →</span></a>')
     out.append('</div></section>')
+    return '\n'.join(out)
+
+
+def render_options(sec):
+    title = esc(sec.get('title', '選項'))
+    out = [f'<section class="block"><h2>{title}</h2>']
+    if sec.get('note'):
+        out.append(f'<p class="opt-note">{esc(sec["note"])}</p>')
+    out.append('<div class="opt-bar">')
+    out.append('<label class="opt-choice"><input type="radio" name="uhtrpg-option" value="" checked onchange="applyChoice(\'\')"> 全部（自由預覽）</label>')
+    for o in sec.get('options', []):
+        out.append(f'<label class="opt-choice"><input type="radio" name="uhtrpg-option" value="{esc(o.get("id",""))}" onchange="applyChoice(\'{esc(o.get("id",""))}\')"> {esc(o.get("name",""))}</label>')
+    out.append('</div><div class="opt-status" id="opt-status">目前顯示：全部（自由預覽）</div></section>')
     return '\n'.join(out)
 
 
@@ -295,6 +314,14 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .trait-children{margin-top:5px;font-size:.86rem}
 .trait-children a.child-link{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,47,33,.35);padding-bottom:1px}
 .trait-children a.child-link:hover{border-bottom-color:var(--accent)}
+.tb-choice p{margin:.28em 0}
+.tb-choice.chosen{background:#fbf1df;border-left:3px solid var(--gold);padding:4px 10px;border-radius:3px;margin-top:4px}
+.opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
+.opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
+.opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
+.opt-choice:hover{border-color:var(--accent)}
+.opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
+.tb-choice:empty{display:none}
 '''
 
 
@@ -340,6 +367,12 @@ def render(d):
                 if (it.get('level'), it.get('name')) not in used_keys]
     tree_leftover = [it for it in leftover if it.get('tree')]
     other_leftover = [it for it in leftover if not it.get('tree')]
+    opt_all = {}
+    for s in secs:
+        if s.get('kind') == 'options':
+            for o in s.get('options', []):
+                for lv, txt in (o.get('benefits') or {}).items():
+                    opt_all.setdefault(lv, []).append(txt)
     # TOC
     anchors = []
     for i, s in enumerate(secs):
@@ -355,7 +388,7 @@ def render(d):
         out.append('<nav class="toc">' + ' '.join(anchors) + '</nav>')
     fns = {'levels': render_levels, 'features': render_features, 'skills': render_skills,
            'attachments': render_attachments, 'matrix': render_matrix, 'prose': render_prose,
-           'children': render_children}
+           'children': render_children, 'options': render_options}
     tree_rendered = False
     for i, s in enumerate(secs):
         if s.get('kind') == 'features':
@@ -364,7 +397,7 @@ def render(d):
             out.append(render_tree_features(tree_leftover))
             tree_rendered = True
         if s.get('kind') == 'levels':
-            html_s = render_levels(s, featmap)
+            html_s = render_levels(s, featmap, opt_all)
         else:
             html_s = fns[s['kind']](s)
         # inject anchor id
@@ -389,6 +422,33 @@ function copyCard(btn){
   function fallback(){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(e) {} document.body.removeChild(ta); }
   if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
 }
+</script>''')
+    out.append('''<script>
+(function(){
+  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
+  var OPT = null;
+  RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
+  if (!OPT) return;
+  function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function pHtml(t){ return String(t || '').split(/\\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.applyChoice = function(id){
+    var style = null;
+    OPT.options.forEach(function(o){ if (o.id === id) style = o; });
+    document.querySelectorAll('.tb-choice').forEach(function(el){
+      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      var lv = el.getAttribute('data-choice-level');
+      if (style) { el.innerHTML = pHtml(style.benefits[lv] || ''); el.className = 'tb-choice chosen'; }
+      else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }
+    });
+    document.querySelectorAll('.skill-branch').forEach(function(w){
+      var br = w.getAttribute('data-branch') || '';
+      if (!style || br === '' || br === '共通') { w.style.display = ''; }
+      else { w.style.display = (br === style.name) ? '' : 'none'; }
+    });
+    var st = document.getElementById('opt-status');
+    if (st) st.textContent = style ? ('目前顯示：' + style.name + '（已選定；其他流派及其技能隱藏）') : '目前顯示：全部（自由預覽）';
+  };
+})();
 </script>''')
     out.append('</body></html>')
     return '\n'.join(out)

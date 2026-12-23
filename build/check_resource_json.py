@@ -6,7 +6,7 @@ import json
 import sys
 
 TOP = ['schema', 'id', 'type', 'name', 'source', 'essence', 'prerequisite', 'oncePrice', 'summary', 'sections']
-KINDS = {'levels', 'features', 'skills', 'attachments', 'matrix', 'prose', 'children'}
+KINDS = {'levels', 'features', 'skills', 'attachments', 'matrix', 'prose', 'children', 'options'}
 
 
 def check(path):
@@ -24,7 +24,7 @@ def check(path):
     if not isinstance(secs, list) or not secs:
         errs.append('sections empty')
         return errs, None
-    n = dict(levels=0, features=0, skills=0, attachments=0, matrix=0, prose=0, children=0)
+    n = dict(levels=0, features=0, skills=0, attachments=0, matrix=0, prose=0, children=0, options=0)
     for i, s in enumerate(secs):
         k = s.get('kind')
         if k not in KINDS:
@@ -91,6 +91,17 @@ def check(path):
                     if not isinstance(r, list) or len(r) != len(s['headers']):
                         errs.append(f'sections[{i}] matrix row width mismatch')
             n['matrix'] += 1
+        elif k == 'options':
+            opts = s.get('options')
+            if not isinstance(opts, list) or not opts:
+                errs.append(f'sections[{i}] options empty')
+                continue
+            for j, o in enumerate(opts):
+                if not o.get('id') or not o.get('name'):
+                    errs.append(f'sections[{i}].options[{j}] needs id/name')
+                if not isinstance(o.get('benefits'), dict) or not o.get('benefits'):
+                    errs.append(f'sections[{i}].options[{j}] needs benefits dict')
+            n['options'] += len(opts)
         elif k == 'children':
             items = s.get('items')
             if not isinstance(items, list) or not items:

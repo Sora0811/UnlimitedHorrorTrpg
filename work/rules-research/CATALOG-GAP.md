@@ -10,6 +10,7 @@
 - 施工（2026-12-21，item 索引首批）：新增 `build/build_item_index.py` → `data/index/items.json`（瘦身卡片；**340 張**：特性 94／技能 219／附屬 5／子資源 22；6 主資源＋22 子資源）。新 JSON：唐門（levels 4／features 8／skills 11／attachments 1）、機裝體（3／32／16）、太陽階梯（5／15／24）。驗證：滋養死靈 C C+1000 tree；納米維修機器人 D D+500；鈦合金零件 B 但 D+500；提升-二類生命 C、A 兩張。**未接 UI**（下一步：reader/script.js 讀 items.json）。
 - 修正（2026-12-21）：機裝體 26 條技能樹特性（產能、電力強化、自動維修…）原本落在頁尾「其他特性」；已加 `features[].tree`（D 級 5、C 級 17、B 級 4；`build/annotate_tree_traits.py`），渲染器改為「技能樹特性」分組，頁尾「其他特性」消失；item 索引 acquisition 改 `tree`（tree 245／direct 62／attached 27／upgrade 6）。另新增樣張首頁 `reader/samples/index.html`（6 主資源＋子資料連結）與腳本 `build/make_samples_index.py`。
 - 擴充（2026-12-21）：**特性內嵌子資料拆出**——死靈法師「神之本源」內嵌的風月規格（原 1078 字）拆出：特性只留 276 字＋`children: [{id,name}]` 連結；風月子頁承接召喚／屬性／能力（800 字）。死屍製作 D/C/B/A 加召喚物連結（死靈士兵／骷髏／殭屍／幽靈）。薩滿祭司 4 附屬（圖騰、幽魂狼、土元素、火元素）拆成子資料來源；「製作圖騰」只留 80 字＋圖騰連結。渲染器：特性下方顯示「→ 子資料來源：…」。掃描工具 `build/scan_embedded_children.py` → `EMBEDDED-CHILDREN-CANDIDATES.md`（7 條候選）。
+- 分支選擇試行（2026-12-23，鬼滅之刃）：`options` 新 kind — 8 種呼吸法（水／炎／音／霞／雷／獸／蟲／戀）之 D/C/B/A 條文移出「呼吸法」特性（各級只留共通規則），選項列「全部（自由預覽）＋8 選 1 單選」；選定後各級呼吸法只顯示該流派條文，技能只顯示共通＋該流派（8 個 `branch`）；狀態行列目前選擇。53 技能 branch：共通 1／水 11／炎 5／音 3／霞 7／雷 7／獸 10／蟲 4／戀 5。工具 `build/build_kimetsu_options.py`；schema §7 options。
 
 ---
 

@@ -79,6 +79,14 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .trait-children{margin-top:5px;font-size:.86rem}
 .trait-children a.child-link{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,47,33,.35);padding-bottom:1px}
 .trait-children a.child-link:hover{border-bottom-color:var(--accent)}
+.tb-choice p{margin:.28em 0}
+.tb-choice.chosen{background:#fbf1df;border-left:3px solid var(--gold);padding:4px 10px;border-radius:3px;margin-top:4px}
+.opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
+.opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
+.opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
+.opt-choice:hover{border-color:var(--accent)}
+.opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
+.tb-choice:empty{display:none}
 </style></head><body><main>
 <header><div class="kicker">子資源</div>
 <div class="parent-link">子資料來源 · <a href="title_死靈法師.html">← 死靈法師</a> <span class="rel-pill">生成</span></div>
@@ -87,10 +95,11 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <nav class="toc"><a href="#s0">說明</a> <a href="#s1">風月專屬技能樹</a> <a href="#s2">風月技能學習說明</a></nav>
 <section id="s0" class="block"><h2>說明</h2><div class="prose"><p>以一個標準動作並消耗1/3/5/7點魔力（分別在風月爲D級/C級/B級/A級時），你可以將風月從遺棄之地召喚至你身邊，持續你神祕學等級輪/分鐘/小時/天（分別在你稱號等級爲D級/C級/B級/A級時）。</p><p>風月在具備“不死生物”特性的同時具備如下基本能力：</p><p>力量6 智力2 風度2</p><p>敏捷4 感知4 操控2</p><p>耐力6 決心2 沉着4</p><p>白刃5（鐮刀、白刃格擋）</p><p>運動5（自我保護）</p><p>生存5（自我保護）</p><p>肉搏3（擒抱，手）</p><p>調查3（偵查）</p><p>脅迫3（咆哮）</p><p>神祕學3（法術辨析）</p><p>躲藏1（潛行）</p><p>學識1</p><p>感受1</p><p>掩飾1</p><p>馴獸1</p><p>專長：巨武戰士3，閃避與格擋2</p><p>體積：5</p><p>攻擊：</p><p>武器：4L，3破甲的巨鐮，具備【黑暗】【魔法】特性，並獲得基礎冷兵器模板中對應武器形態的特殊屬性</p><p>防禦：3點天生防禦</p><p>自律行動：與大多數毫無智力的不死生物不同，風月具備極高的智能，可以和人正常溝通，會利用戰術來爲自己獲得優勢，甚至在戰況不利時還會裝死來找尋機會。風月擁有完全獨立的行動輪，無需你額外花費動作進行控制，在輪到風月行動時，你可以如同操控自己一般操控風月的行動。在無需風月戰鬥時，你可以將風月送返至遺棄之地。</p><p>吞噬成長：風月源自神之本源，具備諸神才擁有的可怖能力——吞噬。每當戰鬥中風月參與擊殺一名支線等級不低於風月支線等級的單位時（無須親手擊殺，只要風月參與此次擊殺目標的戰鬥並且於戰場上留存至目標死亡便可滿足該條件），便會當前場景結束後獲得目標支線等級/點XP，在視覺畫面上，這表現爲一團淡淡的白霧從敵人碎裂的頭骨中飄出來，被風月從原本是鼻子的空洞中吸進去。</p><p>風月單場影片所獲取XP 的上限不超過你傳奇智力*3/點</p><p>沉默的溫柔：風月對你具備崇敬級的好感，並且免疫D級以下影響心靈的負面效果。你可以感受到風月的狀態，這是一種模糊的感應，只能大致知曉風月在某處是否遭遇到危險。</p></div></section>
 <section id="s1" class="block"><h2>風月專屬技能樹</h2>
+<div class="skill-branch" data-branch="風月">
 <h3 class="branch-h">風月</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill">
+<article class="skill" data-branch="風月">
 <h4>蛻變I<span class="price">DD+500 或 20XP</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>當光離開了暗，當海上有了天空，我惟願以身軀化爲大地，承載你疲累的雙足，萬載不變。有晚上，有早晨。</p><div class="effect"><p>當你稱號等級達到C級時，可以花費DD+500或者20XP（這個XP可以由風月自行支付），使風月進行第一次蛻變。蛻變後的風月樣子已經有了很大變化，此時的風月的身形高了許多，一身骨骼不再破舊斑駁，而是晶瑩玉潤的黑色，背後的骨翼比此前那纖弱的破爛骨架也大得多了，全張開來有近一人高，骨翼上覆着一層黑色的膜，那把巨大的鐮刀斜提在手裏，時時有紫色電火流竄。她具備如下屬性：</p><p>力量11 智力4 風度4</p><p>敏捷6 感知6 操控4</p><p>耐力11 決心4 沉着6</p><p>白刃8（鐮刀、白刃格擋）</p><p>運動8（自我保護）</p><p>生存8（自我保護）</p><p>肉搏4（擒抱，手）</p><p>調查4（偵查）</p><p>脅迫4（咆哮）</p><p>神祕學4（法術辨析）</p><p>躲藏2（潛行）</p><p>學識2</p><p>感受2</p><p>掩飾2</p><p>馴獸2</p><p>專長：巨武戰士4，閃避與格擋3，死硬4，鋼鐵意志3，精通先攻3</p><p>體積：8</p><p>攻擊：</p><p>武器：巨鐮，武器傷害8L，破甲6，具備【9加骰】【黑暗】【魔法】特性，並獲得基礎冷兵器模板中對應武器形態的特殊屬性</p><p>防禦：6點天生防禦</p><p>自律行動：與大多數毫無智力的不死生物不同，風月具備極高的智能，可以和人正常溝通，會利用戰術來爲自己獲得優勢，甚至在戰況不利時還會裝死來找尋機會。風月擁有完全獨立的行動輪，無需你額外花費動作進行控制，在輪到風月行動時，你可以如同操控自己一般操控風月的行動。在無需風月戰鬥時，你可以將風月送返至遺棄之地。</p><p>吞噬成長：風月源自神之本源，具備諸神才擁有的可怖能力——吞噬。每當戰鬥中風月參與擊殺一名支線等級不低於風月支線等級的單位時（無須親手擊殺，只要風月參與此次擊殺目標的戰鬥並且於戰場上留存至目標死亡便可滿足該條件），便會當前場景結束後獲得目標支線等級/點XP，在視覺畫面上，這表現爲一團淡淡的白霧從敵人碎裂的頭骨中飄出來，被風月從原本是鼻子的空洞中吸進去。</p><p>風月單場影片所獲取XP 的上限不超過你上一場影片所獲取XP/點；若爲第一場影片，則所獲取XP不超過你智力值*2/點。</p><p>沉默的溫柔：風月對你具備崇敬級的好感，並且免疫C級以下影響心靈的負面效果。</p><p>你可以感受到風月的狀態，這是一種模糊的感應，只能大致知曉風月在某處是否遭遇到危險；此時的風月已經學會了溝通，但是隻能用精神交流的方式與你進行溝通，無法和其他人進行語言上的交流。</p></div>
@@ -98,7 +107,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill">
+<article class="skill" data-branch="風月">
 <h4>蛻變II<span class="price">CC+1000 或 43XP</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>當你稱號等級達到B級時，可以花費CC+1000或者43XP（這個XP可以由風月自行支付），使風月進行第二次蛻變。蛻變後的風月的樣貌再度發生了翻天覆地的變化，一個纖美、邪異的身影從蛻變形成的霧中踏出。此時的她就如一具深黑色的琉璃雕塑，有着清麗而完美，古典且神祕的臉蛋，通體閃耀着柔和的光澤。一雙筆直修長的腿裸露在外，只是在腰臀處生着天然的甲冑。上身也披着天然的護甲，護甲裏隱隱有火光在躍動着。頭上乍一看似是一頭極爲筆直下垂的長髮，仔細觀察纔會發現在那閃動的光澤下竟然是渾然一體的，那不是長髮，而是天然生成的頭盔。她的手纖弱而完美。左手是琉璃的光澤，右手映出的光澤則如有生命一般緩緩流動着，時時會有冒出一道血色的電火。當盔甲徹底閉合後，頭上是一個深黑色的、全覆面式的頭盔，頭盔裝飾着惡魔的雙翼。頭盔正面則是一個面具，飾以猙獰的魔王面孔。她身上披掛着一件半身胸甲，天然的火焰紋路自胸前擴散着。在肘、膝等處有單獨的護甲，而身軀上露在外面的部分，或護以天然的鱗片，或生成巨大的骨刺。她具備如下屬性：</p><p>力量16 智力6 風度6</p><p>敏捷11 感知11 操控6</p><p>耐力16 決心11 沉着11</p><p>白刃10（鐮刀、白刃格擋）</p><p>運動10（自我保護）</p><p>生存10（自我保護）</p><p>肉搏8（擒抱，手）</p><p>調查5（偵查）</p><p>脅迫5（咆哮）</p><p>神祕學5（法術辨析）</p><p>躲藏3（潛行）</p><p>學識3</p><p>感受3</p><p>掩飾3</p><p>馴獸3</p><p>專長：巨武戰士5，閃避與格擋4，死硬5，鋼鐵意志4，精通先攻3，傾城之貌1</p><p>體積：5</p><p>風月的身軀極度壓縮，並不像一般的異界高等不死生物那般龐大，在計算體積相關數據時（例如移動速度、天生防禦、力量相關檢定、閃避防禦減值等），風月的實際體積以12點計算。</p><p>攻擊：</p><p>武器：巨鐮，武器傷害12L，破甲8，破魔8，具備【8加骰】【黑暗】【幽冥】【魔法】特性，並獲得基礎冷兵器模板中對應武器形態的特殊屬性</p><p>防禦：重甲，12點盔甲防禦，盔甲減值2，【封閉2】，2點物理傷害吸收2點全能量抗力的妖蓮戰甲</p><p>自律行動：與大多數毫無智力的不死生物不同，風月具備極高的智能，可以和人正常溝通，會利用戰術來爲自己獲得優勢，甚至在戰況不利時還會裝死來找尋機會。風月擁有完全獨立的行動輪，無需你額外花費動作進行控制，在輪到風月行動時，你可以如同操控自己一般操控風月的行動。在無需風月戰鬥時，你可以將風月送返至遺棄之地；成長到這一步的風月，已經擁有接近聖域的戰力戰鬥智慧，風月免疫B級以下的措手不及效果。</p><p>吞噬成長：風月源自神之本源，具備諸神才擁有的可怖能力——吞噬。每當戰鬥中風月參與擊殺一名支線等級不低於風月支線等級的單位時（無須親手擊殺，只要風月參與此次擊殺目標的戰鬥並且於戰場上留存至目標死亡便可滿足該條件），便會當前場景結束後獲得目標支線等級/點XP，在視覺畫面上，這表現爲一團淡淡的白霧從敵人碎裂的頭骨中飄出來，被風月從原本是鼻子的空洞中吸進去。</p><p>風月單場影片所獲取XP 的上限不超過你上一場影片所獲取XP/點；若爲第一場影片，則所獲取XP不超過你智力值*2/點。</p><p>沉默的溫柔：風月對你具備崇敬級的好感，並且免疫B級以下影響心靈的負面效果。</p><p>你可以感受到風月的狀態，這是一種模糊的感應，只能大致知曉風月在某處是否遭遇到危險；此時的風月已經學會了人類的言語，可以用直接發聲的方式與他人溝通，她會獲得全部的你已掌握的語言專長。</p></div>
@@ -107,7 +116,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill">
+<article class="skill" data-branch="風月">
 <h4>蛻變III<span class="price">BB+2000 或 75XP</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>當你稱號等級達到A級時，可以花費BB+2000或者75XP（這個XP可以由風月自行支付），使風月進行第三次蛻變。蛻變後的風月的身體如一尊黑琉璃雕成的雕象，有柔和的光澤在緩緩流動着，細弱的手指如春蔥般白嫩，纖美絕倫，肌膚質若琉璃，指尖處，是閃着淡淡銀光的指甲。一頭如鏡的筆直黑髮和銀色的雙眸也如夢幻般精緻而嬌弱。一件極精緻、繁複的全身甲覆蓋着風月修長而嬌美的全身，她背後有十幾片長二尺許，如蓮瓣一樣的深黑色甲葉貼着雙翼伸展出來，數十根不知爲何物組成的淡黑色、近於透明的飄帶從甲葉中伸展出來，緩緩地舞動着。她具備如下屬性：</p><p>力量21 智力8 風度8</p><p>敏捷16 感知16 操控11</p><p>耐力21 決心11 沉着16</p><p>白刃13（全專業）</p><p>運動13（全專業）</p><p>生存13（全專業）</p><p>肉搏10（擒抱，手）</p><p>調查8（偵查）</p><p>脅迫8（咆哮。脅迫）</p><p>神祕學8（法術辨析、死靈）</p><p>躲藏4（潛行）</p><p>學識4（文件解讀）</p><p>感受4（察言觀色）</p><p>掩飾4（唬騙）</p><p>馴獸4（馴獸）</p><p>專長：巨武戰士5，閃避與格擋5，死硬5，鋼鐵意志5，精通先攻3，傾城之貌2</p><p>體積：5</p><p>風月的身軀極度壓縮，並不像一般的異界高等不死生物那般龐大，在計算體積相關數據時（例如移動速度、天生防禦、力量相關檢定、閃避防禦減值等），風月的實際體積以20點計算</p><p>攻擊：</p><p>武器：巨鐮，武器傷害16L，破甲12，破魔12，具備【8加骰】【黑暗】【幽冥】【魔法】【神兵】特性，並獲得基礎冷兵器模板中對應武器形態的特殊屬性</p><p>防禦：妖蓮戰甲，分類爲重甲，24點盔甲防禦，盔甲減值4，【封閉5】，5點物理傷害吸收5點全能量抗力。</p><p>墜入地獄的天使：風月的前身——奧黛蕾赫是專爲天界征服而製造的光天使，爲了適應各方面複雜的環境而搭載了極高的戰鬥藝術。</p><p>風月擁有完全獨立的行動輪，無需你額外花費動作進行控制，在輪到風月行動時，你可以如同操控自己一般操控風月的行動。在無需風月戰鬥時，你可以將風月送返至遺棄之地；成長到這一步的風月，已經徹底進入聖域，來自神之本源的力量徹底洗去風月原本的黑暗氣息，風月失去不死生物特性同時變爲光明生物——天使，並且擁有A級別的鬥氣能量池，其類型爲神聖鬥氣。</p><p>吞噬成長：風月源自神之本源，具備諸神才擁有的可怖能力——吞噬。每當戰鬥中風月參與擊殺一名支線等級不低於風月支線等級的單位時（無須親手擊殺，只要風月參與此次擊殺目標的戰鬥並且於戰場上留存至目標死亡便可滿足該條件），便會當前場景結束後獲得目標支線等級/點XP，在視覺畫面上，這表現爲一團淡淡的白霧從敵人碎裂的頭骨中飄出來，被風月從原本是鼻子的空洞中吸進去。</p><p>風月單場影片所獲取XP 的上限不超過你上一場影片所獲取XP/點；若爲第一場影片，則所獲取XP不超過你智力值*2/點。</p><p>沉默的溫柔：風月對你具備崇敬級的好感，並且免疫A級以下影響心靈的負面效果。</p><p>你可以感受到風月的狀態，這是一種模糊的感應，只能大致知曉風月在某處是否遭遇到危險；此時的風月已經學會了人類的言語，可以用直接發聲的方式與他人溝通，她會獲得全部的你已掌握的語言專長。</p></div>
@@ -115,31 +124,32 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </article>
 </div>
 <div class="skills">
-<article class="skill">
+<article class="skill" data-branch="風月">
 <h4>空間遊離<span class="price">108XP</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作/迅捷動作</span><span><b>消耗</b>5點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>耐力值/輪</span></div>
 <p>風月的戰鬥方式極爲奇異，戰鬥中整個人就像同死神鐮刀完全分開了一樣，身影在各個地方不斷閃現，而死神鐮刀則如有靈姓一樣，忽隱忽現，自顧自地追砍敵人，這種無比特殊的戰鬥方式會讓任何敵人都應對的無比喫力。</p><div class="effect"><p>技能持續時間內，風月的移動方式變爲A級別的空間傳送。</p><p>風月的攻擊會無視目標全部的格擋防禦和防禦上的洞察加值。</p><p>每輪一次，當目標受到風月的近戰白刃攻擊後，目標必須以白刃攻擊檢定與風月此次攻擊檢定成功數進行一次對抗，若對抗失敗則風月可以立即追加一次無法附帶任何招式的近戰白刃攻擊。</p><p>若爲複數目標 ， 則選擇其中一個目標 。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="風月">
 <h4>重力控制<span class="price">98XP</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點意志力</span><span><b>射程</b>以風月爲中心</span><span><b>範圍</b>半徑100米</span><span><b>目標</b>範圍內所有目標</span><span><b>持續</b>耐力值/輪，迅捷動作維持</span></div>
 <p>重力控制是屬於諸神的能力，而一些尤爲強大的光天使也掌握了此能力，奧黛雷赫便是其中之一，通過提高或者降低周圍的重力來製造戰鬥中的勝機。</p><div class="effect"><p>以一個標準動作啓動，並且以自由動作維持，風月可以調整範圍內的每個目標承受重力的大小，這表現爲：</p><p>風月可以選擇使目標的基礎速度增加80米。</p><p>風雲可以選擇使目標的基礎速度降低一半。</p><p>風月可以放棄影響其他單位，只選擇一個目標，以全力增加其承受的重力，這會使目標除了降低移動速度外，還會使目標全檢定受到12DP力場減值，並且因爲重力的陡然增大，目標的行動產生變形，這會使目標無法進行格擋。</p><p>重力控制的範圍隨着風月移動而移動。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="風月">
 <h4>妖蓮之火<span class="price">98XP</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作/迅捷動作</span><span><b>消耗</b>5點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>耐力值/輪</span></div>
 <p>妖蓮之火是風月的一種常用能力，能夠附着在武器或者是盔甲上強化其性質，甚至連風月的戰甲本身也是這種火焰所凝聚而成。</p><div class="effect"><p>風月可以給鐮刀或者是自己的手臂附着一層妖蓮之火，本能力有兩種用法：</p><p>若爲自己的手臂附着，則風月在持續時間內，進行近戰白刃攻擊或者肉搏攻擊時，將傷害性質變成混合傷害，使攻擊附帶【褻瀆】和【火焰】額外雙重傷害性質；若爲自己手持的任意短矛或者長矛時，持續時間內，風月可以使這柄矛變爲【重投擲武器】，使其武器傷害額外提升16點，具備【黑暗】【幽冥】【魔法】【神兵】【8加骰】特性，並且有500米的基礎射程，傷害類型爲褻瀆火焰物理混合嚴重傷害，被妖蓮之火改造成妖蓮之矛的武器變成消耗品，攻擊一次後會徹底損毀。並且，被風月的妖蓮之火附着的短矛或者長矛被除風月以外的目標使用時，本效果持續時間立即結束。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="風月">
 <h4>亂序切割<span class="price">98XP</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點意志力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>並不需要尤其強大的力量，亂序切割是以極爲精確而細緻入微的控制力，撕碎指尖的空間，塌陷收縮的空間最終化爲不規則舞動的黑色細線，以無數塌陷的空間構成的足以切割一切堅硬物質的空間刃鋒撕碎敵人。</p><div class="effect"><p>風月對目標進行一次近戰白刃攻擊，本次攻擊獲得36DP招式加值，並且忽略目標16點硬度以及目標的傷害減免或者傷害吸收能力，由你選擇；若攻擊的目標爲物品，並且成功命中，則對目標額外造成8點結構值傷害。</p></div>
 </article>
-<article class="skill">
+<article class="skill" data-branch="風月">
 <h4>造物<span class="price">特殊</span></h4>
 <div class="smeta"><span><b>動作</b>見下</span><span><b>消耗</b>無</span><span><b>射程</b>特殊</span><span><b>範圍</b>無</span><span><b>目標</b>一個</span></div>
 <p>風月有着與生俱來的造物能力，可以改造和調整其他不死生物，這一恐怖的天賦在對格里高利的改造上彰顯的淋漓盡致。</p><div class="effect"><p>當風月爲C級時，消耗價值DD+500的材料，可以對格里高利進行第一次改造。</p><p>當風月爲B級時，消耗價值CC+1000的材料，可以對格里高利進行第二次改造。</p><p>當風月爲A級時，消耗價值BB+2000的材料，可以對格里高利進行第三次改造。</p></div>
 </article>
+</div>
 </div>
 </section>
 <section id="s2" class="block"><h2>風月技能學習說明</h2><div class="prose"><p>以下技能沒有等級要求也無需按照順序購買學習，風月只要支付對應價格即可學習</p></div></section>
@@ -155,5 +165,32 @@ function copyCard(btn){
   function fallback(){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(e) {} document.body.removeChild(ta); }
   if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
 }
+</script>
+<script>
+(function(){
+  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
+  var OPT = null;
+  RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
+  if (!OPT) return;
+  function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.applyChoice = function(id){
+    var style = null;
+    OPT.options.forEach(function(o){ if (o.id === id) style = o; });
+    document.querySelectorAll('.tb-choice').forEach(function(el){
+      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      var lv = el.getAttribute('data-choice-level');
+      if (style) { el.innerHTML = pHtml(style.benefits[lv] || ''); el.className = 'tb-choice chosen'; }
+      else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }
+    });
+    document.querySelectorAll('.skill-branch').forEach(function(w){
+      var br = w.getAttribute('data-branch') || '';
+      if (!style || br === '' || br === '共通') { w.style.display = ''; }
+      else { w.style.display = (br === style.name) ? '' : 'none'; }
+    });
+    var st = document.getElementById('opt-status');
+    if (st) st.textContent = style ? ('目前顯示：' + style.name + '（已選定；其他流派及其技能隱藏）') : '目前顯示：全部（自由預覽）';
+  };
+})();
 </script>
 </body></html>
