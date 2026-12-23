@@ -226,13 +226,13 @@ def render_children(sec):
 
 def render_options(sec):
     title = esc(sec.get('title', '選項'))
-    out = [f'<section class="block"><h2>{title}</h2>']
+    out = [f'<section class="block options-board"><h2>{title}</h2>']
     if sec.get('note'):
         out.append(f'<p class="opt-note">{esc(sec["note"])}</p>')
     out.append('<div class="opt-bar">')
-    out.append('<label class="opt-choice"><input type="radio" name="uhtrpg-option" value="" checked onchange="applyChoice(\'\')"> 全部（自由預覽）</label>')
     for o in sec.get('options', []):
-        out.append(f'<label class="opt-choice"><input type="radio" name="uhtrpg-option" value="{esc(o.get("id",""))}" onchange="applyChoice(\'{esc(o.get("id",""))}\')"> {esc(o.get("name",""))}</label>')
+        out.append(f'<label class="opt-choice"><input type="checkbox" name="uhtrpg-option" value="{esc(o.get("id",""))}" onchange="applyChoice()"> {esc(o.get("name",""))}</label>')
+    out.append('<button class="opt-clear" type="button" onclick="clearChoice()">清除選擇（全部）</button>')
     out.append('</div><div class="opt-status" id="opt-status">目前顯示：全部（自由預覽）</div></section>')
     return '\n'.join(out)
 
@@ -321,6 +321,10 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
 .opt-choice:hover{border-color:var(--accent)}
 .opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
+.opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
+.opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
+.options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
 '''
 
@@ -373,13 +377,20 @@ def render(d):
             for o in s.get('options', []):
                 for lv, txt in (o.get('benefits') or {}).items():
                     opt_all.setdefault(lv, []).append(txt)
+    options_sec = next((s for s in secs if s.get('kind') == 'options'), None)
     # TOC
     anchors = []
+    opt_anchor_done = False
     for i, s in enumerate(secs):
-        if s.get('kind') == 'features':
+        if s.get('kind') in ('features', 'options'):
             continue
+        if s.get('kind') == 'levels' and options_sec is not None and not opt_anchor_done:
+            anchors.append(f'<a href="#opts-board">{esc(options_sec.get("title", "選項"))}</a>')
+            opt_anchor_done = True
         if s.get('title'):
             anchors.append(f'<a href="#s{i}">{esc(s["title"])}</a>')
+    if options_sec is not None and not opt_anchor_done:
+        anchors.append(f'<a href="#opts-board">{esc(options_sec.get("title", "選項"))}</a>')
     if tree_leftover:
         anchors.append('<a href="#tree-traits">技能樹特性</a>')
     if other_leftover:
@@ -389,10 +400,15 @@ def render(d):
     fns = {'levels': render_levels, 'features': render_features, 'skills': render_skills,
            'attachments': render_attachments, 'matrix': render_matrix, 'prose': render_prose,
            'children': render_children, 'options': render_options}
+    options_rendered = False
     tree_rendered = False
     for i, s in enumerate(secs):
-        if s.get('kind') == 'features':
+        if s.get('kind') in ('features', 'options'):
             continue
+        if s.get('kind') == 'levels' and options_sec is not None and not options_rendered:
+            ob = render_options(options_sec)
+            out.append(ob.replace('<section ', '<section id="opts-board" ', 1))
+            options_rendered = True
         if s.get('kind') == 'skills' and tree_leftover and not tree_rendered:
             out.append(render_tree_features(tree_leftover))
             tree_rendered = True
@@ -431,22 +447,27 @@ function copyCard(btn){
   if (!OPT) return;
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
-  window.applyChoice = function(id){
-    var style = null;
-    OPT.options.forEach(function(o){ if (o.id === id) style = o; });
+  window.applyChoice = function(){
+    var ids = [];
+    document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
+    var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
     document.querySelectorAll('.tb-choice').forEach(function(el){
       if (el.getAttribute('data-trait') !== '呼吸法') return;
       var lv = el.getAttribute('data-choice-level');
-      if (style) { el.innerHTML = pHtml(style.benefits[lv] || ''); el.className = 'tb-choice chosen'; }
+      if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
       else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }
     });
     document.querySelectorAll('.skill-branch').forEach(function(w){
       var br = w.getAttribute('data-branch') || '';
-      if (!style || br === '' || br === '共通') { w.style.display = ''; }
-      else { w.style.display = (br === style.name) ? '' : 'none'; }
+      if (!styles.length || br === '' || br === '共通') { w.style.display = ''; }
+      else { w.style.display = styles.some(function(o){ return o.name === br; }) ? '' : 'none'; }
     });
     var st = document.getElementById('opt-status');
-    if (st) st.textContent = style ? ('目前顯示：' + style.name + '（已選定；其他流派及其技能隱藏）') : '目前顯示：全部（自由預覽）';
+    if (st) st.textContent = styles.length ? ('目前顯示：' + styles.map(function(o){ return o.name; }).join('、') + '（已選 ' + styles.length + ' 種；僅預覽，不代表規則並存）') : '目前顯示：全部（自由預覽）';
+  };
+  window.clearChoice = function(){
+    document.querySelectorAll('input[name="uhtrpg-option"]').forEach(function(cb){ cb.checked = false; });
+    window.applyChoice();
   };
 })();
 </script>''')

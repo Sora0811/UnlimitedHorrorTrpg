@@ -19,8 +19,18 @@ STYLE_RE = re.compile(r'^(水|炎|音|霞|雷|獸|蟲|戀)之呼吸：')
 SKILL_RE = re.compile(r'^(水|炎|音|霞|雷|獸|蟲|戀)之呼吸')
 
 
+NOTE = 'D 級時於下列呼吸法選定一項並獲得（互斥；選定後不可更換）。選定後，各級「呼吸法」特性只顯示該流派條文；技能只顯示共通與該流派招式。（本頁可勾選多項，僅供預覽比較；不代表規則並存。）'
+
+
 def main():
     d = json.load(io.open(PATH, encoding='utf-8'))
+    existing = next((s for s in d['sections'] if s.get('kind') == 'options'), None)
+    if existing is not None:
+        existing['note'] = NOTE
+        existing['previewMulti'] = True
+        io.open(PATH, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=2))
+        print('already built: note/previewMulti updated')
+        return
     options = {sid: {'id': sid, 'name': name, 'benefits': {}} for sid, name in STYLES}
     for s in d['sections']:
         if s.get('kind') != 'features':
@@ -50,7 +60,8 @@ def main():
         'kind': 'options',
         'title': '呼吸法選擇',
         'choose': 1,
-        'note': 'D 級時於下列呼吸法選定一項並獲得（互斥；選定後不可更換）。選定後，各級「呼吸法」特性只顯示該流派條文；技能只顯示共通與該流派招式。',
+        'previewMulti': True,
+        'note': NOTE,
         'options': [options[sid] for sid, _ in STYLES],
     }
     # 插在 features 之後
