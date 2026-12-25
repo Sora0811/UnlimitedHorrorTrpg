@@ -1,0 +1,169 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_預言之子",
+  "type": "稱號",
+  "name": "預言之子",
+  "source": "資源/稱號/技巧類/預言之子",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "D",
+          "label": "",
+          "price": "D+1000",
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": null
+        },
+        {
+          "level": "C",
+          "label": "",
+          "price": "C+2000",
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": null
+        },
+        {
+          "level": "B",
+          "label": "",
+          "price": "B+4000",
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "kind": "skills",
+      "title": "技能",
+      "branch": null,
+      "items": [
+        {
+          "name": "避矢祝福",
+          "level": "D",
+          "price": "D+600",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "原文 p18–p20"
+        },
+        {
+          "name": "敏銳思維",
+          "level": "D",
+          "price": "1000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "原文 p21–p22"
+        },
+        {
+          "name": "不屈意志",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "原文 p23–p25"
+        },
+        {
+          "name": "敏銳感官",
+          "level": "C",
+          "price": "C+1200",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "原文 p27–p28"
+        },
+        {
+          "name": "眷戀之翼",
+          "level": "C",
+          "price": "C+1200",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "原文 p29–p30"
+        },
+        {
+          "name": "化身形態",
+          "level": "B",
+          "price": "B+3600",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "原文 p32–p33"
+        },
+        {
+          "name": "技能大師",
+          "level": "B",
+          "price": "B+3600",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "原文 p34–p36"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

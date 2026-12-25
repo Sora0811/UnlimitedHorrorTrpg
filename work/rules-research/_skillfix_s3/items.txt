@@ -1,0 +1,61 @@
+
+######## 哈迪倫暗殺術
+KEYS: ['kind', 'title', 'branch', 'items']
+{"name": "月光鋸", "level": "D", "price": "D+1000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p14–p24"}
+{"name": "威武軍刀", "level": "D", "price": "D+500", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p25–p34"}
+{"name": "眼之斬", "level": "C", "price": "C+1000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p35–p43"}
+{"name": "X 口徑炮", "level": "D", "price": "D+500", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p44–p52"}
+{"name": "V 字金鋸", "level": "B", "price": "B+2000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p53–p62"}
+{"name": "漩渦發射器", "level": "D", "price": "D+500", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p63–p72", "produces": "真空渦輪"}
+{"name": "頸部錯位", "level": "C", "price": "C+1000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p73–p82"}
+{"name": "旋轉火花", "level": "C", "price": "C+2000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p87–p96"}
+{"name": "黑登謝幕", "level": "B", "price": "B+2000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p97–p106"}
+{"name": "重力風暴", "level": "A", "price": "A+4000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p107–p116"}
+top keys: ['schema', 'id', 'type', 'name', 'source', 'essence', 'prerequisite', 'oncePrice', 'summary', 'sections', 'notes']
+
+######## 二天一流
+KEYS: ['kind', 'title', 'branch', 'items']
+{"name": "鉗斬", "level": "D", "price": "D+500", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p8"}
+{"name": "犀回", "level": "D", "price": "D+500", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p9"}
+{"name": "四戒", "level": "C", "price": "C+1000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p11"}
+{"name": "逆輪", "level": "C", "price": "C+1000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p11"}
+{"name": "雙重扇形斬", "level": "C", "price": "C+1000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p11"}
+{"name": "先先之先", "level": "B", "price": "B+2000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p13"}
+{"name": "先之先", "level": "B", "price": "B+2000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p14"}
+{"name": "後之先", "level": "B", "price": "B+2000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p15"}
+{"name": "星爆氣流斬", "level": "A", "price": "A+4000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p17"}
+top keys: ['schema', 'id', 'type', 'name', 'source', 'essence', 'prerequisite', 'oncePrice', 'summary', 'sections', 'notes']
+
+######## 老惡棍
+KEYS: ['kind', 'title', 'branch', 'items']
+{"name": "飛燕迴翔", "level": "D", "price": "D+500", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p38–p42"}
+{"name": "食（xian）人（yu）魚（tu）打（ci）擊", "level": "D", "price": "D+500", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p43–p47"}
+{"name": "快撩", "level": "D", "price": "D+500", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p48–p58"}
+{"name": "唯快不破", "level": "C", "price": "C+1000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p60–p69"}
+{"name": "削弱式攻擊", "level": "C", "price": "C+1000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p70–p74"}
+{"name": "最強的自己", "level": "B", "price": "B+2000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p76–p86"}
+{"name": "獨狼", "level": "B", "price": "B+4000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p87–p98"}
+{"name": "雲晃旋", "level": "B", "price": "B+2000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p99–p109"}
+top keys: ['schema', 'id', 'type', 'name', 'source', 'essence', 'prerequisite', 'oncePrice', 'summary', 'sections', 'notes']
+
+######## 華山劍派
+KEYS: ['kind', 'title', 'branch', 'items']
+{"name": "鐵線劍式", "level": "D", "price": "D+1000", "branch": null, "action": "被動", "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p31–p36", "prerequisite": "選擇“鐵線劍式風格”"}
+{"name": "希夷劍法", "level": "D", "price": "D+1000", "branch": null, "action": "被動", "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p37–p42", "prerequisite": "選擇“希夷劍法風格”"}
+{"name": "養吾劍法", "level": "D", "price": "D+1000", "branch": null, "action": "被動", "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p43–p48", "prerequisite": "選擇“養吾劍法風格”"}
+{"name": "太嶽三青峯", "level": "D", "price": "D+500", "branch": null, "action": "標準動作", "cost": "無", "range": "觸及", "area": "無", "target": "見下", "duration": "立即", "text": null, "effect": null, "note": null, "ref": "p49–p59"}
+{"name": "奪命連環三仙劍", "level": "C", "price": "C+1000", "branch": null, "action": "標準", "cost": "無", "range": "觸及", "area": "見下", "target": "一個目標", "duration": "立即", "text": null, "effect": null, "note": null, "ref": "p61–p71", "prerequisite": "鐵線劍式"}
+{"name": "朝陽一氣劍", "level": "C", "price": "C+1000", "branch": null, "action": "迅捷", "cost": "無", "range": "以自己爲中心", "area": "白刃技能數 /米", "target": "見下", "duration": "見下", "text": null, "effect": null, "note": null, "ref": "p72–p83", "prerequisite": "希夷劍法"}
+{"name": "無雙無對，寧氏一劍", "level": "C", "price": "C+1000", "branch": null, "action": "被動", "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p84–p91", "prerequisite": "養吾劍法"}
+top keys: ['schema', 'id', 'type', 'name', 'source', 'essence', 'prerequisite', 'oncePrice', 'summary', 'sections', 'notes']
+
+######## 預言之子
+KEYS: ['kind', 'title', 'branch', 'items']
+{"name": "避矢祝福", "level": "D", "price": "D+600", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "原文 p18–p20"}
+{"name": "敏銳思維", "level": "D", "price": "1000", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "原文 p21–p22"}
+{"name": "不屈意志", "level": "D", "price": "D+500", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "原文 p23–p25"}
+{"name": "敏銳感官", "level": "C", "price": "C+1200", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "原文 p27–p28"}
+{"name": "眷戀之翼", "level": "C", "price": "C+1200", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "原文 p29–p30"}
+{"name": "化身形態", "level": "B", "price": "B+3600", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "原文 p32–p33"}
+{"name": "技能大師", "level": "B", "price": "B+3600", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "原文 p34–p36"}
+top keys: ['schema', 'id', 'type', 'name', 'source', 'essence', 'prerequisite', 'oncePrice', 'summary', 'sections', 'notes']

@@ -219,3 +219,7 @@
 - **死神稱號**：轉換器時 REG §5 無描述欄 → 53 技能 text/effect 全 null（內文遺失）。回原文 txt p79–p683 補回 動作／dc（啓動DC）／射程／範圍／目標／持續／描述／效果（含增幅 19 項）；詠唱文等收入 note（15 項有 note）；技能 branch 分破道／縛道；補「鬼道總述」prose（p74–p77）。text/effect null 各 0。
 - **九劍宗師**：9 個學校技能樹合併為「九劍武術（依等級）」`group_by:"level"`（D→C→B→A→S，組內依流派）；levels rows 加 `schools`（軍道 5／賢者 6／天誅 3）；分支切換時技能只顯示該分支可選流派（＋共通）。
 - renderer：`render_skills` 支援 `group_by=level`／`branch_order`；skill meta 加「啓動DC」；`setBranch` 加 schools 過濾。SCHEMA 同步。工具 `build/fix_shinigami_skills_jiujian_levels.py`。
+- **拓展到全部（2026-12-26）**：
+  - 同型技能內文缺失全站掃出 19 檔／224 項（S1–S4 代理回原文補回；現全站 2,399 技能 text+effect 皆空＝0）；報告 `_SKILLFIX_S1_report.md`～`_SKILLFIX_S4_report.md`。
+  - options benefits 顯示通用化：無 `traits` 的 6 檔（暗器使／狩魔獵人／絕地／術士／超頻／靈魂觸發者）在選項區下方加 `#opt-result` 面板（未選全部／選定所選）；鬼滅補 `traits:["呼吸法"]` 避免重複。
+  - 盤點：`SKILL-CONTENT-AUDIT-2026-12-26.md`（技能依等級重排目前只套九劍；其他 18 檔候選待指示；branch 7 檔）。

@@ -84,6 +84,13 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
 .opt-rule{font-size:.86rem;color:var(--muted);background:#fff;border-left:3px solid var(--line);padding:6px 12px;margin:0 0 10px}
 .opt-hint{font-size:.82rem;color:var(--muted);margin:0 0 6px}
+.opt-result{margin-top:10px}
+.opt-item{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 14px;margin:6px 0}
+.opt-item h4{margin:2px 0 4px;font-size:.95rem;color:var(--accent)}
+.opt-result .ob{margin:4px 0;font-size:.92rem}
+.opt-result .ob-key{display:inline-block;font-size:.78rem;background:#fff;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-right:6px;color:var(--muted)}
+.opt-result .ob p{display:inline;margin:0}
+.opt-result .ob p+p{display:block}
 .opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
 .opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
 .opt-choice:hover{border-color:var(--accent)}
@@ -110,7 +117,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <section id="s0" class="block"><h2>虔誠</h2><div class="prose"><p>聖騎士虔誠的程度決定了他能夠獲得多少程度的力量。</p><p>當獲得 D 級聖騎士稱號時，自動獲得“虔誠”點數。</p><p>“虔誠”被視爲一種特殊的能量，但它不是一種能量池，也無法被專長或能力所強化。</p><p>消耗“虔誠”來獲取力量指揮消耗掉虔誠的信仰所帶來的力量，而非指人物的信仰不再虔誠。</p><p>當聖騎士進入一部新的影片時，他可以自由支配的虔誠點數等於他的訓練等級。</p><p>虔誠點數不會自然恢復，但聖騎士可以通過以下方式恢復他的虔誠點數：</p><p>人物額外獲得一種美德，並且因美德而恢復意志力時，可以改爲獲得一點虔誠。</p><p>當人物成功的勸使一名異教徒皈依時，可以獲得一點虔誠。</p><p>當人物完成一項和宗教相關的任務時，可以獲得一點虔誠。</p><p>若人物花費至少六小時時間研究宗教典籍，或者聆聽聖人的教誨，可以酌量獲得一到六點虔誠。</p><p>每天一次，花費一整個小時時間進行冥想、祈禱、懺悔或聆聽他人的懺悔，可以獲得每訓練等級一點虔誠。</p><p>每部影片一次，當人物接觸到任何基督教承認的聖物時，可以通過一個長達一小時的祈禱儀式而將虔誠補充到上限。根據背景世界不同，教義相似的宗教所認可的聖物亦可用於祈禱。</p><p>聖騎士所能保有的虔誠點數，不能超過他的決心值，外加每個訓練等級 3 點。</p></div></section>
 <section id="s1" class="block"><h2>全頁限制</h2><div class="prose"><p>擁有聖騎士稱號的人物不可選擇除基督教以外的信仰導向能力，若之前已選擇，則會立刻失去這些能力。同時人物也不能是黑暗生物，或者修習黑暗性質的能量和技能。聖騎士具有堅定的信仰，他在對抗任何可能改變他信仰的能力時獲得一個附加成功，但若聖騎士變更了他的信仰，他將永遠失去且不能再次獲得聖騎士訓練。聖騎士總是被視爲光明生物。</p></div></section>
 <div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="皇冠雄獅" onclick="setBranch(this.dataset.b)">皇冠雄獅</button><button type="button" class="bb-btn" data-b="薔薇十字" onclick="setBranch(this.dataset.b)">薔薇十字</button><button type="button" class="bb-btn" data-b="白銀之手" onclick="setBranch(this.dataset.b)">白銀之手</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
-<section id="s2" id="sec-2211394815628385701" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s2" id="sec-9122928528255784160" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
@@ -735,6 +742,16 @@ function copyCard(btn){
       if (!styles.length || br === '' || br === '共通') { w.style.display = ''; }
       else { w.style.display = styles.some(function(o){ return o.name === br; }) ? '' : 'none'; }
     });
+    var res = document.getElementById('opt-result');
+    if (res) {
+      var show = styles.length ? styles : OPT.options;
+      res.innerHTML = show.map(function(o){
+        var bh = Object.keys(o.benefits || {}).map(function(k){
+          return '<div class="ob"><span class="ob-key">' + escHtml(k) + '</span>' + pHtml(o.benefits[k] || '') + '</div>';
+        }).join('');
+        return '<div class="opt-item"><h4>' + escHtml(o.name) + '</h4>' + bh + '</div>';
+      }).join('');
+    }
     var st = document.getElementById('opt-status');
     if (st) st.textContent = styles.length ? ('目前顯示：' + styles.map(function(o){ return o.name; }).join('、') + '（已選 ' + styles.length + ' 種；僅預覽，不代表規則並存）') : '目前顯示：全部（自由預覽）';
   };
@@ -742,6 +759,7 @@ function copyCard(btn){
     document.querySelectorAll('input[name="uhtrpg-option"]').forEach(function(cb){ cb.checked = false; });
     window.applyChoice();
   };
+  window.applyChoice();
 })();
 </script>
 </body></html>

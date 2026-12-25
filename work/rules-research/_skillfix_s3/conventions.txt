@@ -1,0 +1,106 @@
+title_300玩家.json | 世界上最帥的刀光 | note=None | prereq='購買“闡釋者”，習得“天外飛媽”' | action='標準動作' cost='5點法力'
+title_300玩家.json | 鏟位魔法，團分墜落！ | note='成份：語言，姿勢' | prereq=None | action='特殊' cost='7點法力值'
+title_300玩家.json | 汝爲有分人 | note='成份：語言，姿勢' | prereq=None | action='特殊' cost='7點法力值'
+title_300玩家.json | 反魂蝶，舉高高！ | note='成份：姿勢' | prereq=None | action='特殊' cost='7點法力值'
+title_300玩家.json | 御魔音界 | note='成份：語言，姿勢' | prereq=None | action='標準動作' cost='7點法力值'
+title_300玩家.json | 生命不息/死亡迴響 | note='成份：語言，姿勢' | prereq=None | action='標準動作' cost='7點法力值'
+title_300玩家.json | 永恆夢境 | note='成份：姿勢，語言' | prereq=None | action='標準動作' cost='7點法力值'
+title_300玩家.json | 繳械 | note='成份：姿勢' | prereq=None | action='標準動作' cost='7點法力值'
+title_FLAG.json | 我沒有夢想，但我可以守護夢想 | note='模因成分：語言；對象：自己' | prereq='成功觸發美德時' | action='自由動作' cost=None
+title_FLAG.json | 不就是一個 xxx 麼，看老子分分鐘把它 xxx | note='模因成分：語言；對象：自己' | prereq='陷入必須克服的困境時' | action='自由動作＋標準動作' cost=None
+title_FLAG.json | 不被發現就不算犯罪哦 | note='模因成分：語言；對象：自己和他人' | prereq='成功觸發惡德回覆意志力時' | action='自由動作' cost=None
+title_FLAG.json | 賭上 XXXX 的名譽。 | note='模因成分：語言；對象：他人' | prereq='互動技能陷入不利因素時' | action='自由動作' cost=None
+title_FLAG.json | 有兩把刷子嘛！接下來看我的了。 | note='模因成分：語言；對象：自己、他人' | prereq='視野內角色某檢定達滿意程度時' | action='自由動作＋標準動作' cost=None
+title_FLAG.json | 沒事的，我爸爸在夏威夷教過我。 | note='模因成分：語言；對象：自己、他人' | prereq='進行沒有專業項目的檢定時' | action='自由動作＋標準動作' cost=None
+title_FLAG.json | 對方只有一個人，大家一起上啊！ | note='模因成分：語言；對象：他人' | prereq='戰鬥開始，敵只1個且友方大於1' | action='自由動作' cost=None
+title_FLAG.json | 馬上就能回家了。 | note='模因成分：語言；對象：以自己爲中心一定範圍' | prereq='合適氛圍下' | action='自由動作' cost=None
+title_FLAG.json | 什麼聲音，難道是我的錯覺？就去看一下好了。 | note='模因成分：語言、動作；對象：自己' | prereq='單獨或他人深睡時聆聽（調查）成功' | action='直覺動作／自由動作、移動動作' cost=None
+title_FLAG.json | 哼 ~ 到現在除了我之外還沒有任何人能夠 ...... | note='模因成分：動作、語言；對象：自己' | prereq='你或友方某次行動失敗後說出' | action='自覺動作' cost=None
+title_FLAG.json | 回憶殺 | note='模因成分：記憶；對象：自己' | prereq='惡性生命值填滿一半時' | action='標準動作' cost=None
+title_FLAG.json | 不是說好的這場戰鬥結束後，大家一起去 xxxx 的嗎？ | note='模因成分：語言；對象：自己和所有隊員' | prereq='戰鬥前全員約定；隊友或自己死亡時' | action='標準動作' cost=None
+title_FLAG.json | 靠 ~ 動起來啊！ | note='模因成分：語言、動作；對象：載具' | prereq='載具癱瘓且駕駛員無法修復時' | action='標準動作＋自由動作' cost=None
+title_FLAG.json | 跳水逃生 | note='模因成分：動作；對象：自己' | prereq='被逼無路且身邊有水域' | action='正常動作（跳入水中）' cost=None
+title_FLAG.json | 求生之手 | note='模因成分：動作、記憶；對象：自己' | prereq='白刃戰絕望且對手下一擊必殺' | action='自由動作（反射性抬手）' cost=None
+title_FLAG.json | 死亡迴歸的小隊長。 | note='模因成分：神隱契約；對象：自己（隊長）' | prereq='隊長與主神簽契約且全員命懸一線' | action=None cost=None
+title_FLAG.json | 悲慘經歷 | note='模因成分：概述；對象：自己' | prereq='人生經歷足夠悲慘' | action=None cost=None
+title_neo的傘劍術.json | 從容端坐 | note='研發：支付12XP。現在進行反擊時，反擊具有C級的措手不及效果。' | prereq=None | action='全回合動作' cost='無'
+title_neo的傘劍術.json | 翻越打擊 | note='研發：支付14XP。現在角色可以將跳躍檢定的成功數中，超出目標體積後的剩餘成功數部分作爲等額的速度加值加入攻擊檢定中，因此產生的速度加值不能超過角色的運動技能等級。' | prereq=None | action='標準動作' cost='無'
+title_七曜魔法使.json | Elemental Harvester 元素收穫者 | note='專業：塑能；威力值：2；成分：姿勢，語言；升級／備註：升級：C DD+1000；B CC+2000（p61–p62）' | prereq=None | action='標準動作' cost='1點魔力'
+title_七曜魔法使.json | Princess Undine 水精公主 | note='專業：召喚；威力值：2；成分：姿勢；關鍵字：【水】；升級／備註：升級：C DD+1000，範圍半徑50米並造成糾纏（p80）' | prereq=None | action='整輪動作' cost='1點魔力'
+title_七曜魔法使.json | Sylphae Horn 風靈的角笛 | note='專業：變化；威力值：2；成分：姿勢，語言；關鍵字：【風】；升級／備註：原文未列升級；描述欄即效果' | prereq=None | action='標準動作' cost='1點魔力'
+title_七曜魔法使.json | Metal Fatigue 金屬疲勞 | note='專業：變化；威力值：4；成分：姿勢，語言' | prereq=None | action='移動動作' cost='3點魔力'
+title_七曜魔法使.json | Lazy Trilitho 慵懶三石塔 | note='專業：結界；威力值：4；成分：姿勢，語言；關鍵字：【土】' | prereq=None | action='標準動作' cost='3點魔力'
+title_七曜魔法使.json | Green Storm 翠綠風暴 | note='專業：塑能；威力值：4；成分：姿勢，語言；關鍵字：【風】；升級／備註：升級：B CC+2000，半徑80米、威力值一半附加成功、治療與解咒（p141）' | prereq=None | action='標準動作' cost='3點魔力'
+title_七曜魔法使.json | Silver Dragon 銀龍 | note='專業：塑能；威力值：4；成分：姿勢，語言；升級／備註：升級：B CC+2000，改為成功數劇痛與恐懼點數（p156）' | prereq=None | action='標準動作' cost='3點魔力'
+title_七曜魔法使.json | Mercury Poison 水銀之毒 | note='專業：咒法；威力值：4；成分：姿勢，語言' | prereq=None | action='標準動作' cost='3點魔力'
+title_七曜魔法使.json | Lava Cromlech 環狀熔岩帶 | note='專業：塑能，創造；威力值：6；成分：姿勢，語言；關鍵字：【火】' | prereq=None | action='標準動作' cost='5點魔力'
+title_七曜魔法使.json | Noachian Deluge 諾亞的大洪水 | note='專業：塑能，創造；威力值：6；成分：姿勢，語言；關鍵字：【水】' | prereq=None | action='整輪動作' cost='5點魔力'
+title_七曜魔法使.json | Phlogistic Rain 燃素之雨 | note='專業：塑能，創造；威力值：6；成分：姿勢，語言；關鍵字：【水】【火】' | prereq=None | action='整輪動作' cost='5點魔力'
+title_七曜魔法使.json | Silent Selene 沉靜的月神 | note='專業：塑能，創造；威力值：6；成分：姿勢，語言；關鍵字：【結界】【光】' | prereq=None | action='整輪動作' cost='5點魔力'
+title_中華武術基本教材第一版.json | 練技 | note=None | prereq='習得南拳北腿、太極八卦、棍、槍、身輕如燕五項，而且完成研發' | action='被動' cost=None
+title_中華武術基本教材第一版.json | 內練一口氣 | note=None | prereq='擁有一種東方通用能量池' | action='被動' cost=None
+title_中華武術基本教材第一版.json | 心體魄 | note=None | prereq='習得豪氣沖天、外練筋骨皮、內練一口氣三項' | action='被動' cost=None
+title_九劍宗師.json | 鋼鐵之風 | note='類型：鐵心派（攻擊技）' | prereq=None | action='標準動作' cost=None
+title_九劍宗師.json | 鋼鐵打擊 | note='類型：鐵心派（攻擊技）' | prereq=None | action='標準動作' cost=None
+title_九劍宗師.json | 繳械攻擊 | note='類型：鐵心派（攻擊技）' | prereq=None | action='標準動作' cost=None
+title_九劍宗師.json | 懲戒之姿 | note='類型：鐵心派（架勢技）' | prereq=None | action='迅捷動作' cost=None
+title_九劍宗師.json | 石鑄身軀 | note='類型：石龍派（攻擊技）' | prereq=None | action='標準動作' cost=None
+title_九劍宗師.json | 米爾陶諾斯式衝鋒 | note='類型：石龍派（攻擊技）' | prereq=None | action='標準 + 移動動作' cost=None
+title_九劍宗師.json | 大地之握 | note='類型：石龍派（攻擊技）' | prereq=None | action='標準動作' cost=None
+title_九劍宗師.json | 堅如磐石 | note='類型：石龍派（架勢技）' | prereq=None | action='迅捷動作' cost=None
+title_九劍宗師.json | 領導攻擊 | note='類型：白鴉派（攻擊技）' | prereq=None | action='標準動作' cost=None
+title_九劍宗師.json | 領軍衝鋒 | note='類型：白鴉派（攻擊技）' | prereq=None | action='標準 + 移動動作' cost=None
+title_九劍宗師.json | 戰術打擊 | note='類型：白鴉派（攻擊技）' | prereq=None | action='標準動作' cost=None
+title_九劍宗師.json | 領導衝鋒 | note='類型：白鴉派（架勢技）' | prereq=None | action='迅捷動作' cost=None
+title_九劍宗師.json | 紅蓮之劍 | note='類型：漠風派（強化技）【火系】' | prereq=None | action='迅捷動作' cost=None
+title_九劍宗師.json | 日曜劍 | note='類型：漠風派（攻擊技）' | prereq=None | action='標準動作' cost=None
+title_九劍宗師.json | 風行 | note='類型：漠風派（強化技）' | prereq=None | action='迅捷動作' cost=None
+title_九劍宗師.json | 避火訣 | note='類型：漠風派（架勢技）【火系】' | prereq=None | action='迅捷動作' cost=None
+title_九劍宗師.json | 完美精神 | note='類型：鋼魂派（應對技）' | prereq=None | action='反射動作' cost=None
+title_九劍宗師.json | 行在意前 | note='類型：鋼魂派（應對技）' | prereq=None | action='反射動作' cost=None
+title_九劍宗師.json | 夢魘劍?青玉 | note='類型：鋼魂派（攻擊技）' | prereq=None | action='標準動作' cost=None
+
+--- 犬神使 skills ---
+
+--- 搜尋含 前提 的 note ---
+title_亞馬遜.json | 內導箭 | '增幅：花費1點意志力可無需動作，包含在其他弓箭攻擊中（p63）'
+title_亞馬遜.json | 多重箭 | 'X為目標數；增幅：1意志可無需動作（p75）；p67 欄名誤作「價格」（§7 #3）'
+title_名詠式.json | 任何物品 | '對象：任何物品；系統：對應的顏色；贊來 DC：特殊；贊來語：無'
+title_名詠式.json | 黎明神鳥 | '對象：黎明神鳥；系統：紅色；贊來 DC：30（特殊：觸媒限定名詠使鮮血＋紅色精命）；贊來語：「緋紅之鐘響起<br>讚美彼方的名諱<br>鮮紅溫柔動人<br>在微風中飄蕩堆積的鮮紅碎片<br>編織前往彼方的歌曲<br>加上我的情感之後展現吧<br>若世界渴求你……<br>來吧 , 呱呱墜地的孩子<br>彼方化爲 , 衆多舞動聚集的舞者」'
+title_名詠式.json | 遨遊神龍 | '對象：遨遊神龍；系統：藍色；贊來 DC：30（特殊：觸媒限定名詠使眼淚＋藍色精命）；贊來語：「蔚藍之鐘響起<br>深藍自由寧靜<br>在大海中浮沉堆積的深藍碎片<br>編織前往彼方的歌曲<br>加上我的情感之後展現吧<br>若世界渴求你……<br>來吧 , 呱呱墜地的孩子<br>彼方化爲在地面匍匐前進的受縛者」'
+title_唐門.json | 內力彈射 | '增幅：本稱號等級每有1級，你在施展本招式時便可以額外支付1點內力並使你該次投擲攻擊增加3點【高速優勢】或再獲得2DP能量加值。'
+title_天霧辰明流.json | 壬卦錘 | '增幅 p205–p206'
+title_太陽階梯.json | 間歇性胸痛 | '前提：習得“噴嚏”'
+title_太陽階梯.json | 發熱 | '前提：習得“寒戰”'
+title_太陽階梯.json | 幻覺 | '前提：習得“頭痛”'
+title_太陽階梯.json | 疾病強化 | '前提：習得“疾病惡化”，習得“噴嚏”、“寒戰”、“頭痛”中任何一個'
+title_太陽階梯.json | 帶狀皰疹 | '前提：習得“低燒”'
+title_太陽階梯.json | 氣性壞疽感染 | '前提：習得“化膿性感染”'
+title_太陽階梯.json | 肺炎 | '前提：習得“流行性感冒”'
+title_太陽階梯.json | 登革熱 | '前提：習得“蛔蟲病”'
+title_太陽階梯.json | 疾病爆發 | '前提：習得“疾病強化”'
+title_太陽階梯.json | 卡波西肉瘤 | '前提：習得“帶狀皰疹”'
+title_太陽階梯.json | 化膿性骨髓炎 | '前提：習得“氣性壞疽感染”'
+title_太陽階梯.json | 急性白血病 | '前提：習得任何一種疾病'
+title_孤命篆刻者.json | 自我鎖定 | '本技能消耗的命運感知不會計入刻度描述中與D級支線的比較中。\n每增幅一次，都會給自己造成不可豁免的，等同於你消耗的命運感知點數的衝擊傷害。'
+title_島田忍術.json | 竜 | '增幅：你可以額外消耗1點能量，使初始命中傷害+1.若額外消耗的能量超過20點，則該次傷害變爲精神傷害。'
+title_戰士.json | 斬殺 | '特殊：本能力每 5 輪只能使用一次。'
+title_時之驅魔師.json | 殺人木偶 | '升級： ／ 前提：B 級時間魔術 ／ 效果：如果你連續兩輪對同一個目標使用殺人木偶，其額外承受相當於上一輪受到的殺人木偶造成的傷害的減值。'
+title_暗器使.json | 起爆符 | '本質：魔幻本質\n分類：暗器，消耗品，爆炸物\n武器基本屬性：武器傷害0B，基本射程20米\n武器特殊屬性：無'
+title_暗器使.json | 操具-芭蕉扇 | '本質：魔幻本質\n分類：暗器，消耗品\n武器基本屬性：武器傷害0L，基礎射程單位爲40米。\n武器特殊屬性：無'
+title_暗器使.json | 操具-極大鐵球 | '本質：魔幻本質\n分類：暗器\n體積：10\n武器基本屬性：武器傷害16L，破甲16，【9加骰】，基本射程20米\n武器特殊屬性：【威猛】【眩暈】【重投擲武器】'
+title_暗器使.json | 操具-地團太 | '本質：魔幻本質\n分類：暗器\n體積：25\n武器基本屬性：武器傷害24L，破甲24\n武器特殊屬性：【威猛】【眩暈】【神兵】'
+title_桃花舞.json | 桃花琴 | '本質特異、分類特殊武器（古琴）、體積 3；武器屬性見 p27–p31；效果／屬性：武器傷害 6L，【雙手】；奇門精通：以表達-演奏施展時加入武器傷害，每掌握 1 個技能樹能力傷害 +1；音樂精通：演奏檢定 +6DP 器械；琴音震魄：標準動作風度＋表達-演奏＋武器傷害遠程攻擊 50 米，音波嚴重傷害，上限表達-演奏＋武器傷害×2'
+title_桃花舞.json | 落英繽紛 | '增幅：每習得 1 個本流派能力，可再付 1 能量令每片傷害 +1；研發：10XP 射程改風度×10 米；10XP 命中後攻／施法檢定受傳奇風度環境減值（可疊，場景）；效果／屬性：支付最多傳奇風度＋1 點能量，造等量花瓣分配射程內單位；以風度＋表達檢定對各單位遠程攻擊（不造成一般傷害），命中後每分配 1 片受傳奇風度＋1 點純能量嚴重傷害；每片獨立計算傷害與抗力，視為一次攻擊'
+title_桃花舞.json | 鳳凰魔琴・清風月影 | '增幅：每 1 點傳奇風度，額外付 1 能量，偏斜與臨時生命各 +1；研發：12XP，持續期間友方另獲 1 點快速醫療；效果／屬性：效果持續期間，友方（含你）防禦 +4 偏斜、+4 臨時生命（不可疊加，每場景同一目標技能生效 1 次）；範圍跟隨你移動'
+title_桃花舞.json | 鳳凰魔琴-天火奔雷 | '增幅：每有 1 點傳奇決心，施展與維持時可額外支付 2 能量，讓受影響目標攻擊檢定 +2 附加成功；效果／屬性：範圍內友方所有攻擊檢定得風度值表現加值、傷害上限提升風度值；每輪行動開始需整輪動作支付 3 能量專注維持，否則立刻結束；範圍跟隨移動'
+title_機裝體.json | 高強度仿生陶瓷 | '前提：若你擁有“納米維修機器人”能力，則你的快速醫療提升1點。'
+title_武鬥家.json | 交叉反擊 | '特殊：反擊無法觸發反擊。'
+title_武鬥家.json | 後發先至，瞬步反擊 | '特殊：反擊無法觸發反擊。'
+title_死神稱號.json | 縛道之三十九 圓閘扇 | '特殊：這個能力可以由縛道之八——斥支付差價升級而來。'
+title_死神稱號.json | 破道之七十三 雙蓮蒼火墜 | '詠唱文：君臨者啊！血肉之面具、萬象、振翅高飛、冠以人之名者！蒼火之壁銘刻雙蓮、遠天靜待大火之淵。；特殊：這個技能可以由破道之三十三——蒼火墜支付差價升級而獲取。'
+title_死靈法師.json | 死雲術卷軸製造 | '專業：死靈\n威力值：6\n成分：語言、姿勢、材料\n前提：要製造死雲術卷軸，你的手藝子技能-製作魔幻本質物品需要至少爲9級。'
+title_死靈法師.json | 侵蝕 | '前提：擁有精神力能量池\n專業：死靈、詛咒\n威力值：10\n成分：語言，姿勢'
+title_法師稱號.json | 火焰衝擊 | '增幅：法術等級在 D 級時，你可以多支付 1 點魔力，使火焰衝擊威力變大 , 併產生 1 次多發的效果類似於短點射的效果，並使火焰衝擊的攻擊提升 1DP 。 ／ 增幅：法術等級在 C 級時，你可以再多支付 1 點魔力，使火焰衝擊威力變大，併產生 1 次多發的效果類似於長點射的效果來取代短點射，並使火焰衝擊的攻擊再提升 1DP 。 ／ 增幅：法術等級在 B 級時，你可以再多支付 1 點魔力，使火焰衝擊威力變大，併產生 1 次多發的效果類似於連射的效果來取代長點射，並使火焰衝擊的攻擊再提升 1DP 。 ／ 增幅：法術等級在 A 級時，你可以再多支付 1 點魔力，使火焰衝擊威力變大，併產生 1 次多發的效果類似於火力壓制的效果來取代連射，並使火焰衝擊的攻擊再提升 1DP 。 ／ 增幅：每多支付 1 點魔力，可以使目標被擊飛的距離 +1 米，上限爲你的施法者的等級 *2 。；關鍵詞：【火】；專業：塑能；威力值：2；成分：言語，姿勢'
+title_法師稱號.json | 防護火焰結界 | '增幅：當你的施法者等級爲 C 級時，你可以額外支付 1 點意志以反射動作來施展這個法術。；關鍵詞：【火】；專業：結界；威力值：2；成分：言語，姿勢'
+title_法師稱號.json | 火球術 | '增幅：你的法術等級在 C 級及以上的每個等級，你都可以額外投入 1 點魔力，使高速 +2.；關鍵詞：【火】；專業：塑能；威力值：2；成分：言語，姿勢'

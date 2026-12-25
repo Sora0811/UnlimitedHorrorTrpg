@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>名偵探 — UHTRPG 資源</title>
-<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "title_名偵探", "type": "稱號", "name": "名偵探", "source": "資源/稱號/技巧類/名偵探", "essence": null, "prerequisite": null, "oncePrice": null, "summary": "", "sections": [{"kind": "levels", "title": "主體等級", "rows": [{"level": "B", "label": "", "price": "B+4000", "pool": null, "trees": [], "traits": [{"name": "線索發現", "rank": "無"}, {"name": "邏輯和推理", "rank": "無"}, {"name": "兇手就在我們當中", "rank": "無"}, {"name": "災星降世", "rank": "無"}], "special": null, "text": null}]}, {"kind": "features", "title": "特性詳述", "items": [{"name": "線索發現", "level": "B", "rank": "無", "text": "如果你忽略了某些地方，使用本技能後可得到 ST 小窗提示", "ref": "p6–p7"}, {"name": "邏輯和推理", "level": "B", "rank": "無", "text": "你可將得到的線索以邏輯的方法聯繫在一起，再輔以嚴密的推理", "ref": "p8–p10"}, {"name": "兇手就在我們當中", "level": "B", "rank": "無", "text": "在發現犯罪人就在身邊後，你虎軀一震高聲斷喝並用手點指兇手", "ref": "p11–p12"}, {"name": "災星降世", "level": "B", "rank": "無", "text": "與你同處一場景內的角色機運骰自動失敗", "ref": "p13–p16"}]}, {"kind": "skills", "title": "技能", "branch": null, "items": [{"name": "偵探智慧", "level": null, "price": "無", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": null, "note": null, "ref": "p4（p5、p10 提及）"}]}], "notes": []}</script>
+<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "title_名偵探", "type": "稱號", "name": "名偵探", "source": "資源/稱號/技巧類/名偵探", "essence": null, "prerequisite": null, "oncePrice": null, "summary": "", "sections": [{"kind": "levels", "title": "主體等級", "rows": [{"level": "B", "label": "", "price": "B+4000", "pool": null, "trees": [], "traits": [{"name": "線索發現", "rank": "無"}, {"name": "邏輯和推理", "rank": "無"}, {"name": "兇手就在我們當中", "rank": "無"}, {"name": "災星降世", "rank": "無"}], "special": null, "text": null}]}, {"kind": "features", "title": "特性詳述", "items": [{"name": "線索發現", "level": "B", "rank": "無", "text": "如果你忽略了某些地方，使用本技能後可得到 ST 小窗提示", "ref": "p6–p7"}, {"name": "邏輯和推理", "level": "B", "rank": "無", "text": "你可將得到的線索以邏輯的方法聯繫在一起，再輔以嚴密的推理", "ref": "p8–p10"}, {"name": "兇手就在我們當中", "level": "B", "rank": "無", "text": "在發現犯罪人就在身邊後，你虎軀一震高聲斷喝並用手點指兇手", "ref": "p11–p12"}, {"name": "災星降世", "level": "B", "rank": "無", "text": "與你同處一場景內的角色機運骰自動失敗", "ref": "p13–p16"}]}, {"kind": "skills", "title": "技能", "branch": null, "items": [{"name": "偵探智慧", "level": null, "price": "無", "branch": null, "action": null, "cost": null, "range": null, "area": null, "target": null, "duration": null, "text": "可以學習技能：偵探智慧。\n\n在進行與一個特定案件有關的判定時，名偵探可用 [ 偵探智慧 ] 來代替搜索、政治外的所有精神系技能。", "effect": null, "note": null, "ref": "p4（p5、p10 提及）"}]}], "notes": []}</script>
 <style>
 :root{--ink:#1c1916;--muted:#6b6258;--paper:#f7f1e5;--card:#fffdf7;--line:#d9cfbc;--accent:#8c2f21;--gold:#b8862b;--blue:#2f5d7c;}
 *{box-sizing:border-box}
@@ -84,6 +84,13 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
 .opt-rule{font-size:.86rem;color:var(--muted);background:#fff;border-left:3px solid var(--line);padding:6px 12px;margin:0 0 10px}
 .opt-hint{font-size:.82rem;color:var(--muted);margin:0 0 6px}
+.opt-result{margin-top:10px}
+.opt-item{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 14px;margin:6px 0}
+.opt-item h4{margin:2px 0 4px;font-size:.95rem;color:var(--accent)}
+.opt-result .ob{margin:4px 0;font-size:.92rem}
+.opt-result .ob-key{display:inline-block;font-size:.78rem;background:#fff;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-right:6px;color:var(--muted)}
+.opt-result .ob p{display:inline;margin:0}
+.opt-result .ob p+p{display:block}
 .opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
 .opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
 .opt-choice:hover{border-color:var(--accent)}
@@ -106,7 +113,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <h1>名偵探</h1>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-2211394815628385701" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-9122928528255784160" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="price">B+4000</span>
@@ -144,6 +151,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="skills">
 <article class="skill" data-branch="">
 <h4>偵探智慧<span class="price">無</span></h4>
+<p>可以學習技能：偵探智慧。</p><p>在進行與一個特定案件有關的判定時，名偵探可用 [ 偵探智慧 ] 來代替搜索、政治外的所有精神系技能。</p>
 </article>
 </div>
 </div>
@@ -212,6 +220,16 @@ function copyCard(btn){
       if (!styles.length || br === '' || br === '共通') { w.style.display = ''; }
       else { w.style.display = styles.some(function(o){ return o.name === br; }) ? '' : 'none'; }
     });
+    var res = document.getElementById('opt-result');
+    if (res) {
+      var show = styles.length ? styles : OPT.options;
+      res.innerHTML = show.map(function(o){
+        var bh = Object.keys(o.benefits || {}).map(function(k){
+          return '<div class="ob"><span class="ob-key">' + escHtml(k) + '</span>' + pHtml(o.benefits[k] || '') + '</div>';
+        }).join('');
+        return '<div class="opt-item"><h4>' + escHtml(o.name) + '</h4>' + bh + '</div>';
+      }).join('');
+    }
     var st = document.getElementById('opt-status');
     if (st) st.textContent = styles.length ? ('目前顯示：' + styles.map(function(o){ return o.name; }).join('、') + '（已選 ' + styles.length + ' 種；僅預覽，不代表規則並存）') : '目前顯示：全部（自由預覽）';
   };
@@ -219,6 +237,7 @@ function copyCard(btn){
     document.querySelectorAll('input[name="uhtrpg-option"]').forEach(function(cb){ cb.checked = false; });
     window.applyChoice();
   };
+  window.applyChoice();
 })();
 </script>
 </body></html>

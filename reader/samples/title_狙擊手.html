@@ -84,6 +84,13 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
 .opt-rule{font-size:.86rem;color:var(--muted);background:#fff;border-left:3px solid var(--line);padding:6px 12px;margin:0 0 10px}
 .opt-hint{font-size:.82rem;color:var(--muted);margin:0 0 6px}
+.opt-result{margin-top:10px}
+.opt-item{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 14px;margin:6px 0}
+.opt-item h4{margin:2px 0 4px;font-size:.95rem;color:var(--accent)}
+.opt-result .ob{margin:4px 0;font-size:.92rem}
+.opt-result .ob-key{display:inline-block;font-size:.78rem;background:#fff;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-right:6px;color:var(--muted)}
+.opt-result .ob p{display:inline;margin:0}
+.opt-result .ob p+p{display:block}
 .opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
 .opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
 .opt-choice:hover{border-color:var(--accent)}
@@ -109,7 +116,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>這一強化針對使用槍械的遠程打擊者，如果ST允許，也可以應用於弓箭等其他不太違和的遠程武器。若如此做，則將前提中的“槍械”改爲“弓箭”。並將資源中下述所有的“槍械”改爲“弓箭”，“狙擊槍”改爲“弓箭”。</p><p>## D</p><p>價格：D+1000</p><p>能量池：無</p><p>技能樹：開啓D級狙擊手技能樹</p><p>特性：瞄準大師（三特性）、離奇出手（雙特性）</p><p>由於沒有能量池，額外獲得1個特性。</p><p>無</p><p>無</p><p>無</p><p>One shoot, one kill!：你習慣了用第一發子彈終結戰鬥，開第二槍對你來說就是一種失敗。</p><p>每個敵人一次，當本場戰鬥其第一次受到來源爲你的瞄準射擊時，你的破甲和破魔獲得相當於你傳奇決心+槍械技能等級帶來的附加成功數/點的提升，並且忽略等同於本數值的傷害吸收或者傷害減免，由你選擇。</p><p>### 死亡直覺</p><p>當你的視線完全聚焦在你的狙擊目標上時，你的潛意識也會竭力調動你的感官，這使得你更加謹慎而致命，不放過你周圍一絲機會或是細微的危險徵兆。這使得你獲得等同於敏感視覺範圍的盲感。在你的盲感範圍內，你免疫A級措手不及，也無法被突襲。</p><p>### D級狙擊手技能樹</p><p>#### 超距打擊</p><p>價格：D+500</p><p>動作：被動</p><p>由於本技能是反射動作啓動，所以在本技能的使用時間內，其他任何目標不得使用反射動作。</p><p>增幅：強烈的執念使得你在啓動決死一擊時，可以額外消耗意志力爲決死一擊附加額外的效果：</p><p>**消耗意志力上限30%的意志力**</p><p>決死一擊無視非【神兵】肉體的天生防禦，無視非【神兵】盔甲或者盾牌提供的盔甲防禦與盾牌防禦。</p><p>**白色死神**</p><p>價格：A+ 4 000</p><p>動作：移動動作</p><p>能耗：5點意志力</p><p>射程：以自身爲中心</p><p>目標：所有目標</p><p>範圍：視距範圍</p><p>持續：一個場景/解消</p></div></section>
-<section id="s1" id="sec-2211394815628385701" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-9122928528255784160" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
@@ -338,6 +345,16 @@ function copyCard(btn){
       if (!styles.length || br === '' || br === '共通') { w.style.display = ''; }
       else { w.style.display = styles.some(function(o){ return o.name === br; }) ? '' : 'none'; }
     });
+    var res = document.getElementById('opt-result');
+    if (res) {
+      var show = styles.length ? styles : OPT.options;
+      res.innerHTML = show.map(function(o){
+        var bh = Object.keys(o.benefits || {}).map(function(k){
+          return '<div class="ob"><span class="ob-key">' + escHtml(k) + '</span>' + pHtml(o.benefits[k] || '') + '</div>';
+        }).join('');
+        return '<div class="opt-item"><h4>' + escHtml(o.name) + '</h4>' + bh + '</div>';
+      }).join('');
+    }
     var st = document.getElementById('opt-status');
     if (st) st.textContent = styles.length ? ('目前顯示：' + styles.map(function(o){ return o.name; }).join('、') + '（已選 ' + styles.length + ' 種；僅預覽，不代表規則並存）') : '目前顯示：全部（自由預覽）';
   };
@@ -345,6 +362,7 @@ function copyCard(btn){
     document.querySelectorAll('input[name="uhtrpg-option"]').forEach(function(cb){ cb.checked = false; });
     window.applyChoice();
   };
+  window.applyChoice();
 })();
 </script>
 </body></html>

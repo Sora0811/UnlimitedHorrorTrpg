@@ -84,6 +84,13 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
 .opt-rule{font-size:.86rem;color:var(--muted);background:#fff;border-left:3px solid var(--line);padding:6px 12px;margin:0 0 10px}
 .opt-hint{font-size:.82rem;color:var(--muted);margin:0 0 6px}
+.opt-result{margin-top:10px}
+.opt-item{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 14px;margin:6px 0}
+.opt-item h4{margin:2px 0 4px;font-size:.95rem;color:var(--accent)}
+.opt-result .ob{margin:4px 0;font-size:.92rem}
+.opt-result .ob-key{display:inline-block;font-size:.78rem;background:#fff;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-right:6px;color:var(--muted)}
+.opt-result .ob p{display:inline;margin:0}
+.opt-result .ob p+p{display:block}
 .opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
 .opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
 .opt-choice:hover{border-color:var(--accent)}
@@ -108,7 +115,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>你必須使用分類包含“匕首”在內的武器，或是體積不大於你當前體積-4且分類爲“刀”或“劍”（包括但不限於長劍、短劍、彎刀等）的武器才能夠施展和獲得本稱號下所有能力及效果。</p></div></section>
-<section id="s1" id="sec-2211394815628385701" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-9122928528255784160" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
@@ -283,6 +290,16 @@ function copyCard(btn){
       if (!styles.length || br === '' || br === '共通') { w.style.display = ''; }
       else { w.style.display = styles.some(function(o){ return o.name === br; }) ? '' : 'none'; }
     });
+    var res = document.getElementById('opt-result');
+    if (res) {
+      var show = styles.length ? styles : OPT.options;
+      res.innerHTML = show.map(function(o){
+        var bh = Object.keys(o.benefits || {}).map(function(k){
+          return '<div class="ob"><span class="ob-key">' + escHtml(k) + '</span>' + pHtml(o.benefits[k] || '') + '</div>';
+        }).join('');
+        return '<div class="opt-item"><h4>' + escHtml(o.name) + '</h4>' + bh + '</div>';
+      }).join('');
+    }
     var st = document.getElementById('opt-status');
     if (st) st.textContent = styles.length ? ('目前顯示：' + styles.map(function(o){ return o.name; }).join('、') + '（已選 ' + styles.length + ' 種；僅預覽，不代表規則並存）') : '目前顯示：全部（自由預覽）';
   };
@@ -290,6 +307,7 @@ function copyCard(btn){
     document.querySelectorAll('input[name="uhtrpg-option"]').forEach(function(cb){ cb.checked = false; });
     window.applyChoice();
   };
+  window.applyChoice();
 })();
 </script>
 </body></html>

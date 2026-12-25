@@ -1,0 +1,256 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_哈迪倫暗殺術",
+  "type": "稱號",
+  "name": "哈迪倫暗殺術",
+  "source": "資源/稱號/流派/肉搏流派/哈迪倫暗殺術",
+  "essence": "特異本質",
+  "prerequisite": "要求沉着 3 ，感知 3 ，敏捷 3 ，需求隱藏等級 3 ，醫學等級 3 ，運動等級 3 ，肉搏等級 3 ，科學等級 3",
+  "oncePrice": "C+1000",
+  "summary": "這是起源於巴西的一種軍用格鬥術，原本是海島的遺老遺少爲了躲避和反抗當地土著的追殺而創立的一種防身技術，後來經過演化成爲了一種兇狠毒辣的暗殺術。這種技術不主張徒手，一般會在手上佩戴一種特製的膠皮手套，或者是使用短小的冷兵器作戰。這種手套能讓手指間的縫隙變的小而整齊，在急速揮舞手臂的時候，手指間流過的空氣會像刀子一樣鋒利。據說擅長這種暗殺術的高手，甚至可以利用這種空氣利刃在 5 秒之內切除人類的心臟。\n特性：空氣手指，要害攻擊，快速反應，高速操作\n技能樹：開啓哈迪倫暗殺術技能樹。\n快速的揮舞手臂，利用手指中流過的風形成銳利的鐮鼬切割敵人。\n效果：你進行一次近戰肉搏攻擊，本次攻擊獲得 5 點高速優勢。如果成功造成了傷害，那麼你可以立即發動一次衝撞，你只能選擇將對方擊退。目標的對抗 DC 爲你造成的最終傷害，並且目標的體積每比你大 1 ，則額外獲得 1DP 無名加值。\n你將月光鋸的鐮刃向外拋出，切割沿路的敵人。\n效果：你進行一次遠程肉搏攻擊檢定，本次攻擊獲得 8 點高速優勢。並且在這次攻擊中你的天生武器傷害獲得你科學技能附加成功數的提升。如果本次攻擊沒有命中目標，則你可以立即消耗一個迅捷動作，重新做一次攻擊檢定，這視爲 2 次攻擊。在使用眼之斬的回合，你在防禦上承受 6 點招式減值。\n\n#### X 口徑炮\n價格：D+500\n動作：整輪動作\n能耗：無\n射程：接觸\n目標：1 個目標\n範圍：無\n持續：立即\n效果：你移動到一個距離你不超過基礎速度一半的目標面前，之後進行一次跳躍檢定，若成功數大於目標的體積，則可以在空中對其發動一次攻擊。你在跳躍檢定中獲得的每 2 個成功都可以使你在這一擊中獲得 1DP 的招式加值，或者是將破甲提升 1 點，以此獲得的招式加值與破甲之和最多不得超過你的運動技能等級，你可以自由分配該次攻擊中分別獲得多少招式加值與提升多少破甲。如果你的運動技能至少有 6 級，那麼你可以以標準動作使用此技能。\n\n#### V 字金鋸\n價格：B+2000\n你通過飛快的舞動手指，在胸前製造出一個真空渦輪。\n效果：你可以製造一個半徑 1 米的真空渦輪，你進行一次近戰肉搏攻擊決定真空渦輪的傷害，最高不得超過你肉搏技能與天生武器傷害之和的一半，你可以將真空渦輪放在已被佔據的格子內。所有碰到真空渦輪的單位（包括但不限於位於真空渦輪範圍內、移動路徑會經過真空渦輪的位置等）都會立刻受到等同於真空渦輪傷害的物理嚴重傷害，若該單位與真空渦輪位於同一格內，則其每輪行動結束時還會再受到 1 次由真空渦輪造成的傷害。如果你的運動技能至少有 5 級，則你可以攜帶真空渦輪進行移動（這意味着當你移動結束後真空渦輪會位於你當前觸及範圍內的一點，具體位置由你決定），否則真空渦輪無法移動。當渦輪的持續時間結束時，如果你的科學技能至少有 5 級，則會爆炸出風刃，對半徑 5 米範圍內造成範圍物理嚴重傷害，傷害等於渦輪傷害值的一半，擁有高速 5 特性，範圍內所有目標反射豁免。\n\n#### 頸部錯位\n價格：C+1000",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "全頁特殊規則",
+      "text": "無。\n\n## 空氣手指\n\n你現在的徒手視爲武器傷害 4L ，破甲 3 的天生武器，造成揮砍和穿刺傷害。\n\n### 要害攻擊\n\n若你使用肉搏近戰攻擊成功命中且造成 1 點傷害，則你額外對目標造成相當於你醫學技能上附加成功數的惡性物理傷害。\n\n### 快速反應\n\n你可以忽略相當於你傳奇沉着和傳奇感知之和的高速優勢。並且你在使用哈迪倫暗殺術的招式時，可以以自由動作移動不超過運動技能等級的距離。\n\n### 高速操作\n\n你的隱藏（潛行），運動以及肉搏檢定獲得相當於傳奇敏捷的DP修行加值。\n\n### 哈迪倫暗殺術技能樹\n\n#### 月光鋸\n價格：D+1000\n動作：整輪動作\n能耗：無\n射程：接觸\n目標：1 個目標\n範圍：無\n持續：立即\n當你受到近戰攻擊時，若攻擊方位於你觸及範圍內，你能夠花費一個反射動作並額外支付 3 點意志力來使用此技能。若你以反射動作施展本技能，則僅針對攻擊方該次近戰攻擊，你還可以使用你本次攻擊造成的傷害代替你的基礎防禦，這視作在對方攻擊前所進行的攻擊。\n\n#### 威武軍刀\n價格：D+500"
+    },
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "C",
+          "label": "",
+          "price": "C+1000",
+          "pool": null,
+          "trees": [
+            "開啓哈迪倫暗殺術技能樹"
+          ],
+          "traits": [
+            {
+              "name": "空氣手指",
+              "rank": "無"
+            },
+            {
+              "name": "要害攻擊",
+              "rank": "無"
+            },
+            {
+              "name": "快速反應",
+              "rank": "無"
+            },
+            {
+              "name": "高速操作",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "kind": "features",
+      "title": "特性詳述",
+      "items": [
+        {
+          "name": "空氣手指",
+          "level": null,
+          "rank": "無",
+          "text": "你現在的徒手視爲武器傷害 4L ，破甲 3 的天生武器，造成揮砍和穿刺傷害。",
+          "ref": "p6、p9"
+        },
+        {
+          "name": "要害攻擊",
+          "level": null,
+          "rank": "無",
+          "text": "若你使用肉搏近戰攻擊成功命中且造成 1 點傷害，則你額外對目標造成相當於你醫學技能上附加成功數的惡性物理傷害。",
+          "ref": "p6、p10"
+        },
+        {
+          "name": "快速反應",
+          "level": null,
+          "rank": "無",
+          "text": "你可以忽略相當於你傳奇沉着和傳奇感知之和的高速優勢。並且你在使用哈迪倫暗殺術的招式時，可以以自由動作移動不超過運動技能等級的距離。",
+          "ref": "p6、p11"
+        },
+        {
+          "name": "高速操作",
+          "level": null,
+          "rank": "無",
+          "text": "你的隱藏（潛行），運動以及肉搏檢定獲得相當於傳奇敏捷的DP修行加值。",
+          "ref": "p6、p12"
+        }
+      ]
+    },
+    {
+      "kind": "skills",
+      "title": "技能",
+      "branch": null,
+      "items": [
+        {
+          "name": "月光鋸",
+          "level": "D",
+          "price": "D+1000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p14–p24"
+        },
+        {
+          "name": "威武軍刀",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p25–p34"
+        },
+        {
+          "name": "眼之斬",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p35–p43"
+        },
+        {
+          "name": "X 口徑炮",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p44–p52"
+        },
+        {
+          "name": "V 字金鋸",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p53–p62"
+        },
+        {
+          "name": "漩渦發射器",
+          "level": "D",
+          "price": "D+500",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p63–p72",
+          "produces": "真空渦輪"
+        },
+        {
+          "name": "頸部錯位",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p73–p82"
+        },
+        {
+          "name": "旋轉火花",
+          "level": "C",
+          "price": "C+2000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p87–p96"
+        },
+        {
+          "name": "黑登謝幕",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p97–p106"
+        },
+        {
+          "name": "重力風暴",
+          "level": "A",
+          "price": "A+4000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p107–p116"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

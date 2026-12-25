@@ -1,0 +1,104 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "title_名偵探",
+  "type": "稱號",
+  "name": "名偵探",
+  "source": "資源/稱號/技巧類/名偵探",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "B",
+          "label": "",
+          "price": "B+4000",
+          "pool": null,
+          "trees": [],
+          "traits": [
+            {
+              "name": "線索發現",
+              "rank": "無"
+            },
+            {
+              "name": "邏輯和推理",
+              "rank": "無"
+            },
+            {
+              "name": "兇手就在我們當中",
+              "rank": "無"
+            },
+            {
+              "name": "災星降世",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": null
+        }
+      ]
+    },
+    {
+      "kind": "features",
+      "title": "特性詳述",
+      "items": [
+        {
+          "name": "線索發現",
+          "level": "B",
+          "rank": "無",
+          "text": "如果你忽略了某些地方，使用本技能後可得到 ST 小窗提示",
+          "ref": "p6–p7"
+        },
+        {
+          "name": "邏輯和推理",
+          "level": "B",
+          "rank": "無",
+          "text": "你可將得到的線索以邏輯的方法聯繫在一起，再輔以嚴密的推理",
+          "ref": "p8–p10"
+        },
+        {
+          "name": "兇手就在我們當中",
+          "level": "B",
+          "rank": "無",
+          "text": "在發現犯罪人就在身邊後，你虎軀一震高聲斷喝並用手點指兇手",
+          "ref": "p11–p12"
+        },
+        {
+          "name": "災星降世",
+          "level": "B",
+          "rank": "無",
+          "text": "與你同處一場景內的角色機運骰自動失敗",
+          "ref": "p13–p16"
+        }
+      ]
+    },
+    {
+      "kind": "skills",
+      "title": "技能",
+      "branch": null,
+      "items": [
+        {
+          "name": "偵探智慧",
+          "level": null,
+          "price": "無",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": null,
+          "note": null,
+          "ref": "p4（p5、p10 提及）"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

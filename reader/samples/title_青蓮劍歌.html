@@ -84,6 +84,13 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
 .opt-rule{font-size:.86rem;color:var(--muted);background:#fff;border-left:3px solid var(--line);padding:6px 12px;margin:0 0 10px}
 .opt-hint{font-size:.82rem;color:var(--muted);margin:0 0 6px}
+.opt-result{margin-top:10px}
+.opt-item{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 14px;margin:6px 0}
+.opt-item h4{margin:2px 0 4px;font-size:.95rem;color:var(--accent)}
+.opt-result .ob{margin:4px 0;font-size:.92rem}
+.opt-result .ob-key{display:inline-block;font-size:.78rem;background:#fff;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-right:6px;color:var(--muted)}
+.opt-result .ob p{display:inline;margin:0}
+.opt-result .ob p+p{display:block}
 .opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
 .opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
 .opt-choice:hover{border-color:var(--accent)}
@@ -109,7 +116,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">青蓮劍歌上半闕技能樹</a> <a href="#s4">青蓮劍歌下半闕技能樹</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>無</p><p>### 青蓮殘雪</p><p>只要劍氣池不空，你便能花費一個自由動作使你正在接觸的物體、持用的武器或以你爲中心半徑 5 米範圍內的溫度降低至 0 度，但由此造成的溫度變化不會對你產生影響，這可能會使你握住的水杯結冰、玻璃上結霜、緩流的水面結出薄冰等，你每輪需要以一個移動動作維持這一效果。但如果你施展了青蓮劍歌下的任意招式，則該效果會自動生效並維持一個場景，你可以花費一個自由動作將因此產生的效果消解。</p><p>### 劍氣化碧</p><p>你能夠花費一個自由動作並支付 1 點劍氣在手中凝聚出一道半透明、虛幻而飄渺不定的青蓮劍氣，青蓮劍氣視作一把武器傷害 6L ，招式適應性爲 C 級，支線等級爲 D 級並且觸及範圍等同於你風度值的長劍，劍氣持續時間爲你的感知值 *1 輪，脫手後即會立即消散。</p><p>### 劍氣凝霜</p><p>你每次持用“劍氣化碧”凝聚出來的劍氣進行近戰白刃攻擊時，可以支付 1 點劍氣，之後該次攻擊額外造成等同於你白刃技能上的附加成功 / 點寒冰嚴重傷害。</p><p>## 青蓮劍歌 - 上半闕</p></div></section>
-<section id="s1" id="sec-2211394815628385701" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-9122928528255784160" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">青蓮劍歌總決</span>
@@ -329,6 +336,16 @@ function copyCard(btn){
       if (!styles.length || br === '' || br === '共通') { w.style.display = ''; }
       else { w.style.display = styles.some(function(o){ return o.name === br; }) ? '' : 'none'; }
     });
+    var res = document.getElementById('opt-result');
+    if (res) {
+      var show = styles.length ? styles : OPT.options;
+      res.innerHTML = show.map(function(o){
+        var bh = Object.keys(o.benefits || {}).map(function(k){
+          return '<div class="ob"><span class="ob-key">' + escHtml(k) + '</span>' + pHtml(o.benefits[k] || '') + '</div>';
+        }).join('');
+        return '<div class="opt-item"><h4>' + escHtml(o.name) + '</h4>' + bh + '</div>';
+      }).join('');
+    }
     var st = document.getElementById('opt-status');
     if (st) st.textContent = styles.length ? ('目前顯示：' + styles.map(function(o){ return o.name; }).join('、') + '（已選 ' + styles.length + ' 種；僅預覽，不代表規則並存）') : '目前顯示：全部（自由預覽）';
   };
@@ -336,6 +353,7 @@ function copyCard(btn){
     document.querySelectorAll('input[name="uhtrpg-option"]').forEach(function(cb){ cb.checked = false; });
     window.applyChoice();
   };
+  window.applyChoice();
 })();
 </script>
 </body></html>

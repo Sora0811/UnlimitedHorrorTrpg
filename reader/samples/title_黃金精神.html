@@ -84,6 +84,13 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
 .opt-rule{font-size:.86rem;color:var(--muted);background:#fff;border-left:3px solid var(--line);padding:6px 12px;margin:0 0 10px}
 .opt-hint{font-size:.82rem;color:var(--muted);margin:0 0 6px}
+.opt-result{margin-top:10px}
+.opt-item{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 14px;margin:6px 0}
+.opt-item h4{margin:2px 0 4px;font-size:.95rem;color:var(--accent)}
+.opt-result .ob{margin:4px 0;font-size:.92rem}
+.opt-result .ob-key{display:inline-block;font-size:.78rem;background:#fff;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-right:6px;color:var(--muted)}
+.opt-result .ob p{display:inline;margin:0}
+.opt-result .ob p+p{display:block}
 .opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
 .opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
 .opt-choice:hover{border-color:var(--accent)}
@@ -108,7 +115,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="summary"><p>勇氣，就是知道什麼是恐懼，並面對它，然後將它視爲自己的囊中之物 。</p><p>只有跨越了來自人類自身恐懼的人，纔有資格被稱爲站在顛峯的人，而人類的讚歌，就是勇氣的讚歌！鬥爭本身就是美！</p><p>價格：D+1000分</p><p>能量池：無</p><p>特性：勇氣 （雙特性） ，紳士風度 （雙特性）</p><p>“爲了做一名真正的紳士，即使明知必輸無疑，也要有勇氣接受挑戰。” ------喬納森・喬斯達</p><p>## 勇氣</p><p>你 每有1級 黃金精神稱號，你的意志值增加1點，意志 檢定 增加 3 DP表現加值</p><p>## 紳士風度</p><p>你的風度與沉着因喬納森那優雅的貴族風度增加一點，視爲通過XP得到的</p><p>.“喬納森，你知道什麼是勇氣嗎？ ”</p><p>“……”</p><p>“聽好了，喬納森，勇氣就是知道什麼是恐懼，並面對它，將它視爲自己的囊中之物。” ---齊貝林一世</p><p>## 齊貝林教學法</p><p>你對波紋技能學習時，可以讓「波紋功法」學習需要的獎勵分需求減半，波紋能量池上限+5。</p><p>“JOJO！這是我最後的波紋了！”：每 部影片 1次，當你將要昏迷/死亡時發動。支付1點意志，你的波紋能量池上限臨時翻倍且立刻恢復至滿，你無視先攻順序立刻獲得一個動作，這 個動作 必須 是 使用可以發動波紋能力的 動作，同時，該次動作的檢定獲得相當於你決心值附加成功的表現加值 。完成 該 動作後，你如常陷入昏迷或死亡。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-2211394815628385701" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-9122928528255784160" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
@@ -226,6 +233,16 @@ function copyCard(btn){
       if (!styles.length || br === '' || br === '共通') { w.style.display = ''; }
       else { w.style.display = styles.some(function(o){ return o.name === br; }) ? '' : 'none'; }
     });
+    var res = document.getElementById('opt-result');
+    if (res) {
+      var show = styles.length ? styles : OPT.options;
+      res.innerHTML = show.map(function(o){
+        var bh = Object.keys(o.benefits || {}).map(function(k){
+          return '<div class="ob"><span class="ob-key">' + escHtml(k) + '</span>' + pHtml(o.benefits[k] || '') + '</div>';
+        }).join('');
+        return '<div class="opt-item"><h4>' + escHtml(o.name) + '</h4>' + bh + '</div>';
+      }).join('');
+    }
     var st = document.getElementById('opt-status');
     if (st) st.textContent = styles.length ? ('目前顯示：' + styles.map(function(o){ return o.name; }).join('、') + '（已選 ' + styles.length + ' 種；僅預覽，不代表規則並存）') : '目前顯示：全部（自由預覽）';
   };
@@ -233,6 +250,7 @@ function copyCard(btn){
     document.querySelectorAll('input[name="uhtrpg-option"]').forEach(function(cb){ cb.checked = false; });
     window.applyChoice();
   };
+  window.applyChoice();
 })();
 </script>
 </body></html>

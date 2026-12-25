@@ -84,6 +84,13 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
 .opt-rule{font-size:.86rem;color:var(--muted);background:#fff;border-left:3px solid var(--line);padding:6px 12px;margin:0 0 10px}
 .opt-hint{font-size:.82rem;color:var(--muted);margin:0 0 6px}
+.opt-result{margin-top:10px}
+.opt-item{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 14px;margin:6px 0}
+.opt-item h4{margin:2px 0 4px;font-size:.95rem;color:var(--accent)}
+.opt-result .ob{margin:4px 0;font-size:.92rem}
+.opt-result .ob-key{display:inline-block;font-size:.78rem;background:#fff;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-right:6px;color:var(--muted)}
+.opt-result .ob p{display:inline;margin:0}
+.opt-result .ob p+p{display:block}
 .opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
 .opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
 .opt-choice:hover{border-color:var(--accent)}
@@ -111,7 +118,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <section id="s1" class="block"><h2>怒火</h2><div class="prose"><p>戰鬥在戰鬥中學會控制自己的憤怒定點爆發，憤怒越劇烈戰士越強大。</p><p>當獲得 D 級戰士稱號時，自動獲得“怒火”池。</p><p>怒火是一個特殊能量池。</p><p>該能量池沒有上限。</p><p>戰士可以通過以下方式獲得怒火（或 ST 判斷合理的方式）：</p><p>人物額外獲得惡德 - 憤怒，並且因爲憤怒惡德恢復意志力時，可以同時獲得一點怒火</p><p>人物進行一次攻擊併成功造成傷害，獲得一點怒火</p><p>人物擊殺一個敵人的時候，獲得一點怒火</p><p>人物被攻擊並受到傷害時，獲得一點怒火</p><p>（玩家不可通過刻意自殘或者對自身造成傷害的行爲獲得怒火）</p><p>怒火基本用法：在攻擊時，可以消耗 1 點怒火併增加 2DP 增強加值。除此之外，怒火可支持各種特殊能力。戰鬥結束後每戰士等級一分鐘之後，怒火清零</p></div></section>
 <section id="s2" class="block"><h2>路線與技能樹</h2><div class="prose"><p>戰士需要選擇他的作戰風格，在獲得戰士訓練時，他必須在路線中選擇一條，不得變更。他所選擇的路線會影響到技能樹。</p><p>C 級：根據道路不同，戰士的能力會提升不同。</p><p>戰士技能樹分爲三條路線：防護，武器，狂暴。</p><p>根據戰士的風格不同，學習技能需要的級別也不一樣</p><p>除此之外，所有路線的戰士都可以學習通用技能。</p></div></section>
 <div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="防護戰" onclick="setBranch(this.dataset.b)">防護戰</button><button type="button" class="bb-btn" data-b="武器戰" onclick="setBranch(this.dataset.b)">武器戰</button><button type="button" class="bb-btn" data-b="狂暴戰" onclick="setBranch(this.dataset.b)">狂暴戰</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
-<section id="s3" id="sec-913247481736428352" class="block"><h2>路線等級</h2><div class="levels">
+<section id="s3" id="sec-3343322346776549152" class="block"><h2>路線等級</h2><div class="levels">
 <article class="level-card" data-branch="防護戰">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -522,6 +529,16 @@ function copyCard(btn){
       if (!styles.length || br === '' || br === '共通') { w.style.display = ''; }
       else { w.style.display = styles.some(function(o){ return o.name === br; }) ? '' : 'none'; }
     });
+    var res = document.getElementById('opt-result');
+    if (res) {
+      var show = styles.length ? styles : OPT.options;
+      res.innerHTML = show.map(function(o){
+        var bh = Object.keys(o.benefits || {}).map(function(k){
+          return '<div class="ob"><span class="ob-key">' + escHtml(k) + '</span>' + pHtml(o.benefits[k] || '') + '</div>';
+        }).join('');
+        return '<div class="opt-item"><h4>' + escHtml(o.name) + '</h4>' + bh + '</div>';
+      }).join('');
+    }
     var st = document.getElementById('opt-status');
     if (st) st.textContent = styles.length ? ('目前顯示：' + styles.map(function(o){ return o.name; }).join('、') + '（已選 ' + styles.length + ' 種；僅預覽，不代表規則並存）') : '目前顯示：全部（自由預覽）';
   };
@@ -529,6 +546,7 @@ function copyCard(btn){
     document.querySelectorAll('input[name="uhtrpg-option"]').forEach(function(cb){ cb.checked = false; });
     window.applyChoice();
   };
+  window.applyChoice();
 })();
 </script>
 </body></html>
