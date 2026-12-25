@@ -162,7 +162,69 @@ def render_features(sec):
 def render_skills(sec):
     items = sec.get('items', [])
     out = [f'<section class="block"><h2>{esc(sec.get("title", "技能"))}</h2>']
-    # group by branch (sec-level branch overrides) then level
+
+    def card(it, br):
+        price = f'<span class="price">{esc(it["price"])}</span>' if it.get('price') else ''
+        lines = [f'<article class="skill" data-branch="{esc(br)}">',
+                 f'<h4>{esc(it.get("name",""))}{price}</h4>']
+        meta = []
+        for lab, key in (('動作', 'action'), ('消耗', 'cost'), ('啓動DC', 'dc'), ('射程', 'range'),
+                         ('範圍', 'area'), ('目標', 'target'), ('持續', 'duration')):
+            if it.get(key):
+                meta.append(f'<span><b>{lab}</b>{esc(it[key])}</span>')
+        if meta:
+            lines.append('<div class="smeta">' + ''.join(meta) + '</div>')
+        body = []
+        if it.get('text'):
+            body.append(paras(it['text']))
+        if it.get('effect'):
+            body.append(f'<div class="effect">{paras(it["effect"])}</div>')
+        if body:
+            lines.append(''.join(body))
+        if it.get('note'):
+            lines.append(f'<p class="snote">{esc(it["note"])}</p>')
+        lines.append('</article>')
+        return '\n'.join(lines)
+
+    group_by = sec.get('group_by') or 'branch'
+    if group_by == 'level':
+        # 先依等級（D→S）分組，再依 branch（流派）分組（例：九劍宗師 九派武術）
+        level_order = ['D', 'C', 'B', 'A', 'AA', 'S']
+
+        def lkey(l):
+            return level_order.index(l) if l in level_order else 99
+        by_lv = {}
+        for it in items:
+            by_lv.setdefault(it.get('level') or '', []).append(it)
+        branch_order = []
+        for s in sec.get('branch_order') or []:
+            if s not in branch_order:
+                branch_order.append(s)
+        for it in items:
+            b = it.get('branch') or ''
+            if b and b not in branch_order:
+                branch_order.append(b)
+        for lv in sorted(by_lv, key=lkey):
+            out.append(f'<div class="skill-level-group" data-level="{esc(lv)}">')
+            if lv:
+                out.append(f'<div class="skill-lv">{esc(lv)}</div>')
+            sub = {}
+            for it in by_lv[lv]:
+                br = it.get('branch') or ''
+                sub.setdefault(br, []).append(it)
+            for br in sorted(sub, key=lambda b: branch_order.index(b) if b in branch_order else 999):
+                out.append(f'<div class="skill-branch" data-branch="{esc(br)}">')
+                if br:
+                    out.append(f'<h3 class="branch-h sub">{esc(br)}</h3>')
+                out.append('<div class="skills">')
+                for it in sub[br]:
+                    out.append(card(it, br))
+                out.append('</div>')
+                out.append('</div>')
+            out.append('</div>')
+        out.append('</section>')
+        return '\n'.join(out)
+    # 預設：先 branch（流派／技能樹）再 level
     groups = {}
     for it in items:
         br = it.get('branch') or sec.get('branch') or ''
@@ -176,26 +238,7 @@ def render_skills(sec):
                 out.append(f'<div class="skill-lv">{esc(lv)}</div>')
             out.append('<div class="skills">')
             for it in groups[br][lv]:
-                price = f'<span class="price">{esc(it["price"])}</span>' if it.get('price') else ''
-                out.append(f'<article class="skill" data-branch="{esc(br)}">')
-                out.append(f'<h4>{esc(it.get("name",""))}{price}</h4>')
-                meta = []
-                for lab, key in (('動作', 'action'), ('消耗', 'cost'), ('射程', 'range'), ('範圍', 'area'),
-                                 ('目標', 'target'), ('持續', 'duration')):
-                    if it.get(key):
-                        meta.append(f'<span><b>{lab}</b>{esc(it[key])}</span>')
-                if meta:
-                    out.append('<div class="smeta">' + ''.join(meta) + '</div>')
-                body = []
-                if it.get('text'):
-                    body.append(paras(it['text']))
-                if it.get('effect'):
-                    body.append(f'<div class="effect">{paras(it["effect"])}</div>')
-                if body:
-                    out.append(''.join(body))
-                if it.get('note'):
-                    out.append(f'<p class="snote">{esc(it["note"])}</p>')
-                out.append('</article>')
+                out.append(card(it, br))
             out.append('</div>')
         out.append('</div>')
     out.append('</section>')
@@ -352,6 +395,8 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .bb-btn:hover{border-color:var(--accent);color:var(--accent)}
 .bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 .bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
+.skill-level-group{margin-bottom:8px}
+.branch-h.sub{font-size:.95rem;margin:8px 0 3px;color:var(--muted);border-bottom:none}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -498,11 +543,29 @@ function copyCard(btn){
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  var BRANCH_SCHOOLS = {};
+  RES.sections.forEach(function(s){
+    if (s.kind === 'levels') (s.rows || []).forEach(function(r){
+      if (r.branch && r.schools && r.schools.length) BRANCH_SCHOOLS[r.branch] = r.schools;
+    });
+  });
   window.setBranch = function(b){
     document.querySelectorAll('.level-card').forEach(function(card){
       var b0 = card.getAttribute('data-branch') || '';
       card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
     });
+    if (Object.keys(BRANCH_SCHOOLS).length) {
+      document.querySelectorAll('.skill-branch').forEach(function(w){
+        var br = w.getAttribute('data-branch') || '';
+        var allowed = b ? BRANCH_SCHOOLS[b] : null;
+        if (!allowed) { w.style.display = ''; }
+        else { w.style.display = (br === '' || br === '共通' || allowed.indexOf(br) >= 0) ? '' : 'none'; }
+      });
+      document.querySelectorAll('.skill-level-group').forEach(function(g){
+        var vis = Array.prototype.some.call(g.querySelectorAll('.skill-branch'), function(w){ return w.style.display !== 'none'; });
+        g.style.display = vis ? '' : 'none';
+      });
+    }
     document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
     var st = document.getElementById('branch-status');
     if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';

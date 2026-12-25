@@ -69,6 +69,7 @@
 - `special`／`text`：原文特殊欄／該級描述（沒有 → `null`）。
 - `branch`：分支名稱（主體 → `null`）。同一 levels 區段有多個不同 branch 時，渲染器在第一個 levels 前自動加「分支」切換列（全部／各支），切換時只顯示該分支與無分支的等級卡（例：九劍宗師 軍道／賢者／天誅）。
 - `pick`／`gift`（選填，可取代 `special`）：擇招限制／贈送內容分列（QA 2026-12-26 Q05 九劍宗師）；頁面顯示為「贈送：…」「擇招：…」兩段。
+- `schools`（選填，字串陣列）：該分支可選的技能樹流派（由 pick 解析；九劍宗師 軍道 5／賢者 6／天誅 3）；頁面分支切換時技能一併只顯示該分支 schools 的 branch（＋共通）。
 - 特性全文對應：`features[]` 可帶 `branch`；渲染器以 (branch, level, name) 對應 levels[].traits（沒有 branch 者退回 (level, name)）。同名同級分支特性不再互相覆蓋。
 
 ### 2. `features` 特性詳述
@@ -93,7 +94,9 @@
 ```
 
 - 無此欄 → `null`；`text`/`effect` 有哪個填哪個（原文「描述」「效果」分欄；只有一段者放 `effect` 或 `text` 均可，另一為 `null`）。
-- 成群：可用多個 `skills` section（一樹一 section）或單一 section＋每 item 的 `branch`／`level`；渲染器會分組。
+- 成群：可用多個 `skills` section（一樹一 section）或單一 section＋每 item 的 `branch`／`level`；渲染器預設先 branch 再 level。
+- `group_by: "level"`（section 層級，選填）：先依等級（D→C→B→A→AA→S）分組、再依 `branch` 分組；可配 `branch_order` 指定分支次序（例：九劍宗師「九劍武術（依等級）」）。預設未填＝`branch`（先分支後等級）。
+- `dc`（選填）：原文「啓動DC」欄（死神稱號 52 項鬼道）；渲染器在 meta 顯示「啓動DC」。原文「增幅」段落併入 `effect` 末尾（`\n\n增幅：…`）；詠唱文等額外欄位放 `note`。
 - 技能「產生實體」有名字時可放 `produces`（可選）。
 
 ### 4. `attachments` 附屬／生成物

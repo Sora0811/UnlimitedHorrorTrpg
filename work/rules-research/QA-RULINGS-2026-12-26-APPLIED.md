@@ -44,3 +44,22 @@
 - `python build/check_resource_json.py` 全站 **196 檔 PASS**（170 title＋26 child）。
 - 重渲染全部頁面：`reader/samples/` 197 檔；item 索引 **3,778 張**（特性 1,242／技能 2,400／附屬 110／子資源 26）。
 - 頁面檢查：死神稱號＝4 radio＋D/C tb-choice 四分支文字＋無 S 級卡；九劍宗師＝分支列＋15 張等級卡（data-branch）＋「贈送」15 段／「擇招」15 段＋無其他特性落單；犬神使＝D～S 五卡、第 1～5 級 label、犬神惡咒含「裂口女」全文。
+
+## 追加（2026-12-26）：兩個回報問題
+
+### 1. 死神稱號技能內文（確實缺失 → 已補回）
+
+- 原因：`convert_title_reg.py` 從 REG §5 表轉技能，而死神 REG §5 只有「名稱／級／價格／段號／產生實體」五欄（無描述、效果欄）→ 53 項技能 `text`、`effect` 全為 null，頁面只看得到名稱與價格。 **技能內文是在轉換時丟失的，原文本就存在。**
+- 現回原文 `work/experiment/v6/in/資源_稱號_戰士類_死神稱號.txt`（p79–p683）解析補回：
+  - 動作、`dc`（啓動DC，52 項）、射程／範圍／目標／持續、`text`（描述）、`effect`（效果＋增幅 19 項）
+  - `note`：詠唱文（12 項）、分類／武器基本屬性／靈力凝結／靈巧武器／武器適應性／特殊／描述詞等額外欄
+  - 技能 `branch` 分 破道／縛道；補「鬼道總述」prose（p74–p77）
+  - 驗證：53 項 text null 0、effect null 0；`check_resource_json` PASS；頁面 83,569 字（原 46,324）。
+- 工具：`build/fix_shinigami_skills_jiujian_levels.py`。
+
+### 2. 九劍宗師「跟著分支」的技能樹 → 改依等級重排（可）
+
+- 原 9 個學校 skills section（鐵心／石龍／白鴉／漠風／鋼魂／暮日／虔心／虎爪／影手）合併為「九劍武術（依等級）」：`group_by:"level"` → 先 D→C→B→A→S 分組，各組之下再依流派（`branch_order`：鐵心／石龍／白鴉／漠風／鋼魂／暮日／虔心／虎爪／影手）。
+- levels rows 加 `schools`（由各級 pick 解析）：軍道之劍 5（鋼魂、鐵心、石龍、虎爪、白鴉）／賢者之劍 6（漠風、鋼魂、暮日、影手、石龍、虎爪）／天誅之劍 3（虔心、石龍、白鴉）。
+- 分支切換列按下某 branch：等級卡只顯示該分支，技能把 `.skill-branch` 篩到該分支 `schools`（＋共通）；按「全部」恢復全部。
+- renderer：`render_skills` 支援 `group_by=level`；skill meta 加顯示「啓動DC」；`setBranch` 加 schools 過濾。SCHEMA 同步。

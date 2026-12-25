@@ -96,6 +96,8 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .bb-btn:hover{border-color:var(--accent);color:var(--accent)}
 .bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 .bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
+.skill-level-group{margin-bottom:8px}
+.branch-h.sub{font-size:.95rem;margin:8px 0 3px;color:var(--muted);border-bottom:none}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -106,7 +108,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="summary"><p>勇氣，就是知道什麼是恐懼，並面對它，然後將它視爲自己的囊中之物 。</p><p>只有跨越了來自人類自身恐懼的人，纔有資格被稱爲站在顛峯的人，而人類的讚歌，就是勇氣的讚歌！鬥爭本身就是美！</p><p>價格：D+1000分</p><p>能量池：無</p><p>特性：勇氣 （雙特性） ，紳士風度 （雙特性）</p><p>“爲了做一名真正的紳士，即使明知必輸無疑，也要有勇氣接受挑戰。” ------喬納森・喬斯達</p><p>## 勇氣</p><p>你 每有1級 黃金精神稱號，你的意志值增加1點，意志 檢定 增加 3 DP表現加值</p><p>## 紳士風度</p><p>你的風度與沉着因喬納森那優雅的貴族風度增加一點，視爲通過XP得到的</p><p>.“喬納森，你知道什麼是勇氣嗎？ ”</p><p>“……”</p><p>“聽好了，喬納森，勇氣就是知道什麼是恐懼，並面對它，將它視爲自己的囊中之物。” ---齊貝林一世</p><p>## 齊貝林教學法</p><p>你對波紋技能學習時，可以讓「波紋功法」學習需要的獎勵分需求減半，波紋能量池上限+5。</p><p>“JOJO！這是我最後的波紋了！”：每 部影片 1次，當你將要昏迷/死亡時發動。支付1點意志，你的波紋能量池上限臨時翻倍且立刻恢復至滿，你無視先攻順序立刻獲得一個動作，這 個動作 必須 是 使用可以發動波紋能力的 動作，同時，該次動作的檢定獲得相當於你決心值附加成功的表現加值 。完成 該 動作後，你如常陷入昏迷或死亡。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-2211394815628385701" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
@@ -180,11 +182,29 @@ function copyCard(btn){
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  var BRANCH_SCHOOLS = {};
+  RES.sections.forEach(function(s){
+    if (s.kind === 'levels') (s.rows || []).forEach(function(r){
+      if (r.branch && r.schools && r.schools.length) BRANCH_SCHOOLS[r.branch] = r.schools;
+    });
+  });
   window.setBranch = function(b){
     document.querySelectorAll('.level-card').forEach(function(card){
       var b0 = card.getAttribute('data-branch') || '';
       card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
     });
+    if (Object.keys(BRANCH_SCHOOLS).length) {
+      document.querySelectorAll('.skill-branch').forEach(function(w){
+        var br = w.getAttribute('data-branch') || '';
+        var allowed = b ? BRANCH_SCHOOLS[b] : null;
+        if (!allowed) { w.style.display = ''; }
+        else { w.style.display = (br === '' || br === '共通' || allowed.indexOf(br) >= 0) ? '' : 'none'; }
+      });
+      document.querySelectorAll('.skill-level-group').forEach(function(g){
+        var vis = Array.prototype.some.call(g.querySelectorAll('.skill-branch'), function(w){ return w.style.display !== 'none'; });
+        g.style.display = vis ? '' : 'none';
+      });
+    }
     document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
     var st = document.getElementById('branch-status');
     if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';

@@ -96,6 +96,8 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .bb-btn:hover{border-color:var(--accent);color:var(--accent)}
 .bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 .bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
+.skill-level-group{margin-bottom:8px}
+.branch-h.sub{font-size:.95rem;margin:8px 0 3px;color:var(--muted);border-bottom:none}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -106,7 +108,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="summary"><p>因揹負不被常人理解的命運――斬殺惡龍的勇士將會成爲新的惡龍，遁入孤獨的世界中，手持刻刀描摹着自身命運的輪廓，縱使身體逐漸變形，心智逐漸扭曲，也始終不曾停下篆刻。</p><p>紛亂的命運如影隨形，縱使勇士鎮封自己、斬殺自己、放逐自己也始終無濟於事，惡龍的誕生是註定的命運，而承載命運而生的勇士註定無力反抗。</p><p>只有篆刻，將這可悲的命運篆刻，而在不知不覺間，卻刻下了命運的痕跡。</p><p>此身將隨心智而散，唯有篆刻命運的技藝將伴隨詛咒流傳。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">選開技能樹</a> <a href="#s3">命運篆刻技能樹</a> <a href="#s4">附屬</a></nav>
-<section id="s0" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-2211394815628385701" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">總綱</span>
@@ -217,11 +219,29 @@ function copyCard(btn){
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  var BRANCH_SCHOOLS = {};
+  RES.sections.forEach(function(s){
+    if (s.kind === 'levels') (s.rows || []).forEach(function(r){
+      if (r.branch && r.schools && r.schools.length) BRANCH_SCHOOLS[r.branch] = r.schools;
+    });
+  });
   window.setBranch = function(b){
     document.querySelectorAll('.level-card').forEach(function(card){
       var b0 = card.getAttribute('data-branch') || '';
       card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
     });
+    if (Object.keys(BRANCH_SCHOOLS).length) {
+      document.querySelectorAll('.skill-branch').forEach(function(w){
+        var br = w.getAttribute('data-branch') || '';
+        var allowed = b ? BRANCH_SCHOOLS[b] : null;
+        if (!allowed) { w.style.display = ''; }
+        else { w.style.display = (br === '' || br === '共通' || allowed.indexOf(br) >= 0) ? '' : 'none'; }
+      });
+      document.querySelectorAll('.skill-level-group').forEach(function(g){
+        var vis = Array.prototype.some.call(g.querySelectorAll('.skill-branch'), function(w){ return w.style.display !== 'none'; });
+        g.style.display = vis ? '' : 'none';
+      });
+    }
     document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
     var st = document.getElementById('branch-status');
     if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';

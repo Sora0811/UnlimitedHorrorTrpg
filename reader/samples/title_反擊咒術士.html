@@ -96,6 +96,8 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .bb-btn:hover{border-color:var(--accent);color:var(--accent)}
 .bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 .bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
+.skill-level-group{margin-bottom:8px}
+.branch-h.sub{font-size:.95rem;margin:8px 0 3px;color:var(--muted);border-bottom:none}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -105,7 +107,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">核心法術</a> <a href="#s4">反擊咒技能樹</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>你就算你的反擊咒的準備動作下降了，依然視爲你的準備動作被佔用而無法準備其他動作。同時，若你的動作允許，則你可以用準備多個反擊咒來使用，比如 B 級時，你可以使用迅捷動作準備反擊咒，還可以使用移動動作再準備一個反擊咒，然後用標準動作再準備一個反擊咒。此時若你的標準動作不準備反擊咒，也無法準備其他動作。</p><p>燎原業火，亦星火生之，然星火人人均可熄之。</p><p>～霧火智者禪益</p><p>### 咒語</p><p>泛指法術類技能，啓動式能力。比如魔法，道術。但是類似諾恩之歌等非施法檢定的能力，你無法反擊。</p><p>學習反擊咒雖然是一個施法者能力，但是這不會讓你獲得習得其他非反擊咒法術的能力。除非你擁有其他施法者等級。</p></div></section>
-<section id="s1" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-2211394815628385701" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
@@ -311,11 +313,29 @@ function copyCard(btn){
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  var BRANCH_SCHOOLS = {};
+  RES.sections.forEach(function(s){
+    if (s.kind === 'levels') (s.rows || []).forEach(function(r){
+      if (r.branch && r.schools && r.schools.length) BRANCH_SCHOOLS[r.branch] = r.schools;
+    });
+  });
   window.setBranch = function(b){
     document.querySelectorAll('.level-card').forEach(function(card){
       var b0 = card.getAttribute('data-branch') || '';
       card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
     });
+    if (Object.keys(BRANCH_SCHOOLS).length) {
+      document.querySelectorAll('.skill-branch').forEach(function(w){
+        var br = w.getAttribute('data-branch') || '';
+        var allowed = b ? BRANCH_SCHOOLS[b] : null;
+        if (!allowed) { w.style.display = ''; }
+        else { w.style.display = (br === '' || br === '共通' || allowed.indexOf(br) >= 0) ? '' : 'none'; }
+      });
+      document.querySelectorAll('.skill-level-group').forEach(function(g){
+        var vis = Array.prototype.some.call(g.querySelectorAll('.skill-branch'), function(w){ return w.style.display !== 'none'; });
+        g.style.display = vis ? '' : 'none';
+      });
+    }
     document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
     var st = document.getElementById('branch-status');
     if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';

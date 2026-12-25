@@ -213,3 +213,9 @@
 - renderer：options.traits、branch-aware featmap、分支切換列、pick/gift；validator：pick/gift 可免 special。
 - 記錄：`work/rules-research/QA-RULINGS-2026-12-26-APPLIED.md`；工具 `build/apply_qa_rulings_2026_12_26.py`。
 - 驗證：196 檔 PASS；重渲染 197 頁；item 3,778 張。
+
+### 6.2 追加（2026-12-26）：死神技能內文回填＋九劍技能依等級重排
+
+- **死神稱號**：轉換器時 REG §5 無描述欄 → 53 技能 text/effect 全 null（內文遺失）。回原文 txt p79–p683 補回 動作／dc（啓動DC）／射程／範圍／目標／持續／描述／效果（含增幅 19 項）；詠唱文等收入 note（15 項有 note）；技能 branch 分破道／縛道；補「鬼道總述」prose（p74–p77）。text/effect null 各 0。
+- **九劍宗師**：9 個學校技能樹合併為「九劍武術（依等級）」`group_by:"level"`（D→C→B→A→S，組內依流派）；levels rows 加 `schools`（軍道 5／賢者 6／天誅 3）；分支切換時技能只顯示該分支可選流派（＋共通）。
+- renderer：`render_skills` 支援 `group_by=level`／`branch_order`；skill meta 加「啓動DC」；`setBranch` 加 schools 過濾。SCHEMA 同步。工具 `build/fix_shinigami_skills_jiujian_levels.py`。

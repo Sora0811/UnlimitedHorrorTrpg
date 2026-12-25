@@ -96,6 +96,8 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .bb-btn:hover{border-color:var(--accent);color:var(--accent)}
 .bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 .bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
+.skill-level-group{margin-bottom:8px}
+.branch-h.sub{font-size:.95rem;margin:8px 0 3px;color:var(--muted);border-bottom:none}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -107,7 +109,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>分數翻倍再翻倍，額外獲得 2 個特性</p><p>## 御使飛劍</p><p>每回合一次，你可以花費一個移動動作，之後你在本輪內的第一次進行遠程投擲攻擊時，令你當前持握的任意把二十四節氣飛劍參與該次攻擊，這會使該次攻擊獲得下列效果：</p><p>你可以將參與這次攻擊的二十四節氣飛劍武器傷害相加再減半，加在該次攻擊的武器傷害上；之後，除武器傷害之外所有參與該次攻擊的二十四節氣飛劍的基本屬性、特殊屬性與特效全部疊加計入該次攻擊中。特殊的，二十四節氣飛劍造成的燃燒與凍結點數不會互相抵消。</p><p>你也可以以標準動作同時使用任意把你持握的二十四節氣飛劍進行一次白刃格擋，在這次格擋中你改爲獲得等同於你運動技能的格擋加值並額外獲得等同於參與這次格擋的二十四節氣飛劍數量 *1 點格擋加值。</p><p>### 精血養劍</p><p>每購買一柄二十四氣節飛劍，你就會失去 2 點生命值上限，這視爲你以三寸心頭血澆灌餵養過飛劍，這會使你所有二十四節氣飛劍獲得【認主】【回力】【投擲武器】特性，同時其基本射程與極限射程皆等同於你的感知值 *10 米，並且可以透過一個標準動作將一柄二十四節氣飛劍收入體內或取出。</p><p>### 劍心通明</p><p>你可以選擇讓任意把二十四節氣飛劍自動懸停在你身側 1 米的位置，僅當你進行遠程投擲攻擊或以“御使飛劍”特性進行格擋時，可以視作你正在持握所有懸停於身側的二十四節氣飛劍。</p><p>### 二十四節氣飛劍</p><p>二十四節氣飛劍皆爲魔幻本質，每柄飛劍除非被摧毀，否則僅能購買一次，且無法透過造物規則製造。</p><p>每柄飛劍的使用前提爲精血養劍術。</p><p>#### 立春</p><p>價格：D+500</p><p>分類：長劍</p><p>體積：2</p></div></section>
-<section id="s1" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-2211394815628385701" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+4000</span>
@@ -156,11 +158,29 @@ function copyCard(btn){
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  var BRANCH_SCHOOLS = {};
+  RES.sections.forEach(function(s){
+    if (s.kind === 'levels') (s.rows || []).forEach(function(r){
+      if (r.branch && r.schools && r.schools.length) BRANCH_SCHOOLS[r.branch] = r.schools;
+    });
+  });
   window.setBranch = function(b){
     document.querySelectorAll('.level-card').forEach(function(card){
       var b0 = card.getAttribute('data-branch') || '';
       card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
     });
+    if (Object.keys(BRANCH_SCHOOLS).length) {
+      document.querySelectorAll('.skill-branch').forEach(function(w){
+        var br = w.getAttribute('data-branch') || '';
+        var allowed = b ? BRANCH_SCHOOLS[b] : null;
+        if (!allowed) { w.style.display = ''; }
+        else { w.style.display = (br === '' || br === '共通' || allowed.indexOf(br) >= 0) ? '' : 'none'; }
+      });
+      document.querySelectorAll('.skill-level-group').forEach(function(g){
+        var vis = Array.prototype.some.call(g.querySelectorAll('.skill-branch'), function(w){ return w.style.display !== 'none'; });
+        g.style.display = vis ? '' : 'none';
+      });
+    }
     document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
     var st = document.getElementById('branch-status');
     if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
