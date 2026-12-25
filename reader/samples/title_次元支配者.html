@@ -90,6 +90,12 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
 .opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
 .opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.branch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px;font-size:.9rem}
+.bb-label{color:var(--muted)}
+.bb-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.bb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -100,8 +106,8 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="summary"><p>可以用妖力造成次元變異，位移，震盪，相轉，凍結等等各種效果。</p><p>### 妖魔技能</p><p>你現在可以使用和學習C級的妖力通用技能。</p><p>### 次元支配</p><p>你可以消耗3點妖力，以一個標準動作，以傳送的形式移動到你基礎移動速度/米內自己能直接看見的地方。如果該點已被固體佔據，你出現在離該點最近的敞開空間。</p><p>### 暗撫-次元 支配者技能樹</p><p>#### 攜帶</p><p>價格：D+500</p><p>動作：被動</p><p>效果：當你施展“次元支配”時，你可以額外支付X點妖力，此時你可以攜帶X個自願目標與你一同傳送，但是每有1個目標，則傳送的距離下降一半。（攜帶1個，變爲1/2，攜帶2個變爲1/4）。X爲你的傳奇風度與傳奇耐力之和。</p><p>#### 遠距</p><p>價格：C+1000</p><p>動作：被動</p><p>效果：當你施展“次元支配”時，你可以額外支付X點妖力，此時你傳送的距離翻倍。（1點妖力，距離*2倍。2點妖力，距離*3倍），X爲你的傳奇風度與傳奇耐力取低。</p><p>#### 反射</p><p>價格：C+1000</p><p>動作：被動</p><p>效果：此時，你可以使用反射動作施展“次元支配”。</p><p>#### 次元震</p><p>價格：D+500</p><p>動作：標準動作</p><p>能耗：1點妖力</p><p>射程：風度*10米</p><p>目標：見下</p><p>範圍：見下</p><p>持續：立即</p><p>將該處異界次元收縮產生震盪波及當前次元</p><p>效果：你可以用以下兩種方法使用本能力：</p><p>你對射程內的一個目標使用本能力，你進行風度+神祕學（空間）+武器傷害進行攻擊檢定，武器傷害爲你的傳奇耐力/點，造成嚴重物理傷害，擁有【魔法】特性，傷害上限爲風度+神祕學+武器傷害。</p><p>你對射程內的一個點爲中心，感知/米爲半徑的範圍內的所有目標造成相當於你傳奇耐力/點範圍嚴重物理傷害，目標反射豁免，你進行風度+神祕學（空間）檢定，每有1點成功數，目標的反射豁免失去1DP。</p><p>#### 無間之道</p><p>價格：D+500</p><p>動作：移動動作</p><p>能耗：1點妖力</p><p>射程：敏感範圍中的一個點</p><p>目標：所有目標</p><p>範圍：邊長爲風度值/米的正方形</p><p>持續：耐力值/輪</p><p>操作次元變異，使實際距離拉長或縮短的能力</p><p>效果：你進行一次智力+神祕學（空間）檢定，並選擇拉長或縮短的效果，所有範圍內生物的移動速度都會下降或提升相當於你判定結果/米，效果必須在施展時確定，之後不可改變。這不會增加該生物的基礎移動速度，而且增加當前該生物移動方式的移動速度。</p><p>若該空間的中心點處於你的敏感範圍內，則你可以花費1個移動動作來改變該空間的位置。</p><p>你同時可以製造相當於你傳奇耐力/個“無間之道”。</p><p>#### 幽影手</p><p>價格：C+1000</p><p>動作：迅捷動作</p><p>能耗：3點妖力</p><p>射程：敏感範圍</p><p>目標：見下</p><p>範圍：見下</p><p>持續：1輪</p><p>你可以將應用於你移動的次元摺疊方式應用到你的肢體上。</p><p>效果：你將手伸入次元摺疊中，直接出現在射程範圍內一點的位置上。</p><p>你必須能以某種方式觀察着手出現的位置，若你進行需要手的活動，活動的原點爲你手出現的位置，若你能直接以視覺看到你的手，用它進行行動時相關檢定承受5DP無名減值，若你以其他方式觀察，則改爲承受10DP無名減值。</p><p>當你在本場景第一次使用本能力時，若你使用本能力後直接對目標以該手進行攻擊，則目標必須進行一次感知+調查（偵查）檢定來對抗你的敏捷+隱藏（躲藏），如果目標失敗，則本次攻擊目標陷入B級措手不及。</p><p>施展本能力後，你選擇傳送出去的手會出現在對應的位置上，所以在持續時間內，你無法用傳送出去的手對周邊的情況進行相關行動。</p><p>你在施展時，可以選擇傳送1隻手或者2隻手。</p><p>#### 虛空躍</p><p>價格：C+1000</p><p>動作：被動</p><p>效果：當你使用“次元支配”後進行的第一次攻擊，若爲單體攻擊，則目標必須進行一次感知+調查（偵查）檢定來對抗你的敏捷+隱藏（躲藏），如果目標失敗，則本次攻擊目標陷入D級措手不及。</p><p>你每同時有2點傳奇耐力和傳奇風度，則措手不及等級上升1級。</p><p>#### 相位變換</p><p>價格：B+2000</p><p>動作：標準動作</p><p>能耗：5點妖力</p><p>射程：無</p><p>目標：自身</p><p>範圍：無</p><p>持續：2分鐘</p><p>你可以變化自身維度。</p><p>效果：啓動本能力後，在持續時間內，你變爲虛體或者靈體。並且在持續時間內，你可以花費一個標準動作，在實體，虛體，靈體之間互相切換。</p><p>增幅：你可以額外花費5點妖力以反射動作啓動本能力。</p><p>增幅：你每額外花費1點妖力，則持續時間增加1分鐘，額外花費的妖力上限爲傳奇耐力與傳奇風度之和。</p><p>#### 次元斷離</p><p>價格：C+1000</p><p>動作：整輪動作</p><p>能耗：3點妖力</p><p>射程：敏感範圍</p><p>目標：見下</p><p>範圍：無</p><p>持續：立即</p><p>在已經存在的物質上引發偏差，從而粉碎物質結構的能力。</p><p>效果：對於任何有活動能力的事物而言，都會由於偏差的引發點無法計算而無法使用這個能力（例如生物，正在被使用的物品載具等），但對於無法活動的物體或在固定範圍內無須使用者維持就持續性生效的能力（如多數結界，以及持續性範圍傷害等）而言則是天敵。</p><p>當你以無法移動（行動）的物品爲目標時，你以智力+神祕學（空間）作爲遠程攻擊檢定，本次攻擊無視物品的硬度，直接對物品的結構值造成傷害。</p><p>當你以無法移動（行動）的結界，持續性效果爲目標時，你以智力+神祕學（空間）對抗施展該結界或者持續效果目標的施展檢定，若目標沒有施展檢定則用目標的意志。若目標失敗，則該效果立即被你解除。</p><p>請注意，本效果的目標爲無法移動的，若此時一臺正在作戰的載具陷入無法行動的狀態中，或者一個有持續性效果的生物保持不動，則也可以對其施展本效果。</p><p>無論如何，你無法對活物施展本效果。</p><p>#### 次元錨</p><p>價格：B+2000</p><p>動作：標準動作</p><p>能耗：5點妖力</p><p>射程：以自己爲中心</p><p>目標：除你以外所有目標</p><p>範圍：模糊範圍</p><p>持續：1小時</p><p>鎖定你可傳送範圍之內的所有次元。</p><p>效果：啓動後，任何試圖以傳送形式進行移動的移動方式在進入範圍內或者在範圍內移動時，該能力的使用者必須以意志豁免檢定對抗你的智力+神祕學（空間）。若你成功，則外界進入的傳送會被強制停在次元錨的邊緣，內部進行的移動則會失敗。並且該次移動的動作，能耗等皆不返還。</p><p>無論這次對抗的成敗，你都會意識到有人試圖使用空間傳送移動能力，以及傳送的起點和落點（如果落點在你次元錨的範圍內）。 你最多同一時間創造出相當於你傳奇風度/個次元錨。</p><p>這是一個B級空間能力。</p><p>增幅：你每有1點傳奇耐力，則可以額外支付1點妖力，令本能力多維持1個小時。</p><p>#### 惡意轉移</p><p>價格：B+2000</p><p>動作：標準動作</p><p>能耗：5點妖力</p><p>射程：見下</p><p>目標：一個目標</p><p>範圍：無</p><p>持續：立即</p><p>操作次元發生位移，使目標強制移動的能力。</p><p>效果：本能力有兩種用法：</p><p>1. 你進行一次智力+神祕學（空間）檢定，目標進行意志豁免對抗。若你成功，則你可以將目標傳送在你模糊範圍內的任何一個位置。若目標自願，則無需對抗。傳送的目標地點與你必須有效果線。</p><p>2. 你選擇你敏感範圍內的兩個目標，你進行一次智力+神祕學（空間）檢定，兩個目標分別進行意志豁免對抗。若你全部成功，則你可以令兩名目標交換位置。若成功的以此應對攻擊，攻擊的目標將變爲新的目標，除非攻擊本身具有追蹤能力。若目標自願，則無需對抗。傳送的兩個目標以及與你之間必須有效果線。</p><p>這是一個B級空間能力。</p><p>增幅：若你採用第一種用法，則你每擁有1點傳奇風度，則你可以在施展本能力時額外花費5點妖力，額外傳送一個目標。</p><p>增幅：若你採用第二種用法，則你可以在施展時額外花費3點意志力，以反射動作啓動本能力。</p><p>#### 次元凍結</p><p>價格：B+2000</p><p>動作：全回合動作</p><p>能耗：5點妖力</p><p>射程：以自己爲中心</p><p>目標：除自己以外所有目標</p><p>範圍：敏感範圍</p><p>持續：1輪</p><p>效果：啓動後，範圍內的所有空間和時間遭遇凍結。</p><p>只有你能夠如常行動。</p><p>任何單位（包括你自己）不能做出任何需要選定此次元中目標（如單體攻擊）或選定目標地點（如範圍攻擊）的行動，除非目標爲你自身或目標地點爲你所在位置。但由於次元的凍結你即使做出以自身爲範圍的範圍攻擊，除了對你自身的結果之外，對其他人的結果要到解凍之後才計算，次元凍結的輪數中所有其他效果都不計算持續時間。</p><p>這是一個B級空間和時間（時間停止）的效果。只要有一個免疫即可無視本能力。</p><p>增幅：你每同時擁有1點傳奇耐力和傳奇風度，則施展本能力時，可以額外花費1點意志力，每額外花費1點意志力，則施展本能力的動作下降1級（全回合動作――整輪動作――標準動作――移動動作――迅捷動作――自由動作）。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a> <a href="#extra-features">其他特性</a></nav>
-<section id="s0" id="sec-3842141556657846806" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card">
+<section id="s0" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -209,15 +215,25 @@ function copyCard(btn){
   var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
   var OPT = null;
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
-  if (!OPT) return;
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.setBranch = function(b){
+    document.querySelectorAll('.level-card').forEach(function(card){
+      var b0 = card.getAttribute('data-branch') || '';
+      card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
+    });
+    document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
+    var st = document.getElementById('branch-status');
+    if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
+  };
+  if (!OPT) return;
   window.applyChoice = function(){
     var ids = [];
     document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
     var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    var targets = OPT.traits || ['呼吸法'];
     document.querySelectorAll('.tb-choice').forEach(function(el){
-      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      if (targets.indexOf(el.getAttribute('data-trait')) < 0) return;
       var lv = el.getAttribute('data-choice-level');
       if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
       else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }

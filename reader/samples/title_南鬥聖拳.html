@@ -90,6 +90,12 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
 .opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
 .opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.branch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px;font-size:.9rem}
+.bb-label{color:var(--muted)}
+.bb-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.bb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -100,8 +106,8 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="summary"><p>與象徵 [ 陰 ] 的北斗神拳相對，代表 [ 陽 ] 的拳法。與北斗的一子相傳不同，南鬥分派甚多，共有 108 派，當其中以 [ 南斗六星 ] （或稱六聖拳）爲最強。</p><p>六星將除了 [ 慈母星 ] 外，其他五流雖然戰法不同，但都以 [ 從外部刺入後破壞 ] 爲精髓。南鬥拳法均以飛禽之名命名。</p><p>·殉星 南鬥孤鷲拳</p><p>以手和踢刺穿對方爲主的拳法。</p><p>·義星 南鬥水鳥拳</p><p>使用着如舞蹈般華麗優美的步法，以手指真空波切碎對方的殘暴拳法。</p><p>·妖星 南鬥紅鶴拳</p><p>用高速拳引發衝擊波斬切對方的妖拳。</p><p>·仁星 南鬥白鷺拳</p><p>南鬥中少有的腿法，擅長以拳法配合踢擊葬送對手。</p><p>·將星 南鬥鳳凰拳</p><p>108 派中最強之派，一子單傳，擁有帝王戰體（經絡與穴道與常人相反）。</p><p>擅長空中突進技，以手刀進行十字切割。</p><p>·慈母星 南鬥正統血統</p><p>擁有神奇治癒力量的血脈。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-3842141556657846806" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card">
+<section id="s0" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -122,7 +128,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>你開始專業修行南鬥最強六（五）派中的一支。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -143,7 +149,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>修行小成。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="price">B+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -164,7 +170,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>流派大師。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="price">A+8000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -343,15 +349,25 @@ function copyCard(btn){
   var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
   var OPT = null;
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
-  if (!OPT) return;
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.setBranch = function(b){
+    document.querySelectorAll('.level-card').forEach(function(card){
+      var b0 = card.getAttribute('data-branch') || '';
+      card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
+    });
+    document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
+    var st = document.getElementById('branch-status');
+    if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
+  };
+  if (!OPT) return;
   window.applyChoice = function(){
     var ids = [];
     document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
     var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    var targets = OPT.traits || ['呼吸法'];
     document.querySelectorAll('.tb-choice').forEach(function(el){
-      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      if (targets.indexOf(el.getAttribute('data-trait')) < 0) return;
       var lv = el.getAttribute('data-choice-level');
       if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
       else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }

@@ -90,6 +90,12 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
 .opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
 .opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.branch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px;font-size:.9rem}
+.bb-label{color:var(--muted)}
+.bb-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.bb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -100,8 +106,8 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="summary"><p>彷彿是安坐網中的蜘蛛</p><p>以鋼線編織自我的堡壘</p><p>不請而入的獵物</p><p>殺死、撕裂、展示、擺放</p><p>選擇鋼絲作爲武器不是嘴上說說那麼簡單的事</p><p>一旦有絲毫的錯誤就只會傷害自己</p><p>但是，撕裂人體的那一刻</p><p>從那死線上確實的傳遞而來的</p><p>是其他任何武器都無法給予的</p><p>『死』的觸感</p><p>所謂的切割，原理永遠就只有一個，那就是在最小的面積上施加以最快的速度。</p><p>即使是外行人，只要使力方法正確，使用金屬絲切下手指這種程度的事情也是做的到的。而如果是高手的話，甚至能把棉線、膠帶這種東西當作鋒利的刀子來使用。</p><p>琴絃師這種技術呢，基本上也就是操控線與力程度的能力。</p><p>摩擦力，壓力引力重力磁力，張力應力抵抗力彈力離心力向心力，作用力反作用力，滑輪原理還有振動原理，彈力系數與摩擦係數……這個世界,充滿了各種力量，所以琴絃師本身是不需要任何『力量』的。</p><p>雖然很好用，但基本上還是適合於防身的技巧。</p><p>如果不是事先編織好蛛網的話，大概和普通的刀子並沒有什麼兩樣。</p><p>除非出其不意的偷襲，否則躲過琴絃的襲擊也並不是什麼太困難的事。</p><p>所以琴絃師們總是自比爲在暗地裏築巢的蜘蛛，將深陷於網中的獵物慢慢捕殺。</p><p>他們從來就不認爲這樣做有什麼不好――總算是取人性命，又何必在意過程？</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-3842141556657846806" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card">
+<section id="s0" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -116,7 +122,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>靜默舞踏是琴絃師的實戰技巧，是將原本用於護身的能力，作爲殺人技來使用的技術。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -137,7 +143,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>說到底，琴絃師並不是攻擊性的技巧，而是一對多的防身技術。無論敵人是一人也好，千人也罷，在琴絃師選定的戰場上，他們都只不過是網中的獵物。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="price">B+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -214,15 +220,25 @@ function copyCard(btn){
   var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
   var OPT = null;
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
-  if (!OPT) return;
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.setBranch = function(b){
+    document.querySelectorAll('.level-card').forEach(function(card){
+      var b0 = card.getAttribute('data-branch') || '';
+      card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
+    });
+    document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
+    var st = document.getElementById('branch-status');
+    if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
+  };
+  if (!OPT) return;
   window.applyChoice = function(){
     var ids = [];
     document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
     var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    var targets = OPT.traits || ['呼吸法'];
     document.querySelectorAll('.tb-choice').forEach(function(el){
-      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      if (targets.indexOf(el.getAttribute('data-trait')) < 0) return;
       var lv = el.getAttribute('data-choice-level');
       if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
       else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }

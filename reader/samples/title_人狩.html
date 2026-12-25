@@ -90,6 +90,12 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
 .opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
 .opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.branch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px;font-size:.9rem}
+.bb-label{color:var(--muted)}
+.bb-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.bb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -101,8 +107,8 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>本能力下所消耗的通用能量，針對一次消耗，必須爲同一能量池下。（如一次消耗，爲3點通用能量，你可以選擇消耗3點魔力或者3點內力，但是不能選擇消耗2點魔力1點內力這種消耗方式。）</p></div></section>
-<section id="s1" id="sec-3842141556657846806" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card">
+<section id="s1" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">皮毛篇</span>
 <span class="price">D+1000</span>
@@ -123,7 +129,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">血肉篇</span>
 <span class="price">C+2000</span>
@@ -156,7 +162,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">筋骨篇</span>
 <span class="price">B+4000</span>
@@ -319,15 +325,25 @@ function copyCard(btn){
   var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
   var OPT = null;
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
-  if (!OPT) return;
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.setBranch = function(b){
+    document.querySelectorAll('.level-card').forEach(function(card){
+      var b0 = card.getAttribute('data-branch') || '';
+      card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
+    });
+    document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
+    var st = document.getElementById('branch-status');
+    if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
+  };
+  if (!OPT) return;
   window.applyChoice = function(){
     var ids = [];
     document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
     var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    var targets = OPT.traits || ['呼吸法'];
     document.querySelectorAll('.tb-choice').forEach(function(el){
-      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      if (targets.indexOf(el.getAttribute('data-trait')) < 0) return;
       var lv = el.getAttribute('data-choice-level');
       if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
       else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }

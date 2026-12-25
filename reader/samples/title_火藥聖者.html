@@ -90,6 +90,12 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
 .opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
 .opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.branch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px;font-size:.9rem}
+.bb-label{color:var(--muted)}
+.bb-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.bb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -100,8 +106,8 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>本稱號下提及的火槍，均爲發射結構上獨自包含擊發藥和單一彈頭，並且擊發藥通過高速燃燒作爲發射動力的槍械，具體哪些武器符合要求可由ST裁定。火藥的聖者必須要使用火槍才能施展和獲得本稱號下所有正面效果。</p><p>此外，你無法使用任何具備無限彈藥效果的槍械，使用該類槍械時，無論如何你都無法發射出彈藥。</p><p>在兌換本稱號時，你需要選擇一個關鍵屬性包含感知在內的心智系能量池作爲本稱號下所有能力的能耗，選定後不可更改。</p></div></section>
-<section id="s1" id="sec-3842141556657846806" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card">
+<section id="s1" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -135,7 +141,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <p class="special"><b>特殊：</b>由於沒有能量池，額外獲得1個特性</p>
 <div class="lv-text"><p>無。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -162,7 +168,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>你的火槍能對敵人造成嚴重的打擊。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="price">B+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -182,7 +188,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="price">A+8000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -321,15 +327,25 @@ function copyCard(btn){
   var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
   var OPT = null;
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
-  if (!OPT) return;
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.setBranch = function(b){
+    document.querySelectorAll('.level-card').forEach(function(card){
+      var b0 = card.getAttribute('data-branch') || '';
+      card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
+    });
+    document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
+    var st = document.getElementById('branch-status');
+    if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
+  };
+  if (!OPT) return;
   window.applyChoice = function(){
     var ids = [];
     document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
     var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    var targets = OPT.traits || ['呼吸法'];
     document.querySelectorAll('.tb-choice').forEach(function(el){
-      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      if (targets.indexOf(el.getAttribute('data-trait')) < 0) return;
       var lv = el.getAttribute('data-choice-level');
       if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
       else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }

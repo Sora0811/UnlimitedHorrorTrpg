@@ -38,7 +38,10 @@ def check(path):
                 errs.append(f'sections[{i}] levels.rows empty')
                 continue
             for j, r in enumerate(rows):
-                for f in ('level', 'label', 'price', 'pool', 'trees', 'traits', 'special', 'text'):
+                need = ['level', 'label', 'price', 'pool', 'trees', 'traits', 'text']
+                if not (r.get('pick') or r.get('gift')):
+                    need.append('special')  # pick/gift（擇招/贈送分列）可取代 special
+                for f in need:
                     if f not in r:
                         errs.append(f'sections[{i}].rows[{j}] missing {f}')
                 if not isinstance(r.get('trees'), list):

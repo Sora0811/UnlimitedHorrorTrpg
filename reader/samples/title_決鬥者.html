@@ -90,6 +90,12 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
 .opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
 .opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.branch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px;font-size:.9rem}
+.bb-label{color:var(--muted)}
+.bb-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.bb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -101,8 +107,8 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </header>
 <nav class="toc"><a href="#s0">決鬥怪獸規則</a> <a href="#s1">主體等級</a> <a href="#s2">等級與決鬥怪獸卡片</a> <a href="#s3">決鬥者專用裝備</a> <a href="#s4">決鬥怪獸</a> <a href="#s5">D 級決鬥怪獸卡片</a> <a href="#s6">C 級決鬥怪獸卡片</a> <a href="#s7">B 級決鬥怪獸卡片</a> <a href="#s8">A 級決鬥怪獸卡片</a> <a href="#s9">S 級決鬥怪獸卡片</a></nav>
 <section id="s0" class="block"><h2>決鬥怪獸規則</h2><div class="prose"><p>決鬥怪獸是決鬥者的信念和力量的來源，決鬥者將決鬥怪獸視爲夥伴，相信決鬥怪獸卡中寄宿着決鬥怪獸的靈魂。從主神處購買的決鬥怪獸是以卡片的形式獲得。</p><p>將 卡片持在手中或放在決鬥盤上召喚決鬥怪獸是一個標準動作，消耗精神力， D 級決鬥怪獸需要消耗 1 點精神力， C 級 3 點， B 級 5 點， A 級 7 點， S 級 9 點。召喚每一隻決鬥怪獸時，進行意志檢定，每 1 成功可以使決鬥怪獸維持 1 輪，非戰鬥情況下，每1成功可以維持1分鐘。只有擁有決鬥盤的決鬥者纔可以一次性召喚多隻決鬥怪獸，你可以選擇一次召喚一隻決鬥怪獸或者一次召喚多隻決鬥怪獸，假如你一次只召喚一隻決鬥怪獸，那麼你還可以立刻控制該決鬥怪獸行動一輪。當決鬥怪獸可維持時間到時，決鬥者可以選擇讓其消失，並將卡片送入墓地，或者花費一個自由動作以及同樣的精神力點數將其繼續維持，此時需要再投一次召喚判定以確定接下來可以維持的輪數。</p><p>用決鬥盤召喚出的決鬥怪獸並非決鬥精靈，雖然擁有心智屬性，但是沒有自主意識，決鬥者不加以操縱便不會戰鬥，所以決鬥怪獸並沒有決心、操控和沉着屬性，因此決鬥怪獸的意志力和先攻值使用決鬥者的意志力和先攻值。但是決鬥者在控制決鬥怪獸時可以花費自身的意志值爲決鬥怪獸的判定加骰。此外決鬥怪獸的魔力值不能夠回覆，但是決鬥怪獸每次從卡片形態召喚出場時，魔力值均爲滿值。每隻決鬥怪獸只有一條生命槽，決鬥怪獸不會受到衝擊傷害和異常狀態影響，當嚴重傷害超過生命值上限時則視爲被戰鬥破壞。被戰鬥破壞的決鬥怪獸和被決鬥者犧牲的決鬥怪獸會化爲圖形碎片消失，卡片則會被決鬥盤自動送入決鬥盤的墓地格，除非使用特殊的魔法陷阱卡片，否則這張卡在該場景內無法再度使用。當戰鬥結束時決鬥盤關閉時，送入墓地的卡片會一起回到卡組。</p><p>決鬥怪獸持續的輪數中，用精神力去支配決鬥怪獸戰鬥或施法等，你每次同時維持以及支配決鬥怪獸最大數量爲你的決鬥者訓練等級（ D1-AA5 ）。當你控制一隻時無需動作，同時控制2只決鬥怪獸行動需要花費一個迅捷動作，控制3只時需要花費一個移動動作，控制4只時需要花費一個標準動作，控制5只時需要花費一個整輪動作。由於同時操縱多體決鬥怪獸對於決鬥者來說精神負擔很大，，並且每額外操縱一隻決鬥怪獸每輪就會使你受到2點可疊加，不可減免的精神束縛效果，不會造成嚴重後果，並且效果只持續一輪。決鬥怪獸和普通人一樣每輪都有一個移動動作，一個迅捷動作和一個標準動作。決鬥怪獸可以控制的距離等同於決鬥者感知 *20 米，一旦離開這個距離決鬥怪獸就會自動消失。當決鬥者以反射動作操縱決鬥怪獸發動某個技能時，會同時消耗掉決鬥者和決鬥怪獸兩者的反射動作。</p></div></section>
-<section id="s1" id="sec-3842141556657846806" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card">
+<section id="s1" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">二星決鬥者</span>
 <span class="price">D+1000</span>
@@ -110,7 +116,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="marks"><span class="mark pool">能量池：精神力</span><span class="mark tree">技能樹：決鬥者技能樹</span></div>
 <div class="lv-text"><p>成爲初級的決鬥者，獲得召喚二星以下的決鬥怪獸權限。</p><p>開啓決鬥者技能樹 D 級，免費獲得兩張 D 級決鬥怪獸卡片。額外購買一張 D 級決鬥怪獸卡片需要支付 D+500 。由於決鬥怪獸卡片屬於精神力技能，獲得精神力技能的同時獲得精神力能量池，但決鬥者購買精神力技能樹中的技能不會再次獲得精神力能量池。</p><p>獲得魔法卡死者蘇生，每場景一次，消耗召喚決鬥怪獸等值的精神力以及一個標準動作，將墓地中的一張決鬥怪獸再次召喚上場。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">四星決鬥者</span>
 <span class="price">C+2000</span>
@@ -118,7 +124,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="marks"><span class="mark tree">技能樹：決鬥者技能樹</span></div>
 <div class="lv-text"><p>成爲初級的決鬥者，獲得召喚四星以下的決鬥怪獸權限。</p><p>開啓決鬥者技能樹 C 級，免費獲得兩張 C 級決鬥怪獸卡片。額外購買一張 C 級決鬥怪獸卡片需要支付 C+1000 。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">六星決鬥者</span>
 <span class="price">B+4000</span>
@@ -126,7 +132,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="marks"><span class="mark tree">技能樹：決鬥者技能樹</span></div>
 <div class="lv-text"><p>成爲初級的決鬥者，獲得召喚六星以下的決鬥怪獸權限。</p><p>開啓決鬥者技能樹 B 級，免費獲得兩張 B 級決鬥怪獸卡片。額外購買一張 B 級決鬥怪獸卡片需要支付 B+2000 。</p><p>獲得魔法卡二重召喚，每場景一次，你可以用一個標準動作直接召喚出2只怪獸，並且你可以立刻控制該決鬥怪獸行動一輪。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">八星決鬥者</span>
 <span class="price">A+8000</span>
@@ -134,7 +140,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="marks"><span class="mark tree">技能樹：決鬥者技能樹</span></div>
 <div class="lv-text"><p>成爲初級的決鬥者，獲得召喚八星以下的決鬥怪獸權限。</p><p>開啓決鬥者技能樹 A 級，免費獲得兩張 A 級決鬥怪獸卡片。額外購買一張 A 級決鬥怪獸卡片需要支付 A+4000 。</p><p>獲得魔法卡光之護封劍，每場景一次，最多選擇你決心附加成功數+1的目標，雙方進行意志對抗，若你成功，則目標3輪內無法進行攻擊動作（包括但不限於攻擊，招式，施法）和防禦動作（包括但不限於全防，格擋）。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">S</span>
 <span class="lv-label">決鬥王</span>
 <span class="price">S+16000</span>
@@ -334,15 +340,25 @@ function copyCard(btn){
   var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
   var OPT = null;
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
-  if (!OPT) return;
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.setBranch = function(b){
+    document.querySelectorAll('.level-card').forEach(function(card){
+      var b0 = card.getAttribute('data-branch') || '';
+      card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
+    });
+    document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
+    var st = document.getElementById('branch-status');
+    if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
+  };
+  if (!OPT) return;
   window.applyChoice = function(){
     var ids = [];
     document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
     var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    var targets = OPT.traits || ['呼吸法'];
     document.querySelectorAll('.tb-choice').forEach(function(el){
-      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      if (targets.indexOf(el.getAttribute('data-trait')) < 0) return;
       var lv = el.getAttribute('data-choice-level');
       if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
       else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }

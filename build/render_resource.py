@@ -83,7 +83,7 @@ def render_levels(sec, featmap=None, opt_all=None):
         badge = r.get('level') or ''
         label = r.get('label') or ''
         price = r.get('price')
-        out.append('<article class="level-card">')
+        out.append(f'<article class="level-card" data-branch="{esc(r.get("branch") or "")}">')
         out.append(f'<div class="lv-head"><span class="lv-badge">{esc(badge)}</span>')
         if label and label not in (badge, f'{badge} 級', f'{badge}級'):
             out.append(f'<span class="lv-label">{esc(label)}</span>')
@@ -105,7 +105,8 @@ def render_levels(sec, featmap=None, opt_all=None):
             out.append('<div class="trait-blocks">')
             for t in tr:
                 nm = t.get('name', '')
-                it = featmap.get((r.get('level'), nm)) or {}
+                it = (featmap.get((r.get('branch') or None, r.get('level'), nm))
+                      or featmap.get((None, r.get('level'), nm)) or {})
                 rk = it.get('rank') or t.get('rank') or ''
                 rk_html = '' if (not rk or rk == '無') else f'<span class="rank">{esc(rk)}</span>'
                 out.append(f'<div class="tb" data-trait="{esc(nm)}" data-level="{esc(r.get("level") or "")}">')
@@ -114,13 +115,27 @@ def render_levels(sec, featmap=None, opt_all=None):
                 if txt:
                     out.append(f'<div class="tb-text">{paras(txt)}</div>')
                 lvkey = r.get('level') or ''
-                pre = ''.join(paras(t) for t in opt_all.get(lvkey, [])) if (nm == '呼吸法' and opt_all) else ''
+                pre = ''
+                if opt_all:
+                    om = opt_all.get(nm) or {}
+                    pre = ''.join(paras(x) for x in om.get(lvkey, []))
                 out.append(f'<div class="tb-choice" data-choice-level="{esc(lvkey)}" data-trait="{esc(nm)}">{pre}</div>')
                 out.append(child_links(it))
                 out.append('</div>')
             out.append('</div>')
-        if r.get('special'):
-            out.append(f'<p class="special"><b>特殊：</b>{esc(r["special"])}</p>')
+        if r.get('pick') or r.get('gift'):
+            parts = []
+            if r.get('gift'):
+                parts.append('贈送：' + str(r['gift']))
+            if r.get('pick'):
+                parts.append('擇招：' + str(r['pick']))
+            out.append('<div class="special">' + paras('\n\n'.join(parts)) + '</div>')
+        elif r.get('special'):
+            sp = str(r['special'])
+            if '\n' in sp:
+                out.append('<div class="special">' + paras(sp) + '</div>')
+            else:
+                out.append(f'<p class="special"><b>特殊：</b>{esc(sp)}</p>')
         if r.get('text'):
             out.append(f'<div class="lv-text">{paras(r["text"])}</div>')
         out.append('</article>')
@@ -331,6 +346,12 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
 .opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
 .opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.branch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px;font-size:.9rem}
+.bb-label{color:var(--muted)}
+.bb-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.bb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -363,28 +384,35 @@ def render(d):
         out.append('<div class="summary">' + paras(d['summary']) + '</div>')
     out.append('</header>')
     secs = d.get('sections') or []
-    # 特性全文 lookup：(level, name) → feature item
+    # 特性全文 lookup：(branch, level, name) → feature item（branch 可為 None）
     featmap = {}
     for s in secs:
         if s.get('kind') == 'features':
             for it in s.get('items', []):
-                featmap.setdefault((it.get('level'), it.get('name')), it)
+                featmap.setdefault((it.get('branch') or None, it.get('level'), it.get('name')), it)
     used_keys = set()
     for s in secs:
         if s.get('kind') == 'levels':
             for r in s.get('rows', []):
                 for t in r.get('traits') or []:
-                    used_keys.add((r.get('level'), t.get('name')))
+                    k = (r.get('branch') or None, r.get('level'), t.get('name'))
+                    if k in featmap:
+                        used_keys.add(k)
+                    elif (None, r.get('level'), t.get('name')) in featmap:
+                        used_keys.add((None, r.get('level'), t.get('name')))
     leftover = [it for s in secs if s.get('kind') == 'features' for it in s.get('items', [])
-                if (it.get('level'), it.get('name')) not in used_keys]
+                if (it.get('branch') or None, it.get('level'), it.get('name')) not in used_keys]
     tree_leftover = [it for it in leftover if it.get('tree')]
     other_leftover = [it for it in leftover if not it.get('tree')]
+    # options benefits：trait → level → [texts]（options.traits 未指定時相容舊資料：只目標「呼吸法」）
     opt_all = {}
     for s in secs:
         if s.get('kind') == 'options':
-            for o in s.get('options', []):
-                for lv, txt in (o.get('benefits') or {}).items():
-                    opt_all.setdefault(lv, []).append(txt)
+            for tname in (s.get('traits') or ['呼吸法']):
+                d = opt_all.setdefault(tname, {})
+                for o in s.get('options', []):
+                    for lv, txt in (o.get('benefits') or {}).items():
+                        d.setdefault(lv, []).append(txt)
     options_sec = next((s for s in secs if s.get('kind') == 'options'), None)
     # TOC
     anchors = []
@@ -408,7 +436,15 @@ def render(d):
     fns = {'levels': render_levels, 'features': render_features, 'skills': render_skills,
            'attachments': render_attachments, 'matrix': render_matrix, 'prose': render_prose,
            'children': render_children, 'options': render_options}
+    branch_vals = []
+    for s in secs:
+        if s.get('kind') == 'levels':
+            for r in s.get('rows', []):
+                b = r.get('branch')
+                if b and b not in branch_vals:
+                    branch_vals.append(b)
     options_rendered = False
+    branch_bar_rendered = False
     tree_rendered = False
     for i, s in enumerate(secs):
         if s.get('kind') in ('features', 'options'):
@@ -417,6 +453,14 @@ def render(d):
             ob = render_options(options_sec)
             out.append(ob.replace('<section ', '<section id="opts-board" ', 1))
             options_rendered = True
+        if s.get('kind') == 'levels' and len(branch_vals) > 1 and not branch_bar_rendered:
+            bb = ['<div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span>',
+                  '<button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button>']
+            for bv in branch_vals:
+                bb.append(f'<button type="button" class="bb-btn" data-b="{esc(bv)}" onclick="setBranch(this.dataset.b)">{esc(bv)}</button>')
+            bb.append('<span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>')
+            out.append(''.join(bb))
+            branch_bar_rendered = True
         if s.get('kind') == 'skills' and tree_leftover and not tree_rendered:
             out.append(render_tree_features(tree_leftover))
             tree_rendered = True
@@ -452,15 +496,25 @@ function copyCard(btn){
   var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
   var OPT = null;
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
-  if (!OPT) return;
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.setBranch = function(b){
+    document.querySelectorAll('.level-card').forEach(function(card){
+      var b0 = card.getAttribute('data-branch') || '';
+      card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
+    });
+    document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
+    var st = document.getElementById('branch-status');
+    if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
+  };
+  if (!OPT) return;
   window.applyChoice = function(){
     var ids = [];
     document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
     var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    var targets = OPT.traits || ['呼吸法'];
     document.querySelectorAll('.tb-choice').forEach(function(el){
-      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      if (targets.indexOf(el.getAttribute('data-trait')) < 0) return;
       var lv = el.getAttribute('data-choice-level');
       if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
       else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }

@@ -1885,30 +1885,30 @@
   "ref": "p93–p101"
  },
  {
-  "id": "title_九劍宗師/feature/軍道之劍 D/準備招式",
+  "id": "title_九劍宗師/feature/D/準備招式",
   "name": "準備招式",
   "kind": "特性",
   "resource_id": "title_九劍宗師",
   "parent_id": "title_九劍宗師",
-  "level": "軍道之劍 D",
+  "level": "D",
   "price": null,
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "你可以準備1 + 稱號等級數量的招式應用到戰鬥中，一旦你應用了招式，在目前的遭遇中你就耗費了此招式，因此每一個你所準備的招式在一次遭遇中可以使用一次。…",
-  "ref": "p16–p17"
+  "summary": "你可以準備 3+ 稱號等級數量的招式應用到戰鬥中，一旦你應用了招式，在目前的遭遇中你就耗費了此招式，因此每一個你所準備的招式在一次遭遇中可以使用一次。…",
+  "ref": "p68–p72"
  },
  {
-  "id": "title_九劍宗師/feature/軍道之劍 D/所知架勢",
+  "id": "title_九劍宗師/feature/D/所知架勢",
   "name": "所知架勢",
   "kind": "特性",
   "resource_id": "title_九劍宗師",
   "parent_id": "title_九劍宗師",
-  "level": "軍道之劍 D",
+  "level": "D",
   "price": null,
   "acquisition": "direct",
   "prerequisite": null,
   "summary": "你選擇你所擁有的一種架勢。不像招式，架勢不會被耗費，你也不需要準備它們。所有你所知的架勢在任何時候都可以使用，你可以用一個迅捷動作來改變你目前使用的架勢。",
-  "ref": "p18"
+  "ref": "p73"
  },
  {
   "id": "title_九劍宗師/feature/D/適應性武器",
@@ -2028,32 +2028,6 @@
   "ref": "p35"
  },
  {
-  "id": "title_九劍宗師/feature/賢者之劍 D/準備招式",
-  "name": "準備招式",
-  "kind": "特性",
-  "resource_id": "title_九劍宗師",
-  "parent_id": "title_九劍宗師",
-  "level": "賢者之劍 D",
-  "price": null,
-  "acquisition": "direct",
-  "prerequisite": null,
-  "summary": "你可以準備 4+ 稱號等級數量的招式應用到戰鬥中，一旦你應用了招式，在目前的遭遇中你就耗費了此招式，因此每一個你所準備的招式在一次遭遇中可以使用一次。…",
-  "ref": "p41–p42"
- },
- {
-  "id": "title_九劍宗師/feature/賢者之劍 D/所知架勢",
-  "name": "所知架勢",
-  "kind": "特性",
-  "resource_id": "title_九劍宗師",
-  "parent_id": "title_九劍宗師",
-  "level": "賢者之劍 D",
-  "price": null,
-  "acquisition": "direct",
-  "prerequisite": null,
-  "summary": "你選擇你所擁有的一種架勢。不像招式，架勢不會被耗費，你也不需要準備它們。所有你所知的架勢在任何時候都可以使用，你可以用一個迅捷動作來改變你目前使用的架勢。",
-  "ref": "p43"
- },
- {
   "id": "title_九劍宗師/feature/D/靈活戰士",
   "name": "靈活戰士",
   "kind": "特性",
@@ -2169,32 +2143,6 @@
   "prerequisite": null,
   "summary": "你在使用所有攻擊招式時獲得相當於你感知附加成功的 DP ，並且命中後額外造成等於你 5+ 當天準備武術的流派總數的嚴重傷害，例如你準備了 6 種武術，你對敵人造成額外 11 點嚴重傷害。…",
   "ref": "p62"
- },
- {
-  "id": "title_九劍宗師/feature/天誅之劍 D/準備招式",
-  "name": "準備招式",
-  "kind": "特性",
-  "resource_id": "title_九劍宗師",
-  "parent_id": "title_九劍宗師",
-  "level": "天誅之劍 D",
-  "price": null,
-  "acquisition": "direct",
-  "prerequisite": null,
-  "summary": "你可以準備 3+ 稱號等級數量的招式應用到戰鬥中，一旦你應用了招式，在目前的遭遇中你就耗費了此招式，因此每一個你所準備的招式在一次遭遇中可以使用一次。…",
-  "ref": "p68–p72"
- },
- {
-  "id": "title_九劍宗師/feature/天誅之劍 D/所知架勢",
-  "name": "所知架勢",
-  "kind": "特性",
-  "resource_id": "title_九劍宗師",
-  "parent_id": "title_九劍宗師",
-  "level": "天誅之劍 D",
-  "price": null,
-  "acquisition": "direct",
-  "prerequisite": null,
-  "summary": "你選擇你所擁有的一種架勢。不像招式，架勢不會被耗費，你也不需要準備它們。所有你所知的架勢在任何時候都可以使用，你可以用一個迅捷動作來改變你目前使用的架勢。",
-  "ref": "p73"
  },
  {
   "id": "title_九劍宗師/feature/D/心似鋼鐵",
@@ -22044,7 +21992,7 @@
   "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": "強化前提：PC必須爲靈體生物。",
-  "summary": "這是死神四大戰技的總稱，也是真央靈術院學員的必修課程",
+  "summary": "斬拳走鬼：這是死神四大戰技的總稱，也是真央靈術院學員的必修課程，是護廷十三隊成員所必須掌握的基本技能。你從以下四項訓練中選擇一項並獲得之。…",
   "ref": "p10、p12–p17"
  },
  {
@@ -22057,7 +22005,7 @@
   "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": "強化前提：PC必須爲靈體生物。",
-  "summary": "你獲得靈感視覺。",
+  "summary": "靈絡：這是死神擁有的將靈氣視覺化來進行偵察的方法，受觀察的對象，靈氣會身邊具現化爲多條飄動的布絹。你獲得靈感視覺。",
   "ref": "p10、p18"
  },
  {
@@ -22070,7 +22018,7 @@
   "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": "強化前提：PC必須爲靈體生物。",
-  "summary": "你現在可以使用和習得相當於你稱號等級的通用靈力技能。",
+  "summary": "靈力技能：你現在可以使用和習得相當於你稱號等級的通用靈力技能。",
   "ref": "p10、p19"
  },
  {
@@ -22083,7 +22031,7 @@
   "price": "C+2000",
   "acquisition": "upgrade",
   "prerequisite": "強化前提：PC必須爲靈體生物。",
-  "summary": "根據你在D級別做出的選擇，你獲得如下提升。",
+  "summary": "斬拳走鬼：根據你在D級別做出的選擇，你獲得如下提升。",
   "ref": "p23、p24–p28"
  },
  {
@@ -22096,7 +22044,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": "強化前提：PC必須爲靈體生物。",
-  "summary": "你可以使用決心值代替力量值進行近戰攻擊檢定，這被稱之爲魂葬",
+  "summary": "刃禪修行：把斬魄刀放在腿上打坐的姿勢冥想，讓自己的思想與斬魄刀同步，從而達到與斬魄刀對話的目的，這是死神的基本修習法門之一。…",
   "ref": "p23、p29"
  },
  {
@@ -22109,7 +22057,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": "強化前提：PC必須爲靈體生物。",
-  "summary": "你獲得相當於你敏感範圍的盲感。",
+  "summary": "靈絡：你獲得相當於你敏感範圍的盲感。",
   "ref": "p23、p30"
  },
  {
@@ -22122,7 +22070,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": "強化前提：PC必須爲靈體生物。",
-  "summary": "選擇基礎冷兵器模板中的一件冷兵器以其爲藍本，你創造一柄武器",
+  "summary": "斬魄刀：斬魄刀是死神所使用的佩刀。其形狀和能力，是以死神自身的靈魂爲原型築成的。死神通過知曉賦予自己的斬魄刀的名字，通過與之進行心靈的對話而得到力量。…",
   "ref": "p34、p36–p41"
  },
  {
@@ -22135,7 +22083,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": "強化前提：PC必須爲靈體生物。",
-  "summary": "死霸裝爲死神的工作制服，是零番隊的修多羅千手丸創造發明的。",
+  "summary": "死霸裝：死霸裝爲死神的工作制服，是零番隊的修多羅千手丸創造發明的。量身定做，通體黑色，上半部分如和服，下半部分是褲腿極爲寬大的褲子或胯裙，長至腳踝並收口。…",
   "ref": "p34、p42–p48"
  },
  {
@@ -22148,7 +22096,7 @@
   "price": "A+8000",
   "acquisition": "direct",
   "prerequisite": "強化前提：PC必須爲靈體生物。",
-  "summary": "始解是斬魄刀第一階段解放形態，比正常的斬魄刀擁有更強的力量",
+  "summary": "始解：始解是斬魄刀第一階段解放形態，比正常的斬魄刀擁有更強的力量，形態發生變化。始解後的斬魄刀擁有不同的能力，始解也能使斬魄刀的能力會得到更徹底的發揮。…",
   "ref": "p52、p54–p58"
  },
  {
@@ -22161,12 +22109,12 @@
   "price": "AA+12000",
   "acquisition": "direct",
   "prerequisite": "強化前提：PC必須爲靈體生物。",
-  "summary": "這是繼斬魄刀的第一階段解放——始解之後，斬魄刀的究極解放形態",
+  "summary": "卍解：這是繼斬魄刀的第一階段解放——始解之後，斬魄刀的究極解放形態，要習得卍解必須做到斬魄刀本體的具象化以及屈服狀。…",
   "ref": "p62、p65–p71"
  },
  {
-  "id": "title_死神稱號/feature/AA/特殊欄額外獲得的1個特性原文未具名",
-  "name": "（特殊欄：額外獲得的1個特性，原文未具名）",
+  "id": "title_死神稱號/feature/AA/額外獲得的1個特性原文未具名",
+  "name": "額外獲得的1個特性（原文未具名）",
   "kind": "特性",
   "resource_id": "title_死神稱號",
   "parent_id": "title_死神稱號",
@@ -28886,94 +28834,94 @@
   "ref": "p50–p55"
  },
  {
-  "id": "title_犬神使/feature/1 級/犬神惡咒",
+  "id": "title_犬神使/feature/D/犬神惡咒",
   "name": "犬神惡咒",
   "kind": "特性",
   "resource_id": "title_犬神使",
   "parent_id": "title_犬神使",
-  "level": "1 級",
-  "price": null,
+  "level": "D",
+  "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "犬神使會受到犬神的詛咒。",
+  "summary": "犬神使會受到犬神的詛咒。若人物原本沒有妖力且不是黑暗生物，則人物成爲黑暗生物，且人物的三代之內直系後代會被詛咒，若是女性，在 15 歲後會被浮游靈附身而成爲裂口女。…",
   "ref": "p15–p18"
  },
  {
-  "id": "title_犬神使/feature/1 級/犬神操作",
+  "id": "title_犬神使/feature/D/犬神操作",
   "name": "犬神操作",
   "kind": "特性",
   "resource_id": "title_犬神使",
   "parent_id": "title_犬神使",
-  "level": "1 級",
-  "price": null,
+  "level": "D",
+  "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "人物獲得妖力池，關鍵屬性是風度＋耐力。",
+  "summary": "人物獲得妖力池，關鍵屬性是風度＋耐力。如果人物已經獲得妖力池，他的妖力池容量獲得＋ 5 的修行加值。人物可以放出犬神，數量爲犬神使技能等級的兩倍－ 1 。",
   "ref": "p19–p20"
  },
  {
-  "id": "title_犬神使/feature/1 級/追襲之犬",
+  "id": "title_犬神使/feature/D/追襲之犬",
   "name": "追襲之犬",
   "kind": "特性",
   "resource_id": "title_犬神使",
   "parent_id": "title_犬神使",
-  "level": "1 級",
-  "price": null,
+  "level": "D",
+  "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "人物可以放出犬神進行搜索和追蹤：",
+  "summary": "人物可以放出犬神進行搜索和追蹤： 搜索： 犬神使可以放出犬神進行搜索，每隻犬神都可以獨立進行搜索判定，並且每隻都加上相當於主人犬神使等級的 DP 加值。…",
   "ref": "p21–p29"
  },
  {
-  "id": "title_犬神使/feature/2 級/警戒之犬",
+  "id": "title_犬神使/feature/C/警戒之犬",
   "name": "警戒之犬",
   "kind": "特性",
   "resource_id": "title_犬神使",
   "parent_id": "title_犬神使",
-  "level": "2 級",
-  "price": null,
+  "level": "C",
+  "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "人物放出的犬神可以起到警戒的作用。",
+  "summary": "人物放出的犬神可以起到警戒的作用。…",
   "ref": "p31–p38"
  },
  {
-  "id": "title_犬神使/feature/3 級/詛咒之犬",
+  "id": "title_犬神使/feature/B/詛咒之犬",
   "name": "詛咒之犬",
   "kind": "特性",
   "resource_id": "title_犬神使",
   "parent_id": "title_犬神使",
-  "level": "3 級",
-  "price": null,
+  "level": "B",
+  "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "人物放出的犬神具有攻擊性",
+  "summary": "人物放出的犬神具有攻擊性，可以附身人體來具現你的惡意，或附身於武器上。除非你擁有攻擊附身狀態下靈體的能力，否則若想攻擊附身或附喪狀態下的犬神，只會傷害到其附着的人或物體。…",
   "ref": "p40–p52"
  },
  {
-  "id": "title_犬神使/feature/4 級/撕咬之犬",
+  "id": "title_犬神使/feature/A/撕咬之犬",
   "name": "撕咬之犬",
   "kind": "特性",
   "resource_id": "title_犬神使",
   "parent_id": "title_犬神使",
-  "level": "4 級",
-  "price": null,
+  "level": "A",
+  "price": "A+8000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "人物放出的犬神可以暫時物質化，作爲你的武器來使用。",
+  "summary": "人物放出的犬神可以暫時物質化，作爲你的武器來使用。在擊中敵人時進行可怕的撕咬。你可以投擲一隻犬神，這視爲一次重投擲武器攻擊，武器傷害值爲你的犬神使等級，視爲魔法幽冥黑暗武器。…",
   "ref": "p54–p57"
  },
  {
-  "id": "title_犬神使/feature/5 級/僕役惡犬",
+  "id": "title_犬神使/feature/S/僕役惡犬",
   "name": "僕役惡犬",
   "kind": "特性",
   "resource_id": "title_犬神使",
   "parent_id": "title_犬神使",
-  "level": "5 級",
-  "price": null,
+  "level": "S",
+  "price": "S+16000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "人物可以將一隻犬神變化爲妖怪，作爲自己的僕役。",
+  "summary": "人物可以將一隻犬神變化爲妖怪，作爲自己的僕役。通過一個 1 小時的儀式，並付出“妖力池容量永久減少 5 點”作爲代價，你可以將一隻犬神變成妖怪。…",
   "ref": "p59–p62"
  },
  {

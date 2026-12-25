@@ -90,6 +90,12 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
 .opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
 .opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.branch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px;font-size:.9rem}
+.bb-label{color:var(--muted)}
+.bb-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.bb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -111,8 +117,9 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <tr><td>野外獵者</td><td>通用D；增強系D、C</td><td>通用C；增強系B；恢復系D</td><td>與元素信徒、元素醫者互斥，三路線 3 選 1，選定後不得變更</td></tr>
 <tr><td>元素醫者</td><td>通用D；恢復系D、C</td><td>通用C；恢復系B；元素系D</td><td>與元素信徒、野外獵者互斥，三路線 3 選 1，選定後不得變更</td></tr>
 </tbody></table></div></section>
-<section id="s2" id="sec-3842141556657846806" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card">
+<div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="元素信徒" onclick="setBranch(this.dataset.b)">元素信徒</button><button type="button" class="bb-btn" data-b="野外獵者" onclick="setBranch(this.dataset.b)">野外獵者</button><button type="button" class="bb-btn" data-b="元素醫者" onclick="setBranch(this.dataset.b)">元素醫者</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
+<section id="s2" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -146,7 +153,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <p class="special"><b>特殊：</b>無</p>
 <div class="lv-text"><p>作爲一個薩滿的受苦或者說崇高的旅途開始了，現在你必須學習如何與元素進行溝通請求對方的幫助，以及滿足元素的要求。但在他們看來你現在還是太弱了。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="元素信徒">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級路線</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -168,7 +175,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>相對於其他兩個分支來說崇尚遠程使用傷害性的元素力量讓敵人被轟殺在近戰範圍外，同時也是唯一一個分支裏面較爲擅長風元素操縱的分支</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="野外獵者">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級路線</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -184,7 +191,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>擅長於使用近戰武器附着元素的力量，幫助自己殺敵並且召喚出幫手進行戰鬥的輔助和殺敵。在三個分支中屬於在近身格鬥的派系</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="元素醫者">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級路線</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -200,7 +207,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>最爲擅長使用水元素和土元素的溫柔流派，對於殺敵幾乎沒有任何的研究。專精於給予傷者保護和治療以及如何安撫亡魂，其他兩個分支都是暴力戰鬥的流派這種大任就自然的落到了他們身上</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -222,7 +229,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <p class="special"><b>特殊：</b>無</p>
 <div class="lv-text"><p>現在作爲一個薩滿祭司，你已經是個合格的成員。能夠擔任村莊或者小鎮的主祭來祈求一下風調雨順一切正常。但是如果小鎮裏還有一些亂來的傢伙你還要負責給他們擦屁股，當然你現在可是小鎮上最不可缺的人咯！</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="元素信徒">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級路線</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -244,7 +251,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>至少在不瞭解薩滿的人嚴重你開始充滿着威嚴，身上環繞着閃電的力量！抬手就是一發閃電箭轟過去隨後召喚出其他的元素繼續轟炸，同時你似乎也成爲了擦屁股好手哪裏的元素被惹怒了你還得屁顛屁顛的跑過去安撫。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="野外獵者">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級路線</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -260,7 +267,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>合格的戰場生存者，近戰最爲擅長操縱着元素的力量進行對方很難應付的特殊效果攻擊，同時稍稍的會一些治療法術和遠程法術。不過說到這個流派最爲擅長的就是你可以給自己和盟友的武器附上元素之力！</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="元素醫者">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級路線</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -890,15 +897,25 @@ function copyCard(btn){
   var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
   var OPT = null;
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
-  if (!OPT) return;
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.setBranch = function(b){
+    document.querySelectorAll('.level-card').forEach(function(card){
+      var b0 = card.getAttribute('data-branch') || '';
+      card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
+    });
+    document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
+    var st = document.getElementById('branch-status');
+    if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
+  };
+  if (!OPT) return;
   window.applyChoice = function(){
     var ids = [];
     document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
     var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    var targets = OPT.traits || ['呼吸法'];
     document.querySelectorAll('.tb-choice').forEach(function(el){
-      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      if (targets.indexOf(el.getAttribute('data-trait')) < 0) return;
       var lv = el.getAttribute('data-choice-level');
       if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
       else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }

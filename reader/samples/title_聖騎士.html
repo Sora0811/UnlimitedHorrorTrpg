@@ -90,6 +90,12 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
 .opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
 .opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.branch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px;font-size:.9rem}
+.bb-label{color:var(--muted)}
+.bb-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.bb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -101,14 +107,15 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <nav class="toc"><a href="#s0">虔誠</a> <a href="#s1">全頁限制</a> <a href="#s2">主體等級</a> <a href="#s4">騎士道路線矩陣</a> <a href="#s5">技能樹總則</a> <a href="#s6">通用技能樹</a> <a href="#s7">守護系技能樹</a> <a href="#s8">祝福系技能樹</a> <a href="#s9">狂熱系技能樹</a></nav>
 <section id="s0" class="block"><h2>虔誠</h2><div class="prose"><p>聖騎士虔誠的程度決定了他能夠獲得多少程度的力量。</p><p>當獲得 D 級聖騎士稱號時，自動獲得“虔誠”點數。</p><p>“虔誠”被視爲一種特殊的能量，但它不是一種能量池，也無法被專長或能力所強化。</p><p>消耗“虔誠”來獲取力量指揮消耗掉虔誠的信仰所帶來的力量，而非指人物的信仰不再虔誠。</p><p>當聖騎士進入一部新的影片時，他可以自由支配的虔誠點數等於他的訓練等級。</p><p>虔誠點數不會自然恢復，但聖騎士可以通過以下方式恢復他的虔誠點數：</p><p>人物額外獲得一種美德，並且因美德而恢復意志力時，可以改爲獲得一點虔誠。</p><p>當人物成功的勸使一名異教徒皈依時，可以獲得一點虔誠。</p><p>當人物完成一項和宗教相關的任務時，可以獲得一點虔誠。</p><p>若人物花費至少六小時時間研究宗教典籍，或者聆聽聖人的教誨，可以酌量獲得一到六點虔誠。</p><p>每天一次，花費一整個小時時間進行冥想、祈禱、懺悔或聆聽他人的懺悔，可以獲得每訓練等級一點虔誠。</p><p>每部影片一次，當人物接觸到任何基督教承認的聖物時，可以通過一個長達一小時的祈禱儀式而將虔誠補充到上限。根據背景世界不同，教義相似的宗教所認可的聖物亦可用於祈禱。</p><p>聖騎士所能保有的虔誠點數，不能超過他的決心值，外加每個訓練等級 3 點。</p></div></section>
 <section id="s1" class="block"><h2>全頁限制</h2><div class="prose"><p>擁有聖騎士稱號的人物不可選擇除基督教以外的信仰導向能力，若之前已選擇，則會立刻失去這些能力。同時人物也不能是黑暗生物，或者修習黑暗性質的能量和技能。聖騎士具有堅定的信仰，他在對抗任何可能改變他信仰的能力時獲得一個附加成功，但若聖騎士變更了他的信仰，他將永遠失去且不能再次獲得聖騎士訓練。聖騎士總是被視爲光明生物。</p></div></section>
-<section id="s2" id="sec-3842141556657846806" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card">
+<div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="皇冠雄獅" onclick="setBranch(this.dataset.b)">皇冠雄獅</button><button type="button" class="bb-btn" data-b="薔薇十字" onclick="setBranch(this.dataset.b)">薔薇十字</button><button type="button" class="bb-btn" data-b="白銀之手" onclick="setBranch(this.dataset.b)">白銀之手</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
+<section id="s2" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-text"><p>一名聖騎士需要選擇他的騎士道。在獲得聖騎士訓練時，他必須在三條路線中選擇一條，不得變更。他所選擇的騎士道同時也會影響到他的技能樹。</p><p>玩家獲得你優勢技能樹下的一個 C 級技能，或者一個 D 級通用技能</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="皇冠雄獅">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級・皇冠雄獅</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -122,7 +129,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="薔薇十字">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級・薔薇十字</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -136,7 +143,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="白銀之手">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級・白銀之手</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -150,7 +157,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -164,7 +171,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>根據所選擇的道路不同，聖騎士的能力獲得不同的提升。</p><p>玩家獲得你優勢技能樹下的一個 B 級技能，或者一個 C 級通用技能</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="皇冠雄獅">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級・皇冠雄獅</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -178,7 +185,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="薔薇十字">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級・薔薇十字</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -192,7 +199,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="白銀之手">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級・白銀之手</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -206,7 +213,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="price">B+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -220,7 +227,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>根據所選擇的道路不同，聖騎士的能力獲得不同的提升。</p><p>玩家獲得你優勢技能樹下的一個 A 級技能，或者一個 B 級通用技能</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="皇冠雄獅">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">B 級・皇冠雄獅</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -234,7 +241,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="薔薇十字">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">B 級・薔薇十字</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -248,7 +255,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="白銀之手">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">B 級・白銀之手</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -262,7 +269,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="price">A+8000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -276,7 +283,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>根據所選擇的道路不同，聖騎士的能力獲得不同的提升。</p><p>玩家獲得你優勢技能樹下的一個 AA 級技能，或者一個 A 級通用技能</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="皇冠雄獅">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">A 級・皇冠雄獅</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -290,7 +297,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="薔薇十字">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">A 級・薔薇十字</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -304,7 +311,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="白銀之手">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">A 級・白銀之手</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -318,7 +325,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">AA</span>
 <span class="price">AA+12000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -332,7 +339,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>根據所選擇的道路不同，聖騎士的能力獲得不同的提升。</p><p>玩家獲得一個滿足前提條件的 AA 級技能</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="皇冠雄獅">
 <div class="lv-head"><span class="lv-badge">AA</span>
 <span class="lv-label">AA 級・皇冠雄獅</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -346,7 +353,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="薔薇十字">
 <div class="lv-head"><span class="lv-badge">AA</span>
 <span class="lv-label">AA 級・薔薇十字</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -360,7 +367,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="白銀之手">
 <div class="lv-head"><span class="lv-badge">AA</span>
 <span class="lv-label">AA 級・白銀之手</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -680,15 +687,25 @@ function copyCard(btn){
   var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
   var OPT = null;
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
-  if (!OPT) return;
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.setBranch = function(b){
+    document.querySelectorAll('.level-card').forEach(function(card){
+      var b0 = card.getAttribute('data-branch') || '';
+      card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
+    });
+    document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
+    var st = document.getElementById('branch-status');
+    if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
+  };
+  if (!OPT) return;
   window.applyChoice = function(){
     var ids = [];
     document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
     var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    var targets = OPT.traits || ['呼吸法'];
     document.querySelectorAll('.tb-choice').forEach(function(el){
-      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      if (targets.indexOf(el.getAttribute('data-trait')) < 0) return;
       var lv = el.getAttribute('data-choice-level');
       if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
       else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }

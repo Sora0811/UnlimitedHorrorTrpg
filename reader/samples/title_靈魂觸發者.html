@@ -90,6 +90,12 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
 .opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
 .opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.branch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px;font-size:.9rem}
+.bb-label{color:var(--muted)}
+.bb-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.bb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -132,15 +138,16 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <label class="opt-choice"><input type="radio" name="uhtrpg-option" value="戰斧" onchange="applyChoice()"> 戰斧</label>
 <button class="opt-clear" type="button" onclick="clearChoice()">清除選擇（全部）</button>
 </div><div class="opt-status" id="opt-status">目前顯示：全部（自由預覽）</div></section>
-<section id="s4" id="sec-3842141556657846806" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card">
+<div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="刀鋒" onclick="setBranch(this.dataset.b)">刀鋒</button><button type="button" class="bb-btn" data-b="戰刀" onclick="setBranch(this.dataset.b)">戰刀</button><button type="button" class="bb-btn" data-b="撞針" onclick="setBranch(this.dataset.b)">撞針</button><button type="button" class="bb-btn" data-b="權杖" onclick="setBranch(this.dataset.b)">權杖</button><button type="button" class="bb-btn" data-b="加農" onclick="setBranch(this.dataset.b)">加農</button><button type="button" class="bb-btn" data-b="大鐮" onclick="setBranch(this.dataset.b)">大鐮</button><button type="button" class="bb-btn" data-b="戰斧" onclick="setBranch(this.dataset.b)">戰斧</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
+<section id="s4" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：魂力</span></div>
 <div class="lv-text"><p>你獲得特殊的能量池：魂力，魂力的上限爲決心 *2+5/ 稱號等級，並且可以 1:1 的轉化爲電力。每天自動回覆等同上限的魂力，均攤到每一個小時，每進行一個小時的休息可進行一次魂力主要屬性的檢定並回復對應數值的魂力。</p><p>你需從以下幾個魂力風格中選擇一個獲得，選擇之後不可更改，之後的每一級都只能選擇這個風格。你獲得對應風格的一個 D 級標準魂力武器。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="刀鋒">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -155,7 +162,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="戰刀">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -170,7 +177,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="撞針">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -185,7 +192,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="權杖">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -200,7 +207,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="加農">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -215,7 +222,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="大鐮">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -230,7 +237,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="戰斧">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -245,13 +252,13 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-text"><p>根據你選擇的風格，你的標準魂力武器提升至 C 級，並且你對應獲得以下特性：</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="刀鋒">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -266,7 +273,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="戰刀">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -281,7 +288,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="撞針">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -296,7 +303,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="權杖">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -311,7 +318,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="加農">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -326,7 +333,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="大鐮">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -341,7 +348,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="戰斧">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -356,13 +363,13 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="price">B+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-text"><p>根據你選擇的風格，你的標準魂力武器提升至 B 級，並且你對應獲得以下特性：</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="刀鋒">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">B 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -377,7 +384,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="戰刀">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">B 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -392,7 +399,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="撞針">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">B 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -407,7 +414,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="權杖">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">B 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -422,7 +429,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="加農">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">B 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -437,7 +444,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="大鐮">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">B 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -452,7 +459,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="戰斧">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">B 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -467,13 +474,13 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="price">A+8000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-text"><p>根據你選擇的風格，你的標準魂力武器提升至 A 級，並且你對應獲得以下特性：</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="刀鋒">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">A 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -488,7 +495,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="戰刀">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">A 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -503,7 +510,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="撞針">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">A 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -518,7 +525,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="權杖">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">A 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -533,7 +540,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="加農">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">A 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -548,7 +555,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="大鐮">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">A 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -563,7 +570,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="戰斧">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">A 級風格</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -1221,7 +1228,7 @@ OVER LOAD：在你還有戰鬥能力的情況下，若受此效果影響的單�
 </div>
 </div>
 </section>
-<footer><span>來源：資源/稱號/戰士類/靈魂觸發者</span><span>UHTRPG 資源資料 v1</span></footer>
+<footer><span>來源：</span><span>UHTRPG 資源資料 v1</span></footer>
 </main><div id="toast" class="toast"></div>
 <script>
 function copyCard(btn){
@@ -1239,15 +1246,25 @@ function copyCard(btn){
   var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
   var OPT = null;
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
-  if (!OPT) return;
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.setBranch = function(b){
+    document.querySelectorAll('.level-card').forEach(function(card){
+      var b0 = card.getAttribute('data-branch') || '';
+      card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
+    });
+    document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
+    var st = document.getElementById('branch-status');
+    if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
+  };
+  if (!OPT) return;
   window.applyChoice = function(){
     var ids = [];
     document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
     var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    var targets = OPT.traits || ['呼吸法'];
     document.querySelectorAll('.tb-choice').forEach(function(el){
-      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      if (targets.indexOf(el.getAttribute('data-trait')) < 0) return;
       var lv = el.getAttribute('data-choice-level');
       if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
       else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }

@@ -90,6 +90,12 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
 .opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
 .opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.branch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px;font-size:.9rem}
+.bb-label{color:var(--muted)}
+.bb-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.bb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -99,8 +105,8 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>擒抱檢定你無法因爲你的體積使對方獲得任何減值。但是對方可以。</p><p>### C 級： C+1500</p><p>#### 結界術 - 滅</p><p>使用時間：標準動作，若爲持咒狀態，則動作下降爲移動動作</p><p>消耗：3</p><p>單手結印，念出一個字“滅”，對你選擇的一個你所釋放的結界中一切目標造成物理傷害（包括靈體或虛體），你只能對被你關在結界裏的目標造成傷害，即使該結界僅困住該目標的一部分，你也可以且只能對結界內的這部分造成傷害。</p><p>進行一次施法骰檢定，以此檢定成功數對該目標造成傷害，強韌減免，但由於其被結界之力削弱，所以此檢定減少你結界師稱號等級的成功數。</p><p>增幅：額外增加 1 點消耗，則額外多選擇一個你所釋放的結界，對該結界內中一切目標造成物理傷害。</p><p>增幅：當你的結界師等級到達 B 級時，額外增加 3 點消耗，所有傷害變爲力場傷害。</p><p>#### 結 - 絕界</p><p>使用時間：標準動作</p><p>消耗：3</p><p>結界的最高領域，顏色爲紫色加渾沌，屬於極黑暗的空間，觸碰到的東西將被結界之力撕碎並吸收進異界，是以保護自己爲目標的結界術。</p><p>你只能在自己身上釋放絕界，在你釋放絕界後，你需要進行一次施法骰檢定，記錄該成功數。</p><p>一切以你爲目標的技能 / 法術 / 攻擊的攻擊成功數或施法骰成功數等需要進行檢定來確定造成效果的檢定都會減少你的這次施法骰成功數點的 DP 數，若該效果無需進行任何檢定即可造成效果，則其需要以意志力進行檢定，獲得等額的減值，若沒有任何一個成功，則其效果對你無效，每次阻擋皆無論成功失敗都會累積 1 點靈感疲勞。</p><p>同時所有你身邊 5 米範圍內的目標和物品每輪都會受到你決心附加成功數 + 神祕學附加成功點力場傷害（無視敵我）。並且你獲得飛行能力，飛行機動性爲完美，飛行速度爲你的基礎速度。</p><p>### B 級： B+3000</p><p>結 - 擬態</p><p>消耗：5</p><p>對目標施展一個結界，並且使結界的外表變得與周圍的環境一樣，同時隱藏的氣味，熱感，重力等可偵察因素。你進行一個施法檢定，成功數必須大於目標的體積纔可對目標施展本法術，成功後目標視爲隱身狀態，在判定其反偵測等級時等於你的稱號等級。</p><p>結界術 - 御</p><p>使用時間：標準動作</p><p>消耗：5</p><p>持續時間：24 小時</p><p>結界師用來保護自己可以在異界生存的結界術，在你身軀外側製造一層貼身的結界，使你自身獲得【三防】特性，外界的任何氣息、光線、輻射，真空，高壓等因素都會被該結界轉換成適宜你生存的情況。但是這並不意味着你可以無視宇宙的無重力環境以及水中的糾纏等環境因素。</p><p>當該法術持續時間結束時，你可以花費一個自由動作花費 3 點消耗，延長法術 24 小時。</p><p>增幅：你施展本法術時，目標可以不爲自身，若如此你需要額外花費 3 點消耗，使一個目標獲得結界術 - 御的效果。</p><p>### A 級： A+6000</p></div></section>
-<section id="s1" id="sec-3842141556657846806" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card">
+<section id="s1" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">結界師基礎</span>
 <span class="price">D+1000</span>
@@ -115,7 +121,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">結界師進階</span>
 <span class="price">C+2000</span>
@@ -136,7 +142,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">結界師精通</span>
 <span class="price">B+4000</span>
@@ -163,7 +169,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">結界師傳承</span>
 <span class="price">A+8000</span>
@@ -258,15 +264,25 @@ function copyCard(btn){
   var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
   var OPT = null;
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
-  if (!OPT) return;
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.setBranch = function(b){
+    document.querySelectorAll('.level-card').forEach(function(card){
+      var b0 = card.getAttribute('data-branch') || '';
+      card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
+    });
+    document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
+    var st = document.getElementById('branch-status');
+    if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
+  };
+  if (!OPT) return;
   window.applyChoice = function(){
     var ids = [];
     document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
     var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    var targets = OPT.traits || ['呼吸法'];
     document.querySelectorAll('.tb-choice').forEach(function(el){
-      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      if (targets.indexOf(el.getAttribute('data-trait')) < 0) return;
       var lv = el.getAttribute('data-choice-level');
       if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
       else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }

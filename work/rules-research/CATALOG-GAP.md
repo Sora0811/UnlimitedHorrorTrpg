@@ -202,3 +202,14 @@
 
 - 稱號 QA（205 條節錄全文、19 檔未對上、九劍同名特性、options 非等級鍵）。
 - 改造 176（無 REG，需新轉換；先看 2 個樣張機裝體／太陽階梯的格式是否能重用）。
+
+### 6.1 QA 人工審核回執套用（2026-12-26）
+
+- 依 `D:\Codex\2026-12-26\new-chat\JSON-QA-ISSUES-v2.md`（Sora 回執）套用 Q01–Q05：
+  - 犬神使：主體 D～S 對應第 1～5 級、7 特性全文回原文（犬神惡咒 231 字）、5 級＝S 同項僅計一次。
+  - 死神稱號：斬拳走鬼訓練拆斬／拳／走／鬼四分支（options，D/C 對應提升）；移除 S 佔位列（S+16000）；AA 作第 5 級保留，卍解與額外 1 個特性分列並列；特性全文補自原文 txt。
+  - 九劍宗師：三分支分列＋分支切換列；D 級六項同名特性改以 (branch, level, name) 對應；各級 gift（贈送）／pick（擇招）分列。
+  - 欺詐師（Q06）：否決原提案，維持原狀。
+- renderer：options.traits、branch-aware featmap、分支切換列、pick/gift；validator：pick/gift 可免 special。
+- 記錄：`work/rules-research/QA-RULINGS-2026-12-26-APPLIED.md`；工具 `build/apply_qa_rulings_2026_12_26.py`。
+- 驗證：196 檔 PASS；重渲染 197 頁；item 3,778 張。

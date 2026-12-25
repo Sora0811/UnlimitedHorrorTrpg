@@ -90,6 +90,12 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
 .opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
 .opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.branch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px;font-size:.9rem}
+.bb-label{color:var(--muted)}
+.bb-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.bb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -112,15 +118,15 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <label class="opt-choice"><input type="radio" name="uhtrpg-option" value="幻影" onchange="applyChoice()"> 幻影</label>
 <button class="opt-clear" type="button" onclick="clearChoice()">清除選擇（全部）</button>
 </div><div class="opt-status" id="opt-status">目前顯示：全部（自由預覽）</div></section>
-<section id="s0" id="sec-3842141556657846806" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card">
+<section id="s0" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：魔力池</span></div>
 <div class="lv-text"><p>上一刻還在揮舞手中的大劍，然而下一刻就拔出不知藏在哪裏的雙槍開始傾瀉子彈。對於擅長使用多種方式戰鬥的狩魔獵人來說，快速切換武器只能算是基礎中的基礎。狩魔獵人獲得專長：即時備戰。同時，如果他在敏捷和相關技能上各擁有一個附加成功，那麼他可以以自由動作更換手上的武器。</p><p>同時，你獲得魔力池。並且你可以學習通用法術，計算你施法者等級時，按照你的狩魔獵人等級計算。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -146,7 +152,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>狩魔獵人在戰場上總是漫不經心的，因爲他們面臨過太多次死亡，所以一個狩魔獵人的閃避防禦總是受到 -2 減值。但無限接近死亡的本能讓他們能夠輕易的掌控周遭戰場的情況。他獲得技能『心眼·真』和『心眼·僞』。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="price">B+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -160,7 +166,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>對狩魔獵人來說，比起使用蠻力戰鬥，還是巧妙的利用技巧獲勝來的更爲得心應手。</p><p>此時狩魔獵人可以將感知上的附加成功數也加入到心眼·真的好處中，同時將沉着上的附加成功數加入到心眼·僞的好處中。</p><p>狩魔獵人可以將他在智力上的附加成功數加到他的攻擊、擒抱、衝撞和拌摔的檢定 DP 中。若進行擊落武器的檢定，則加值加倍。</p><p>若他使用敏捷替代力量進行近戰攻擊判定，那麼他可以將智力值作爲洞察加值加到判定上，但上限爲每訓練等級 2 點。</p><p>狩魔獵人可以將智力的附加成功數作爲洞察加值加到防禦上。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="price">A+8000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -174,7 +180,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>你能夠注意到對手最微小的空門和破綻，彷彿整場戰鬥都處於你的掌控之下。</p><p>你在攻擊措手不及的目標時，可以造成等於你在智力上附加成功數的額外傷害。</p><p>與你戰鬥的目標，其基礎防禦降低等於你智力值的數值，但若被降低到 0 或 0 以下，那麼他在和你戰鬥時視爲措手不及。</p><p>你在智力上的每個附加成功允許你的攻擊忽略目標一點基礎防禦，優先扣除附加成功。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">AA</span>
 <span class="price">AA+12000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -490,7 +496,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </section>
-<footer><span>來源：資源/稱號/施法類/狩魔獵人</span><span>UHTRPG 資源資料 v1</span></footer>
+<footer><span>來源：</span><span>UHTRPG 資源資料 v1</span></footer>
 </main><div id="toast" class="toast"></div>
 <script>
 function copyCard(btn){
@@ -508,15 +514,25 @@ function copyCard(btn){
   var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
   var OPT = null;
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
-  if (!OPT) return;
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.setBranch = function(b){
+    document.querySelectorAll('.level-card').forEach(function(card){
+      var b0 = card.getAttribute('data-branch') || '';
+      card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
+    });
+    document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
+    var st = document.getElementById('branch-status');
+    if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
+  };
+  if (!OPT) return;
   window.applyChoice = function(){
     var ids = [];
     document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
     var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    var targets = OPT.traits || ['呼吸法'];
     document.querySelectorAll('.tb-choice').forEach(function(el){
-      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      if (targets.indexOf(el.getAttribute('data-trait')) < 0) return;
       var lv = el.getAttribute('data-choice-level');
       if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
       else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }

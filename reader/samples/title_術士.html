@@ -90,6 +90,12 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
 .opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
 .opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.branch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px;font-size:.9rem}
+.bb-label{color:var(--muted)}
+.bb-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.bb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -111,22 +117,23 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <label class="opt-choice"><input type="radio" name="uhtrpg-option" value="毀滅系" onchange="applyChoice()"> 毀滅系</label>
 <button class="opt-clear" type="button" onclick="clearChoice()">清除選擇（全部）</button>
 </div><div class="opt-status" id="opt-status">目前顯示：全部（自由預覽）</div></section>
-<section id="s2" id="sec-3842141556657846806" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card">
+<div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="痛苦系" onclick="setBranch(this.dataset.b)">痛苦系</button><button type="button" class="bb-btn" data-b="惡魔系" onclick="setBranch(this.dataset.b)">惡魔系</button><button type="button" class="bb-btn" data-b="毀滅系" onclick="setBranch(this.dataset.b)">毀滅系</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
+<section id="s2" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：D級術士技能樹</span></div>
 <div class="lv-text"><p>在獲得稱號的同時，你開啓了術士的 D 級技能樹，並且你必須選擇痛苦，惡魔，毀滅天賦中的一種，選擇後不可更改。並獲得該天賦中的一個 D 級法術。</p><p>同時，你還可以召喚惡魔爲自己效力， D 級時只能召喚到小鬼，隨着血統等級的提升，每等級可以召喚到更強大的惡魔 (C 級時可以得到魅魔或者虛空行者中的一個 ,B 級時可以獲得地獄犬或地獄火中的一個 ,A 級時獲得惡魔守衛和末日守衛中的一個 ) 。</p><p>從獲得了稱號起，你被視爲黑暗生物。</p><p>購買本稱號後你可以購買通用法術，你的施法者等級等於你的稱號等級。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：C級術士技能樹</span></div>
 <div class="lv-text"><p>隨着惡魔之力的增強，對自身的天賦有了更深的理解。你開啓了術士的 C 級技能樹，並獲得該天賦中的一個 C 級法術</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="痛苦系">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級・痛苦系</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -140,7 +147,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="惡魔系">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級・惡魔系</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -154,7 +161,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="毀滅系">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級・毀滅系</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -168,14 +175,14 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="price">B+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：B級術士技能樹</span></div>
 <div class="lv-text"><p>隨着惡魔之力的增強，對自身的天賦有了更加透徹的理解。你開啓了術士的 B 級技能樹，並獲得該天賦中的一個 B 級法術</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="痛苦系">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">B 級・痛苦系</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -189,7 +196,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="惡魔系">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">B 級・惡魔系</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -203,7 +210,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="毀滅系">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">B 級・毀滅系</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -217,14 +224,14 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="price">A+8000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：A級術士技能樹</span></div>
 <div class="lv-text"><p>自身幾乎已經成爲惡魔的存在，可以自由發揮惡魔的天賦 . 你開啓了術士的 A 級技能樹，並獲得該天賦中的一個 A 級法術</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="痛苦系">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">A 級・痛苦系</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -238,7 +245,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="惡魔系">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">A 級・惡魔系</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -252,7 +259,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="毀滅系">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">A 級・毀滅系</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -266,13 +273,13 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">AA</span>
 <span class="price">AA+12000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-text"><p>成爲惡魔的存在，自由使用惡魔的天賦 .</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="痛苦系">
 <div class="lv-head"><span class="lv-badge">AA</span>
 <span class="lv-label">AA 級・痛苦系</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -286,7 +293,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="惡魔系">
 <div class="lv-head"><span class="lv-badge">AA</span>
 <span class="lv-label">AA 級・惡魔系</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -300,7 +307,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 </div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="毀滅系">
 <div class="lv-head"><span class="lv-badge">AA</span>
 <span class="lv-label">AA 級・毀滅系</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -826,7 +833,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <article class="feature"><h3>狂戰之斧「培爾賽爾」<span class="rank">裝備</span><span class="ref">p241–p242</span></h3><div class="ftext"><p>狂戰之斧“培爾賽爾”</p><p>這把陳舊的雙刃戰斧在鋒刃上有無數裂口和捲曲，彷彿已經無法再次被使用一般。但是一旦握上它的握柄，就能感覺到這把戰斧仍然在渴求着在戰鬥中痛飲鮮血。無論是誰，只要握上它就會成爲一部殺人機器這是一把基礎屬性爲傷害 6L ，破魔 6 ， 9 加骰，力量需求 7 ，白刃需求 5 ，體積 4 的巨斧，擁有魔法、幽冥特性。只要使用者的雙手沒有放開斧柄，那麼他就能獲得 2 點快速醫療，若持用者已經具有其他形式的快速醫療，則改爲每輪額外回覆 1 點生命。使用者的攻擊檢定承受 -6DP 的減值和 +3 自動成功的加值，並且獲得“順勢斬”專長，如果人物已經擁有或之後習得了此專長，則不會因攻擊多個目標承受減值。另外，當培爾賽爾的使用者成功的以近戰攻擊殺死一個單位時，他可以消耗一個移動動作並對視線範圍內的另一個目標發動一次不附帶任何技能和能量的普通近戰攻擊（不可累加）。</p></div></article>
 <article class="feature"><h3>盔甲<span class="rank">裝備</span><span class="ref">p243–p244</span></h3><div class="ftext"><p>盔甲：</p><p>這是惡魔守衛在戰場上殺死一個惡魔領主獲得的一件充滿了魔力的盔甲，由於穿戴時間的久遠這身盔甲幾乎已經和惡魔守衛和爲一體，使惡魔守衛獲得防彈，防能量， 8/8 ， DR4/- ，在防禦上獲得 +2 自動成功，使惡魔守衛的天防增加 6 。力量加 4 ，感知加 2 的內在加值。</p></div></article>
 </div></section>
-<footer><span>來源：資源/稱號/黑暗類/術士</span><span>UHTRPG 資源資料 v1</span></footer>
+<footer><span>來源：</span><span>UHTRPG 資源資料 v1</span></footer>
 </main><div id="toast" class="toast"></div>
 <script>
 function copyCard(btn){
@@ -844,15 +851,25 @@ function copyCard(btn){
   var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
   var OPT = null;
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
-  if (!OPT) return;
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.setBranch = function(b){
+    document.querySelectorAll('.level-card').forEach(function(card){
+      var b0 = card.getAttribute('data-branch') || '';
+      card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
+    });
+    document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
+    var st = document.getElementById('branch-status');
+    if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
+  };
+  if (!OPT) return;
   window.applyChoice = function(){
     var ids = [];
     document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
     var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    var targets = OPT.traits || ['呼吸法'];
     document.querySelectorAll('.tb-choice').forEach(function(el){
-      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      if (targets.indexOf(el.getAttribute('data-trait')) < 0) return;
       var lv = el.getAttribute('data-choice-level');
       if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
       else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }

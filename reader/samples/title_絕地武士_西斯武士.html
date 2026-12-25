@@ -90,6 +90,12 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
 .opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
 .opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.branch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px;font-size:.9rem}
+.bb-label{color:var(--muted)}
+.bb-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.bb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -124,8 +130,8 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <label class="opt-choice"><input type="radio" name="uhtrpg-option" value="dark" onchange="applyChoice()"> 黑暗原力</label>
 <button class="opt-clear" type="button" onclick="clearChoice()">清除選擇（全部）</button>
 </div><div class="opt-status" id="opt-status">目前顯示：全部（自由預覽）</div></section>
-<section id="s8" id="sec-3842141556657846806" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card">
+<section id="s8" id="sec-2977898478656225027" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">絕地幼童</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -158,7 +164,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>相當於剛剛摸索到原力之門的人，信仰還不夠堅強，能力也不夠強大。剛剛購買本稱號的角色就是本等級，在判斷本稱號等級與稱號等級上視爲 D 級。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">絕地學徒</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -191,7 +197,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>相當於已經熟練掌握了原力的使用技巧，他們在道德和心靈上也趨於成熟。當你習得原力三個派系的第一層光明原力能力，或者任意一個原力派系掌握到第二層原力能力時自動升級到本階段，在判斷本稱號等級時視爲 C 級。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">絕地武士</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -224,7 +230,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>相當於正規的絕地武士，對原力的使用得心應手。當你習得至少三個第二層光明原力能力，或者任意一個原力派系掌握到第三層原力能力時自動升級到本階段，在判斷本稱號等級時視爲 B 級。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">絕地大師</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -257,7 +263,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </div>
 <div class="lv-text"><p>在肉體和心靈上都趨與完美，幾乎和原力融爲一體。當你習得三個第三層光明原力能力時自動升級到本階段，在判斷本稱號等級時視爲 A 級。</p></div>
 </article>
-<article class="level-card">
+<article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">S</span>
 <span class="lv-label">絕地宗師</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
@@ -587,7 +593,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <article class="feature"><h3>雙頭光劍（左邊 -Hurikane 水晶）<span class="rank">裝備</span><span class="ref">p554–p565</span></h3><div class="ftext"><p>本質：特異本質</p><p>價格：C+1500</p><p>分類：長劍</p><p>前提：絕地武士 / 西斯武士</p><p>武器基本屬性：武器傷害 10L ，破甲 6 ，【 9 加骰】</p><p>武器特殊屬性：【能量武器】</p><p>原力武器</p><p>使用者可以使用敏捷作爲相關屬性。使用本武器進行攻擊時，無視持有者絕地等級以下非傳奇物品的物體硬度，並且該攻擊無視由非【神兵】物品或支線等級在持有者絕地等級以下的能力帶來的盔甲防禦和盾牌防禦，以及血統，改造，瞳術三種全部支線等級爲持有者絕地等級以下的生物所具有的天生防禦。除非使用另一把光劍或者【神兵】進行格擋，否則格擋防禦在對抗光劍的攻擊時，只有一半能生效。</p><p>原力消耗</p><p>啓動光劍需要消耗 1 點原力，持續 10 分鐘。你也可以消耗標準電池啓動光劍，一枚標準電池也可以啓動 10 分鐘，更換電池是一個整輪動作，並且使用電池啓動光劍，則在使用光劍（包括攻擊，投擲，格擋）的所有檢定上失去 5DP 。</p><p>原力指引</p><p>絕地劍法以原力作爲指引，而原力能夠將絕地的劍引向敵人最脆弱的一點，就如一架單人戰鬥機能夠轟爆死星一般，一把普通的光劍也可以一擊斬殺最巨大的機器怪獸，在使用原力的人的手中，使用光劍進行攻擊時，傷害上限爲白刃 + 武器傷害 *3 。當絕地用光劍戰鬥時，可以將他的感知值加在武器傷害上，但不能超出絕地等級的三倍。而到達宗師的絕地可以將全部感知值加在傷害上限上。</p><p>爆裂</p><p>使用 Hurikane 水晶製作的光劍，武器傷害增加 1 點（已計入武器基本屬性中）。</p><p>顏色固定</p><p>顏色固定爲紫色。</p></div></article>
 <article class="feature"><h3>雙頭光劍（右邊 - 西斯水晶）<span class="rank">裝備</span><span class="ref">p566–p577</span></h3><div class="ftext"><p>本質：特異本質</p><p>價格：C+1500</p><p>分類：長劍</p><p>前提：絕地武士 / 西斯武士</p><p>武器基本屬性：武器傷害 11L ，破甲 6 ，【 9 加骰】</p><p>武器特殊屬性：【能量武器】</p><p>原力武器</p><p>使用者可以使用敏捷作爲相關屬性。使用本武器進行攻擊時，無視持有者絕地等級以下非傳奇物品的物體硬度，並且該攻擊無視由非【神兵】物品或支線等級在持有者絕地等級以下的能力帶來的盔甲防禦和盾牌防禦，以及血統，改造，瞳術三種全部支線等級爲持有者絕地等級以下的生物所具有的天生防禦。除非使用另一把光劍或者【神兵】進行格擋，否則格擋防禦在對抗光劍的攻擊時，只有一半能生效。</p><p>原力指引</p><p>絕地劍法以原力作爲指引，而原力能夠將絕地的劍引向敵人最脆弱的一點，就如一架單人戰鬥機能夠轟爆死星一般，一把普通的光劍也可以一擊斬殺最巨大的機器怪獸，在使用原力的人的手中，使用光劍進行攻擊時，傷害上限爲白刃 + 武器傷害 *3 。當絕地用光劍戰鬥時，可以將他的感知值加在武器傷害上，但不能超出絕地等級的三倍。而到達宗師的絕地可以將全部感知值加在傷害上限上。</p><p>爆裂</p><p>使用西斯水晶製作的光劍，武器傷害增加 2 點。</p><p>顏色固定</p><p>光劍顏色固定爲紅色。</p><p>能耗翻倍</p><p>若用原力啓動本光劍需要支付 2 點原力，若消耗標準電池啓動光劍，則一枚標準電池只可以啓動 5 分鐘，更換電池是一個整輪動作，並且使用電池啓動光劍，則在使用光劍（包括攻擊，投擲，格擋）的所有檢定上失去 5DP 。</p></div></article>
 </div></section>
-<footer><span>來源：資源/稱號/戰士類/絕地武士_西斯武士</span><span>UHTRPG 資源資料 v1</span></footer>
+<footer><span>來源：</span><span>UHTRPG 資源資料 v1</span></footer>
 </main><div id="toast" class="toast"></div>
 <script>
 function copyCard(btn){
@@ -605,15 +611,25 @@ function copyCard(btn){
   var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
   var OPT = null;
   RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
-  if (!OPT) return;
   function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
   function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  window.setBranch = function(b){
+    document.querySelectorAll('.level-card').forEach(function(card){
+      var b0 = card.getAttribute('data-branch') || '';
+      card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
+    });
+    document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
+    var st = document.getElementById('branch-status');
+    if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
+  };
+  if (!OPT) return;
   window.applyChoice = function(){
     var ids = [];
     document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
     var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    var targets = OPT.traits || ['呼吸法'];
     document.querySelectorAll('.tb-choice').forEach(function(el){
-      if (el.getAttribute('data-trait') !== '呼吸法') return;
+      if (targets.indexOf(el.getAttribute('data-trait')) < 0) return;
       var lv = el.getAttribute('data-choice-level');
       if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
       else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }
