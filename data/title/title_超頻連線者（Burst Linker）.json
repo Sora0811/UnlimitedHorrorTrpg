@@ -3,12 +3,166 @@
   "id": "title_超頻連線者（Burst Linker）",
   "type": "稱號",
   "name": "超頻連線者（Burst Linker）",
-  "source": "資源/稱號/技巧類/超頻連線者（Burst",
+  "source": "資源/稱號/技巧類/超頻連線者（Burst Linker）",
   "essence": "特異本質",
   "prerequisite": null,
   "oncePrice": null,
-  "summary": "",
+  "summary": "不論是凡人還是英雄，庸才還是精英，人心總共有着煩惱丶恐怖丶慾望丶自卑感等負面的情緒。懦弱的人或逃避着它們，或放縱着它們；只有真正內心的堅強纔會面對它，跨越它。 本稱號源自於輕小說《加速世界》中，指的是一款名爲《Brain Burst 2039》的遊戲中的玩家。遊戲是神經連結裝置的應用程式，軟體的製作者不明，能在以現實世界爲藍本重新構築的虛擬世界中以加速的方式進行對戰的格鬥遊戲。要成功安裝需要滿足兩個條件，第一個條件是從出生起就經常配戴着神經連結裝置，因此年紀最大的超頻連線者也不過16歲，第二個條件是大腦反應速度。可以說是未來世代的人類專屬稱號。而由於遊戲本身並無力量，故主神取其核心的理念，通過後未來的量子力學科技，實現出通過人爲意志與觀測去改變事象的異能。 Brain Burst 存在一種名爲『心意系統』的特殊系統，能使用強烈的意志干涉遊戲世界的數據演算，形成空想具現的效果。Burst Linker稱號是主神參照此係統的核心程序並改寫，使其能刺激和強化稱號持有者的意志力，然後以此意志力改寫現實的事象，變化成對戰虛擬角色並使用虛擬角色的能力。\n\n對戰虛擬角色 Brain Burst的對戰使用的虛擬角色，玩家在遊戲安裝後第一晚的噩夢中，程式進入玩家的深層意識，以玩家的恐怖丶慾望丶自卑感等塑造出對戰虛擬角色，對戰虛擬角色是在噩夢中玩家保護自己的心念產生的。 遊戲的角色依特性會有機械丶生物丶流體等各種不同的形態的外型和裝甲。你可以把內心的傷痕按照顏色塑造成對戰虛擬角色，並獲得“顏色名”+“固有名”的角色名字（例如白銀之鴉）。色名除了代表對戰虛擬角色的顏色，也同時決定了對戰虛擬角色能力的傾向，固有名則描述對戰虛擬角色的形象。對戰虛擬角色的外形和名字一經選擇後便不可改變。 在對戰虛擬角色型態下，你的裝備會自動變化外觀以適應你的角色外型，但其體積丶傷害丶防禦等數據不會有變化。\n\n由於核心是能改寫一切的『心意系統』，遊戲本身內置的等級並無意義，故稱號等級的劃分改爲Rank.I至Rank.IV。而對戰虛擬角色所擅長的領域範圍依然按顏色分類，購買稱號時必須選擇其中一個顏色：\n\n顏色 特色\n紅 遠程攻擊\n藍 近距攻擊\n黃 間接攻擊\n紫 中距攻擊\n綠 防守\n橙 遠程間接\n黑 吸收\n白 偏轉\n金屬 異常免疫",
   "sections": [
+    {
+      "kind": "prose",
+      "title": "對戰虛擬角色強化樹規則",
+      "text": "Brain Burst的對戰使用的對戰虛擬角色所持有的特殊能力。\n\n使用者可以消耗升級點數（D4/C8/B16/A32）來獲得強化項目，或是消費對應的支線等級和點數購買（亦可按自創技能規則以XP代替支付）。你只能購買對戰虛擬角色強化樹內對應你的對戰虛擬角色顏色或共通的強化項目。"
+    },
+    {
+      "kind": "matrix",
+      "title": "顏色→特色與強化樹開啓矩陣",
+      "headers": [
+        "顏色",
+        "特色",
+        "顏色強化樹",
+        "共通強化樹",
+        "互斥"
+      ],
+      "rows": [
+        [
+          "紅",
+          "遠程攻擊",
+          "D／C／B／A 級",
+          "D／C 級",
+          "購買稱號時 9 選 1，選定後不可更改；僅可購買同色或共通項目"
+        ],
+        [
+          "藍",
+          "近距攻擊",
+          "D／C／B／A 級",
+          "D／C 級",
+          "購買稱號時 9 選 1，選定後不可更改；僅可購買同色或共通項目"
+        ],
+        [
+          "黃",
+          "間接攻擊",
+          "D／C／B／A 級",
+          "D／C 級",
+          "購買稱號時 9 選 1，選定後不可更改；僅可購買同色或共通項目"
+        ],
+        [
+          "紫",
+          "中距攻擊",
+          "D／C／B／A 級",
+          "D／C 級",
+          "購買稱號時 9 選 1，選定後不可更改；僅可購買同色或共通項目"
+        ],
+        [
+          "綠",
+          "防守",
+          "D／C／B／A 級",
+          "D／C 級",
+          "購買稱號時 9 選 1，選定後不可更改；僅可購買同色或共通項目"
+        ],
+        [
+          "橙",
+          "遠程間接",
+          "D／C／B／A 級",
+          "D／C 級",
+          "購買稱號時 9 選 1，選定後不可更改；僅可購買同色或共通項目"
+        ],
+        [
+          "黑",
+          "吸收",
+          "D／C／B／A 級",
+          "D／C 級",
+          "購買稱號時 9 選 1，選定後不可更改；僅可購買同色或共通項目"
+        ],
+        [
+          "白",
+          "偏轉",
+          "D／C／B／A 級",
+          "D／C 級",
+          "購買稱號時 9 選 1，選定後不可更改；僅可購買同色或共通項目"
+        ],
+        [
+          "金屬",
+          "異常免疫",
+          "D／C／B／A 級",
+          "D／C 級",
+          "購買稱號時 9 選 1，選定後不可更改；僅可購買同色或共通項目"
+        ]
+      ]
+    },
+    {
+      "kind": "options",
+      "title": "顏色選擇",
+      "choose": 1,
+      "note": "購買稱號時必須從下列顏色中選定一項，選定後不可更改；強化項目僅限對應顏色或共通。此頁選擇顏色後只顯示該顏色與共通的強化項目（未選＝全部預覽）。",
+      "rule": "「按顏色分類，購買稱號時必須選擇其中一個顏色：」「你只能購買對戰虛擬角色強化樹內對應你的對戰虛擬角色顏色或共通的強化項目。」",
+      "allowMulti": false,
+      "options": [
+        {
+          "id": "紅",
+          "name": "紅",
+          "benefits": {
+            "特色": "遠程攻擊"
+          }
+        },
+        {
+          "id": "藍",
+          "name": "藍",
+          "benefits": {
+            "特色": "近距攻擊"
+          }
+        },
+        {
+          "id": "黃",
+          "name": "黃",
+          "benefits": {
+            "特色": "間接攻擊"
+          }
+        },
+        {
+          "id": "紫",
+          "name": "紫",
+          "benefits": {
+            "特色": "中距攻擊"
+          }
+        },
+        {
+          "id": "綠",
+          "name": "綠",
+          "benefits": {
+            "特色": "防守"
+          }
+        },
+        {
+          "id": "橙",
+          "name": "橙",
+          "benefits": {
+            "特色": "遠程間接"
+          }
+        },
+        {
+          "id": "黑",
+          "name": "黑",
+          "benefits": {
+            "特色": "吸收"
+          }
+        },
+        {
+          "id": "白",
+          "name": "白",
+          "benefits": {
+            "特色": "偏轉"
+          }
+        },
+        {
+          "id": "金屬",
+          "name": "金屬",
+          "benefits": {
+            "特色": "異常免疫"
+          }
+        }
+      ]
+    },
     {
       "kind": "levels",
       "title": "主體等級",
@@ -39,8 +193,9 @@
               "rank": "雙特性"
             }
           ],
-          "special": "+1 特性（沒有能量池；原文 p12）",
-          "text": null
+          "special": "由於沒有能量池，額外獲得1個特性",
+          "text": null,
+          "branch": null
         },
         {
           "level": "C",
@@ -65,7 +220,8 @@
             }
           ],
           "special": null,
-          "text": null
+          "text": null,
+          "branch": null
         },
         {
           "level": "B",
@@ -86,7 +242,8 @@
             }
           ],
           "special": null,
-          "text": null
+          "text": null,
+          "branch": null
         },
         {
           "level": "A",
@@ -111,7 +268,8 @@
             }
           ],
           "special": null,
-          "text": null
+          "text": null,
+          "branch": null
         }
       ]
     },
@@ -123,98 +281,110 @@
           "name": "神經連接",
           "level": "D",
           "rank": "負特性",
-          "text": "購買本稱號後必須佩戴“神經連接裝置”",
+          "text": "購買本稱號後必須佩戴“神經連接裝置”，否則失去本稱號的所有特性與技能。",
           "ref": "p11、p13"
         },
         {
           "name": "反應的天賦",
           "level": "D",
           "rank": "無",
-          "text": "長期與電子訊號的交感，你大腦反應速度異於常人。",
+          "text": "長期與電子訊號的交感，你大腦反應速度異於常人。獲得免疫D級措手不及。",
           "ref": "p11、p14"
         },
         {
           "name": "思考的加速",
           "level": "D",
           "rank": "三特性",
-          "text": "你的生理技能相關檢定上獲得1DP洞察減值",
+          "text": "你的生理技能相關檢定上獲得1DP洞察減值。你的先攻提升3點。",
           "ref": "p11、p14"
         },
         {
           "name": "顯現的心痕",
           "level": "D",
           "rank": "雙特性",
-          "text": "你可以以自由動作消耗1意志力，變身成對戰虛擬角色",
+          "text": "你可以以自由動作消耗1意志力，變身成對戰虛擬角色，持續一場景。在此等級，你的對戰虛擬角色可配置的升級點數爲4點。",
           "ref": "p11、p15"
         },
         {
           "name": "加速的天賦",
           "level": "C",
           "rank": "無",
-          "text": "你D級獲得的免疫措手不及能力提升爲C級",
+          "text": "你D級獲得的免疫措手不及能力提升爲C級，並獲得1級警覺專長。",
           "ref": "p18、p20"
         },
         {
           "name": "心痕的認知",
           "level": "C",
           "rank": "雙特性",
-          "text": "你的對戰虛擬角色可配置的升級點數增加8點",
+          "text": "你的對戰虛擬角色可配置的升級點數增加8點。",
           "ref": "p18、p21"
         },
         {
           "name": "神聖的傷痕",
           "level": "C",
           "rank": "無",
-          "text": "你的對戰虛擬角色已經化作一道紋身般的傷痕刻印在你身體的某處",
+          "text": "你的對戰虛擬角色已經化作一道紋身般的傷痕刻印在你身體的某處（你所自定），你現在可以隨時變身並且不再消耗意志力。",
           "ref": "p18、p22"
         },
         {
           "name": "銳化的意識",
           "level": "B",
           "rank": "雙特性",
-          "text": "長期與電子訊號的交感，你的潛意識對於情報的處理更爲敏感",
+          "text": "長期與電子訊號的交感，你的潛意識對於情報的處理更爲敏感，並在危機迫近時給予你警示。你的免疫措手不及能力提升爲B級，並獲得1到3級的精通先攻專長。同時你在戰鬥的第一輪額外獲得一個標準動作。",
           "ref": "p25、p27"
         },
         {
           "name": "心痕的認知",
           "level": "B",
           "rank": "雙特性",
-          "text": "你的對戰虛擬角色可配置的升級點數再增加16點",
+          "text": "你的對戰虛擬角色可配置的升級點數再增加16點。",
           "ref": "p25、p28"
         },
         {
           "name": "超越的意志",
           "level": "A",
           "rank": "無",
-          "text": "當你上一輪在一個行動使用意志力的基礎用法獲得完美加值時",
+          "text": "人之所以爲人，就因爲它的弱小，因爲弱小，所以他們才需要勇氣去挑戰強大。甘心爲凡人的你放棄了成仙成聖的可能，選擇珍惜自己的弱小，即使混身泥濘，即使因爲依據外物而被輕屑，你也不願意放棄掉人類的軟弱――以及隨之而來的勇氣。你的意志已經超越了Brain Burst的程式對於你設下的極限。當你上一輪在一個行動使用意志力的基礎用法獲得完美加值時，在本輪中同一個行動你可以多消耗1點意志力來獲得額外的完美加值（例如第二輪消耗2點獲得6DP完美加值，第三輪消耗3點獲得9DP完美加值，第四輪消耗4點獲得12DP完美加值，如此類推）。",
           "ref": "p31、p33"
         },
         {
           "name": "相對的時間",
           "level": "A",
           "rank": "無",
-          "text": "你的免疫措手不及能力提升爲A級",
+          "text": "長期與電子訊號的交感，似乎已經令你接觸到時間的邊界。在你體感的世界中，你的時間長度似乎與他人相差近一倍。你的免疫措手不及能力提升爲A級。",
           "ref": "p31、p34"
         },
         {
           "name": "創傷的昇華",
           "level": "A",
           "rank": "雙特性",
-          "text": "你的對戰虛擬角色可配置的升級點數再增加32點",
+          "text": "你已經把自己內心的渴求和傷痕昇華成你生活的推進力，於你而言它再不僅是一道創傷，更是你現今作爲人之存在的意志體現。或許沒有人能夠給你帶來救續，但你至少可以成爲自己的英雄。你的對戰虛擬角色可配置的升級點數再增加32點。",
           "ref": "p31、p34"
         }
       ]
     },
     {
+      "kind": "attachments",
+      "title": "特殊物品：BIC",
+      "items": [
+        {
+          "name": "BIC",
+          "relation": "裝備",
+          "text": "本質：特異本質\n\n價格：500\n\n分類：裝置（插件）\n\n描述：將電子芯片植入大腦表面與硬膜之間，不需要任何外部裝備，就能使用虛擬桌面甚至完全潛入。\n\n連接：本裝置可代替“神經連接裝置”來滿足神經連接的要求，但不獲得相關加成。特殊的，本裝置可以在沒有網絡的環境下使用，視爲主神提供了網絡服務。",
+          "ref": "p35–p41"
+        }
+      ]
+    },
+    {
       "kind": "skills",
-      "title": "共通",
+      "title": "對戰虛擬角色強化樹",
       "branch": null,
       "items": [
         {
           "name": "強化外裝・武器/防具/載具",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "共通",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -223,14 +393,14 @@
           "duration": null,
           "text": "你的意志化作武器丶防具或載具，在你顯示自我時伴隨你的身旁。",
           "effect": "選擇一個你已經獲得的科技本質的武器/防具/載具，可以修改，修改需要花費1點意志力。這件強化外裝會在你變身成對戰虛擬角色時才一同具現出來。當你使用自身的強化外裝・武器或載具進行攻擊時，獲得3DP器械加值，而強化外裝・防具則盔甲防禦增加3點。",
-          "note": null,
+          "note": "特殊：你能選擇一把你已有的武器/防具/載具，轉化爲強化外裝，能在變身成對戰虛擬角色時應用投資在此強化外裝上的強化改造。\n\n你可以重複獲得本能力。",
           "ref": "p47–p49"
         },
         {
           "name": "破甲鋒銳-N",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "共通",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -247,7 +417,7 @@
           "name": "中和力場-N",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "共通",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -264,7 +434,7 @@
           "name": "狂野改裝-N",
           "level": "D",
           "price": null,
-          "branch": null,
+          "branch": "共通",
           "action": null,
           "cost": null,
           "range": null,
@@ -281,7 +451,7 @@
           "name": "碳纖維相轉移裝甲-N",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "共通",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -298,7 +468,7 @@
           "name": "意念引擎-N",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "共通",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -315,7 +485,7 @@
           "name": "出力解放-N",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "共通",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -332,7 +502,7 @@
           "name": "破甲鋒銳-R",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "共通",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -349,7 +519,7 @@
           "name": "中和力場-R",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "共通",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -366,7 +536,7 @@
           "name": "狂野改裝-R",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "共通",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -383,7 +553,7 @@
           "name": "碳纖維相轉移裝甲-R",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "共通",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -400,7 +570,7 @@
           "name": "意念引擎-R",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "共通",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -417,7 +587,7 @@
           "name": "出力解放-R",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "共通",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -434,7 +604,7 @@
           "name": "技能強化輔助元件-X",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "共通",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -445,19 +615,12 @@
           "effect": "你選擇一個系技能（生理系，心智系，社交系），當你使用該系技能進行相關檢定時，增加等於稱號等級的附加成功。同時你在使用該系技能時，最少視爲擁有01點，並且獲得該系技能的全專業（不包括子專業）。",
           "note": null,
           "ref": "p97–p99"
-        }
-      ]
-    },
-    {
-      "kind": "skills",
-      "title": "紅",
-      "branch": null,
-      "items": [
+        },
         {
           "name": "殲滅炮臺I",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "紅",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -473,7 +636,7 @@
           "name": "支援炮手I",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "紅",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -489,7 +652,7 @@
           "name": "狙擊死神I",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "紅",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -505,7 +668,7 @@
           "name": "殲滅炮臺II",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "紅",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -522,7 +685,7 @@
           "name": "支援炮手II",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "紅",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -539,7 +702,7 @@
           "name": "狙擊死神II",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "紅",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -556,7 +719,7 @@
           "name": "殲滅炮臺III",
           "level": "B",
           "price": "B+2000",
-          "branch": null,
+          "branch": "紅",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -573,7 +736,7 @@
           "name": "支援炮手III",
           "level": "B",
           "price": "B+2000",
-          "branch": null,
+          "branch": "紅",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -590,7 +753,7 @@
           "name": "狙擊死神III",
           "level": "B",
           "price": "B+2000",
-          "branch": null,
+          "branch": "紅",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -607,7 +770,7 @@
           "name": "殲滅炮臺IV",
           "level": "A",
           "price": "A+4000",
-          "branch": null,
+          "branch": "紅",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -624,7 +787,7 @@
           "name": "支援炮手IV",
           "level": "A",
           "price": "A+4000",
-          "branch": null,
+          "branch": "紅",
           "action": "整輪動作",
           "cost": null,
           "range": "特殊",
@@ -641,7 +804,7 @@
           "name": "狙擊死神IV",
           "level": "A",
           "price": "A+4000",
-          "branch": null,
+          "branch": "紅",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -653,19 +816,12 @@
           "note": null,
           "ref": "p145–p148",
           "prerequisite": "「狙擊死神III」"
-        }
-      ]
-    },
-    {
-      "kind": "skills",
-      "title": "藍",
-      "branch": null,
-      "items": [
+        },
         {
           "name": "一擊必殺I",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "藍",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -681,7 +837,7 @@
           "name": "二天一流I",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "藍",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -697,7 +853,7 @@
           "name": "一擊必殺II",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "藍",
           "action": "標準動作",
           "cost": null,
           "range": "特殊",
@@ -714,7 +870,7 @@
           "name": "二天一流II",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "藍",
           "action": "反射動作/移動動作",
           "cost": null,
           "range": "觸及範圍",
@@ -731,7 +887,7 @@
           "name": "一擊必殺III",
           "level": "B",
           "price": "B+2000",
-          "branch": null,
+          "branch": "藍",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -748,7 +904,7 @@
           "name": "二天一流III",
           "level": "B",
           "price": "B+2000",
-          "branch": null,
+          "branch": "藍",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -765,7 +921,7 @@
           "name": "一擊必殺IV",
           "level": "A",
           "price": "A+4000",
-          "branch": null,
+          "branch": "藍",
           "action": "移動動作",
           "cost": null,
           "range": "觸及範圍",
@@ -782,7 +938,7 @@
           "name": "二天一流IV",
           "level": "A",
           "price": "A+4000",
-          "branch": null,
+          "branch": "藍",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -794,19 +950,12 @@
           "note": null,
           "ref": "p188–p190",
           "prerequisite": "「二天一流III」"
-        }
-      ]
-    },
-    {
-      "kind": "skills",
-      "title": "黃",
-      "branch": null,
-      "items": [
+        },
         {
           "name": "光學暗示I",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "黃",
           "action": "標準動作",
           "cost": null,
           "range": "風度*2米",
@@ -822,7 +971,7 @@
           "name": "光學暗示II",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "黃",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -839,7 +988,7 @@
           "name": "光學暗示III",
           "level": "B",
           "price": "B+2000",
-          "branch": null,
+          "branch": "黃",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -856,7 +1005,7 @@
           "name": "光學暗示IV",
           "level": "A",
           "price": "A+4000",
-          "branch": null,
+          "branch": "黃",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -868,19 +1017,12 @@
           "note": null,
           "ref": "p209–p212",
           "prerequisite": "「光學暗示III」"
-        }
-      ]
-    },
-    {
-      "kind": "skills",
-      "title": "紫",
-      "branch": null,
-      "items": [
+        },
         {
           "name": "永恆之槍I",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "紫",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -896,7 +1038,7 @@
           "name": "永恆之槍II",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "紫",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -913,7 +1055,7 @@
           "name": "永恆之槍III",
           "level": "B",
           "price": "B+2000",
-          "branch": null,
+          "branch": "紫",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -930,7 +1072,7 @@
           "name": "永恆之槍IV",
           "level": "A",
           "price": "A+4000",
-          "branch": null,
+          "branch": "紫",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -942,19 +1084,12 @@
           "note": null,
           "ref": "p225–p228",
           "prerequisite": "「永恆之槍III」"
-        }
-      ]
-    },
-    {
-      "kind": "skills",
-      "title": "綠",
-      "branch": null,
-      "items": [
+        },
         {
           "name": "不落鐵壁I",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "綠",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -970,7 +1105,7 @@
           "name": "不落鐵壁II",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "綠",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -987,7 +1122,7 @@
           "name": "不落鐵壁III",
           "level": "B",
           "price": "B+2000",
-          "branch": null,
+          "branch": "綠",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -1004,7 +1139,7 @@
           "name": "不落鐵壁IV",
           "level": "A",
           "price": "A+4000",
-          "branch": null,
+          "branch": "綠",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -1016,19 +1151,12 @@
           "note": null,
           "ref": "p243–p245",
           "prerequisite": "「不落鐵壁III」"
-        }
-      ]
-    },
-    {
-      "kind": "skills",
-      "title": "橙",
-      "branch": null,
-      "items": [
+        },
         {
           "name": "拂曉之光I",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "橙",
           "action": "標準動作",
           "cost": null,
           "range": "觸及範圍",
@@ -1044,7 +1172,7 @@
           "name": "拂曉之光II",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "橙",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -1061,7 +1189,7 @@
           "name": "拂曉之光III",
           "level": "B",
           "price": "B+2000",
-          "branch": null,
+          "branch": "橙",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -1078,7 +1206,7 @@
           "name": "拂曉之光IV",
           "level": "A",
           "price": "A+4000",
-          "branch": null,
+          "branch": "橙",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -1090,19 +1218,12 @@
           "note": null,
           "ref": "p264–p267",
           "prerequisite": "「拂曉之光III」"
-        }
-      ]
-    },
-    {
-      "kind": "skills",
-      "title": "黑",
-      "branch": null,
-      "items": [
+        },
         {
           "name": "深沉之黑I",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "黑",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -1118,7 +1239,7 @@
           "name": "深沉之黑II",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "黑",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -1135,7 +1256,7 @@
           "name": "深沉之黑III",
           "level": "B",
           "price": "B+2000",
-          "branch": null,
+          "branch": "黑",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -1152,7 +1273,7 @@
           "name": "深沉之黑IV",
           "level": "A",
           "price": "A+4000",
-          "branch": null,
+          "branch": "黑",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -1164,19 +1285,12 @@
           "note": null,
           "ref": "p284–p287",
           "prerequisite": "「深沉之黑III」"
-        }
-      ]
-    },
-    {
-      "kind": "skills",
-      "title": "白",
-      "branch": null,
-      "items": [
+        },
         {
           "name": "無形之白I",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "白",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -1192,7 +1306,7 @@
           "name": "無形之白II",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "白",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -1209,7 +1323,7 @@
           "name": "無形之白III",
           "level": "B",
           "price": "B+2000",
-          "branch": null,
+          "branch": "白",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -1226,7 +1340,7 @@
           "name": "無形之白IV",
           "level": "A",
           "price": "A+4000",
-          "branch": null,
+          "branch": "白",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -1238,19 +1352,12 @@
           "note": null,
           "ref": "p301–p303",
           "prerequisite": "「無形之白III」"
-        }
-      ]
-    },
-    {
-      "kind": "skills",
-      "title": "金屬",
-      "branch": null,
-      "items": [
+        },
         {
           "name": "金屬之翼I",
           "level": "D",
           "price": "D+500",
-          "branch": null,
+          "branch": "金屬",
           "action": "迅捷動作",
           "cost": "1點意志",
           "range": null,
@@ -1266,7 +1373,7 @@
           "name": "金屬之翼II",
           "level": "C",
           "price": "C+1000",
-          "branch": null,
+          "branch": "金屬",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -1283,7 +1390,7 @@
           "name": "金屬之翼III",
           "level": "B",
           "price": "B+2000",
-          "branch": null,
+          "branch": "金屬",
           "action": "被動",
           "cost": null,
           "range": null,
@@ -1300,7 +1407,7 @@
           "name": "金屬之翼IV",
           "level": "A",
           "price": null,
-          "branch": null,
+          "branch": "金屬",
           "action": null,
           "cost": null,
           "range": null,
@@ -1315,6 +1422,5 @@
         }
       ]
     }
-  ],
-  "notes": []
+  ]
 }

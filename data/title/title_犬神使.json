@@ -14,6 +14,74 @@
       "title": "主體等級",
       "rows": [
         {
+          "level": "1 級",
+          "label": "",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [
+            {
+              "name": "犬神惡咒",
+              "rank": "無"
+            },
+            {
+              "name": "犬神操作",
+              "rank": "無"
+            },
+            {
+              "name": "追襲之犬",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": null
+        },
+        {
+          "level": "2 級",
+          "label": "",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [
+            {
+              "name": "警戒之犬",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": null
+        },
+        {
+          "level": "3 級",
+          "label": "",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [
+            {
+              "name": "詛咒之犬",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": null
+        },
+        {
+          "level": "4 級",
+          "label": "",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [
+            {
+              "name": "撕咬之犬",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": null
+        },
+        {
           "level": "S",
           "label": "5 級",
           "price": "S+16000",
@@ -36,49 +104,49 @@
       "items": [
         {
           "name": "犬神惡咒",
-          "level": "1",
+          "level": "1 級",
           "rank": "無",
           "text": "犬神使會受到犬神的詛咒。",
           "ref": "p15–p18"
         },
         {
           "name": "犬神操作",
-          "level": "1",
+          "level": "1 級",
           "rank": "無",
           "text": "人物獲得妖力池，關鍵屬性是風度＋耐力。",
           "ref": "p19–p20"
         },
         {
           "name": "追襲之犬",
-          "level": "1",
+          "level": "1 級",
           "rank": "無",
           "text": "人物可以放出犬神進行搜索和追蹤：",
           "ref": "p21–p29"
         },
         {
           "name": "警戒之犬",
-          "level": "2",
+          "level": "2 級",
           "rank": "無",
           "text": "人物放出的犬神可以起到警戒的作用。",
           "ref": "p31–p38"
         },
         {
           "name": "詛咒之犬",
-          "level": "3",
+          "level": "3 級",
           "rank": "無",
           "text": "人物放出的犬神具有攻擊性",
           "ref": "p40–p52"
         },
         {
           "name": "撕咬之犬",
-          "level": "4",
+          "level": "4 級",
           "rank": "無",
           "text": "人物放出的犬神可以暫時物質化，作爲你的武器來使用。",
           "ref": "p54–p57"
         },
         {
           "name": "僕役惡犬",
-          "level": "5",
+          "level": "5 級",
           "rank": "無",
           "text": "人物可以將一隻犬神變化爲妖怪，作爲自己的僕役。",
           "ref": "p59–p62"

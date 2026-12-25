@@ -22,7 +22,9 @@ OUT_DIR = os.path.join(ROOT, 'data', 'title')
 MDV2 = os.path.join(ROOT, 'md-v2')
 
 MISSING = ('', '原文無此欄', '—', '-', '－', '缺級')
-SKIP = set('''CO指揮官 九劍宗師 戰士 暗器使 舞者 術士 超頻連線者（Burst Linker） 靈魂觸發者 決鬥者 狩魔獵人 聖騎士 聖鬥士 孤命篆刻者 怪物獵人 絕地武士_西斯武士 黑印騎士 唐門 死靈法師 薩滿祭司 鬼滅之刃'''.split())
+SKIP = set(['CO指揮官', '九劍宗師', '戰士', '暗器使', '舞者', '術士', '超頻連線者（Burst Linker）', '靈魂觸發者',
+            '決鬥者', '狩魔獵人', '聖騎士', '聖鬥士', '孤命篆刻者', '怪物獵人', '絕地武士_西斯武士', '黑印騎士',
+            '唐門', '死靈法師', '薩滿祭司', '鬼滅之刃'])
 
 
 def norm(s):
@@ -67,7 +69,7 @@ def parse_md(name):
     res = {'head': {}, 'prose': None, 'levels': {}, 'headings': []}
     # find md-v2 path via REG source
     s = io.open(os.path.join(REG_DIR, f'title_{name}.md'), encoding='utf-8').read()
-    m = re.search(r'- source: (\S+)', s)
+    m = re.search(r'^- source:\s*(.+?)\s*$', s, re.M)
     if not m:
         return res
     src = m.group(1).strip()
@@ -142,7 +144,8 @@ def conv_one(name, force=False):
     if os.path.exists(outp) and not force:
         return 'skip exists'
     s = io.open(regp, encoding='utf-8').read()
-    src = (re.search(r'- source: (\S+)', s) or [None, ''])[1] if re.search(r'- source: (\S+)', s) else ''
+    msrc = re.search(r'^- source:\s*(.+?)\s*$', s, re.M)
+    src = msrc.group(1) if msrc else ''
     md = parse_md(name)
     # §1
     i1 = s.find('## 1.'); i2 = s.find('## 2.'); i3 = s.find('## 3.'); i4 = s.find('## 4.'); i5 = s.find('## 5.'); i6 = s.find('## 6.')
@@ -194,7 +197,10 @@ def conv_one(name, force=False):
             if g is None and price and re.match(r'^(AA|S|A|B|C|D)\+', price):
                 g = price.split('+')[0]
             if g is None:
-                continue
+                if t and t not in MISSING and '原文無此欄' not in t:
+                    g = t  # 自訂等級軸（例：第一級～第四級）
+                else:
+                    continue
             if price is None:
                 price = {'D': 'D+1000', 'C': 'C+2000', 'B': 'B+4000', 'A': 'A+8000', 'AA': 'AA+12000', 'S': 'S+16000'}.get(g)
             pool = clean(r[ipl]) if ipl is not None and ipl < len(r) else None
@@ -205,8 +211,10 @@ def conv_one(name, force=False):
                 if tv and tv != '無':
                     trees = [x.strip() for x in re.split(r'[，,、]', tv) if x.strip()]
             traits = []
+            raw_traits = ''
             if ift is not None and ift < len(r):
                 tv = clean(r[ift]) or ''
+                raw_traits = tv
                 for part in re.split(r'[，,]', tv):
                     part = part.strip()
                     if not part or part in ('無', '—', '原文無此欄'):
@@ -218,7 +226,8 @@ def conv_one(name, force=False):
             special = clean(r[isp]) if isp is not None and isp < len(r) else None
             if special in ('無', '—'): special = None
             rows.append({'level': g, 'label': label, 'price': price, 'pool': pool, 'trees': trees,
-                         'traits': traits, 'special': special, 'text': md['levels'].get(g)})
+                         'traits': traits, 'special': special, 'text': md['levels'].get(g),
+                         '_raw_traits': raw_traits})
     # §3 features
     feats = []
     for hdr, rr in parse_tables(s[i3:i4]):
@@ -254,9 +263,26 @@ def conv_one(name, force=False):
                     txt = content; break
             if not txt:
                 txt = clean(r[iq]) if iq is not None and iq < len(r) else ''
-            feats.append({'name': nmf, 'level': (lvf or '').replace(' 級', '').replace('級', '') or None,
+            lvf_c = lvf
+            mg = re.match(r'^(AA|S|A|B|C|D)\s*級?$', (lvf or '').strip())
+            if mg:
+                lvf_c = mg.group(1)
+            else:
+                mg2 = re.search(r'（(AA|S|A|B|C|D)(?:級)?）', lvf or '')
+                if mg2:
+                    lvf_c = mg2.group(1)
+            feats.append({'name': nmf, 'level': lvf_c or None,
                           'rank': (clean(r[imk]) if imk is not None else None) or '無',
                           'text': txt or '', 'ref': clean(r[irf]) if irf is not None else None})
+    # 用 §3 特性名重切 levels traits（避免特性名稱含「，」「、」被切壞）
+    for row in rows:
+        raw = row.pop('_raw_traits', '') or ''
+        cands = [(f['name'], f['rank']) for f in feats if f['level'] == row['level']]
+        if not cands:
+            cands = [(f['name'], f['rank']) for f in feats]
+        found = sorted(((raw.find(n), n, rk) for n, rk in cands if n and n in raw), key=lambda x: x[0])
+        if found:
+            row['traits'] = [{'name': n, 'rank': rk or '無'} for _, n, rk in found]
     # §5 skills
     sk_groups = []
     sec5 = s[i5:i6]

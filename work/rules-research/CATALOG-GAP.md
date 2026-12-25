@@ -189,3 +189,16 @@
   - 4 檔沒抓到等級表（嗑藥士兵、島田忍術、符咒術、西鬥月拳）需人工確認 §2 格式。
   - 特性全文退回節錄：335／1,016 條（33%）；需人工/代理對原文補全文（標題對不上或「提升——」變體）。
   - 附件／全頁特殊（部分）／選項／子資料未經處理（轉換器只做 levels/features/skills/prose）。
+
+### 5.2 分支／選項稱號完成（2026-12-25）
+
+- 5 個代理完成最後 15 檔：CO指揮官、戰士、九劍宗師、舞者、術士、聖騎士、超頻連線者（Burst Linker）、靈魂觸發者、暗器使、黑印騎士、狩魔獵人、聖鬥士、決鬥者、孤命篆刻者、怪物獵人、絕地武士_西斯武士（samples JSON 已在）。
+- **168 個稱號 JSON 全數完成**（＋2 改造＝170 title JSON）；`data/title`＋`data/child`＝196 檔全部 validator PASS；reader/samples 197 檔（170 主頁＋26 子頁＋index）；item 索引 **3,782 張**（特性 1,246／技能 2,400／附屬 110／子資源 26）。
+- `options` 稱號 7 檔：鬼滅之刃（allowMulti true）、暗器使（allowMulti true，重購）、狩魔獵人（6 風格互斥）、絕地（光明／黑暗互斥）、術士（三系互斥）、超頻連線者（九色互斥）、靈魂觸發者（七風格互斥）。其餘用 levels.branch/skills.branch/matrix/attachments。
+- QA 待補：特性全文仍退回節錄 205／1,199（17.1%）；levels.traits 與 features 未對上 19 檔／88 項（含九劍 3 分支同名同級 6 項因 featmap 鍵 (level,name) 相撞）；超頻／暗器的 options benefits 用非等級鍵（特色／簡介），選取不會填入 tb-choice（renderer 只支援分級）。
+- 代理報告：`_AGENT_A_report.md`～`_AGENT_E_report.md`；QA 詳 `JSON-CONVERSION-QA.md`。
+
+## 6　下一批
+
+- 稱號 QA（205 條節錄全文、19 檔未對上、九劍同名特性、options 非等級鍵）。
+- 改造 176（無 REG，需新轉換；先看 2 個樣張機裝體／太陽階梯的格式是否能重用）。
