@@ -34,6 +34,9 @@ def main():
         for s in d.get('sections', []):
             if s.get('kind') == 'children':
                 children[d['id']] = s.get('items', [])
+    for sub in ('grimoire', 'xiuzhen', 'doujutsu'):
+        for p in sorted(glob.glob(os.path.join(ROOT, 'data', sub, '*.json'))):
+            titles.append(json.load(io.open(p, encoding='utf-8')))
     order = ['title_唐門', 'title_機裝體', 'title_太陽階梯', 'title_死靈法師', 'title_薩滿祭司', 'title_鬼滅之刃']
     titles.sort(key=lambda d: order.index(d['id']) if d['id'] in order else 99)
     out = ['<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">',
@@ -52,7 +55,7 @@ def main():
            'footer{margin-top:50px;font-size:.78rem;color:#9a8f7c}',
            '</style></head><body><main>',
            '<h1>UHTRPG 資源樣張</h1>',
-           '<div class="lead">第一版玩家向樣張（由 uhtrpg-resource/1 JSON 生成；收 2026-12-21）。點卡片進單一資源頁；連結可直接分享。</div>']
+           '<div class="lead">玩家向樣張（由 uhtrpg-resource/1 JSON 生成；稱號 168、改造 2、子資源 26、魔導書 pilot 3，2026-12-27）。點卡片進單一資源頁；連結可直接分享。</div>']
     for d in titles:
         lv, ft, sk, ch = counts(d)
         h = esc(d['id']) + '.html'

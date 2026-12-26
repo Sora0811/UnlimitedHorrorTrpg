@@ -249,3 +249,14 @@
 - **新發現並已修**：玩家可見欄位混入內部頁碼/§/內部備註（65 檔 172 欄 236 處 strict）→ CLEAN agent 改 68 檔 183 欄（含 14 欄純頁碼 skills.text：6 補原文描述、8 null）；重掃僅 2 白名單（DR10/魔法 誤中 R\d\d）。報告 `_CLEAN_INTERNAL_REFS_report.md`。
 - 覆核報告 `AUDIT-2026-12-26.md`；待拍板：符咒師 C/B text 併分支條文、戰場廚師 p40 特殊句、聖騎士四樹皆可見（原文無第三系禁用）、戰士/薩滿 schools 整樹粒度。
 - 下一批（已排定）：**魔導書 21 → 修真 17 → 瞳術 30**（REG 已 R1–R3，尚無 JSON）；計劃 `NEXT-BATCH-PLAN-2026-12-26.md`（schema 擴充、converter type-aware、pilot→batch、QA 閘門）。改造 176 再之後。
+
+### 6.6 下一批開工：魔導書 pilot 3 本（2026-12-27）
+
+- 新建 `build/convert_grimoire_reg.py`（REG→`data/grimoire/grimoire_*.json`；REG 段號 pN = `rule_digest.parse_blocks` 第 N 段，全文自動取原文）；`data/SCHEMA.md` 擴充 levels `attributes`/`bonus`、skills `power`/`profession`/`components`/`keywords`/`opposed`；renderer meta/marks 顯示。
+- 索引工具掃描 data/{title,child,grimoire,xiuzhen,doujutsu}：199 docs → **4,018 卡**（特性 1,251／技能 2,431／附屬 310／子資源 26）；samples index 173。
+- pilot 3 本（3 代理精修）：
+  - 十三夜書：levels 5／features 1／skills 12／att 2／prose 1（S 缺級 price null；鬼械神 feature；附屬去重）
+  - 死靈之書：levels 3（特性分級「原書無書本等級價」）／features 4／skills 13／att 9／prose 0；「書魔使（本體：AL.AZIF）」對齊
+  - 劍魔魔導書：levels 5（D/C/B/A + S 缺級）／features 4／skills 6／att 0／prose 1
+- 驗證：3 JSON PASS、3 頁 render、玩家文字 regex 0；紀錄 `GRIMOIRE-PILOT-2026-12-27.md`；各 `_PILOT_grimoire_*_report.md`。
+- 下一步：其餘 17 本魔導書（`_B` 舊檔先比對）→ 修真 17 → 瞳術 30。

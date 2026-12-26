@@ -123,8 +123,9 @@ def main():
     if len(sys.argv) > 1:
         paths = sys.argv[1:]
     else:
-        paths = sorted(glob.glob(os.path.join(ROOT, 'data', 'title', '*.json'))) + \
-                sorted(glob.glob(os.path.join(ROOT, 'data', 'child', '*.json')))
+        paths = []
+        for sub in ('title', 'child', 'grimoire', 'xiuzhen', 'doujutsu'):
+            paths += sorted(glob.glob(os.path.join(ROOT, 'data', sub, '*.json')))
     docs = {}
     for p in paths:
         d = json.load(io.open(p, encoding='utf-8'))

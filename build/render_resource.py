@@ -98,6 +98,10 @@ def render_levels(sec, featmap=None, opt_all=None):
         if r.get('trees'):
             for t in r['trees']:
                 marks.append(f'<span class="mark tree">技能樹：{esc(t)}</span>')
+        if r.get('attributes'):
+            marks.append(f'<span class="mark attr">屬性：{esc(r["attributes"])}</span>')
+        if r.get('bonus'):
+            marks.append(f'<span class="mark bonus">基本加成：{esc(r["bonus"])}</span>')
         if marks:
             out.append('<div class="marks">' + ''.join(marks) + '</div>')
         tr = r.get('traits') or []
@@ -169,7 +173,9 @@ def render_skills(sec):
                  f'<h4>{esc(it.get("name",""))}{price}</h4>']
         meta = []
         for lab, key in (('動作', 'action'), ('消耗', 'cost'), ('啓動DC', 'dc'), ('射程', 'range'),
-                         ('範圍', 'area'), ('目標', 'target'), ('持續', 'duration')):
+                         ('範圍', 'area'), ('目標', 'target'), ('持續', 'duration'),
+                         ('威力值', 'power'), ('專業', 'profession'), ('成分', 'components'),
+                         ('關鍵詞', 'keywords'), ('對抗', 'opposed')):
             if it.get(key):
                 meta.append(f'<span><b>{lab}</b>{esc(it[key])}</span>')
         if meta:
