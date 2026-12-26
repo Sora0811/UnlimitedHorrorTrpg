@@ -260,3 +260,13 @@
   - 劍魔魔導書：levels 5（D/C/B/A + S 缺級）／features 4／skills 6／att 0／prose 1
 - 驗證：3 JSON PASS、3 頁 render、玩家文字 regex 0；紀錄 `GRIMOIRE-PILOT-2026-12-27.md`；各 `_PILOT_grimoire_*_report.md`。
 - 下一步：其餘 17 本魔導書（`_B` 舊檔先比對）→ 修真 17 → 瞳術 30。
+
+### 6.7 魔導書 20 本全數完成 ＋ 修真／瞳術 pilot（2026-12-27 上午）
+
+- **魔導書 20／20**：pilot 3＋G1 4（夜天、天之滅龍、奧術神座、封印之書）＋G2 4（影靈衣、恩至尊、抱朴子、槍火之章）＋G3 4（火之滅龍、生化實驗室、第七之書、至衡之書）＋G4 5（荷布、蓋魯摩尼克、鐵之魔龍、阿爾特水晶、魔導王手札）；舊 `荷布的魔法作戰筆記_B` 不轉。
+- **修真 pilot 2**：體修（九層＋屬性層）、五行仙靈元法（D–S 五級）→ `build/convert_xiuzhen_reg.py`（第N層軸、attributes、描述段號 refs）。
+- **瞳術 pilot 2**：寫輪眼、直死魔眼 → `build/convert_doujutsu_reg.py`。
+- 進度：全站 **220 JSON PASS**；samples **194**；items **4,470 卡**（特性 1,357／技能 2,681／附屬 406／子資源 26）。
+- QA：新類別玩家文字 regex 0 真命中（2 誤中：OR10、節錄）；trait↔feature orphan 0；7 條空 text/effect 全在影靈衣（note 有規則文字、武器能力留附屬）。
+- 紀錄：`NEXT-BATCH-PROGRESS-2026-12-27.md`；報告 `_GRIMOIRE_G1..G4_report.md`、`_PILOT_xiuzhen_report.md`、`_PILOT_doujutsu_report.md`。
+- 下一步：修真其餘 15 → 瞳術其餘 28（含舊 3）→ 改造 176。
