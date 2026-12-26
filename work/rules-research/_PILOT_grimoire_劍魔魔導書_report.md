@@ -5,7 +5,7 @@
 - REG：`work/experiment/v6/reg/grimoire_劍魔魔導書.md`
 - 原文：`Resource/資源/魔導書/劍魔魔導書/index.html`（`R.parse_blocks('資源/魔導書/劍魔魔導書')`，共 56 段，段號 p1–p56）
 - 輸出頁：`reader/samples/grimoire_劍魔魔導書.html`
-- 结论：**RESULT: ok**
+- 結論：**RESULT: ok**
 
 ## 1. 覆核結果
 
