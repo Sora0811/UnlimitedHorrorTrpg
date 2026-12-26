@@ -272,8 +272,22 @@
     },
     {
       "kind": "skills",
-      "title": "D 級決鬥怪獸卡片",
-      "branch": "D級",
+      "title": "技能（依等級）",
+      "group_by": "level",
+      "level_order": [
+        "D",
+        "C",
+        "B",
+        "A",
+        "S"
+      ],
+      "branch_order": [
+        "D級",
+        "C級",
+        "B級",
+        "A級",
+        "S級"
+      ],
       "items": [
         {
           "name": "庫利波",
@@ -325,14 +339,7 @@
           "note": "完整決鬥怪獸規格見「決鬥怪獸」附屬。",
           "ref": "p81–p90",
           "produces": "飛翼庫利波"
-        }
-      ]
-    },
-    {
-      "kind": "skills",
-      "title": "C 級決鬥怪獸卡片",
-      "branch": "C級",
-      "items": [
+        },
         {
           "name": "漆黑之豹戰士",
           "level": "C",
@@ -383,14 +390,7 @@
           "note": "完整決鬥怪獸規格見「決鬥怪獸」附屬。",
           "ref": "p114–p125",
           "produces": "守城翼龍"
-        }
-      ]
-    },
-    {
-      "kind": "skills",
-      "title": "B 級決鬥怪獸卡片",
-      "branch": "B級",
-      "items": [
+        },
         {
           "name": "黑魔導女孩",
           "level": "B",
@@ -441,14 +441,7 @@
           "note": "完整決鬥怪獸規格見「決鬥怪獸」附屬。",
           "ref": "p150–p161",
           "produces": "廢品戰士"
-        }
-      ]
-    },
-    {
-      "kind": "skills",
-      "title": "A 級決鬥怪獸卡片",
-      "branch": "A級",
-      "items": [
+        },
         {
           "name": "黑魔導師",
           "level": "A",
@@ -516,14 +509,7 @@
           "note": "完整決鬥怪獸規格見「決鬥怪獸」附屬。",
           "ref": "p198–p209",
           "produces": "星塵龍"
-        }
-      ]
-    },
-    {
-      "kind": "skills",
-      "title": "S 級決鬥怪獸卡片",
-      "branch": "S級",
-      "items": [
+        },
         {
           "name": "奧西里斯天空龍",
           "level": "S",
@@ -578,5 +564,7 @@
       ]
     }
   ],
-  "notes": []
+  "notes": [
+    "【技能依等級重排 2026-12-26】原 5 個 skills section 合併為「技能（依等級）」，group_by=level：level_order=['D', 'C', 'B', 'A', 'S']、branch_order=['D級', 'C級', 'B級', 'A級', 'S級']；所有技能保留未刪。"
+  ]
 }

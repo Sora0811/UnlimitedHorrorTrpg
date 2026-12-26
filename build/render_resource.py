@@ -189,7 +189,7 @@ def render_skills(sec):
     group_by = sec.get('group_by') or 'branch'
     if group_by == 'level':
         # 先依等級（D→S）分組，再依 branch（流派）分組（例：九劍宗師 九派武術）
-        level_order = ['D', 'C', 'B', 'A', 'AA', 'S']
+        level_order = sec.get('level_order') or ['D', 'C', 'B', 'A', 'AA', 'S']
 
         def lkey(l):
             return level_order.index(l) if l in level_order else 99
@@ -429,6 +429,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .lvl-pre-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 .pv-ver{margin:8px 0;padding:6px 10px;border-left:3px solid var(--line);background:var(--card);border-radius:4px}
 .pv-ver h4{margin:0 0 2px;font-size:.88rem;color:var(--muted)}
+.pv-tag{font-size:.76rem;margin-left:4px;font-weight:normal}
 .pv-ver.pv-current{border-left-color:var(--accent)}
 .pv-text p{margin:.3em 0}
 del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
@@ -698,7 +699,7 @@ function copyCard(btn){
           later.forEach(function(g){ (g.replaces || []).forEach(function(x){ strikes.push(x); }); });
           var cur = (i === vs.length - 1);
           var ps = String(f.text || '').split(/\\n+/).filter(Boolean).map(function(x){ return '<p>' + strikePara(x, strikes) + '</p>'; }).join('');
-          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + (cur ? '（現行）' : '（舊版）') + '</h4><div class="pv-text">' + ps + '</div></div>');
+          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '<span class="pv-tag">' + (cur ? '（現行）' : '（舊版）') + '</span></h4><div class="pv-text">' + ps + '</div></div>');
         });
       } else {
         var f = vs[vs.length - 1];
@@ -742,6 +743,7 @@ function copyCard(btn){
     if (!body) return;
     var clone = body.cloneNode(true);
     clone.querySelectorAll('del').forEach(function(d){ d.parentNode.removeChild(d); });
+    clone.querySelectorAll('.pv-tag').forEach(function(d){ d.parentNode.removeChild(d); });
     clone.style.position = 'absolute'; clone.style.left = '-9999px'; clone.style.top = '0';
     document.body.appendChild(clone);
     var text = (clone.innerText || clone.textContent || '').replace(/\\n{3,}/g, '\\n\\n').trim();

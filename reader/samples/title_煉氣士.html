@@ -113,6 +113,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .lvl-pre-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 .pv-ver{margin:8px 0;padding:6px 10px;border-left:3px solid var(--line);background:var(--card);border-radius:4px}
 .pv-ver h4{margin:0 0 2px;font-size:.88rem;color:var(--muted)}
+.pv-tag{font-size:.76rem;margin-left:4px;font-weight:normal}
 .pv-ver.pv-current{border-left-color:var(--accent)}
 .pv-text p{margin:.3em 0}
 del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
@@ -129,7 +130,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>華人自稱龍的傳人，自古以來，龍氣與龍脈的概念早已滲透入華夏文化的方方面面，這些氣運不僅關係到國運，族運，更可以用間接的方式影響普通人，如果你已經能夠生成龍氣，你甚至可以自由的運用這股強大的力量，爲了獲取更多的力量，爲了防止龍脈被破壞，爲了對抗強敵，基於種種目的，越來越多的人開始形成組織，這些運用龍氣的人們自稱爲循龍者，這裏介紹的是其中一支煉氣士。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-6590962737683915366" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-3346044029811452159" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
@@ -471,7 +472,7 @@ function copyCard(btn){
           later.forEach(function(g){ (g.replaces || []).forEach(function(x){ strikes.push(x); }); });
           var cur = (i === vs.length - 1);
           var ps = String(f.text || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + strikePara(x, strikes) + '</p>'; }).join('');
-          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + (cur ? '（現行）' : '（舊版）') + '</h4><div class="pv-text">' + ps + '</div></div>');
+          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '<span class="pv-tag">' + (cur ? '（現行）' : '（舊版）') + '</span></h4><div class="pv-text">' + ps + '</div></div>');
         });
       } else {
         var f = vs[vs.length - 1];
@@ -515,6 +516,7 @@ function copyCard(btn){
     if (!body) return;
     var clone = body.cloneNode(true);
     clone.querySelectorAll('del').forEach(function(d){ d.parentNode.removeChild(d); });
+    clone.querySelectorAll('.pv-tag').forEach(function(d){ d.parentNode.removeChild(d); });
     clone.style.position = 'absolute'; clone.style.left = '-9999px'; clone.style.top = '0';
     document.body.appendChild(clone);
     var text = (clone.innerText || clone.textContent || '').replace(/\n{3,}/g, '\n\n').trim();

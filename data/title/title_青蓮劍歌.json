@@ -176,8 +176,13 @@
     },
     {
       "kind": "skills",
-      "title": "青蓮劍歌上半闕技能樹",
-      "branch": null,
+      "title": "技能（依等級）",
+      "group_by": "level",
+      "level_order": [
+        "C",
+        "B"
+      ],
+      "branch_order": [],
       "items": [
         {
           "name": "我本楚狂人",
@@ -291,14 +296,7 @@
           "note": null,
           "ref": "p96–p108",
           "produces": "劍氣蓮花（p101–p108）"
-        }
-      ]
-    },
-    {
-      "kind": "skills",
-      "title": "青蓮劍歌下半闕技能樹",
-      "branch": null,
-      "items": [
+        },
         {
           "name": "將進酒第一段",
           "level": "B",
@@ -382,5 +380,7 @@
       ]
     }
   ],
-  "notes": []
+  "notes": [
+    "【技能依等級重排 2026-12-26】原 2 個 skills section 合併為「技能（依等級）」，group_by=level：level_order=['C', 'B']、branch_order=[]；所有技能保留未刪。"
+  ]
 }

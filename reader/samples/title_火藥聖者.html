@@ -113,6 +113,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .lvl-pre-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 .pv-ver{margin:8px 0;padding:6px 10px;border-left:3px solid var(--line);background:var(--card);border-radius:4px}
 .pv-ver h4{margin:0 0 2px;font-size:.88rem;color:var(--muted)}
+.pv-tag{font-size:.76rem;margin-left:4px;font-weight:normal}
 .pv-ver.pv-current{border-left-color:var(--accent)}
 .pv-text p{margin:.3em 0}
 del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
@@ -130,7 +131,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>本稱號下提及的火槍，均爲發射結構上獨自包含擊發藥和單一彈頭，並且擊發藥通過高速燃燒作爲發射動力的槍械，具體哪些武器符合要求可由ST裁定。火藥的聖者必須要使用火槍才能施展和獲得本稱號下所有正面效果。</p><p>此外，你無法使用任何具備無限彈藥效果的槍械，使用該類槍械時，無論如何你都無法發射出彈藥。</p><p>在兌換本稱號時，你需要選擇一個關鍵屬性包含感知在內的心智系能量池作爲本稱號下所有能力的能耗，選定後不可更改。</p></div></section>
-<section id="s1" id="sec-6590962737683915366" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-3346044029811452159" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
@@ -461,7 +462,7 @@ function copyCard(btn){
           later.forEach(function(g){ (g.replaces || []).forEach(function(x){ strikes.push(x); }); });
           var cur = (i === vs.length - 1);
           var ps = String(f.text || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + strikePara(x, strikes) + '</p>'; }).join('');
-          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + (cur ? '（現行）' : '（舊版）') + '</h4><div class="pv-text">' + ps + '</div></div>');
+          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '<span class="pv-tag">' + (cur ? '（現行）' : '（舊版）') + '</span></h4><div class="pv-text">' + ps + '</div></div>');
         });
       } else {
         var f = vs[vs.length - 1];
@@ -505,6 +506,7 @@ function copyCard(btn){
     if (!body) return;
     var clone = body.cloneNode(true);
     clone.querySelectorAll('del').forEach(function(d){ d.parentNode.removeChild(d); });
+    clone.querySelectorAll('.pv-tag').forEach(function(d){ d.parentNode.removeChild(d); });
     clone.style.position = 'absolute'; clone.style.left = '-9999px'; clone.style.top = '0';
     document.body.appendChild(clone);
     var text = (clone.innerText || clone.textContent || '').replace(/\n{3,}/g, '\n\n').trim();

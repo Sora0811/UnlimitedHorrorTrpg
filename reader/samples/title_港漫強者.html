@@ -113,6 +113,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .lvl-pre-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 .pv-ver{margin:8px 0;padding:6px 10px;border-left:3px solid var(--line);background:var(--card);border-radius:4px}
 .pv-ver h4{margin:0 0 2px;font-size:.88rem;color:var(--muted)}
+.pv-tag{font-size:.76rem;margin-left:4px;font-weight:normal}
 .pv-ver.pv-current{border-left-color:var(--accent)}
 .pv-text p{margin:.3em 0}
 del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
@@ -129,7 +130,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>在港漫當中，永遠活躍着那麼一羣人：</p><p>他們擁有常人無法企及的力量，思考模式更是有着區別的差異；他們從來不會估計尋常人等的眼光，只有足夠“強”的生物才能獲得他們的認同；戰鬥對於他們來說就如呼吸一般重要，將強大的對手轟敗便讓他們感到無上喜悅；他們遇強則強，就算老天爺擋在他們面前，他們也只會用一雙鐵拳悍・然・逆・天。</p><p>――這羣傢伙或許有着各式各樣的綽號與異名。</p><p>但如果要用一個詞語來概括這類人，那麼便是――強者！</p><p>雖然港漫裏強者的力量來源稀奇古怪，從古武乃至生化病毒，不過發展到最後都會莫名其妙的演變成武學招式對轟。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-6590962737683915366" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-3346044029811452159" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">初武・萬里長城平地起</span>
@@ -545,7 +546,7 @@ function copyCard(btn){
           later.forEach(function(g){ (g.replaces || []).forEach(function(x){ strikes.push(x); }); });
           var cur = (i === vs.length - 1);
           var ps = String(f.text || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + strikePara(x, strikes) + '</p>'; }).join('');
-          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + (cur ? '（現行）' : '（舊版）') + '</h4><div class="pv-text">' + ps + '</div></div>');
+          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '<span class="pv-tag">' + (cur ? '（現行）' : '（舊版）') + '</span></h4><div class="pv-text">' + ps + '</div></div>');
         });
       } else {
         var f = vs[vs.length - 1];
@@ -589,6 +590,7 @@ function copyCard(btn){
     if (!body) return;
     var clone = body.cloneNode(true);
     clone.querySelectorAll('del').forEach(function(d){ d.parentNode.removeChild(d); });
+    clone.querySelectorAll('.pv-tag').forEach(function(d){ d.parentNode.removeChild(d); });
     clone.style.position = 'absolute'; clone.style.left = '-9999px'; clone.style.top = '0';
     document.body.appendChild(clone);
     var text = (clone.innerText || clone.textContent || '').replace(/\n{3,}/g, '\n\n').trim();

@@ -161,8 +161,13 @@
     },
     {
       "kind": "skills",
-      "title": "武僧技能樹",
-      "branch": null,
+      "title": "技能（依等級）",
+      "group_by": "level",
+      "level_order": [
+        "C",
+        "B"
+      ],
+      "branch_order": [],
       "items": [
         {
           "name": "氣感",
@@ -296,14 +301,7 @@
           "note": "前提：氣感",
           "ref": "p100–p107",
           "prerequisite": "氣感"
-        }
-      ]
-    },
-    {
-      "kind": "skills",
-      "title": "武術宗師技能樹",
-      "branch": null,
-      "items": [
+        },
         {
           "name": "彈指神通",
           "level": "B",
@@ -409,5 +407,7 @@
       ]
     }
   ],
-  "notes": []
+  "notes": [
+    "【技能依等級重排 2026-12-26】原 2 個 skills section 合併為「技能（依等級）」，group_by=level：level_order=['C', 'B']、branch_order=[]；所有技能保留未刪。"
+  ]
 }

@@ -113,6 +113,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .lvl-pre-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 .pv-ver{margin:8px 0;padding:6px 10px;border-left:3px solid var(--line);background:var(--card);border-radius:4px}
 .pv-ver h4{margin:0 0 2px;font-size:.88rem;color:var(--muted)}
+.pv-tag{font-size:.76rem;margin-left:4px;font-weight:normal}
 .pv-ver.pv-current{border-left-color:var(--accent)}
 .pv-text p{margin:.3em 0}
 del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
@@ -129,7 +130,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">墮氣</a> <a href="#s1">主體等級</a> <a href="#s3">黑印騎士技能</a> <a href="#s4">魔魂</a> <a href="#s5">魔魂</a> <a href="#s6">神翎</a> <a href="#s7">神翎強化（軍力／攻擊／防禦）</a> <a href="#s8">協力技</a> <a href="#s9">協力技</a> <a href="#s10">附體技</a> <a href="#s11">附體技</a> <a href="#s12">聖咎之劍</a></nav>
 <section id="s0" class="block"><h2>墮氣</h2><div class="prose"><p>墮氣是來自墮界的憤恨力量，與來自地獄的怨念相當，不但會侵蝕使用者的肉體，也同樣侵蝕使用者的神經，只有抱持者足夠覺悟的人才能使用這種能量。</p><p>墮氣無處不在，只要是存在死亡的世界就充盈着墮氣，區別只是能夠動用的多少而已。</p><p>墮氣不被視作是一個能量池。</p><p>墮氣池沒有上限，但人物單次行動中能使用的墮氣值不能超過人物決心上的自動成功數 +1 ，超過的部分每點墮氣會反噬而造成 1 點不可吸收減免的嚴重傷害，上限是此值的兩倍。</p><p>人物在一輪中能使用的墮氣值不超過人物決心和風度上自動成功數之和 +1 ，超過的部分每點墮氣會反噬而造成 1 點不可吸收減免的嚴重傷害，上限是人物的決心值。</p><p>以上三項傷害疊加，例如你一次行動中超限動用了 1 點墮氣，如果這同時超過了你一輪中的使用上限，你一共承受 2 點不可吸收減免的嚴重傷害。</p><p>墮氣的基本用法是可以將墮氣附在近戰攻擊中，以自由動作支付墮氣，每點墮氣可以在一輪中攻擊上獲得 +1DP 來自腐蝕能量的能量加值，以及 +1 破甲，並忽略物品 1 點硬度，此時武器的上會附有蒼白的火焰。</p></div></section>
-<section id="s1" id="sec-6590962737683915366" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-3346044029811452159" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
@@ -420,7 +421,7 @@ function copyCard(btn){
           later.forEach(function(g){ (g.replaces || []).forEach(function(x){ strikes.push(x); }); });
           var cur = (i === vs.length - 1);
           var ps = String(f.text || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + strikePara(x, strikes) + '</p>'; }).join('');
-          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + (cur ? '（現行）' : '（舊版）') + '</h4><div class="pv-text">' + ps + '</div></div>');
+          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '<span class="pv-tag">' + (cur ? '（現行）' : '（舊版）') + '</span></h4><div class="pv-text">' + ps + '</div></div>');
         });
       } else {
         var f = vs[vs.length - 1];
@@ -464,6 +465,7 @@ function copyCard(btn){
     if (!body) return;
     var clone = body.cloneNode(true);
     clone.querySelectorAll('del').forEach(function(d){ d.parentNode.removeChild(d); });
+    clone.querySelectorAll('.pv-tag').forEach(function(d){ d.parentNode.removeChild(d); });
     clone.style.position = 'absolute'; clone.style.left = '-9999px'; clone.style.top = '0';
     document.body.appendChild(clone);
     var text = (clone.innerText || clone.textContent || '').replace(/\n{3,}/g, '\n\n').trim();

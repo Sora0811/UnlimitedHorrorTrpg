@@ -53,6 +53,7 @@
 | `build/convert_title_reg.py` | 稱號 v6 REG → uhtrpg-resource/1 JSON 批次轉換（md-v2 抓特性全文；`--force` 覆寫）；2026-12-23 首批 149 檔 |
 | `build/apply_qa_rulings_2026_12_26.py` | 套用 2026-12-26 QA 回執 Q01–Q05（犬神使／死神稱號／九劍宗師）；Q06 欺詐師不變 |
 | `build/fix_shinigami_skills_jiujian_levels.py` | 死神稱號：53 技能全文回原文 txt；九劍宗師：9 校技能樹合併為依等級（group_by=level）＋levels.schools |
+| `build/apply_skills_group_by_level.py` | 18 個多 skills-section 稱號合併為單一「技能（依等級）」section（group_by=level、level_order、branch_order；技能全保留）；配 `render_skills` 的 level_order 支援 |
 | `build/check_resource_json.py` | 驗 `uhtrpg-resource/1` JSON（含 children 子資源） |
 | `build/split_deathmage_children.py` | 死靈法師 22 召喚物拆分為子資料來源（已執行） |
 | `build/make_reader_site.py` | md-v2 → 正式 reader 站（2026-12-21 已修：搜尋索引全文不截；重建會清空 reader/） |

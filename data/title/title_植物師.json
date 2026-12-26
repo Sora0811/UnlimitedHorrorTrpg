@@ -173,8 +173,14 @@
     },
     {
       "kind": "skills",
-      "title": "技能",
-      "branch": null,
+      "title": "技能（依等級）",
+      "group_by": "level",
+      "level_order": [
+        "D",
+        "C",
+        "B"
+      ],
+      "branch_order": [],
       "items": [
         {
           "name": "植物強化",
@@ -192,78 +198,6 @@
           "note": null,
           "ref": "p50–p54"
         },
-        {
-          "name": "陽光治療",
-          "level": "C",
-          "price": "C+1000",
-          "branch": null,
-          "action": "標準動作",
-          "cost": "見下",
-          "range": "敏感範圍",
-          "area": "無",
-          "target": "你所擁有的一株戰鬥植物",
-          "duration": "立即",
-          "text": null,
-          "effect": "消耗禪境花園中任意/點陽光，每點陽光將該植物1點生命值轉為完好。",
-          "note": null,
-          "ref": "p179–p187"
-        },
-        {
-          "name": "植物之力",
-          "level": "C",
-          "price": "C+1000",
-          "branch": null,
-          "action": "被動",
-          "cost": null,
-          "range": null,
-          "area": null,
-          "target": null,
-          "duration": null,
-          "text": null,
-          "effect": "所有植物攻擊檢定+ X點無名、天生防禦+X；X=最高傳奇屬性與手藝-園丁技能等級附加成功之和。",
-          "note": null,
-          "ref": "p188–p192"
-        },
-        {
-          "name": "植物之心",
-          "level": "B",
-          "price": "B+2000",
-          "branch": null,
-          "action": "標準動作",
-          "cost": "見下",
-          "range": "敏感範圍",
-          "area": "無",
-          "target": "你所擁有的一株戰鬥植物",
-          "duration": "一個場景",
-          "text": null,
-          "effect": "智力+手藝-園丁檢定；每1成功使該植物攻擊檢定+1DP無名、天生防禦+1。",
-          "note": null,
-          "ref": "p288–p296"
-        },
-        {
-          "name": "植物複製",
-          "level": "B",
-          "price": "B+2000",
-          "branch": null,
-          "action": "整輪動作",
-          "cost": "相當於召喚該植物所需消耗的陽光",
-          "range": "敏感範圍",
-          "area": "無",
-          "target": "你所擁有的一株戰鬥植物",
-          "duration": "一個場景",
-          "text": null,
-          "effect": "複製一株該植物，立即擺放；與原植物一模一樣，死亡不留種子。每場景次數=手藝-園丁等級附加成功。",
-          "note": null,
-          "ref": "p297–p306",
-          "produces": "複製的戰鬥植物"
-        }
-      ]
-    },
-    {
-      "kind": "skills",
-      "title": "戰鬥植物",
-      "branch": null,
-      "items": [
         {
           "name": "向日葵",
           "level": "D",
@@ -425,6 +359,38 @@
           "ref": "p167–p177"
         },
         {
+          "name": "陽光治療",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "見下",
+          "range": "敏感範圍",
+          "area": "無",
+          "target": "你所擁有的一株戰鬥植物",
+          "duration": "立即",
+          "text": null,
+          "effect": "消耗禪境花園中任意/點陽光，每點陽光將該植物1點生命值轉為完好。",
+          "note": null,
+          "ref": "p179–p187"
+        },
+        {
+          "name": "植物之力",
+          "level": "C",
+          "price": "C+1000",
+          "branch": null,
+          "action": "被動",
+          "cost": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": "所有植物攻擊檢定+ X點無名、天生防禦+X；X=最高傳奇屬性與手藝-園丁技能等級附加成功之和。",
+          "note": null,
+          "ref": "p188–p192"
+        },
+        {
           "name": "激光豌豆",
           "level": "C",
           "price": "C+1000",
@@ -553,6 +519,39 @@
           "ref": "p275–p286"
         },
         {
+          "name": "植物之心",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "標準動作",
+          "cost": "見下",
+          "range": "敏感範圍",
+          "area": "無",
+          "target": "你所擁有的一株戰鬥植物",
+          "duration": "一個場景",
+          "text": null,
+          "effect": "智力+手藝-園丁檢定；每1成功使該植物攻擊檢定+1DP無名、天生防禦+1。",
+          "note": null,
+          "ref": "p288–p296"
+        },
+        {
+          "name": "植物複製",
+          "level": "B",
+          "price": "B+2000",
+          "branch": null,
+          "action": "整輪動作",
+          "cost": "相當於召喚該植物所需消耗的陽光",
+          "range": "敏感範圍",
+          "area": "無",
+          "target": "你所擁有的一株戰鬥植物",
+          "duration": "一個場景",
+          "text": null,
+          "effect": "複製一株該植物，立即擺放；與原植物一模一樣，死亡不留種子。每場景次數=手藝-園丁等級附加成功。",
+          "note": null,
+          "ref": "p297–p306",
+          "produces": "複製的戰鬥植物"
+        },
+        {
           "name": "末日菇",
           "level": "B",
           "price": "B+2000",
@@ -635,5 +634,7 @@
       ]
     }
   ],
-  "notes": []
+  "notes": [
+    "【技能依等級重排 2026-12-26】原 2 個 skills section 合併為「技能（依等級）」，group_by=level：level_order=['D', 'C', 'B']、branch_order=[]；所有技能保留未刪。"
+  ]
 }

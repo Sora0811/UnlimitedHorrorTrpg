@@ -113,6 +113,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .lvl-pre-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 .pv-ver{margin:8px 0;padding:6px 10px;border-left:3px solid var(--line);background:var(--card);border-radius:4px}
 .pv-ver h4{margin:0 0 2px;font-size:.88rem;color:var(--muted)}
+.pv-tag{font-size:.76rem;margin-left:4px;font-weight:normal}
 .pv-ver.pv-current{border-left-color:var(--accent)}
 .pv-text p{margin:.3em 0}
 del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
@@ -130,7 +131,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>無</p><p>### 從容不迫</p><p>無論遇到什麼樣的戰況，刀藤流的傳承者總能在第一時間做出最好的應對。你進行近戰白刃攻擊時，從宣言你所選中的攻擊目標開始到你此次攻擊的傷害結算完畢爲止，在此期間你不會被來自敵人的反射動作插入你的行動。</p><p>### 洞悉萬明</p><p>隨着戰鬥的進行，敵人的動作會被一點點的看破。當從你進入戰鬥時，每回合開始，你的攻擊檢定和防禦便增加你傳奇感知/點洞察加值，最高不超過18點。當戰鬥結束，這些加值會立即失去。</p><p>### 急速閃刃</p><p>刀藤流的所有招式，都有着令人難以應對的速度。你在進行近戰白刃攻擊時，會獲得18點高速效果，若你原本便具備等額或者更高的高速，則改爲你的高速增加9點。</p><p>刀藤流劍技</p><p>## 刀藤流拔刀術——『折羽』</p><p>價格：B+2000</p><p>動作：標準</p><p>能耗：5點星辰力</p><p>射程：觸及</p><p>目標：一個目標</p><p>範圍：無</p><p>持續：立即</p></div></section>
-<section id="s1" id="sec-6590962737683915366" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-3346044029811452159" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">刀藤流總綱</span>
@@ -322,7 +323,7 @@ function copyCard(btn){
           later.forEach(function(g){ (g.replaces || []).forEach(function(x){ strikes.push(x); }); });
           var cur = (i === vs.length - 1);
           var ps = String(f.text || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + strikePara(x, strikes) + '</p>'; }).join('');
-          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + (cur ? '（現行）' : '（舊版）') + '</h4><div class="pv-text">' + ps + '</div></div>');
+          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '<span class="pv-tag">' + (cur ? '（現行）' : '（舊版）') + '</span></h4><div class="pv-text">' + ps + '</div></div>');
         });
       } else {
         var f = vs[vs.length - 1];
@@ -366,6 +367,7 @@ function copyCard(btn){
     if (!body) return;
     var clone = body.cloneNode(true);
     clone.querySelectorAll('del').forEach(function(d){ d.parentNode.removeChild(d); });
+    clone.querySelectorAll('.pv-tag').forEach(function(d){ d.parentNode.removeChild(d); });
     clone.style.position = 'absolute'; clone.style.left = '-9999px'; clone.style.top = '0';
     document.body.appendChild(clone);
     var text = (clone.innerText || clone.textContent || '').replace(/\n{3,}/g, '\n\n').trim();

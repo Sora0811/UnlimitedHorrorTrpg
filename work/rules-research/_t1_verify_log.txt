@@ -1,0 +1,35 @@
+CHECK 阿薩辛刺客 exit=0 :: files 1 bad 0
+RENDER 阿薩辛刺客 exit=0
+CHECK 原力女巫_暗夜姐妹 exit=0 :: files 1 bad 0
+RENDER 原力女巫_暗夜姐妹 exit=0
+CHECK 戰場廚師 exit=0 :: files 1 bad 0
+RENDER 戰場廚師 exit=0
+CHECK 魔法殺手 exit=0 :: files 1 bad 0
+RENDER 魔法殺手 exit=0
+CHECK 符咒師 exit=0 :: files 1 bad 0
+RENDER 符咒師 exit=0
+CHECK 老惡棍 exit=0 :: files 1 bad 0
+RENDER 老惡棍 exit=0
+CHECK 獵人 exit=0 :: files 1 bad 0
+RENDER 獵人 exit=0
+CHECK 調律師 exit=0 :: files 1 bad 0
+RENDER 調律師 exit=0
+CHECK 狂戰士 exit=0 :: files 1 bad 0
+RENDER 狂戰士 exit=0
+CHECK 魔法職人 exit=0 :: files 1 bad 0
+RENDER 魔法職人 exit=0
+OK  阿薩辛刺客 C 提升-堅定不移 len=29 paras=[28]
+OK  原力女巫_暗夜姐妹 C 提升 - 原力法師 len=38 paras=[30]
+OK  原力女巫_暗夜姐妹 B 達索米爾鍊金術 len=200 paras=[36]
+OK  戰場廚師 A 戰場廚師的行爲準則 len=21 paras=[39]
+OK  魔法殺手 C 提升-高速 len=25 paras=[23]
+OK  魔法殺手 B 提升-高速 len=31 paras=[31]
+OK  符咒師 C 分支訓練 len=187 paras=[22, 23, 24, 25]
+OK  符咒師 B 提升-分支訓練 len=221 paras=[31, 32, 33, 34]
+OK  老惡棍 B 蝴蝶刀掌握 len=85 paras=[33]
+OK  獵人 D 怪獸殺手 len=61 paras=[9]
+OK  調律師 C 火雞與農場主 - 認知 len=249 paras=[18, 19]
+OK  調律師 A MWI- 使用 len=281 paras=[47, 48, 49, 50, 51, 52, 53]
+OK  狂戰士 C 提升――狂暴 len=125 paras=[22, 23]
+OK  魔法職人 B 蓋亞之子 len=99 paras=[31]
+TOTAL 14/14 OK

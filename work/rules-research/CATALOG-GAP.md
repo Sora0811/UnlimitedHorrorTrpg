@@ -233,3 +233,12 @@
 - **reader UI：選級預覽＋替換劃線＋複製**（太陽階梯 traits 模式＋ CO指揮官 matrix 模式）：`level_preview` 頂層 config、`features[].replaces` 句段標 `<del>` 紅線刪除線、現行版標示、`複製此級` 剔除 `<del>`；無頭 Edge 實測通過（SCHEMA §8）。
 - 全站：196 JSON PASS、197 頁、item 3,967；技能 text+effect 皆空 0。收尾紀錄 `JSON-QA-CLEANUP-2026-12-26.md`。
 - 未動：18 檔多 skills-section 依等級重排、branch→schools 6 檔、非節錄疑似錯置清單、下一類（改造 176）。
+
+### 6.4 稱號收尾第二輪（2026-12-26 晚；使用者選項 1–3）
+
+- **非節錄疑似錯置**（T1，10 檔／14 條）：features[].text 回原文修正（阿薩辛 C 提升-堅定不移、原力女巫 C/B、戰場廚師 A、魔法殺手 C/B、符咒師 C/B、老惡棍 B、獵人 D、調律師 C/A、狂戰士 C、魔法職人 B）。符咒師 C/B 併入分支條文於 text（無 options）。待覆核：戰場廚師 p40 特殊句目前無處放。報告 `_ANOMALY_T1_report.md`。
+- **18 檔多 skills-section 依等級重排**：`build/apply_skills_group_by_level.py` 合併為單一「技能（依等級）」group_by=level（level_order/branch_order；所有技能保留）；renderer 支援 sec.level_order。18 檔：反擊咒術士、太陽階梯、怪物獵人、戰士、植物師、武僧路線、決鬥者、狩魔獵人、獵人、皇家護衛、絕地武士、聖騎士、聖鬥士、舞者、薩滿祭司、術士、青蓮劍歌、鬼滅之刃。
+- **branch→schools**（T2，5 檔改；CO 無 skills 未改）：戰士/聖騎士/薩滿祭司/術士/靈魂觸發者；聖騎士依原文三騎士道四樹皆可學（無「第三系禁用」，REG §0 係推讀）；戰士/薩滿跨路線樹只開 D 級但 schools 只能整樹 union（畫面顆粒度限制）。報告 `_BRANCHSCHOOLS_T2_report.md`。
+- **太陽階梯 replaces 精修**（T3）：C 二類生命 6 條、A 二類生命 1 條；B 血肉根鬚移除 replaces（無明確替換語，兩段並存）；複製 `.pv-tag` 一併移除（無「舊版/現行」字樣）。報告 `_SOLAR_REPLACES_T3_report.md`。
+- 驗證：196 JSON PASS；197 頁；items 3,967；技能 text+effect 皆空 0；無頭 Edge 測試 太陽階梯 C（del=7、複製無舊支付1點/有新3點/保留無能量條件）、戰士/術士/靈魂觸發者分支篩選 OK。紀錄 `QA-CLEANUP-2-2026-12-26.md`。
+- 尚未做：下一大類 **改造 176**（無 REG）→ 瞳術 30／魔導書 21／修真 17（有 REG）。

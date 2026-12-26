@@ -113,6 +113,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .lvl-pre-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 .pv-ver{margin:8px 0;padding:6px 10px;border-left:3px solid var(--line);background:var(--card);border-radius:4px}
 .pv-ver h4{margin:0 0 2px;font-size:.88rem;color:var(--muted)}
+.pv-tag{font-size:.76rem;margin-left:4px;font-weight:normal}
 .pv-ver.pv-current{border-left-color:var(--accent)}
 .pv-text p{margin:.3em 0}
 del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
@@ -130,7 +131,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>這一強化針對使用槍械的遠程打擊者，如果ST允許，也可以應用於弓箭等其他不太違和的遠程武器。若如此做，則將前提中的“槍械”改爲“弓箭”。並將資源中下述所有的“槍械”改爲“弓箭”，“狙擊槍”改爲“弓箭”。</p><p>## D</p><p>價格：D+1000</p><p>能量池：無</p><p>技能樹：開啓D級狙擊手技能樹</p><p>特性：瞄準大師（三特性）、離奇出手（雙特性）</p><p>由於沒有能量池，額外獲得1個特性。</p><p>無</p><p>無</p><p>無</p><p>One shoot, one kill!：你習慣了用第一發子彈終結戰鬥，開第二槍對你來說就是一種失敗。</p><p>每個敵人一次，當本場戰鬥其第一次受到來源爲你的瞄準射擊時，你的破甲和破魔獲得相當於你傳奇決心+槍械技能等級帶來的附加成功數/點的提升，並且忽略等同於本數值的傷害吸收或者傷害減免，由你選擇。</p><p>### 死亡直覺</p><p>當你的視線完全聚焦在你的狙擊目標上時，你的潛意識也會竭力調動你的感官，這使得你更加謹慎而致命，不放過你周圍一絲機會或是細微的危險徵兆。這使得你獲得等同於敏感視覺範圍的盲感。在你的盲感範圍內，你免疫A級措手不及，也無法被突襲。</p><p>### D級狙擊手技能樹</p><p>#### 超距打擊</p><p>價格：D+500</p><p>動作：被動</p><p>由於本技能是反射動作啓動，所以在本技能的使用時間內，其他任何目標不得使用反射動作。</p><p>增幅：強烈的執念使得你在啓動決死一擊時，可以額外消耗意志力爲決死一擊附加額外的效果：</p><p>**消耗意志力上限30%的意志力**</p><p>決死一擊無視非【神兵】肉體的天生防禦，無視非【神兵】盔甲或者盾牌提供的盔甲防禦與盾牌防禦。</p><p>**白色死神**</p><p>價格：A+ 4 000</p><p>動作：移動動作</p><p>能耗：5點意志力</p><p>射程：以自身爲中心</p><p>目標：所有目標</p><p>範圍：視距範圍</p><p>持續：一個場景/解消</p></div></section>
-<section id="s1" id="sec-6590962737683915366" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-3346044029811452159" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
@@ -423,7 +424,7 @@ function copyCard(btn){
           later.forEach(function(g){ (g.replaces || []).forEach(function(x){ strikes.push(x); }); });
           var cur = (i === vs.length - 1);
           var ps = String(f.text || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + strikePara(x, strikes) + '</p>'; }).join('');
-          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + (cur ? '（現行）' : '（舊版）') + '</h4><div class="pv-text">' + ps + '</div></div>');
+          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '<span class="pv-tag">' + (cur ? '（現行）' : '（舊版）') + '</span></h4><div class="pv-text">' + ps + '</div></div>');
         });
       } else {
         var f = vs[vs.length - 1];
@@ -467,6 +468,7 @@ function copyCard(btn){
     if (!body) return;
     var clone = body.cloneNode(true);
     clone.querySelectorAll('del').forEach(function(d){ d.parentNode.removeChild(d); });
+    clone.querySelectorAll('.pv-tag').forEach(function(d){ d.parentNode.removeChild(d); });
     clone.style.position = 'absolute'; clone.style.left = '-9999px'; clone.style.top = '0';
     document.body.appendChild(clone);
     var text = (clone.innerText || clone.textContent || '').replace(/\n{3,}/g, '\n\n').trim();
