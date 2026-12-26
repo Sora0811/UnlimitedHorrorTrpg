@@ -282,6 +282,20 @@ def render_children(sec):
     return '\n'.join(out)
 
 
+def render_level_preview(cfg):
+    levels = cfg.get('levels') or ['D', 'C', 'B', 'A', 'AA', 'S']
+    out = [f'<section id="lvl-preview" class="block preview-board"><h2>{esc(cfg.get("title", "選級預覽"))}</h2>']
+    if cfg.get('note'):
+        out.append(f'<p class="opt-note">{esc(cfg["note"])}</p>')
+    out.append('<div class="lvl-pre-bar">')
+    for lv in levels:
+        out.append(f'<button type="button" class="lvl-pre-btn" data-level="{esc(lv)}" onclick="showLevel(this.dataset.level)">{esc(lv)}</button>')
+    out.append('<button type="button" class="opt-clear" onclick="copyPreview()">複製此級</button></div>')
+    out.append('<div class="lvl-pre-body" id="lvl-pre-body"></div>')
+    out.append('<div class="opt-status" id="lvl-pre-status"></div></section>')
+    return '\n'.join(out)
+
+
 def render_options(sec):
     title = esc(sec.get('title', '選項'))
     out = [f'<section class="block options-board"><h2>{title}</h2>']
@@ -407,6 +421,20 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .skill-level-group{margin-bottom:8px}
 .branch-h.sub{font-size:.95rem;margin:8px 0 3px;color:var(--muted);border-bottom:none}
+.preview-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:20px}
+.preview-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
+.lvl-pre-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0 8px}
+.lvl-pre-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.lvl-pre-btn:hover{border-color:var(--accent);color:var(--accent)}
+.lvl-pre-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.pv-ver{margin:8px 0;padding:6px 10px;border-left:3px solid var(--line);background:var(--card);border-radius:4px}
+.pv-ver h4{margin:0 0 2px;font-size:.88rem;color:var(--muted)}
+.pv-ver.pv-current{border-left-color:var(--accent)}
+.pv-text p{margin:.3em 0}
+del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
+.pv-table{border-collapse:collapse;width:100%;font-size:.85rem;margin:4px 0 10px}
+.pv-table th,.pv-table td{border:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}
+.pv-table th{background:rgba(184,134,43,.12)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -469,15 +497,20 @@ def render(d):
                     for lv, txt in (o.get('benefits') or {}).items():
                         d.setdefault(lv, []).append(txt)
     options_sec = next((s for s in secs if s.get('kind') == 'options'), None)
+    preview_cfg = d.get('level_preview') or None
     # TOC
     anchors = []
     opt_anchor_done = False
+    pre_anchor_done = False
     for i, s in enumerate(secs):
         if s.get('kind') in ('features', 'options'):
             continue
         if s.get('kind') == 'levels' and options_sec is not None and not opt_anchor_done:
             anchors.append(f'<a href="#opts-board">{esc(options_sec.get("title", "選項"))}</a>')
             opt_anchor_done = True
+        if s.get('kind') == 'levels' and preview_cfg is not None and not pre_anchor_done:
+            anchors.append(f'<a href="#lvl-preview">{esc(preview_cfg.get("title", "選級預覽"))}</a>')
+            pre_anchor_done = True
         if s.get('title'):
             anchors.append(f'<a href="#s{i}">{esc(s["title"])}</a>')
     if options_sec is not None and not opt_anchor_done:
@@ -499,6 +532,7 @@ def render(d):
                 if b and b not in branch_vals:
                     branch_vals.append(b)
     options_rendered = False
+    preview_rendered = False
     branch_bar_rendered = False
     tree_rendered = False
     for i, s in enumerate(secs):
@@ -508,6 +542,9 @@ def render(d):
             ob = render_options(options_sec)
             out.append(ob.replace('<section ', '<section id="opts-board" ', 1))
             options_rendered = True
+        if s.get('kind') == 'levels' and preview_cfg is not None and not preview_rendered:
+            out.append(render_level_preview(preview_cfg))
+            preview_rendered = True
         if s.get('kind') == 'levels' and len(branch_vals) > 1 and not branch_bar_rendered:
             bb = ['<div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span>',
                   '<button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button>']
@@ -615,6 +652,107 @@ function copyCard(btn){
     window.applyChoice();
   };
   window.applyChoice();
+})();
+</script>''')
+    out.append('''<script>
+(function(){
+  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
+  var CFG = RES.level_preview;
+  if (!CFG) return;
+  var LEVELS = CFG.levels || ['D','C','B','A','AA','S'];
+  var CUR = LEVELS[0] || '';
+  function ix(l){ var i = LEVELS.indexOf(l); return i < 0 ? 99 : i; }
+  function eh(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function para(t){ return String(t || '').split(/\\n+/).filter(Boolean).map(function(x){ return '<p>' + eh(x) + '</p>'; }).join(''); }
+  function strikePara(t, list){
+    var out = eh(t);
+    (list || []).forEach(function(s){
+      var e = eh(s);
+      if (e && out.indexOf(e) >= 0) out = out.split(e).join('<del>' + e + '</del>');
+    });
+    return out;
+  }
+  function allFeats(){
+    var a = [];
+    (RES.sections || []).forEach(function(s){ if (s.kind === 'features') a = a.concat(s.items || []); });
+    return a;
+  }
+  function renderTraits(lv){
+    var maxIx = ix(lv);
+    var fs = allFeats().filter(function(f){ return ix(f.level) <= maxIx; });
+    var order = []; var groups = {};
+    fs.forEach(function(f){
+      var nm = f.name || '';
+      var base = nm.replace(/^提升[-—–－]\\s*/, '');
+      if (!groups[base]) { groups[base] = []; order.push(base); }
+      groups[base].push(f);
+    });
+    var html = [];
+    order.forEach(function(base){
+      var vs = groups[base].sort(function(a,b){ return ix(a.level) - ix(b.level); });
+      var isChain = vs.length > 1 && vs.some(function(f){ return /^提升[-—–－]/.test(f.name || ''); });
+      if (isChain) {
+        vs.forEach(function(f, i){
+          var later = vs.slice(i + 1);
+          var strikes = [];
+          later.forEach(function(g){ (g.replaces || []).forEach(function(x){ strikes.push(x); }); });
+          var cur = (i === vs.length - 1);
+          var ps = String(f.text || '').split(/\\n+/).filter(Boolean).map(function(x){ return '<p>' + strikePara(x, strikes) + '</p>'; }).join('');
+          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + (cur ? '（現行）' : '（舊版）') + '</h4><div class="pv-text">' + ps + '</div></div>');
+        });
+      } else {
+        var f = vs[vs.length - 1];
+        html.push('<div class="pv-ver pv-current"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '</h4><div class="pv-text">' + para(f.text) + '</div></div>');
+      }
+    });
+    return html.join('');
+  }
+  function renderMatrix(lv){
+    var html = [];
+    var mat = null;
+    (RES.sections || []).forEach(function(s){ if (s.kind === 'matrix' && s.headers && String(s.headers[0]).indexOf('等級') >= 0 && !mat) mat = s; });
+    if (mat) {
+      var row = null;
+      (mat.rows || []).forEach(function(r){ if (String(r[0]) === String(lv)) row = r; });
+      if (row) {
+        html.push('<table class="pv-table"><thead><tr>' + mat.headers.map(function(h){ return '<th>' + eh(h) + '</th>'; }).join('') + '</tr></thead><tbody><tr>' + row.map(function(c){ return '<td>' + eh(c) + '</td>'; }).join('') + '</tr></tbody></table>');
+      }
+    }
+    (RES.sections || []).forEach(function(s){
+      if (s.kind !== 'levels') return;
+      (s.rows || []).forEach(function(r){
+        if (r.text && ix(r.level) <= ix(lv) && ix(r.level) < 99) {
+          html.push('<div class="pv-ver pv-current"><h4>' + eh((r.label || r.level) + '') + '</h4><div class="pv-text">' + para(r.text) + '</div></div>');
+        }
+      });
+    });
+    return html.join('');
+  }
+  window.showLevel = function(lv){
+    if (LEVELS.indexOf(lv) < 0) return;
+    CUR = lv;
+    var body = document.getElementById('lvl-pre-body');
+    body.innerHTML = ((CFG.mode || 'traits') === 'matrix') ? renderMatrix(lv) : renderTraits(lv);
+    document.querySelectorAll('.lvl-pre-btn').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-level') === lv); });
+    var st = document.getElementById('lvl-pre-status');
+    if (st) st.textContent = '目前檢視：' + lv + ' 級（列出本級以上已取得的內容；紅色刪除線為已被替換的舊句段）';
+  };
+  window.copyPreview = function(){
+    var body = document.getElementById('lvl-pre-body');
+    if (!body) return;
+    var clone = body.cloneNode(true);
+    clone.querySelectorAll('del').forEach(function(d){ d.parentNode.removeChild(d); });
+    clone.style.position = 'absolute'; clone.style.left = '-9999px'; clone.style.top = '0';
+    document.body.appendChild(clone);
+    var text = (clone.innerText || clone.textContent || '').replace(/\\n{3,}/g, '\\n\\n').trim();
+    document.body.removeChild(clone);
+    var pre = (RES.name || '') + '（' + CUR + ' 級）\\n\\n';
+    text = pre + text;
+    function done(){ var st = document.getElementById('lvl-pre-status'); if (st) st.textContent = '已複製 ' + CUR + ' 級（' + text.length + ' 字）'; }
+    function fallback(){ var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch(e){} document.body.removeChild(ta); done(); }
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
+  };
+  window.showLevel(CUR);
 })();
 </script>''')
     out.append('</body></html>')

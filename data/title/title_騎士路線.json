@@ -103,6 +103,18 @@
       ]
     },
     {
+      "kind": "attachments",
+      "title": "附屬",
+      "items": [
+        {
+          "name": "神賜坐騎",
+          "relation": "生成",
+          "text": "動物夥伴：你獲得神賜坐騎。",
+          "ref": "p6"
+        }
+      ]
+    },
+    {
       "kind": "skills",
       "title": "技能",
       "branch": null,

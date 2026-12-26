@@ -105,6 +105,20 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .skill-level-group{margin-bottom:8px}
 .branch-h.sub{font-size:.95rem;margin:8px 0 3px;color:var(--muted);border-bottom:none}
+.preview-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:20px}
+.preview-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
+.lvl-pre-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0 8px}
+.lvl-pre-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.lvl-pre-btn:hover{border-color:var(--accent);color:var(--accent)}
+.lvl-pre-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.pv-ver{margin:8px 0;padding:6px 10px;border-left:3px solid var(--line);background:var(--card);border-radius:4px}
+.pv-ver h4{margin:0 0 2px;font-size:.88rem;color:var(--muted)}
+.pv-ver.pv-current{border-left-color:var(--accent)}
+.pv-text p{margin:.3em 0}
+del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
+.pv-table{border-collapse:collapse;width:100%;font-size:.85rem;margin:4px 0 10px}
+.pv-table th,.pv-table td{border:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}
+.pv-table th{background:rgba(184,134,43,.12)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -116,7 +130,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 </header>
 <nav class="toc"><a href="#s0">決鬥怪獸規則</a> <a href="#s1">主體等級</a> <a href="#s2">等級與決鬥怪獸卡片</a> <a href="#s3">決鬥者專用裝備</a> <a href="#s4">決鬥怪獸</a> <a href="#s5">D 級決鬥怪獸卡片</a> <a href="#s6">C 級決鬥怪獸卡片</a> <a href="#s7">B 級決鬥怪獸卡片</a> <a href="#s8">A 級決鬥怪獸卡片</a> <a href="#s9">S 級決鬥怪獸卡片</a></nav>
 <section id="s0" class="block"><h2>決鬥怪獸規則</h2><div class="prose"><p>決鬥怪獸是決鬥者的信念和力量的來源，決鬥者將決鬥怪獸視爲夥伴，相信決鬥怪獸卡中寄宿着決鬥怪獸的靈魂。從主神處購買的決鬥怪獸是以卡片的形式獲得。</p><p>將 卡片持在手中或放在決鬥盤上召喚決鬥怪獸是一個標準動作，消耗精神力， D 級決鬥怪獸需要消耗 1 點精神力， C 級 3 點， B 級 5 點， A 級 7 點， S 級 9 點。召喚每一隻決鬥怪獸時，進行意志檢定，每 1 成功可以使決鬥怪獸維持 1 輪，非戰鬥情況下，每1成功可以維持1分鐘。只有擁有決鬥盤的決鬥者纔可以一次性召喚多隻決鬥怪獸，你可以選擇一次召喚一隻決鬥怪獸或者一次召喚多隻決鬥怪獸，假如你一次只召喚一隻決鬥怪獸，那麼你還可以立刻控制該決鬥怪獸行動一輪。當決鬥怪獸可維持時間到時，決鬥者可以選擇讓其消失，並將卡片送入墓地，或者花費一個自由動作以及同樣的精神力點數將其繼續維持，此時需要再投一次召喚判定以確定接下來可以維持的輪數。</p><p>用決鬥盤召喚出的決鬥怪獸並非決鬥精靈，雖然擁有心智屬性，但是沒有自主意識，決鬥者不加以操縱便不會戰鬥，所以決鬥怪獸並沒有決心、操控和沉着屬性，因此決鬥怪獸的意志力和先攻值使用決鬥者的意志力和先攻值。但是決鬥者在控制決鬥怪獸時可以花費自身的意志值爲決鬥怪獸的判定加骰。此外決鬥怪獸的魔力值不能夠回覆，但是決鬥怪獸每次從卡片形態召喚出場時，魔力值均爲滿值。每隻決鬥怪獸只有一條生命槽，決鬥怪獸不會受到衝擊傷害和異常狀態影響，當嚴重傷害超過生命值上限時則視爲被戰鬥破壞。被戰鬥破壞的決鬥怪獸和被決鬥者犧牲的決鬥怪獸會化爲圖形碎片消失，卡片則會被決鬥盤自動送入決鬥盤的墓地格，除非使用特殊的魔法陷阱卡片，否則這張卡在該場景內無法再度使用。當戰鬥結束時決鬥盤關閉時，送入墓地的卡片會一起回到卡組。</p><p>決鬥怪獸持續的輪數中，用精神力去支配決鬥怪獸戰鬥或施法等，你每次同時維持以及支配決鬥怪獸最大數量爲你的決鬥者訓練等級（ D1-AA5 ）。當你控制一隻時無需動作，同時控制2只決鬥怪獸行動需要花費一個迅捷動作，控制3只時需要花費一個移動動作，控制4只時需要花費一個標準動作，控制5只時需要花費一個整輪動作。由於同時操縱多體決鬥怪獸對於決鬥者來說精神負擔很大，，並且每額外操縱一隻決鬥怪獸每輪就會使你受到2點可疊加，不可減免的精神束縛效果，不會造成嚴重後果，並且效果只持續一輪。決鬥怪獸和普通人一樣每輪都有一個移動動作，一個迅捷動作和一個標準動作。決鬥怪獸可以控制的距離等同於決鬥者感知 *20 米，一旦離開這個距離決鬥怪獸就會自動消失。當決鬥者以反射動作操縱決鬥怪獸發動某個技能時，會同時消耗掉決鬥者和決鬥怪獸兩者的反射動作。</p></div></section>
-<section id="s1" id="sec-9122928528255784160" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-6590962737683915366" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">二星決鬥者</span>
@@ -413,6 +427,107 @@ function copyCard(btn){
     window.applyChoice();
   };
   window.applyChoice();
+})();
+</script>
+<script>
+(function(){
+  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
+  var CFG = RES.level_preview;
+  if (!CFG) return;
+  var LEVELS = CFG.levels || ['D','C','B','A','AA','S'];
+  var CUR = LEVELS[0] || '';
+  function ix(l){ var i = LEVELS.indexOf(l); return i < 0 ? 99 : i; }
+  function eh(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function para(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + eh(x) + '</p>'; }).join(''); }
+  function strikePara(t, list){
+    var out = eh(t);
+    (list || []).forEach(function(s){
+      var e = eh(s);
+      if (e && out.indexOf(e) >= 0) out = out.split(e).join('<del>' + e + '</del>');
+    });
+    return out;
+  }
+  function allFeats(){
+    var a = [];
+    (RES.sections || []).forEach(function(s){ if (s.kind === 'features') a = a.concat(s.items || []); });
+    return a;
+  }
+  function renderTraits(lv){
+    var maxIx = ix(lv);
+    var fs = allFeats().filter(function(f){ return ix(f.level) <= maxIx; });
+    var order = []; var groups = {};
+    fs.forEach(function(f){
+      var nm = f.name || '';
+      var base = nm.replace(/^提升[-—–－]\s*/, '');
+      if (!groups[base]) { groups[base] = []; order.push(base); }
+      groups[base].push(f);
+    });
+    var html = [];
+    order.forEach(function(base){
+      var vs = groups[base].sort(function(a,b){ return ix(a.level) - ix(b.level); });
+      var isChain = vs.length > 1 && vs.some(function(f){ return /^提升[-—–－]/.test(f.name || ''); });
+      if (isChain) {
+        vs.forEach(function(f, i){
+          var later = vs.slice(i + 1);
+          var strikes = [];
+          later.forEach(function(g){ (g.replaces || []).forEach(function(x){ strikes.push(x); }); });
+          var cur = (i === vs.length - 1);
+          var ps = String(f.text || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + strikePara(x, strikes) + '</p>'; }).join('');
+          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + (cur ? '（現行）' : '（舊版）') + '</h4><div class="pv-text">' + ps + '</div></div>');
+        });
+      } else {
+        var f = vs[vs.length - 1];
+        html.push('<div class="pv-ver pv-current"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '</h4><div class="pv-text">' + para(f.text) + '</div></div>');
+      }
+    });
+    return html.join('');
+  }
+  function renderMatrix(lv){
+    var html = [];
+    var mat = null;
+    (RES.sections || []).forEach(function(s){ if (s.kind === 'matrix' && s.headers && String(s.headers[0]).indexOf('等級') >= 0 && !mat) mat = s; });
+    if (mat) {
+      var row = null;
+      (mat.rows || []).forEach(function(r){ if (String(r[0]) === String(lv)) row = r; });
+      if (row) {
+        html.push('<table class="pv-table"><thead><tr>' + mat.headers.map(function(h){ return '<th>' + eh(h) + '</th>'; }).join('') + '</tr></thead><tbody><tr>' + row.map(function(c){ return '<td>' + eh(c) + '</td>'; }).join('') + '</tr></tbody></table>');
+      }
+    }
+    (RES.sections || []).forEach(function(s){
+      if (s.kind !== 'levels') return;
+      (s.rows || []).forEach(function(r){
+        if (r.text && ix(r.level) <= ix(lv) && ix(r.level) < 99) {
+          html.push('<div class="pv-ver pv-current"><h4>' + eh((r.label || r.level) + '') + '</h4><div class="pv-text">' + para(r.text) + '</div></div>');
+        }
+      });
+    });
+    return html.join('');
+  }
+  window.showLevel = function(lv){
+    if (LEVELS.indexOf(lv) < 0) return;
+    CUR = lv;
+    var body = document.getElementById('lvl-pre-body');
+    body.innerHTML = ((CFG.mode || 'traits') === 'matrix') ? renderMatrix(lv) : renderTraits(lv);
+    document.querySelectorAll('.lvl-pre-btn').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-level') === lv); });
+    var st = document.getElementById('lvl-pre-status');
+    if (st) st.textContent = '目前檢視：' + lv + ' 級（列出本級以上已取得的內容；紅色刪除線為已被替換的舊句段）';
+  };
+  window.copyPreview = function(){
+    var body = document.getElementById('lvl-pre-body');
+    if (!body) return;
+    var clone = body.cloneNode(true);
+    clone.querySelectorAll('del').forEach(function(d){ d.parentNode.removeChild(d); });
+    clone.style.position = 'absolute'; clone.style.left = '-9999px'; clone.style.top = '0';
+    document.body.appendChild(clone);
+    var text = (clone.innerText || clone.textContent || '').replace(/\n{3,}/g, '\n\n').trim();
+    document.body.removeChild(clone);
+    var pre = (RES.name || '') + '（' + CUR + ' 級）\n\n';
+    text = pre + text;
+    function done(){ var st = document.getElementById('lvl-pre-status'); if (st) st.textContent = '已複製 ' + CUR + ' 級（' + text.length + ' 字）'; }
+    function fallback(){ var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch(e){} document.body.removeChild(ta); done(); }
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
+  };
+  window.showLevel(CUR);
 })();
 </script>
 </body></html>

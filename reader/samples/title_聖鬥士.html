@@ -105,6 +105,20 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .skill-level-group{margin-bottom:8px}
 .branch-h.sub{font-size:.95rem;margin:8px 0 3px;color:var(--muted);border-bottom:none}
+.preview-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:20px}
+.preview-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
+.lvl-pre-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0 8px}
+.lvl-pre-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.lvl-pre-btn:hover{border-color:var(--accent);color:var(--accent)}
+.lvl-pre-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.pv-ver{margin:8px 0;padding:6px 10px;border-left:3px solid var(--line);background:var(--card);border-radius:4px}
+.pv-ver h4{margin:0 0 2px;font-size:.88rem;color:var(--muted)}
+.pv-ver.pv-current{border-left-color:var(--accent)}
+.pv-text p{margin:.3em 0}
+del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
+.pv-table{border-collapse:collapse;width:100%;font-size:.85rem;margin:4px 0 10px}
+.pv-table th,.pv-table td{border:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}
+.pv-table th{background:rgba(184,134,43,.12)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -116,7 +130,7 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">小宇宙能量</a> <a href="#s2">主體等級</a> <a href="#s4">聖衣附加插件</a> <a href="#s5">聖衣附加插件一覽（八選一）</a> <a href="#s6">聖衣附加插件</a> <a href="#s7">C 級技能</a> <a href="#s8">B 級技能</a> <a href="#s9">A 級技能</a> <a href="#s10">S 級技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>購買聖鬥士稱號之後，人物從此視爲光明生物。且人物必須信仰希臘女神阿西娜，否則人物將不能提升血統等級且失去血統所帶來的一切特性和加值，這是一個信仰導向效果。</p></div></section>
 <section id="s1" class="block"><h2>小宇宙能量</h2><div class="prose"><p>小宇宙，指人類身體內部潛在的宇宙能量。</p><p>萬物都具有小宇宙，有的被發揮到極致，有的還沒發揮出來。小宇宙的強大程度直接體現在戰士的戰鬥力的強弱。</p><p>所謂的“小宇宙”――就算用語言將其描述出來，也無法孕育出這個行爲本身。也就是 Seven senses ，被認知爲第七感的存在，就算用人類的睿智都不容易探查代表其本身的言語，它是誕生出偉大力量的根源，能夠開闢宇宙的 能源之力，也就是“小宇宙”！</p><p>小宇宙的能量池爲耐力 + 決心，且耐力和決心上的每點附加成功可以使該能量池擴大 3 點，小宇宙是一個西方通用能量池。</p><p>當聖鬥士的小宇宙能量池不爲空，則獲得感知，敏捷取低的高速閃避優勢。</p><p>並且當聖鬥士每次收到敵人的攻擊之後，可以支付 X 點小宇宙，來自該敵人的下次同樣的攻擊方式減少 X 成功。</p><p>你可以用意志力代替小宇宙能量池支付任何聖鬥士技能，但是小宇宙能量池不能代替意志力。並且當你因爲生命值的原因昏迷時，可以每輪支付 1 點小宇宙能量而保持清醒狀態。</p><p>小宇宙能量通過良好的休息恢復，每小時恢復一次，投關鍵屬性數量的骰子，恢復成功數，平均分配到每一分鐘上。</p></div></section>
-<section id="s2" id="sec-9122928528255784160" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s2" id="sec-6590962737683915366" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">小宇宙覺醒</span>
@@ -556,6 +570,107 @@ function copyCard(btn){
     window.applyChoice();
   };
   window.applyChoice();
+})();
+</script>
+<script>
+(function(){
+  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
+  var CFG = RES.level_preview;
+  if (!CFG) return;
+  var LEVELS = CFG.levels || ['D','C','B','A','AA','S'];
+  var CUR = LEVELS[0] || '';
+  function ix(l){ var i = LEVELS.indexOf(l); return i < 0 ? 99 : i; }
+  function eh(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function para(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + eh(x) + '</p>'; }).join(''); }
+  function strikePara(t, list){
+    var out = eh(t);
+    (list || []).forEach(function(s){
+      var e = eh(s);
+      if (e && out.indexOf(e) >= 0) out = out.split(e).join('<del>' + e + '</del>');
+    });
+    return out;
+  }
+  function allFeats(){
+    var a = [];
+    (RES.sections || []).forEach(function(s){ if (s.kind === 'features') a = a.concat(s.items || []); });
+    return a;
+  }
+  function renderTraits(lv){
+    var maxIx = ix(lv);
+    var fs = allFeats().filter(function(f){ return ix(f.level) <= maxIx; });
+    var order = []; var groups = {};
+    fs.forEach(function(f){
+      var nm = f.name || '';
+      var base = nm.replace(/^提升[-—–－]\s*/, '');
+      if (!groups[base]) { groups[base] = []; order.push(base); }
+      groups[base].push(f);
+    });
+    var html = [];
+    order.forEach(function(base){
+      var vs = groups[base].sort(function(a,b){ return ix(a.level) - ix(b.level); });
+      var isChain = vs.length > 1 && vs.some(function(f){ return /^提升[-—–－]/.test(f.name || ''); });
+      if (isChain) {
+        vs.forEach(function(f, i){
+          var later = vs.slice(i + 1);
+          var strikes = [];
+          later.forEach(function(g){ (g.replaces || []).forEach(function(x){ strikes.push(x); }); });
+          var cur = (i === vs.length - 1);
+          var ps = String(f.text || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + strikePara(x, strikes) + '</p>'; }).join('');
+          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + (cur ? '（現行）' : '（舊版）') + '</h4><div class="pv-text">' + ps + '</div></div>');
+        });
+      } else {
+        var f = vs[vs.length - 1];
+        html.push('<div class="pv-ver pv-current"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '</h4><div class="pv-text">' + para(f.text) + '</div></div>');
+      }
+    });
+    return html.join('');
+  }
+  function renderMatrix(lv){
+    var html = [];
+    var mat = null;
+    (RES.sections || []).forEach(function(s){ if (s.kind === 'matrix' && s.headers && String(s.headers[0]).indexOf('等級') >= 0 && !mat) mat = s; });
+    if (mat) {
+      var row = null;
+      (mat.rows || []).forEach(function(r){ if (String(r[0]) === String(lv)) row = r; });
+      if (row) {
+        html.push('<table class="pv-table"><thead><tr>' + mat.headers.map(function(h){ return '<th>' + eh(h) + '</th>'; }).join('') + '</tr></thead><tbody><tr>' + row.map(function(c){ return '<td>' + eh(c) + '</td>'; }).join('') + '</tr></tbody></table>');
+      }
+    }
+    (RES.sections || []).forEach(function(s){
+      if (s.kind !== 'levels') return;
+      (s.rows || []).forEach(function(r){
+        if (r.text && ix(r.level) <= ix(lv) && ix(r.level) < 99) {
+          html.push('<div class="pv-ver pv-current"><h4>' + eh((r.label || r.level) + '') + '</h4><div class="pv-text">' + para(r.text) + '</div></div>');
+        }
+      });
+    });
+    return html.join('');
+  }
+  window.showLevel = function(lv){
+    if (LEVELS.indexOf(lv) < 0) return;
+    CUR = lv;
+    var body = document.getElementById('lvl-pre-body');
+    body.innerHTML = ((CFG.mode || 'traits') === 'matrix') ? renderMatrix(lv) : renderTraits(lv);
+    document.querySelectorAll('.lvl-pre-btn').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-level') === lv); });
+    var st = document.getElementById('lvl-pre-status');
+    if (st) st.textContent = '目前檢視：' + lv + ' 級（列出本級以上已取得的內容；紅色刪除線為已被替換的舊句段）';
+  };
+  window.copyPreview = function(){
+    var body = document.getElementById('lvl-pre-body');
+    if (!body) return;
+    var clone = body.cloneNode(true);
+    clone.querySelectorAll('del').forEach(function(d){ d.parentNode.removeChild(d); });
+    clone.style.position = 'absolute'; clone.style.left = '-9999px'; clone.style.top = '0';
+    document.body.appendChild(clone);
+    var text = (clone.innerText || clone.textContent || '').replace(/\n{3,}/g, '\n\n').trim();
+    document.body.removeChild(clone);
+    var pre = (RES.name || '') + '（' + CUR + ' 級）\n\n';
+    text = pre + text;
+    function done(){ var st = document.getElementById('lvl-pre-status'); if (st) st.textContent = '已複製 ' + CUR + ' 級（' + text.length + ' 字）'; }
+    function fallback(){ var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch(e){} document.body.removeChild(ta); done(); }
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
+  };
+  window.showLevel(CUR);
 })();
 </script>
 </body></html>

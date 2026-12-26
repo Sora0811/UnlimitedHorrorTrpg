@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>仿術 — UHTRPG 資源</title>
-<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "title_仿術", "type": "稱號", "name": "仿術", "source": "資源/稱號/技巧類/仿術", "essence": null, "prerequisite": "擁有魔力池", "oncePrice": "C+4000", "summary": "", "sections": [{"kind": "levels", "title": "主體等級", "rows": [{"level": "C", "label": "", "price": "C+4000", "pool": null, "trees": [], "traits": [], "special": null, "text": null}]}], "notes": []}</script>
+<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "title_仿術", "type": "稱號", "name": "仿術", "source": "資源/稱號/技巧類/仿術", "essence": null, "prerequisite": "擁有魔力池", "oncePrice": "C+4000", "summary": "仿術是仿師的獨門絕技，但是完整的仿術傳承早已遺失，就連主神都無法復原。仿術，當你仔細瞭解一樣東西過去歷史和現在的一切，你可以針對他製作一個專屬的印章，並透過將魔力灌注於雕刻印章的過程，產生足以改變物質形體的力量，技術頂尖的仿師甚至可以用仿術重新塑造一個人。", "sections": [{"kind": "levels", "title": "主體等級", "rows": [{"level": "C", "label": "", "price": "C+4000", "pool": null, "trees": [], "traits": [], "special": null, "text": null}]}, {"kind": "attachments", "title": "附屬", "items": [{"name": "魂印", "relation": "生成", "text": "研讀物品：\n\n要雕刻一枚【魂印】，需先對物品進行等同研讀圖紙的研究動作 ( 使用智力 + 手藝 - 仿術 ) ，這並不需要購買圖紙，只要持有該物品或可以直接觀察到物品即可。\n\n特殊的：你可以在研讀判定中使用魔力，每消耗 1 點魔力可以增加 1DP 。\n\n雕刻【魂印】：\n\n當你研讀完後，纔可對該物品雕刻一枚【魂印】，依據物品等級不同，選擇不同品質的魂玉作爲材料。\n\n雕刻時，需要專心想着希望改變的樣子，通常是指外觀、質地上的改變，而不是形狀。\n\n例：你研究了一張破敗的椅子，你希望蓋上魂印後變爲全新的、高級的椅子。當雕刻完成後，在該物品上蓋上【魂印】，則物品會變成所想的樣子，但這並不會改變物品的本質，垃圾依然是垃圾。這會使所有人對這個物品的認知遭到改變，只有觀察力極爲強大的人或同爲仿師的人才會看見【魂印】的印章來識破這個物品。\n\n也就是說蓋上【魂印】並不會改變物品的外貌本質（從一個人變成另外一個人，從洗衣機變成電冰箱），同時也無法真正的修復一個物品（這不會恢復物品的結構值），也無法恢復生物的生命值。這僅僅是一個假象。\n\n蓋上【魂印】的物品我們稱之爲【贗品】，要看破【贗品】需要通過該【魂印】的看破 DC，檢定爲感知+調查/學識取高 ，這會在雕刻完時決定，若看破者爲仿師的話則看破 DC 減半。\n\n雕刻【魂印】是一個週期爲小時的延長動作，持續 3 個小時，雕刻【魂印】只使用智力做判定，每次至少需要使用 3 點魔力，初始 DC 爲 0 ，每次檢定成功，每有一個成功數， DC+1 ，你依然可以消耗 1 點魔力在判定中增加 1DP ，當雕刻結束，此時的 DC 就是這枚魂印看破的 DC 。\n\n每一枚【魂印】只會紀錄一種改變，但你可以爲一個物品雕刻多枚【魂印】。", "ref": "p5–p15"}, {"name": "魂玉", "relation": "裝備", "text": "魂玉價格：\n\n無支線： 10 分\n\nD ： 100 分\n\nDD ： 150 分\n\nC ： 300 分\n\nCC ： 500 分\n\nB ： 1000 分\n\nBB ： 1200 分\n\nA ： D+1000 分\n\nAA ： D+1500 分\n\nS ： DD+2000 分", "ref": "p16–p26"}]}], "notes": []}</script>
 <style>
 :root{--ink:#1c1916;--muted:#6b6258;--paper:#f7f1e5;--card:#fffdf7;--line:#d9cfbc;--accent:#8c2f21;--gold:#b8862b;--blue:#2f5d7c;}
 *{box-sizing:border-box}
@@ -105,6 +105,20 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 .bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
 .skill-level-group{margin-bottom:8px}
 .branch-h.sub{font-size:.95rem;margin:8px 0 3px;color:var(--muted);border-bottom:none}
+.preview-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:20px}
+.preview-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
+.lvl-pre-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0 8px}
+.lvl-pre-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.lvl-pre-btn:hover{border-color:var(--accent);color:var(--accent)}
+.lvl-pre-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.pv-ver{margin:8px 0;padding:6px 10px;border-left:3px solid var(--line);background:var(--card);border-radius:4px}
+.pv-ver h4{margin:0 0 2px;font-size:.88rem;color:var(--muted)}
+.pv-ver.pv-current{border-left-color:var(--accent)}
+.pv-text p{margin:.3em 0}
+del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
+.pv-table{border-collapse:collapse;width:100%;font-size:.85rem;margin:4px 0 10px}
+.pv-table th,.pv-table td{border:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}
+.pv-table th{background:rgba(184,134,43,.12)}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
@@ -112,14 +126,19 @@ footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:v
 <header><div class="kicker">稱號</div>
 <h1>仿術</h1>
 <div class="meta"><span><b>前提</b>擁有魔力池</span><span><b>取得價格</b>C+4000</span></div>
+<div class="summary"><p>仿術是仿師的獨門絕技，但是完整的仿術傳承早已遺失，就連主神都無法復原。仿術，當你仔細瞭解一樣東西過去歷史和現在的一切，你可以針對他製作一個專屬的印章，並透過將魔力灌注於雕刻印章的過程，產生足以改變物質形體的力量，技術頂尖的仿師甚至可以用仿術重新塑造一個人。</p></div>
 </header>
-<nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-9122928528255784160" class="block"><h2>主體等級</h2><div class="levels">
+<nav class="toc"><a href="#s0">主體等級</a> <a href="#s1">附屬</a></nav>
+<section id="s0" id="sec-6590962737683915366" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 </article>
+</div></section>
+<section id="s1" class="block"><h2>附屬</h2><div class="features">
+<article class="feature"><h3>魂印<span class="rank">生成</span><span class="ref">p5–p15</span></h3><div class="ftext"><p>研讀物品：</p><p>要雕刻一枚【魂印】，需先對物品進行等同研讀圖紙的研究動作 ( 使用智力 + 手藝 - 仿術 ) ，這並不需要購買圖紙，只要持有該物品或可以直接觀察到物品即可。</p><p>特殊的：你可以在研讀判定中使用魔力，每消耗 1 點魔力可以增加 1DP 。</p><p>雕刻【魂印】：</p><p>當你研讀完後，纔可對該物品雕刻一枚【魂印】，依據物品等級不同，選擇不同品質的魂玉作爲材料。</p><p>雕刻時，需要專心想着希望改變的樣子，通常是指外觀、質地上的改變，而不是形狀。</p><p>例：你研究了一張破敗的椅子，你希望蓋上魂印後變爲全新的、高級的椅子。當雕刻完成後，在該物品上蓋上【魂印】，則物品會變成所想的樣子，但這並不會改變物品的本質，垃圾依然是垃圾。這會使所有人對這個物品的認知遭到改變，只有觀察力極爲強大的人或同爲仿師的人才會看見【魂印】的印章來識破這個物品。</p><p>也就是說蓋上【魂印】並不會改變物品的外貌本質（從一個人變成另外一個人，從洗衣機變成電冰箱），同時也無法真正的修復一個物品（這不會恢復物品的結構值），也無法恢復生物的生命值。這僅僅是一個假象。</p><p>蓋上【魂印】的物品我們稱之爲【贗品】，要看破【贗品】需要通過該【魂印】的看破 DC，檢定爲感知+調查/學識取高 ，這會在雕刻完時決定，若看破者爲仿師的話則看破 DC 減半。</p><p>雕刻【魂印】是一個週期爲小時的延長動作，持續 3 個小時，雕刻【魂印】只使用智力做判定，每次至少需要使用 3 點魔力，初始 DC 爲 0 ，每次檢定成功，每有一個成功數， DC+1 ，你依然可以消耗 1 點魔力在判定中增加 1DP ，當雕刻結束，此時的 DC 就是這枚魂印看破的 DC 。</p><p>每一枚【魂印】只會紀錄一種改變，但你可以爲一個物品雕刻多枚【魂印】。</p></div></article>
+<article class="feature"><h3>魂玉<span class="rank">裝備</span><span class="ref">p16–p26</span></h3><div class="ftext"><p>魂玉價格：</p><p>無支線： 10 分</p><p>D ： 100 分</p><p>DD ： 150 分</p><p>C ： 300 分</p><p>CC ： 500 分</p><p>B ： 1000 分</p><p>BB ： 1200 分</p><p>A ： D+1000 分</p><p>AA ： D+1500 分</p><p>S ： DD+2000 分</p></div></article>
 </div></section>
 <footer><span>來源：資源/稱號/技巧類/仿術</span><span>UHTRPG 資源資料 v1</span></footer>
 </main><div id="toast" class="toast"></div>
@@ -203,6 +222,107 @@ function copyCard(btn){
     window.applyChoice();
   };
   window.applyChoice();
+})();
+</script>
+<script>
+(function(){
+  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
+  var CFG = RES.level_preview;
+  if (!CFG) return;
+  var LEVELS = CFG.levels || ['D','C','B','A','AA','S'];
+  var CUR = LEVELS[0] || '';
+  function ix(l){ var i = LEVELS.indexOf(l); return i < 0 ? 99 : i; }
+  function eh(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function para(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + eh(x) + '</p>'; }).join(''); }
+  function strikePara(t, list){
+    var out = eh(t);
+    (list || []).forEach(function(s){
+      var e = eh(s);
+      if (e && out.indexOf(e) >= 0) out = out.split(e).join('<del>' + e + '</del>');
+    });
+    return out;
+  }
+  function allFeats(){
+    var a = [];
+    (RES.sections || []).forEach(function(s){ if (s.kind === 'features') a = a.concat(s.items || []); });
+    return a;
+  }
+  function renderTraits(lv){
+    var maxIx = ix(lv);
+    var fs = allFeats().filter(function(f){ return ix(f.level) <= maxIx; });
+    var order = []; var groups = {};
+    fs.forEach(function(f){
+      var nm = f.name || '';
+      var base = nm.replace(/^提升[-—–－]\s*/, '');
+      if (!groups[base]) { groups[base] = []; order.push(base); }
+      groups[base].push(f);
+    });
+    var html = [];
+    order.forEach(function(base){
+      var vs = groups[base].sort(function(a,b){ return ix(a.level) - ix(b.level); });
+      var isChain = vs.length > 1 && vs.some(function(f){ return /^提升[-—–－]/.test(f.name || ''); });
+      if (isChain) {
+        vs.forEach(function(f, i){
+          var later = vs.slice(i + 1);
+          var strikes = [];
+          later.forEach(function(g){ (g.replaces || []).forEach(function(x){ strikes.push(x); }); });
+          var cur = (i === vs.length - 1);
+          var ps = String(f.text || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + strikePara(x, strikes) + '</p>'; }).join('');
+          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + (cur ? '（現行）' : '（舊版）') + '</h4><div class="pv-text">' + ps + '</div></div>');
+        });
+      } else {
+        var f = vs[vs.length - 1];
+        html.push('<div class="pv-ver pv-current"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '</h4><div class="pv-text">' + para(f.text) + '</div></div>');
+      }
+    });
+    return html.join('');
+  }
+  function renderMatrix(lv){
+    var html = [];
+    var mat = null;
+    (RES.sections || []).forEach(function(s){ if (s.kind === 'matrix' && s.headers && String(s.headers[0]).indexOf('等級') >= 0 && !mat) mat = s; });
+    if (mat) {
+      var row = null;
+      (mat.rows || []).forEach(function(r){ if (String(r[0]) === String(lv)) row = r; });
+      if (row) {
+        html.push('<table class="pv-table"><thead><tr>' + mat.headers.map(function(h){ return '<th>' + eh(h) + '</th>'; }).join('') + '</tr></thead><tbody><tr>' + row.map(function(c){ return '<td>' + eh(c) + '</td>'; }).join('') + '</tr></tbody></table>');
+      }
+    }
+    (RES.sections || []).forEach(function(s){
+      if (s.kind !== 'levels') return;
+      (s.rows || []).forEach(function(r){
+        if (r.text && ix(r.level) <= ix(lv) && ix(r.level) < 99) {
+          html.push('<div class="pv-ver pv-current"><h4>' + eh((r.label || r.level) + '') + '</h4><div class="pv-text">' + para(r.text) + '</div></div>');
+        }
+      });
+    });
+    return html.join('');
+  }
+  window.showLevel = function(lv){
+    if (LEVELS.indexOf(lv) < 0) return;
+    CUR = lv;
+    var body = document.getElementById('lvl-pre-body');
+    body.innerHTML = ((CFG.mode || 'traits') === 'matrix') ? renderMatrix(lv) : renderTraits(lv);
+    document.querySelectorAll('.lvl-pre-btn').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-level') === lv); });
+    var st = document.getElementById('lvl-pre-status');
+    if (st) st.textContent = '目前檢視：' + lv + ' 級（列出本級以上已取得的內容；紅色刪除線為已被替換的舊句段）';
+  };
+  window.copyPreview = function(){
+    var body = document.getElementById('lvl-pre-body');
+    if (!body) return;
+    var clone = body.cloneNode(true);
+    clone.querySelectorAll('del').forEach(function(d){ d.parentNode.removeChild(d); });
+    clone.style.position = 'absolute'; clone.style.left = '-9999px'; clone.style.top = '0';
+    document.body.appendChild(clone);
+    var text = (clone.innerText || clone.textContent || '').replace(/\n{3,}/g, '\n\n').trim();
+    document.body.removeChild(clone);
+    var pre = (RES.name || '') + '（' + CUR + ' 級）\n\n';
+    text = pre + text;
+    function done(){ var st = document.getElementById('lvl-pre-status'); if (st) st.textContent = '已複製 ' + CUR + ' 級（' + text.length + ' 字）'; }
+    function fallback(){ var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch(e){} document.body.removeChild(ta); done(); }
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
+  };
+  window.showLevel(CUR);
 })();
 </script>
 </body></html>

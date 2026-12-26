@@ -1,0 +1,38 @@
+八卦掌        features= 3 remaining_eq_excerpt= 2 柔拳 / 武道
+兵聖         features= 9 remaining_eq_excerpt= 2 武器掌控 / 大師之威
+十字軍路線      features= 5 remaining_eq_excerpt= 1 動物夥伴
+哈迪倫暗殺術     features= 4 remaining_eq_excerpt= 2 空氣手指 / 高速操作
+巫師路線       features= 6 remaining_eq_excerpt= 1 魔力掌握
+心靈塑師       features= 9 remaining_eq_excerpt= 2 心靈法師 / 心靈抗辯
+時之驅魔師      features= 9 remaining_eq_excerpt= 1 魔術師
+植物師        features= 9 remaining_eq_excerpt= 1 贈送植物
+槍械師        features= 5 remaining_eq_excerpt= 2 重武器專攻 / 槍械專精
+次元支配者      features= 3 remaining_eq_excerpt= 2 黑暗生物 / 妖魔技能
+火藥聖者       features=10 remaining_eq_excerpt= 2 槍械掌握(D) / 弱點打擊
+炸彈支配者      features= 4 remaining_eq_excerpt= 2 黑暗生物 / 妖魔技能
+烈焰術士       features= 8 remaining_eq_excerpt= 2 火焰法師 / 焚化
+特工之路       features= 6 remaining_eq_excerpt= 2 墜崖不死 / 快速醫療
+狙擊手        features= 8 remaining_eq_excerpt= 1 超級瞄準
+疾風劍術       features= 3 remaining_eq_excerpt= 2 疾風劍客 / 劍術大成
+老兵傳奇       features= 9 remaining_eq_excerpt= 2 Double tap / Light weight
+聖騎士        features=19 remaining_eq_excerpt= 2 啓發 / 神寵之手
+肌肉支配者      features= 4 remaining_eq_excerpt= 1 黑暗生物
+華山氣宗       features= 3 remaining_eq_excerpt= 2 清鋒 / 狂歌
+遊戲主播       features=13 remaining_eq_excerpt= 2 電腦使用 / 業餘主播
+remaining-eq check bad files: 0
+
+--- deep diff vs HEAD (only features[].text allowed) ---
+十字軍路線 diffs: ['$.sections[1].items[1].text']
+巫師路線 diffs: ['$.sections[1].items[4].text']
+時之驅魔師 diffs: ['$.sections[2].items[1].text']
+植物師 diffs: ['$.sections[1].items[4].text']
+狙擊手 diffs: ['$.sections[2].items[6].text']
+肌肉支配者 diffs: ['$.sections[1].items[0].text']
+
+--- patched text == parse_blocks full text ---
+十字軍路線 騎士修行 OK len 82
+巫師路線 汲取魔力 OK len 144
+時之驅魔師 月記時 OK len 86
+植物師 高速拜訪 OK len 81
+狙擊手 One shoot, one kill! OK len 126
+肌肉支配者 肌肉強化 OK len 55

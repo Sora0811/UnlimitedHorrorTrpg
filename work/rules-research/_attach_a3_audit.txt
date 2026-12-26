@@ -1,0 +1,38 @@
+import json,pathlib,re,sys,importlib.util
+root=pathlib.Path(r"D:\Codex\UHTRPG rulebook"); sys.path.insert(0,str(root/"build"))
+from rule_digest import parse_blocks
+spec=importlib.util.spec_from_file_location("m",root/"work/rules-research/_attach_a3_build.py"); m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+tot=0; bad=0
+print("| 稱號 | REG 非「無」列 | JSON 附件 | 一致 | 附件區塊位置 |")
+print("|---|---:|---:|:---:|---|")
+for n in m.NAMES:
+    src,rows,hd=m.reg_info(n)
+    blocks=parse_blocks(src); by={no:t for no,_,t in blocks}
+    d=json.loads((root/"data/title"/f"title_{n}.json").read_text(encoding="utf-8"))
+    atts=[s for s in d["sections"] if s.get("kind")=="attachments"]
+    att=atts[0] if atts else {"items":[]}
+    items=att.get("items",[])
+    ok=len(items)==len(rows) and len(atts)==1
+    for row,it in zip(rows,items):
+        a,b=m.parse_range(row["段號範圍"])
+        text="\n\n".join(by[k] for k in range(a,b+1))
+        ref=f"p{a}" if a==b else f"p{a}–p{b}"
+        if not (it["name"]==row["名稱"] and it["relation"]==row["關係"] and it["ref"]==ref and it["text"]==text):
+            ok=False; print("MISMATCH",n,it["name"],file=sys.stderr)
+        if "§7" in it["text"] or "待裁定" in it["text"]:
+            ok=False; print("FORBIDDEN",n,it["name"],file=sys.stderr)
+    kinds=[s.get("kind") for s in d["sections"]]
+    idx=kinds.index("attachments")
+    pos=[]
+    if "features" in kinds: pos.append("features 後" if idx==kinds.index("features")+1 else "位置可疑")
+    if "skills" in kinds: pos.append("skills 前" if idx<kinds.index("skills") else "位置可疑")
+    if not pos: pos=["末尾"]
+    print(f"| {n} | {len(rows)} | {len(items)} | {'✓' if ok else '✗'} | {'、'.join(pos)} |")
+    tot+=len(items); bad+=0 if ok else 1
+print("TOTAL",tot,"BAD",bad)
+# any 無/- rows in section 4?
+for n in m.NAMES:
+    t=(root/"work/experiment/v6/reg"/f"title_{n}.md").read_text(encoding="utf-8")
+    sec=re.search(r"(?ms)^## 4\..*?(?=^## 5\.)",t).group(0)
+    for line in sec.splitlines():
+        if line.startswith("|") and re.match(r"^\|\s*(無|-)\s*\|",line): print("SKIPPED-ROW",n,line)

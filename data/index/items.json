@@ -74,7 +74,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "你的近戰攻擊觸及距離增加稱號等級*5米",
+  "summary": "你的近戰攻擊觸及距離增加稱號等級*5米，你的真名暫時轉變爲“曉美焰”，所有感受到你的敵人的攻擊檢定和防禦會因爲出現了“曉美焰”這一貼吧T0級ADC承受2點神聖減值，持續至本場戰鬥結束或者10分鐘取低。",
   "ref": "p20、p24"
  },
  {
@@ -152,7 +152,7 @@
   "price": "A+8000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "你獲得免疫B級以下心靈影響效果的能力",
+  "summary": "拷問人性的時候到了，真想看看你們會不會爲了勝利不擇手段.JPG。只要能上分，人性又算得了什麼！…",
   "ref": "p37、p41–p43"
  },
  {
@@ -585,6 +585,45 @@
   "ref": "p395–p406"
  },
  {
+  "id": "title_300玩家/attachment/眼位技能生成的眼",
+  "name": "眼位（技能生成的眼）",
+  "kind": "附屬",
+  "resource_id": "title_300玩家",
+  "parent_id": "title_300玩家",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "效果：你在地面上插了一個眼，這個眼看上去像是一個普通的立式發光燈泡。…",
+  "ref": "p116–p119"
+ },
+ {
+  "id": "title_300玩家/attachment/瓦斯氣罐",
+  "name": "瓦斯氣罐",
+  "kind": "附屬",
+  "resource_id": "title_300玩家",
+  "parent_id": "title_300玩家",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "本質：特異本質 價格：B+2000 分類：道具 體積：2 描述：這是三狗的專屬裝備，具有極爲出色的屬性和效果，是三狗號稱宇宙英雄的重要原因之一。…",
+  "ref": "p409–p415"
+ },
+ {
+  "id": "title_300玩家/attachment/闡釋者裝逼者",
+  "name": "闡釋者（裝逼者）",
+  "kind": "附屬",
+  "resource_id": "title_300玩家",
+  "parent_id": "title_300玩家",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "本質：特異本質 價格：B+2000 分類：長劍 體積：3 描述：桐人桐人 你真了不得 健身教練壓不住你 蹦出個刀光哥 桐人桐人 你真太難得 隊友6舉報 沒改變逼王的本色 按一下E鍵 射分身4個 接音速衝擊 能把牆衝過 閃…",
+  "ref": "p417–p446"
+ },
+ {
   "id": "title_FLAG/skill/D/我沒有夢想但我可以守護夢想",
   "name": "我沒有夢想，但我可以守護夢想",
   "kind": "技能",
@@ -908,6 +947,19 @@
   "prerequisite": "需求運動技能4級，白刃技能4級，擁有白刃專業“傘”。",
   "summary": "在持續時間內，每個行動輪開始時都進行一次力量/敏捷（兩者取高）+白刃/運動（兩者取高）的檢定。在這個檢定中每獲得1個成功數，就獲得1點“節奏點”。…",
   "ref": "p73–p88"
+ },
+ {
+  "id": "title_neo的傘劍術/attachment/neo的洋傘",
+  "name": "neo的洋傘",
+  "kind": "附屬",
+  "resource_id": "title_neo的傘劍術",
+  "parent_id": "title_neo的傘劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "需求運動技能4級，白刃技能4級，擁有白刃專業“傘”。",
+  "summary": "本質：特異本質 價格：500 分類：特殊武器（傘） 體積：3（閉合）/6（張開） 描述：neo的半透明洋傘，帶有特殊的機關可以迅速打開收起，同時裝上了劍刃。…",
+  "ref": "p15–p32"
  },
  {
   "id": "title_一拳超人/feature/D/堅持不懈",
@@ -1443,6 +1495,19 @@
   "ref": "p55、p62"
  },
  {
+  "id": "title_一拳超人/attachment/光頭披風服",
+  "name": "光頭披風服",
+  "kind": "附屬",
+  "resource_id": "title_一拳超人",
+  "parent_id": "title_一拳超人",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "本質：特異本質 價格： 500 分類：輕甲和披風 描述： 這是一件帶白色斗篷和黑色腰帶的黃色英雄制服，只有進行過一拳超人訓練的人纔可以購買和穿着 。…",
+  "ref": "p10–p16"
+ },
+ {
   "id": "title_七曜魔法使/feature/D/妖精之友",
   "name": "妖精之友",
   "kind": "特性",
@@ -1688,6 +1753,19 @@
   "prerequisite": "需求智力 4，學識技能 3",
   "summary": "施法檢定消去範圍聲音；單位可意志對抗，失敗則一切基於語言的能力自動失敗；範圍內友方防禦+威力值*2神聖加值，免疫低於施法者等級的心靈效果。",
   "ref": "p223–p239"
+ },
+ {
+  "id": "title_七曜魔法使/attachment/七曜符卡",
+  "name": "七曜符卡",
+  "kind": "附屬",
+  "resource_id": "title_七曜魔法使",
+  "parent_id": "title_七曜魔法使",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "需求智力 4，學識技能 3",
+  "summary": "符卡製作：你可以製作“七曜符卡”，七曜符卡可以保存本稱號技能樹下的法術，從取出到消耗一張七曜符卡是一個移動動作，消耗七曜符卡可以使你立刻施展保存於其中的法術。…",
+  "ref": "p32–p34"
  },
  {
   "id": "title_中華武術基本教材第一版/feature/D/臥",
@@ -3948,7 +4026,7 @@
   "price": "A+8000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "你可以用瞬移代替步行進行直線上的攻擊",
+  "summary": "面對你的敵人，以一個整輪動作，你可以用瞬移代替步行進行直線上的攻擊，這意味着你在攻擊與你處於直線上的目標時，無視任何障礙物即可移動過去，這是一個瞬移效果。…",
   "ref": "p5–p6"
  },
  {
@@ -3961,7 +4039,7 @@
   "price": "A+8000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "你的先攻 +12 ，並且每場景一次",
+  "summary": "你的先攻 +12 ，並且每場景一次，你可以在回合外使用本能力，使自己的先攻立即移到任何一個位置，如果你這樣做，在你行動完本輪後，失去下一輪所有行動，並且先攻位置恢復原先。",
   "ref": "p5–p6"
  },
  {
@@ -4615,6 +4693,58 @@
   "ref": "p75、p78"
  },
  {
+  "id": "title_人偶使/attachment/持械人偶",
+  "name": "持械人偶",
+  "kind": "附屬",
+  "resource_id": "title_人偶使",
+  "parent_id": "title_人偶使",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "持械人偶：標準的持械人偶擁有 1 點盔甲防禦和 1 點耐久，使用標準的匕首或短弓（傷害 1L ，體積 1 ，力量需求 1 ，射程 20 米的弓箭），你也可以爲它們另行配備武器和其他裝備（對體積有要求的裝備你可以原價兌換到…",
+  "ref": "p43–p47"
+ },
+ {
+  "id": "title_人偶使/attachment/魔彈人偶",
+  "name": "魔彈人偶",
+  "kind": "附屬",
+  "resource_id": "title_人偶使",
+  "parent_id": "title_人偶使",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "魔彈人偶：標準的魔彈人偶擁有 2 點盔甲防禦和 2 點耐久，除了持械人偶可以做出的動作與擊發效果外，魔彈人偶可以吸收魔力之絲中傳導的魔力射出魔彈。…",
+  "ref": "p49–p51"
+ },
+ {
+  "id": "title_人偶使/attachment/魔炮人偶",
+  "name": "魔炮人偶",
+  "kind": "附屬",
+  "resource_id": "title_人偶使",
+  "parent_id": "title_人偶使",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "魔炮人偶：標準的魔炮人偶擁有 3 點盔甲防禦和 3 點耐久，除了魔彈人偶可以做出的動作與擊發效果外，魔炮人偶可以吸收魔力之絲中傳導的魔力射出魔炮。…",
+  "ref": "p53–p55"
+ },
+ {
+  "id": "title_人偶使/attachment/爆彈人偶",
+  "name": "爆彈人偶",
+  "kind": "附屬",
+  "resource_id": "title_人偶使",
+  "parent_id": "title_人偶使",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "爆彈人偶：標準的爆彈人偶擁有 4 點盔甲防禦和 4 點耐久，除了魔炮人偶可以做出的動作與擊發效果外，爆彈人偶可以吸收魔力之絲中傳導的魔力進行自爆。…",
+  "ref": "p57–p59"
+ },
+ {
   "id": "title_人民英雄/feature/D/四有新人",
   "name": "四有新人",
   "kind": "特性",
@@ -4847,6 +4977,19 @@
   "prerequisite": null,
   "summary": "武器基本屬性：武器傷害 16L ，【 9 加骰】；武器特殊屬性：【魔法】【格擋】【長柄武器】【認主】【神兵】；另有破甲、破魔、火紅意志、向着勝利！…",
   "ref": "p89–p101"
+ },
+ {
+  "id": "title_人民英雄/attachment/紅旗",
+  "name": "紅旗",
+  "kind": "附屬",
+  "resource_id": "title_人民英雄",
+  "parent_id": "title_人民英雄",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "本質：特異本質 價格： A+8000 分類：長棍 體積： 6 描述：你獲得一片破舊的紅旗和一個兩米長的杆子用來綁紅旗，這個旗幟和杆子可以用來組合成一個武器――紅旗 . 武器基本屬性：武器傷害 16L ，【 9 加骰】 武…",
+  "ref": "p90–p101"
  },
  {
   "id": "title_人狩/feature/D/狩獵印記",
@@ -5369,6 +5512,58 @@
   "ref": "p100–p103"
  },
  {
+  "id": "title_代行者/attachment/黑鍵魔力凝聚劍身",
+  "name": "黑鍵（魔力凝聚劍身）",
+  "kind": "附屬",
+  "resource_id": "title_代行者",
+  "parent_id": "title_代行者",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "黑鍵是聖堂教會用來驅魔的一種護符，對於代行者來說是一種象徵性的道具。雖然沒什麼人愛用，但代行者中還是廣泛流傳着以魔力編織黑鍵劍身的技巧，你也不例外。…",
+  "ref": "p24–p27"
+ },
+ {
+  "id": "title_代行者/attachment/黑鍵特製劍柄",
+  "name": "黑鍵特製劍柄",
+  "kind": "附屬",
+  "resource_id": "title_代行者",
+  "parent_id": "title_代行者",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "以一個自由動作，支付一點魔力，你可以以純粹的魔力凝聚成黑鍵的劍身，持續每稱號等級一小時。這需要一個黑鍵特製劍柄，不過只要沒有丟掉或者破損就可以重複使用。…",
+  "ref": "p26"
+ },
+ {
+  "id": "title_仿術/attachment/魂印",
+  "name": "魂印",
+  "kind": "附屬",
+  "resource_id": "title_仿術",
+  "parent_id": "title_仿術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有魔力池",
+  "summary": "研讀物品： 要雕刻一枚【魂印】，需先對物品進行等同研讀圖紙的研究動作 ( 使用智力 + 手藝 - 仿術 ) ，這並不需要購買圖紙，只要持有該物品或可以直接觀察到物品即可。…",
+  "ref": "p5–p15"
+ },
+ {
+  "id": "title_仿術/attachment/魂玉",
+  "name": "魂玉",
+  "kind": "附屬",
+  "resource_id": "title_仿術",
+  "parent_id": "title_仿術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有魔力池",
+  "summary": "魂玉價格： 無支線： 10 分 D ： 100 分 DD ： 150 分 C ： 300 分 CC ： 500 分 B ： 1000 分 BB ： 1200 分 A ： D+1000 分 AA ： D+1500 分 S…",
+  "ref": "p16–p26"
+ },
+ {
   "id": "title_你是那樣拉風的男人/feature/x/強烈的存在感",
   "name": "強烈的存在感",
   "kind": "特性",
@@ -5378,7 +5573,7 @@
   "price": null,
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "購買此稱號後，無論你在何處，無論你周圍是誰，你永遠是人羣中最亮眼的那個。",
+  "summary": "購買此稱號後，無論你在何處，無論你周圍是誰，你永遠是人羣中最亮眼的那個。如果行動者有可以選擇的機會，那麼他進行某個行動的對象必然會先選擇你。…",
   "ref": "p3"
  },
  {
@@ -5913,6 +6108,45 @@
   "prerequisite": "需求智力 3 ，需求電腦技能 2",
   "summary": "你進行一次智力 + 電腦（防火牆）檢定，目標獲得一個護盾。",
   "ref": "p207–p219"
+ },
+ {
+  "id": "title_信息員/attachment/自衛程序的手槍",
+  "name": "自衛程序的手槍",
+  "kind": "附屬",
+  "resource_id": "title_信息員",
+  "parent_id": "title_信息員",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "需求智力 3 ，需求電腦技能 2",
+  "summary": "效果：你獲得一把體積 1 的手槍，這是一個概念武裝。…",
+  "ref": "p54–p58"
+ },
+ {
+  "id": "title_信息員/attachment/個人防火牆",
+  "name": "個人防火牆",
+  "kind": "附屬",
+  "resource_id": "title_信息員",
+  "parent_id": "title_信息員",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "需求智力 3 ，需求電腦技能 2",
+  "summary": "效果：你獲得防火牆。你花費 1 操作量開啓或者關閉。開啓後，你獲得全傷害吸收，你每消耗 1 點操作權即可吸收 1 點傷害。…",
+  "ref": "p110–p112"
+ },
+ {
+  "id": "title_信息員/attachment/公用防火牆護盾",
+  "name": "公用防火牆護盾",
+  "kind": "附屬",
+  "resource_id": "title_信息員",
+  "parent_id": "title_信息員",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "需求智力 3 ，需求電腦技能 2",
+  "summary": "描述：調用應急防火牆抵禦破壞性數據。一層發光代碼組成的防護罩將保護受術者。效果：你進行一次智力 + 電腦（防火牆）檢定，目標獲得一個護盾。…",
+  "ref": "p215–p217"
  },
  {
   "id": "title_先祖傳承/feature/D/信仰導向",
@@ -6496,7 +6730,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": "當你以盜賊路線升級後，你選擇以下刺客訓練或者流氓訓練，一旦選擇不可更改，其決定你後續的升級路線",
-  "summary": "你的雙武器戰鬥專長每一級的效果獲得增強：",
+  "summary": "你的雙武器戰鬥專長每一級的效果獲得增強： - 雙武器格擋：格擋防禦加值提升相當於稱號等級的數值 - 雙武器虛招：同時忽略對手與你獲得的 DP 加值相同的基礎防禦，閃避防禦或格擋防禦 - 雙武器大師 / 雙武器連擊：使用時…",
   "ref": "p4、p6–p10"
  },
  {
@@ -6522,7 +6756,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": "當你以盜賊路線升級後，你選擇以下刺客訓練或者流氓訓練，一旦選擇不可更改，其決定你後續的升級路線",
-  "summary": "你可以在一次長休息中移除自身或一個目標身上所有支線等級",
+  "summary": "你可以在一次長休息中移除自身或一個目標身上所有支線等級不高於你稱號等級的毒素和藥品的效果。",
   "ref": "p4、p12"
  },
  {
@@ -7835,7 +8069,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": "當你以劍士路線升級後，你選擇以下十字軍訓練或者騎士訓練，一旦選擇不可更改，其決定你後續的升級路線",
-  "summary": "騎士修行（雙特性）",
+  "summary": "十字軍的生命值上限、意志上限提升相當於十字軍稱號等級與傳奇感知之和的數值。同時，十字軍開啓魔力池並獲得相當於稱號等級 -1 的施法者等級，你可以學習和使用通用魔法。",
   "ref": "p5"
  },
  {
@@ -7982,6 +8216,19 @@
   "ref": "p80–p89"
  },
  {
+  "id": "title_十字軍路線/attachment/神賜坐騎",
+  "name": "神賜坐騎",
+  "kind": "附屬",
+  "resource_id": "title_十字軍路線",
+  "parent_id": "title_十字軍路線",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "當你以劍士路線升級後，你選擇以下十字軍訓練或者騎士訓練，一旦選擇不可更改，其決定你後續的升級路線",
+  "summary": "動物夥伴：你獲得神賜坐騎。",
+  "ref": "p7"
+ },
+ {
   "id": "title_南鬥聖拳/feature/D/破身拳",
   "name": "破身拳",
   "kind": "特性",
@@ -8095,7 +8342,7 @@
   "price": "A+8000",
   "acquisition": "direct",
   "prerequisite": "肉搏技能等級2",
-  "summary": "選擇一個本命星作爲你的星將，一旦選擇不可更改：",
+  "summary": "選擇一個本命星作爲你的星將，一旦選擇不可更改： 義星：爲義而生，爲義而死。“我是個只可以用戰鬥來報答你們跟阿健的男人……拉奧，即使我死了，也要讓你沒命！…",
   "ref": "p47、p52–p89"
  },
  {
@@ -8606,6 +8853,19 @@
   "ref": "p404"
  },
  {
+  "id": "title_南鬥聖拳/attachment/短矛",
+  "name": "短矛",
+  "kind": "附屬",
+  "resource_id": "title_南鬥聖拳",
+  "parent_id": "title_南鬥聖拳",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "肉搏技能等級2",
+  "summary": "無論目標選擇躲避還是不躲避，你手中立即出現一個短矛，武器傷害4L，破甲4L，你立即對其進行一次遠程投擲攻擊。",
+  "ref": "p239"
+ },
+ {
   "id": "title_原力女巫_暗夜姐妹/feature/D/原力激化",
   "name": "原力激化",
   "kind": "特性",
@@ -8680,7 +8940,7 @@
   "price": "B+4000",
   "acquisition": "upgrade",
   "prerequisite": "必須是女性才能成爲原力女巫，並且每個輪迴小隊只能有 1 名原力女巫。",
-  "summary": "由“原力激化”特性帶來的自動增幅將不會計入增幅上限",
+  "summary": "當你目前承受的與情緒異常相關的不良狀態點數高於或等於你的決心或沉着值取高者時，由“原力激化”特性帶來的自動增幅將不會計入增幅上限。",
   "ref": "p32、p35"
  },
  {
@@ -8695,6 +8955,19 @@
   "prerequisite": "必須是女性才能成爲原力女巫，並且每個輪迴小隊只能有 1 名原力女巫。",
   "summary": "你自動獲得手藝 - 鍊金術子技能，並且 你在進行手藝 - 鍊金術技能相關檢定時獲得等同於本稱號等級/DP修行加值 。",
   "ref": "p32、p36"
+ },
+ {
+  "id": "title_原力女巫_暗夜姐妹/attachment/生命之水",
+  "name": "生命之水",
+  "kind": "附屬",
+  "resource_id": "title_原力女巫_暗夜姐妹",
+  "parent_id": "title_原力女巫_暗夜姐妹",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "必須是女性才能成爲原力女巫，並且每個輪迴小隊只能有 1 名原力女巫。",
+  "summary": "本質：特異本質 分類：藥水，消耗品 體積： 1 描述：無 法術封存：該生命之水中封存着你製造時所選擇的法術，使用者可以如同親自施展該法術一般使用該生命之水，但使用者無須支付施展該法術所需的能耗。…",
+  "ref": "p24–p29"
  },
  {
   "id": "title_反擊咒術士/feature/D/咒語直覺",
@@ -8732,7 +9005,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "你可以消耗 X 魔力此次反擊咒支線等級提升一級",
+  "summary": "你可以消耗 X 魔力此次反擊咒支線等級提升一級，並在反擊對抗中獲得 X 附加成功。",
   "ref": "p26、p29"
  },
  {
@@ -8745,7 +9018,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "目標全檢定受到被反擊咒語等級 *3DP 能量減值",
+  "summary": "目標全檢定受到被反擊咒語等級 *3DP 能量減值，持續你的神祕學輪數 ; 可疊加。",
   "ref": "p26、p33"
  },
  {
@@ -8797,7 +9070,7 @@
   "price": "A+8000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "每支付 1 點能量可以減少 1 點傷害",
+  "summary": "每支付 1 點能量可以減少 1 點傷害，這個傷害無法通過其他方式被抵消，減免和吸收。",
   "ref": "p43、p56"
  },
  {
@@ -8810,7 +9083,7 @@
   "price": "S+16000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "你可以對目標施放一個與該咒語同等級的已擁有法術",
+  "summary": "你可以對目標施放一個與該咒語同等級的已擁有法術，需支付其魔力但不支付動作。",
   "ref": "p59、p62"
  },
  {
@@ -9230,6 +9503,19 @@
   "ref": "p95–p105"
  },
  {
+  "id": "title_古典盜賊訓練/attachment/化屍水",
+  "name": "化屍水",
+  "kind": "附屬",
+  "resource_id": "title_古典盜賊訓練",
+  "parent_id": "title_古典盜賊訓練",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "需求敏捷4以上",
+  "summary": "本質：特異本質 價格：5分 分類：消耗品 體積：每10瓶視作1體積 描述：殺人容易，滅屍爲難 。…",
+  "ref": "p14–p21"
+ },
+ {
   "id": "title_名偵探/feature/B/線索發現",
   "name": "線索發現",
   "kind": "特性",
@@ -9239,7 +9525,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "如果你忽略了某些地方，使用本技能後可得到 ST 小窗提示",
+  "summary": "名偵探的武器就是 [ 線索 ] ！你對與案件有關的事物特別在意，如果你忽略了某些地方，使用本技能後可得到 ST 小窗提示。…",
   "ref": "p6–p7"
  },
  {
@@ -9252,7 +9538,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "你可將得到的線索以邏輯的方法聯繫在一起，再輔以嚴密的推理",
+  "summary": "使用武器的方法就是 [ 邏輯 ] 和 [ 推理 ] ！你可將得到的線索以邏輯的方法聯繫在一起，再輔以嚴密的推理。…",
   "ref": "p8–p10"
  },
  {
@@ -9265,7 +9551,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "在發現犯罪人就在身邊後，你虎軀一震高聲斷喝並用手點指兇手",
+  "summary": "名偵探的當家法寶。在發現犯罪人就在身邊後，你虎軀一震高聲斷喝並用手點指兇手，兇手將被你的氣勢震懾，直到你向衆人解釋犯人的手法和動機完畢爲止。…",
   "ref": "p11–p12"
  },
  {
@@ -9278,7 +9564,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "與你同處一場景內的角色機運骰自動失敗",
+  "summary": "名偵探心靈的一角永遠是孤獨的，因爲他們會在不自覺間呼喚出身邊人的死兆星。與你同處一場景內的角色機運骰自動失敗。…",
   "ref": "p13–p16"
  },
  {
@@ -9436,6 +9722,123 @@
   "prerequisite": "風度 4+ 、表達（名詠） 3",
   "summary": "召喚生命 50 點水元素騰蛇；體積 15、基礎防禦 15、天生防禦 25、飛行速度 500；海潮湧動",
   "ref": "p102–p116"
+ },
+ {
+  "id": "title_名詠式/attachment/馱精",
+  "name": "馱精",
+  "kind": "附屬",
+  "resource_id": "title_名詠式",
+  "parent_id": "title_名詠式",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "風度 4+ 、表達（名詠） 3",
+  "summary": "效果：你召喚出一個體積 5 ，結構值爲 5 的純色人形水 ( 火 ) 元素生物，觸感不錯，移動速度是名詠成功數 *4 ，每個名詠成功數可使馱精存在 10 分鐘。…",
+  "ref": "p27–p29"
+ },
+ {
+  "id": "title_名詠式/attachment/精鳥",
+  "name": "精鳥",
+  "kind": "附屬",
+  "resource_id": "title_名詠式",
+  "parent_id": "title_名詠式",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "風度 4+ 、表達（名詠） 3",
+  "summary": "效果：召喚出 1 只結構值 5 的對應顏色精鳥，精鳥爲火 ( 水 ) 元素生物，每超過 DC 2 個成功數則再加一隻。…",
+  "ref": "p36–p38"
+ },
+ {
+  "id": "title_名詠式/attachment/赤巖像",
+  "name": "赤巖像",
+  "kind": "附屬",
+  "resource_id": "title_名詠式",
+  "parent_id": "title_名詠式",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "風度 4+ 、表達（名詠） 3",
+  "summary": "體積 8 、力量 11 、敏捷 6 、體魄 11 、天生防禦 10 、移動速度 10 、天生武器 5L 、肉搏 3 每個額外的成功數可以增加 1 點生命值。…",
+  "ref": "p44–p46"
+ },
+ {
+  "id": "title_名詠式/attachment/冰狼",
+  "name": "冰狼",
+  "kind": "附屬",
+  "resource_id": "title_名詠式",
+  "parent_id": "title_名詠式",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "風度 4+ 、表達（名詠） 3",
+  "summary": "體積 4 、力量 11 、敏捷 11 、體魄 6 、基礎防禦 15 、天生防禦 3 、移動速度 30 、天生武器 5L 、肉搏 5 每個額外的成功數可以增加 1 點生命值。…",
+  "ref": "p52–p55"
+ },
+ {
+  "id": "title_名詠式/attachment/精命",
+  "name": "精命",
+  "kind": "附屬",
+  "resource_id": "title_名詠式",
+  "parent_id": "title_名詠式",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "風度 4+ 、表達（名詠） 3",
+  "summary": "效果：召喚出結構值等於你名詠成功數的火 ( 水 ) 元素生物，外型爲純元素球體。…",
+  "ref": "p62–p63"
+ },
+ {
+  "id": "title_名詠式/attachment/獅子王-亂紅蓮",
+  "name": "獅子王 - 亂紅蓮",
+  "kind": "附屬",
+  "resource_id": "title_名詠式",
+  "parent_id": "title_名詠式",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "風度 4+ 、表達（名詠） 3",
+  "summary": "體積 10 、力量 11 、敏捷 16 、體魄 11 、肉搏 10 、運動 10 、天生防禦 6 、全能量抗力 6 、閃避防禦 20 、移動速度 60 、天生武器 7L ，破甲 4 ，破魔 4 ， 9 加骰。…",
+  "ref": "p69–p72"
+ },
+ {
+  "id": "title_名詠式/attachment/人魚公主-娜米",
+  "name": "人魚公主 - 娜米",
+  "kind": "附屬",
+  "resource_id": "title_名詠式",
+  "parent_id": "title_名詠式",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "風度 4+ 、表達（名詠） 3",
+  "summary": "效果：召喚出生命值 25 點的水元素生物，外型由水元素組成的人魚，手持海潮之杖。每個額外的成功數可以增加 1 點生命值。…",
+  "ref": "p77–p83"
+ },
+ {
+  "id": "title_名詠式/attachment/黎明神鳥",
+  "name": "黎明神鳥",
+  "kind": "附屬",
+  "resource_id": "title_名詠式",
+  "parent_id": "title_名詠式",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "風度 4+ 、表達（名詠） 3",
+  "summary": "體積 15 、基礎防禦 15 、天生防禦 25 、飛行速度 500 米完美飛行 這個生物沒有力量和負載，所以無法攜帶任何物品。…",
+  "ref": "p99–p101"
+ },
+ {
+  "id": "title_名詠式/attachment/遨遊神龍",
+  "name": "遨遊神龍",
+  "kind": "附屬",
+  "resource_id": "title_名詠式",
+  "parent_id": "title_名詠式",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "風度 4+ 、表達（名詠） 3",
+  "summary": "體積 15 、基礎防禦 15 、天生防禦 25 、飛行速度 500 米完美飛行 這個生物沒有力量和負載，所以無法攜帶任何物品。…",
+  "ref": "p114–p116"
  },
  {
   "id": "title_哈迪倫暗殺術/feature/x/空氣手指",
@@ -9618,6 +10021,19 @@
   "prerequisite": "要求沉着 3 ，感知 3 ，敏捷 3 ，需求隱藏等級 3 ，醫學等級 3 ，運動等級 3 ，肉搏等級 3 ，科學等級 3",
   "summary": "你移動到一個距離你不超過基礎速度一半的目標面前，對該目標發動一次近戰肉搏攻擊。…",
   "ref": "p107–p116"
+ },
+ {
+  "id": "title_哈迪倫暗殺術/attachment/真空渦輪",
+  "name": "真空渦輪",
+  "kind": "附屬",
+  "resource_id": "title_哈迪倫暗殺術",
+  "parent_id": "title_哈迪倫暗殺術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "要求沉着 3 ，感知 3 ，敏捷 3 ，需求隱藏等級 3 ，醫學等級 3 ，運動等級 3 ，肉搏等級 3 ，科學等級 3",
+  "summary": "描述：你通過飛快的舞動手指，在胸前製造出一個真空渦輪。…",
+  "ref": "p71–p72"
  },
  {
   "id": "title_唐門/feature/D/投擲要旨-入門",
@@ -9997,6 +10413,123 @@
   "ref": "p23–p24"
  },
  {
+  "id": "title_嗑藥士兵/attachment/針劑頸環",
+  "name": "針劑頸環",
+  "kind": "附屬",
+  "resource_id": "title_嗑藥士兵",
+  "parent_id": "title_嗑藥士兵",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "針劑頸環 D+2000 插件 這是一件安裝在肩部和後頸的裝置，利用人體的運動和體溫供能，並從血液循環和空氣中提取有機物，合成各類藥劑，在合適的時候注入使用者的血管。…",
+  "ref": "p25–p38"
+ },
+ {
+  "id": "title_嗑藥士兵/attachment/提神劑",
+  "name": "提神劑",
+  "kind": "附屬",
+  "resource_id": "title_嗑藥士兵",
+  "parent_id": "title_嗑藥士兵",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "提神劑： 本質：科技本質 分類：藥劑 消耗品 合成： 這種提神劑每4 小時可以合成一劑 。…",
+  "ref": "p40–p46"
+ },
+ {
+  "id": "title_嗑藥士兵/attachment/安撫劑",
+  "name": "安撫劑",
+  "kind": "附屬",
+  "resource_id": "title_嗑藥士兵",
+  "parent_id": "title_嗑藥士兵",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "安撫劑： 本質：科技本質 分類：藥劑 消耗品 合成： 這種藥劑每 4 小時可以合成一劑 。…",
+  "ref": "p47–p53"
+ },
+ {
+  "id": "title_嗑藥士兵/attachment/亢奮劑",
+  "name": "亢奮劑",
+  "kind": "附屬",
+  "resource_id": "title_嗑藥士兵",
+  "parent_id": "title_嗑藥士兵",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "亢奮劑： 這種藥劑每 4 小時可以合成一劑。正面效果：人物立即獲得1點亢奮點數。忍耐效果：無 連續施打：連續施打人物如常獲得亢奮點數。…",
+  "ref": "p54–p58"
+ },
+ {
+  "id": "title_嗑藥士兵/attachment/抑鬱劑",
+  "name": "抑鬱劑",
+  "kind": "附屬",
+  "resource_id": "title_嗑藥士兵",
+  "parent_id": "title_嗑藥士兵",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "抑鬱劑： 本質：科技本質 分類：藥劑 消耗品 合成： 這種藥劑每 4 小時可以合成一劑。正面效果：人物立即獲得1點沮喪點數。…",
+  "ref": "p59–p65"
+ },
+ {
+  "id": "title_嗑藥士兵/attachment/戰鬥藥劑",
+  "name": "戰鬥藥劑",
+  "kind": "附屬",
+  "resource_id": "title_嗑藥士兵",
+  "parent_id": "title_嗑藥士兵",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "戰鬥藥劑： 本質：科技本質 分類：藥劑 消耗品 描述：這種興奮劑由咖啡困、多種氨基酸和腎上腺素組成，可以增加人物的集中力和速度。…",
+  "ref": "p66–p73"
+ },
+ {
+  "id": "title_嗑藥士兵/attachment/忍耐藥劑",
+  "name": "忍耐藥劑",
+  "kind": "附屬",
+  "resource_id": "title_嗑藥士兵",
+  "parent_id": "title_嗑藥士兵",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "忍耐藥劑： 本質：科技本質 分類：藥劑 消耗品 合成： 這種藥劑每 4 小時可以合成一劑。…",
+  "ref": "p74–p80"
+ },
+ {
+  "id": "title_嗑藥士兵/attachment/活躍藥劑",
+  "name": "活躍藥劑",
+  "kind": "附屬",
+  "resource_id": "title_嗑藥士兵",
+  "parent_id": "title_嗑藥士兵",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "活躍藥劑： 本質：科技本質 分類：藥劑 消耗品 合成： 這種藥劑每 4 小時可以合成一劑。…",
+  "ref": "p81–p87"
+ },
+ {
+  "id": "title_嗑藥士兵/attachment/生命藥劑",
+  "name": "生命藥劑",
+  "kind": "附屬",
+  "resource_id": "title_嗑藥士兵",
+  "parent_id": "title_嗑藥士兵",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "生命藥劑： 本質：科技本質 分類：藥劑 消耗品 描述： 這種藥物含有營養劑、加快新陳代謝的激素和提高血供氧能力的藥物等組成。…",
+  "ref": "p88–p97"
+ },
+ {
   "id": "title_塵埃劍典/feature/x/平生榮顯落塵埃",
   "name": "平生榮顯落塵埃",
   "kind": "特性",
@@ -10359,6 +10892,45 @@
   "prerequisite": null,
   "summary": "每場恐怖片一次，當你死亡時，若任意單位身上具備由你造成的恐懼點數，則立刻清空這些單位身上的恐懼點數並記錄被清空的恐懼點數總數，之後你會在等同於你意志值 - 記錄的恐懼點數 *1 天后原地復活，但生命值上限改爲先前記錄的恐…",
   "ref": "p128–p134"
+ },
+ {
+  "id": "title_夢境殺手_不死屠夫/attachment/噩夢手爪",
+  "name": "噩夢手爪",
+  "kind": "附屬",
+  "resource_id": "title_夢境殺手_不死屠夫",
+  "parent_id": "title_夢境殺手_不死屠夫",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "本質：特異本質 分類：拳套 前提：選擇“弗萊迪”分支 體積： 1 描述：“我的朋友，我不知你是男是女，是人是鬼，喜歡新鮮的小羊羔還是有嚼頭的老臘肉……但你既然接下了我的手套，就代表你想好好享受一下帶給他人恐懼的滋味，戴上…",
+  "ref": "p43–p55"
+ },
+ {
+  "id": "title_夢境殺手_不死屠夫/attachment/傑森的恐怖假面",
+  "name": "傑森的恐怖假面",
+  "kind": "附屬",
+  "resource_id": "title_夢境殺手_不死屠夫",
+  "parent_id": "title_夢境殺手_不死屠夫",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "本質：特異本質 分類：頭盔（面具） 前提：選擇“傑森”分支 體積： 2 描述：小朋友，你是否有很多問號 爲什麼別人在那看漫畫 我卻在戴面具，對着砍刀說話 別人在玩遊戲，我卻靠着牆壁殺我的夏利營 我說我要一臺大大火神炮 但…",
+  "ref": "p57–p72"
+ },
+ {
+  "id": "title_夢境殺手_不死屠夫/attachment/傑森的連殺砍刀",
+  "name": "傑森的連殺砍刀",
+  "kind": "附屬",
+  "resource_id": "title_夢境殺手_不死屠夫",
+  "parent_id": "title_夢境殺手_不死屠夫",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "本質：特異本質 價格： C+2000 分類：刀 前提：選擇“傑森”分支 體積： 2 描述：無 武器基本屬性：武器傷害 7L ，破甲 2 ，破魔 2 ，【 9 加骰】 武器特殊屬性：【魔法】【認主】 連殺：你每使用本武器殺…",
+  "ref": "p87–p97"
  },
  {
   "id": "title_天霧辰明流/feature/D/戰場流派",
@@ -10985,6 +11557,19 @@
   "ref": "p88–p93"
  },
  {
+  "id": "title_太吾傳人/attachment/伏虞劍柄",
+  "name": "伏虞劍柄",
+  "kind": "附屬",
+  "resource_id": "title_太吾傳人",
+  "parent_id": "title_太吾傳人",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "人物國籍爲中國，需求醫學技能等級3",
+  "summary": "伏虞劍柄：在兌換本級稱號後，你會獲得一把“伏虞劍柄”，其大小約等同於你的手掌，體積視爲1且具備【認主】特性，該物品無法以任何方式摧毀，即便遺失或被奪走，也會在24小時內重新出現在你身上，其本身沒有任何作用，也無法視作武器…",
+  "ref": "p41–p42"
+ },
+ {
   "id": "title_太極銃法/feature/D/射銃",
   "name": "《射銃》",
   "kind": "特性",
@@ -11605,7 +12190,7 @@
   "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": "白刃 3",
-  "summary": "你的白刃技能提升一級（上限 5 ），在白刃技能上獲得 1 個專業",
+  "summary": "從一開始劍就對他們是非常之重要的！甚至傳聞說生在勇者大陸的劍士死都不會離開劍！你的白刃技能提升一級（上限 5 ），在白刃技能上獲得 1 個專業，並且該專業的專業加值變爲 3 點。",
   "ref": "p6、p10"
  },
  {
@@ -11618,7 +12203,7 @@
   "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": "白刃 3",
-  "summary": "你的意志池上限增加 3 點。",
+  "summary": "你手中的劍已經化爲身體的一部分，融入了你的心中！你的意志池上限增加 3 點。",
   "ref": "p6、p11"
  },
  {
@@ -11631,7 +12216,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": "白刃 3",
-  "summary": "你的白刃技能提升一級（上限 8 ）。",
+  "summary": "從一開始劍就對他們是非常之重要的！甚至傳聞說生在勇者大陸的劍士死都不會離開劍！你的白刃技能提升一級（上限 8 ）。",
   "ref": "p13、p16"
  },
  {
@@ -11644,7 +12229,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": "白刃 3",
-  "summary": "你忽視最多 8 點【高速】。",
+  "summary": "身經百戰的劍士都有一種出乎本能的戰鬥直覺，往往這些直覺都能在關鍵的時候幫助劍士躲過戰場上的流失！你忽視最多 8 點【高速】。",
   "ref": "p13、p17"
  },
  {
@@ -11657,7 +12242,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": "白刃 3",
-  "summary": "你可以以一個反射動作，移動不超過你體積 / 米的距離。",
+  "summary": "多年的戰場使得劍士懂得如何躲避戰場的流矢和大範圍的攻擊。你可以以一個反射動作，移動不超過你體積 / 米的距離。",
   "ref": "p13、p18"
  },
  {
@@ -11670,7 +12255,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": "白刃 3",
-  "summary": "你的白刃技能提升一級（上限 11 ）。",
+  "summary": "從一開始劍就對他們是非常之重要的！甚至傳聞說生在勇者大陸的劍士死都不會離開劍！你的白刃技能提升一級（上限 11 ）。",
   "ref": "p20、p23"
  },
  {
@@ -11683,7 +12268,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": "白刃 3",
-  "summary": "你提升相當於目標天生防禦、盔甲防禦，盾牌防禦之和一半的破甲。",
+  "summary": "你使用你 D 級選擇對應專業的武器攻擊時，你提升相當於目標天生防禦、盔甲防禦，盾牌防禦之和一半的破甲。",
   "ref": "p20、p24"
  },
  {
@@ -12246,6 +12831,58 @@
   "ref": "p86–p96"
  },
  {
+  "id": "title_島田忍術/attachment/合金武士刀",
+  "name": "合金武士刀",
+  "kind": "附屬",
+  "resource_id": "title_島田忍術",
+  "parent_id": "title_島田忍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "島田武器：你獲得合金武士刀以及合金肋差，或者獲得一把多功能特種弓以及六十支合金羽箭。",
+  "ref": "p10"
+ },
+ {
+  "id": "title_島田忍術/attachment/合金肋差",
+  "name": "合金肋差",
+  "kind": "附屬",
+  "resource_id": "title_島田忍術",
+  "parent_id": "title_島田忍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "島田武器：你獲得合金武士刀以及合金肋差，或者獲得一把多功能特種弓以及六十支合金羽箭。",
+  "ref": "p10"
+ },
+ {
+  "id": "title_島田忍術/attachment/多功能特種弓",
+  "name": "多功能特種弓",
+  "kind": "附屬",
+  "resource_id": "title_島田忍術",
+  "parent_id": "title_島田忍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "島田武器：你獲得合金武士刀以及合金肋差，或者獲得一把多功能特種弓以及六十支合金羽箭。",
+  "ref": "p10"
+ },
+ {
+  "id": "title_島田忍術/attachment/合金羽箭",
+  "name": "合金羽箭",
+  "kind": "附屬",
+  "resource_id": "title_島田忍術",
+  "parent_id": "title_島田忍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "島田武器：你獲得合金武士刀以及合金肋差，或者獲得一把多功能特種弓以及六十支合金羽箭。",
+  "ref": "p10"
+ },
+ {
   "id": "title_巫女_神祝/feature/D/除魔",
   "name": "除魔",
   "kind": "特性",
@@ -12632,7 +13269,7 @@
   "price": "A+8000",
   "acquisition": "direct",
   "prerequisite": "當你以法師路線升級後，你選擇以下巫師訓練或者牧師訓練，一旦選擇不可更改，其決定你後續的升級路線",
-  "summary": "若你進行了一個能對對手造成傷害的施法檢定，你能撕裂其靈魂並從中汲取魔力",
+  "summary": "若你進行了一個能對對手造成傷害的施法檢定，你能撕裂其靈魂並從中汲取魔力，你造成的傷害恢復難度提升一級，若原本造成的就是惡性傷害，現在這個惡性傷害無法回覆，這視爲一個 A 級詛咒效果，同時你恢復相當於你造成傷害的魔力，但是…",
   "ref": "p13、p16"
  },
  {
@@ -12737,6 +13374,32 @@
   "acquisition": "tree",
   "prerequisite": "操控 3+ ，技能：動物溝通 3+ ，駕駛 3+",
   "summary": "輕甲 2/2 盔甲防禦；重甲 3/3 盔甲防禦與 1 點盔甲防禦減值；盔甲化：盔甲防禦增加契約夥伴天生防禦並獲得對應效果。",
+  "ref": "p8–p12"
+ },
+ {
+  "id": "title_幻獸騎士/attachment/幻獸武器",
+  "name": "幻獸武器",
+  "kind": "附屬",
+  "resource_id": "title_幻獸騎士",
+  "parent_id": "title_幻獸騎士",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "操控 3+ ，技能：動物溝通 3+ ，駕駛 3+",
+  "summary": "幻獸武器 價格： C+2000 描述將你的體內依附的契約夥伴化爲武器，你獲得了最強的裝備。分類：見下 冷兵器：你可以選擇一種基礎近戰冷兵器模板，本武器獲得對應的全部效果。…",
+  "ref": "p5–p7"
+ },
+ {
+  "id": "title_幻獸騎士/attachment/幻獸盔甲",
+  "name": "幻獸盔甲",
+  "kind": "附屬",
+  "resource_id": "title_幻獸騎士",
+  "parent_id": "title_幻獸騎士",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "操控 3+ ，技能：動物溝通 3+ ，駕駛 3+",
+  "summary": "幻獸盔甲 價格： C+2000 描述：描述將你的體內依附的契約夥伴化爲盔甲，你獲得了最強的裝備。輕甲：你可以選擇獲得輕甲，則獲得 2/2 盔甲防禦。…",
   "ref": "p8–p12"
  },
  {
@@ -13258,6 +13921,19 @@
   "prerequisite": "需求掩飾技能 3 級，不擁有“正義”美德",
   "summary": "你選擇一個行爲可以解除本能力",
   "ref": "p270–p286"
+ },
+ {
+  "id": "title_幻術師/attachment/迷宮模型",
+  "name": "迷宮模型",
+  "kind": "附屬",
+  "resource_id": "title_幻術師",
+  "parent_id": "title_幻術師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "需求掩飾技能 3 級，不擁有“正義”美德",
+  "summary": "迷宮模型 價格：C+1000 體積：1 分類：消耗品 效果：你在使用“暗示迷宮”時，可以選擇消耗本物品，此時暗示迷宮施展時間變爲10分鐘，持續時間變爲永久，並且範圍擴大至你的模糊範圍。…",
+  "ref": "p287–p293"
  },
  {
   "id": "title_弓箭手路線/feature/C/蒼鷹之眼",
@@ -13973,6 +14649,19 @@
   "prerequisite": "需求運動1，隱藏1，神祕學1，白刃1，肉搏1，求生1",
   "summary": "被動 p158：習得後開啓仙術查克拉能量池；啓動後每輪行動開始須支付1點仙術查克拉維持，否則結束；持續期間觸及+40米、所有攻擊獲【魔法】【幽冥】、攻擊檢定獲得決心值DP能量加值、傳奇耐力/點快速醫療、敏感範圍翻倍",
   "ref": "p150–p160"
+ },
+ {
+  "id": "title_忍者/attachment/求道玉",
+  "name": "求道玉",
+  "kind": "附屬",
+  "resource_id": "title_忍者",
+  "parent_id": "title_忍者",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "需求運動1，隱藏1，神祕學1，白刃1，肉搏1，求生1",
+  "summary": "求道玉：你獲得了求道玉，這是一種由純能構成的黑色球體。用一個迅捷動作，你可以使用求道玉這一特殊物品。其具有硬度 20 ，生命值 20 ，基礎防禦與你本體一樣，以及 8 點力場防禦。…",
+  "ref": "p52–p60"
  },
  {
   "id": "title_怪物獵人/feature/D/十八般兵器",
@@ -16497,6 +17186,19 @@
   "ref": "p230–p240"
  },
  {
+  "id": "title_拔刀師/attachment/刀鞘",
+  "name": "刀鞘",
+  "kind": "附屬",
+  "resource_id": "title_拔刀師",
+  "parent_id": "title_拔刀師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "需求白刃技能 3 ，",
+  "summary": "刀鞘 本質：科技本質 價格： 10 分 分類：裝置（刀鞘） 前提：擁有符合條件的武器 體積：見下 描述：對拔刀師來說，劍與鞘是不可分割的一個整體，如果劍是進攻的利器，那麼鞘便是防守的工具。…",
+  "ref": "p42–p51"
+ },
+ {
   "id": "title_摔跤冠軍/feature/D/精通擒抱",
   "name": "精通擒抱",
   "kind": "特性",
@@ -17342,6 +18044,19 @@
   "ref": "p252–p266"
  },
  {
+  "id": "title_新格拳_颶風拳斗士/attachment/幻影分身",
+  "name": "幻影分身",
+  "kind": "附屬",
+  "resource_id": "title_新格拳_颶風拳斗士",
+  "parent_id": "title_新格拳_颶風拳斗士",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "效果：當你存在於意念驅動的光環範圍內時，你可以啓動本能力產生1個幻影分身，幻影分身表現爲一個體積輪廓與自身相同的黑色人影，分身會完全模仿你的動作，分身不會被任何他人的行爲所影響（包括驅散、範圍攻擊等），但分身是無法滿足語…",
+  "ref": "p155–p158"
+ },
+ {
   "id": "title_時之驅魔師/feature/D/飛刀戲法",
   "name": "飛刀戲法",
   "kind": "特性",
@@ -17364,7 +18079,7 @@
   "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": "敏捷 3 ，智力 3 ，運動 2 （投擲武器），神祕學 2",
-  "summary": "當你成爲時間魔術師時，你可以免費獲得一塊月時計",
+  "summary": "當你成爲時間魔術師時，你可以免費獲得一塊月時計，每個時之驅魔師只能擁有一塊月時計。若失去，則可以花費 24 小時進行製作，每小時會消耗價值 10 分的材料以及 1 點魔力。",
   "ref": "p5、p11"
  },
  {
@@ -17587,6 +18302,19 @@
   "prerequisite": "敏捷 3 ，智力 3 ，運動 2 （投擲武器），神祕學 2",
   "summary": "你最多扔出 24 把小刀。然後對目標造成相當於小刀武器傷害之和的物理傷害。…",
   "ref": "p140–p151"
+ },
+ {
+  "id": "title_時之驅魔師/attachment/月時計",
+  "name": "月時計",
+  "kind": "附屬",
+  "resource_id": "title_時之驅魔師",
+  "parent_id": "title_時之驅魔師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "敏捷 3 ，智力 3 ，運動 2 （投擲武器），神祕學 2",
+  "summary": "月時計 本質：魔幻本質 分類：法器（時鐘） 前提：擁有“時之驅魔師”稱號 體積： 1 描述：所謂的月時計是一塊銀色的懷錶，時間魔術師通過名爲“月時計”的魔法道具來控制、強化他們的天賦能力。…",
+  "ref": "p12–p22"
  },
  {
   "id": "title_暗器使/feature/D/例無虛發",
@@ -18421,6 +19149,19 @@
   "ref": "p62–p67"
  },
  {
+  "id": "title_未來人/attachment/初級粒子塔錨點",
+  "name": "初級粒子塔（錨點）",
+  "kind": "附屬",
+  "resource_id": "title_未來人",
+  "parent_id": "title_未來人",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "（錨點）初級粒子塔屬性：生效範圍半徑爲感知 *100 ，其生命值爲你的智力，防禦爲你的決心 *2 的力場防禦， 10 護甲， 4dr/- ， 6 全能量吸收，體積爲 5 。…",
+  "ref": "p28–p31"
+ },
+ {
   "id": "title_東方不敗/feature/x/刻苦訓練",
   "name": "刻苦訓練",
   "kind": "特性",
@@ -18430,7 +19171,7 @@
   "price": null,
   "acquisition": "direct",
   "prerequisite": "擁有“氣”能量池，肉搏 5",
-  "summary": "你的全屬性獲得 2 點修行加值。",
+  "summary": "因爲艱苦的修煉，你的全屬性獲得 2 點修行加值。你可以使用敏捷代替力量作爲你的肉搏攻擊檢定以及擒抱檢定，並且你的天生武器可以造成嚴重傷害。",
   "ref": "p7、p8"
  },
  {
@@ -18759,6 +19500,45 @@
   "ref": "p155–p174"
  },
  {
+  "id": "title_桃花舞/attachment/桃花琴",
+  "name": "桃花琴",
+  "kind": "附屬",
+  "resource_id": "title_桃花舞",
+  "parent_id": "title_桃花舞",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有內力或真氣能量池，擁有至少1級表達-舞蹈或表達-演奏技能。",
+  "summary": "桃花琴 本質：特異本質 價格：C+1000 分類：特殊武器（古琴） 前提：掌握桃花舞總綱 體積：3 描述：桃花仙子所使用的樂器。…",
+  "ref": "p20–p31"
+ },
+ {
+  "id": "title_桃花舞/attachment/桃花人影",
+  "name": "桃花人影",
+  "kind": "附屬",
+  "resource_id": "title_桃花舞",
+  "parent_id": "title_桃花舞",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有內力或真氣能量池，擁有至少1級表達-舞蹈或表達-演奏技能。",
+  "summary": "效果：你可以花費1分鐘的時間召喚出最多6個“桃花人影”併爲每個“桃花人影”指定1種不良狀態點數，指定後不可更改，“桃花人影”的持續時間爲你風度值*1小時。…",
+  "ref": "p113–p115"
+ },
+ {
+  "id": "title_桃花舞/attachment/分身桃花逐影",
+  "name": "分身（桃花逐影）",
+  "kind": "附屬",
+  "resource_id": "title_桃花舞",
+  "parent_id": "title_桃花舞",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有內力或真氣能量池，擁有至少1級表達-舞蹈或表達-演奏技能。",
+  "summary": "分身召喚時的狀態與你自身相同，若你身上擁有有持續時間的效果，分身不繼承這些效果，若分身消耗任何能量池，則消耗的爲本體的。…",
+  "ref": "p139–p142"
+ },
+ {
   "id": "title_植物師/feature/D/禪境花園",
   "name": "禪境花園",
   "kind": "特性",
@@ -18820,7 +19600,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": "手藝 - 園丁 2，科學 1（植物學）",
-  "summary": "當你本稱號等級是 C 級時，你召喚戰鬥植物的動作下降爲移動",
+  "summary": "怪物越來越多了，所以你的手速也跟着增加。當你本稱號等級是 C 級時，你召喚戰鬥植物的動作下降爲移動，若本稱號等級是 B 級，則你召喚戰鬥植物的動作下降爲迅捷。…",
   "ref": "p19、p23–p24"
  },
  {
@@ -19238,6 +20018,19 @@
   "prerequisite": "手藝 - 園丁 2，科學 1（植物學）",
   "summary": "玉米大炮到底有什麼內幕？他畢業自哈佛，在紐約一家聲名卓著的公司從事法律工作，他僅用一枚玉米棒就能引爆整片區域的殭屍。…",
   "ref": "p360–p375"
+ },
+ {
+  "id": "title_植物師/attachment/能量豆",
+  "name": "能量豆",
+  "kind": "附屬",
+  "resource_id": "title_植物師",
+  "parent_id": "title_植物師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "手藝 - 園丁 2，科學 1（植物學）",
+  "summary": "能量豆 價格： 50 分類：消耗品，藥品 暴走：以一個移動動作給你身邊的植物喂下後，將開啓該植物的暴走狀態，持續 1 輪。",
+  "ref": "p35–p39"
  },
  {
   "id": "title_業務員/skill/D/增員操1",
@@ -20783,7 +21576,7 @@
   "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": "智力 3 、風度 3 、操控 3 、掩飾 3 、品行值 6 或 6 以下",
-  "summary": "大多以騙取錢財爲目的，最正統的詐欺師。",
+  "summary": "大多以騙取錢財爲目的，最正統的詐欺師。你的操控 +1 ，掩飾技能判定時獲得 2DP 的加值。",
   "ref": "p8"
  },
  {
@@ -20796,7 +21589,7 @@
   "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": "智力 3 、風度 3 、操控 3 、掩飾 3 、品行值 6 或 6 以下",
-  "summary": "目的和白鷺大致相同，以美色佈局誘騙他人。",
+  "summary": "目的和白鷺大致相同，以美色佈局誘騙他人。你的風度 +1 ，欺詐師專長中的美麗陷阱專長提升 1 級（最大2級）。",
   "ref": "p9"
  },
  {
@@ -20809,7 +21602,7 @@
   "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": "智力 3 、風度 3 、操控 3 、掩飾 3 、品行值 6 或 6 以下",
-  "summary": "以白鷺和紅鷺爲詐欺對象，也被稱爲詐欺師獵人。",
+  "summary": "以白鷺和紅鷺爲詐欺對象，也被稱爲詐欺師獵人。你的智力 +1 ，掩飾技能提升 1 級（最大 4 級），並獲得唬騙專業。",
   "ref": "p10"
  },
  {
@@ -20822,7 +21615,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": "智力 3 、風度 3 、操控 3 、掩飾 3 、品行值 6 或 6 以下",
-  "summary": "操控 +2 ，所有操控相關的社交技能時判定變爲 9 加骰",
+  "summary": "操控 +2 ，所有操控相關的社交技能時判定變爲 9 加骰，如已經達到 9 加骰，則獲得 1 個額外的自動成功。",
   "ref": "p12"
  },
  {
@@ -20848,7 +21641,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": "智力 3 、風度 3 、操控 3 、掩飾 3 、品行值 6 或 6 以下",
-  "summary": "智力 +2 ，進行社交技能判定時可以花費 1 意志用掩飾技能代替",
+  "summary": "智力 +2 ，進行社交技能判定時可以花費 1 意志用掩飾技能代替，相關專業改爲唬騙。",
   "ref": "p14"
  },
  {
@@ -20861,7 +21654,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": "智力 3 、風度 3 、操控 3 、掩飾 3 、品行值 6 或 6 以下",
-  "summary": "操控 +3 ，所有操控相關的社交技能時判定變爲 8 加骰",
+  "summary": "操控 +3 ，所有操控相關的社交技能時判定變爲 8 加骰，如已經達到 8 加骰，則獲得 1 個額外的自動成功。",
   "ref": "p16"
  },
  {
@@ -20887,7 +21680,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": "智力 3 、風度 3 、操控 3 、掩飾 3 、品行值 6 或 6 以下",
-  "summary": "智力 +3 ，免疫所有非超自然的以及 B 級或 B 級以下超自然物品",
+  "summary": "智力 +3 ，免疫所有非超自然的以及 B 級或 B 級以下超自然物品和能力製造的謊言和欺詐，包含且不僅限於各種幻術、僞裝、詐欺師專長等等。",
   "ref": "p18"
  },
  {
@@ -21983,6 +22776,19 @@
   "ref": "p171–p178"
  },
  {
+  "id": "title_死亡騎士/attachment/符文武器",
+  "name": "符文武器",
+  "kind": "附屬",
+  "resource_id": "title_死亡騎士",
+  "parent_id": "title_死亡騎士",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "效果：死亡騎士消耗 X 點符能召喚出一把有自主意識的符文武器，持續時間 X 輪。…",
+  "ref": "p170"
+ },
+ {
   "id": "title_死神稱號/feature/D/斬拳走鬼訓練",
   "name": "斬拳走鬼訓練",
   "kind": "特性",
@@ -22813,6 +23619,84 @@
   "prerequisite": "強化前提：PC必須爲靈體生物。",
   "summary": "你立即進行一次移動，這次移動距離視爲無限大，只要你能夠感知到目標區域，你就可以立即躍遷過去，每場恐怖片你最多使用該能力不超過自身傳奇沉着/次，這是一個S級的空間傳送效果。",
   "ref": "p674–p683"
+ },
+ {
+  "id": "title_死神稱號/attachment/斬魄刀武器實體",
+  "name": "斬魄刀（武器實體）",
+  "kind": "附屬",
+  "resource_id": "title_死神稱號",
+  "parent_id": "title_死神稱號",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "強化前提：PC必須爲靈體生物。",
+  "summary": "選擇基礎冷兵器模板中的一件冷兵器以其爲藍本，你創造一柄武器，這把武器獲得該基礎冷兵器的所有武器特殊屬性，特性和分類。…",
+  "ref": "p37–p41"
+ },
+ {
+  "id": "title_死神稱號/attachment/死霸裝輕甲實體",
+  "name": "死霸裝（輕甲實體）",
+  "kind": "附屬",
+  "resource_id": "title_死神稱號",
+  "parent_id": "title_死神稱號",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "強化前提：PC必須爲靈體生物。",
+  "summary": "本質：魔幻本質 分類：輕甲 盔甲基本屬性：盔甲防禦12/12 盔甲特殊屬性：【防彈】【認主】【魔法】 輕靈護具：死神穿着死霸裝時，每輪在防禦上額外獲得4個附加成功，這視爲敏捷帶來的附加成功。…",
+  "ref": "p43–p48"
+ },
+ {
+  "id": "title_死神稱號/attachment/這繩繩索分類鞭",
+  "name": "這繩（繩索，分類：鞭）",
+  "kind": "附屬",
+  "resource_id": "title_死神稱號",
+  "parent_id": "title_死神稱號",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "強化前提：PC必須爲靈體生物。",
+  "summary": "效果：你進行意志檢定，以自身靈力凝聚出一條堅固的繩索： 分類：鞭 武器基本屬性：武器傷害4B，長度爲決心值或者沉着值取低/米。…",
+  "ref": "p132–p138"
+ },
+ {
+  "id": "title_死神稱號/attachment/始解解放能力自創技能A4000",
+  "name": "始解解放能力（自創技能 A+4000）",
+  "kind": "附屬",
+  "resource_id": "title_死神稱號",
+  "parent_id": "title_死神稱號",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "強化前提：PC必須爲靈體生物。",
+  "summary": "你從此可以使用斬魄刀的解放能力，這視爲你立即獲得一個A+4000的自創技能，你需要自定技能的效果，並且與ST協商直到達成一致。…",
+  "ref": "p56"
+ },
+ {
+  "id": "title_死神稱號/attachment/卍解解放能力自創技能S8000",
+  "name": "卍解解放能力（自創技能 S+8000）",
+  "kind": "附屬",
+  "resource_id": "title_死神稱號",
+  "parent_id": "title_死神稱號",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "強化前提：PC必須爲靈體生物。",
+  "summary": "卍解後，斬魄刀的能力會得到更徹底、更全面的發揮 ， 通過 完全 解放斬魄刀的“真名” ，你也徹底支配了斬魄刀的強大力量。…",
+  "ref": "p69"
+ },
+ {
+  "id": "title_死神稱號/attachment/轉神體",
+  "name": "轉神體",
+  "kind": "附屬",
+  "resource_id": "title_死神稱號",
+  "parent_id": "title_死神稱號",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "強化前提：PC必須爲靈體生物。",
+  "summary": "特殊地，你也可以在主神處花費500點獎勵點數購買轉神體，你可以隨時以一個整輪動作使用這個轉神體將斬魄刀的本體強行臨摹並將之具現爲現實，同時挑戰他/她。…",
+  "ref": "p67"
  },
  {
   "id": "title_死靈法師/feature/D/死靈法術",
@@ -24152,6 +25036,45 @@
   "prerequisite": null,
   "summary": "施法對抗目標強韌；失敗立刻死亡（即死）。成功則承受施法檢定成功數的褻瀆惡性傷害，意志豁免。",
   "ref": "p236–p250"
+ },
+ {
+  "id": "title_死靈牧者/attachment/被喚醒的屍體",
+  "name": "被喚醒的屍體",
+  "kind": "附屬",
+  "resource_id": "title_死靈牧者",
+  "parent_id": "title_死靈牧者",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "被喚醒的屍體 體積：5 力量4耐力4 敏捷4 感知- 智力- 決心- 風度- 操控- 沉着1 運動：3（自我保護） 肉搏：5（天生武器-爪） 求生：3 專長：輕靈戰士2 攻擊：屍體具有武器傷害2L，【破甲】2的天生武器（…",
+  "ref": "p67–p81"
+ },
+ {
+  "id": "title_死靈牧者/attachment/僕幽靈",
+  "name": "僕幽靈",
+  "kind": "附屬",
+  "resource_id": "title_死靈牧者",
+  "parent_id": "title_死靈牧者",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "僕幽靈 體積：5 力量：- 耐力：- 敏捷：6 感知：6智力：- 操控：1 決心：21 沉着：16 風度：1 運動：10（自我保護） 白刃：15（騎槍） 求生：10（自我保護） 調查：8 感受：3 生命：21 幽靈：僕幽…",
+  "ref": "p217–p235"
+ },
+ {
+  "id": "title_死靈牧者/attachment/幽靈騎槍",
+  "name": "幽靈騎槍",
+  "kind": "附屬",
+  "resource_id": "title_死靈牧者",
+  "parent_id": "title_死靈牧者",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "幽靈騎槍：這是一柄傷害18L，具有破魔10、【9加骰】【長柄武器】【魔法】【幽冥】【黑暗】【神兵】、體積4的騎槍。",
+  "ref": "p231"
  },
  {
   "id": "title_殘暴馭手/feature/D/兇殘坐騎",
@@ -26724,7 +27647,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": "擁有一個關鍵屬性包含感知在內的心智系能量池，槍械技能等級1",
-  "summary": "你的槍械技能提升1級，最高提升至5級。",
+  "summary": "你的槍械技能提升1級，最高提升至7級。",
   "ref": "p28、p31"
  },
  {
@@ -27415,6 +28338,58 @@
   "prerequisite": null,
   "summary": "炸彈生物以接觸攻擊擊中時可不引爆自己，直接對目標造成相當於自身爆炸的傷害（無範圍傷害，目標如常豁免），之後該炸彈生物繼續存在；p150 特殊：無法與「氣態」「液態」共存",
   "ref": "p145–p150"
+ },
+ {
+  "id": "title_炸彈支配者/attachment/炸彈魔眼",
+  "name": "炸彈魔眼",
+  "kind": "附屬",
+  "resource_id": "title_炸彈支配者",
+  "parent_id": "title_炸彈支配者",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "炸彈魔眼：外形爲長着翅膀的眼睛，生命值1 點， 基礎 防禦 12點 ，速度爲 6 0米完美飛行，可進行命中爲 12 DP的接觸攻擊 。…",
+  "ref": "p11"
+ },
+ {
+  "id": "title_炸彈支配者/attachment/鬼怪魚",
+  "name": "鬼怪魚",
+  "kind": "附屬",
+  "resource_id": "title_炸彈支配者",
+  "parent_id": "title_炸彈支配者",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "鬼怪魚：外形爲長着許多瘤子的魚類，生命值1 點， 基礎 防禦 12 ，速度爲 6 0米水中 完美飛行 ，可進行命中爲 12 DP的接觸攻擊 。…",
+  "ref": "p12"
+ },
+ {
+  "id": "title_炸彈支配者/attachment/迅狼炸彈怪",
+  "name": "迅狼炸彈怪",
+  "kind": "附屬",
+  "resource_id": "title_炸彈支配者",
+  "parent_id": "title_炸彈支配者",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "迅狼炸彈怪：外形爲很小的狼，生命值2 點， 基礎 防禦 18 ，可進行命中爲 18 DP的接觸攻擊，速度爲 陸行速度90 米，可進行以嗅覺爲準的跟蹤，跟蹤DP使用你自身的對應屬性和技能 。…",
+  "ref": "p13"
+ },
+ {
+  "id": "title_炸彈支配者/attachment/鑽地炸彈魔",
+  "name": "鑽地炸彈魔",
+  "kind": "附屬",
+  "resource_id": "title_炸彈支配者",
+  "parent_id": "title_炸彈支配者",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "鑽地炸彈魔：長着螺旋腦袋的錐狀怪物，生命1 ， 基礎 防禦 12 ，鑽地速度 45 米。可進行命中爲 12 DP的接觸攻擊，只能在非金屬的地面使用 。…",
+  "ref": "p14"
  },
  {
   "id": "title_烈焰術士/feature/D/火焰法師",
@@ -28444,6 +29419,19 @@
   "ref": "p137–p152"
  },
  {
+  "id": "title_片翼我流/attachment/光牆閃光",
+  "name": "光牆（閃光）",
+  "kind": "附屬",
+  "resource_id": "title_片翼我流",
+  "parent_id": "title_片翼我流",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "白刃5，運動5，擁有一項生理系能量池，手持彎刀/刀/劍分類、造成穿刺和揮砍傷害的武器。",
+  "summary": "你針對本次攻擊立即進行一次白刃格擋，僅此時手持的白刃武器獲得【格擋】特性，此次格擋會在身前製造一道體積7，結構值爲X，硬度爲X點的光牆，X等於角色消耗的能量/點。…",
+  "ref": "p132–p133"
+ },
+ {
   "id": "title_牛仔/feature/D/喫苦耐勞",
   "name": "喫苦耐勞",
   "kind": "特性",
@@ -28925,6 +29913,19 @@
   "ref": "p59–p62"
  },
  {
+  "id": "title_犬神使/attachment/犬神",
+  "name": "犬神",
+  "kind": "附屬",
+  "resource_id": "title_犬神使",
+  "parent_id": "title_犬神使",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "犬神使放出的犬神是黑色、半透明的外表殘缺的靈體，外形酷似兇猛的大狗，但是如同火焰的雕塑一樣形態不定。置於犬神使操縱下犬神並不以本體出現，因此無法被殺死。…",
+  "ref": "p3–p12"
+ },
+ {
   "id": "title_狂戰士/feature/D/狂暴",
   "name": "狂暴",
   "kind": "特性",
@@ -28960,7 +29961,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "當狂戰士進入狂怒狀態時，他已經徹底捨棄理性",
+  "summary": "當狂戰士進入狂怒狀態時，他已經徹底捨棄理性，此時，他的瞳孔會由於充血而變成赤紅，進入暴走狀態。…",
   "ref": "p27、p29–p36"
  },
  {
@@ -29246,7 +30247,7 @@
   "price": "A+8000",
   "acquisition": "direct",
   "prerequisite": "需求敏捷 4，槍械技能等級3",
-  "summary": "你習慣了用第一發子彈終結戰鬥，開第二槍對你來說就是一種失敗。",
+  "summary": "你習慣了用第一發子彈終結戰鬥，開第二槍對你來說就是一種失敗。…",
   "ref": "p38、p40–p41"
  },
  {
@@ -30000,7 +31001,7 @@
   "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "你在購買第一把武器時可以減免一個D支線或1000分",
+  "summary": "你在購買第一把武器時可以減免一個D支線或1000分，並能在購買同時獲得其 分類的 專業 ，此時該武器變爲你的“獵人武器” 。",
   "ref": "p7、p8"
  },
  {
@@ -30758,6 +31759,32 @@
   "ref": "p547–p558"
  },
  {
+  "id": "title_獵人稱號/attachment/獵人執照",
+  "name": "獵人執照",
+  "kind": "附屬",
+  "resource_id": "title_獵人稱號",
+  "parent_id": "title_獵人稱號",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "獵人執照 本質：特異本質 價格：成爲B級獵人後免費獲取 分類：道具 描述：獵人執照是獵人測試合格後由獵人協會發放的執照，是職業獵人的身份證明，擁有這張執照，便意味着擁有無數特權。…",
+  "ref": "p71–p85"
+ },
+ {
+  "id": "title_獵人稱號/attachment/百式觀音",
+  "name": "百式觀音",
+  "kind": "附屬",
+  "resource_id": "title_獵人稱號",
+  "parent_id": "title_獵人稱號",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "效果：你雙手合十，發動時身後出現一尊巨大的百手觀音像，爲你服務。…",
+  "ref": "p521–p546"
+ },
+ {
   "id": "title_獵魔人/feature/D/弩箭修煉",
   "name": "弩箭修煉",
   "kind": "特性",
@@ -31200,6 +32227,19 @@
   "ref": "p109–p117"
  },
  {
+  "id": "title_琴絃師/attachment/琴絃師專用手套",
+  "name": "琴絃師專用手套",
+  "kind": "附屬",
+  "resource_id": "title_琴絃師",
+  "parent_id": "title_琴絃師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "需求敏捷4、感知4、智力4、沉着3、白刃技能等級3、科學技能等級3",
+  "summary": "並且，你在使用『琴絃』時，每擲出一個1就會對自己造成1點衝擊傷害，你可以從主神處購買特殊的琴絃師專用手套，每隻價值10分，可以抵擋50點此傷害。",
+  "ref": "p31"
+ },
+ {
   "id": "title_疾風劍術/feature/C/疾風劍客",
   "name": "疾風劍客",
   "kind": "特性",
@@ -31289,6 +32329,19 @@
   "prerequisite": "需求敏捷6以上，白刃技能3以上",
   "summary": "本招式僅能對位於空中的單位施展，並且在施展後你需要再經過5個回合才能再次施展本招式。…",
   "ref": "p50–p63"
+ },
+ {
+  "id": "title_疾風劍術/attachment/風牆",
+  "name": "風牆",
+  "kind": "附屬",
+  "resource_id": "title_疾風劍術",
+  "parent_id": "title_疾風劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "需求敏捷6以上，白刃技能3以上",
+  "summary": "風之障壁 價格：B+2000 動作：標準動作 能耗：無 射程：觸及 目標：無 範圍：見下 持續：1輪 描述：形成一個氣流之牆，可以阻擋敵方的所有遠程攻擊。…",
+  "ref": "p38–p49"
  },
  {
   "id": "title_皇家護衛/feature/D/主僕契約",
@@ -32730,7 +33783,7 @@
   "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "你從以下三個流派中選擇一個流派的好處獲得，一旦選擇不可更改。",
+  "summary": "你從以下三個流派中選擇一個流派的好處獲得，一旦選擇不可更改。陣：當目標對抗由你的咒裝造成的效果時，其豁免受到稱號等級/點環境減值。…",
   "ref": "p9、p10–p13"
  },
  {
@@ -33085,6 +34138,45 @@
   "ref": "p306–p317"
  },
  {
+  "id": "title_符咒師/attachment/狩衣",
+  "name": "狩衣",
+  "kind": "附屬",
+  "resource_id": "title_符咒師",
+  "parent_id": "title_符咒師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "狩衣 價格：500 本質：魔幻本質 分類：輕甲 描述：與污穢作戰的基礎裝備之一，擁有在低級相對不錯的防禦力。…",
+  "ref": "p36–p43"
+ },
+ {
+  "id": "title_符咒師/attachment/精製品狩衣",
+  "name": "精製品狩衣",
+  "kind": "附屬",
+  "resource_id": "title_符咒師",
+  "parent_id": "title_符咒師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "精製品狩衣 （ps：此精製品不是附魔中的那個精製品） 價格：D+1000 本質：魔幻本質 分類：輕甲 描述：爲了重要目標特別製作的輕甲，其不僅具備超強的防禦力，對使用者也有極大的增幅。…",
+  "ref": "p44–p52"
+ },
+ {
+  "id": "title_符咒師/attachment/插槽",
+  "name": "插槽",
+  "kind": "附屬",
+  "resource_id": "title_符咒師",
+  "parent_id": "title_符咒師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "插槽 價格：100 本質：科技本質 分類：道具（腰帶插件） 體積：1 描述：與污穢作戰的基礎裝備之一，可以讓陰陽師快速取出符咒。…",
+  "ref": "p53–p59"
+ },
+ {
   "id": "title_符咒術/skill/D/回春符",
   "name": "回春符",
   "kind": "技能",
@@ -33137,6 +34229,214 @@
   "ref": "p120–p140"
  },
  {
+  "id": "title_符咒術/attachment/丹砂-黃",
+  "name": "丹砂-黃",
+  "kind": "附屬",
+  "resource_id": "title_符咒術",
+  "parent_id": "title_符咒術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "丹砂-黃 價格：10 類別：消耗品、材料 描述：黃級丹砂，最普通的丹砂。制符：此消耗品可以用作本修真技能樹中“符咒”類技能樹的消耗品。…",
+  "ref": "p12–p16"
+ },
+ {
+  "id": "title_符咒術/attachment/丹砂-玄",
+  "name": "丹砂-玄",
+  "kind": "附屬",
+  "resource_id": "title_符咒術",
+  "parent_id": "title_符咒術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "丹砂-玄 價格：200 類別：消耗品、材料 制符：此消耗品可以用作本修真技能樹中“符咒”類技能樹的消耗品，並取得符咒中“玄級丹砂”的額外效果。",
+  "ref": "p17–p20"
+ },
+ {
+  "id": "title_符咒術/attachment/丹砂-地",
+  "name": "丹砂-地",
+  "kind": "附屬",
+  "resource_id": "title_符咒術",
+  "parent_id": "title_符咒術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "丹砂-地 價格：500 類別：消耗品、材料 制符：此消耗品可以用作本修真技能樹中“符咒”類技能樹的消耗品，並取得符咒中“地級丹砂”的額外效果。",
+  "ref": "p21–p24"
+ },
+ {
+  "id": "title_符咒術/attachment/丹砂-天",
+  "name": "丹砂-天",
+  "kind": "附屬",
+  "resource_id": "title_符咒術",
+  "parent_id": "title_符咒術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "丹砂-天 價格：D+500 類別：消耗品、材料 制符：此消耗品可以用作本修真技能樹中“符咒”類技能樹的消耗品，並取得符咒中“天級丹砂”的額外效果。",
+  "ref": "p25–p28"
+ },
+ {
+  "id": "title_符咒術/attachment/丹砂-宙",
+  "name": "丹砂-宙",
+  "kind": "附屬",
+  "resource_id": "title_符咒術",
+  "parent_id": "title_符咒術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "丹砂-宙 價格：C+1000 類別：消耗品、材料 制符：此消耗品可以用作本修真技能樹中“符咒”類技能樹的消耗品，並取得符咒中“宙級丹砂”的額外效果。",
+  "ref": "p29–p32"
+ },
+ {
+  "id": "title_符咒術/attachment/丹砂-宇",
+  "name": "丹砂-宇",
+  "kind": "附屬",
+  "resource_id": "title_符咒術",
+  "parent_id": "title_符咒術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "丹砂-宇 價格：B+2000 類別：消耗品、材料 制符：此消耗品可以用作本修真技能樹中“符咒”類技能樹的消耗品，並取得符咒中“宇級丹砂”的額外效果。",
+  "ref": "p33–p36"
+ },
+ {
+  "id": "title_符咒術/attachment/符紙-黃",
+  "name": "符紙-黃",
+  "kind": "附屬",
+  "resource_id": "title_符咒術",
+  "parent_id": "title_符咒術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "符紙-黃 價格：10 類別：消耗品、材料 制符：此消耗品可以用作本修真技能樹中“符咒”類技能樹的消耗品。",
+  "ref": "p37–p40"
+ },
+ {
+  "id": "title_符咒術/attachment/符紙-玄",
+  "name": "符紙-玄",
+  "kind": "附屬",
+  "resource_id": "title_符咒術",
+  "parent_id": "title_符咒術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "符紙-玄 價格：200 類別：消耗品、材料 制符：此消耗品可以用作本修真技能樹中“符咒”類技能樹的消耗品，並取得符咒中“玄級符紙”的額外效果。",
+  "ref": "p41–p44"
+ },
+ {
+  "id": "title_符咒術/attachment/符紙-地",
+  "name": "符紙-地",
+  "kind": "附屬",
+  "resource_id": "title_符咒術",
+  "parent_id": "title_符咒術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "符紙-地 價格：500 類別：消耗品、材料 制符：此消耗品可以用作本修真技能樹中“符咒”類技能樹的消耗品，並取得符咒中“地級符紙”的額外效果。",
+  "ref": "p45–p48"
+ },
+ {
+  "id": "title_符咒術/attachment/符紙-天",
+  "name": "符紙-天",
+  "kind": "附屬",
+  "resource_id": "title_符咒術",
+  "parent_id": "title_符咒術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "符紙-天 價格：D+500 類別：消耗品、材料 制符：此消耗品可以用作本修真技能樹中“符咒”類技能樹的消耗品，並取得符咒中“天級符紙”的額外效果。",
+  "ref": "p49–p52"
+ },
+ {
+  "id": "title_符咒術/attachment/符紙-宙",
+  "name": "符紙-宙",
+  "kind": "附屬",
+  "resource_id": "title_符咒術",
+  "parent_id": "title_符咒術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "符紙-宙 價格：C+1000 類別：消耗品、材料 制符：此消耗品可以用作本修真技能樹中“符咒”類技能樹的消耗品，並取得符咒中“宙級符紙”的額外效果。",
+  "ref": "p53–p56"
+ },
+ {
+  "id": "title_符咒術/attachment/符紙-宇",
+  "name": "符紙-宇",
+  "kind": "附屬",
+  "resource_id": "title_符咒術",
+  "parent_id": "title_符咒術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "符紙-宇 價格：B+2000 類別：消耗品、材料 制符：此消耗品可以用作本修真技能樹中“符咒”類技能樹的消耗品，並取得符咒中“宇級符紙”的額外效果。",
+  "ref": "p57–p60"
+ },
+ {
+  "id": "title_符咒術/attachment/回春符成品",
+  "name": "回春符（成品）",
+  "kind": "附屬",
+  "resource_id": "title_符咒術",
+  "parent_id": "title_符咒術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "回春符 價格：D+500 製造時間：10分鐘 專業：符咒、道術 能耗：1點 製造DC：5 類別：消耗品 持續：5輪 效果：受術者獲得1點再生。…",
+  "ref": "p61–p79"
+ },
+ {
+  "id": "title_符咒術/attachment/金甲符成品",
+  "name": "金甲符（成品）",
+  "kind": "附屬",
+  "resource_id": "title_符咒術",
+  "parent_id": "title_符咒術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "金甲符 價格：D+500 動作：10分鐘 專業：符咒、道術 能耗：1 製造DC：5 類別：消耗品 最低材料：黃級符紙*1、黃級丹砂*1 持續：5輪 效果：若目標身上擁有盔甲，則其盔甲加值提升4點。…",
+  "ref": "p80–p99"
+ },
+ {
+  "id": "title_符咒術/attachment/度厄符成品",
+  "name": "度厄符（成品）",
+  "kind": "附屬",
+  "resource_id": "title_符咒術",
+  "parent_id": "title_符咒術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "度厄符 價格：D+500 動作：10分鐘 專業：符咒、保護 能耗：1 製造DC：5 類別：消耗品 最低材料：黃級符紙*1、黃級丹砂*1 持續：5輪 效果：受術者所有豁免檢定檢定獲得3DP增強加值。…",
+  "ref": "p100–p119"
+ },
+ {
+  "id": "title_符咒術/attachment/七煞符成品",
+  "name": "七煞符（成品）",
+  "kind": "附屬",
+  "resource_id": "title_符咒術",
+  "parent_id": "title_符咒術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "七煞符 價格：D+500 動作：10分鐘 專業：符咒、風水 能耗：1 製造DC：5 類別：消耗品 最低材料：黃級符紙*1、黃級丹砂*1 射程：10米*風度值 持續：立即 效果：你以施法檢定進行一次遠程攻擊，若成功命中，則…",
+  "ref": "p120–p140"
+ },
+ {
   "id": "title_精血養劍術/feature/C/御使飛劍",
   "name": "御使飛劍",
   "kind": "特性",
@@ -33146,7 +34446,7 @@
   "price": "C+4000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "每回合一次，你可以花費一個移動動作",
+  "summary": "每回合一次，你可以花費一個移動動作，之後你在本輪內的第一次進行遠程投擲攻擊時，令你當前持握的任意把二十四節氣飛劍參與該次攻擊，這會使該次攻擊獲得下列效果： 你可以將參與這次攻擊的二十四節氣飛劍武器傷害相加再減半，加在該次…",
   "ref": "p6、p9–p11"
  },
  {
@@ -33174,6 +34474,318 @@
   "prerequisite": null,
   "summary": "你可以選擇讓任意把二十四節氣飛劍自動懸停在你身側 1 米的位置，僅當你進行遠程投擲攻擊或以“御使飛劍”特性進行格擋時，可以視作你正在持握所有懸停於身側的二十四節氣飛劍。",
   "ref": "p6、p13"
+ },
+ {
+  "id": "title_精血養劍術/attachment/立春",
+  "name": "立春",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "立春 價格： D+500 分類：長劍 體積： 2 描述：立春之日東風解凍，又五日蟄蟲始振，又五日魚上冰（魚陟負冰）。…",
+  "ref": "p17–p23"
+ },
+ {
+  "id": "title_精血養劍術/attachment/雨水",
+  "name": "雨水",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "雨水 價格： D+500 分類：短劍 體積： 2 描述：雨水之日獺祭魚，又五日鴻雁來（候雁北），又五日草木萌動。…",
+  "ref": "p24–p30"
+ },
+ {
+  "id": "title_精血養劍術/attachment/驚蟄",
+  "name": "驚蟄",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "驚蟄 價格： D+500 分類：長劍 體積： 2 描述：驚蟄之日桃始華，又五日倉庚鳴，又五日鷹化爲鳩。武器基本屬性：武器傷害 6L…",
+  "ref": "p31–p36"
+ },
+ {
+  "id": "title_精血養劍術/attachment/春分",
+  "name": "春分",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "春分 價格： D+500 分類：重劍 體積： 3 描述：春分之日玄鳥至，又五日 雷乃發聲，又五日使電。武器基本屬性：武器傷害 4L ，破甲 4 武器特殊屬性：【威猛】…",
+  "ref": "p37–p43"
+ },
+ {
+  "id": "title_精血養劍術/attachment/清明",
+  "name": "清明",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "清明 價格： D+500 分類：重劍 體積： 3 描述：清明之日桐始華，又五日田鼠化爲鴽，又五日虹始見。武器基本屬性：武器傷害 4L ，破甲 2 ，破魔 2 ，高速 5…",
+  "ref": "p44–p49"
+ },
+ {
+  "id": "title_精血養劍術/attachment/穀雨",
+  "name": "穀雨",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "穀雨 價格： D+500 分類：短劍 體積： 2 描述：榖雨之日萍始生，又五日鳴鳩拂奇羽，又五日戴勝降於桑。…",
+  "ref": "p50–p56"
+ },
+ {
+  "id": "title_精血養劍術/attachment/立夏",
+  "name": "立夏",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "立夏 價格： D+500 分類：短劍 體積： 2 描述：立夏之日螻蟈鳴，又五日蚯蚓出，又五日王瓜生。武器基本屬性：武器傷害 5L 武器特殊屬性：【貫穿】…",
+  "ref": "p57–p63"
+ },
+ {
+  "id": "title_精血養劍術/attachment/小滿",
+  "name": "小滿",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "小滿 價格： D+500 分類：短劍 體積： 2 描述：小滿之日苦菜秀，又五日靡草死，又五日小暑至（麥秋生）。…",
+  "ref": "p64–p70"
+ },
+ {
+  "id": "title_精血養劍術/attachment/芒種",
+  "name": "芒種",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "芒種 價格： D+500 分類：短劍 體積： 2 描述：芒種之日螳螂生，又五日鵙始鳴，又五日反舌無聲。…",
+  "ref": "p71–p77"
+ },
+ {
+  "id": "title_精血養劍術/attachment/夏至",
+  "name": "夏至",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "夏至 價格： D+500 分類：短劍 體積： 2 描述：夏至之日鹿角解，又五日蜩始鳴，又五日半夏生。…",
+  "ref": "p78–p84"
+ },
+ {
+  "id": "title_精血養劍術/attachment/小暑",
+  "name": "小暑",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "小暑 價格： D+500 分類：短劍 體積： 2 描述：小暑之日溫風至，又五日蟋蟀居闢，又五日鷹乃學習（鷹始摯）。…",
+  "ref": "p85–p91"
+ },
+ {
+  "id": "title_精血養劍術/attachment/大暑",
+  "name": "大暑",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "大暑 價格： D+500 分類：短劍 體積： 2 描述：大暑之日腐草爲蠲，又五日土潤溽暑，又五日大雨時行。…",
+  "ref": "p92–p98"
+ },
+ {
+  "id": "title_精血養劍術/attachment/立秋",
+  "name": "立秋",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "立秋 價格： D+500 分類：短劍 體積： 2 描述：立秋之日涼風至，又五日白露降，又五日寒蟬鳴。…",
+  "ref": "p99–p105"
+ },
+ {
+  "id": "title_精血養劍術/attachment/處暑",
+  "name": "處暑",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "處暑 價格： D+500 分類：短劍 體積： 2 描述：處暑之日鷹乃祭鳥，又五日天地始肅，又五日禾乃登。…",
+  "ref": "p106–p112"
+ },
+ {
+  "id": "title_精血養劍術/attachment/白露",
+  "name": "白露",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "白露 價格： D+500 分類：短劍 體積： 2 描述：白露之日鴻雁來，又五日玄鳥歸，又五日羣鳥養羞。…",
+  "ref": "p113–p119"
+ },
+ {
+  "id": "title_精血養劍術/attachment/秋分",
+  "name": "秋分",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "秋分 價格： D+500 分類：短劍 體積： 2 描述：秋分之日雷始收聲，又五日蟄蟲培戶，又五日水始涸。…",
+  "ref": "p120–p126"
+ },
+ {
+  "id": "title_精血養劍術/attachment/寒露",
+  "name": "寒露",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "寒露 價格： D+500 分類：短劍 體積： 2 描述：寒露之日鴻雁來賓，又五日雀入大水爲蛤，又五日菊有黃華。…",
+  "ref": "p127–p133"
+ },
+ {
+  "id": "title_精血養劍術/attachment/霜降",
+  "name": "霜降",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "霜降 價格： D+500 分類：短劍 體積： 2 描述：霜降之日豺乃祭獸，又五日草木黃落，又五日蟄蟲鹹俯。…",
+  "ref": "p134–p140"
+ },
+ {
+  "id": "title_精血養劍術/attachment/立冬",
+  "name": "立冬",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "立冬 價格： D+500 分類：短劍 體積： 2 描述：立冬之日水始冰，又五日地始凍，又五日雉入大水爲蜃。…",
+  "ref": "p141–p147"
+ },
+ {
+  "id": "title_精血養劍術/attachment/小雪",
+  "name": "小雪",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "小雪 價格： D+500 分類：短劍 體積： 2 描述：小雪之日虹藏不見，又五日天氣上騰地氣下降，又五日閉塞而成冬。…",
+  "ref": "p148–p154"
+ },
+ {
+  "id": "title_精血養劍術/attachment/大雪",
+  "name": "大雪",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "大雪 價格： D+500 分類：短劍 體積： 2 描述：大雪之日鶡旦不鳴，又五日虎始交，又五日荔挺生。…",
+  "ref": "p155–p161"
+ },
+ {
+  "id": "title_精血養劍術/attachment/冬至",
+  "name": "冬至",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "冬至 價格： D+500 分類：短劍 體積： 2 描述：冬至之日蚯蚓結，又五日麋角解，又五日水泉動。…",
+  "ref": "p162–p168"
+ },
+ {
+  "id": "title_精血養劍術/attachment/小寒",
+  "name": "小寒",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "小寒 價格： D+500 分類：短劍 體積： 2 描述：小寒之日雁北鄉，又五日鵲始巢，又五日雉始鴝。…",
+  "ref": "p169–p175"
+ },
+ {
+  "id": "title_精血養劍術/attachment/大寒",
+  "name": "大寒",
+  "kind": "附屬",
+  "resource_id": "title_精血養劍術",
+  "parent_id": "title_精血養劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "大寒 價格： D+500 分類：短劍 體積： 2 描述：大寒之日雞使乳，又五日鷲鳥厲疾，又五日水澤腹堅。…",
+  "ref": "p176–p182"
  },
  {
   "id": "title_紋章劍術/feature/D/紋章繪製",
@@ -33265,6 +34877,123 @@
   "prerequisite": null,
   "summary": "你每輪獲得兩個額外的迅捷動作，但該迅捷動作只能用來激活紋章效果；你的近戰白刃攻擊檢定獲得【8加骰】，若已爲【8加骰】，則改爲獲得3點附加成功。…",
   "ref": "p20、p23"
+ },
+ {
+  "id": "title_紋章劍術/attachment/凝滯紋章",
+  "name": "凝滯紋章",
+  "kind": "附屬",
+  "resource_id": "title_紋章劍術",
+  "parent_id": "title_紋章劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "凝滯紋章 描述：讓細微的魔素粒子覆蓋在劍身上，隨着武器的揮動在空氣中快速凝結其他粒子造成輕薄卻堅固無比的薄膜，隨着紋章效果的增強，薄膜會更加堅固而厚實，到最後薄膜濃郁的蒼藍色會掩蓋你的身姿，和你的攻擊軌跡重合，造成強力攻…",
+  "ref": "p38–p44"
+ },
+ {
+  "id": "title_紋章劍術/attachment/震盪紋章",
+  "name": "震盪紋章",
+  "kind": "附屬",
+  "resource_id": "title_紋章劍術",
+  "parent_id": "title_紋章劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "震盪紋章 描述：利用紋章在接觸目標的一瞬間將劍身進行不可觀測的細微壓縮，然後在接觸的瞬間恢復原狀並爆發出來。…",
+  "ref": "p45–p50"
+ },
+ {
+  "id": "title_紋章劍術/attachment/撕裂紋章",
+  "name": "撕裂紋章",
+  "kind": "附屬",
+  "resource_id": "title_紋章劍術",
+  "parent_id": "title_紋章劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "撕裂紋章 描述：讓魔素粒子活躍化，在外層製造出規則的牙狀鋸齒，撕裂紋章就如同他的名字，會把敵人撕成碎片，高級的撕裂紋章和高分子震動刃的原理相近，鋸齒在傷口下留下細微的魔素粒子碎屑，順着血液進入人體並促成強烈的排斥反應。…",
+  "ref": "p51–p57"
+ },
+ {
+  "id": "title_紋章劍術/attachment/螺旋紋章",
+  "name": "螺旋紋章",
+  "kind": "附屬",
+  "resource_id": "title_紋章劍術",
+  "parent_id": "title_紋章劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "螺旋紋章 描述：讓劍身變成佈滿螺線的巨大子彈，如同射擊一樣洞穿敵人 D級：你的下一次衝鋒攻擊獲得4DP速度加值與3點【高速優勢】，該【高速優勢】可與其他來源的【高速優勢】疊加計算。…",
+  "ref": "p58–p66"
+ },
+ {
+  "id": "title_紋章劍術/attachment/延時紋章",
+  "name": "延時紋章",
+  "kind": "附屬",
+  "resource_id": "title_紋章劍術",
+  "parent_id": "title_紋章劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "延時紋章 描述：隨着劍身的移動在空氣中留下了一道幽蘭的“光帶”，但是短短數秒之後便會和空氣中的粒子結合，爆發出劍刃刺穿敵人。…",
+  "ref": "p67–p79"
+ },
+ {
+  "id": "title_紋章劍術/attachment/巨化紋章",
+  "name": "巨化紋章",
+  "kind": "附屬",
+  "resource_id": "title_紋章劍術",
+  "parent_id": "title_紋章劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "巨化紋章 描述：劍這種東西就是越大越好，將粒子結合後你的劍變得越發的巨巨巨大。…",
+  "ref": "p80–p86"
+ },
+ {
+  "id": "title_紋章劍術/attachment/幻影紋章",
+  "name": "幻影紋章",
+  "kind": "附屬",
+  "resource_id": "title_紋章劍術",
+  "parent_id": "title_紋章劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "幻影紋章 描述：魔素粒子在空氣中不自然的亮光會讓敵人短暫的產生錯視。…",
+  "ref": "p87–p92"
+ },
+ {
+  "id": "title_紋章劍術/attachment/流體紋章",
+  "name": "流體紋章",
+  "kind": "附屬",
+  "resource_id": "title_紋章劍術",
+  "parent_id": "title_紋章劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "流體紋章 描述：在劍刃最前端製造出如同液體的魔素團，然後這些魔素團可以凝結成劍刃，帶來多變的用法。…",
+  "ref": "p93–p102"
+ },
+ {
+  "id": "title_紋章劍術/attachment/自律紋章",
+  "name": "自律紋章",
+  "kind": "附屬",
+  "resource_id": "title_紋章劍術",
+  "parent_id": "title_紋章劍術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "自律紋章 描述：戰場瞬息萬變，即使是最優秀的戰士也有來不及反應的瞬間。A級：特殊的，這個紋章只能繪製在盔甲或衣物上。…",
+  "ref": "p103–p107"
  },
  {
   "id": "title_結界師/feature/D/結界術-結",
@@ -36162,7 +37891,7 @@
   "price": "S+16000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "你可以每輪用一個自由動作順序詠唱以上五句禱詞，在此期間你得到以下效果",
+  "summary": "“即使我未被命運選中，但是此刻懇求衆神賜下希望。” “此刻懇求神側耳傾聽，並非盜取您的神力。萬事萬物均爲平等，世間生命獨一無二。…",
   "ref": "p5、p6–p18"
  },
  {
@@ -36214,7 +37943,7 @@
   "price": null,
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "你消耗一個自由動作，支付 1 點妖力，你在力量上獲得 3 點增強加值",
+  "summary": "你消耗一個自由動作，支付 1 點妖力，你在力量上獲得 3 點增強加值，持續時間爲你的意志值 + 耐力 / 輪。",
   "ref": "p6、p8"
  },
  {
@@ -38610,6 +40339,409 @@
   "ref": "p255–p272"
  },
  {
+  "id": "title_藥師/attachment/鍊金工具組",
+  "name": "鍊金工具組",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "鍊金工具組 價格：100分 分類：裝置 體積：2（工具箱），4（展開） 描述：鍊金基礎工具組，平時裝在一個工具箱中，展開後可成爲一張帶有坩堝，自動攪拌機，藥水灌輸器，釀造臺，蒸餾器具，無限的勺子，研磨工具，試管與空瓶的鍊…",
+  "ref": "p15–p20"
+ },
+ {
+  "id": "title_藥師/attachment/材料儲存箱",
+  "name": "材料儲存箱",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "材料儲存箱 價格：20分 分類：裝置 體積：2 描述：用來儲存鍊金材料的箱子。…",
+  "ref": "p21–p28"
+ },
+ {
+  "id": "title_藥師/attachment/鍊金蘑菇",
+  "name": "鍊金蘑菇",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "鍊金蘑菇 價格：10分 分類：消耗品 體積：每100枚算作體積1 基礎效用：你可以花費一個標準動作食用或將其加入食物中，食用蘑菇或該食物的單位需要通過一個DC爲1的強韌檢定，若未通過則受到1點毒素嚴重傷害。…",
+  "ref": "p29–p34"
+ },
+ {
+  "id": "title_藥師/attachment/史萊姆凝膠",
+  "name": "史萊姆凝膠",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "史萊姆凝膠 價格：30分 分類：消耗品 體積：每100份算作體積1 基礎效用：你可以花費一個標準動作對觸及範圍內的一名單位（包括自己在內）使用本物品，這會使目標停止傷勢惡化，如同你成功對其進行了一次“急救”。",
+  "ref": "p35–p39"
+ },
+ {
+  "id": "title_藥師/attachment/墮落之星",
+  "name": "墮落之星",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "墮落之星 價格：30分 分類：消耗品 體積：每50份算作體積1 基礎效用：當你持用本物品時，本物品的效果等同於軍用照明棒，但照明範圍僅爲軍用照明棒的一半。",
+  "ref": "p40–p44"
+ },
+ {
+  "id": "title_藥師/attachment/調和劑",
+  "name": "調和劑",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "調和劑 價格：30分 分類：消耗品，水 體積：每100份算作體積1 基礎效用：標準動作飲用後，可以選擇自身當前承受的一項不良狀態點數並將其消除2點，對同一個人每天只能起效1次。",
+  "ref": "p45–p49"
+ },
+ {
+  "id": "title_藥師/attachment/閃耀根",
+  "name": "閃耀根",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "閃耀根 價格：20分 分類：消耗品 體積：每100份算作體積1 基礎效用：標準動作食用後，你免疫無支線等級的措手不及效果，持續5輪。",
+  "ref": "p50–p54"
+ },
+ {
+  "id": "title_藥師/attachment/波浪葉",
+  "name": "波浪葉",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "波浪葉 價格：30分 分類：消耗品 體積：每100份算作體積1 基礎效用：標準動作食用後，你可以將自身2點衝擊傷害恢復至完好。…",
+  "ref": "p55–p59"
+ },
+ {
+  "id": "title_藥師/attachment/鍊金用蛛網",
+  "name": "鍊金用蛛網",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "鍊金用蛛網 價格：30分 分類：消耗品 體積：每50份算作體積1 基礎效用：花費一個標準動作使用後，你獲得等同於自身基礎移動速度/10的攀爬速度，持續5輪。",
+  "ref": "p60–p64"
+ },
+ {
+  "id": "title_藥師/attachment/冰霜米諾魚",
+  "name": "冰霜米諾魚",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "冰霜米諾魚 價格：30分 分類：消耗品 體積：每20條算作體積1 基礎效用：標準動作食用後，你免疫自然形成的寒冷環境影響，持續一個場景。",
+  "ref": "p65–p69"
+ },
+ {
+  "id": "title_藥師/attachment/顫慄荊棘",
+  "name": "顫慄荊棘",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "顫慄荊棘 價格：40分 分類：消耗品 體積：每20份算作體積1 基礎效用：花費標準動作將本物品設置在觸及範圍內任一點，當任意單位進入以該點爲中心半徑1米的範圍內時，該單位需要承受2點糾纏點數，反射豁免，之後本物品會因魔力…",
+  "ref": "p70–p74"
+ },
+ {
+  "id": "title_藥師/attachment/太陽花",
+  "name": "太陽花",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "太陽花 價格：10分 分類：消耗品 體積：每100份算作體積1 基礎效用：標準動作服用後，你在對抗寒冷環境的相關檢定上獲得3DP內在加值，持續一個場景。",
+  "ref": "p75–p79"
+ },
+ {
+  "id": "title_藥師/attachment/鍊金用羽毛",
+  "name": "鍊金用羽毛",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "鍊金用羽毛 價格：10分 分類：消耗品 體積：每100份算作體積1 基礎效用：當你持用本物品時，你在豁免因高處掉落而產生墜落傷害時，可以在反射檢定上獲得1DP無名加值。",
+  "ref": "p80–p84"
+ },
+ {
+  "id": "title_藥師/attachment/催化劑",
+  "name": "催化劑",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "催化劑 價格：40分 分類：消耗品 體積：每100份算作體積1 基礎效用：在製造毒藥時，你可以消耗1份催化劑，之後其他單位在豁免以此法製造出來的毒藥時，會在相關豁免檢定中承受3DP無名減值。",
+  "ref": "p85–p89"
+ },
+ {
+  "id": "title_藥師/attachment/鮮血王冠",
+  "name": "鮮血王冠",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "鮮血王冠 價格：30分 分類：消耗品 體積：每100份算作體積1 基礎效用：標準動作服用後，可以立刻消除身上2點疲乏點數。",
+  "ref": "p90–p94"
+ },
+ {
+  "id": "title_藥師/attachment/鍊金用珍珠",
+  "name": "鍊金用珍珠",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "鍊金用珍珠 價格：5分 分類：消耗品 體積：每100份算作體積1 基礎效用：在地球或與地球相近的星球、位面中（具體由ST定義），每1枚鍊金用珍珠可視同該星球中價值50元的珠寶。",
+  "ref": "p95–p99"
+ },
+ {
+  "id": "title_藥師/attachment/食人魚魚鱗",
+  "name": "食人魚魚鱗",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "食人魚魚鱗 價格：30分 分類：消耗品 體積：每100份算作體積1 基礎效用：標準動作服用後，你獲得2點天生防禦，持續一個場景。",
+  "ref": "p100–p104"
+ },
+ {
+  "id": "title_藥師/attachment/苔原棉花",
+  "name": "苔原棉花",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "苔原棉花 價格：30分 分類：消耗品 體積：1 基礎效用：持用本物品時，你在對抗寒冷環境的相關檢定上獲得1DP器械加值。",
+  "ref": "p105–p109"
+ },
+ {
+  "id": "title_藥師/attachment/地獄龐",
+  "name": "地獄龐",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "地獄龐 價格：50分 分類：消耗品 體積：每100份算作體積1 基礎效用：僅針對黑暗生物，標準動作服用後，你意志值上限增加1點，並立即獲得1點意志力，之後本特性暫時失效。…",
+  "ref": "p110–p114"
+ },
+ {
+  "id": "title_藥師/attachment/蜘蛛眼",
+  "name": "蜘蛛眼",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "蜘蛛眼 價格：20分 分類：消耗品 體積：每100份算作體積1 基礎效用：標準動作服用後，你需要通過一個DC爲2的強韌豁免檢定，若豁免未通過則受到差值的噁心點數；之後，你可以將自身3點衝擊傷害恢復至完好，對同一個人每天只…",
+  "ref": "p115–p119"
+ },
+ {
+  "id": "title_藥師/attachment/鍊金用糖",
+  "name": "鍊金用糖",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "鍊金用糖 價格：50分 分類：消耗品 體積：每100份算作體積1 基礎效用：標準動作服用後，你在智力相關檢定上獲得1DP無名加值，持續3輪。",
+  "ref": "p120–p124"
+ },
+ {
+  "id": "title_藥師/attachment/微型生命藥水藥劑成品",
+  "name": "微型生命藥水（藥劑成品）",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "微型生命藥水 價格：1000分 動作：1分鐘 能耗：1點魔力 射程：無 目標：無 範圍：無 持續：立即 描述：大多數魔幻世界中最基礎也最爲常見的藥劑。…",
+  "ref": "p127–p141"
+ },
+ {
+  "id": "title_藥師/attachment/微型魔力藥劑藥劑成品",
+  "name": "微型魔力藥劑（藥劑成品）",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "微型魔力藥劑 價格：1000分 動作：1分鐘 能耗：1點魔力 射程：無 目標：無 範圍：無 持續：立即 描述：大多數魔幻世界中最基礎也最爲常見的藥劑。…",
+  "ref": "p142–p155"
+ },
+ {
+  "id": "title_藥師/attachment/小型雙重恢復藥劑藥劑成品",
+  "name": "小型雙重恢復藥劑（藥劑成品）",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "小型雙重恢復藥劑 價格：1000分 動作：1分鐘 能耗：1點魔力 射程：無 目標：無 範圍：無 持續：立即 描述：大多數魔幻世界中最基礎也最爲常見的藥劑。…",
+  "ref": "p156–p170"
+ },
+ {
+  "id": "title_藥師/attachment/腳蹼藥劑藥劑成品",
+  "name": "腳蹼藥劑（藥劑成品）",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "腳蹼藥劑 價格：1000分 動作：1分鐘 能耗：1點魔力 射程：無 目標：無 範圍：無 持續：立即 描述：大多數魔幻世界中最基礎也最爲常見的藥劑。…",
+  "ref": "p171–p184"
+ },
+ {
+  "id": "title_藥師/attachment/危機感知藥劑藥劑成品",
+  "name": "危機感知藥劑（藥劑成品）",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "危機感知藥劑 價格：1000分 動作：1分鐘 能耗：1點魔力 射程：無 目標：無 範圍：無 持續：立即 描述：大多數魔幻世界中最基礎也最爲常見的藥劑。…",
+  "ref": "p185–p198"
+ },
+ {
+  "id": "title_藥師/attachment/明晰感知藥劑藥劑成品",
+  "name": "明晰感知藥劑（藥劑成品）",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "明晰感知藥劑 價格：1000分 動作：1分鐘 能耗：1點魔力 射程：無 目標：無 範圍：無 持續：立即 描述：大多數魔幻世界中最基礎也最爲常見的藥劑。…",
+  "ref": "p199–p212"
+ },
+ {
+  "id": "title_藥師/attachment/溫暖藥劑藥劑成品",
+  "name": "溫暖藥劑（藥劑成品）",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "溫暖藥劑 價格：1000分 動作：1分鐘 能耗：1點魔力 射程：無 目標：無 範圍：無 持續：立即 描述：大多數魔幻世界中最基礎也最爲常見的藥劑。…",
+  "ref": "p213–p226"
+ },
+ {
+  "id": "title_藥師/attachment/羽落藥劑藥劑成品",
+  "name": "羽落藥劑（藥劑成品）",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "羽落藥劑 價格：1000分 動作：1分鐘 能耗：1點魔力 射程：無 目標：無 範圍：無 持續：立即 描述：大多數魔幻世界中最基礎也最爲常見的藥劑。…",
+  "ref": "p227–p240"
+ },
+ {
+  "id": "title_藥師/attachment/強化格擋藥劑藥劑成品",
+  "name": "強化格擋藥劑（藥劑成品）",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "強化格擋藥劑 價格：1000分 動作：1分鐘 能耗：1點魔力 射程：無 目標：無 範圍：無 持續：立即 描述：大多數魔幻世界中最基礎也最爲常見的藥劑。…",
+  "ref": "p241–p254"
+ },
+ {
+  "id": "title_藥師/attachment/虛弱藥劑藥劑成品",
+  "name": "虛弱藥劑（藥劑成品）",
+  "kind": "附屬",
+  "resource_id": "title_藥師",
+  "parent_id": "title_藥師",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "擁有手藝一項子技能",
+  "summary": "虛弱藥劑 價格：1000分 動作：10分鐘 能耗：1點魔力 射程：無 目標：無 範圍：無 持續：立即 描述：大多數魔幻世界中最基礎也最爲常見的藥劑。…",
+  "ref": "p255–p272"
+ },
+ {
   "id": "title_術士/feature/C/痛苦天賦",
   "name": "痛苦天賦",
   "kind": "特性",
@@ -39793,6 +41925,19 @@
   "ref": "p84–p91"
  },
  {
+  "id": "title_記憶獵人/attachment/記憶手套",
+  "name": "記憶手套",
+  "kind": "附屬",
+  "resource_id": "title_記憶獵人",
+  "parent_id": "title_記憶獵人",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "記憶手套 本質：特異本質 價格： 100 分類：拳套 描述：這是一個樣式自定的奇特手套，以「記憶之眼」泄露出來技術製作的特殊工具，本質功能是對記憶的操控，通過編入程序可以實現各種各樣不可思議的特殊功能。…",
+  "ref": "p23–p30"
+ },
+ {
   "id": "title_詠唱師/feature/D/固有聯繫",
   "name": "固有聯繫",
   "kind": "特性",
@@ -39906,7 +42051,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": "智力 7 及以上、科學 5 及以上並具有至少三個與物理學相關的專業，其中必須有一個是量子力學。",
-  "summary": "在狹義相對論的基礎上，你可以選擇你是否接受空間扭曲",
+  "summary": "“廣義相對論的出發原理爲：空 - 時的屬性同物質的分佈和運動有關，當沒有物質和引力場存在時，空間是平直的；當有物質存在時，空間的性質發生了變化，時間和空間變得不均勻，大質量物體的周圍空間要發生彎曲。…",
   "ref": "p20、p21"
  },
  {
@@ -40196,6 +42341,19 @@
   "ref": "p34–p39"
  },
  {
+  "id": "title_賢者/attachment/時空之眼",
+  "name": "時空之眼",
+  "kind": "附屬",
+  "resource_id": "title_賢者",
+  "parent_id": "title_賢者",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "繼承這稱號後，你獲得「稱號等級 +2 」個額外的眼，這些眼可以不取出來，平時儲藏在異時空（也稱爲其它的世界線）之中。…",
+  "ref": "p9–p15"
+ },
+ {
   "id": "title_超鏈者/feature/D/血肉之軀",
   "name": "血肉之軀",
   "kind": "特性",
@@ -40324,6 +42482,19 @@
   "prerequisite": "沉着 3，電腦 3",
   "summary": "成功入侵後，若設備連着監控裝置，可花標準動作對抗；成功使監控裝置及相連裝置響警報；尋找原因者需先過DC=成功數的智力+電腦（黑客）檢定，失敗無法發現原因。",
   "ref": "p85–p94"
+ },
+ {
+  "id": "title_超鏈者/attachment/活體虛擬計算機",
+  "name": "活體（虛擬計算機）",
+  "kind": "附屬",
+  "resource_id": "title_超鏈者",
+  "parent_id": "title_超鏈者",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "沉着 3，電腦 3",
+  "summary": "活體：你獲得一臺無形的虛擬計算機，可投射出全息界面進行操作而不用再攜帶常規計算機。…",
+  "ref": "p30–p33"
  },
  {
   "id": "title_超頻連線者（Burst Linker）/feature/D/神經連接",
@@ -41310,7 +43481,7 @@
   "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "你獲得了一個概念面具，你可以定製它的形象但必須符合恐怖片的概念",
+  "summary": "你獲得了一個概念面具，你可以定製它的形象但必須符合恐怖片的概念，在戴上它的時候，你才能使用本稱號的能力，面具無法被打破。…",
   "ref": "p4"
  },
  {
@@ -41323,7 +43494,7 @@
   "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "當你獨自面對一個獨行的敵人時，你對他的潛行、掩飾、理解及攻擊 DP+3",
+  "summary": "當你獨自面對一個獨行的敵人時，你對他的潛行、掩飾、理解及攻擊 DP+3 褻瀆加值。",
   "ref": "p5"
  },
  {
@@ -41349,7 +43520,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "現在獨行噩夢的限制取消，一個場景中，你以一個迅捷動作指定一個敵人",
+  "summary": "現在獨行噩夢的限制取消，一個場景中，你以一個迅捷動作指定一個敵人對他的潛行、掩飾、理解及攻擊 DP+3 褻瀆加值，並對其他敵人的潛行及掩飾 DP+3 褻瀆加值，在你指定的敵人陷入瘋狂或者死亡之前你無法指定其他敵人。",
   "ref": "p8"
  },
  {
@@ -41362,7 +43533,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "在你對敵人進行近戰攻擊時，目標投擲一個偵察檢定，對抗你的潛行。",
+  "summary": "在你對敵人進行近戰攻擊時，目標投擲一個偵察檢定，對抗你的潛行。若失敗，則他們無法發現你的武器是什麼東西（即使是天生武器），這會讓被你攻擊的敵人失去等於失敗數的格擋防禦。",
   "ref": "p9"
  },
  {
@@ -41388,7 +43559,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "在恐怖片裏，開門，過天花板時不抬頭看，靠近暗處",
+  "summary": "在恐怖片裏，開門，過天花板時不抬頭看，靠近暗處，不知死活地走近屍體……有太多愚蠢的行爲會讓人被五馬分屍了……你以一個標準動作進行一次潛行或掩飾判定，對方以偵查對抗，如果失敗，當對方進入你觸及範圍之內時，你可以用一個反射動…",
   "ref": "p12"
  },
  {
@@ -41401,7 +43572,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "你會被關起來，你會被打中，你會受傷，但你絕不會被消滅。",
+  "summary": "你會被關起來，你會被打中，你會受傷，但你絕不會被消滅。…",
   "ref": "p13"
  },
  {
@@ -41414,8 +43585,21 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": null,
-  "summary": "你以一個迅捷動作進行潛行判定",
+  "summary": "你以一個迅捷動作進行潛行判定，這不會讓你獲得主動隱藏的好處及壞處，但所有人必須過一個觀察骰，如果對抗失敗，你的移動在他們眼裏只有結果沒有過程，如同恐怖片一貫的閃現鏡頭，這將讓你的下一次對失敗者的攻擊造成措手不及效果。",
   "ref": "p14"
+ },
+ {
+  "id": "title_這個男人來自恐怖電影/attachment/驚懼面具",
+  "name": "驚懼面具",
+  "kind": "附屬",
+  "resource_id": "title_這個男人來自恐怖電影",
+  "parent_id": "title_這個男人來自恐怖電影",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "驚懼面具：你獲得了一個概念面具，你可以定製它的形象但必須符合恐怖片的概念，在戴上它的時候，你才能使用本稱號的能力，面具無法被打破。…",
+  "ref": "p4"
  },
  {
   "id": "title_遊戲主播/feature/D/電腦使用",
@@ -41767,6 +43951,58 @@
   "prerequisite": "角色有較爲豐富的電子遊戲經歷，需求風度 3 或操控 3 以上，擁有專長鼓舞士氣 1 級或幽默大師 1 級",
   "summary": "當你射程範圍內的一個目標在進行任意一次行動時，你可以花費反射動作施展本能力，你立刻失去 7 點摸魚點數，對方必須通過一個 DC 等同於你當前摸魚點數 *2 的意志檢定，若其檢定未通過，則其該次行動無效化，但除了對方進行該…",
   "ref": "p235–p244"
+ },
+ {
+  "id": "title_遊戲主播/attachment/黑暗劍",
+  "name": "黑暗劍",
+  "kind": "附屬",
+  "resource_id": "title_遊戲主播",
+  "parent_id": "title_遊戲主播",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "角色有較爲豐富的電子遊戲經歷，需求風度 3 或操控 3 以上，擁有專長鼓舞士氣 1 級或幽默大師 1 級",
+  "summary": "黑暗劍 本質：特異本質 價格： D+1000 分類：長劍 體積： 4 描述：【數據刪除】，【數據刪除】，【數據刪除】。…",
+  "ref": "p126–p137"
+ },
+ {
+  "id": "title_遊戲主播/attachment/黑暗劍5",
+  "name": "黑暗劍 5",
+  "kind": "附屬",
+  "resource_id": "title_遊戲主播",
+  "parent_id": "title_遊戲主播",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "角色有較爲豐富的電子遊戲經歷，需求風度 3 或操控 3 以上，擁有專長鼓舞士氣 1 級或幽默大師 1 級",
+  "summary": "黑暗劍 5 本質：特異本質 價格： C+2000 分類：長劍 體積： 4 描述：肯定有變化，但是你看不見啊 2333 武器基本屬性：武器傷害 8L ，破甲 1 ，破魔 1 ，【 9 加骰】 武器特殊屬性：【魔法】【沉重】…",
+  "ref": "p176–p193"
+ },
+ {
+  "id": "title_遊戲主播/attachment/黑暗劍11",
+  "name": "黑暗劍 11",
+  "kind": "附屬",
+  "resource_id": "title_遊戲主播",
+  "parent_id": "title_遊戲主播",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "角色有較爲豐富的電子遊戲經歷，需求風度 3 或操控 3 以上，擁有專長鼓舞士氣 1 級或幽默大師 1 級",
+  "summary": "黑暗劍 11 本質：特異本質 價格： B+4000 分類：長劍 體積： 4 描述：它變了，但是你還是看不見啊 2333 武器基本屬性：武器傷害 12L ，破甲 2 ，破魔 2 ，【 9 加骰】 武器特殊屬性：【魔法】【沉…",
+  "ref": "p200–p223"
+ },
+ {
+  "id": "title_遊戲主播/attachment/黑暗劍20",
+  "name": "黑暗劍 2 ―― 0",
+  "kind": "附屬",
+  "resource_id": "title_遊戲主播",
+  "parent_id": "title_遊戲主播",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "角色有較爲豐富的電子遊戲經歷，需求風度 3 或操控 3 以上，擁有專長鼓舞士氣 1 級或幽默大師 1 級",
+  "summary": "黑暗劍 2 ―― 0 本質：特異本質 價格： A+8000 分類：長劍 體積： 4 描述：它變了，但是你還是看不見啊 2333 武器基本屬性：武器傷害 15L ，破甲 4 ，破魔 4 ，【 9 加骰】 武器特殊屬性：【魔…",
+  "ref": "p245–p267"
  },
  {
   "id": "title_醉拳大師/feature/D/醉飲",
@@ -42263,6 +44499,32 @@
   "ref": "p193–p197"
  },
  {
+  "id": "title_阿薩辛刺客/attachment/真主彎刀",
+  "name": "真主彎刀",
+  "kind": "附屬",
+  "resource_id": "title_阿薩辛刺客",
+  "parent_id": "title_阿薩辛刺客",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "需求隱藏技能等級2，需求運動技能等級2",
+  "summary": "真主彎刀 本質：魔幻本質 分類：彎刀 體積：2 武器基本屬性：武器傷害17L，破甲17，破魔17，【8加骰】 武器特殊屬性：【魔法】【光明】【神兵】【認主】 信念加持：使用本武器進行攻擊時，你在該次攻擊檢定上獲得7個附加…",
+  "ref": "p52–p60"
+ },
+ {
+  "id": "title_阿薩辛刺客/attachment/真主戰甲",
+  "name": "真主戰甲",
+  "kind": "附屬",
+  "resource_id": "title_阿薩辛刺客",
+  "parent_id": "title_阿薩辛刺客",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "需求隱藏技能等級2，需求運動技能等級2",
+  "summary": "真主戰甲 本質：魔幻本質 分類：輕甲 描述：使可以御火焰和狂風而行的武裝。盔甲基本屬性：盔甲防禦27/27 盔甲特殊屬性：【防彈】【防能量武器】【神兵】 不破：獲得7點抵破甲。…",
+  "ref": "p61–p70"
+ },
+ {
   "id": "title_降龍十八掌/feature/x/剛柔並濟",
   "name": "剛柔並濟",
   "kind": "特性",
@@ -42272,7 +44534,7 @@
   "price": null,
   "acquisition": "direct",
   "prerequisite": "需求 KungFu 專長 3 級，肉搏技能 5 級並擁有專業：手，習得“少陽神功”或“太極心經”",
-  "summary": "當你以力量作爲關鍵屬性進行近戰肉搏攻擊時",
+  "summary": "當你以力量作爲關鍵屬性進行近戰肉搏攻擊時，你該次攻擊獲得等同於你傳奇敏捷的附加成功；當你以敏捷作爲關鍵屬性進行近戰肉搏攻擊時，你該次攻擊獲得等同於你傳奇力量的附加成功；你每有 1 點傳奇力量，你的近戰肉搏攻擊便增加 1…",
   "ref": "p7、p10–p11"
  },
  {
@@ -42285,7 +44547,7 @@
   "price": null,
   "acquisition": "direct",
   "prerequisite": "需求 KungFu 專長 3 級，肉搏技能 5 級並擁有專業：手，習得“少陽神功”或“太極心經”",
-  "summary": "你行事必須堂堂正正，爲國爲民，以天下爲己任",
+  "summary": "你行事必須堂堂正正，爲國爲民，以天下爲己任，這具體表現爲你無法對他人進行突襲，並且當你的國家（包括影片內）陷入覆滅的危機時，你必須儘可能地去拯救自己的國家，你不可蓄意傷及無辜（該無辜不包括只有你知曉其罪證的人、謀劃足以傷…",
   "ref": "p7、p12"
  },
  {
@@ -42688,7 +44950,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": "靈感體質，肉搏 2，耐力 2",
-  "summary": "使用靈力時，靈氣的高度波動能使肉體細胞活性化",
+  "summary": "使用靈力時，靈氣的高度波動能使肉體細胞活性化，使得波動拳使用者的肉體能夠超越原本的極限，本效果持續 1 輪。…",
   "ref": "p6、p11–p13"
  },
  {
@@ -45071,6 +47333,19 @@
   "ref": "p156–p167"
  },
  {
+  "id": "title_青蓮劍歌/attachment/劍氣蓮花",
+  "name": "劍氣蓮花",
+  "kind": "附屬",
+  "resource_id": "title_青蓮劍歌",
+  "parent_id": "title_青蓮劍歌",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "混元劍經第一層，白刃 3",
+  "summary": "劍氣蓮花 本質：特異本質 分類：法器，消耗品 體積： 1 描述：無 青蓮所化：該劍氣蓮花中封存着劍氣蓮花製造者製造該蓮花時所選擇的青蓮劍歌招式，使用者可以以一個整輪動作使用本蓮花，之後其必須以製造者製造該蓮花時所記錄的…",
+  "ref": "p101–p108"
+ },
+ {
   "id": "title_預言之子/skill/D/避矢祝福",
   "name": "避矢祝福",
   "kind": "技能",
@@ -45589,6 +47864,19 @@
   "prerequisite": "當你以劍士路線升級後，你選擇以下十字軍訓練或者騎士訓練，一旦選擇不可更改，其決定你後續的升級路線",
   "summary": "騎乘狀態下，將坐騎的力量加入攻擊檢定作增強加值，坐騎傳奇力量增益視爲你的傳奇力量提升；命中時可自由動作發動一次衝撞（體積與力量視爲自身與坐騎之和）",
   "ref": "p78–p86"
+ },
+ {
+  "id": "title_騎士路線/attachment/神賜坐騎",
+  "name": "神賜坐騎",
+  "kind": "附屬",
+  "resource_id": "title_騎士路線",
+  "parent_id": "title_騎士路線",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "當你以劍士路線升級後，你選擇以下十字軍訓練或者騎士訓練，一旦選擇不可更改，其決定你後續的升級路線",
+  "summary": "動物夥伴：你獲得神賜坐騎。",
+  "ref": "p6"
  },
  {
   "id": "title_鬥破蒼穹/feature/D/鬥之力",
@@ -46956,6 +49244,19 @@
   "ref": "p30–p38"
  },
  {
+  "id": "title_鬼畜戰士/attachment/卡奧斯",
+  "name": "卡奧斯",
+  "kind": "附屬",
+  "resource_id": "title_鬼畜戰士",
+  "parent_id": "title_鬼畜戰士",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "心之友・卡奧斯：你獲得了一把專屬武器“卡奧斯”，具體屬性如下： 卡奧斯 本質：魔幻本質 分類：長劍 體積：3 描述：卡奧斯每個月會定期尋求女性的體液，就像你一樣。…",
+  "ref": "p16–p24"
+ },
+ {
   "id": "title_魔弓術/feature/x/魔弓訓練",
   "name": "魔弓訓練",
   "kind": "特性",
@@ -47175,6 +49476,58 @@
   "prerequisite": "弓箭技能等級5，需求智力4，需求敏捷4",
   "summary": "效果持續期間，你在防禦上獲得12點偏斜加值，並且當前場景所有第一次看見你的敵方目標都會承受20點亢奮點數，受影響單位以決心檢定豁免。",
   "ref": "p167–p176"
+ },
+ {
+  "id": "title_魔弓術/attachment/紅雀珊瑚之箭箭矢",
+  "name": "紅雀珊瑚之箭（箭矢）",
+  "kind": "附屬",
+  "resource_id": "title_魔弓術",
+  "parent_id": "title_魔弓術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "弓箭技能等級5，需求智力4，需求敏捷4",
+  "summary": "紅雀珊瑚之箭 價格：D+500 動作：10分鐘 能耗：無 射程：觸及 目標：一根箭矢 範圍：無 持續：永久 描述：你創造出一支乳白色的毒箭。…",
+  "ref": "p12–p24"
+ },
+ {
+  "id": "title_魔弓術/attachment/犬薔薇之箭箭矢",
+  "name": "犬薔薇之箭（箭矢）",
+  "kind": "附屬",
+  "resource_id": "title_魔弓術",
+  "parent_id": "title_魔弓術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "弓箭技能等級5，需求智力4，需求敏捷4",
+  "summary": "犬薔薇之箭 價格：C+1000 動作：30分鐘 能耗：無 射程：觸及 目標：一根箭矢 範圍：無 持續：永久 描述：你創造出一支淡紅色的魔法箭。…",
+  "ref": "p55–p67"
+ },
+ {
+  "id": "title_魔弓術/attachment/石榴之箭箭矢",
+  "name": "石榴之箭（箭矢）",
+  "kind": "附屬",
+  "resource_id": "title_魔弓術",
+  "parent_id": "title_魔弓術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "弓箭技能等級5，需求智力4，需求敏捷4",
+  "summary": "石榴之箭 價格：C+1000 動作：1個小時 能耗：無 射程：觸及 目標：一根箭矢 範圍：無 持續：永久 描述：你創造出一支深紅色的魔法箭。…",
+  "ref": "p68–p80"
+ },
+ {
+  "id": "title_魔弓術/attachment/金穗花之箭箭矢",
+  "name": "金穗花之箭（箭矢）",
+  "kind": "附屬",
+  "resource_id": "title_魔弓術",
+  "parent_id": "title_魔弓術",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "弓箭技能等級5，需求智力4，需求敏捷4",
+  "summary": "金穗花之箭 價格：C+1000 動作：2個小時 能耗：無 射程：觸及 目標：一根箭矢 範圍：無 持續：永久 描述：你創造出一支淡金色的魔法箭。…",
+  "ref": "p81–p94"
  },
  {
   "id": "title_魔彈射手/feature/x/強化魔彈",
@@ -47630,6 +49983,58 @@
   "prerequisite": null,
   "summary": "當你進行近戰攻擊時，你該次近戰攻擊可以獲得X*3個附加成功和X*9DP能量加值，同時傷害上限提升X*9點，X等同於該次攻擊目標擁有的通用與特殊能量池數量之和，若你該次攻擊同時攻擊了多個目標，則取能量池數最高者計算。",
   "ref": "p100–p104"
+ },
+ {
+  "id": "title_魔法殺手/attachment/娜塔婭的非難娜塔婭的圖騰NatalyasTotem",
+  "name": "娜塔婭的非難・娜塔婭的圖騰（Natalya's Totem）",
+  "kind": "附屬",
+  "resource_id": "title_魔法殺手",
+  "parent_id": "title_魔法殺手",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "娜塔婭的非難・娜塔婭的圖騰（Natalya's Totem） 本質：魔幻本質 價格：C+2000 分類：面具 前提：非黑暗生物 體積：1 描述：這張猙獰的面具曾經是Viz-Jaq'taar一族的傳奇人物娜塔婭使用的面具，…",
+  "ref": "p106–p116"
+ },
+ {
+  "id": "title_魔法殺手/attachment/娜塔婭的非難娜塔婭的靈魂NatalyasSoul",
+  "name": "娜塔婭的非難・娜塔婭的靈魂（Natalya's Soul）",
+  "kind": "附屬",
+  "resource_id": "title_魔法殺手",
+  "parent_id": "title_魔法殺手",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "娜塔婭的非難・娜塔婭的靈魂（Natalya's Soul） 本質：魔幻本質 價格：C+2000 分類：鞋子 前提：非黑暗生物 體積：1 描述：這雙平凡的靴子曾經是Viz-Jaq'taar一族的傳奇人物娜塔婭使用的靴子，雖…",
+  "ref": "p117–p127"
+ },
+ {
+  "id": "title_魔法殺手/attachment/娜塔婭的非難娜塔婭的印記",
+  "name": "娜塔婭的非難・娜塔婭的印記",
+  "kind": "附屬",
+  "resource_id": "title_魔法殺手",
+  "parent_id": "title_魔法殺手",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "娜塔婭的非難・娜塔婭的印記 本質：魔幻本質 價格：B+8000 分類：特殊武器（剪刀） 前提：非黑暗生物 體積：1 描述：這柄近身剪曾經是Viz-Jaq'taar一族的傳奇人物娜塔婭使用的武器，雖然非Viz-Jaq'ta…",
+  "ref": "p128–p140"
+ },
+ {
+  "id": "title_魔法殺手/attachment/娜塔婭的非難娜塔婭的影子Natalyasshadow",
+  "name": "娜塔婭的非難・娜塔婭的影子（Natalya’s shadow）",
+  "kind": "附屬",
+  "resource_id": "title_魔法殺手",
+  "parent_id": "title_魔法殺手",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": null,
+  "summary": "娜塔婭的非難・娜塔婭的影子（Natalya’s shadow） 本質：魔幻本質 價格：B+4000 分類：輕甲 前提：非黑暗生物 描述：這件漆黑的盔甲曾經是Viz-Jaq'taar一族的傳奇人物娜塔婭使用的戰甲，雖然非V…",
+  "ref": "p141–p153"
  },
  {
   "id": "title_魔法職人/feature/D/蓋亞",
@@ -48126,6 +50531,58 @@
   "ref": "p388–p404"
  },
  {
+  "id": "title_魔法職人/attachment/巨型石像",
+  "name": "巨型石像",
+  "kind": "附屬",
+  "resource_id": "title_魔法職人",
+  "parent_id": "title_魔法職人",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "智力4，神祕學2，科學2，學識2",
+  "summary": "效果：本法術有三種使用方法，如無特殊說明，三種方法皆只能指定地面（地面泛指能夠讓人穩定站立的平面，具體可由 ST 裁定）上的位置作爲目標點： 1. 你可以花費整輪動作支付 3 點魔力選定射程範圍內不超過威力值 / 個地點…",
+  "ref": "p133–p136"
+ },
+ {
+  "id": "title_魔法職人/attachment/傳送門",
+  "name": "傳送門",
+  "kind": "附屬",
+  "resource_id": "title_魔法職人",
+  "parent_id": "title_魔法職人",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "智力4，神祕學2，科學2，學識2",
+  "summary": "雷光斷界 關鍵字：【風】 前提：掌握“雷元素” 專業：咒法 威力值： 6 價格： B+3000 動作：迅捷動作或反射動作 能耗： 5 點魔力 成分：語言，姿勢 射程：見下 目標：無 範圍：無 持續：見下 描述：開啓物與場…",
+  "ref": "p262–p276"
+ },
+ {
+  "id": "title_魔法職人/attachment/精神體巨鳥",
+  "name": "精神體巨鳥",
+  "kind": "附屬",
+  "resource_id": "title_魔法職人",
+  "parent_id": "title_魔法職人",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "智力4，神祕學2，科學2，學識2",
+  "summary": "天命玄鳥 關鍵字：【風】 前提：掌握“風元素” 專業：召喚 威力值： 6 價格： B+3000 動作：標準動作 能耗： 5 點魔力 成分：語言，姿勢 射程：接觸 目標：無 範圍：無 持續：一個場景 描述：將完整的人體概念…",
+  "ref": "p277–p293"
+ },
+ {
+  "id": "title_魔法職人/attachment/分身",
+  "name": "分身",
+  "kind": "附屬",
+  "resource_id": "title_魔法職人",
+  "parent_id": "title_魔法職人",
+  "level": null,
+  "price": null,
+  "acquisition": "attached",
+  "prerequisite": "智力4，神祕學2，科學2，學識2",
+  "summary": "雷分身 關鍵字：【風】 前提：掌握“雷元素” 專業：咒法，變化，創造 威力值： 10 價格： A+6000 動作： 10 分鐘 能耗： 7 點魔力 成分：語言，姿勢 射程：接觸 目標：無 範圍：無 持續：威力值 *1 小…",
+  "ref": "p388–p404"
+ },
+ {
   "id": "title_黃金精神/feature/D/勇氣",
   "name": "勇氣",
   "kind": "特性",
@@ -48135,7 +50592,7 @@
   "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": "擁有「正義」，「信念」兩項美德的一項，「鋼鐵意志」1+",
-  "summary": "你的意志值增加1點，意志 檢定 增加 3 DP表現加值",
+  "summary": "你 每有1級 黃金精神稱號，你的意志值增加1點，意志 檢定 增加 3 DP表現加值",
   "ref": "p8、p10"
  },
  {
@@ -48148,7 +50605,7 @@
   "price": "D+1000",
   "acquisition": "direct",
   "prerequisite": "擁有「正義」，「信念」兩項美德的一項，「鋼鐵意志」1+",
-  "summary": "你的風度與沉着因喬納森那優雅的貴族風度增加一點",
+  "summary": "你的風度與沉着因喬納森那優雅的貴族風度增加一點，視爲通過XP得到的",
   "ref": "p8、p11"
  },
  {
@@ -48161,7 +50618,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": "擁有「正義」，「信念」兩項美德的一項，「鋼鐵意志」1+",
-  "summary": "你對波紋技能學習時，可以讓「波紋功法」學習需要的獎勵分需求減半",
+  "summary": "你對波紋技能學習時，可以讓「波紋功法」學習需要的獎勵分需求減半，波紋能量池上限+5。",
   "ref": "p14、p18"
  },
  {
@@ -48174,7 +50631,7 @@
   "price": "C+2000",
   "acquisition": "direct",
   "prerequisite": "擁有「正義」，「信念」兩項美德的一項，「鋼鐵意志」1+",
-  "summary": "每 部影片 1次，當你將要昏迷/死亡時發動",
+  "summary": "每 部影片 1次，當你將要昏迷/死亡時發動。…",
   "ref": "p14、p19"
  },
  {
@@ -48590,7 +51047,7 @@
   "price": "B+4000",
   "acquisition": "direct",
   "prerequisite": "智力 6 ，電腦 4 ，黑客專業",
-  "summary": "當你成功造成入侵不良狀態點數時，你可以立即消耗 5 點意志力",
+  "summary": "當你成功造成入侵不良狀態點數時，你可以立即消耗 5 點意志力，立刻獲得一個額外的標準動作，但是這一動作只能用來施展黑客技能，這一效果每輪只能施展一次。",
   "ref": "p21、p22"
  },
  {

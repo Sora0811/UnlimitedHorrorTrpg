@@ -223,3 +223,13 @@
   - 同型技能內文缺失全站掃出 19 檔／224 項（S1–S4 代理回原文補回；現全站 2,399 技能 text+effect 皆空＝0）；報告 `_SKILLFIX_S1_report.md`～`_SKILLFIX_S4_report.md`。
   - options benefits 顯示通用化：無 `traits` 的 6 檔（暗器使／狩魔獵人／絕地／術士／超頻／靈魂觸發者）在選項區下方加 `#opt-result` 面板（未選全部／選定所選）；鬼滅補 `traits:["呼吸法"]` 避免重複。
   - 盤點：`SKILL-CONTENT-AUDIT-2026-12-26.md`（技能依等級重排目前只套九劍；其他 18 檔候選待指示；branch 7 檔）。
+
+### 6.3 稱號收尾 QA 完成（2026-12-26 下午）＋ 選級預覽 UI
+
+- **特性全文**（F1–F4）：83 檔回原文核對；真被截短者補回 59 條（F1 40／F2 6／F3 5／F4 8）；其餘 129 條 `text == REG §3 節錄` 經逐條確認「原文本身即此長度／無詳述段」。順手修 火藥聖者 C 槍械掌握 5→7 級。
+- **traits↔features**（U1）：16 檔「對不上」全屬原文無等級軸（單一價格＋一組特性）之合理殘差（0 檔需改）；另有一批 agent 回報的「非節錄疑似錯置」待覆核（列於 `JSON-QA-CLEANUP-2026-12-26.md` §1）。
+- **summary**（S1）：71 空白 → 補 47、留白 24（無頁首總述，純規則頁）；`summary` 非空 146／170 title JSON。
+- **REG §4 附屬**（A1–A3）：54 檔（不含 children 的死靈法師／薩滿祭司）補 attachments，共 **189 件**；附屬缺口 0；items 索引 附屬 110→**299**，總卡 **3,967**。
+- **reader UI：選級預覽＋替換劃線＋複製**（太陽階梯 traits 模式＋ CO指揮官 matrix 模式）：`level_preview` 頂層 config、`features[].replaces` 句段標 `<del>` 紅線刪除線、現行版標示、`複製此級` 剔除 `<del>`；無頭 Edge 實測通過（SCHEMA §8）。
+- 全站：196 JSON PASS、197 頁、item 3,967；技能 text+effect 皆空 0。收尾紀錄 `JSON-QA-CLEANUP-2026-12-26.md`。
+- 未動：18 檔多 skills-section 依等級重排、branch→schools 6 檔、非節錄疑似錯置清單、下一類（改造 176）。

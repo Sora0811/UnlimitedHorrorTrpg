@@ -1,0 +1,389 @@
+[
+  {
+    "name": "300玩家",
+    "source": "資源/稱號/技巧類/300玩家",
+    "reg_count": 3,
+    "added": 3,
+    "total": 3,
+    "items": [
+      {
+        "name": "眼位（技能生成的眼）",
+        "relation": "生成",
+        "ref": "p116–p119"
+      },
+      {
+        "name": "瓦斯氣罐",
+        "relation": "裝備",
+        "ref": "p409–p415"
+      },
+      {
+        "name": "闡釋者（裝逼者）",
+        "relation": "裝備",
+        "ref": "p417–p446"
+      }
+    ]
+  },
+  {
+    "name": "neo的傘劍術",
+    "source": "資源/稱號/流派/白刃流派/neo的傘劍術",
+    "reg_count": 1,
+    "added": 1,
+    "total": 1,
+    "items": [
+      {
+        "name": "neo的洋傘",
+        "relation": "裝備",
+        "ref": "p15–p32"
+      }
+    ]
+  },
+  {
+    "name": "一拳超人",
+    "source": "資源/稱號/戰士類/一拳超人",
+    "reg_count": 1,
+    "added": 1,
+    "total": 1,
+    "items": [
+      {
+        "name": "光頭披風服",
+        "relation": "裝備",
+        "ref": "p10–p16"
+      }
+    ]
+  },
+  {
+    "name": "七曜魔法使",
+    "source": "資源/稱號/施法類/七曜魔法使",
+    "reg_count": 1,
+    "added": 1,
+    "total": 1,
+    "items": [
+      {
+        "name": "七曜符卡",
+        "relation": "生成",
+        "ref": "p32–p34"
+      }
+    ]
+  },
+  {
+    "name": "人偶使",
+    "source": "資源/稱號/施法類/人偶使",
+    "reg_count": 4,
+    "added": 4,
+    "total": 4,
+    "items": [
+      {
+        "name": "持械人偶",
+        "relation": "生成",
+        "ref": "p43–p47"
+      },
+      {
+        "name": "魔彈人偶",
+        "relation": "生成",
+        "ref": "p49–p51"
+      },
+      {
+        "name": "魔炮人偶",
+        "relation": "生成",
+        "ref": "p53–p55"
+      },
+      {
+        "name": "爆彈人偶",
+        "relation": "生成",
+        "ref": "p57–p59"
+      }
+    ]
+  },
+  {
+    "name": "人民英雄",
+    "source": "資源/稱號/技巧類/人民英雄",
+    "reg_count": 1,
+    "added": 1,
+    "total": 1,
+    "items": [
+      {
+        "name": "紅旗",
+        "relation": "生成",
+        "ref": "p90–p101"
+      }
+    ]
+  },
+  {
+    "name": "代行者",
+    "source": "資源/稱號/施法類/代行者",
+    "reg_count": 2,
+    "added": 2,
+    "total": 2,
+    "items": [
+      {
+        "name": "黑鍵（魔力凝聚劍身）",
+        "relation": "生成",
+        "ref": "p24–p27"
+      },
+      {
+        "name": "黑鍵特製劍柄",
+        "relation": "裝備",
+        "ref": "p26"
+      }
+    ]
+  },
+  {
+    "name": "仿術",
+    "source": "資源/稱號/技巧類/仿術",
+    "reg_count": 2,
+    "added": 2,
+    "total": 2,
+    "items": [
+      {
+        "name": "魂印",
+        "relation": "生成",
+        "ref": "p5–p15"
+      },
+      {
+        "name": "魂玉",
+        "relation": "裝備",
+        "ref": "p16–p26"
+      }
+    ]
+  },
+  {
+    "name": "信息員",
+    "source": "資源/稱號/技巧類/信息員",
+    "reg_count": 3,
+    "added": 3,
+    "total": 3,
+    "items": [
+      {
+        "name": "自衛程序的手槍",
+        "relation": "生成",
+        "ref": "p54–p58"
+      },
+      {
+        "name": "個人防火牆",
+        "relation": "生成",
+        "ref": "p110–p112"
+      },
+      {
+        "name": "公用防火牆護盾",
+        "relation": "生成",
+        "ref": "p215–p217"
+      }
+    ]
+  },
+  {
+    "name": "十字軍路線",
+    "source": "資源/稱號/盧恩米德加茲冒險者/劍士路線/十字軍路線",
+    "reg_count": 1,
+    "added": 1,
+    "total": 1,
+    "items": [
+      {
+        "name": "神賜坐騎",
+        "relation": "生成",
+        "ref": "p7"
+      }
+    ]
+  },
+  {
+    "name": "南鬥聖拳",
+    "source": "資源/稱號/肉搏類/南鬥聖拳",
+    "reg_count": 1,
+    "added": 1,
+    "total": 1,
+    "items": [
+      {
+        "name": "短矛",
+        "relation": "生成",
+        "ref": "p239"
+      }
+    ]
+  },
+  {
+    "name": "原力女巫_暗夜姐妹",
+    "source": "資源/稱號/施法類/原力女巫_暗夜姐妹",
+    "reg_count": 1,
+    "added": 1,
+    "total": 1,
+    "items": [
+      {
+        "name": "生命之水",
+        "relation": "生成",
+        "ref": "p24–p29"
+      }
+    ]
+  },
+  {
+    "name": "古典盜賊訓練",
+    "source": "資源/稱號/流派/白刃流派/古典盜賊訓練",
+    "reg_count": 1,
+    "added": 1,
+    "total": 1,
+    "items": [
+      {
+        "name": "化屍水",
+        "relation": "裝備",
+        "ref": "p14–p21"
+      }
+    ]
+  },
+  {
+    "name": "名詠式",
+    "source": "資源/稱號/技巧類/名詠式",
+    "reg_count": 9,
+    "added": 9,
+    "total": 9,
+    "items": [
+      {
+        "name": "馱精",
+        "relation": "生成",
+        "ref": "p27–p29"
+      },
+      {
+        "name": "精鳥",
+        "relation": "生成",
+        "ref": "p36–p38"
+      },
+      {
+        "name": "赤巖像",
+        "relation": "生成",
+        "ref": "p44–p46"
+      },
+      {
+        "name": "冰狼",
+        "relation": "生成",
+        "ref": "p52–p55"
+      },
+      {
+        "name": "精命",
+        "relation": "生成",
+        "ref": "p62–p63"
+      },
+      {
+        "name": "獅子王 - 亂紅蓮",
+        "relation": "生成",
+        "ref": "p69–p72"
+      },
+      {
+        "name": "人魚公主 - 娜米",
+        "relation": "生成",
+        "ref": "p77–p83"
+      },
+      {
+        "name": "黎明神鳥",
+        "relation": "生成",
+        "ref": "p99–p101"
+      },
+      {
+        "name": "遨遊神龍",
+        "relation": "生成",
+        "ref": "p114–p116"
+      }
+    ]
+  },
+  {
+    "name": "哈迪倫暗殺術",
+    "source": "資源/稱號/流派/肉搏流派/哈迪倫暗殺術",
+    "reg_count": 1,
+    "added": 1,
+    "total": 1,
+    "items": [
+      {
+        "name": "真空渦輪",
+        "relation": "生成",
+        "ref": "p71–p72"
+      }
+    ]
+  },
+  {
+    "name": "嗑藥士兵",
+    "source": "資源/稱號/戰士類/嗑藥士兵",
+    "reg_count": 9,
+    "added": 9,
+    "total": 9,
+    "items": [
+      {
+        "name": "針劑頸環",
+        "relation": "裝備",
+        "ref": "p25–p38"
+      },
+      {
+        "name": "提神劑",
+        "relation": "生成",
+        "ref": "p40–p46"
+      },
+      {
+        "name": "安撫劑",
+        "relation": "生成",
+        "ref": "p47–p53"
+      },
+      {
+        "name": "亢奮劑",
+        "relation": "生成",
+        "ref": "p54–p58"
+      },
+      {
+        "name": "抑鬱劑",
+        "relation": "生成",
+        "ref": "p59–p65"
+      },
+      {
+        "name": "戰鬥藥劑",
+        "relation": "生成",
+        "ref": "p66–p73"
+      },
+      {
+        "name": "忍耐藥劑",
+        "relation": "生成",
+        "ref": "p74–p80"
+      },
+      {
+        "name": "活躍藥劑",
+        "relation": "生成",
+        "ref": "p81–p87"
+      },
+      {
+        "name": "生命藥劑",
+        "relation": "生成",
+        "ref": "p88–p97"
+      }
+    ]
+  },
+  {
+    "name": "夢境殺手_不死屠夫",
+    "source": "資源/稱號/黑暗類/夢境殺手_不死屠夫",
+    "reg_count": 3,
+    "added": 3,
+    "total": 3,
+    "items": [
+      {
+        "name": "噩夢手爪",
+        "relation": "生成",
+        "ref": "p43–p55"
+      },
+      {
+        "name": "傑森的恐怖假面",
+        "relation": "生成",
+        "ref": "p57–p72"
+      },
+      {
+        "name": "傑森的連殺砍刀",
+        "relation": "裝備",
+        "ref": "p87–p97"
+      }
+    ]
+  },
+  {
+    "name": "太吾傳人",
+    "source": "資源/稱號/技巧類/太吾傳人",
+    "reg_count": 1,
+    "added": 1,
+    "total": 1,
+    "items": [
+      {
+        "name": "伏虞劍柄",
+        "relation": "生成",
+        "ref": "p41–p42"
+      }
+    ]
+  }
+]
