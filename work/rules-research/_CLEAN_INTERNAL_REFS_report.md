@@ -123,4 +123,4 @@ strict regex（重掃用）：
 ## 8. 邊界備註
 
 - 任務描述說「168 個稱號 JSON」；實際 `data/title` 有 170 個 `title_*.json`，其中 168 個的 `type` 是「稱號」、2 個是「改造」。本報告的 168 檔範圍指前者；那 2 個改造檔（太陽階梯、機裝體）完全不動。
-- 開始清理後，工作樹出現一份非本任務的 `DOCS-MAP.md` 修改（本次未編輯該檔）；本報告的 68 檔 JSON 變更均已逐檔核對，與 `_clean_internal_refs_plan.json` 完全一致。
+- 開始清理後，工作樹另出現非本任務的 `DOCS-MAP.md` 與 `data/index/items.json` 修改（分別在 21:18 後及 21:21 左右由其他並行工作更新，本次未執行任何索引／站點腳本，也未編輯這兩檔）。本報告的 68 檔 title JSON 變更均已逐檔核對，與 `_clean_internal_refs_plan.json` 完全一致；`data/index/items.json` 不在本任務修改清單內。
