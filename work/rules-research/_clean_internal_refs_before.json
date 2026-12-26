@@ -1,0 +1,2452 @@
+{
+  "files_scanned": 170,
+  "files_with_hits": 65,
+  "hit_fields": 172,
+  "hit_count": 236,
+  "hit_count_by_key": {
+    "skills.target": 2,
+    "levels.special": 34,
+    "skills.note": 112,
+    "skills.effect": 67,
+    "skills.duration": 1,
+    "skills.text": 14,
+    "skills.action": 6
+  },
+  "hit_fields_by_key": {
+    "skills.target": 2,
+    "levels.special": 34,
+    "skills.note": 66,
+    "skills.effect": 49,
+    "skills.duration": 1,
+    "skills.text": 14,
+    "skills.action": 6
+  },
+  "entries": [
+    {
+      "file": "title_300玩家.json",
+      "key": "skills.target",
+      "path": "sections[4].items[10].target",
+      "value": "衝鋒路徑上的所有目標（p159又作「見下」）",
+      "markers": [
+        "p159"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p159",
+        "見下"
+      ]
+    },
+    {
+      "file": "title_300玩家.json",
+      "key": "skills.target",
+      "path": "sections[4].items[11].target",
+      "value": "衝鋒路徑上的所有目標（p173又作「見下」）",
+      "markers": [
+        "p173"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p173",
+        "見下"
+      ]
+    },
+    {
+      "file": "title_一拳超人.json",
+      "key": "levels.special",
+      "path": "sections[1].rows[0].special",
+      "value": "+1 特性（原文 p20：由於沒有能量池）",
+      "markers": [
+        "p20"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p20"
+      ]
+    },
+    {
+      "file": "title_七曜魔法使.json",
+      "key": "skills.note",
+      "path": "sections[3].items[0].note",
+      "value": "專業：塑能；威力值：2；成分：姿勢，語言；升級／備註：升級：C DD+1000；B CC+2000（p61–p62）",
+      "markers": [
+        "p61",
+        "p62"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p61",
+        "p62"
+      ]
+    },
+    {
+      "file": "title_七曜魔法使.json",
+      "key": "skills.note",
+      "path": "sections[3].items[1].note",
+      "value": "專業：召喚；威力值：2；成分：姿勢；關鍵字：【水】；升級／備註：升級：C DD+1000，範圍半徑50米並造成糾纏（p80）",
+      "markers": [
+        "p80"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p80"
+      ]
+    },
+    {
+      "file": "title_七曜魔法使.json",
+      "key": "skills.note",
+      "path": "sections[3].items[5].note",
+      "value": "專業：塑能；威力值：4；成分：姿勢，語言；關鍵字：【風】；升級／備註：升級：B CC+2000，半徑80米、威力值一半附加成功、治療與解咒（p141）",
+      "markers": [
+        "p141"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p141"
+      ]
+    },
+    {
+      "file": "title_七曜魔法使.json",
+      "key": "skills.note",
+      "path": "sections[3].items[6].note",
+      "value": "專業：塑能；威力值：4；成分：姿勢，語言；升級／備註：升級：B CC+2000，改為成功數劇痛與恐懼點數（p156）",
+      "markers": [
+        "p156"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p156"
+      ]
+    },
+    {
+      "file": "title_中華武術基本教材第一版.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[6].effect",
+      "value": "攻擊檢定+6DP招式加值與1點附加成功；格擋+6點格擋防禦與1點防禦附加成功；近戰命中額外2點物理嚴重傷害並獲【貫穿】；免疫墜落傷害、流體表面移動、無視困難地形；習得後立刻失去且不可再獲得【南拳北腿】【太極八卦】【棍】【槍】【身輕如燕】五項強化（p71）",
+      "markers": [
+        "p71"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p71"
+      ]
+    },
+    {
+      "file": "title_中華武術基本教材第一版.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[10].effect",
+      "value": "天生防禦+6並獲【防彈】；決心檢定+2點附加成功；內練一口氣所選池上限+20，短休息後回覆傳奇耐力/點；習得後立刻失去且不可再獲得【豪氣沖天】【外練筋骨皮】【內練一口氣】三項強化（p101）",
+      "markers": [
+        "p101"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p101"
+      ]
+    },
+    {
+      "file": "title_亞馬遜.json",
+      "key": "skills.note",
+      "path": "sections[2].items[1].note",
+      "value": "研發：11XP 爆裂箭；12XP 祭奠箭（p39–p40）",
+      "markers": [
+        "p39",
+        "p40"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p39",
+        "p40"
+      ]
+    },
+    {
+      "file": "title_亞馬遜.json",
+      "key": "skills.note",
+      "path": "sections[2].items[2].note",
+      "value": "研發：12XP 極凍箭；12XP 凍結箭（p51–p52）",
+      "markers": [
+        "p51",
+        "p52"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p51",
+        "p52"
+      ]
+    },
+    {
+      "file": "title_亞馬遜.json",
+      "key": "skills.note",
+      "path": "sections[2].items[3].note",
+      "value": "增幅：花費1點意志力可無需動作，包含在其他弓箭攻擊中（p63）",
+      "markers": [
+        "p63"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p63"
+      ]
+    },
+    {
+      "file": "title_亞馬遜.json",
+      "key": "skills.note",
+      "path": "sections[2].items[4].note",
+      "value": "X為目標數；增幅：1意志可無需動作（p75）；p67 欄名誤作「價格」（§7 #3）",
+      "markers": [
+        "p75",
+        "p67",
+        "§"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p75",
+        "p67",
+        "欄名",
+        "誤",
+        "§"
+      ]
+    },
+    {
+      "file": "title_亞馬遜.json",
+      "key": "skills.note",
+      "path": "sections[2].items[5].note",
+      "value": "研發：9XP 刺爆（p88）",
+      "markers": [
+        "p88"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p88"
+      ]
+    },
+    {
+      "file": "title_亞馬遜.json",
+      "key": "skills.note",
+      "path": "sections[2].items[7].note",
+      "value": "研發：11XP 充能一擊；11XP 閃電攻擊（p110–p111）",
+      "markers": [
+        "p110",
+        "p111"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p110",
+        "p111"
+      ]
+    },
+    {
+      "file": "title_亞馬遜.json",
+      "key": "skills.note",
+      "path": "sections[2].items[9].note",
+      "value": "研發：11XP 瘟疫標槍（p135）",
+      "markers": [
+        "p135"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p135"
+      ]
+    },
+    {
+      "file": "title_亞馬遜.json",
+      "key": "skills.note",
+      "path": "sections[2].items[10].note",
+      "value": "R17 未具名分身列 §7 #5",
+      "markers": [
+        "R17",
+        "§"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "R17",
+        "未具名",
+        "§"
+      ]
+    },
+    {
+      "file": "title_人民英雄.json",
+      "key": "skills.note",
+      "path": "sections[4].items[2].note",
+      "value": "名稱在游離文字 p64+1",
+      "markers": [
+        "p64"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p64"
+      ]
+    },
+    {
+      "file": "title_人民英雄.json",
+      "key": "skills.note",
+      "path": "sections[4].items[6].note",
+      "value": "本質：特異本質；分類：長棍；體積：6（p90–93）",
+      "markers": [
+        "p90"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p90"
+      ]
+    },
+    {
+      "file": "title_代行者.json",
+      "key": "skills.note",
+      "path": "sections[2].items[4].note",
+      "value": "動作（施展時間）：被動（原文 p81）",
+      "markers": [
+        "p81"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p81"
+      ]
+    },
+    {
+      "file": "title_代行者.json",
+      "key": "skills.note",
+      "path": "sections[2].items[6].note",
+      "value": "動作（施展時間）：被動（原文 p89）",
+      "markers": [
+        "p89"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p89"
+      ]
+    },
+    {
+      "file": "title_代行者.json",
+      "key": "skills.note",
+      "path": "sections[2].items[10].note",
+      "value": "動作（施展時間）：被動（原文 p101）",
+      "markers": [
+        "p101"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p101"
+      ]
+    },
+    {
+      "file": "title_信息員.json",
+      "key": "skills.duration",
+      "path": "sections[4].items[14].duration",
+      "value": "立即（原文 p201 作「效果：立即」）",
+      "markers": [
+        "p201"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p201"
+      ]
+    },
+    {
+      "file": "title_兵聖.json",
+      "key": "levels.special",
+      "path": "sections[1].rows[0].special",
+      "value": "+1 特性（原文 p16：沒有能量池）",
+      "markers": [
+        "p16"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p16"
+      ]
+    },
+    {
+      "file": "title_刀藤流.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[3].effect",
+      "value": "近戰白刃攻擊，視爲已用36種劍技各攻擊一次；目標無法用防禦附加成功，忽略一切防禦洞察與招式加值；防禦降到0以下則爲致命攻擊；免疫多次攻擊減值者改以敏捷+白刃（彎刀）對抗感知+白刃（白刃格擋）；p52 有研發",
+      "markers": [
+        "p52"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p52"
+      ]
+    },
+    {
+      "file": "title_劍舞者.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[0].special",
+      "value": "+1 特性（沒有能量池；原文 p11）",
+      "markers": [
+        "p11"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p11"
+      ]
+    },
+    {
+      "file": "title_化妝師.json",
+      "key": "levels.special",
+      "path": "sections[1].rows[0].special",
+      "value": "+1 特性（沒有能量池；原文 p10）",
+      "markers": [
+        "p10"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p10"
+      ]
+    },
+    {
+      "file": "title_塵埃劍典.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[0].effect",
+      "value": "使用「平生榮顯落塵埃」時能耗變爲3點；造成至少1點傷害時在敵體內埋下1分「怨毒」，回合結束時爆發使敵人受到等同白刃等級附加成功/點褻瀆傷害；增幅 p21 每額外支付1點能量可使攻擊+2高速／+2破甲／+2破魔（三選一），上限白刃等級附加成功+1",
+      "markers": [
+        "p21"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p21"
+      ]
+    },
+    {
+      "file": "title_塵埃劍典.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[9].effect",
+      "value": "被動 p103：使用「平生榮顯落塵埃」並對自己造成嚴重傷害時，可進行一次瞬間移動，直接出現在射程內的敵人面前進行攻擊；效果 p104：你進行一次瞬間移動",
+      "markers": [
+        "p103",
+        "p104"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p103",
+        "p104"
+      ]
+    },
+    {
+      "file": "title_天霧辰明流.json",
+      "key": "skills.note",
+      "path": "sections[2].items[5].note",
+      "value": "效果分 p94–p96 三步",
+      "markers": [
+        "p94",
+        "p96"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p94",
+        "p96"
+      ]
+    },
+    {
+      "file": "title_天霧辰明流.json",
+      "key": "skills.note",
+      "path": "sections[2].items[7].note",
+      "value": "效果含 p118 續句",
+      "markers": [
+        "p118"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p118"
+      ]
+    },
+    {
+      "file": "title_天霧辰明流.json",
+      "key": "skills.note",
+      "path": "sections[2].items[9].note",
+      "value": "名稱與價格同段 p129；效果 p130–p131",
+      "markers": [
+        "p129",
+        "p130",
+        "p131"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p129",
+        "p130",
+        "p131"
+      ]
+    },
+    {
+      "file": "title_天霧辰明流.json",
+      "key": "skills.note",
+      "path": "sections[2].items[10].note",
+      "value": "效果含 p142–p143 續句",
+      "markers": [
+        "p142",
+        "p143"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p142",
+        "p143"
+      ]
+    },
+    {
+      "file": "title_天霧辰明流.json",
+      "key": "skills.note",
+      "path": "sections[2].items[16].note",
+      "value": "增幅 p205–p206",
+      "markers": [
+        "p205",
+        "p206"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p205",
+        "p206"
+      ]
+    },
+    {
+      "file": "title_天霧辰明流.json",
+      "key": "skills.note",
+      "path": "sections[2].items[17].note",
+      "value": "效果含 p217 續句",
+      "markers": [
+        "p217"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p217"
+      ]
+    },
+    {
+      "file": "title_奇蹟劍士.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[0].special",
+      "value": "+1 特性（原文 p8：沒有能量池）",
+      "markers": [
+        "p8"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p8"
+      ]
+    },
+    {
+      "file": "title_奇蹟劍士.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[2].special",
+      "value": "−1 特性（原文 p22：開啓技能樹，額外減少一個特性）",
+      "markers": [
+        "p22"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p22"
+      ]
+    },
+    {
+      "file": "title_小刀使.json",
+      "key": "skills.text",
+      "path": "sections[3].items[0].text",
+      "value": "p37",
+      "markers": [
+        "p37"
+      ],
+      "page_only": true,
+      "review_markers": [
+        "p37"
+      ]
+    },
+    {
+      "file": "title_小刀使.json",
+      "key": "skills.text",
+      "path": "sections[3].items[1].text",
+      "value": "p47",
+      "markers": [
+        "p47"
+      ],
+      "page_only": true,
+      "review_markers": [
+        "p47"
+      ]
+    },
+    {
+      "file": "title_小刀使.json",
+      "key": "skills.note",
+      "path": "sections[3].items[1].note",
+      "value": "被動效果寫於 p48",
+      "markers": [
+        "p48"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p48"
+      ]
+    },
+    {
+      "file": "title_小刀使.json",
+      "key": "skills.text",
+      "path": "sections[3].items[2].text",
+      "value": "p54",
+      "markers": [
+        "p54"
+      ],
+      "page_only": true,
+      "review_markers": [
+        "p54"
+      ]
+    },
+    {
+      "file": "title_小刀使.json",
+      "key": "skills.text",
+      "path": "sections[3].items[3].text",
+      "value": "p59",
+      "markers": [
+        "p59"
+      ],
+      "page_only": true,
+      "review_markers": [
+        "p59"
+      ]
+    },
+    {
+      "file": "title_小刀使.json",
+      "key": "skills.text",
+      "path": "sections[3].items[4].text",
+      "value": "p71",
+      "markers": [
+        "p71"
+      ],
+      "page_only": true,
+      "review_markers": [
+        "p71"
+      ]
+    },
+    {
+      "file": "title_小刀使.json",
+      "key": "skills.text",
+      "path": "sections[3].items[5].text",
+      "value": "原文 p77「無」",
+      "markers": [
+        "p77"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p77"
+      ]
+    },
+    {
+      "file": "title_巫師路線.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[0].special",
+      "value": "+1 特性（原文 p6：無技能樹）",
+      "markers": [
+        "p6"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p6"
+      ]
+    },
+    {
+      "file": "title_巫師路線.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[1].special",
+      "value": "+1 特性（原文 p14：無技能樹）",
+      "markers": [
+        "p14"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p14"
+      ]
+    },
+    {
+      "file": "title_幻獸騎士.json",
+      "key": "skills.note",
+      "path": "sections[3].items[2].note",
+      "value": "分類：見下；詳 p6–p7",
+      "markers": [
+        "p6",
+        "p7"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "見下",
+        "p6",
+        "p7"
+      ]
+    },
+    {
+      "file": "title_幻獸騎士.json",
+      "key": "skills.note",
+      "path": "sections[3].items[3].note",
+      "value": "描述段 p10 原文重「描述」二字",
+      "markers": [
+        "p10"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p10",
+        "原文"
+      ]
+    },
+    {
+      "file": "title_忍者.json",
+      "key": "skills.effect",
+      "path": "sections[4].items[0].effect",
+      "value": "對兩個目標分別進行一次投擲攻擊，需使用等於目標數量的投擲武器；增幅 p71 每點傳奇敏捷可額外支付2點查克拉再指定2名射程內單位",
+      "markers": [
+        "p71"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p71"
+      ]
+    },
+    {
+      "file": "title_忍者.json",
+      "key": "skills.effect",
+      "path": "sections[4].items[6].effect",
+      "value": "創造與你等同的影分身（狀態同你使用能力後），無意志力、受擊即消失；每回合一個標準動作、在你行動後行動，上限傳奇耐力*1個、距你決心*50米，每輪須移動動作專注維持；分身所受影響反饋本體（死亡／傷害除外），死亡或受傷時你承受3點精神束縛；升級 p132 至A級可支付B+2000提升爲多重影分身術",
+      "markers": [
+        "p132"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p132"
+      ]
+    },
+    {
+      "file": "title_忍者.json",
+      "key": "skills.effect",
+      "path": "sections[4].items[9].effect",
+      "value": "被動 p158：習得後開啓仙術查克拉能量池；啓動後每輪行動開始須支付1點仙術查克拉維持，否則結束；持續期間觸及+40米、所有攻擊獲【魔法】【幽冥】、攻擊檢定獲得決心值DP能量加值、傳奇耐力/點快速醫療、敏感範圍翻倍",
+      "markers": [
+        "p158"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p158"
+      ]
+    },
+    {
+      "file": "title_新格拳_颶風拳斗士.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[1].special",
+      "value": "你無法在同一輪戰鬥中同時使用力量和敏捷作爲肉搏攻擊檢定的關鍵屬性。（原文 p21）",
+      "markers": [
+        "p21"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p21"
+      ]
+    },
+    {
+      "file": "title_新格拳_颶風拳斗士.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[0].effect",
+      "value": "整輪綁定一件不小於自身體積的近戰武器為媒介武器；以標準動作插入腳下產生半徑（武器體積+武器支線等級+稱號等級）×10米光環；消耗1氣，光環內天生武器傷害+（武器支線等級+稱號等級）點；C／B／A 級範圍與能耗提升見 p54–p56",
+      "markers": [
+        "p54",
+        "p56"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p54",
+        "p56"
+      ]
+    },
+    {
+      "file": "title_新格拳_颶風拳斗士.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[4].effect",
+      "value": "用滑步遠離目標時，立即對觸及內目標肉搏攻擊，觸及範圍+後退距離；命中附衝撞擊退；目標撞障礙物反彈X米並額外受X點墜落傷害、浮空；增幅見p97",
+      "markers": [
+        "p97"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p97"
+      ]
+    },
+    {
+      "file": "title_新格拳_颶風拳斗士.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[7].effect",
+      "value": "受攻擊時以反射動作下蹲，視為對本次攻擊進行全力防禦；對抗範圍攻擊的檢定不受全力防禦加值；增幅見p127",
+      "markers": [
+        "p127"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p127"
+      ]
+    },
+    {
+      "file": "title_新格拳_颶風拳斗士.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[8].effect",
+      "value": "使用俯衝、擺動時，力量關鍵獲體積/點DP能量加值；敏捷關鍵命中則額外造成傳奇力量/點傷害；每次可選翔拳、直拳、腹拳、錘擊之一效果；增幅見p144",
+      "markers": [
+        "p144"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p144"
+      ]
+    },
+    {
+      "file": "title_新格拳_颶風拳斗士.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[9].effect",
+      "value": "在意念驅動光環內產生1個幻影分身；分身完全模仿動作、不受他人行為影響；存在時每輪自動消耗5點氣；肉搏攻擊時同時進行兩次相同攻擊判定；特殊冷卻見p157",
+      "markers": [
+        "p157"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p157"
+      ]
+    },
+    {
+      "file": "title_新格拳_颶風拳斗士.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[10].effect",
+      "value": "標準動作對目標進行相當於傳奇耐力/次肉搏攻擊（視為一次攻擊）；或整輪動作對目標進行生理系屬性取高之傳奇屬性/次肉搏攻擊；增幅見p170",
+      "markers": [
+        "p170"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p170"
+      ]
+    },
+    {
+      "file": "title_新格拳_颶風拳斗士.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[15].effect",
+      "value": "標準動作對目標作三次不帶招式的普通攻擊（視為三次攻擊）；之後可無動作追加一次俯衝攻擊-翔拳或進入蓄力；蓄力每輪消耗10氣、失去動作並累積力量+肉搏檢定X；停止蓄力以整輪動作對目標及周圍造成X點範圍傷害並擊飛X米，反射豁免；特殊見p217、增幅p218",
+      "markers": [
+        "p217",
+        "p218"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p217",
+        "p218"
+      ]
+    },
+    {
+      "file": "title_新格拳_颶風拳斗士.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[18].effect",
+      "value": "肉搏攻擊造成惡性傷害；每受1點傷害向下擊落100米；落地受墜落傷害並倒地、震懾1輪；對落地點半徑力量值*10米地面目標造成墜落傷害值點嚴重範圍傷害，反射豁免；在地面則直接倒地震懾1輪並取消範圍傷害；特殊見p251",
+      "markers": [
+        "p251"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p251"
+      ]
+    },
+    {
+      "file": "title_新格拳_颶風拳斗士.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[19].effect",
+      "value": "對感知範圍內全部敵對目標依次作近戰肉搏攻擊，無視傷害減免；將全部目標強制攜帶至最後一名敵人所在地（包括自己）；期間無敵、不受任何傷害與效果；特殊見p263–p266",
+      "markers": [
+        "p263",
+        "p266"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p263",
+        "p266"
+      ]
+    },
+    {
+      "file": "title_未來人.json",
+      "key": "skills.note",
+      "path": "sections[3].items[0].note",
+      "value": "p40 稱每個 D+500 或 8XP、每個僅限 1 次",
+      "markers": [
+        "p40"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p40"
+      ]
+    },
+    {
+      "file": "title_未來人.json",
+      "key": "skills.note",
+      "path": "sections[3].items[7].note",
+      "value": "原文無獨立價；依 p51「B 級 每個 B+2000」",
+      "markers": [
+        "p51"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p51"
+      ]
+    },
+    {
+      "file": "title_桃花舞.json",
+      "key": "skills.note",
+      "path": "sections[4].items[0].note",
+      "value": "本質特異、分類特殊武器（古琴）、體積 3；武器屬性見 p27–p31；效果／屬性：武器傷害 6L，【雙手】；奇門精通：以表達-演奏施展時加入武器傷害，每掌握 1 個技能樹能力傷害 +1；音樂精通：演奏檢定 +6DP 器械；琴音震魄：標準動作風度＋表達-演奏＋武器傷害遠程攻擊 50 米，音波嚴重傷害，上限表達-演奏＋武器傷害×2",
+      "markers": [
+        "p27",
+        "p31"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p27",
+        "p31"
+      ]
+    },
+    {
+      "file": "title_桃花舞.json",
+      "key": "skills.note",
+      "path": "sections[4].items[12].note",
+      "value": "p174 為大陣虛影的畫面描述；p168 等詳見效果；效果／屬性：風度＋表達檢定記錄成功數為「陣」（上限風度＋表達技能等級×1）；範圍內目標不能施展低於 S 級空間能力，你可模糊定位；敵離開需 DC「陣」智力＋學識（地理），失敗行動無效但動作返還；你無法被定位（他人可標準動作對抗定位）；你失去所有動作，但每輪行動開始選一：1 任意敵全檢定 -陣 環境 1 輪；2 任意敵受陣點嚴重傷害或不良狀態（自選類型與豁免，可分別、疊加）；3 友方全檢定 +陣 幸運 1 輪；4 施展本流派動作≤整輪能力並改射程／範圍為風度×500 米；5 結束本能力",
+      "markers": [
+        "p174",
+        "p168"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p174",
+        "p168"
+      ]
+    },
+    {
+      "file": "title_植物師.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[0].special",
+      "value": "+1 特性（能量池：無；p6）",
+      "markers": [
+        "p6"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p6"
+      ]
+    },
+    {
+      "file": "title_樂師.json",
+      "key": "skills.action",
+      "path": "sections[1].items[16].action",
+      "value": "被動（原文 p103）",
+      "markers": [
+        "p103"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p103"
+      ]
+    },
+    {
+      "file": "title_武僧路線.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[0].special",
+      "value": "+1 特性（原文 p5：由於沒有技能樹，額外獲得 1 個特性）",
+      "markers": [
+        "p5"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p5"
+      ]
+    },
+    {
+      "file": "title_武僧路線.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[1].special",
+      "value": "無（原文 p16「特殊：無」）",
+      "markers": [
+        "p16"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p16"
+      ]
+    },
+    {
+      "file": "title_武僧路線.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[2].special",
+      "value": "無（原文 p27「特殊：無」）",
+      "markers": [
+        "p27"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p27"
+      ]
+    },
+    {
+      "file": "title_死亡騎士.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[0].special",
+      "value": "無（原文 p11「特殊：無」）",
+      "markers": [
+        "p11"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p11"
+      ]
+    },
+    {
+      "file": "title_死亡騎士.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[1].special",
+      "value": "無（原文 p20「特殊：無」）",
+      "markers": [
+        "p20"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p20"
+      ]
+    },
+    {
+      "file": "title_死亡騎士.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[2].special",
+      "value": "無（原文 p27「特殊：無」）",
+      "markers": [
+        "p27"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p27"
+      ]
+    },
+    {
+      "file": "title_死亡騎士.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[3].special",
+      "value": "無（原文 p36「特殊：無」）",
+      "markers": [
+        "p36"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p36"
+      ]
+    },
+    {
+      "file": "title_死神稱號.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[4].special",
+      "value": "由於沒有技能樹，額外獲得1個特性（p63）",
+      "markers": [
+        "p63"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p63"
+      ]
+    },
+    {
+      "file": "title_死靈牧者.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[1].effect",
+      "value": "若範圍內有屍體，修復並喚醒，以 p68–p81 數值替換；可共享視野／心靈鏈接，同時存在數=操控附加+1，永久；超出操控值*1米化灰；可用自由動作消解。",
+      "markers": [
+        "p68",
+        "p81"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p68",
+        "p81"
+      ]
+    },
+    {
+      "file": "title_死靈牧者.json",
+      "key": "skills.note",
+      "path": "sections[3].items[1].note",
+      "value": "升級：至C／B／A，p82–p85；價依序 D+500／C+1000／B+2000（§7 #5）；專業：死靈；威力值：2；成分：姿勢，語言",
+      "markers": [
+        "p82",
+        "p85",
+        "§"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p82",
+        "p85",
+        "§"
+      ]
+    },
+    {
+      "file": "title_死靈牧者.json",
+      "key": "skills.note",
+      "path": "sections[3].items[6].note",
+      "value": "XP 規則見 p158；專業：死靈；威力值：6；成分：姿勢，語言",
+      "markers": [
+        "p158"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p158"
+      ]
+    },
+    {
+      "file": "title_死靈牧者.json",
+      "key": "skills.note",
+      "path": "sections[3].items[8].note",
+      "value": "可額外支付5點意志力以反射動作施展（p190）；專業：死靈；威力值：10；成分：姿勢，語言",
+      "markers": [
+        "p190"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p190"
+      ]
+    },
+    {
+      "file": "title_死靈牧者.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[10].effect",
+      "value": "召喚一隻僕幽靈（屬性見 p218–p235）；同時最多智力附加成功/隻，超過則第一隻消失；當回合可立即行動，之後共享先攻；心靈共享。",
+      "markers": [
+        "p218",
+        "p235"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p218",
+        "p235"
+      ]
+    },
+    {
+      "file": "title_死靈牧者.json",
+      "key": "skills.note",
+      "path": "sections[3].items[10].note",
+      "value": "幽靈龍未有獨立規格段（§7 #8）；專業：死靈；威力值：10；成分：姿勢，語言",
+      "markers": [
+        "§"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "§"
+      ]
+    },
+    {
+      "file": "title_死靈牧者.json",
+      "key": "skills.note",
+      "path": "sections[3].items[11].note",
+      "value": "對光明生物：其強韌與意志對抗失去最高支線等級+死靈牧者稱號等級之成功數（p250）；專業：死靈；威力值：10；成分：姿勢，語言",
+      "markers": [
+        "p250"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p250"
+      ]
+    },
+    {
+      "file": "title_殘暴馭手.json",
+      "key": "skills.text",
+      "path": "sections[2].items[4].text",
+      "value": "p23",
+      "markers": [
+        "p23"
+      ],
+      "page_only": true,
+      "review_markers": [
+        "p23"
+      ]
+    },
+    {
+      "file": "title_殘暴馭手.json",
+      "key": "skills.action",
+      "path": "sections[2].items[6].action",
+      "value": "被動（p40）",
+      "markers": [
+        "p40"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p40"
+      ]
+    },
+    {
+      "file": "title_流氓路線.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[0].special",
+      "value": "無（原文 p6）",
+      "markers": [
+        "p6"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p6"
+      ]
+    },
+    {
+      "file": "title_流氓路線.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[1].special",
+      "value": "無（原文 p14）",
+      "markers": [
+        "p14"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p14"
+      ]
+    },
+    {
+      "file": "title_漫遊槍手.json",
+      "key": "levels.special",
+      "path": "sections[1].rows[0].special",
+      "value": "+1 特性（沒有能量池；原文 p11）",
+      "markers": [
+        "p11"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p11"
+      ]
+    },
+    {
+      "file": "title_火藥聖者.json",
+      "key": "skills.note",
+      "path": "sections[3].items[0].note",
+      "value": "升級：支付8XP進行研發（p63）；價格原文「500」無前綴",
+      "markers": [
+        "p63"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p63",
+        "原文"
+      ]
+    },
+    {
+      "file": "title_火藥聖者.json",
+      "key": "skills.note",
+      "path": "sections[3].items[3].note",
+      "value": "本稱號特有「架勢」（p97）",
+      "markers": [
+        "p97"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p97"
+      ]
+    },
+    {
+      "file": "title_火藥聖者.json",
+      "key": "skills.note",
+      "path": "sections[3].items[4].note",
+      "value": "本稱號特有「架勢」（p109）",
+      "markers": [
+        "p109"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p109"
+      ]
+    },
+    {
+      "file": "title_炸彈支配者.json",
+      "key": "skills.effect",
+      "path": "sections[4].items[26].effect",
+      "value": "炸彈生物以接觸攻擊擊中時可不引爆自己，直接對目標造成相當於自身爆炸的傷害（無範圍傷害，目標如常豁免），之後該炸彈生物繼續存在；p150 特殊：無法與「氣態」「液態」共存",
+      "markers": [
+        "p150"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p150"
+      ]
+    },
+    {
+      "file": "title_無雙將.json",
+      "key": "skills.effect",
+      "path": "sections[2].items[1].effect",
+      "value": "造成傷害超過目標體積時，可把目標擊退傷害數 / 米，撞障礙額外受剩餘米數鈍擊衝擊傷害；p66 增幅每級稱號可額外耗 1 點無雙值換 1 附加成功與傷害上限",
+      "markers": [
+        "p66"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p66"
+      ]
+    },
+    {
+      "file": "title_無雙將.json",
+      "key": "skills.effect",
+      "path": "sections[2].items[2].effect",
+      "value": "購買時二選一：1. 空：反射或迅捷動作耗 20 點無雙值持續 1 輪（2DR/-、2 點全能量抗力、近戰自動打觸及內所有敵人不減值）；2. 結合一個已習得招式視爲自創技能（8DP 招式加值、2 附加成功、觸及或基礎射程+1倍）；p81 特殊可冥想改選項",
+      "markers": [
+        "p81"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p81"
+      ]
+    },
+    {
+      "file": "title_無雙將.json",
+      "key": "skills.effect",
+      "path": "sections[2].items[3].effect",
+      "value": "立即移動基礎移動速度距離，對沿途觸及所有敵對目標造成獨門兵器武器傷害範圍傷害（帶武器全部特性），目標反射豁免，每 1 成功使範圍豁免失 1DP；p92 特殊：獨門兵器為弓箭則不能用",
+      "markers": [
+        "p92"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p92"
+      ]
+    },
+    {
+      "file": "title_無雙將.json",
+      "key": "skills.effect",
+      "path": "sections[2].items[4].effect",
+      "value": "格擋中受攻擊時若攻擊者在觸及內，可立即在攻擊後反擊一次；承受對方攻擊成功數的無名減值，無法應用攻擊附加成功；p97 特殊：反擊無法觸發反擊",
+      "markers": [
+        "p97"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p97"
+      ]
+    },
+    {
+      "file": "title_無雙將.json",
+      "key": "skills.effect",
+      "path": "sections[2].items[6].effect",
+      "value": "p115 被動：觸及永久+5米；攻擊檢定對範圍造成成功數的範圍嚴重傷害（受傷害上限），帶攻擊全部特性，反射豁免；p117 增幅每額外 1 點無雙值範圍擴大一倍",
+      "markers": [
+        "p115",
+        "p117"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p115",
+        "p117"
+      ]
+    },
+    {
+      "file": "title_無雙將.json",
+      "key": "skills.effect",
+      "path": "sections[2].items[7].effect",
+      "value": "近戰攻擊命中後，對目標與其臨近敵對目標造成武器傷害+傳奇力量+傳奇敏捷+傳奇耐力之物理嚴重傷害，反射豁免、攻擊成功數作減值；目標無完好生命槽+2附加成功、嚴重填滿改+4；p128 增幅每額外1點無雙值攻擊+1附加成功",
+      "markers": [
+        "p128"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p128"
+      ]
+    },
+    {
+      "file": "title_煉氣士.json",
+      "key": "skills.action",
+      "path": "sections[2].items[0].action",
+      "value": "被動（原文 p40「被動：被動」）",
+      "markers": [
+        "p40"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p40"
+      ]
+    },
+    {
+      "file": "title_牛仔.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[3].effect",
+      "value": "任何繩索視爲硬度傷害的鈍擊軟兵器（鞭／繩索），以運動代白刃；捆起及展開各為標準動作；可將非消耗投擲武器綁上繩索（武器傷害提升支線等級+1、得【回力】）；多段規則見 p53–p59",
+      "markers": [
+        "p53",
+        "p59"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p53",
+        "p59"
+      ]
+    },
+    {
+      "file": "title_牛仔.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[4].effect",
+      "value": "須持繩索；同一時間套牢不超過傳奇力量*1名單位；以觸及內的近戰白刃接觸攻擊命中後對抗力量+運動（繩索），勝出則「套牢」（脫離、傳送、距離與第三方強制移動規則見 p72–p78）；p79 有12XP研發",
+      "markers": [
+        "p72",
+        "p78",
+        "p79"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p72",
+        "p78",
+        "p79"
+      ]
+    },
+    {
+      "file": "title_牧師路線.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[0].special",
+      "value": "+1 特性（原文 p5：無技能樹）",
+      "markers": [
+        "p5"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p5"
+      ]
+    },
+    {
+      "file": "title_牧師路線.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[1].special",
+      "value": "+1 特性（原文 p12：無技能樹）",
+      "markers": [
+        "p12"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p12"
+      ]
+    },
+    {
+      "file": "title_特工之路.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[0].special",
+      "value": "+1 特性（原文 p12：沒有能量池）",
+      "markers": [
+        "p12"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p12"
+      ]
+    },
+    {
+      "file": "title_狙擊手.json",
+      "key": "skills.note",
+      "path": "sections[3].items[8].note",
+      "value": "特殊：本技能使用時其他目標不得使用反射動作（p122）；增幅 p123–p124",
+      "markers": [
+        "p122",
+        "p123",
+        "p124"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p122",
+        "p123",
+        "p124"
+      ]
+    },
+    {
+      "file": "title_獵人.json",
+      "key": "skills.note",
+      "path": "sections[2].items[3].note",
+      "value": "增幅：每多消耗1點獸性，攻擊鑑定再增加1點附加成功，增幅上限爲稱號等級×2（p43）",
+      "markers": [
+        "p43"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p43"
+      ]
+    },
+    {
+      "file": "title_琴絃師.json",
+      "key": "skills.action",
+      "path": "sections[3].items[1].action",
+      "value": "被動（p71）",
+      "markers": [
+        "p71"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p71"
+      ]
+    },
+    {
+      "file": "title_琴絃師.json",
+      "key": "skills.action",
+      "path": "sections[3].items[5].action",
+      "value": "被動（p116）",
+      "markers": [
+        "p116"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p116"
+      ]
+    },
+    {
+      "file": "title_皇家護衛.json",
+      "key": "skills.note",
+      "path": "sections[2].items[0].note",
+      "value": "本質：特異本質（p32）；本質：消耗品（p34，疑為分類）；特殊 p40 影片內雙倍點數",
+      "markers": [
+        "p32",
+        "p34",
+        "p40"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p32",
+        "p34",
+        "疑",
+        "p40"
+      ]
+    },
+    {
+      "file": "title_皇家護衛.json",
+      "key": "skills.note",
+      "path": "sections[2].items[6].note",
+      "value": "效果含 p76 續句",
+      "markers": [
+        "p76"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p76"
+      ]
+    },
+    {
+      "file": "title_皇家護衛.json",
+      "key": "skills.note",
+      "path": "sections[2].items[10].note",
+      "value": "被動 p116／主動效果 p117–p119",
+      "markers": [
+        "p116",
+        "p117",
+        "p119"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p116",
+        "p117",
+        "p119"
+      ]
+    },
+    {
+      "file": "title_皇家護衛.json",
+      "key": "skills.note",
+      "path": "sections[2].items[11].note",
+      "value": "被動 p129／主動效果 p130–p131",
+      "markers": [
+        "p129",
+        "p130",
+        "p131"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p129",
+        "p130",
+        "p131"
+      ]
+    },
+    {
+      "file": "title_皇家護衛.json",
+      "key": "skills.note",
+      "path": "sections[2].items[12].note",
+      "value": "被動 p141／主動效果 p142–p144",
+      "markers": [
+        "p141",
+        "p142",
+        "p144"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p141",
+        "p142",
+        "p144"
+      ]
+    },
+    {
+      "file": "title_皇家護衛.json",
+      "key": "skills.note",
+      "path": "sections[2].items[13].note",
+      "value": "被動 p154／主動效果 p155–p156",
+      "markers": [
+        "p154",
+        "p155",
+        "p156"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p154",
+        "p155",
+        "p156"
+      ]
+    },
+    {
+      "file": "title_皇家護衛.json",
+      "key": "skills.note",
+      "path": "sections[2].items[18].note",
+      "value": "效果含 p189 續句",
+      "markers": [
+        "p189"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p189"
+      ]
+    },
+    {
+      "file": "title_皇家護衛.json",
+      "key": "skills.note",
+      "path": "sections[2].items[19].note",
+      "value": "效果含 p200 續句",
+      "markers": [
+        "p200"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p200"
+      ]
+    },
+    {
+      "file": "title_皇家護衛.json",
+      "key": "skills.note",
+      "path": "sections[2].items[22].note",
+      "value": "維持每輪 3 點綁定能量（p231）",
+      "markers": [
+        "p231"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p231"
+      ]
+    },
+    {
+      "file": "title_皇家護衛.json",
+      "key": "skills.note",
+      "path": "sections[2].items[23].note",
+      "value": "被動 p241–p242／主動 p243–p245",
+      "markers": [
+        "p241",
+        "p242",
+        "p243",
+        "p245"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p241",
+        "p242",
+        "p243",
+        "p245"
+      ]
+    },
+    {
+      "file": "title_皇家護衛.json",
+      "key": "skills.note",
+      "path": "sections[2].items[24].note",
+      "value": "被動 p255／主動 p256–p257",
+      "markers": [
+        "p255",
+        "p256",
+        "p257"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p255",
+        "p256",
+        "p257"
+      ]
+    },
+    {
+      "file": "title_皇家護衛.json",
+      "key": "skills.note",
+      "path": "sections[2].items[26].note",
+      "value": "被動 p277／主動 p278–p281",
+      "markers": [
+        "p277",
+        "p278",
+        "p281"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p277",
+        "p278",
+        "p281"
+      ]
+    },
+    {
+      "file": "title_皇家護衛.json",
+      "key": "skills.note",
+      "path": "sections[2].items[27].note",
+      "value": "被動 p291／主動 p292–p294",
+      "markers": [
+        "p291",
+        "p292",
+        "p294"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p291",
+        "p292",
+        "p294"
+      ]
+    },
+    {
+      "file": "title_皇牌機師ACE.json",
+      "key": "skills.action",
+      "path": "sections[3].items[9].action",
+      "value": "移動動作（原文 p135 誤作「動作：D+500」）",
+      "markers": [
+        "p135"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p135",
+        "誤"
+      ]
+    },
+    {
+      "file": "title_福音傳道者.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[0].special",
+      "value": "+1 特性（原文 p9：由於沒有能量池，額外獲得1個特性）",
+      "markers": [
+        "p9"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p9"
+      ]
+    },
+    {
+      "file": "title_精血養劍術.json",
+      "key": "levels.special",
+      "path": "sections[1].rows[0].special",
+      "value": "+2 特性（原文 p8：分數翻倍再翻倍，額外獲得 2 個特性）",
+      "markers": [
+        "p8"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p8"
+      ]
+    },
+    {
+      "file": "title_結界師.json",
+      "key": "skills.note",
+      "path": "sections[3].items[0].note",
+      "value": "增幅：每提升 1 級可額外花費 2 點消耗提高體積上限（p78）；價見樹標題 p72",
+      "markers": [
+        "p78",
+        "p72"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p78",
+        "p72"
+      ]
+    },
+    {
+      "file": "title_結界師.json",
+      "key": "skills.note",
+      "path": "sections[3].items[1].note",
+      "value": "特殊：擒抱檢定你無法因爲你的體積使對方獲得任何減值（p84）；價見樹標題 p72",
+      "markers": [
+        "p84",
+        "p72"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p84",
+        "p72"
+      ]
+    },
+    {
+      "file": "title_結界師.json",
+      "key": "skills.note",
+      "path": "sections[3].items[2].note",
+      "value": "增幅 p91–p92；價見樹標題 p85",
+      "markers": [
+        "p91",
+        "p92",
+        "p85"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p91",
+        "p92",
+        "p85"
+      ]
+    },
+    {
+      "file": "title_結界師.json",
+      "key": "skills.note",
+      "path": "sections[3].items[3].note",
+      "value": "價見樹標題 p85",
+      "markers": [
+        "p85"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p85"
+      ]
+    },
+    {
+      "file": "title_結界師.json",
+      "key": "skills.note",
+      "path": "sections[3].items[4].note",
+      "value": "原文無「使用時間」欄；價見樹標題 p100",
+      "markers": [
+        "p100"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p100"
+      ]
+    },
+    {
+      "file": "title_結界師.json",
+      "key": "skills.note",
+      "path": "sections[3].items[5].note",
+      "value": "延長規則 p109；增幅 p110；價見樹標題 p100",
+      "markers": [
+        "p109",
+        "p110",
+        "p100"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p109",
+        "p110",
+        "p100"
+      ]
+    },
+    {
+      "file": "title_老兵傳奇.json",
+      "key": "skills.note",
+      "path": "sections[2].items[3].note",
+      "value": "增幅：可額外支付不超過稱號等級*1點意志，每點再+3DP士氣與1附加成功（p59）",
+      "markers": [
+        "p59"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p59"
+      ]
+    },
+    {
+      "file": "title_老惡棍.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[0].special",
+      "value": "+1 特性（原文 p7：由於沒有能量池）",
+      "markers": [
+        "p7"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p7"
+      ]
+    },
+    {
+      "file": "title_華山劍派.json",
+      "key": "levels.special",
+      "path": "sections[1].rows[0].special",
+      "value": "無（原文 p10「特殊：無。」）",
+      "markers": [
+        "p10"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p10"
+      ]
+    },
+    {
+      "file": "title_華山劍派.json",
+      "key": "levels.special",
+      "path": "sections[1].rows[1].special",
+      "value": "無（原文 p22「特殊：無。」）",
+      "markers": [
+        "p22"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p22"
+      ]
+    },
+    {
+      "file": "title_華山氣宗.json",
+      "key": "skills.note",
+      "path": "sections[2].items[0].note",
+      "value": "增幅：額外支付X*4內力，命中再+2點純能量；X=傳奇感知與傳奇耐力取低（p26）",
+      "markers": [
+        "p26"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p26"
+      ]
+    },
+    {
+      "file": "title_華山氣宗.json",
+      "key": "skills.note",
+      "path": "sections[2].items[2].note",
+      "value": "p47 畫面說明：投出飛劍後閃身接劍攻擊",
+      "markers": [
+        "p47"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p47"
+      ]
+    },
+    {
+      "file": "title_華山氣宗.json",
+      "key": "skills.effect",
+      "path": "sections[2].items[3].effect",
+      "value": "選一方向進行近戰白刃攻擊，本次+8【破甲】；以自身為源點，對該方向寬2高2長=射程範圍內所有敵方造成等同檢定成功數的物理嚴重傷害，反射豁免。每殺死一名單位，攻擊檢定獲4DP無名加值，上限白刃技能等級*1點，持續2輪（p58）。",
+      "markers": [
+        "p58"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p58"
+      ]
+    },
+    {
+      "file": "title_華山氣宗.json",
+      "key": "skills.note",
+      "path": "sections[2].items[5].note",
+      "value": "原文三次／兩次混用（§7 #4）",
+      "markers": [
+        "§"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "次／兩次",
+        "混用",
+        "§"
+      ]
+    },
+    {
+      "file": "title_華山氣宗.json",
+      "key": "skills.note",
+      "path": "sections[2].items[6].note",
+      "value": "研發：54XP 破甲；12XP 擊飛（p89–p90）",
+      "markers": [
+        "p89",
+        "p90"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p89",
+        "p90"
+      ]
+    },
+    {
+      "file": "title_華山氣宗.json",
+      "key": "skills.note",
+      "path": "sections[2].items[7].note",
+      "value": "研發：20XP 外傷；31XP 力強；59XP 風凍（p101–p103）",
+      "markers": [
+        "p101",
+        "p103"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p101",
+        "p103"
+      ]
+    },
+    {
+      "file": "title_薩滿祭司.json",
+      "key": "skills.effect",
+      "path": "sections[4].items[53].effect",
+      "value": "向安置好的圖騰進行激活，使其成爲一個土元素圖騰。\n\n激活後，在你的本輪結束後，召喚出一個只能聽懂“進攻”“停下”“防禦”的土元素。召喚結束後圖騰自行被大地吞沒消失。土元素屬性如下：\n\n力量16 敏捷10 耐力16 智力3 感知10 決心16 風度10 操縱3 沉着10\n\n技能\n\n肉搏11（拳）\n\n求生11（自我保護）\n\n運動5\n\n學識11（地質學）\n\n專長：擒拿5、重武器投擲專家5、死硬5\n\n元素生物特性\n\n生命值：30\n\n體型：8\n\n意志：30\n\n先攻：20\n\n速度：80米\n\n攻擊：\n\n天生武器：8L石拳，擁有【魔法】【破甲6】【威猛】特性\n\n防禦：\n\n天生防禦：12點，【防彈】【防能量武器】【法術抗力2】【物理傷害吸收2】DR5/精金、DR10/魔法\n\n特性\n\n圖騰招來之物：土元素無法離開以圖騰位置爲中心，200米半徑範圍內，不然他就會被取消召喚回到土元素世界當中。\n\n巨石拋投：土元素可以通過一個整輪動作完成一次投擲攻擊，它使用的是從腳下的泥土中取出的等同於自己體積的石頭。\n\n核心土軀：可以對土元素進行一次特定攻擊減值爲10的特定部位攻擊來摧毀土元素的核心，對核心造成10點傷害，土元素即會直接死亡。\n\n滾動攻擊：土元素可以以整輪動作對其移動軌跡的所有敵對目標造成相當於其體型值的物理範圍嚴重傷害，目標反射豁免。土元素進行敏捷+運動檢定，每有1點成功數，則目標的範圍豁免檢定失去1DP。",
+      "markers": [
+        "R10"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "R10"
+      ]
+    },
+    {
+      "file": "title_薩滿祭司.json",
+      "key": "skills.effect",
+      "path": "sections[4].items[54].effect",
+      "value": "向安置好的圖騰進行激活，使其成爲一個火元素圖騰。\n\n激活後，在你的本輪結束後，召喚出一個只能聽懂“進攻”“防禦”的火元素。召喚結束後圖騰自己就會被火焰燃燒殆盡成爲一堆灰燼。火元素屬性如下：\n\n力量14 敏捷18 耐力14 智力10 感知16 決心11 風度8 操縱2 沉着3\n\n技能\n\n肉搏11（拳）\n\n求生11（自我保護）\n\n運動11（輕投擲武器）\n\n神祕學5（塑能）\n\n專長：輕靈戰士4、閃避與格擋5、健步如飛3、精通先攻2、\n\n元素生物特性\n\n生命值：25\n\n體型：6\n\n意志：20\n\n先攻：40\n\n速度：120米\n\n攻擊：\n\n天生武器：6L火爪，擁有【魔法】【幽冥】【破甲8】【破魔2】特性，造成火焰嚴重傷害。\n\n天生防禦：6點，【防彈】【防能量武器】【法術抗力4】DR10/魔法\n\n特性\n\n圖騰招來之物：火元素無法離開以圖騰位置爲中心，200米半徑範圍內，不然他就會被取消召喚回到火元素世界當中。\n\n焚身爆！：火元素受到致命一擊後立即自爆，對以火元素爲中心，半徑火元素體積/米爲半徑的範圍內造成相當於其本次所受傷害的火焰嚴重傷害，目標反射豁免。\n\n火焰鏢：火元素可以以一個迅捷動作，以智力+神祕學（塑能）進行檢定，每有1個成功數，則可以製造一枚火焰飛鏢。\n\n火焰飛鏢\n\n分類：暗器\n\n武器基礎屬性：武器傷害6L，破魔2\n\n武器特殊屬性：【魔法】【短點射】\n\n火焰飛鏢：使用本飛鏢將造成火焰傷害。\n\n用後摧毀：火焰飛鏢只能火元素使用，任何其他目標無法使用，火焰飛鏢使用後立即摧毀，無法再次使用。",
+      "markers": [
+        "R10"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "R10"
+      ]
+    },
+    {
+      "file": "title_詠唱師.json",
+      "key": "levels.special",
+      "path": "sections[1].rows[0].special",
+      "value": "+1 特性（原文 p11：無能量池）",
+      "markers": [
+        "p11"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p11"
+      ]
+    },
+    {
+      "file": "title_超鏈者.json",
+      "key": "skills.note",
+      "path": "sections[3].items[0].note",
+      "value": "研發：最高支線B時可付37XP，將上限改為沉着+電腦技能等級*2（p41）",
+      "markers": [
+        "p41"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p41"
+      ]
+    },
+    {
+      "file": "title_醉拳大師.json",
+      "key": "skills.effect",
+      "path": "sections[2].items[1].effect",
+      "value": "被動 p43：倒地時可正常移動，基礎移動速度減半；效果 p44：倒地時立即起身並立即進行一次肉搏格擋，格擋防禦額外+4",
+      "markers": [
+        "p43",
+        "p44"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p43",
+        "p44"
+      ]
+    },
+    {
+      "file": "title_醉拳大師.json",
+      "key": "skills.effect",
+      "path": "sections[2].items[2].effect",
+      "value": "被動 p53：免疫墜落傷害；效果 p54–p55：對目標近戰攻擊，視爲全力攻擊並獲得等同體積值的DP增強加值，攻擊後立即倒地；若具飛行能力且在空中，可立即墜落到地面並獲得飛行速度/100的DP增強加值",
+      "markers": [
+        "p53",
+        "p54",
+        "p55"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p53",
+        "p54",
+        "p55"
+      ]
+    },
+    {
+      "file": "title_醉拳大師.json",
+      "key": "skills.effect",
+      "path": "sections[2].items[3].effect",
+      "value": "習得後可在體內存儲酒液（每1體積與1傳奇耐力存1劑500ml）；使用時消耗1劑，對對方進行噴吐接觸攻擊（耐力+運動（噴吐），目標反射豁免）；成功則目標獲得差值浸酒、眩暈與目眩點數（強韌豁免）；火焰傷害可觸發浸酒轉燃燒等（p67–p69）",
+      "markers": [
+        "p67",
+        "p69"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p67",
+        "p69"
+      ]
+    },
+    {
+      "file": "title_醉拳大師.json",
+      "key": "skills.effect",
+      "path": "sections[2].items[6].effect",
+      "value": "被動效果 p100：踢擊可如順勢斬連射，攻擊近戰觸及內多個敵人且不承受減值；效果 p101：將敵人擊退／擊飛後，消耗3點醉意與3點內力，選一名敵人追加一次近戰攻擊（不在觸及內可衝鋒，擊飛需跳躍檢定）",
+      "markers": [
+        "p100",
+        "p101"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p100",
+        "p101"
+      ]
+    },
+    {
+      "file": "title_降龍十八掌.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[17].effect",
+      "value": "p186 被動：天生武器傷害增加已習得招式數*1點；攻擊觸及+20米，獲本回合已施展招式次數*2附加成功與等額傷害上限；目標過 DC 為傷害值的強韌檢定，失敗則天生武器傷害部分提升1級",
+      "markers": [
+        "p186"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p186"
+      ]
+    },
+    {
+      "file": "title_靈光波動拳.json",
+      "key": "skills.effect",
+      "path": "sections[2].items[0].effect",
+      "value": "兩種用法：1. 標準動作全力攻擊，以靈力啓動檢定成功數作加值與減值；2. 整輪動作向前方45度錐形打出三個靈丸，複數靈力彈不視爲一次攻擊；各用法各有增幅（p33、p35）",
+      "markers": [
+        "p33",
+        "p35"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p33",
+        "p35"
+      ]
+    },
+    {
+      "file": "title_靈魂同行者.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[3].effect",
+      "value": "依誓約身份：魔術師以敏捷+手上功夫對抗智力+神祕學，成功造成眩暈；歌奏者以操控+表達-演奏對抗感知+感受，成功造成迷情。 增幅：啓動DC每+1，敏捷+手上功夫或操控+表達-演奏檢定+1DP（p63）。",
+      "markers": [
+        "p63"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p63"
+      ]
+    },
+    {
+      "file": "title_青蓮劍歌.json",
+      "key": "skills.effect",
+      "path": "sections[4].items[3].effect",
+      "value": "p71 被動：以白刃代表達-書法，觀賞名家互動檢定獲2DP士氣；效果：近戰白刃攻擊獲表達-書法等級招式加值，命中刻詩句傷口，首次見者意志豁免DC=傷害值，失敗震懾1輪",
+      "markers": [
+        "p71"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p71"
+      ]
+    },
+    {
+      "file": "title_青蓮劍歌.json",
+      "key": "skills.effect",
+      "path": "sections[4].items[5].effect",
+      "value": "p93–p94 被動：以白刃代表達-繪畫、防禦獲傳奇風度*2偏斜加值；效果：本次格擋額外獲表達-丹青等級格擋加值",
+      "markers": [
+        "p93",
+        "p94"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p93",
+        "p94"
+      ]
+    },
+    {
+      "file": "title_青蓮劍歌.json",
+      "key": "skills.effect",
+      "path": "sections[4].items[6].effect",
+      "value": "p99 被動：每習得一個上半闕技能，用「劍氣化碧」武器攻擊獲2DP修行加值；效果：選一已掌握主動招式（不含將進酒）施展一次（能耗翻倍＋額外5點意志力）不造成效果，記錄DP與附加成功變爲一朵劍氣蓮花（規格見§4）",
+      "markers": [
+        "p99",
+        "§"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p99",
+        "§"
+      ]
+    },
+    {
+      "file": "title_騎士路線.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[4].effect",
+      "value": "以移動動作消耗5點鬥氣，下一次攻擊獲得相當於傳奇力量與稱號等級之和的額外附加成功，直到進行一次攻擊（§7 #8）",
+      "markers": [
+        "§"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "§"
+      ]
+    },
+    {
+      "file": "title_鬥破蒼穹.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[0].effect",
+      "value": "遠程肉搏攻擊，成功造成傷害時目標強韌對抗，失敗則朝你方向直線移動差值*1米並承受差值一半流血點數；p78 特例可吸取物品（額外支付鬥氣提升體積上限）",
+      "markers": [
+        "p78"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p78"
+      ]
+    },
+    {
+      "file": "title_鬥破蒼穹.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[1].effect",
+      "value": "近戰肉搏攻擊，判斷多次攻擊減值時視作已先對其4次攻擊；命中額外造成3點純能量嚴重傷害；增幅 p89 每級可額外支付2點鬥氣再+1次並+1傷害",
+      "markers": [
+        "p89"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p89"
+      ]
+    },
+    {
+      "file": "title_鬥破蒼穹.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[2].effect",
+      "value": "立刻移動一次，陸行速度提升一倍；持續內下一次近戰攻擊獲得4DP速度加值；研發 p100 至C級後可支付31XP研發，花反射動作5點鬥氣施展",
+      "markers": [
+        "p100"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p100"
+      ]
+    },
+    {
+      "file": "title_鬥破蒼穹.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[8].effect",
+      "value": "該次攻擊分別獲得9點【破甲】與【破魔】；增幅 p158 每級可額外支付1點鬥氣使破甲破魔各+1",
+      "markers": [
+        "p158"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p158"
+      ]
+    },
+    {
+      "file": "title_鬥破蒼穹.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[9].effect",
+      "value": "命中額外造成6點腐蝕嚴重傷害；增幅 p170 每級可額外支付2點鬥氣使腐蝕傷害+1",
+      "markers": [
+        "p170"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p170"
+      ]
+    },
+    {
+      "file": "title_鬥破蒼穹.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[10].effect",
+      "value": "該次攻擊獲得15點【高速優勢】；增幅 p182 每級可額外支付1點鬥氣使高速優勢+2",
+      "markers": [
+        "p182"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p182"
+      ]
+    },
+    {
+      "file": "title_鬥破蒼穹.json",
+      "key": "skills.effect",
+      "path": "sections[3].items[12].effect",
+      "value": "受到攻擊時施展，僅針對該次攻擊防禦獲得15點招式加值；增幅 p205 每級可額外支付3點鬥氣使防禦+3",
+      "markers": [
+        "p205"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "p205"
+      ]
+    },
+    {
+      "file": "title_鬼畜戰士.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[0].special",
+      "value": "+1 特性（沒有能量池；原文 p5）",
+      "markers": [
+        "p5"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p5"
+      ]
+    },
+    {
+      "file": "title_魔彈射手.json",
+      "key": "skills.text",
+      "path": "sections[3].items[0].text",
+      "value": "原文 p32「無」",
+      "markers": [
+        "p32"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p32"
+      ]
+    },
+    {
+      "file": "title_魔彈射手.json",
+      "key": "skills.text",
+      "path": "sections[3].items[1].text",
+      "value": "原文 p44「無」",
+      "markers": [
+        "p44"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p44"
+      ]
+    },
+    {
+      "file": "title_魔彈射手.json",
+      "key": "skills.text",
+      "path": "sections[3].items[2].text",
+      "value": "原文 p56「無」",
+      "markers": [
+        "p56"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p56"
+      ]
+    },
+    {
+      "file": "title_魔彈射手.json",
+      "key": "skills.text",
+      "path": "sections[3].items[3].text",
+      "value": "原文 p68「無」",
+      "markers": [
+        "p68"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p68"
+      ]
+    },
+    {
+      "file": "title_魔彈射手.json",
+      "key": "skills.text",
+      "path": "sections[3].items[4].text",
+      "value": "原文 p78「無」",
+      "markers": [
+        "p78"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p78"
+      ]
+    },
+    {
+      "file": "title_魔彈射手.json",
+      "key": "skills.text",
+      "path": "sections[3].items[5].text",
+      "value": "原文 p88「無」",
+      "markers": [
+        "p88"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p88"
+      ]
+    },
+    {
+      "file": "title_魔彈射手.json",
+      "key": "skills.text",
+      "path": "sections[3].items[6].text",
+      "value": "原文 p100「無」",
+      "markers": [
+        "p100"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p100"
+      ]
+    },
+    {
+      "file": "title_魔法殺手.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[0].special",
+      "value": "+1 特性（原文 p11：由於沒有能量池，額外獲得1個特性）",
+      "markers": [
+        "p11"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p11"
+      ]
+    },
+    {
+      "file": "title_黑客.json",
+      "key": "levels.special",
+      "path": "sections[0].rows[0].special",
+      "value": "+1 特性（原文 p8：能量池：無）",
+      "markers": [
+        "p8"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p8"
+      ]
+    },
+    {
+      "file": "title_黑暗殺手.json",
+      "key": "levels.special",
+      "path": "sections[1].rows[0].special",
+      "value": "+1 特性（原文 p8：由於沒有能量池，額外獲得1個特性）",
+      "markers": [
+        "p8"
+      ],
+      "page_only": false,
+      "review_markers": [
+        "原文",
+        "p8"
+      ]
+    }
+  ]
+}

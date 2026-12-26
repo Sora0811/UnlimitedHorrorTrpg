@@ -1,0 +1,76 @@
+== top-level keys ==
+   78  sectionkind.attachments
+    2  sectionkind.children
+  152  sectionkind.features
+  168  sectionkind.levels
+   12  sectionkind.matrix
+    8  sectionkind.options
+   98  sectionkind.prose
+  148  sectionkind.skills
+  170  top.essence
+  170  top.id
+    2  top.level_preview
+  170  top.name
+  164  top.notes
+  170  top.oncePrice
+  170  top.prerequisite
+  170  top.schema
+  170  top.sections
+  170  top.source
+  170  top.summary
+  170  top.type
+== section keys by kind ==
+   78  section.attachments.items
+   78  section.attachments.kind
+   78  section.attachments.title
+    2  section.children.items
+    2  section.children.kind
+    2  section.children.title
+  152  section.features.items
+  152  section.features.kind
+  152  section.features.title
+  168  section.levels.kind
+  168  section.levels.rows
+  168  section.levels.title
+   12  section.matrix.headers
+   12  section.matrix.kind
+   12  section.matrix.rows
+   12  section.matrix.title
+    8  section.options.allowMulti
+    8  section.options.choose
+    8  section.options.kind
+    8  section.options.note
+    8  section.options.options
+    2  section.options.previewMulti
+    8  section.options.rule
+    8  section.options.title
+    2  section.options.traits
+   98  section.prose.kind
+   98  section.prose.text
+   98  section.prose.title
+  127  section.skills.branch
+   19  section.skills.branch_order
+   19  section.skills.group_by
+  148  section.skills.items
+  148  section.skills.kind
+   18  section.skills.level_order
+  148  section.skills.title
+== dict key sets (path -> keys) ==
+[dict:]
+  essence(170), id(170), level_preview(2), name(170), notes(164), oncePrice(170), prerequisite(170), schema(170), sections(170), source(170), summary(170), type(170)
+[dict:.level_preview]
+  levels(2), mode(2), note(2), title(2)
+[dict:.sections[]]
+  allowMulti(8), branch(127), branch_order(19), choose(8), group_by(19), headers(12), items(380), kind(666), level_order(18), note(8), options(8), previewMulti(2), rows(180), rule(8), text(98), title(666), traits(2)
+[dict:.sections[].items[]]
+  action(2399), area(2399), branch(2434), children(6), cost(2399), dc(53), duration(2399), effect(2399), id(26), level(3645), name(3970), note(2399), prerequisite(562), price(2399), produces(108), range(2399), rank(1246), ref(3970), relation(325), replaces(2), target(2399), text(3944), tree(26)
+[dict:.sections[].items[].children[]]
+  id(6), name(6)
+[dict:.sections[].options[]]
+  benefits(42), id(42), name(42)
+[dict:.sections[].options[].benefits]
+  A(20), AA(3), B(20), C(24), D(24), S(2), 一級(6), 三級(6), 二級(6), 特色(9), 簡介(3)
+[dict:.sections[].rows[]]
+  branch(183), gift(15), label(608), level(608), pick(15), pool(608), price(608), ref(31), schools(82), special(593), text(608), traits(608), trees(608)
+[dict:.sections[].rows[].traits[]]
+  name(1217), rank(1217)

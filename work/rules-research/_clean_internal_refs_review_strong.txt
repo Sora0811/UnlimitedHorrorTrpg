@@ -1,0 +1,43 @@
+STRONG NON-STRICT COUNT 16 Counter({'原文': 13, 'P100': 1, '混用': 1, '規則書': 1})
+title_七曜魔法使.json sections[3].items[2].note [skills.note] markers=['原文']
+  專業：變化；威力值：2；成分：姿勢，語言；關鍵字：【風】；升級／備註：原文未列升級；描述欄即效果
+title_刺客路線.json sections[2].items[5].note [skills.note] markers=['原文']
+  名稱原文含空格
+title_北斗神拳.json sections[2].items[7].effect [skills.effect] markers=['P100']
+  當你對目標進行一次肉搏攻擊，但是你本次攻擊不使用原本的攻擊檢定，而是進行一次固定DP100的檢定
+title_天霧辰明流.json sections[2].items[18].note [skills.note] markers=['原文']
+  原文「效果：、」多一頓號
+title_小刀使.json sections[3].items[5].note [skills.note] markers=['原文']
+  原文禁止攀附主動能力
+title_巫女_神祝.json sections[2].items[4].note [skills.note] markers=['原文']
+  價格前綴 DD 原文如此；威力值：2；專業：詛咒；成分：語言，姿勢
+title_巫女_神祝.json sections[2].items[7].note [skills.note] markers=['原文']
+  射程原文作「決心*1 0 米」；威力值：4；專業：詛咒；成分：語言，姿勢
+title_未來人.json sections[3].items[5].note [skills.note] markers=['原文']
+  原文無獨立動作欄；依標題接續列
+title_火藥聖者.json sections[3].items[1].note [skills.note] markers=['原文']
+  價格原文「500」無前綴
+title_獵人.json sections[2].items[0].note [skills.note] markers=['原文']
+  原文重「佯 佯攻」
+title_皇家護衛.json sections[2].items[25].note [skills.note] markers=['原文']
+  原文無描述欄
+title_紋章劍術.json sections[2].items[7].text [attachments.text] markers=['混用']
+  流體紋章
+
+描述：在劍刃最前端製造出如同液體的魔素團，然後這些魔素團可以凝結成劍刃，帶來多變的用法。 根據與不同紋章的混用，魔素團會在對方身體上凝固，限制對方行動，甚至是滲入對方盔甲的縫隙，造成可怕的暴動。
+
+D級：你該次近戰白刃攻擊獲得你的智力*1米的射程，並具有2點【破甲】、2點【破魔】和3點【高速優勢】。
+
+C級：你該次近戰白刃攻擊獲得你的智力*10米的射程，並具有2點【破甲】、2點【破魔】和3點【高速優勢】。若你在該次攻擊中同時激活了撕裂紋章並對目標造成了至少1點傷害，則目標的盔甲防禦與天生防禦總計承受3點器械減值，持續一個場景。
+
+B級：你該次近戰白刃攻擊獲得你的智力*10米的射程，並具有2點【破甲】、2點【破魔】和3點【高速優勢】。若你在該次攻擊中同時激活了撕裂紋章並對目標造成了至少1點傷害，則目標的盔甲防禦與天生防禦總計承受3點器械減值，持續一個場景。
+
+若你在該次攻擊中同時
+title_超頻連線者（Burst Linker）.json sections[6].items[54].effect [skills.effect] markers=['規則書']
+  你獲得等同你傳奇操控的偏斜防禦。你能在強化此項目時選擇一種攻擊方式（詳情參考規則書-戰鬥規則），你能把操控視爲它的關鍵屬性進行檢定。
+title_靈魂奏者.json sections[2].items[3].cost [skills.cost] markers=['原文']
+  1點意志力／無（原文兩列）
+title_靈魂奏者.json sections[2].items[4].cost [skills.cost] markers=['原文']
+  3點意志力／無（原文兩列）
+title_鬼滅之刃.json sections[3].note [options.note] markers=['原文']
+  D 級選定一項並獲得（互斥）。本稱號可反覆購買，每多買一次可再選一項未獲得的呼吸法（見原文）；多項呼吸法可同時啓動、修行加值可疊加。此頁勾選多項＝預覽已掌握的多個呼吸法（不含重複購買計價）。

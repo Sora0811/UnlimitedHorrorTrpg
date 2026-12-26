@@ -242,3 +242,10 @@
 - **太陽階梯 replaces 精修**（T3）：C 二類生命 6 條、A 二類生命 1 條；B 血肉根鬚移除 replaces（無明確替換語，兩段並存）；複製 `.pv-tag` 一併移除（無「舊版/現行」字樣）。報告 `_SOLAR_REPLACES_T3_report.md`。
 - 驗證：196 JSON PASS；197 頁；items 3,967；技能 text+effect 皆空 0；無頭 Edge 測試 太陽階梯 C（del=7、複製無舊支付1點/有新3點/保留無能量條件）、戰士/術士/靈魂觸發者分支篩選 OK。紀錄 `QA-CLEANUP-2-2026-12-26.md`。
 - 尚未做：下一大類 **改造 176**（無 REG）→ 瞳術 30／魔導書 21／修真 17（有 REG）。
+
+### 6.5 稱號收尾覆核（2026-12-26）
+
+- 獨立覆核：T1 14/14 新 text 為原文子字串；T2 schools 0 問題；T3 replaces 0 找不到；18 檔合併 vs 前 commit 技能 multiset 完全一致；196 PASS、197 頁、items 3,967、技能空 0。
+- **新發現並已修**：玩家可見欄位混入內部頁碼/§/內部備註（65 檔 172 欄 236 處 strict）→ CLEAN agent 改 68 檔 183 欄（含 14 欄純頁碼 skills.text：6 補原文描述、8 null）；重掃僅 2 白名單（DR10/魔法 誤中 R\d\d）。報告 `_CLEAN_INTERNAL_REFS_report.md`。
+- 覆核報告 `AUDIT-2026-12-26.md`；待拍板：符咒師 C/B text 併分支條文、戰場廚師 p40 特殊句、聖騎士四樹皆可見（原文無第三系禁用）、戰士/薩滿 schools 整樹粒度。
+- 下一批（已排定）：**魔導書 21 → 修真 17 → 瞳術 30**（REG 已 R1–R3，尚無 JSON）；計劃 `NEXT-BATCH-PLAN-2026-12-26.md`（schema 擴充、converter type-aware、pilot→batch、QA 閘門）。改造 176 再之後。

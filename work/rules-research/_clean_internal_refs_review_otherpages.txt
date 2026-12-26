@@ -1,0 +1,494 @@
+===== p_space
+title_300玩家.json sections[4].items[10].target [skills.target] markers=['p159']
+  衝鋒路徑上的所有目標（p159又作「見下」）
+title_300玩家.json sections[4].items[11].target [skills.target] markers=['p173']
+  衝鋒路徑上的所有目標（p173又作「見下」）
+title_一拳超人.json sections[1].rows[0].special [levels.special] markers=['p20']
+  +1 特性（原文 p20：由於沒有能量池）
+title_七曜魔法使.json sections[3].items[0].note [skills.note] markers=['p61', 'p62']
+  專業：塑能；威力值：2；成分：姿勢，語言；升級／備註：升級：C DD+1000；B CC+2000（p61–p62）
+title_七曜魔法使.json sections[3].items[1].note [skills.note] markers=['p80']
+  專業：召喚；威力值：2；成分：姿勢；關鍵字：【水】；升級／備註：升級：C DD+1000，範圍半徑50米並造成糾纏（p80）
+title_七曜魔法使.json sections[3].items[5].note [skills.note] markers=['p141']
+  專業：塑能；威力值：4；成分：姿勢，語言；關鍵字：【風】；升級／備註：升級：B CC+2000，半徑80米、威力值一半附加成功、治療與解咒（p141）
+title_七曜魔法使.json sections[3].items[6].note [skills.note] markers=['p156']
+  專業：塑能；威力值：4；成分：姿勢，語言；升級／備註：升級：B CC+2000，改為成功數劇痛與恐懼點數（p156）
+title_中華武術基本教材第一版.json sections[3].items[6].effect [skills.effect] markers=['p71']
+  攻擊檢定+6DP招式加值與1點附加成功；格擋+6點格擋防禦與1點防禦附加成功；近戰命中額外2點物理嚴重傷害並獲【貫穿】；免疫墜落傷害、流體表面移動、無視困難地形；習得後立刻失去且不可再獲得【南拳北腿】【太極八卦】【棍】【槍】【身輕如燕】五項強化（p71）
+title_中華武術基本教材第一版.json sections[3].items[10].effect [skills.effect] markers=['p101']
+  天生防禦+6並獲【防彈】；決心檢定+2點附加成功；內練一口氣所選池上限+20，短休息後回覆傳奇耐力/點；習得後立刻失去且不可再獲得【豪氣沖天】【外練筋骨皮】【內練一口氣】三項強化（p101）
+title_亞馬遜.json sections[2].items[1].note [skills.note] markers=['p39', 'p40']
+  研發：11XP 爆裂箭；12XP 祭奠箭（p39–p40）
+title_亞馬遜.json sections[2].items[2].note [skills.note] markers=['p51', 'p52']
+  研發：12XP 極凍箭；12XP 凍結箭（p51–p52）
+title_亞馬遜.json sections[2].items[3].note [skills.note] markers=['p63']
+  增幅：花費1點意志力可無需動作，包含在其他弓箭攻擊中（p63）
+title_亞馬遜.json sections[2].items[4].note [skills.note] markers=['p75', 'p67']
+  X為目標數；增幅：1意志可無需動作（p75）；p67 欄名誤作「價格」（§7 #3）
+title_亞馬遜.json sections[2].items[5].note [skills.note] markers=['p88']
+  研發：9XP 刺爆（p88）
+title_亞馬遜.json sections[2].items[7].note [skills.note] markers=['p110', 'p111']
+  研發：11XP 充能一擊；11XP 閃電攻擊（p110–p111）
+title_亞馬遜.json sections[2].items[9].note [skills.note] markers=['p135']
+  研發：11XP 瘟疫標槍（p135）
+title_人民英雄.json sections[4].items[2].note [skills.note] markers=['p64']
+  名稱在游離文字 p64+1
+title_人民英雄.json sections[4].items[6].note [skills.note] markers=['p90']
+  本質：特異本質；分類：長棍；體積：6（p90–93）
+title_代行者.json sections[2].items[4].note [skills.note] markers=['p81']
+  動作（施展時間）：被動（原文 p81）
+title_代行者.json sections[2].items[6].note [skills.note] markers=['p89']
+  動作（施展時間）：被動（原文 p89）
+title_代行者.json sections[2].items[10].note [skills.note] markers=['p101']
+  動作（施展時間）：被動（原文 p101）
+title_信息員.json sections[4].items[14].duration [skills.duration] markers=['p201']
+  立即（原文 p201 作「效果：立即」）
+title_兵聖.json sections[1].rows[0].special [levels.special] markers=['p16']
+  +1 特性（原文 p16：沒有能量池）
+title_刀藤流.json sections[3].items[3].effect [skills.effect] markers=['p52']
+  近戰白刃攻擊，視爲已用36種劍技各攻擊一次；目標無法用防禦附加成功，忽略一切防禦洞察與招式加值；防禦降到0以下則爲致命攻擊；免疫多次攻擊減值者改以敏捷+白刃（彎刀）對抗感知+白刃（白刃格擋）；p52 有研發
+title_劍舞者.json sections[0].rows[0].special [levels.special] markers=['p11']
+  +1 特性（沒有能量池；原文 p11）
+title_化妝師.json sections[1].rows[0].special [levels.special] markers=['p10']
+  +1 特性（沒有能量池；原文 p10）
+title_塵埃劍典.json sections[3].items[0].effect [skills.effect] markers=['p21']
+  使用「平生榮顯落塵埃」時能耗變爲3點；造成至少1點傷害時在敵體內埋下1分「怨毒」，回合結束時爆發使敵人受到等同白刃等級附加成功/點褻瀆傷害；增幅 p21 每額外支付1點能量可使攻擊+2高速／+2破甲／+2破魔（三選一），上限白刃等級附加成功+1
+title_塵埃劍典.json sections[3].items[9].effect [skills.effect] markers=['p103', 'p104']
+  被動 p103：使用「平生榮顯落塵埃」並對自己造成嚴重傷害時，可進行一次瞬間移動，直接出現在射程內的敵人面前進行攻擊；效果 p104：你進行一次瞬間移動
+title_天霧辰明流.json sections[2].items[5].note [skills.note] markers=['p94', 'p96']
+  效果分 p94–p96 三步
+title_天霧辰明流.json sections[2].items[7].note [skills.note] markers=['p118']
+  效果含 p118 續句
+title_天霧辰明流.json sections[2].items[9].note [skills.note] markers=['p129', 'p130', 'p131']
+  名稱與價格同段 p129；效果 p130–p131
+title_天霧辰明流.json sections[2].items[10].note [skills.note] markers=['p142', 'p143']
+  效果含 p142–p143 續句
+title_天霧辰明流.json sections[2].items[16].note [skills.note] markers=['p205', 'p206']
+  增幅 p205–p206
+title_天霧辰明流.json sections[2].items[17].note [skills.note] markers=['p217']
+  效果含 p217 續句
+title_奇蹟劍士.json sections[0].rows[0].special [levels.special] markers=['p8']
+  +1 特性（原文 p8：沒有能量池）
+title_奇蹟劍士.json sections[0].rows[2].special [levels.special] markers=['p22']
+  −1 特性（原文 p22：開啓技能樹，額外減少一個特性）
+title_小刀使.json sections[3].items[0].text [skills.text] markers=['p37']
+  p37
+title_小刀使.json sections[3].items[1].text [skills.text] markers=['p47']
+  p47
+title_小刀使.json sections[3].items[1].note [skills.note] markers=['p48']
+  被動效果寫於 p48
+title_小刀使.json sections[3].items[2].text [skills.text] markers=['p54']
+  p54
+title_小刀使.json sections[3].items[3].text [skills.text] markers=['p59']
+  p59
+title_小刀使.json sections[3].items[4].text [skills.text] markers=['p71']
+  p71
+title_小刀使.json sections[3].items[5].text [skills.text] markers=['p77']
+  原文 p77「無」
+title_巫師路線.json sections[0].rows[0].special [levels.special] markers=['p6']
+  +1 特性（原文 p6：無技能樹）
+title_巫師路線.json sections[0].rows[1].special [levels.special] markers=['p14']
+  +1 特性（原文 p14：無技能樹）
+title_幻獸騎士.json sections[3].items[2].note [skills.note] markers=['p6', 'p7']
+  分類：見下；詳 p6–p7
+title_幻獸騎士.json sections[3].items[3].note [skills.note] markers=['p10']
+  描述段 p10 原文重「描述」二字
+title_忍者.json sections[4].items[0].effect [skills.effect] markers=['p71']
+  對兩個目標分別進行一次投擲攻擊，需使用等於目標數量的投擲武器；增幅 p71 每點傳奇敏捷可額外支付2點查克拉再指定2名射程內單位
+title_忍者.json sections[4].items[6].effect [skills.effect] markers=['p132']
+  創造與你等同的影分身（狀態同你使用能力後），無意志力、受擊即消失；每回合一個標準動作、在你行動後行動，上限傳奇耐力*1個、距你決心*50米，每輪須移動動作專注維持；分身所受影響反饋本體（死亡／傷害除外），死亡或受傷時你承受3點精神束縛；升級 p132 至A級可支付B+2000提升爲多重影分身術
+title_忍者.json sections[4].items[9].effect [skills.effect] markers=['p158']
+  被動 p158：習得後開啓仙術查克拉能量池；啓動後每輪行動開始須支付1點仙術查克拉維持，否則結束；持續期間觸及+40米、所有攻擊獲【魔法】【幽冥】、攻擊檢定獲得決心值DP能量加值、傳奇耐力/點快速醫療、敏感範圍翻倍
+title_新格拳_颶風拳斗士.json sections[0].rows[1].special [levels.special] markers=['p21']
+  你無法在同一輪戰鬥中同時使用力量和敏捷作爲肉搏攻擊檢定的關鍵屬性。（原文 p21）
+title_新格拳_颶風拳斗士.json sections[3].items[0].effect [skills.effect] markers=['p54', 'p56']
+  整輪綁定一件不小於自身體積的近戰武器為媒介武器；以標準動作插入腳下產生半徑（武器體積+武器支線等級+稱號等級）×10米光環；消耗1氣，光環內天生武器傷害+（武器支線等級+稱號等級）點；C／B／A 級範圍與能耗提升見 p54–p56
+title_新格拳_颶風拳斗士.json sections[3].items[4].effect [skills.effect] markers=['p97']
+  用滑步遠離目標時，立即對觸及內目標肉搏攻擊，觸及範圍+後退距離；命中附衝撞擊退；目標撞障礙物反彈X米並額外受X點墜落傷害、浮空；增幅見p97
+title_新格拳_颶風拳斗士.json sections[3].items[7].effect [skills.effect] markers=['p127']
+  受攻擊時以反射動作下蹲，視為對本次攻擊進行全力防禦；對抗範圍攻擊的檢定不受全力防禦加值；增幅見p127
+title_新格拳_颶風拳斗士.json sections[3].items[8].effect [skills.effect] markers=['p144']
+  使用俯衝、擺動時，力量關鍵獲體積/點DP能量加值；敏捷關鍵命中則額外造成傳奇力量/點傷害；每次可選翔拳、直拳、腹拳、錘擊之一效果；增幅見p144
+title_新格拳_颶風拳斗士.json sections[3].items[9].effect [skills.effect] markers=['p157']
+  在意念驅動光環內產生1個幻影分身；分身完全模仿動作、不受他人行為影響；存在時每輪自動消耗5點氣；肉搏攻擊時同時進行兩次相同攻擊判定；特殊冷卻見p157
+title_新格拳_颶風拳斗士.json sections[3].items[10].effect [skills.effect] markers=['p170']
+  標準動作對目標進行相當於傳奇耐力/次肉搏攻擊（視為一次攻擊）；或整輪動作對目標進行生理系屬性取高之傳奇屬性/次肉搏攻擊；增幅見p170
+title_新格拳_颶風拳斗士.json sections[3].items[15].effect [skills.effect] markers=['p217', 'p218']
+  標準動作對目標作三次不帶招式的普通攻擊（視為三次攻擊）；之後可無動作追加一次俯衝攻擊-翔拳或進入蓄力；蓄力每輪消耗10氣、失去動作並累積力量+肉搏檢定X；停止蓄力以整輪動作對目標及周圍造成X點範圍傷害並擊飛X米，反射豁免；特殊見p217、增幅p218
+title_新格拳_颶風拳斗士.json sections[3].items[18].effect [skills.effect] markers=['p251']
+  肉搏攻擊造成惡性傷害；每受1點傷害向下擊落100米；落地受墜落傷害並倒地、震懾1輪；對落地點半徑力量值*10米地面目標造成墜落傷害值點嚴重範圍傷害，反射豁免；在地面則直接倒地震懾1輪並取消範圍傷害；特殊見p251
+title_新格拳_颶風拳斗士.json sections[3].items[19].effect [skills.effect] markers=['p263', 'p266']
+  對感知範圍內全部敵對目標依次作近戰肉搏攻擊，無視傷害減免；將全部目標強制攜帶至最後一名敵人所在地（包括自己）；期間無敵、不受任何傷害與效果；特殊見p263–p266
+title_未來人.json sections[3].items[0].note [skills.note] markers=['p40']
+  p40 稱每個 D+500 或 8XP、每個僅限 1 次
+title_未來人.json sections[3].items[7].note [skills.note] markers=['p51']
+  原文無獨立價；依 p51「B 級 每個 B+2000」
+title_桃花舞.json sections[4].items[0].note [skills.note] markers=['p27', 'p31']
+  本質特異、分類特殊武器（古琴）、體積 3；武器屬性見 p27–p31；效果／屬性：武器傷害 6L，【雙手】；奇門精通：以表達-演奏施展時加入武器傷害，每掌握 1 個技能樹能力傷害 +1；音樂精通：演奏檢定 +6DP 器械；琴音震魄：標準動作風度＋表達-演奏＋武器傷害遠程攻擊 50 米，音波嚴重傷害，上限表達-演奏＋武器傷害×2
+title_桃花舞.json sections[4].items[12].note [skills.note] markers=['p174', 'p168']
+  p174 為大陣虛影的畫面描述；p168 等詳見效果；效果／屬性：風度＋表達檢定記錄成功數為「陣」（上限風度＋表達技能等級×1）；範圍內目標不能施展低於 S 級空間能力，你可模糊定位；敵離開需 DC「陣」智力＋學識（地理），失敗行動無效但動作返還；你無法被定位（他人可標準動作對抗定位）；你失去所有動作，但每輪行動開始選一：1 任意敵全檢定 -陣 環境 1 輪；2 任意敵受陣點嚴重傷害或不良狀態（自選類型與豁免，可分別、疊加）；3 友方全檢定 +陣 幸運 1 輪；4 施展本流派動作≤整輪能力並改射
+title_植物師.json sections[0].rows[0].special [levels.special] markers=['p6']
+  +1 特性（能量池：無；p6）
+title_樂師.json sections[1].items[16].action [skills.action] markers=['p103']
+  被動（原文 p103）
+title_武僧路線.json sections[0].rows[0].special [levels.special] markers=['p5']
+  +1 特性（原文 p5：由於沒有技能樹，額外獲得 1 個特性）
+title_武僧路線.json sections[0].rows[1].special [levels.special] markers=['p16']
+  無（原文 p16「特殊：無」）
+title_武僧路線.json sections[0].rows[2].special [levels.special] markers=['p27']
+  無（原文 p27「特殊：無」）
+title_死亡騎士.json sections[0].rows[0].special [levels.special] markers=['p11']
+  無（原文 p11「特殊：無」）
+title_死亡騎士.json sections[0].rows[1].special [levels.special] markers=['p20']
+  無（原文 p20「特殊：無」）
+title_死亡騎士.json sections[0].rows[2].special [levels.special] markers=['p27']
+  無（原文 p27「特殊：無」）
+title_死亡騎士.json sections[0].rows[3].special [levels.special] markers=['p36']
+  無（原文 p36「特殊：無」）
+title_死神稱號.json sections[0].rows[4].special [levels.special] markers=['p63']
+  由於沒有技能樹，額外獲得1個特性（p63）
+title_死靈牧者.json sections[3].items[1].effect [skills.effect] markers=['p68', 'p81']
+  若範圍內有屍體，修復並喚醒，以 p68–p81 數值替換；可共享視野／心靈鏈接，同時存在數=操控附加+1，永久；超出操控值*1米化灰；可用自由動作消解。
+title_死靈牧者.json sections[3].items[1].note [skills.note] markers=['p82', 'p85']
+  升級：至C／B／A，p82–p85；價依序 D+500／C+1000／B+2000（§7 #5）；專業：死靈；威力值：2；成分：姿勢，語言
+title_死靈牧者.json sections[3].items[6].note [skills.note] markers=['p158']
+  XP 規則見 p158；專業：死靈；威力值：6；成分：姿勢，語言
+title_死靈牧者.json sections[3].items[8].note [skills.note] markers=['p190']
+  可額外支付5點意志力以反射動作施展（p190）；專業：死靈；威力值：10；成分：姿勢，語言
+title_死靈牧者.json sections[3].items[10].effect [skills.effect] markers=['p218', 'p235']
+  召喚一隻僕幽靈（屬性見 p218–p235）；同時最多智力附加成功/隻，超過則第一隻消失；當回合可立即行動，之後共享先攻；心靈共享。
+title_死靈牧者.json sections[3].items[11].note [skills.note] markers=['p250']
+  對光明生物：其強韌與意志對抗失去最高支線等級+死靈牧者稱號等級之成功數（p250）；專業：死靈；威力值：10；成分：姿勢，語言
+title_殘暴馭手.json sections[2].items[4].text [skills.text] markers=['p23']
+  p23
+title_殘暴馭手.json sections[2].items[6].action [skills.action] markers=['p40']
+  被動（p40）
+title_流氓路線.json sections[0].rows[0].special [levels.special] markers=['p6']
+  無（原文 p6）
+title_流氓路線.json sections[0].rows[1].special [levels.special] markers=['p14']
+  無（原文 p14）
+title_漫遊槍手.json sections[1].rows[0].special [levels.special] markers=['p11']
+  +1 特性（沒有能量池；原文 p11）
+title_火藥聖者.json sections[3].items[0].note [skills.note] markers=['p63']
+  升級：支付8XP進行研發（p63）；價格原文「500」無前綴
+title_火藥聖者.json sections[3].items[3].note [skills.note] markers=['p97']
+  本稱號特有「架勢」（p97）
+title_火藥聖者.json sections[3].items[4].note [skills.note] markers=['p109']
+  本稱號特有「架勢」（p109）
+title_炸彈支配者.json sections[4].items[26].effect [skills.effect] markers=['p150']
+  炸彈生物以接觸攻擊擊中時可不引爆自己，直接對目標造成相當於自身爆炸的傷害（無範圍傷害，目標如常豁免），之後該炸彈生物繼續存在；p150 特殊：無法與「氣態」「液態」共存
+title_無雙將.json sections[2].items[1].effect [skills.effect] markers=['p66']
+  造成傷害超過目標體積時，可把目標擊退傷害數 / 米，撞障礙額外受剩餘米數鈍擊衝擊傷害；p66 增幅每級稱號可額外耗 1 點無雙值換 1 附加成功與傷害上限
+title_無雙將.json sections[2].items[2].effect [skills.effect] markers=['p81']
+  購買時二選一：1. 空：反射或迅捷動作耗 20 點無雙值持續 1 輪（2DR/-、2 點全能量抗力、近戰自動打觸及內所有敵人不減值）；2. 結合一個已習得招式視爲自創技能（8DP 招式加值、2 附加成功、觸及或基礎射程+1倍）；p81 特殊可冥想改選項
+title_無雙將.json sections[2].items[3].effect [skills.effect] markers=['p92']
+  立即移動基礎移動速度距離，對沿途觸及所有敵對目標造成獨門兵器武器傷害範圍傷害（帶武器全部特性），目標反射豁免，每 1 成功使範圍豁免失 1DP；p92 特殊：獨門兵器為弓箭則不能用
+title_無雙將.json sections[2].items[4].effect [skills.effect] markers=['p97']
+  格擋中受攻擊時若攻擊者在觸及內，可立即在攻擊後反擊一次；承受對方攻擊成功數的無名減值，無法應用攻擊附加成功；p97 特殊：反擊無法觸發反擊
+title_無雙將.json sections[2].items[6].effect [skills.effect] markers=['p115', 'p117']
+  p115 被動：觸及永久+5米；攻擊檢定對範圍造成成功數的範圍嚴重傷害（受傷害上限），帶攻擊全部特性，反射豁免；p117 增幅每額外 1 點無雙值範圍擴大一倍
+title_無雙將.json sections[2].items[7].effect [skills.effect] markers=['p128']
+  近戰攻擊命中後，對目標與其臨近敵對目標造成武器傷害+傳奇力量+傳奇敏捷+傳奇耐力之物理嚴重傷害，反射豁免、攻擊成功數作減值；目標無完好生命槽+2附加成功、嚴重填滿改+4；p128 增幅每額外1點無雙值攻擊+1附加成功
+title_煉氣士.json sections[2].items[0].action [skills.action] markers=['p40']
+  被動（原文 p40「被動：被動」）
+title_牛仔.json sections[3].items[3].effect [skills.effect] markers=['p53', 'p59']
+  任何繩索視爲硬度傷害的鈍擊軟兵器（鞭／繩索），以運動代白刃；捆起及展開各為標準動作；可將非消耗投擲武器綁上繩索（武器傷害提升支線等級+1、得【回力】）；多段規則見 p53–p59
+title_牛仔.json sections[3].items[4].effect [skills.effect] markers=['p72', 'p78', 'p79']
+  須持繩索；同一時間套牢不超過傳奇力量*1名單位；以觸及內的近戰白刃接觸攻擊命中後對抗力量+運動（繩索），勝出則「套牢」（脫離、傳送、距離與第三方強制移動規則見 p72–p78）；p79 有12XP研發
+title_牧師路線.json sections[0].rows[0].special [levels.special] markers=['p5']
+  +1 特性（原文 p5：無技能樹）
+title_牧師路線.json sections[0].rows[1].special [levels.special] markers=['p12']
+  +1 特性（原文 p12：無技能樹）
+title_特工之路.json sections[0].rows[0].special [levels.special] markers=['p12']
+  +1 特性（原文 p12：沒有能量池）
+title_狙擊手.json sections[3].items[8].note [skills.note] markers=['p122', 'p123', 'p124']
+  特殊：本技能使用時其他目標不得使用反射動作（p122）；增幅 p123–p124
+title_獵人.json sections[2].items[3].note [skills.note] markers=['p43']
+  增幅：每多消耗1點獸性，攻擊鑑定再增加1點附加成功，增幅上限爲稱號等級×2（p43）
+title_琴絃師.json sections[3].items[1].action [skills.action] markers=['p71']
+  被動（p71）
+title_琴絃師.json sections[3].items[5].action [skills.action] markers=['p116']
+  被動（p116）
+title_皇家護衛.json sections[2].items[0].note [skills.note] markers=['p32', 'p34', 'p40']
+  本質：特異本質（p32）；本質：消耗品（p34，疑為分類）；特殊 p40 影片內雙倍點數
+title_皇家護衛.json sections[2].items[6].note [skills.note] markers=['p76']
+  效果含 p76 續句
+title_皇家護衛.json sections[2].items[10].note [skills.note] markers=['p116', 'p117', 'p119']
+  被動 p116／主動效果 p117–p119
+title_皇家護衛.json sections[2].items[11].note [skills.note] markers=['p129', 'p130', 'p131']
+  被動 p129／主動效果 p130–p131
+title_皇家護衛.json sections[2].items[12].note [skills.note] markers=['p141', 'p142', 'p144']
+  被動 p141／主動效果 p142–p144
+title_皇家護衛.json sections[2].items[13].note [skills.note] markers=['p154', 'p155', 'p156']
+  被動 p154／主動效果 p155–p156
+title_皇家護衛.json sections[2].items[18].note [skills.note] markers=['p189']
+  效果含 p189 續句
+title_皇家護衛.json sections[2].items[19].note [skills.note] markers=['p200']
+  效果含 p200 續句
+title_皇家護衛.json sections[2].items[22].note [skills.note] markers=['p231']
+  維持每輪 3 點綁定能量（p231）
+title_皇家護衛.json sections[2].items[23].note [skills.note] markers=['p241', 'p242', 'p243', 'p245']
+  被動 p241–p242／主動 p243–p245
+title_皇家護衛.json sections[2].items[24].note [skills.note] markers=['p255', 'p256', 'p257']
+  被動 p255／主動 p256–p257
+title_皇家護衛.json sections[2].items[26].note [skills.note] markers=['p277', 'p278', 'p281']
+  被動 p277／主動 p278–p281
+title_皇家護衛.json sections[2].items[27].note [skills.note] markers=['p291', 'p292', 'p294']
+  被動 p291／主動 p292–p294
+title_皇牌機師ACE.json sections[3].items[9].action [skills.action] markers=['p135']
+  移動動作（原文 p135 誤作「動作：D+500」）
+title_福音傳道者.json sections[0].rows[0].special [levels.special] markers=['p9']
+  +1 特性（原文 p9：由於沒有能量池，額外獲得1個特性）
+title_精血養劍術.json sections[1].rows[0].special [levels.special] markers=['p8']
+  +2 特性（原文 p8：分數翻倍再翻倍，額外獲得 2 個特性）
+title_結界師.json sections[3].items[0].note [skills.note] markers=['p78', 'p72']
+  增幅：每提升 1 級可額外花費 2 點消耗提高體積上限（p78）；價見樹標題 p72
+title_結界師.json sections[3].items[1].note [skills.note] markers=['p84', 'p72']
+  特殊：擒抱檢定你無法因爲你的體積使對方獲得任何減值（p84）；價見樹標題 p72
+title_結界師.json sections[3].items[2].note [skills.note] markers=['p91', 'p92', 'p85']
+  增幅 p91–p92；價見樹標題 p85
+title_結界師.json sections[3].items[3].note [skills.note] markers=['p85']
+  價見樹標題 p85
+title_結界師.json sections[3].items[4].note [skills.note] markers=['p100']
+  原文無「使用時間」欄；價見樹標題 p100
+title_結界師.json sections[3].items[5].note [skills.note] markers=['p109', 'p110', 'p100']
+  延長規則 p109；增幅 p110；價見樹標題 p100
+title_老兵傳奇.json sections[2].items[3].note [skills.note] markers=['p59']
+  增幅：可額外支付不超過稱號等級*1點意志，每點再+3DP士氣與1附加成功（p59）
+title_老惡棍.json sections[0].rows[0].special [levels.special] markers=['p7']
+  +1 特性（原文 p7：由於沒有能量池）
+title_華山劍派.json sections[1].rows[0].special [levels.special] markers=['p10']
+  無（原文 p10「特殊：無。」）
+title_華山劍派.json sections[1].rows[1].special [levels.special] markers=['p22']
+  無（原文 p22「特殊：無。」）
+title_華山氣宗.json sections[2].items[0].note [skills.note] markers=['p26']
+  增幅：額外支付X*4內力，命中再+2點純能量；X=傳奇感知與傳奇耐力取低（p26）
+title_華山氣宗.json sections[2].items[2].note [skills.note] markers=['p47']
+  p47 畫面說明：投出飛劍後閃身接劍攻擊
+title_華山氣宗.json sections[2].items[3].effect [skills.effect] markers=['p58']
+  選一方向進行近戰白刃攻擊，本次+8【破甲】；以自身為源點，對該方向寬2高2長=射程範圍內所有敵方造成等同檢定成功數的物理嚴重傷害，反射豁免。每殺死一名單位，攻擊檢定獲4DP無名加值，上限白刃技能等級*1點，持續2輪（p58）。
+title_華山氣宗.json sections[2].items[6].note [skills.note] markers=['p89', 'p90']
+  研發：54XP 破甲；12XP 擊飛（p89–p90）
+title_華山氣宗.json sections[2].items[7].note [skills.note] markers=['p101', 'p103']
+  研發：20XP 外傷；31XP 力強；59XP 風凍（p101–p103）
+title_詠唱師.json sections[1].rows[0].special [levels.special] markers=['p11']
+  +1 特性（原文 p11：無能量池）
+title_超鏈者.json sections[3].items[0].note [skills.note] markers=['p41']
+  研發：最高支線B時可付37XP，將上限改為沉着+電腦技能等級*2（p41）
+title_醉拳大師.json sections[2].items[1].effect [skills.effect] markers=['p43', 'p44']
+  被動 p43：倒地時可正常移動，基礎移動速度減半；效果 p44：倒地時立即起身並立即進行一次肉搏格擋，格擋防禦額外+4
+title_醉拳大師.json sections[2].items[2].effect [skills.effect] markers=['p53', 'p54', 'p55']
+  被動 p53：免疫墜落傷害；效果 p54–p55：對目標近戰攻擊，視爲全力攻擊並獲得等同體積值的DP增強加值，攻擊後立即倒地；若具飛行能力且在空中，可立即墜落到地面並獲得飛行速度/100的DP增強加值
+title_醉拳大師.json sections[2].items[3].effect [skills.effect] markers=['p67', 'p69']
+  習得後可在體內存儲酒液（每1體積與1傳奇耐力存1劑500ml）；使用時消耗1劑，對對方進行噴吐接觸攻擊（耐力+運動（噴吐），目標反射豁免）；成功則目標獲得差值浸酒、眩暈與目眩點數（強韌豁免）；火焰傷害可觸發浸酒轉燃燒等（p67–p69）
+title_醉拳大師.json sections[2].items[6].effect [skills.effect] markers=['p100', 'p101']
+  被動效果 p100：踢擊可如順勢斬連射，攻擊近戰觸及內多個敵人且不承受減值；效果 p101：將敵人擊退／擊飛後，消耗3點醉意與3點內力，選一名敵人追加一次近戰攻擊（不在觸及內可衝鋒，擊飛需跳躍檢定）
+title_降龍十八掌.json sections[3].items[17].effect [skills.effect] markers=['p186']
+  p186 被動：天生武器傷害增加已習得招式數*1點；攻擊觸及+20米，獲本回合已施展招式次數*2附加成功與等額傷害上限；目標過 DC 為傷害值的強韌檢定，失敗則天生武器傷害部分提升1級
+title_靈光波動拳.json sections[2].items[0].effect [skills.effect] markers=['p33', 'p35']
+  兩種用法：1. 標準動作全力攻擊，以靈力啓動檢定成功數作加值與減值；2. 整輪動作向前方45度錐形打出三個靈丸，複數靈力彈不視爲一次攻擊；各用法各有增幅（p33、p35）
+title_靈魂同行者.json sections[3].items[3].effect [skills.effect] markers=['p63']
+  依誓約身份：魔術師以敏捷+手上功夫對抗智力+神祕學，成功造成眩暈；歌奏者以操控+表達-演奏對抗感知+感受，成功造成迷情。 增幅：啓動DC每+1，敏捷+手上功夫或操控+表達-演奏檢定+1DP（p63）。
+title_青蓮劍歌.json sections[4].items[3].effect [skills.effect] markers=['p71']
+  p71 被動：以白刃代表達-書法，觀賞名家互動檢定獲2DP士氣；效果：近戰白刃攻擊獲表達-書法等級招式加值，命中刻詩句傷口，首次見者意志豁免DC=傷害值，失敗震懾1輪
+title_青蓮劍歌.json sections[4].items[5].effect [skills.effect] markers=['p93', 'p94']
+  p93–p94 被動：以白刃代表達-繪畫、防禦獲傳奇風度*2偏斜加值；效果：本次格擋額外獲表達-丹青等級格擋加值
+title_青蓮劍歌.json sections[4].items[6].effect [skills.effect] markers=['p99']
+  p99 被動：每習得一個上半闕技能，用「劍氣化碧」武器攻擊獲2DP修行加值；效果：選一已掌握主動招式（不含將進酒）施展一次（能耗翻倍＋額外5點意志力）不造成效果，記錄DP與附加成功變爲一朵劍氣蓮花（規格見§4）
+title_鬥破蒼穹.json sections[3].items[0].effect [skills.effect] markers=['p78']
+  遠程肉搏攻擊，成功造成傷害時目標強韌對抗，失敗則朝你方向直線移動差值*1米並承受差值一半流血點數；p78 特例可吸取物品（額外支付鬥氣提升體積上限）
+title_鬥破蒼穹.json sections[3].items[1].effect [skills.effect] markers=['p89']
+  近戰肉搏攻擊，判斷多次攻擊減值時視作已先對其4次攻擊；命中額外造成3點純能量嚴重傷害；增幅 p89 每級可額外支付2點鬥氣再+1次並+1傷害
+title_鬥破蒼穹.json sections[3].items[2].effect [skills.effect] markers=['p100']
+  立刻移動一次，陸行速度提升一倍；持續內下一次近戰攻擊獲得4DP速度加值；研發 p100 至C級後可支付31XP研發，花反射動作5點鬥氣施展
+title_鬥破蒼穹.json sections[3].items[8].effect [skills.effect] markers=['p158']
+  該次攻擊分別獲得9點【破甲】與【破魔】；增幅 p158 每級可額外支付1點鬥氣使破甲破魔各+1
+title_鬥破蒼穹.json sections[3].items[9].effect [skills.effect] markers=['p170']
+  命中額外造成6點腐蝕嚴重傷害；增幅 p170 每級可額外支付2點鬥氣使腐蝕傷害+1
+title_鬥破蒼穹.json sections[3].items[10].effect [skills.effect] markers=['p182']
+  該次攻擊獲得15點【高速優勢】；增幅 p182 每級可額外支付1點鬥氣使高速優勢+2
+title_鬥破蒼穹.json sections[3].items[12].effect [skills.effect] markers=['p205']
+  受到攻擊時施展，僅針對該次攻擊防禦獲得15點招式加值；增幅 p205 每級可額外支付3點鬥氣使防禦+3
+title_鬼畜戰士.json sections[0].rows[0].special [levels.special] markers=['p5']
+  +1 特性（沒有能量池；原文 p5）
+title_魔彈射手.json sections[3].items[0].text [skills.text] markers=['p32']
+  原文 p32「無」
+title_魔彈射手.json sections[3].items[1].text [skills.text] markers=['p44']
+  原文 p44「無」
+title_魔彈射手.json sections[3].items[2].text [skills.text] markers=['p56']
+  原文 p56「無」
+title_魔彈射手.json sections[3].items[3].text [skills.text] markers=['p68']
+  原文 p68「無」
+title_魔彈射手.json sections[3].items[4].text [skills.text] markers=['p78']
+  原文 p78「無」
+title_魔彈射手.json sections[3].items[5].text [skills.text] markers=['p88']
+  原文 p88「無」
+title_魔彈射手.json sections[3].items[6].text [skills.text] markers=['p100']
+  原文 p100「無」
+title_魔法殺手.json sections[0].rows[0].special [levels.special] markers=['p11']
+  +1 特性（原文 p11：由於沒有能量池，額外獲得1個特性）
+title_黑客.json sections[0].rows[0].special [levels.special] markers=['p8']
+  +1 特性（原文 p8：能量池：無）
+title_黑暗殺手.json sections[1].rows[0].special [levels.special] markers=['p8']
+  +1 特性（原文 p8：由於沒有能量池，額外獲得1個特性）
+count 166
+===== dot
+count 0
+===== cn_page
+count 0
+===== hash
+title_亞馬遜.json sections[2].items[4].note [skills.note] markers=['#3']
+  X為目標數；增幅：1意志可無需動作（p75）；p67 欄名誤作「價格」（§7 #3）
+title_亞馬遜.json sections[2].items[10].note [skills.note] markers=['#5']
+  R17 未具名分身列 §7 #5
+title_死靈牧者.json sections[3].items[1].note [skills.note] markers=['#5']
+  升級：至C／B／A，p82–p85；價依序 D+500／C+1000／B+2000（§7 #5）；專業：死靈；威力值：2；成分：姿勢，語言
+title_死靈牧者.json sections[3].items[10].note [skills.note] markers=['#8']
+  幽靈龍未有獨立規格段（§7 #8）；專業：死靈；威力值：10；成分：姿勢，語言
+title_華山氣宗.json sections[2].items[5].note [skills.note] markers=['#4']
+  原文三次／兩次混用（§7 #4）
+title_騎士路線.json sections[3].items[4].effect [skills.effect] markers=['#8']
+  以移動動作消耗5點鬥氣，下一次攻擊獲得相當於傳奇力量與稱號等級之和的額外附加成功，直到進行一次攻擊（§7 #8）
+count 6
+===== §full
+title_亞馬遜.json sections[2].items[4].note [skills.note] markers=['§']
+  X為目標數；增幅：1意志可無需動作（p75）；p67 欄名誤作「價格」（§7 #3）
+title_亞馬遜.json sections[2].items[10].note [skills.note] markers=['§']
+  R17 未具名分身列 §7 #5
+title_死靈牧者.json sections[3].items[1].note [skills.note] markers=['§']
+  升級：至C／B／A，p82–p85；價依序 D+500／C+1000／B+2000（§7 #5）；專業：死靈；威力值：2；成分：姿勢，語言
+title_死靈牧者.json sections[3].items[10].note [skills.note] markers=['§']
+  幽靈龍未有獨立規格段（§7 #8）；專業：死靈；威力值：10；成分：姿勢，語言
+title_華山氣宗.json sections[2].items[5].note [skills.note] markers=['§']
+  原文三次／兩次混用（§7 #4）
+title_青蓮劍歌.json sections[4].items[6].effect [skills.effect] markers=['§']
+  p99 被動：每習得一個上半闕技能，用「劍氣化碧」武器攻擊獲2DP修行加值；效果：選一已掌握主動招式（不含將進酒）施展一次（能耗翻倍＋額外5點意志力）不造成效果，記錄DP與附加成功變爲一朵劍氣蓮花（規格見§4）
+title_騎士路線.json sections[3].items[4].effect [skills.effect] markers=['§']
+  以移動動作消耗5點鬥氣，下一次攻擊獲得相當於傳奇力量與稱號等級之和的額外附加成功，直到進行一次攻擊（§7 #8）
+count 7
+===== reg
+count 0
+===== square
+title_CO指揮官.json sections[3].rows[1].text [levels.text] markers=['（ 30 ）', '（ 30 ）']
+  你與盟友每次治療傷害（不包括快速治療）後都可以再回復 1 點非惡性的傷害。每比 D 高 1 級，可以多回復 1 點傷害。到達A級後，可以回覆惡性傷害。本效果不視爲單獨一次治療，本治療效果包含在其觸發本效果的治療效果中，針對同一個目標，本效果每輪只能生效一次。
+
+CO POWER （ 30 ）：你與盟友每次回覆傷害後，都可以將等額的傷害再上調1級，稱號到達B級後，纔可以上調惡性傷害。
+
+SUPER POWER （ 30 ）：你與盟友的快速醫療提升1點，若沒有則獲得1點快速醫療。
+title_CO指揮官.json sections[3].rows[2].text [levels.text] markers=['（ 30 ）', '（ 30 ）']
+  你與盟友的生命得到治療效果回覆後（非快速醫療）後，接下來的所有檢定獲得 +1DP 的士氣加值。每比 D 高 1 級，加值再加1，到達 B級時和 A級時 各得到 1 個自動成功。
+
+CO POWER （ 30 ）：你與盟友的生命得到治療效果回覆（非快速醫療）後，若身上存在不良狀態點數，則該點數立即減半，若存在多個不良狀態點數，則只能選擇一個。
+
+SUPER POWER ：（ 30 ）：你與盟友的生命每次得到治療效果回覆（非快速醫療）後，恢復1點屬性傷害。
+title_CO指揮官.json sections[3].rows[3].text [levels.text] markers=['（ 30 ）', '（ 30 ）']
+  你與盟友駕駛載具時攻擊與防禦得到 +2DP的洞察 加值。每比 D 高 1 級，加值再+2DP。達到 B 級時額外再獲得1點附加成功。 A 級時再獲得3個自動成功 。
+
+CO POWER （ 30 ）：你與盟友駕駛載具時獲得的洞察加值，現在擴展到相關於駕駛載具的全部檢定。（包括不限於載具的反射等）
+
+SUPER POWER （ 30 ）：你與盟友駕駛載具時獲得的洞察加值，現在擴展到相關於駕駛員的全部檢定。（包括不限於駕駛員的施法等）
+title_CO指揮官.json sections[3].rows[4].text [levels.text] markers=['（ 30 ）', '（ 50 ）']
+  你與盟友如果不駕駛載具，那麼移動速度可以增加 10 米。每比D高1級，再額外增加10米。
+
+CO POWER （ 30 ）：你與盟友如果不駕駛載具，那麼基礎移動速度翻倍。 SUPER POWER （ 50 ）：你與盟友如果不駕駛載具，那麼獲得飛行能力，速度爲你的基礎移動速度，機動性爲靈活，若稱號到達A級，則機動性變爲完美。
+title_CO指揮官.json sections[3].rows[5].text [levels.text] markers=['（30）', '（20）']
+  你與盟友可以在持續時間內隨意跟主神兌換物品。D級只能兌換無支線物品，並且每個人只能購買一次，C級可以兌換D級物品，並且每個人只能購買2次，以此類推，最高兌換A級物品。（戰鬥中購買1件需要1個移動動作） CO POWER（30）：你與盟友可以在持續時間內隨意跟主神購買屬性，如同在主神空間一樣。（戰鬥中購買需要1個移動動作，無論購買多少點） SUPER POWER（20）：你與盟友在場景結束時，可以以原價退貨（僅限戰場商人在本場景購買的物品），但是退貨時需要支付其支線等級*其分數/500的租金。（戰
+title_CO指揮官.json sections[3].rows[6].text [levels.text] markers=['（30）', '（30）']
+  你與盟友在任何檢定中如果丟出成功，則檢定可以多加1DP幸運加值。但是不管丟出多少個成功，這次檢定都只能加1個。達到C級時，可以再多增加1DP，B級再多一個，以此類推。 CO POWER（30）：現在幸運之星提供的DP變爲附加成功。 SUPER POWER（30）：選擇一項檢定（不能選擇基因鎖），針對該檢定，你與盟友的加骰提升1級（最多到8），包括機運骰。
+title_CO指揮官.json sections[3].rows[7].text [levels.text] markers=['（ 30 ）', '（ 30 ）']
+  你與盟友如果使用槍械武器時，若爲D級則其視距相關的敏感範圍增加感知* 5 米，C級則增加感知*10米，B則增加感知*15米，以此類推。到達A級時，槍械極限射程內沒有減值。
+
+CO POWER （ 30 ）：你與盟友如果使用槍械武器時，射程翻倍，且忽略防彈和防能量武器。
+
+SUPER POWER （ 30 ）：你與盟友如果使用槍械武器時，基礎射程翻倍，且在最大視距之內可以無減值地進行部位攻擊，並且基礎傷害上限變爲槍械武器傷害*3+槍械技能。
+title_CO指揮官.json sections[3].rows[8].text [levels.text] markers=['（ 20 ）', '（ 40 ）']
+  你與盟友在當前場景完成任務，則可以額外獲得獎勵的支線等級（D1,C2，以此類推）*分數*1%的紅利。每比D高1級，則增加1%
+
+CO POWER （ 20 ）：在與輪迴小隊的對抗中，當前場景若你方死亡人員，則不會出現-1，但是對方如常獲得+1.
+
+SUPER POWER （ 40 ）：你與盟友在當前場景計算能力和支線等級時，提升1個等級，D視爲C，C視爲B，以此類推，最高爲S。
+title_CO指揮官.json sections[3].rows[9].text [levels.text] markers=['（ 20 ）', '（ 40 ）']
+  。選擇在你敏感範圍內的不超過你感知值的目標，該目標若使用消耗通用能量池的能力時，需要額外消耗1點，C級額外消耗2點，以此類推。（靈力則無論通過與否額外增加1點靈感疲勞）當你開啓本能力時，範圍內所有目標皆可得知此效果的發動，並且知道源頭是你。
+
+CO POWER （ 20 ）：選擇在你敏感範圍內不超過你感知值的目標，該目標回合損失1點通用能量池，由目標自己選擇。當你開啓本能力時，範圍內所有目標皆可得知此效果的發動，並且知道源頭是你。
+
+SUPER POWER （ 40 ）：選擇在你敏感範圍內不超過
+title_CO指揮官.json sections[3].rows[10].text [levels.text] markers=['（ 40 ）', '（ 20 ）']
+  你與盟友在進行三豁免檢定時，可以獲得 +2DP 的洞察加值。每比 D 高 1 級，加值再 +2DP 。達到 B 級時額外再獲得1點附加成功。 A 級時再獲得3個自動成功。
+
+CO POWER （ 40 ）：現在這個加值擴展到對抗檢定上。
+
+SUPER POWER （ 20 ）：持續時間內你和盟友針對每項不良點數，都可以忽略你稱號等級/點。
+title_CO指揮官.json sections[3].rows[11].text [levels.text] markers=['（ 30 ）', '（ 20 ）']
+  你與盟友獲得黑暗視覺。並且獲得對應稱號等級的偵查能力，可以用來識破潛行，隱形，躲藏等，這是一個特異能力。
+
+CO POWER （ 30 ）：你與盟友獲得盲感能力。
+
+SUPER POWER （ 20 ）：你與盟友獲得盲視能力。
+title_CO指揮官.json sections[3].rows[12].text [levels.text] markers=['（ 20 ）', '（ 40 ）']
+  每次你移動結束後，可以讓你的一個盟友進行一次移動，對方的移動距離不能超過你剛纔的移動距離或者其基礎移動速度取低者。每比 D 高 1 級，可以多讓 1 個盟友移動。
+
+CO POWER （ 20 ）：持續時間內，你和你的盟友視爲獲得健步如飛1，2，3的效果，若已經有健步如飛3，則其可以消耗1點意志，用反射動作來使用。
+
+SUPER POWER （ 40 ）：持續時間內，你和盟友的移動視爲傳送。
+title_CO指揮官.json sections[3].rows[13].text [levels.text] markers=['（ 30 ）', '（ 30 ）']
+  你與盟友每次移動過後發動攻擊則得到 +2DP 的速度加值值。每比 D 高 1 級，加值再 +2DP 。達到 B 級時額外再獲得1點附加成功。 A 級時再獲得3個自動成功。
+
+CO POWER （ 30 ）：你與盟友發動衝鋒時，其上限只受到力量限制。
+
+SUPER POWER （ 30 ）：你與盟友發動衝鋒時，你們的傷害上限獲得衝鋒加值等額的提升。
+title_CO指揮官.json sections[3].rows[14].text [levels.text] markers=['（ 30 ）', '（ 60 ）']
+  你與盟友只要處於飛行狀態，那麼你們在攻擊和防禦上得到 +2 的速度加值。每比 D 高 1 級，加值再 +2DP 。達到 B 級時額外再獲得1點附加成功。 A 級時再獲得3個自動成功。
+
+CO POWER （ 30 ）：你與盟友獲得良好飛行。若已經爲飛行，則機動性提升1級。
+
+SUPER POWER （ 60 ）：你與盟友的飛行速度提升一倍。
+title_CO指揮官.json sections[3].rows[15].text [levels.text] markers=['（ 40 ）', '（ 30 ）']
+  你與盟友只要接觸到大面積的水（如雨，河，海等），那麼你們在攻擊和防禦上得到 +2 的士氣加值。每比 D 高 1 級，加值 +2 。每比 D 高 1 級，加值再 +2DP 。達到 B 級時額外再獲得1點附加成功。 A 級時再獲得3個自動成功。
+
+CO POWER （ 40 ）：深海巨鯊的士氣加值可以與其他的士氣加值疊加，並且額外獲得水下呼吸，同時免疫水壓和水帶來的糾纏點數，並且你在水下可以如常行動，在水下視爲完美飛行能力。
+
+CO POWER （ 30 ）：深海巨鯊的士氣加值可以與其他的士氣加值疊
+title_CO指揮官.json sections[3].rows[16].text [levels.text] markers=['（ 30 ）', '（ 30 ）']
+  你與盟友只要接觸到大地，那麼你們在攻擊檢定與防禦上得到 +2 的士氣加值。每比 D 高 1 級，加值 +2 。每比 D 高 1 級，加值再 +2DP 。達到 B 級時額外再獲得1點附加成功。 A 級時再獲得3個自動成功。
+
+CO POWER （ 30 ）：你與盟友只要接觸大地，你們在進行或者對抗闖越，摔絆，擒抱，衝撞檢定上也獲得等額加值。
+
+CO POWER （ 30 ）：你與盟友只要接觸大地，你們免疫穿越，摔絆，擒抱，衝撞。
+title_CO指揮官.json sections[3].rows[17].text [levels.text] markers=['（ 30 ）', '（ 30 ）']
+  你與盟友獲得對應稱號的等級的DR。D級和C級爲/魔法，B級和A級爲/神器，AA級爲/-
+
+CO POWER （ 30 ）：你選擇能量，你與盟友再得到對應能量的能量抗力，數值鋼鐵壁壘提供的DR相等。
+
+SUPER POWER （ 30 ）：鋼鐵壁壘提供的DR變爲全傷害吸收。
+title_CO指揮官.json sections[3].rows[18].text [levels.text] markers=['（ 40 ）', '（ 30 ）']
+  每當你與盟友受到近戰傷害時，攻擊者就會受到相當於你稱號等級的物理傷害。
+
+CO POWER （ 40 ）：荊棘花叢的傷害無視傷害減免，傷害吸收與傷害抵消。
+
+SUPER POWER （ 30 ）：荊棘花叢的傷害提升稱號等級/倍，並且針對遠程傷害也有效。
+title_CO指揮官.json sections[3].rows[19].text [levels.text] markers=['（ 20 ）', '（ 30 ）']
+  每當你與盟友每次造成傷害時，就可以額外再造成相當於你稱號等級的傷害。
+
+CO POWER （ 20 ）：叢林蟒蛇的額外傷害無視傷害減免，傷害吸收與傷害抵消。
+
+SUPER POWER （ 30 ）：叢林蟒蛇的傷害提升稱號等級/倍。
+title_CO指揮官.json sections[3].rows[20].text [levels.text] markers=['（ 50 ）', '（ 40 ）']
+  選擇在你敏感範圍內的不超過你感知值的目標，除這些目標外，所有生物每回合受到稱號等級/點純能量傷害。
+
+CO POWER （ 50 ）：暗黑風暴造成的傷害無視能量抗力，傷害吸收與傷害抵消。
+
+SUPER POWER （ 40 ）：暗黑風暴造成的傷害提升稱號等級/倍。
+title_CO指揮官.json sections[3].rows[21].text [levels.text] markers=['（ 100 ）']
+  這個只能在稱號達到 A 級時花費 B+3000 購買，無法使用 TAG POWER 。你與你的盟友在攻擊與防禦上得到 +5 的完美加值和 1 個自動成功。
+
+SUPER POWER （ 100 ）：場景內掉下一個隕石，位置由 你 決定，但必須儘可能地覆蓋敵方。對 1000X1000 米範圍內所有的目標（無視敵我）受到等於其最大生命的惡性傷害，反射豁免，這個技能發動時間爲立即，沒有持續時間。並且發動後本場景之內的所有CO能力無法生效，之前啓動的能力強制終止。
+title_CO指揮官.json sections[3].rows[22].text [levels.text] markers=['（ 100 ）']
+  這個只能在稱號達到 A 級時花費 B+3000 購買，無法使用 TAG POWER 。你與你的盟友在攻擊與防禦上得到 +5 的完美加值和 1 個自動成功
+
+SUPER POWER （ 100 ）：隨機選擇場景內總數量1/ 3 個目標（無視敵我），直接結束他們的下輪行動，這個技能發動時間爲立即，沒有持續時間。並且發動後本場景之內的所有CO能力無法生效，之前啓動的能力強制終止。
+title_業務員.json sections[1].items[0].note [skills.note] markers=['（2）']
+  升級：你可以花費16xp學會增員操（2）。
+title_業務員.json sections[1].items[1].effect [skills.effect] markers=['（2）']
+  類似增員操（2）,但你可以在社交系判定上獲得+5加值。見到你做增員操的生物做一個沉着+決心判定，對抗你的風度+表達判定。如果失敗，敵人會陷入震懾狀態，持續3輪。盟友可以跟着你一起做增員操，在接下去的一個場景中獲得決心+1，恢復1點意志，但同時智力-1。你可以消耗3意志，以一個整輪動作來使用此能力，但這樣使用會讓你獲得等同於你所影響到的所有生物數目的疲乏點數，你可以進行一次耐力判定，最終獲得的疲乏點數減去此次判定的成功數。
+count 24
