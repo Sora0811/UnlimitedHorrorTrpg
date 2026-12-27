@@ -346,6 +346,16 @@ def conv_one(name, force=False):
     def meaningful(r):
         return bool(r.get('price') or r.get('pool') or r.get('trees') or r.get('traits') or r.get('text') or r.get('bonus') or r.get('attributes'))
     rows = [r for r in rows if meaningful(r)]
+    # align feature levels to custom row levels (第N層) via trait names
+    if feats and any(str(r.get('level', '')).startswith('第') for r in rows):
+        byname = {}
+        for f in feats:
+            byname.setdefault(f['name'], []).append(f)
+        for r in rows:
+            for t in r.get('traits', []):
+                for f in byname.get(t['name'], []):
+                    if not str(f.get('level') or '').startswith('第'):
+                        f['level'] = r['level']
     # §4 attachments
     atts = []
     for hdr, rr in parse_tables(s[i4:i5]):

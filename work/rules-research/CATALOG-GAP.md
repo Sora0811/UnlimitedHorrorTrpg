@@ -270,3 +270,11 @@
 - QA：新類別玩家文字 regex 0 真命中（2 誤中：OR10、節錄）；trait↔feature orphan 0；7 條空 text/effect 全在影靈衣（note 有規則文字、武器能力留附屬）。
 - 紀錄：`NEXT-BATCH-PROGRESS-2026-12-27.md`；報告 `_GRIMOIRE_G1..G4_report.md`、`_PILOT_xiuzhen_report.md`、`_PILOT_doujutsu_report.md`。
 - 下一步：修真其餘 15 → 瞳術其餘 28（含舊 3）→ 改造 176。
+
+### 6.8 修真 17／瞳術 30 全數完成（2026-12-27 下午）
+
+- **修真 17／17**（pilot 2＋X1–X3 15）、**瞳術 30／30**（pilot 2＋D1–D3 28，含舊 3：十字眼、火眼金睛、鐳射眼）；魔導書 20／20 已於 6.7 完成。
+- 全站 **263 JSON PASS**；samples **237**；items **5,094 卡**（特性 1,778／技能 2,856／附屬 434／子資源 26）。
+- 稽核（新三類）：trait↔feature orphan **0**；空 text+effect 技能 7（全影靈衣，note 有規則）；玩家 regex 6 個假陽性（DR10/20/40、OR10、文言「自檢」、自然詞「節錄」）。
+- 問題總整理：`BATCH-PROBLEMS-2026-12-27.md`（12 類問題、各類待拍板原書疑點）；報告 `_XIUZHEN_X1..X3_report.md`、`_DOUJUTSU_D1..D3_report.md`。
+- 下一步：改造 176（無 REG）→ 血統/技藝/物品/能量池/專長（多無 REG）；狀態／改善表單／批次替換。

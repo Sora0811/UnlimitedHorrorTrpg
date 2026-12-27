@@ -1,0 +1,49 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "doujutsu_火眼金睛",
+  "type": "瞳術",
+  "name": "火眼金睛",
+  "source": "資源/瞳術/火眼金睛",
+  "essence": "魔幻本質",
+  "prerequisite": null,
+  "oncePrice": "C+1200",
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "稱號等級",
+      "rows": [
+        {
+          "level": "一次性",
+          "label": "一次性瞳術",
+          "price": "C+1200",
+          "pool": null,
+          "trees": [],
+          "traits": [
+            {
+              "name": "火眼金睛",
+              "rank": "七特性"
+            }
+          ],
+          "special": "一次性瞳術獲得2個特性。由於沒有技能樹，額外獲得1個特性。由於沒有屬性，額外獲得2個特性。",
+          "text": null,
+          "attributes": "無"
+        }
+      ]
+    },
+    {
+      "kind": "features",
+      "title": "特性詳述",
+      "items": [
+        {
+          "name": "火眼金睛",
+          "level": "一次性",
+          "rank": "七特性",
+          "text": "角色可以直接看破B級以下的幻覺、變形效果。同時角色免疫幻覺。\n\n角色在視覺模糊敏感範圍內獲得透視能力，可以直接透視任何支線等級不超過B級的障礙物，並且可以自行決定不透視一些指定材質。\n\n角色可以無需動作支付1點意志力，在3輪內，免疫幻覺與看破變形能力的支線等級提升1級。",
+          "ref": "p6、p8–p10"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}
