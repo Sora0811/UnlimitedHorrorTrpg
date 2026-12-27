@@ -1,0 +1,19 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "gaizao_星靈改造_總綱",
+  "type": "改造",
+  "name": "星靈改造（總綱）",
+  "source": "資源/改造/魔幻本質類改造/星靈改造/總綱",
+  "essence": "魔幻本質",
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "星靈改造\n\n你獲得了星界巨神的力量，但你不會被星靈所奪舍，這是更接近於賦予力量和引導的方式來改造你的肉體，因此不會剝奪你的意志，即使你成了某位星靈的肉體化身。",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "本改造只收錄了以下星靈",
+      "text": "戰爭星靈\n\n保護者星靈\n\n烈陽星靈\n\n皎月星靈\n\n正義星靈\n\n暮光星靈"
+    }
+  ],
+  "notes": []
+}

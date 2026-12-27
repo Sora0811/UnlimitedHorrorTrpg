@@ -1,0 +1,49 @@
+星際陸戰隊 | blocks=110 levels=12 features=46 skills=0 attachments=0 prose=2 summary=233 | orphanT=0 rankMismatch=0 orphanF=0 regex=0 uncovered=12 structural=55 mdMiss=2
+  uncovered: [(8, ['信仰導向（負特性），偵察兵，毀滅者，突擊戰士，灰獵手，戰團風格（雙特性）']), (25, ['基因種子改造（雙特性），“而他們將無所畏懼”，血紅飢渴，靈能兄弟會（正負特性）']), (30, ['基因種子改造（雙特性），“而他們將無所畏懼”，正義狂熱，憎恨巫術（正負特性）']), (36, ['基因種子改造（雙特性），“而他們將無所畏懼”，芬里斯的掠食者']), (43, ['毀滅者！，天使降臨，不怕疼，靈巧移動']), (48, ['毀滅者！，無憫、無悔、無懼，滲透，絕不留情']), (52, ['毀滅者！，反擊，職稱（雙特性）']), (59, ['先鋒老兵 靈能兄弟會（三特性）']), (93, ['戰團榮耀，死從天降，鮮血儀式，智庫館長']), (100, ['領袖擊殺，帝皇的榮耀至上，黑劍，污穢者不可活']), (105, ['傳奇，戰爭誓言，狼王指揮官，智庫館長']), (109, ['庇護，泰坦使者，迅捷打擊，信仰以爲盾'])]
+  structural(block numbers): [1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 20, 21, 24, 26, 27, 28, 29, 31, 33, 35, 37, 38, 42, 44, 45, 47, 49, 51, 53, 54, 55, 58, 60, 61, 62, 87, 88, 92, 94, 95, 96, 98, 99, 101, 102, 103, 104, 106, 107, 108, 110]
+  md_miss(block numbers): [20, 87]
+  reverse_bad(3): ['主體等級', '特性詳述', '等級提升']
+星際戰甲 | blocks=208 levels=1 features=1 skills=15 attachments=5 prose=1 summary=582 | orphanT=0 rankMismatch=0 orphanF=0 regex=0 uncovered=1 structural=135 mdMiss=6
+  uncovered: [(13, ['天諾戰甲（七特性）'])]
+  structural(block numbers): [2, 3, 4, 8, 10, 11, 12, 14, 15, 57, 59, 60, 61, 62, 67, 69, 70, 71, 72, 73, 74, 75, 76, 77, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 90, 91, 92, 93, 95, 96, 97, 98, 99, 100, 101, 102, 103, 105, 106, 107, 108, 109, 110, 111, 112, 113, 115, 116, 117, 118, 119, 120, 121, 122, 123, 126, 128, 129, 130, 132, 134, 135, 136, 137, 138, 139, 140, 141, 142, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 155, 156, 157, 158, 159, 160, 161, 162, 163, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 177, 178, 179, 180, 181, 182, 183, 184, 185, 187, 188, 189, 190, 191, 192, 193, 194, 195, 200, 201, 202, 203, 204, 205, 206, 207, 208]
+  md_miss(block numbers): [57, 67, 88, 126, 153, 175]
+  reverse_bad(2): ['主體等級', '特性詳述']
+特甲兒童訓練 | blocks=128 levels=1 features=5 skills=11 attachments=4 prose=1 summary=174 | orphanT=0 rankMismatch=0 orphanF=0 regex=0 uncovered=1 structural=50 mdMiss=0
+  uncovered: [(12, ['機裝疊加，機器內核（雙特性），空戰改造（負特性）， 磷晶翼 ， 飾耳'])]
+  structural(block numbers): [3, 9, 10, 11, 13, 14, 15, 16, 17, 18, 20, 21, 23, 24, 26, 27, 30, 31, 32, 34, 37, 38, 43, 44, 51, 52, 54, 57, 58, 60, 61, 70, 71, 72, 77, 78, 82, 99, 100, 101, 103, 104, 107, 108, 109, 110, 111, 123, 124, 125]
+  reverse_bad(3): ['主體等級', '特性詳述', '全名']
+逆生命樹程序體：機殼 | blocks=122 levels=10 features=21 skills=0 attachments=0 prose=2 summary=0 | orphanT=0 rankMismatch=0 orphanF=0 regex=0 uncovered=10 structural=61 mdMiss=0
+  uncovered: [(10, ['機械之手（五特性）']), (25, ['數據解析，數據應用（三特性）']), (35, ['數據顯示（四特性）']), (53, ['儲存提升（四特性）']), (61, ['超級偵查（雙特性），數據登錄（雙特性）']), (72, ['數據修改（雙特性），數據投影（雙特性）']), (84, ['阻礙力場（雙特性），機械骨肉，構裝體']), (93, ['複製粘貼，刪除文件（三特性）']), (105, ['人工大腦（正負特性），弱點喪失，無神論，堅固意志']), (116, ['智上無雙，超級免疫（雙特性），幻想終結'])]
+  structural(block numbers): [2, 9, 11, 12, 13, 22, 23, 24, 26, 27, 28, 29, 30, 33, 34, 36, 37, 38, 51, 52, 54, 55, 59, 60, 62, 63, 64, 65, 70, 71, 73, 74, 75, 77, 82, 83, 85, 86, 87, 89, 91, 92, 94, 95, 96, 97, 102, 103, 104, 106, 109, 110, 111, 112, 114, 115, 117, 118, 120, 121, 122]
+  reverse_bad(2): ['主體等級', '特性詳述']
+崩源體 Bugster | blocks=51 levels=1 features=2 skills=6 attachments=0 prose=1 summary=273 | orphanT=0 rankMismatch=0 orphanF=0 regex=0 uncovered=1 structural=14 mdMiss=0
+  uncovered: [(8, ['超凡體質（雙特性）、怪人態（雙特性）'])]
+  structural(block numbers): [2, 3, 4, 7, 9, 10, 11, 22, 25, 29, 33, 37, 41, 49]
+  reverse_bad(1): ['特性詳述']
+強殖裝甲 | blocks=83 levels=2 features=1 skills=0 attachments=0 prose=1 summary=0 | orphanT=0 rankMismatch=0 orphanF=0 regex=0 uncovered=1 structural=4 mdMiss=3
+  uncovered: [(6, ['凱普（六特性）'])]
+  structural(block numbers): [4, 5, 7, 57]
+  md_miss(block numbers): [10, 23, 77]
+  reverse_bad(2): ['主體等級', '特性詳述']
+蒼色騎士 | blocks=160 levels=1 features=3 skills=18 attachments=3 prose=4 summary=244 | orphanT=0 rankMismatch=0 orphanF=0 regex=0 uncovered=1 structural=37 mdMiss=4
+  uncovered: [(27, ['原始力量（三特性）、環境適應（雙特性）、戰鬥形態'])]
+  structural(block numbers): [3, 18, 21, 22, 24, 25, 28, 29, 30, 31, 36, 38, 42, 47, 49, 54, 60, 85, 89, 91, 92, 100, 103, 107, 113, 114, 119, 123, 128, 133, 136, 139, 145, 151, 157, 159, 160]
+  md_miss(block numbers): [36, 47, 87, 136]
+  reverse_bad(3): ['特性詳述', '噴射孔武器', '原名']
+機械戰警 | blocks=12 levels=1 features=4 skills=0 attachments=0 prose=0 summary=115 | orphanT=0 rankMismatch=0 orphanF=0 regex=0 uncovered=1 structural=9 mdMiss=0
+  uncovered: [(7, ['負荷裝甲（雙特性），腦控芯片（雙特性），鋼鐵身軀，加值改變'])]
+  structural(block numbers): [2, 3, 4, 6, 8, 9, 10, 11, 12]
+  reverse_bad(1): ['特性詳述']
+機裝少女改造 | blocks=22 levels=3 features=5 skills=0 attachments=0 prose=1 summary=0 | orphanT=0 rankMismatch=0 orphanF=0 regex=0 uncovered=3 structural=13 mdMiss=0
+  uncovered: [(8, ['機甲召來， 機裝蒸着（四特性）']), (14, ['機甲防禦（五特性）']), (19, ['機動激鬥（雙特性）、超載驅動（三特性）'])]
+  structural(block numbers): [2, 7, 9, 10, 11, 13, 15, 16, 17, 18, 20, 21, 22]
+  reverse_bad(3): ['主體等級', '特性詳述', '描述']
+獵戶座計劃斯巴達人體強化手術 | blocks=129 levels=1 features=3 skills=9 attachments=0 prose=0 summary=115 | orphanT=0 rankMismatch=0 orphanF=0 regex=0 uncovered=1 structural=30 mdMiss=0
+  uncovered: [(6, ['加值轉換，斯巴達不死，結束戰鬥（雙特性）'])]
+  structural(block numbers): [3, 4, 5, 7, 8, 9, 10, 11, 14, 16, 17, 31, 33, 40, 42, 46, 48, 49, 57, 59, 60, 78, 80, 81, 92, 94, 95, 114, 124, 127]
+  reverse_bad(1): ['特性詳述']
+艦娘改造 | blocks=137 levels=6 features=14 skills=14 attachments=0 prose=3 summary=0 | orphanT=0 rankMismatch=0 orphanF=0 regex=0 uncovered=9 structural=97 mdMiss=7
+  uncovered: [(7, ['加值轉換，水上單位（正負特性），艦娘訓練（雙特性）']), (17, ['加值轉換，戰艦炮擊（正負特性），艦娘訓練Ⅱ']), (23, ['戰列巡洋艦改造 / 輕航改造 B+2000']), (27, ['加值轉換，炮塔加裝']), (35, ['加值轉換，碧藍航母']), (44, ['戰列艦改造 / 正航改造 A+4000']), (48, ['加值轉換，鋼鐵巨獸的吐息']), (57, ['加值轉換，空中鐵騎']), (63, ['每個 D+500'])]
+  structural(block numbers): [2, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 18, 19, 20, 21, 22, 26, 28, 29, 30, 31, 32, 34, 36, 37, 38, 39, 40, 47, 49, 50, 51, 52, 53, 56, 58, 59, 60, 61, 62, 65, 66, 67, 68, 69, 71, 72, 73, 74, 76, 77, 78, 79, 80, 82, 83, 84, 87, 88, 89, 91, 92, 93, 95, 96, 97, 100, 102, 103, 104, 106, 107, 108, 110, 111, 112, 113, 114, 115, 116, 118, 119, 120, 121, 123, 124, 125, 126, 127, 129, 130, 131, 132, 134, 135, 136, 137]
+  md_miss(block numbers): [4, 14, 23, 44, 100, 116, 127]
+  reverse_bad(2): ['主體等級', '特性詳述']

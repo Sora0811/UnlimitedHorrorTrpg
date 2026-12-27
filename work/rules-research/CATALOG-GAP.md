@@ -286,3 +286,11 @@
 - 全站 **267 docs／5,126 cards**（特性 1,805／技能 2,861／附屬 434／子資源 26）；samples **241**。
 - 流程：writers 建檔（原文 blocks 權威、程式化抽字）→ self-check → 獨立 R2 → 主線 audit → commit/push；計畫與批次表 `GAIZAO-PILOT-2026-12-27.md`。
 - 下一步：**GZ-2** 科技本質改造其餘 ~19 → GZ-3…GZ-7（特異 3 批、魔幻 2 批）；每批維持 R2 覆核。
+
+### 6.10 改造 178／178 完成＋整修對齊（2026-12-28 凌晨）
+
+- **178 檔全數有 JSON**：`data/gaizao/` 176＋`data/title/` 既有 2（機裝體、太陽階梯）；批 GZ2a 9／GZ2b 11／GZ3 10／GZ3b 8／GZ4 15／GZ5 16／GZ6 20／GZ7 19／GZ8 14／GZ9 20／GZ10 9／GZ10b 11／GZ11 10。
+- **10 位獨立 R2 覆核者**：全量原文保真／覆蓋／orphan／rank／regex／check／render；合計確認錯誤 **24 處（10 類）**全數最小修正（R1a 14、R1b 1、R3a 1、R3b 3、R4b 1、R5a 3、R5b 10＝source 前綴重複；R2a/R2b/R4a 0）。
+- **整修對齊**：essence 45 檔依目錄補（科技本質/特異本質/魔幻本質）＋美食細胞「特異 本質」正規化 1；gaizao 176 檔 ref=0、notes=[]、oncePrice 同步；全站 **439 JSON PASS**、改造 orphan 0、玩家 regex 0；items **7,407 卡**（特性 3,528／技能 3,394／附屬 459／子資源 26）；samples **413**。
+- 完成報告：`GAIZAO-COMPLETE-2026-12-28.md`；各批 `_GAIZAO_GZ*_report.md`／`_GAIZAO_R*_REVIEW.md`。
+- 下一步：剩 血統 216／技藝 209／物品 103／能量池 61／專長 10 → 狀態/改善表單/批次替換；既有問題清單 `OPEN-ISSUES-2026-12-27.md`。
