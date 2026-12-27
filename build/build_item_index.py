@@ -124,7 +124,7 @@ def main():
         paths = sys.argv[1:]
     else:
         paths = []
-        for sub in ('title', 'child', 'grimoire', 'xiuzhen', 'doujutsu'):
+        for sub in ('title', 'child', 'grimoire', 'xiuzhen', 'doujutsu', 'gaizao'):
             paths += sorted(glob.glob(os.path.join(ROOT, 'data', sub, '*.json')))
     docs = {}
     for p in paths:

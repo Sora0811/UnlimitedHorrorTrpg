@@ -1,0 +1,22 @@
+== 不死人
+top keys 11 ['schema', 'id', 'type', 'name', 'source', 'essence', 'prerequisite', 'oncePrice', 'summary', 'sections', 'notes']
+ row 一次性 keys 9 traits 2 textlen 0 attrs 11點屬性，自由分配，最高不得超過 4 點
+ feat 一次性 自由屬性分配 無 len 21
+ feat 一次性 不死人的詛咒 三特性 len 112
+== 克圖格亞
+top keys 11 ['schema', 'id', 'type', 'name', 'source', 'essence', 'prerequisite', 'oncePrice', 'summary', 'sections', 'notes']
+ row D keys 9 traits 4 textlen 161 attrs 風度 +2 ，感知 +2
+ row C keys 9 traits 1 textlen 181 attrs 風度 +3 ，感知 +3
+ row B keys 9 traits 1 textlen 57 attrs 風度 +4 ，感知 +4
+ row A keys 9 traits 1 textlen 239 attrs 風度 +6 ，感知 +6
+ row S keys 9 traits 3 textlen 88 attrs 風度 +6 ，感知 +6 ，決心 +6 ，沉着 +6
+ feat D 蜂巢式集體意志 無 len 21
+ feat D 意志施法 雙特性 len 67
+ feat D 高溫之體 無 len 13
+ feat D 外神信仰 負特性 len 15
+ feat C 元素生物 三特性 len 21
+ feat B 冰焰 三特性 len 57
+ feat A 火焰化身 三特性 len 8
+ feat S 爆燃者 無 len 145
+ feat S 居於火焰者 無 len 99
+ feat S 舊日的支配者 無 len 135

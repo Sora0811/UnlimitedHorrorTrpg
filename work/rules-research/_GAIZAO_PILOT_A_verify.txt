@@ -1,0 +1,12 @@
+== 不死人 ==
+sections: levels, features
+levels rows=1, traits=2, features=2
+trait->feature orphan: 0; feature->trait orphan: 0
+player regex hits: 0
+blocks=9; unaccounted=0; trait lines parsed=1; documented exceptions=1
+== 克圖格亞 ==
+sections: levels, features
+levels rows=5, traits=10, features=10
+trait->feature orphan: 0; feature->trait orphan: 0
+player regex hits: 0
+blocks=47; unaccounted=0; trait lines parsed=5; documented exceptions=0

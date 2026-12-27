@@ -278,3 +278,11 @@
 - 稽核（新三類）：trait↔feature orphan **0**；空 text+effect 技能 7（全影靈衣，note 有規則）；玩家 regex 6 個假陽性（DR10/20/40、OR10、文言「自檢」、自然詞「節錄」）。
 - 問題總整理：`BATCH-PROBLEMS-2026-12-27.md`（12 類問題、各類待拍板原書疑點）；報告 `_XIUZHEN_X1..X3_report.md`、`_DOUJUTSU_D1..D3_report.md`。
 - 下一步：改造 176（無 REG）→ 血統/技藝/物品/能量池/專長（多無 REG）；狀態／改善表單／批次替換。
+
+### 6.9 改造（無 REG）pilot 4 檔完成（2026-12-27 晚）
+
+- 盤點：`md-v2/資源/改造` 178 檔（科技本質改造 21／特異本質改造 93／魔幻本質類改造 64；總綱 9）；既有 2 個改造 JSON 在 data/title（機裝體、太陽階梯）。
+- **Pilot 4 檔**（`data/gaizao/`）：不死人（一次性／features 2）、克圖格亞（D–S／10）、假面騎士Amazon（D/C/B／features 15／skills 5／prose 1）、假面騎士_總綱（prose 2）；4 檔 PASS；獨立 R2 覆核 **0 確認實錯**（`_GAIZAO_PILOT_A_REVIEW.md`、`_GAIZAO_PILOT_B_REVIEW.md`）。
+- 全站 **267 docs／5,126 cards**（特性 1,805／技能 2,861／附屬 434／子資源 26）；samples **241**。
+- 流程：writers 建檔（原文 blocks 權威、程式化抽字）→ self-check → 獨立 R2 → 主線 audit → commit/push；計畫與批次表 `GAIZAO-PILOT-2026-12-27.md`。
+- 下一步：**GZ-2** 科技本質改造其餘 ~19 → GZ-3…GZ-7（特異 3 批、魔幻 2 批）；每批維持 R2 覆核。

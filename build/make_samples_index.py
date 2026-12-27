@@ -34,7 +34,7 @@ def main():
         for s in d.get('sections', []):
             if s.get('kind') == 'children':
                 children[d['id']] = s.get('items', [])
-    for sub in ('grimoire', 'xiuzhen', 'doujutsu'):
+    for sub in ('grimoire', 'xiuzhen', 'doujutsu', 'gaizao'):
         for p in sorted(glob.glob(os.path.join(ROOT, 'data', sub, '*.json'))):
             titles.append(json.load(io.open(p, encoding='utf-8')))
     order = ['title_唐門', 'title_機裝體', 'title_太陽階梯', 'title_死靈法師', 'title_薩滿祭司', 'title_鬼滅之刃']
