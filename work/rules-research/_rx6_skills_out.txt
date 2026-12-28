@@ -1,0 +1,25 @@
+BLACKLIGHT原型體            SKILL '基因擬化' missing meta prerequisite (source: '前提：任意能獲得天生武器的血統技能（例如肌肉變化或利爪變化）')
+BLACKLIGHT原型體            SKILLNAME-NOT-BLOCK '基因吞噬'
+BLACKLIGHT原型體            SKILL '母巢意識' missing meta cost (source: '能耗： 7 點臨界值')
+BLACKLIGHT原型體            SKILL '母巢意識' missing meta range (source: '射程：以你爲中心')
+BLACKLIGHT原型體            SKILL '母巢意識' missing meta area (source: '範圍：耐力 *50 米半徑')
+BLACKLIGHT原型體            SKILL '母巢意識' missing meta target (source: '目標：範圍所有選定單位')
+BLACKLIGHT原型體            SKILL '母巢意識' missing meta duration (source: '持續：立即')
+BLACKLIGHT原型體            SKILLNAME-NOT-BLOCK '臨界狀態'
+觀察者效應綜合症                 SKILLNAME-NOT-BLOCK '攻擊指令'
+觀察者效應綜合症                 SKILLNAME-NOT-BLOCK '防禦指令'
+觀察者效應綜合症                 SKILLNAME-NOT-BLOCK '解析指令'
+觀察者效應綜合症                 SKILLNAME-NOT-BLOCK '破解指令'
+觀察者效應綜合症                 SKILLNAME-NOT-BLOCK 'ECM 指令'
+觀察者效應綜合症                 SKILLNAME-NOT-BLOCK '修復指令'
+觀察者效應綜合症                 SKILLNAME-NOT-BLOCK '放逐指令'
+觀察者效應綜合症                 SKILLNAME-NOT-BLOCK '傳送指令'
+觀察者效應綜合症                 SKILLNAME-NOT-BLOCK '固有結界指令'
+觀察者效應綜合症                 SKILLNAME-NOT-BLOCK 'damage_enemy'
+觀察者效應綜合症                 SKILLNAME-NOT-BLOCK 'buff_partner'
+觀察者效應綜合症                 SKILLNAME-NOT-BLOCK 'debuff_enemy'
+雷娘（lang）龍                SKILL '無雙獵人' has meta effect='被動：你在生存（追蹤）的相關檢定上獲得相當於血統等級/點內在加值，並且你獲得蛛行術同時免疫困難地形帶來的影響。\n\n主動：' but source span has no such field
+雷娘（lang）龍                SKILL '月下雷鳴' has meta effect='被動：當雷狼龍滿足下列任意一項條件時，其在攻擊和防禦上分別獲得6DP環境加值。如果兩項同時都滿足，那麼額外帶來的加值可以' but source span has no such field
+雷娘（lang）龍                SKILL '極吼・萬雷陣' missing meta duration (source: '持續：')
+原始異蟲                     SKILL '適者生存' missing meta area (source: '範圍：')
+SKILL_META_PROBLEMS 24

@@ -1,0 +1,274 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "bloodline_Orphnoch血統",
+  "type": "血統",
+  "name": "Orphnoch血統",
+  "source": "資源/血統/人類/特異本質/Orphnoch血統",
+  "essence": "特異本質",
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "Orphnoch是人類的進化形態，是人類一度迎來死亡後再次甦醒後的產物。通常外表和過去作爲人類的時候一樣，但可以根據自已的意志變化成擁有動植物特性及高超戰鬥力的異形，這是人類潛意識中“戰鬥形態”的具現化。",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "D",
+          "label": "D級：原生體Orphnoch",
+          "price": "D+600",
+          "pool": null,
+          "trees": [
+            "你現在獲得購買D級專屬道具的權限。"
+          ],
+          "traits": [
+            {
+              "name": "進化形態",
+              "rank": "三特性"
+            }
+          ],
+          "special": "由於沒有能量池，額外獲得一個特性",
+          "text": "覺醒成爲Orphnoch的人已經漸漸的偏離了人類的道路。",
+          "attributes": "力量＋2 耐力+1 感知＋1"
+        },
+        {
+          "level": "C",
+          "label": "C級：精英級",
+          "price": "C+1200",
+          "pool": null,
+          "trees": [
+            "你現在獲得購買C級專屬道具的權限。"
+          ],
+          "traits": [
+            {
+              "name": "極速分裂",
+              "rank": "無"
+            },
+            {
+              "name": "本能覺醒",
+              "rank": "無"
+            }
+          ],
+          "special": null,
+          "text": "Orphnoch的力量必須要捨棄人心才能完全發揮出來，抹殺自己的人性纔是Orphnoch變強的道路。",
+          "attributes": "力量+3 耐力+2 感知+1"
+        },
+        {
+          "level": "B",
+          "label": "B級：幹部級",
+          "price": "B+3600",
+          "pool": null,
+          "trees": [
+            "你現在獲得購買B級專屬道具的權限。"
+          ],
+          "traits": [
+            {
+              "name": "進化形態",
+              "rank": "三特性"
+            }
+          ],
+          "special": null,
+          "text": "現在的的你已經成爲了Orphnoch的幹部一樣的存在，擁有 SMART BRAIN的幸運四葉草級別能力。",
+          "attributes": "力量+4 耐力+2 感知+2"
+        },
+        {
+          "level": "A",
+          "label": "A級：王之座下",
+          "price": "A+7200",
+          "pool": null,
+          "trees": [
+            "你現在獲得購買A級專屬道具的權限。"
+          ],
+          "traits": [
+            {
+              "name": "賦予",
+              "rank": "無"
+            },
+            {
+              "name": "進化形態",
+              "rank": "雙特性"
+            }
+          ],
+          "special": null,
+          "text": "你接受了 Orphnoch之王的力量，成爲了王座下的守護者，作爲獎勵，王賜予你永生。",
+          "attributes": "力量+6 耐力+3 感知+3"
+        }
+      ]
+    },
+    {
+      "kind": "features",
+      "title": "特性詳述",
+      "items": [
+        {
+          "name": "進化形態",
+          "level": "D",
+          "rank": "三特性",
+          "text": "你現在可以用一個移動動作消耗1點意志力變身成爲Orphnoch，持續一個場景或者10分鐘取低，也可以以一個自由動作解除變身，外形選擇一類動物作爲自己的本源，選擇後不可更改，變身後成爲擁有該動物特徵的盔甲形態體表顏色都以灰色爲基調，這象徵着“死亡”及“滅亡”，變化的時候瞳孔會變成灰色，臉上會浮現出相應特性形態的花紋，然後身體出現變化。 你的盔甲位、頭盔位、手套位和鞋部位會被佔用，你 獲得3點天生防禦，你的手部和腿部現在是武器傷害3L的天生武器，獲得基於天生防禦的【防彈】。被你殺死的人會在藍色的火焰中變爲一攤沙子，同樣，在你死亡時你也會粉碎成沙粒，不會留下任何屍體，任何非Orphnoch種族的人看見你的變身形態對你的印象立刻下降一級，最低爲敵對。"
+        },
+        {
+          "name": "極速分裂",
+          "level": "C",
+          "rank": "無",
+          "text": "由於自身的細胞可以極速分裂與再生，給肉體帶來了強大的再生能力，你獲得一點再生，但是由於人類身體終究還是無法承受這樣急劇的進化，你將在10年內死亡，這個負特性無法通過永生之酒之類的物品解除，恢復壽命類的物品也對其無效。"
+        },
+        {
+          "name": "本能覺醒",
+          "level": "C",
+          "rank": "無",
+          "text": "你的由改造帶來的天生防禦提升至6點；你的天生武器傷害提升2L。"
+        },
+        {
+          "name": "進化形態",
+          "level": "B",
+          "rank": "三特性",
+          "text": "你現在變身的持續時間延長爲一個小時，你的由改造帶來的天生防禦提升至12點；你的天生武器傷害再提升3L，獲得3DR/神兵的傷害減免，並且獲得基於天生防禦的 【防能量武器】 【封閉2】。"
+        },
+        {
+          "name": "賦予",
+          "level": "A",
+          "rank": "無",
+          "text": "接受了王的力量， Orphnoch不再有壽命的限制，獲得永生， 並免疫一切C以下衰老效果；你的再生能力變爲4點。"
+        },
+        {
+          "name": "進化形態",
+          "level": "A",
+          "rank": "雙特性",
+          "text": "你現在永久進入了變身狀態，無法退出。 你的由改造帶來的天生防禦提升至24點，天生武器傷害再提升8L，並且你免疫A級別的接觸攻擊； 你近戰攻擊的加骰提高1級，最高爲【8加骰】， 若你已具備【8加骰】，則攻擊檢定獲得3點附加成功。"
+        }
+      ]
+    },
+    {
+      "kind": "skills",
+      "title": "SMART BRAIN 騎士系統",
+      "items": [
+        {
+          "name": "Faiz變身器",
+          "level": "D",
+          "price": "D+500",
+          "action": null,
+          "cost": null,
+          "dc": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "本質：特異本質\n\n分類：腰帶\n\n體積：2\n\n購買者獲得 Faiz Driver和Faiz Phone，Faiz Phone外觀爲黑紅銀配色的翻蓋手機，擁有正常手機的功能。",
+          "effect": "現在使用者可以以一個迅捷動作打開手機按動變身代碼，完成後按“ Enter ”鍵報出“ Standing By！ ”待機，這將消耗一個移動動作。以一個標準動作將手機插入腰帶喊“ 變身 ”將完成植裝。 變身之後你獲得了一個全身甲，它的屬性如下。\n\n注：在Orphnoch變身狀態下無法使用本物品，所以補充3D特性\n\nFaiz裝甲\n\n分類：輕甲\n\n盔甲基本屬性：盔甲防禦6/6\n\n盔甲特殊屬性：【防彈】【防能量武器】【三防】\n\n日神金屬 ：穿戴者獲得2點火焰抗力，一點物理傷害吸收\n\n光子血液：穿戴者的力量獲得2點器械加值，敏捷獲得2點器械加值。",
+          "note": null,
+          "prerequisite": null,
+          "produces": null,
+          "branch": "D級專屬道具"
+        },
+        {
+          "name": "手機插件",
+          "level": "D",
+          "price": "D+500",
+          "action": null,
+          "cost": null,
+          "dc": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "本質：特異本質\n\n分類：槍\n\n體積：1\n\nFaiz變身手機可轉換成光束槍Phone Blaster，分兩種光束射擊模式，『Sigle Mode』單發模式和『Burst Mode』連射模式。",
+          "effect": "以一個迅捷動作使手機變形，變爲一把手槍，數據如下。\n\nPhone Blaster\n\n本質：特異本質\n\n分類：手槍\n\n體積：1\n\n前提：需求力量2\n\n武器基本屬性：武器傷害5L，破甲2，基本射程100米，\n\n武器特殊屬性：【短點射】【長點射】【連射】【能量武器】【無限子彈】",
+          "note": null,
+          "prerequisite": "Faiz變身器",
+          "produces": null,
+          "branch": "D級專屬道具"
+        },
+        {
+          "name": "深紅電鑽",
+          "level": "D",
+          "price": "D+1000",
+          "action": null,
+          "cost": null,
+          "dc": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "本質：特異本質\n\n分類：裝置\n\n體積：1\n\n你獲得了一個手電筒一樣的物品，可以將它掛在腰帶上，安裝在對應位置後，按動手機『Enter』鍵進行能量填充，發動音效『Exceed Charge』後，便能使出相應的必殺技。",
+          "effect": "每場景一次，在faiz變身下才能發動，以一個整輪動作發動，將Faiz Pointer裝備在腿上，對自身移動範圍內的一個目標進行一次飛踢，進行肉搏檢定， 在這次攻擊中，你獲得8DP招式加值，並獲得【高速8】，並且這次攻擊最多將相當於天生武器傷害1/2的傷害值轉換爲惡性傷害。",
+          "note": null,
+          "prerequisite": "Faiz變身器",
+          "produces": null,
+          "branch": "D級專屬道具"
+        },
+        {
+          "name": "巨大沖擊",
+          "level": "C",
+          "price": "C+1000",
+          "action": null,
+          "cost": null,
+          "dc": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "分類：單手拳套\n\n體積：1\n\n你獲得了一個拳套，這個拳套也可以當作一個相機使用，可以將它掛在腰帶上，安裝在對應位置後，按動手機『Enter』鍵進行能量填充，發動音效『Exceed Charge』後，便能使出相應的必殺技。\n\n武器基本屬性： 提升單手天生武器傷害2L。\n\n武器特殊屬性：無",
+          "effect": "每場景一次，在faiz變身下才能發動，以一個整輪動作發動，將拳套安裝在手上，選擇移動範圍內的一個目標，使用穿戴拳套的天生武器進行一次近戰肉搏攻擊檢定，本次攻擊獲得B級接觸攻擊效果，造成成功數 的嚴重傷害與糾纏點數， 對方以強韌豁免糾纏點數 ，糾纏點數可以疊加。",
+          "note": null,
+          "prerequisite": "Faiz變身器",
+          "produces": null,
+          "branch": "C級專屬道具"
+        },
+        {
+          "name": "SB-555 W Faiz Axel",
+          "level": "C",
+          "price": "C+1000",
+          "action": null,
+          "cost": null,
+          "dc": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "分類：手錶\n\n體積：1\n\n裝備後Faiz的鎧甲展開露出核心，能瞬間提升變身者的速度和力量，開啓加速模式後，只要10秒鐘之內以平時的1000倍的速度完成想要做的事，以超音速的方式來秒殺敵人。",
+          "effect": "每場景一次，在faiz變身下才能發動，以一個迅捷動作發動，立刻獲得一個整輪動作，不過這個整輪動作只能用來發動SMART BRAIN 騎士系統中插件所帶的必殺技。這個能力不能刷新已經使用過的必殺技。",
+          "note": null,
+          "prerequisite": "Faiz變身器",
+          "produces": null,
+          "branch": "C級專屬道具"
+        },
+        {
+          "name": "機械天馬",
+          "level": "B",
+          "price": "B+2000",
+          "action": null,
+          "cost": null,
+          "dc": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "載具本質：特異本質\n\n載具類型：輕型載具\n\n體積：5 生命：15\n\n裝甲值：6 硬度：2\n\n速度：200米 加速度200米 靈活性：普通\n\n載員：體積小於等於6駕駛員1，此外可以再搭載1名體積小於等於6的乘員\n\n出力：5 機動：5\n\n火力支援：機械天馬可以以一個整輪動作變形稱爲一個戰鬥機器人，每輪可以使用一次火力壓制，視爲擁有三級火力手專長，武器屬性如下。\n\n武器基本屬性：武器傷害6L，破甲2\n\n武器特殊屬性：【擊退】【火力壓制】【無限子彈】\n\n機動天馬的手把可以抽出當作劍來使用，屬性如下。\n\nFaiz Edge\n\n本質：科技本質\n\n分類：長劍\n\n體積：2\n\n武器基本屬性：武器傷害6L，破甲3\n\n武器特殊屬性：【能量武器】\n\n赤刃斬：每場景一次，在faiz變身下才能發動，以一個整輪動作發動，對自身移動範圍內的一個目標進行一次近戰白刃攻擊，本次攻擊獲得【9加骰】【高速8】以及2點附加成功。",
+          "effect": null,
+          "note": null,
+          "prerequisite": null,
+          "produces": null,
+          "branch": "B級專屬道具"
+        },
+        {
+          "name": "SB-555 T Faiz Blaster",
+          "level": "A",
+          "price": "A+4000",
+          "action": null,
+          "cost": null,
+          "dc": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": "本質：特異本質\n\n分類：手提箱\n\n體積：3\n\n將變身手機插入“SB-555 T Faiz Blaster”，待系統回應發出“Awakening！”提示音後，再次鍵入變身代碼“ 555 ”啓動，變身爲“Faiz・2”。",
+          "effect": "在faiz變身的狀態下可以用一個整輪動作使用 “SB-555 T Faiz Blaster”變爲爆裂形態，全身甲的數據變爲如下。\n\nFaiz Blaster裝甲\n\n分類：輕甲\n\n盔甲基本屬性：盔甲防禦24/24\n\n盔甲特殊屬性：【防彈】【防能量武器】【三防】\n\n爆裂狀態：穿戴者力量獲得6點器械加值，敏捷獲得6點器械加值。\n\n超級防護：穿戴者獲得 2DR/-的傷害減免，在防禦上獲得12點掩蔽防禦。\n\n背部噴氣機：你獲得等於你基礎移動速度的飛行能力，機動性爲完美。\n\n大炮模式：以一個移動動作變換形態，“ SB-555 T Faiz Blaster ”變爲炮形態，持續一輪。屬性如下\n\n光子破壞炮\n\n分類：炮\n\n武器基本屬性：武器傷害16L，破甲12，基本射程200米\n\n武器特殊屬性：【炮擊】【能量武器】【無限子彈】\n\n光子破壞：本武器造成傷害爲火焰嚴重傷害。\n\n炮擊：炮擊範圍半徑爲10米。\n\n劍刃模式：以一個移動動作變換形態，“ SB-555 T Faiz Blaster ”變爲劍形態，持續一輪，屬性如下。\n\n光刃斬\n\n分類：長劍\n\n武器基本屬性：武器傷害16L，破甲6，【9加骰】\n\n武器特殊屬性：無\n\n切割：使用本武器造成的傷害中，有6點轉化爲惡性傷害。\n\n伸長：本武器的觸及變爲40米。",
+          "note": null,
+          "prerequisite": "Faiz變身器",
+          "produces": null,
+          "branch": "A級專屬道具"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

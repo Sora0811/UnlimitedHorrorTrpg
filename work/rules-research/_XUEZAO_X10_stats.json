@@ -1,0 +1,558 @@
+{
+  "bloodline_不死者": {
+    "blocks": 84,
+    "unused": [],
+    "summary_chars": 345,
+    "sections": [
+      {
+        "kind": "levels",
+        "title": "主體等級",
+        "n": 4
+      },
+      {
+        "kind": "features",
+        "title": "特性詳述",
+        "n": 11
+      },
+      {
+        "kind": "attachments",
+        "title": "附件",
+        "n": 1
+      }
+    ]
+  },
+  "bloodline_四季契約": {
+    "blocks": 502,
+    "unused": [],
+    "summary_chars": 0,
+    "sections": [
+      {
+        "kind": "skills",
+        "title": "暫春",
+        "n": 5
+      },
+      {
+        "kind": "skills",
+        "title": "永春",
+        "n": 5
+      },
+      {
+        "kind": "skills",
+        "title": "暫夏",
+        "n": 5
+      },
+      {
+        "kind": "skills",
+        "title": "永夏",
+        "n": 5
+      },
+      {
+        "kind": "skills",
+        "title": "暫秋",
+        "n": 5
+      },
+      {
+        "kind": "skills",
+        "title": "永秋",
+        "n": 5
+      },
+      {
+        "kind": "skills",
+        "title": "暫冬",
+        "n": 5
+      },
+      {
+        "kind": "skills",
+        "title": "永冬",
+        "n": 5
+      }
+    ]
+  },
+  "bloodline_種族契約": {
+    "blocks": 209,
+    "unused": [],
+    "summary_chars": 0,
+    "sections": [
+      {
+        "kind": "skills",
+        "title": "元素",
+        "n": 5
+      },
+      {
+        "kind": "skills",
+        "title": "虛榮",
+        "n": 5
+      },
+      {
+        "kind": "skills",
+        "title": "岩石",
+        "n": 5
+      }
+    ]
+  },
+  "bloodline_仙靈技能樹_總綱": {
+    "blocks": 44,
+    "unused": [],
+    "summary_chars": 0,
+    "sections": [
+      {
+        "kind": "prose",
+        "title": "特殊規則仙境",
+        "n": 0
+      },
+      {
+        "kind": "prose",
+        "title": "契約",
+        "n": 0
+      },
+      {
+        "kind": "prose",
+        "title": "教派",
+        "n": 0
+      }
+    ]
+  },
+  "bloodline_通用契約": {
+    "blocks": 328,
+    "unused": [],
+    "summary_chars": 0,
+    "sections": [
+      {
+        "kind": "skills",
+        "title": "夢境",
+        "n": 5
+      },
+      {
+        "kind": "skills",
+        "title": "歸路",
+        "n": 5
+      },
+      {
+        "kind": "skills",
+        "title": "煙塵",
+        "n": 5
+      },
+      {
+        "kind": "skills",
+        "title": "黑暗",
+        "n": 5
+      },
+      {
+        "kind": "skills",
+        "title": "鏡像",
+        "n": 5
+      }
+    ]
+  },
+  "bloodline_元素精靈": {
+    "blocks": 46,
+    "unused": [],
+    "summary_chars": 0,
+    "sections": [
+      {
+        "kind": "levels",
+        "title": "主體等級",
+        "n": 4
+      },
+      {
+        "kind": "features",
+        "title": "特性詳述",
+        "n": 23
+      }
+    ]
+  },
+  "bloodline_妖精仙子": {
+    "blocks": 41,
+    "unused": [],
+    "summary_chars": 0,
+    "sections": [
+      {
+        "kind": "levels",
+        "title": "主體等級",
+        "n": 4
+      },
+      {
+        "kind": "features",
+        "title": "特性詳述",
+        "n": 19
+      }
+    ]
+  },
+  "bloodline_歐葛饕餮": {
+    "blocks": 43,
+    "unused": [],
+    "summary_chars": 0,
+    "sections": [
+      {
+        "kind": "levels",
+        "title": "主體等級",
+        "n": 4
+      },
+      {
+        "kind": "features",
+        "title": "特性詳述",
+        "n": 21
+      }
+    ]
+  },
+  "bloodline_仙靈_總綱": {
+    "blocks": 18,
+    "unused": [],
+    "summary_chars": 408,
+    "sections": [
+      {
+        "kind": "levels",
+        "title": "主體等級",
+        "n": 1
+      },
+      {
+        "kind": "features",
+        "title": "特性詳述",
+        "n": 5
+      },
+      {
+        "kind": "prose",
+        "title": "分支",
+        "n": 0
+      }
+    ]
+  },
+  "bloodline_化龍祕術": {
+    "blocks": 36,
+    "unused": [],
+    "summary_chars": 40,
+    "sections": [
+      {
+        "kind": "levels",
+        "title": "主體等級",
+        "n": 4
+      },
+      {
+        "kind": "features",
+        "title": "特性詳述",
+        "n": 13
+      }
+    ]
+  },
+  "bloodline_喪屍": {
+    "blocks": 160,
+    "unused": [],
+    "summary_chars": 181,
+    "sections": [
+      {
+        "kind": "levels",
+        "title": "主體等級",
+        "n": 11
+      },
+      {
+        "kind": "features",
+        "title": "特性詳述",
+        "n": 41
+      },
+      {
+        "kind": "prose",
+        "title": "起源",
+        "n": 0
+      },
+      {
+        "kind": "prose",
+        "title": "C 級路線",
+        "n": 0
+      },
+      {
+        "kind": "prose",
+        "title": "B 級路線",
+        "n": 0
+      },
+      {
+        "kind": "prose",
+        "title": "A 級路線",
+        "n": 0
+      }
+    ]
+  },
+  "bloodline_噬血狂襲吸血鬼": {
+    "blocks": 352,
+    "unused": [],
+    "summary_chars": 484,
+    "sections": [
+      {
+        "kind": "levels",
+        "title": "主體等級",
+        "n": 5
+      },
+      {
+        "kind": "features",
+        "title": "特性詳述",
+        "n": 20
+      },
+      {
+        "kind": "skills",
+        "title": "D級噬血狂襲吸血鬼",
+        "n": 6
+      },
+      {
+        "kind": "skills",
+        "title": "C級噬血狂襲吸血鬼",
+        "n": 2
+      },
+      {
+        "kind": "skills",
+        "title": "B級噬血狂襲吸血鬼",
+        "n": 3
+      },
+      {
+        "kind": "skills",
+        "title": "D級噬血狂襲吸血鬼的眷獸技能樹",
+        "n": 10
+      },
+      {
+        "kind": "skills",
+        "title": "C級噬血狂襲吸血鬼的眷獸技能樹",
+        "n": 10
+      },
+      {
+        "kind": "skills",
+        "title": "B級噬血狂襲吸血鬼的眷獸技能樹",
+        "n": 9
+      },
+      {
+        "kind": "prose",
+        "title": "原典",
+        "n": 0
+      },
+      {
+        "kind": "prose",
+        "title": "特殊",
+        "n": 0
+      },
+      {
+        "kind": "prose",
+        "title": "血量",
+        "n": 0
+      },
+      {
+        "kind": "prose",
+        "title": "眷獸",
+        "n": 0
+      },
+      {
+        "kind": "prose",
+        "title": "技能樹",
+        "n": 0
+      },
+      {
+        "kind": "prose",
+        "title": "眷獸強化",
+        "n": 0
+      },
+      {
+        "kind": "prose",
+        "title": "D級噬血狂襲吸血鬼的眷獸技能樹（說明）",
+        "n": 0
+      }
+    ]
+  },
+  "bloodline_夜之君": {
+    "blocks": 278,
+    "unused": [],
+    "summary_chars": 169,
+    "sections": [
+      {
+        "kind": "levels",
+        "title": "主體等級",
+        "n": 5
+      },
+      {
+        "kind": "features",
+        "title": "特性詳述",
+        "n": 17
+      },
+      {
+        "kind": "skills",
+        "title": "蒼血半妖 C 級技能樹",
+        "n": 11
+      },
+      {
+        "kind": "skills",
+        "title": "蒼血半妖B級技能樹",
+        "n": 5
+      },
+      {
+        "kind": "attachments",
+        "title": "附件",
+        "n": 5
+      },
+      {
+        "kind": "prose",
+        "title": "蒼血半妖 C 級技能樹（說明）",
+        "n": 0
+      },
+      {
+        "kind": "prose",
+        "title": "蒼血半妖B級技能樹（說明）",
+        "n": 0
+      }
+    ]
+  },
+  "bloodline_乾枯大地": {
+    "blocks": 142,
+    "unused": [],
+    "summary_chars": 0,
+    "sections": [
+      {
+        "kind": "levels",
+        "title": "主體等級",
+        "n": 5
+      },
+      {
+        "kind": "features",
+        "title": "特性詳述",
+        "n": 13
+      },
+      {
+        "kind": "skills",
+        "title": "D 級乾枯大地技能樹",
+        "n": 1
+      },
+      {
+        "kind": "skills",
+        "title": "C 級乾枯大地技能樹",
+        "n": 2
+      },
+      {
+        "kind": "skills",
+        "title": "B 級乾枯大地技能樹",
+        "n": 1
+      },
+      {
+        "kind": "skills",
+        "title": "A 級乾枯大地技能樹",
+        "n": 2
+      }
+    ]
+  },
+  "bloodline_命運火焰": {
+    "blocks": 149,
+    "unused": [],
+    "summary_chars": 0,
+    "sections": [
+      {
+        "kind": "levels",
+        "title": "主體等級",
+        "n": 5
+      },
+      {
+        "kind": "features",
+        "title": "特性詳述",
+        "n": 13
+      },
+      {
+        "kind": "skills",
+        "title": "D 級",
+        "n": 1
+      },
+      {
+        "kind": "skills",
+        "title": "C 級",
+        "n": 2
+      },
+      {
+        "kind": "skills",
+        "title": "B 級",
+        "n": 2
+      },
+      {
+        "kind": "skills",
+        "title": "A 級",
+        "n": 2
+      }
+    ]
+  },
+  "bloodline_息吹暴風": {
+    "blocks": 149,
+    "unused": [],
+    "summary_chars": 0,
+    "sections": [
+      {
+        "kind": "levels",
+        "title": "主體等級",
+        "n": 5
+      },
+      {
+        "kind": "features",
+        "title": "特性詳述",
+        "n": 13
+      },
+      {
+        "kind": "skills",
+        "title": "D 級息吹暴風技能樹",
+        "n": 1
+      },
+      {
+        "kind": "skills",
+        "title": "C 級息吹暴風技能樹",
+        "n": 1
+      },
+      {
+        "kind": "skills",
+        "title": "B 級息吹暴風技能樹",
+        "n": 2
+      },
+      {
+        "kind": "skills",
+        "title": "A 級息吹暴風技能樹",
+        "n": 2
+      }
+    ]
+  },
+  "bloodline_天國神族_總綱": {
+    "blocks": 14,
+    "unused": [],
+    "summary_chars": 337,
+    "sections": [
+      {
+        "kind": "prose",
+        "title": "總述",
+        "n": 0
+      }
+    ]
+  },
+  "bloodline_荒狂電光": {
+    "blocks": 155,
+    "unused": [],
+    "summary_chars": 0,
+    "sections": [
+      {
+        "kind": "levels",
+        "title": "主體等級",
+        "n": 5
+      },
+      {
+        "kind": "features",
+        "title": "特性詳述",
+        "n": 13
+      },
+      {
+        "kind": "skills",
+        "title": "D 級",
+        "n": 2
+      },
+      {
+        "kind": "skills",
+        "title": "C 級",
+        "n": 2
+      },
+      {
+        "kind": "skills",
+        "title": "B 級",
+        "n": 2
+      },
+      {
+        "kind": "skills",
+        "title": "A 級",
+        "n": 1
+      }
+    ]
+  }
+}
