@@ -106,3 +106,9 @@
 - `BATCH-PROBLEMS-2026-12-27.md`（魔導書/修真/瞳術 問題總結）
 - `GAIZAO-PILOT-2026-12-27.md`、`_GAIZAO_PILOT_A_REVIEW.md`、`_GAIZAO_PILOT_B_REVIEW.md`
 - `_GAIZAO_GZ*_report.md`（進行中）
+
+## 更新（2026-12-28 晚）
+- **改造 178／178 已完成**（見 `GAIZAO-COMPLETE-2026-12-28.md`；C1 已結）。
+- **血統 216／216 已完成**（`BLOODLINE-COMPLETE-2026-12-28.md`；12 R2 覆核，37 確認錯誤修正；整修對齊 essence 18→null、ref 0）；新增血統灰色：(a) 87 extra features（原文有詳述未列 traits）、(b) 19 檔 essence null（原文無本質行）、(c) 大量 price null（原文無價格欄）、(d) placeholder feature text（無詳述 trait）、(e) writer build script 未同步 review 修正。
+- **技藝／能量池先行評估完成**：`EVAL-JIYI-NENGLIANGCHI-2026-12-28.md` — 技藝 209（僅 7 technique REG→無 REG 流程）、能量池 61（無 REG；待定 schema：levels＝能量池級價／skills＝額外用法／子頁是否獨立資源）。待你拍板後 pilot。
+- 全站現況：**655 JSON PASS**／items **10,896 卡**／samples **629**。

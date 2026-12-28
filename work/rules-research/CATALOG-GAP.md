@@ -294,3 +294,12 @@
 - **整修對齊**：essence 45 檔依目錄補（科技本質/特異本質/魔幻本質）＋美食細胞「特異 本質」正規化 1；gaizao 176 檔 ref=0、notes=[]、oncePrice 同步；全站 **439 JSON PASS**、改造 orphan 0、玩家 regex 0；items **7,407 卡**（特性 3,528／技能 3,394／附屬 459／子資源 26）；samples **413**。
 - 完成報告：`GAIZAO-COMPLETE-2026-12-28.md`；各批 `_GAIZAO_GZ*_report.md`／`_GAIZAO_R*_REVIEW.md`。
 - 下一步：剩 血統 216／技藝 209／物品 103／能量池 61／專長 10 → 狀態/改善表單/批次替換；既有問題清單 `OPEN-ISSUES-2026-12-27.md`。
+
+### 6.11 血統 216／216 完成＋整修對齊（2026-12-28 晚）
+
+- `data/bloodline/` 216 檔（id `bloodline_*`、type 血統）：一次性 23、人類 52、光明生物 14、非人類 73、黑暗生物 54；12 批 writers（X1–X12）＋12 位 R2 覆核（RX1–RX12）全數完成。
+- R2 確認錯誤 **37 處**全數最小修正（RX1 0、RX2 7、RX3 3、RX4 1、RX5 0、RX6 4、RX7 4、RX8 0、RX9 3、RX10 4、RX11 6、RX12 5；另 X1 接手者修 3 檔）；灰色取捨列各 review。
+- 對齊：18 檔把目錄分類當 essence → 改 null（原文無「本質：」行；共 19 檔 null）；ref 0、notes []、summary 字串；levels title 209 檔「主體等級」；7 檔總綱 prose-only。
+- 全站 **655 JSON PASS**；血統 orphan 0、玩家 regex 0、extra features 87（原文未列 traits，已披露）；items **10,896 卡**（特性 5,897／技能 4,461／附屬 512／子資源 26）；samples **629**。
+- 完成報告：`BLOODLINE-COMPLETE-2026-12-28.md`；技藝/能量池評估：`EVAL-JIYI-NENGLIANGCHI-2026-12-28.md`。
+- 下一步：技藝 pilot（止戈流、仙風雲體術、霸氣、心法抽樣）→ 全開；能量池先定 schema＋pilot（元氣、查克拉概述、精神力/魔力清單頁）。
