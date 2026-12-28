@@ -1,0 +1,428 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>封魔傳承 — UHTRPG 資源</title>
+<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "jiyi_封魔傳承", "type": "技藝", "name": "封魔傳承", "source": "資源/技藝/特殊招式/封魔傳承", "essence": null, "prerequisite": null, "oncePrice": null, "summary": "", "sections": [{"kind": "prose", "title": "封魔傳承", "text": "刀劍封魔錄中記載的三名封魔戰神所使用的戰鬥技巧，風格各異，威力不凡，但必須用非邪惡的東方能量驅動（妖力也可）選定後不可更改"}, {"kind": "prose", "title": "力士", "text": "力士的戰技以鋼強有力的徒手搏擊技爲主 , 以下所有技能的前提均要求你的徒手格鬥能造成嚴重傷害，所有要求快速前衝的能力，你至少要移動等於基本速度的一半距離"}, {"kind": "prose", "title": "遊俠", "text": "遊俠的戰技以迅猛凌厲的白刃攻殺爲主，你必須選擇一類冷兵器與其綁定，此外若技能中需要的傷害類型你不具備，你也無法使用該技能，（比如要求穿刺傷害，而你綁定的武器只能造成揮砍傷害。類推）"}, {"kind": "skills", "title": "技能", "items": [{"name": "十年霜刃", "level": "D", "price": "D+800", "branch": null, "action": null, "cost": null, "dc": null, "range": null, "area": null, "target": null, "duration": null, "text": "這個技巧是學習各流派技能的前提，你的格鬥 / 白刃 / 神祕等級 +1 ，最高 4 ，選定的能量池上限 +3 ，提升技能和能量上限提升的效果只能使用一次（提升的技能視你選擇的流派的而定，如果你同時學習了多個流派的戰技，你必須決定這個提升應用於哪個流派）當你擁有同一流派的兩個或更多戰技時，你所使用的該流派戰鬥技在對抗鑑定時會得到等於擁有的該流派戰技數目的加值，如果同一戰技有多次鑑定，比如力士的擒龍斷，你可以選擇把該加值用於第一次對抗，還是最終對抗。", "effect": null, "note": null, "prerequisite": null, "produces": null}, {"name": "伏虎式", "level": "C", "price": "C+2000", "branch": "力士", "action": null, "cost": "3", "dc": null, "range": null, "area": null, "target": null, "duration": null, "text": "快速前衝，擒住對手將其飛擲出去（若對手體積超過你 2 倍以上則不可用）", "effect": "發動一次衝鋒，以力量 + 格鬥對抗目標的力量 + 體積，若你的成功數高於對手，則可將其飛擲出去，距離爲每成功 1 米，對手受到等於其體積的嚴重傷害，並處在倒地狀態，且在之後 5 輪內，攻擊和防禦有減 3 懲罰", "note": null, "prerequisite": null, "produces": null}, {"name": "搏虎式", "level": "C", "price": "C+2000", "branch": "力士", "action": null, "cost": "3", "dc": null, "range": null, "area": null, "target": null, "duration": null, "text": "快速前衝，以包含衝力的一拳將對手擊退（若對手體積超過你 2 倍以上則不可用）", "effect": "發動一次衝鋒，並在衝鋒的終點對目標發起一次基本近戰攻擊，這次攻擊得到等於你體積的加值，若給對手造成的傷害大於其體魄，則對手被擊退等於兩者差值的距離，每點 2 米，並失去基於格擋的防禦和一個移動動作（若對手的行動順序比你前，則他失去下一輪的移動動作）", "note": null, "prerequisite": null, "produces": null}, {"name": "斬虎式", "level": "C", "price": "C+2000", "branch": "力士", "action": null, "cost": "3", "dc": null, "range": null, "area": null, "target": null, "duration": null, "text": "快速前衝，以不遜神兵的手刀一擊斬斷對手（若對手體積小於你體積的一半或超過你 3 倍以上則不可用）", "effect": "此招勢發動時，你的徒手傷害視爲揮砍神兵，發動一次衝鋒，並在衝鋒的終點對目標發起一次基本近戰攻擊，這次攻擊得到等於你的體積與對手體積的差值的士氣 DP ，（無論你比對手大，還是對手比你大，都可以得到該加值，若相同則只 +1 ）若給對手造成的傷害大於其體魄，則可將兩者的差值轉爲惡性傷害", "note": null, "prerequisite": null, "produces": null}, {"name": "蒼龍攪", "level": "B", "price": "B+3600", "branch": "力士", "action": null, "cost": "5", "dc": null, "range": null, "area": null, "target": null, "duration": null, "text": "於亂軍之中，擒住對手並以其爲武器橫掃周身之敵（若對手體積超過你 2 倍以上則不可用）", "effect": "以力量 + 體積對抗目標的力量 + 體積，若你勝出，則可將目標如同巨木一樣橫掃周身之敵，攻擊範圍：目標體積爲半徑，以你爲中心的大圓，你以基本攻擊 + 目標體積對抗範圍內所有敵人的 AC ，每傷害一個敵人，被當作武器的目標會受到一點嚴重傷害，這一招的最後，你將目標狠狠的拋出去，目標受到等於體積 2 倍的嚴重傷害，並被投擲到每傷害點 1 米的距離處", "note": null, "prerequisite": null, "produces": null}, {"name": "擒龍斷", "level": "CC", "price": "CC+2400", "branch": "力士", "action": null, "cost": "3", "dc": null, "range": null, "area": null, "target": null, "duration": null, "text": "快速前衝，擒住對手以肘與膝同時猛擊其要害，力道之大足以讓敵人骨斷筋折（若對手體積超過你 2 倍以上則不可用）", "effect": "快速前衝，以力量 + 體積對抗目標的力量 + 體積，若你勝出，可以用手肘與膝蓋向對手發起兩次攻擊，攻擊 DP 均爲力量 + 格鬥，捨去所有自動，並忽略對手閃避類型的防禦加值，這一招在傷害之餘可以將對手的兩點完好，衝擊或嚴重傷害直接轉爲惡性，若你造成的傷害大於對手的體魄 2 倍，對手失去下一輪", "note": null, "prerequisite": null, "produces": null}, {"name": "釋迦擲象", "level": "B", "price": "B+3600", "branch": "力士", "action": null, "cost": "5", "dc": null, "range": null, "area": null, "target": null, "duration": null, "text": "這一擊將力士的力量體現的淋漓竟至，快速前衝，擒住對手將其舉過頭頂回旋擲地（本技巧沒有體積限制，但 ST 可以根據需要來限制，比如一個類人生物不可以此技巧將戰列艦丟出去）", "effect": "快速前衝，並對目標發動一次基本近戰攻擊，若造成傷害，則可將目標抓起，舉過頭頂，以大回旋投擲出去，射程等於目標的體積 2 倍 +5 ，並在目標着地的同時引起驚人的氣浪，以着地點爲中心，被投擲者體積爲半徑的大圓內所有目標受到等於被投擲者體魄的範圍傷害，這一招結束後，被投擲出去的目標也會受到等於體積 2 倍的嚴重傷害，但他可以用體魄對抗，每個成功抵消一點，但至少造成一點傷害。", "note": null, "prerequisite": null, "produces": null}, {"name": "金剛重墜", "level": "C", "price": "C+2000", "branch": "力士", "action": null, "cost": "3", "dc": null, "range": null, "area": null, "target": null, "duration": null, "text": "聚力於一點，如金剛壓地，毫不動搖", "effect": "移動動作發動， 3 點能量持續 10 輪，當做任何需要體積的對抗時，你可以把等於原始體積值的體魄增加到體積上，這個效果可以跟你擁有的其他任何提升體積的能力疊加，在計算時，這個能力先於其他非永久提升體積的能力起效。此效果持續期間，你的移動速度減半，天防額外 +2 （可疊加），對抗範圍攻擊鑑定 -2 ，對抗任何能使你動搖的能力，鑑定 +2 ，衝鋒的距離也減半，因此，那些需要快速前衝的能力，你必須移動等於當前衝鋒速度的全部距離", "note": null, "prerequisite": null, "produces": null}, {"name": "羚羊掛角", "level": "A", "price": "A+6000", "branch": "遊俠", "action": null, "cost": "7", "dc": null, "range": null, "area": null, "target": null, "duration": null, "text": "身形變幻，出招迅速，如羚羊掛角，無跡可尋。", "effect": "全力攻擊發動，因此基礎防禦 -4 ，發起衝鋒，對一個目標發動一次基本近戰攻擊，若你這次的移動沒有超過沖鋒速度的一半，但至少 10 米，你可以選擇在攻擊目標後脫離並繼續移動一段後折返再度攻擊同一目標。這次移動的距離最少爲每白刃等級 2 米或者 10 米（取高）若你的速度還有剩餘，可以再度脫離，折反攻擊，你最多可折反的次數等於你的白刃等級，但從第一擊開始，到你招勢結束爲止，你所能移動的總距離，等於你的衝鋒距離，從第 2 次攻擊開始，你的每擊命中受到等於白刃等級 + 攻擊次數 +1 的懲罰（第 2 擊減白刃等級 +1+1 ，第 3 擊減白刃等級 +2+1 ，類推）且第 2 擊起，你的傷害上限失去關鍵屬性修正\n\n例：你的衝鋒速度爲 50 米，白刃 3 ，基本近戰攻擊 30 。 10 米處有一目標，你向其發起一次攻擊，之後，繼續前進 6 米，折返再度攻擊，此時，你已消耗了 10+6*2=22 米和一次追加攻擊次數，你還可以按此方式攻擊對手兩次，到你攻擊結束爲止，共消耗了 10+6*2*3=46 米，你的攻擊命中依次爲 30/30-5/30-6/30-7", "note": null, "prerequisite": null, "produces": null}, {"name": "乘風掃葉", "level": "BB", "price": "BB+4200", "branch": "遊俠", "action": null, "cost": "5", "dc": null, "range": null, "area": null, "target": null, "duration": null, "text": "揮出迅疾的風刃，亂敵陣腳，趁此間隙發起突襲", "effect": "標準動作發動，對你視野內的一個目標散射出等於你白刃等級數目的風刃，射程等於你的基本移動速度，威力如同武器基礎傷害 + 白刃等級，這些風刃無視物理護甲和天然防禦，若將對手命中，在傷害計算後，每個風刃只造成 1 點不可消解的衝擊傷害，但對手每因此受到一點傷害將措手不及一輪，持續的論數等於傷害數。此時，你可以趁勢向對手發起一次基本近戰攻擊，這次攻擊得到等於對手措手不及輪數的加值，若這一擊的傷害大於對手的體魄，則在造成傷害之餘，可將差值作爲對手的攻擊和防禦懲罰，持續的輪數等於對手措手不及輪數。", "note": null, "prerequisite": null, "produces": null}, {"name": "迴風拂柳", "level": "C", "price": "C+1200", "branch": "遊俠", "action": null, "cost": "0", "dc": null, "range": null, "area": null, "target": null, "duration": null, "text": null, "effect": "只能在對手攻擊你的瞬間發動，消耗一個反射動作，給予目標一次基本近戰攻擊，這次攻擊，目標視爲措手不及，若造成傷害，且超過對方的體魄，則將超過的部分轉爲惡性，這次傷害計算和對方攻擊你造成的傷害計算同時進行。沒有先後之分", "note": null, "prerequisite": null, "produces": null}, {"name": "雷霆震怒", "level": "A", "price": "A+6000", "branch": "遊俠", "action": null, "cost": "7", "dc": null, "range": null, "area": null, "target": null, "duration": null, "text": "化身幻影衝向敵人，以迅雷不及掩耳之勢給對手以致命的打擊，中此招死亡的敵人身體將在氣勁下支離破碎", "effect": "發動一次衝鋒全力攻擊，這次攻擊後的一輪內，你失去全部基於閃避的防禦，目標受到等於你敏捷數值的基礎防禦懲罰，這次懲罰可以讓防禦爲負，在計算傷害類型時，將所有傷害視爲純能量傷害，此後將造成的傷害對抗目標的體魄，若你勝出，則將每點差值直接轉爲惡性。\n\n若目標因此而死，他的身軀除了你這一擊造成的傷痕外，毫無其他痕跡，也沒有任何流血，但只要任何人或物品輕輕觸碰他，他將瞬間粉碎", "note": null, "prerequisite": null, "produces": null}, {"name": "風捲殘雲", "level": "B", "price": "B+3600", "branch": "遊俠", "action": null, "cost": "4", "dc": null, "range": null, "area": null, "target": null, "duration": null, "text": "你的身體離開地面，借風力飛旋身軀向前突進，中招者皆被拋向空中。", "effect": "發動一次衝鋒全力攻擊，這次攻擊可以把你擁有的與此係列技能綁定的能量等級增加到命中上，每等級 +2 ，（無支線等級除外，若你擁有多個同級的能量，比如劍修的多個 C 級境界，此類情況計算方法如下： C+2+C+1=2+1 ，類推）這招無法格擋，且在傷害之餘，可將造成的傷害對抗目標的體魄，若你勝出，目標被打至高空並急速墜落，你每勝出一點，目標將受到一點因墜落而帶來的不可減免的嚴重傷害，且在落地時處於倒地措手不及狀態。若你失敗，則目標僅僅被打至高空且在落地時處於倒地措手不及狀態。", "note": null, "prerequisite": null, "produces": null}, {"name": "鷹揚虎躍", "level": "BB", "price": "BB+4200", "branch": "遊俠", "action": null, "cost": "5", "dc": null, "range": null, "area": null, "target": null, "duration": null, "text": "如俯衝的雄鷹一樣迅捷，如下山的猛虎一樣有力，你高高躍起，重擊對手", "effect": "全力攻擊發動，因此基礎防禦 -4 ，射程等於你的運動數值米，當你對射程內的一個目標發起基本近戰攻擊時，以敏捷 + 運動對抗對手的敏捷 + 運動，若你勝出，則可減少對手等於差值的防禦自動，若你給對手造成傷害，以你的力量 + 白刃對抗對手的體魄 + 體積，你每勝出一點，可追加一點不可避免的嚴重傷害。這一擊結束後，你落在被攻擊目標的面前一格，若他背對你，則是背後一格", "note": null, "prerequisite": null, "produces": null}, {"name": "追雲逐電", "level": "A", "price": "A+6000", "branch": "遊俠", "action": null, "cost": "7", "dc": null, "range": null, "area": null, "target": null, "duration": null, "text": "你如同飛馳的閃電穿越戰場，耀眼的鋒刃划起陣陣血紅的漣漪", "effect": "全力攻擊發動，發動這一戰技則基於感知或敏捷的防禦減半，但每擊 DP+1 （不可疊加）持續到你下次行動爲止，羚羊掛角擴散版，運作規則如同羚羊掛角，但從第 2 擊開始，你在移動後必須更換攻擊目標，且第 1 擊起，傷害上限均爲關鍵屬性的一半 + 武器 *2 ，", "note": null, "prerequisite": null, "produces": null}]}], "notes": []}</script>
+<style>
+:root{--ink:#1c1916;--muted:#6b6258;--paper:#f7f1e5;--card:#fffdf7;--line:#d9cfbc;--accent:#8c2f21;--gold:#b8862b;--blue:#2f5d7c;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif TC","Source Han Serif TC","Songti TC","Microsoft JhengHei",serif;line-height:1.85;font-size:16.5px;background-image:radial-gradient(rgba(140,47,33,.03) 1px,transparent 1px);background-size:6px 6px}
+main{max-width:880px;margin:0 auto;padding:48px 28px 90px}
+header.kicker{letter-spacing:.35em;font-size:.78rem;color:var(--accent);text-transform:uppercase;margin-bottom:6px}
+h1{font-size:2.5rem;line-height:1.25;margin:0 0 10px;letter-spacing:.04em}
+h1::after{content:"";display:block;width:72px;height:3px;background:var(--accent);margin-top:14px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 6px;font-size:.92rem;color:var(--muted)}
+.meta b{color:var(--ink);font-weight:600;margin-right:6px}
+.summary{margin:18px 0 8px;padding:16px 20px;border-left:3px solid var(--gold);background:linear-gradient(90deg,rgba(184,134,43,.08),transparent 70%)}
+.summary p{margin:.45em 0}
+nav.toc{margin:26px 0 8px;font-size:.88rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 16px}
+nav.toc a{color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--line)}
+section.block{margin:46px 0 0}
+h2{font-size:1.45rem;letter-spacing:.08em;margin:0 0 16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h2::before{content:"◆";color:var(--accent);font-size:.7em;margin-right:10px;vertical-align:middle}
+.levels{display:flex;flex-direction:column;gap:14px}
+.level-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px 22px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.lv-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.lv-badge{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;padding:0 10px;border-radius:50%;background:var(--accent);color:#fff;font-size:1.05rem;letter-spacing:.02em;font-weight:700}
+.lv-label{font-size:1.12rem;font-weight:700;letter-spacing:.03em}
+.price{margin-left:auto;font-family:Georgia,"Times New Roman",serif;font-size:1rem;font-weight:700;color:var(--accent);background:#fbf1df;border:1px solid #e8d3a9;border-radius:999px;padding:2px 14px;white-space:nowrap}
+.lv-branch{font-size:.85rem;color:var(--muted);margin-top:4px}
+.marks{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
+.mark{font-size:.86rem;padding:2px 10px;border-radius:3px;background:#edf2f4;border:1px solid #cfdde3;color:var(--blue)}
+.mark.tree{background:#eef5ee;border-color:#cfdfcf;color:#3b5a38}
+ul.traits{margin:10px 0 2px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+ul.traits li{font-weight:600}
+.rank{display:inline-block;font-size:.74rem;font-weight:600;color:var(--accent);border:1px solid #dcb2a8;background:#fbeeea;border-radius:3px;padding:0 7px;margin-left:8px;vertical-align:1px}
+.special,.lv-text{margin:10px 0 0;font-size:.95rem}
+.features{display:flex;flex-direction:column;gap:16px}
+.feature h3{margin:0 0 6px;font-size:1.08rem;letter-spacing:.02em}
+.lv-mini{display:inline-block;font-size:.74rem;color:#fff;background:var(--accent);border-radius:3px;padding:0 7px;margin-right:8px;vertical-align:1px;font-weight:400}
+.ref{float:right;font-size:.74rem;color:#a59a8b;font-weight:400;font-family:Georgia,serif;letter-spacing:.02em}
+.ftext p{margin:.35em 0}
+.branch-h{margin:26px 0 6px;font-size:1.12rem;letter-spacing:.06em;color:var(--accent);border-left:4px solid var(--accent);padding-left:10px}
+.skill-lv{font-size:.82rem;letter-spacing:.25em;color:var(--muted);margin:16px 0 6px;border-bottom:1px dashed var(--line);padding-bottom:3px}
+.skills{display:flex;flex-direction:column;gap:10px}
+.skill{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px;padding:10px 16px}
+.skill h4{margin:0 0 4px;font-size:1.03rem;letter-spacing:.02em}
+.skill h4 .price{font-size:.82rem;padding:0 10px;margin-left:10px;vertical-align:1px}
+.smeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.84rem;color:var(--muted);margin:2px 0 4px}
+.smeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.skill p{margin:.3em 0;font-size:.95rem}
+.effect{margin:.2em 0}
+.snote{color:var(--muted);font-size:.86rem}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:.92rem}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f0e6d2;letter-spacing:.05em}
+.prose p{margin:.5em 0}
+footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+@media print{body{background:#fff}main{padding:0}.level-card,.skill,.feature{break-inside:avoid}}
+@media (max-width:620px){h1{font-size:2rem}main{padding:28px 16px 60px}.price{margin-left:0}}
+.trait-blocks{margin-top:12px;border-top:1px dashed var(--line);padding-top:8px;display:flex;flex-direction:column;gap:10px}
+.tb-name{font-weight:700;font-size:1.02rem;letter-spacing:.01em}
+.tb-text{margin-top:2px;font-size:.95rem}
+.tb-text p{margin:.3em 0}
+.copy{margin-left:auto;font-size:.78rem;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:4px;padding:3px 10px;font-family:inherit;line-height:1.6}
+.copy:hover{border-color:var(--accent);color:var(--accent)}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#1c1916;color:#fff;padding:8px 18px;border-radius:4px;font-size:.85rem;opacity:0;transition:opacity .2s;pointer-events:none;z-index:99}
+.toast.show{opacity:.92}
+@media print{.copy{display:none}}
+.parent-link{font-size:.85rem;color:var(--muted);margin:0 0 6px}
+.parent-link a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,47,33,.3)}
+.rel-pill{display:inline-block;font-size:.72rem;border:1px solid #dcb2a8;background:#fbeeea;color:var(--accent);border-radius:3px;padding:0 7px;margin-left:6px}
+.children{display:flex;flex-direction:column;gap:8px}
+.child-card{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px;padding:9px 14px;color:var(--ink);text-decoration:none}
+.child-card:hover{border-color:var(--accent);background:#fff}
+.child-name{font-weight:700;font-size:1.02rem}
+.child-go{margin-left:auto;font-size:.8rem;color:var(--muted)}
+.child-card .ref{float:none;margin-left:auto}
+.trait-children{margin-top:5px;font-size:.86rem}
+.trait-children a.child-link{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,47,33,.35);padding-bottom:1px}
+.trait-children a.child-link:hover{border-bottom-color:var(--accent)}
+.tb-choice p{margin:.28em 0}
+.tb-choice.chosen{background:#fbf1df;border-left:3px solid var(--gold);padding:4px 10px;border-radius:3px;margin-top:4px}
+.opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
+.opt-rule{font-size:.86rem;color:var(--muted);background:#fff;border-left:3px solid var(--line);padding:6px 12px;margin:0 0 10px}
+.opt-hint{font-size:.82rem;color:var(--muted);margin:0 0 6px}
+.opt-result{margin-top:10px}
+.opt-item{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 14px;margin:6px 0}
+.opt-item h4{margin:2px 0 4px;font-size:.95rem;color:var(--accent)}
+.opt-result .ob{margin:4px 0;font-size:.92rem}
+.opt-result .ob-key{display:inline-block;font-size:.78rem;background:#fff;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-right:6px;color:var(--muted)}
+.opt-result .ob p{display:inline;margin:0}
+.opt-result .ob p+p{display:block}
+.opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
+.opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
+.opt-choice:hover{border-color:var(--accent)}
+.opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
+.opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
+.opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.branch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px;font-size:.9rem}
+.bb-label{color:var(--muted)}
+.bb-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.bb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
+.skill-level-group{margin-bottom:8px}
+.branch-h.sub{font-size:.95rem;margin:8px 0 3px;color:var(--muted);border-bottom:none}
+.preview-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:20px}
+.preview-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
+.lvl-pre-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0 8px}
+.lvl-pre-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.lvl-pre-btn:hover{border-color:var(--accent);color:var(--accent)}
+.lvl-pre-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.pv-ver{margin:8px 0;padding:6px 10px;border-left:3px solid var(--line);background:var(--card);border-radius:4px}
+.pv-ver h4{margin:0 0 2px;font-size:.88rem;color:var(--muted)}
+.pv-tag{font-size:.76rem;margin-left:4px;font-weight:normal}
+.pv-ver.pv-current{border-left-color:var(--accent)}
+.pv-text p{margin:.3em 0}
+del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
+.pv-table{border-collapse:collapse;width:100%;font-size:.85rem;margin:4px 0 10px}
+.pv-table th,.pv-table td{border:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}
+.pv-table th{background:rgba(184,134,43,.12)}
+.options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
+.options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
+.tb-choice:empty{display:none}
+</style></head><body><main>
+<header><div class="kicker">技藝</div>
+<h1>封魔傳承</h1>
+</header>
+<nav class="toc"><a href="#s0">封魔傳承</a> <a href="#s1">力士</a> <a href="#s2">遊俠</a> <a href="#s3">技能</a></nav>
+<section id="s0" class="block"><h2>封魔傳承</h2><div class="prose"><p>刀劍封魔錄中記載的三名封魔戰神所使用的戰鬥技巧，風格各異，威力不凡，但必須用非邪惡的東方能量驅動（妖力也可）選定後不可更改</p></div></section>
+<section id="s1" class="block"><h2>力士</h2><div class="prose"><p>力士的戰技以鋼強有力的徒手搏擊技爲主 , 以下所有技能的前提均要求你的徒手格鬥能造成嚴重傷害，所有要求快速前衝的能力，你至少要移動等於基本速度的一半距離</p></div></section>
+<section id="s2" class="block"><h2>遊俠</h2><div class="prose"><p>遊俠的戰技以迅猛凌厲的白刃攻殺爲主，你必須選擇一類冷兵器與其綁定，此外若技能中需要的傷害類型你不具備，你也無法使用該技能，（比如要求穿刺傷害，而你綁定的武器只能造成揮砍傷害。類推）</p></div></section>
+<section id="s3" class="block"><h2>技能</h2>
+<div class="skill-branch" data-branch="">
+<div class="skill-lv">D</div>
+<div class="skills">
+<article class="skill" data-branch="">
+<h4>十年霜刃<span class="price">D+800</span></h4>
+<p>這個技巧是學習各流派技能的前提，你的格鬥 / 白刃 / 神祕等級 +1 ，最高 4 ，選定的能量池上限 +3 ，提升技能和能量上限提升的效果只能使用一次（提升的技能視你選擇的流派的而定，如果你同時學習了多個流派的戰技，你必須決定這個提升應用於哪個流派）當你擁有同一流派的兩個或更多戰技時，你所使用的該流派戰鬥技在對抗鑑定時會得到等於擁有的該流派戰技數目的加值，如果同一戰技有多次鑑定，比如力士的擒龍斷，你可以選擇把該加值用於第一次對抗，還是最終對抗。</p>
+</article>
+</div>
+</div>
+<div class="skill-branch" data-branch="力士">
+<h3 class="branch-h">力士</h3>
+<div class="skill-lv">C</div>
+<div class="skills">
+<article class="skill" data-branch="力士">
+<h4>伏虎式<span class="price">C+2000</span></h4>
+<div class="smeta"><span><b>消耗</b>3</span></div>
+<p>快速前衝，擒住對手將其飛擲出去（若對手體積超過你 2 倍以上則不可用）</p><div class="effect"><p>發動一次衝鋒，以力量 + 格鬥對抗目標的力量 + 體積，若你的成功數高於對手，則可將其飛擲出去，距離爲每成功 1 米，對手受到等於其體積的嚴重傷害，並處在倒地狀態，且在之後 5 輪內，攻擊和防禦有減 3 懲罰</p></div>
+</article>
+<article class="skill" data-branch="力士">
+<h4>搏虎式<span class="price">C+2000</span></h4>
+<div class="smeta"><span><b>消耗</b>3</span></div>
+<p>快速前衝，以包含衝力的一拳將對手擊退（若對手體積超過你 2 倍以上則不可用）</p><div class="effect"><p>發動一次衝鋒，並在衝鋒的終點對目標發起一次基本近戰攻擊，這次攻擊得到等於你體積的加值，若給對手造成的傷害大於其體魄，則對手被擊退等於兩者差值的距離，每點 2 米，並失去基於格擋的防禦和一個移動動作（若對手的行動順序比你前，則他失去下一輪的移動動作）</p></div>
+</article>
+<article class="skill" data-branch="力士">
+<h4>斬虎式<span class="price">C+2000</span></h4>
+<div class="smeta"><span><b>消耗</b>3</span></div>
+<p>快速前衝，以不遜神兵的手刀一擊斬斷對手（若對手體積小於你體積的一半或超過你 3 倍以上則不可用）</p><div class="effect"><p>此招勢發動時，你的徒手傷害視爲揮砍神兵，發動一次衝鋒，並在衝鋒的終點對目標發起一次基本近戰攻擊，這次攻擊得到等於你的體積與對手體積的差值的士氣 DP ，（無論你比對手大，還是對手比你大，都可以得到該加值，若相同則只 +1 ）若給對手造成的傷害大於其體魄，則可將兩者的差值轉爲惡性傷害</p></div>
+</article>
+<article class="skill" data-branch="力士">
+<h4>金剛重墜<span class="price">C+2000</span></h4>
+<div class="smeta"><span><b>消耗</b>3</span></div>
+<p>聚力於一點，如金剛壓地，毫不動搖</p><div class="effect"><p>移動動作發動， 3 點能量持續 10 輪，當做任何需要體積的對抗時，你可以把等於原始體積值的體魄增加到體積上，這個效果可以跟你擁有的其他任何提升體積的能力疊加，在計算時，這個能力先於其他非永久提升體積的能力起效。此效果持續期間，你的移動速度減半，天防額外 +2 （可疊加），對抗範圍攻擊鑑定 -2 ，對抗任何能使你動搖的能力，鑑定 +2 ，衝鋒的距離也減半，因此，那些需要快速前衝的能力，你必須移動等於當前衝鋒速度的全部距離</p></div>
+</article>
+</div>
+<div class="skill-lv">B</div>
+<div class="skills">
+<article class="skill" data-branch="力士">
+<h4>蒼龍攪<span class="price">B+3600</span></h4>
+<div class="smeta"><span><b>消耗</b>5</span></div>
+<p>於亂軍之中，擒住對手並以其爲武器橫掃周身之敵（若對手體積超過你 2 倍以上則不可用）</p><div class="effect"><p>以力量 + 體積對抗目標的力量 + 體積，若你勝出，則可將目標如同巨木一樣橫掃周身之敵，攻擊範圍：目標體積爲半徑，以你爲中心的大圓，你以基本攻擊 + 目標體積對抗範圍內所有敵人的 AC ，每傷害一個敵人，被當作武器的目標會受到一點嚴重傷害，這一招的最後，你將目標狠狠的拋出去，目標受到等於體積 2 倍的嚴重傷害，並被投擲到每傷害點 1 米的距離處</p></div>
+</article>
+<article class="skill" data-branch="力士">
+<h4>釋迦擲象<span class="price">B+3600</span></h4>
+<div class="smeta"><span><b>消耗</b>5</span></div>
+<p>這一擊將力士的力量體現的淋漓竟至，快速前衝，擒住對手將其舉過頭頂回旋擲地（本技巧沒有體積限制，但 ST 可以根據需要來限制，比如一個類人生物不可以此技巧將戰列艦丟出去）</p><div class="effect"><p>快速前衝，並對目標發動一次基本近戰攻擊，若造成傷害，則可將目標抓起，舉過頭頂，以大回旋投擲出去，射程等於目標的體積 2 倍 +5 ，並在目標着地的同時引起驚人的氣浪，以着地點爲中心，被投擲者體積爲半徑的大圓內所有目標受到等於被投擲者體魄的範圍傷害，這一招結束後，被投擲出去的目標也會受到等於體積 2 倍的嚴重傷害，但他可以用體魄對抗，每個成功抵消一點，但至少造成一點傷害。</p></div>
+</article>
+</div>
+<div class="skill-lv">CC</div>
+<div class="skills">
+<article class="skill" data-branch="力士">
+<h4>擒龍斷<span class="price">CC+2400</span></h4>
+<div class="smeta"><span><b>消耗</b>3</span></div>
+<p>快速前衝，擒住對手以肘與膝同時猛擊其要害，力道之大足以讓敵人骨斷筋折（若對手體積超過你 2 倍以上則不可用）</p><div class="effect"><p>快速前衝，以力量 + 體積對抗目標的力量 + 體積，若你勝出，可以用手肘與膝蓋向對手發起兩次攻擊，攻擊 DP 均爲力量 + 格鬥，捨去所有自動，並忽略對手閃避類型的防禦加值，這一招在傷害之餘可以將對手的兩點完好，衝擊或嚴重傷害直接轉爲惡性，若你造成的傷害大於對手的體魄 2 倍，對手失去下一輪</p></div>
+</article>
+</div>
+</div>
+<div class="skill-branch" data-branch="遊俠">
+<h3 class="branch-h">遊俠</h3>
+<div class="skill-lv">A</div>
+<div class="skills">
+<article class="skill" data-branch="遊俠">
+<h4>羚羊掛角<span class="price">A+6000</span></h4>
+<div class="smeta"><span><b>消耗</b>7</span></div>
+<p>身形變幻，出招迅速，如羚羊掛角，無跡可尋。</p><div class="effect"><p>全力攻擊發動，因此基礎防禦 -4 ，發起衝鋒，對一個目標發動一次基本近戰攻擊，若你這次的移動沒有超過沖鋒速度的一半，但至少 10 米，你可以選擇在攻擊目標後脫離並繼續移動一段後折返再度攻擊同一目標。這次移動的距離最少爲每白刃等級 2 米或者 10 米（取高）若你的速度還有剩餘，可以再度脫離，折反攻擊，你最多可折反的次數等於你的白刃等級，但從第一擊開始，到你招勢結束爲止，你所能移動的總距離，等於你的衝鋒距離，從第 2 次攻擊開始，你的每擊命中受到等於白刃等級 + 攻擊次數 +1 的懲罰（第 2 擊減白刃等級 +1+1 ，第 3 擊減白刃等級 +2+1 ，類推）且第 2 擊起，你的傷害上限失去關鍵屬性修正</p><p>例：你的衝鋒速度爲 50 米，白刃 3 ，基本近戰攻擊 30 。 10 米處有一目標，你向其發起一次攻擊，之後，繼續前進 6 米，折返再度攻擊，此時，你已消耗了 10+6*2=22 米和一次追加攻擊次數，你還可以按此方式攻擊對手兩次，到你攻擊結束爲止，共消耗了 10+6*2*3=46 米，你的攻擊命中依次爲 30/30-5/30-6/30-7</p></div>
+</article>
+<article class="skill" data-branch="遊俠">
+<h4>雷霆震怒<span class="price">A+6000</span></h4>
+<div class="smeta"><span><b>消耗</b>7</span></div>
+<p>化身幻影衝向敵人，以迅雷不及掩耳之勢給對手以致命的打擊，中此招死亡的敵人身體將在氣勁下支離破碎</p><div class="effect"><p>發動一次衝鋒全力攻擊，這次攻擊後的一輪內，你失去全部基於閃避的防禦，目標受到等於你敏捷數值的基礎防禦懲罰，這次懲罰可以讓防禦爲負，在計算傷害類型時，將所有傷害視爲純能量傷害，此後將造成的傷害對抗目標的體魄，若你勝出，則將每點差值直接轉爲惡性。</p><p>若目標因此而死，他的身軀除了你這一擊造成的傷痕外，毫無其他痕跡，也沒有任何流血，但只要任何人或物品輕輕觸碰他，他將瞬間粉碎</p></div>
+</article>
+<article class="skill" data-branch="遊俠">
+<h4>追雲逐電<span class="price">A+6000</span></h4>
+<div class="smeta"><span><b>消耗</b>7</span></div>
+<p>你如同飛馳的閃電穿越戰場，耀眼的鋒刃划起陣陣血紅的漣漪</p><div class="effect"><p>全力攻擊發動，發動這一戰技則基於感知或敏捷的防禦減半，但每擊 DP+1 （不可疊加）持續到你下次行動爲止，羚羊掛角擴散版，運作規則如同羚羊掛角，但從第 2 擊開始，你在移動後必須更換攻擊目標，且第 1 擊起，傷害上限均爲關鍵屬性的一半 + 武器 *2 ，</p></div>
+</article>
+</div>
+<div class="skill-lv">BB</div>
+<div class="skills">
+<article class="skill" data-branch="遊俠">
+<h4>乘風掃葉<span class="price">BB+4200</span></h4>
+<div class="smeta"><span><b>消耗</b>5</span></div>
+<p>揮出迅疾的風刃，亂敵陣腳，趁此間隙發起突襲</p><div class="effect"><p>標準動作發動，對你視野內的一個目標散射出等於你白刃等級數目的風刃，射程等於你的基本移動速度，威力如同武器基礎傷害 + 白刃等級，這些風刃無視物理護甲和天然防禦，若將對手命中，在傷害計算後，每個風刃只造成 1 點不可消解的衝擊傷害，但對手每因此受到一點傷害將措手不及一輪，持續的論數等於傷害數。此時，你可以趁勢向對手發起一次基本近戰攻擊，這次攻擊得到等於對手措手不及輪數的加值，若這一擊的傷害大於對手的體魄，則在造成傷害之餘，可將差值作爲對手的攻擊和防禦懲罰，持續的輪數等於對手措手不及輪數。</p></div>
+</article>
+<article class="skill" data-branch="遊俠">
+<h4>鷹揚虎躍<span class="price">BB+4200</span></h4>
+<div class="smeta"><span><b>消耗</b>5</span></div>
+<p>如俯衝的雄鷹一樣迅捷，如下山的猛虎一樣有力，你高高躍起，重擊對手</p><div class="effect"><p>全力攻擊發動，因此基礎防禦 -4 ，射程等於你的運動數值米，當你對射程內的一個目標發起基本近戰攻擊時，以敏捷 + 運動對抗對手的敏捷 + 運動，若你勝出，則可減少對手等於差值的防禦自動，若你給對手造成傷害，以你的力量 + 白刃對抗對手的體魄 + 體積，你每勝出一點，可追加一點不可避免的嚴重傷害。這一擊結束後，你落在被攻擊目標的面前一格，若他背對你，則是背後一格</p></div>
+</article>
+</div>
+<div class="skill-lv">C</div>
+<div class="skills">
+<article class="skill" data-branch="遊俠">
+<h4>迴風拂柳<span class="price">C+1200</span></h4>
+<div class="smeta"><span><b>消耗</b>0</span></div>
+<div class="effect"><p>只能在對手攻擊你的瞬間發動，消耗一個反射動作，給予目標一次基本近戰攻擊，這次攻擊，目標視爲措手不及，若造成傷害，且超過對方的體魄，則將超過的部分轉爲惡性，這次傷害計算和對方攻擊你造成的傷害計算同時進行。沒有先後之分</p></div>
+</article>
+</div>
+<div class="skill-lv">B</div>
+<div class="skills">
+<article class="skill" data-branch="遊俠">
+<h4>風捲殘雲<span class="price">B+3600</span></h4>
+<div class="smeta"><span><b>消耗</b>4</span></div>
+<p>你的身體離開地面，借風力飛旋身軀向前突進，中招者皆被拋向空中。</p><div class="effect"><p>發動一次衝鋒全力攻擊，這次攻擊可以把你擁有的與此係列技能綁定的能量等級增加到命中上，每等級 +2 ，（無支線等級除外，若你擁有多個同級的能量，比如劍修的多個 C 級境界，此類情況計算方法如下： C+2+C+1=2+1 ，類推）這招無法格擋，且在傷害之餘，可將造成的傷害對抗目標的體魄，若你勝出，目標被打至高空並急速墜落，你每勝出一點，目標將受到一點因墜落而帶來的不可減免的嚴重傷害，且在落地時處於倒地措手不及狀態。若你失敗，則目標僅僅被打至高空且在落地時處於倒地措手不及狀態。</p></div>
+</article>
+</div>
+</div>
+</section>
+<footer><span>來源：資源/技藝/特殊招式/封魔傳承</span><span>UHTRPG 資源資料 v1</span></footer>
+</main><div id="toast" class="toast"></div>
+<script>
+function copyCard(btn){
+  var card = btn.closest('.level-card');
+  var clone = card.cloneNode(true);
+  clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+  var text = clone.innerText.replace(/\n{3,}/g, '\n\n').trim();
+  function done(){ var t = document.getElementById('toast'); if(!t) return; t.textContent = '已複製本級內容'; t.classList.add('show'); setTimeout(function(){ t.classList.remove('show'); }, 1400); }
+  function fallback(){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(e) {} document.body.removeChild(ta); }
+  if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
+}
+</script>
+<script>
+(function(){
+  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
+  var OPT = null;
+  RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
+  function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  var BRANCH_SCHOOLS = {};
+  RES.sections.forEach(function(s){
+    if (s.kind === 'levels') (s.rows || []).forEach(function(r){
+      if (r.branch && r.schools && r.schools.length) BRANCH_SCHOOLS[r.branch] = r.schools;
+    });
+  });
+  window.setBranch = function(b){
+    document.querySelectorAll('.level-card').forEach(function(card){
+      var b0 = card.getAttribute('data-branch') || '';
+      card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
+    });
+    if (Object.keys(BRANCH_SCHOOLS).length) {
+      document.querySelectorAll('.skill-branch').forEach(function(w){
+        var br = w.getAttribute('data-branch') || '';
+        var allowed = b ? BRANCH_SCHOOLS[b] : null;
+        if (!allowed) { w.style.display = ''; }
+        else { w.style.display = (br === '' || br === '共通' || allowed.indexOf(br) >= 0) ? '' : 'none'; }
+      });
+      document.querySelectorAll('.skill-level-group').forEach(function(g){
+        var vis = Array.prototype.some.call(g.querySelectorAll('.skill-branch'), function(w){ return w.style.display !== 'none'; });
+        g.style.display = vis ? '' : 'none';
+      });
+    }
+    document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
+    var st = document.getElementById('branch-status');
+    if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
+  };
+  if (!OPT) return;
+  window.applyChoice = function(){
+    var ids = [];
+    document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
+    var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    var targets = OPT.traits || ['呼吸法'];
+    document.querySelectorAll('.tb-choice').forEach(function(el){
+      if (targets.indexOf(el.getAttribute('data-trait')) < 0) return;
+      var lv = el.getAttribute('data-choice-level');
+      if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
+      else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }
+    });
+    document.querySelectorAll('.skill-branch').forEach(function(w){
+      var br = w.getAttribute('data-branch') || '';
+      if (!styles.length || br === '' || br === '共通') { w.style.display = ''; }
+      else { w.style.display = styles.some(function(o){ return o.name === br; }) ? '' : 'none'; }
+    });
+    var res = document.getElementById('opt-result');
+    if (res) {
+      var show = styles.length ? styles : OPT.options;
+      res.innerHTML = show.map(function(o){
+        var bh = Object.keys(o.benefits || {}).map(function(k){
+          return '<div class="ob"><span class="ob-key">' + escHtml(k) + '</span>' + pHtml(o.benefits[k] || '') + '</div>';
+        }).join('');
+        return '<div class="opt-item"><h4>' + escHtml(o.name) + '</h4>' + bh + '</div>';
+      }).join('');
+    }
+    var st = document.getElementById('opt-status');
+    if (st) st.textContent = styles.length ? ('目前顯示：' + styles.map(function(o){ return o.name; }).join('、') + '（已選 ' + styles.length + ' 種；僅預覽，不代表規則並存）') : '目前顯示：全部（自由預覽）';
+  };
+  window.clearChoice = function(){
+    document.querySelectorAll('input[name="uhtrpg-option"]').forEach(function(cb){ cb.checked = false; });
+    window.applyChoice();
+  };
+  window.applyChoice();
+})();
+</script>
+<script>
+(function(){
+  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
+  var CFG = RES.level_preview;
+  if (!CFG) return;
+  var LEVELS = CFG.levels || ['D','C','B','A','AA','S'];
+  var CUR = LEVELS[0] || '';
+  function ix(l){ var i = LEVELS.indexOf(l); return i < 0 ? 99 : i; }
+  function eh(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function para(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + eh(x) + '</p>'; }).join(''); }
+  function strikePara(t, list){
+    var out = eh(t);
+    (list || []).forEach(function(s){
+      var e = eh(s);
+      if (e && out.indexOf(e) >= 0) out = out.split(e).join('<del>' + e + '</del>');
+    });
+    return out;
+  }
+  function allFeats(){
+    var a = [];
+    (RES.sections || []).forEach(function(s){ if (s.kind === 'features') a = a.concat(s.items || []); });
+    return a;
+  }
+  function renderTraits(lv){
+    var maxIx = ix(lv);
+    var fs = allFeats().filter(function(f){ return ix(f.level) <= maxIx; });
+    var order = []; var groups = {};
+    fs.forEach(function(f){
+      var nm = f.name || '';
+      var base = nm.replace(/^提升[-—–－]\s*/, '');
+      if (!groups[base]) { groups[base] = []; order.push(base); }
+      groups[base].push(f);
+    });
+    var html = [];
+    order.forEach(function(base){
+      var vs = groups[base].sort(function(a,b){ return ix(a.level) - ix(b.level); });
+      var isChain = vs.length > 1 && vs.some(function(f){ return /^提升[-—–－]/.test(f.name || ''); });
+      if (isChain) {
+        vs.forEach(function(f, i){
+          var later = vs.slice(i + 1);
+          var strikes = [];
+          later.forEach(function(g){ (g.replaces || []).forEach(function(x){ strikes.push(x); }); });
+          var cur = (i === vs.length - 1);
+          var ps = String(f.text || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + strikePara(x, strikes) + '</p>'; }).join('');
+          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '<span class="pv-tag">' + (cur ? '（現行）' : '（舊版）') + '</span></h4><div class="pv-text">' + ps + '</div></div>');
+        });
+      } else {
+        var f = vs[vs.length - 1];
+        html.push('<div class="pv-ver pv-current"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '</h4><div class="pv-text">' + para(f.text) + '</div></div>');
+      }
+    });
+    return html.join('');
+  }
+  function renderMatrix(lv){
+    var html = [];
+    var mat = null;
+    (RES.sections || []).forEach(function(s){ if (s.kind === 'matrix' && s.headers && String(s.headers[0]).indexOf('等級') >= 0 && !mat) mat = s; });
+    if (mat) {
+      var row = null;
+      (mat.rows || []).forEach(function(r){ if (String(r[0]) === String(lv)) row = r; });
+      if (row) {
+        html.push('<table class="pv-table"><thead><tr>' + mat.headers.map(function(h){ return '<th>' + eh(h) + '</th>'; }).join('') + '</tr></thead><tbody><tr>' + row.map(function(c){ return '<td>' + eh(c) + '</td>'; }).join('') + '</tr></tbody></table>');
+      }
+    }
+    (RES.sections || []).forEach(function(s){
+      if (s.kind !== 'levels') return;
+      (s.rows || []).forEach(function(r){
+        if (r.text && ix(r.level) <= ix(lv) && ix(r.level) < 99) {
+          html.push('<div class="pv-ver pv-current"><h4>' + eh((r.label || r.level) + '') + '</h4><div class="pv-text">' + para(r.text) + '</div></div>');
+        }
+      });
+    });
+    return html.join('');
+  }
+  window.showLevel = function(lv){
+    if (LEVELS.indexOf(lv) < 0) return;
+    CUR = lv;
+    var body = document.getElementById('lvl-pre-body');
+    body.innerHTML = ((CFG.mode || 'traits') === 'matrix') ? renderMatrix(lv) : renderTraits(lv);
+    document.querySelectorAll('.lvl-pre-btn').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-level') === lv); });
+    var st = document.getElementById('lvl-pre-status');
+    if (st) st.textContent = '目前檢視：' + lv + ' 級（列出本級以上已取得的內容；紅色刪除線為已被替換的舊句段）';
+  };
+  window.copyPreview = function(){
+    var body = document.getElementById('lvl-pre-body');
+    if (!body) return;
+    var clone = body.cloneNode(true);
+    clone.querySelectorAll('del').forEach(function(d){ d.parentNode.removeChild(d); });
+    clone.querySelectorAll('.pv-tag').forEach(function(d){ d.parentNode.removeChild(d); });
+    clone.style.position = 'absolute'; clone.style.left = '-9999px'; clone.style.top = '0';
+    document.body.appendChild(clone);
+    var text = (clone.innerText || clone.textContent || '').replace(/\n{3,}/g, '\n\n').trim();
+    document.body.removeChild(clone);
+    var pre = (RES.name || '') + '（' + CUR + ' 級）\n\n';
+    text = pre + text;
+    function done(){ var st = document.getElementById('lvl-pre-status'); if (st) st.textContent = '已複製 ' + CUR + ' 級（' + text.length + ' 字）'; }
+    function fallback(){ var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch(e){} document.body.removeChild(ta); done(); }
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
+  };
+  window.showLevel(CUR);
+})();
+</script>
+</body></html>

@@ -1,0 +1,38 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "jiyi_無名輕功",
+  "type": "技藝",
+  "name": "無名輕功",
+  "source": "資源/技藝/身法/無名輕功",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": "DD+1000",
+  "summary": "",
+  "sections": [
+    {
+      "kind": "skills",
+      "title": "技能",
+      "items": [
+        {
+          "name": "無名輕功",
+          "level": "DD",
+          "price": "DD+1000",
+          "branch": null,
+          "action": "自由動作",
+          "cost": null,
+          "dc": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": "以初級內功使用，可獲得基礎移動速度 +20米 ，以中級內功使用，基礎移動速度+40米，以高級內功使用，基礎移動速度+6 0米 ，持續時間爲耗內力點數 / 輪",
+          "note": null,
+          "prerequisite": null,
+          "produces": null
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

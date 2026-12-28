@@ -303,3 +303,13 @@
 - 全站 **655 JSON PASS**；血統 orphan 0、玩家 regex 0、extra features 87（原文未列 traits，已披露）；items **10,896 卡**（特性 5,897／技能 4,461／附屬 512／子資源 26）；samples **629**。
 - 完成報告：`BLOODLINE-COMPLETE-2026-12-28.md`；技藝/能量池評估：`EVAL-JIYI-NENGLIANGCHI-2026-12-28.md`。
 - 下一步：技藝 pilot（止戈流、仙風雲體術、霸氣、心法抽樣）→ 全開；能量池先定 schema＋pilot（元氣、查克拉概述、精神力/魔力清單頁）。
+
+### 6.12 技藝 209／209 完成＋R2>R3＋整修對齊＋整體檢查（2026-12-29 凌晨）
+
+- `data/jiyi/` **209 檔**（id `jiyi_*`、type 技藝）：17 目錄；12 批 writers（J1–J12，報告 `_JIYI_J*_report.md`）；原文 blocks 權威＋parse_strays（21 段游離）全收。
+- R2 **12 位**覆核全完成（RX→RJ1–RJ12）：確認錯誤 **16 處（12 檔）**全數最小修正（RJ1 0、RJ2 1、RJ3 1、RJ4 3、RJ5 1、RJ6 0、RJ7 1、RJ8 6、RJ9 2、RJ10 1、RJ11 0、RJ12 0）；灰色取捨列報告。
+- R3 **4 位**第三輪覆核（R3-1 J1–J3 55、R3-2 J4–J6 52、R3-3 J7–J9 50、R3-4 J10–J12 52）→ **209/209 PASS**、R2 修正逐項驗證通過、新確認錯誤 **0**。
+- 整修對齊：levels title 2 檔（通感「定價」→主體等級、飛燕劍「飛燕劍等級」→主體等級）→ 52 檔全「主體等級」；essence 174 null（原文無本質行）／特異 22／魔幻 13；ref 0、notes []、summary 151 text/58 ""、oncePrice 75/134 null；top-level 11 鍵齊。
+- 主線最終：全站 **864 JSON PASS**（title 170／child 26／grimoire 20／xiuzhen 17／doujutsu 30／gaizao 176／bloodline 216／jiyi 209）；技藝 orphan 0、玩家 regex 0、extra features 3；items **12,122 卡**（特性 5,926／技能 5,644／附屬 526／子資源 26）；samples **838**。
+- 完成報告：`JIYI-COMPLETE-2026-12-29.md`。
+- 下一步／未開：能量池 61（待你拍板 schema 方案 A/B＋子頁是否獨立 → pilot）、物品 103、專長 10、狀態/改善表單/批次替換。

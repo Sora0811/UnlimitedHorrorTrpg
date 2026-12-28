@@ -112,3 +112,9 @@
 - **血統 216／216 已完成**（`BLOODLINE-COMPLETE-2026-12-28.md`；12 R2 覆核，37 確認錯誤修正；整修對齊 essence 18→null、ref 0）；新增血統灰色：(a) 87 extra features（原文有詳述未列 traits）、(b) 19 檔 essence null（原文無本質行）、(c) 大量 price null（原文無價格欄）、(d) placeholder feature text（無詳述 trait）、(e) writer build script 未同步 review 修正。
 - **技藝／能量池先行評估完成**：`EVAL-JIYI-NENGLIANGCHI-2026-12-28.md` — 技藝 209（僅 7 technique REG→無 REG 流程）、能量池 61（無 REG；待定 schema：levels＝能量池級價／skills＝額外用法／子頁是否獨立資源）。待你拍板後 pilot。
 - 全站現況：**655 JSON PASS**／items **10,896 卡**／samples **629**。
+
+## 更新（2026-12-29 凌晨）
+- **技藝 209／209 完成**（`JIYI-COMPLETE-2026-12-29.md`）：12 writers＋12 R2（確認錯誤 16 處／12 檔全修）＋4 位 R3（209/209 PASS、R2 修正驗證通過、新錯誤 0）＋整修對齊（levels title 2 檔正規化）＋整體檢查。
+- 技藝灰色（列各 R2/R3 報告）：原文矛盾照錄（CQC 1000 分 vs 6 XP、飛燕增幅上限、霸刀二 vs 三、真釋迦價格/前提倒掛、海虎 C/B 無名、劍道 CD/BC/AB 價、元素論 等級 S/價 SS+20000、五極 SSSSS/S+20000、雷電「２１ＸＰ進化」等）；兩儀式系列價 vs 每招價；仙風雲體術 REG §7 待裁定；writer build script 未同步 R2 修正（重跑會覆蓋）。
+- **全站現況：864 JSON PASS／items 12,122 卡（特性 5,926／技能 5,644／附屬 526／子資源 26）／samples 838**。
+- 下一步：能量池 61 待你拍板 schema（方案 A：levels＝能量池級價＋skills＝額外用法＋子頁 branch 併入或獨立；方案 B：整頁 prose+skills 不造 levels）＋pilot；物品 103、專長 10、狀態/改善表單/批次替換。

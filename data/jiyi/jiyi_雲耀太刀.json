@@ -1,0 +1,38 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "jiyi_雲耀太刀",
+  "type": "技藝",
+  "name": "雲耀太刀",
+  "source": "資源/技藝/重武器/雲耀太刀",
+  "essence": null,
+  "prerequisite": "雙手持握體積不小於你自身體積 -2 的武器",
+  "oncePrice": "CC+3000",
+  "summary": "“沒有我斬艦刀斬不斷的東西！”\n\n曾伽 - 宗博魯特之成名絕技，以一刀兩斷聞名於世，是瞬間以一招唐竹將對手從頭到腳一刀兩斷的超級劍技。",
+  "sections": [
+    {
+      "kind": "skills",
+      "title": "技能",
+      "items": [
+        {
+          "name": "雲耀の太刀",
+          "level": null,
+          "price": "CC+3000",
+          "branch": null,
+          "action": null,
+          "cost": null,
+          "dc": null,
+          "range": null,
+          "area": null,
+          "target": null,
+          "duration": null,
+          "text": null,
+          "effect": "這是一個招式，你可以在衝鋒和全力時使用本招式。\n\n使用時，攻擊獲得 +3 招式加值和 +3 速度加值，攻擊任何體積比武器大的目標，再忽略武器體積的硬度。攻擊比體積小的目標時，忽略武器體積的格擋防禦。",
+          "note": null,
+          "prerequisite": null,
+          "produces": null
+        }
+      ]
+    }
+  ],
+  "notes": []
+}
