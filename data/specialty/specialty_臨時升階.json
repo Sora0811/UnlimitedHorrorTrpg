@@ -1,0 +1,21 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_臨時升階",
+  "type": "專長",
+  "name": "臨時升階",
+  "source": "資源/專長/超魔專長",
+  "category": "超魔專長",
+  "subcategory": "一階",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "你可以臨時強行提升你的低級法術的階級。施法時，你增加 5 點魔力消耗，你的法術的威力值提升至下個等級的威力值，除此之外不會有任何改變 .施法者 在 C 級以下時無法使用。"
+    }
+  ],
+  "notes": []
+}

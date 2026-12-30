@@ -1,0 +1,52 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_賽車手",
+  "type": "專長",
+  "name": "賽車手",
+  "source": "資源/專長/生理系專長",
+  "category": "一般專長",
+  "subcategory": "生理系",
+  "essence": null,
+  "prerequisite": "需求敏捷 3 ，駕駛技能 2",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "1",
+          "label": "1 級：極速漂移",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "華麗的駕駛技巧。\n\n人物進行駕駛技能相關檢定時獲得等同於本專長等級的專長加值。"
+        },
+        {
+          "level": "2",
+          "label": "2 級：直道飛馳",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "喫我的尾氣去吧！\n\n如果人物駕駛載具進行了一次直線移動，則在該次移動中人物可以使載具額外直線移動 10 米，這可以突破載具原本的速度上限，但不記入載具本身的速度中。"
+        },
+        {
+          "level": "3",
+          "label": "3 級：野地疾行",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "小小障礙視若無物。\n\n人物所駕駛的載具的機動性提升 1 級，若該載具機動性已爲完美，則人物在駕駛該載具時所進行的駕駛技能相關檢定中額外獲得 1 個附加成功；此外，人物所駕駛的載具可以忽略困難地形帶來的影響。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

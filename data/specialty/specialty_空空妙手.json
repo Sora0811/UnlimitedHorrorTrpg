@@ -1,0 +1,42 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_空空妙手",
+  "type": "專長",
+  "name": "空空妙手",
+  "source": "資源/專長/生理系專長",
+  "category": "一般專長",
+  "subcategory": "生理系",
+  "essence": null,
+  "prerequisite": "需求敏捷 4 ，手上功夫技能 2 級",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "2",
+          "label": "2 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在進行手上功夫（盜竊）相關檢定時獲得 3DP 專長加值。"
+        },
+        {
+          "level": "3",
+          "label": "3 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物所有由手上功夫技能的專業所獲得的專業加值提升至 3 點，同時在手上功夫（盜竊）相關檢定上獲得 1 個附加成功。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

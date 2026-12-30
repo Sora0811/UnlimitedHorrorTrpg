@@ -1,0 +1,72 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_閃避與格擋",
+  "type": "專長",
+  "name": "閃避與格擋",
+  "source": "資源/專長/戰鬥系專長",
+  "category": "戰鬥專長",
+  "subcategory": null,
+  "essence": null,
+  "prerequisite": "需求敏捷 4",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "1",
+          "label": "1 級：靈巧格擋",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "當人物進行格擋時，人物在防禦上的格擋加值額外增加 1 點；此外，人物 在進行全力防禦時，人物在防禦上的閃避加值額外增加 1 點 。"
+        },
+        {
+          "level": "2",
+          "label": "2 級：靈巧閃避",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物的基礎防禦額外增加等同於本專長等級 +1 點。"
+        },
+        {
+          "level": "3",
+          "label": "3 級：格擋專家",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "當人物進行格擋時，人物在防禦上額外獲得 1 點附加成功，這被視作由格擋帶來的附加成功；此外，人物 在進行全力防禦時，人物在防禦上額外獲得 1 點附加成功，這杯視作基於敏捷和感知帶來的附加成功 。"
+        },
+        {
+          "level": "4",
+          "label": "4 級：閃避專家",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在防禦上獲得 6 點閃避加值。"
+        },
+        {
+          "level": "5",
+          "label": "5 級：戰鬥大師",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在防禦上增加 3 點洞察加值；同時，人物在維持格擋時獲得 1 點全傷害吸收，若一次攻擊將人物在防禦上的格擋加值全數破除或是忽略，則該次攻擊可以忽略本級專長帶來的全傷害吸收能力。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

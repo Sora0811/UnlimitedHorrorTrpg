@@ -1,0 +1,52 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_洞察人心",
+  "type": "專長",
+  "name": "洞察人心",
+  "source": "資源/專長/互動系專長",
+  "category": "一般專長",
+  "subcategory": "互動系",
+  "essence": null,
+  "prerequisite": "需求感知 3 ，感受技能 3 級",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "1",
+          "label": "1 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在進行感受 技能 相關檢定時獲得等同於本專長等級的專長加值。"
+        },
+        {
+          "level": "2",
+          "label": "2 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "每天一次，在進行感受（察言觀色）相關檢定時，若你對結果不滿意，則可以重投該次檢定，但你必須接受重投之後的結果，儘管其可能更差。"
+        },
+        {
+          "level": "3",
+          "label": "3 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在防禦上獲得 3 點洞察加值 。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

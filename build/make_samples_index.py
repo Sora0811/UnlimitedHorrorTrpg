@@ -22,7 +22,8 @@ def counts(d):
     ft = sum(len(s.get('items', [])) for s in secs if s.get('kind') == 'features')
     sk = sum(len(s.get('items', [])) for s in secs if s.get('kind') == 'skills')
     ch = sum(len(s.get('items', [])) for s in secs if s.get('kind') == 'children')
-    return lv, ft, sk, ch
+    itm = sum(len(s.get('items', [])) for s in secs if s.get('kind') == 'items')
+    return lv, ft, sk, ch, itm
 
 
 def main():
@@ -34,7 +35,7 @@ def main():
         for s in d.get('sections', []):
             if s.get('kind') == 'children':
                 children[d['id']] = s.get('items', [])
-    for sub in ('grimoire', 'xiuzhen', 'doujutsu', 'gaizao', 'bloodline', 'jiyi'):
+    for sub in ('grimoire', 'xiuzhen', 'doujutsu', 'gaizao', 'bloodline', 'jiyi', 'wupin', 'nengliangchi', 'specialty'):
         for p in sorted(glob.glob(os.path.join(ROOT, 'data', sub, '*.json'))):
             titles.append(json.load(io.open(p, encoding='utf-8')))
     order = ['title_唐門', 'title_機裝體', 'title_太陽階梯', 'title_死靈法師', 'title_薩滿祭司', 'title_鬼滅之刃']
@@ -57,13 +58,15 @@ def main():
            '<h1>UHTRPG 資源樣張</h1>',
            '<div class="lead">玩家向樣張（由 uhtrpg-resource/1 JSON 生成；稱號 168、改造 2、子資源 26、魔導書 pilot 3，2026-12-27）。點卡片進單一資源頁；連結可直接分享。</div>']
     for d in titles:
-        lv, ft, sk, ch = counts(d)
+        lv, ft, sk, ch, itm = counts(d)
         h = esc(d['id']) + '.html'
         out.append(f'<a class="card" href="{esc(d["id"])}.html"><span class="go">前往 →</span>')
         out.append(f'<span class="name">{esc(d["name"])}</span><span class="type">{esc(d.get("type",""))}</span>')
         meta = [f'等級 {lv}', f'特性 {ft}', f'技能 {sk}']
         if ch:
             meta.append(f'子資料 {ch}')
+        if itm:
+            meta.append(f'物品 {itm}')
         if d.get('essence'):
             meta.append(f'本質 {esc(d["essence"])}')
         out.append('<div class="meta">' + ' · '.join(meta) + '</div>')

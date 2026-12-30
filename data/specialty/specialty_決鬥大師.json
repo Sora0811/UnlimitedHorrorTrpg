@@ -1,0 +1,72 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_決鬥大師",
+  "type": "專長",
+  "name": "決鬥大師",
+  "source": "資源/專長/輪迴隊專長",
+  "category": "輪迴隊專長",
+  "subcategory": null,
+  "essence": null,
+  "prerequisite": "需求決心6以上，擁有決鬥者稱號",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "1",
+          "label": "1級：精神轉化",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "你在防禦上獲得等同於你當前召喚的決鬥怪獸數量*2點偏斜加值。"
+        },
+        {
+          "level": "2",
+          "label": "2級：決鬥新丁",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "你控制的決鬥怪獸在對抗性檢定與防禦上獲得等同於本專長等級*2點專長加值。"
+        },
+        {
+          "level": "3",
+          "label": "3級：決鬥者",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "你控制的決鬥怪獸在所有檢定與防禦上獲得等同於本專長等級/個附加成功。"
+        },
+        {
+          "level": "4",
+          "label": "4級：高階決鬥者",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "你現在無須因額外操縱多隻決鬥怪獸而承受精神束縛點數，並且控制多隻決鬥怪獸所需的動作下降1級，最低降至迅捷動作。"
+        },
+        {
+          "level": "5",
+          "label": "5級：決鬥之王",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "你控制的決鬥怪獸在所有檢定上獲得【9加骰】。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

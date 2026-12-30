@@ -1,0 +1,19 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "nengliangchi_忍術概述",
+  "type": "能量池",
+  "name": "忍術概述",
+  "source": "資源/能量池/查克拉/忍術/忍術概述",
+  "essence": "魔幻本質",
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "忍術",
+      "text": "所有忍術的所消耗能耗爲查克拉\n\n請注意：如無特殊說明，所有忍術中，除了體術都是法術，其檢定皆爲施法檢定，施法主屬性爲感知，主技能爲神祕學，受到“戰鬥規則”以及“施法規則”影響。"
+    }
+  ],
+  "notes": []
+}

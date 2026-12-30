@@ -1,0 +1,828 @@
+{
+ "建卡專長": [
+  {
+   "id": "specialty_特殊身份",
+   "name": "特殊身份",
+   "category": "建卡專長",
+   "subcategory": null,
+   "file": "建卡專長"
+  },
+  {
+   "id": "specialty_巨大身材",
+   "name": "巨大身材",
+   "category": "建卡專長",
+   "subcategory": null,
+   "file": "建卡專長"
+  },
+  {
+   "id": "specialty_靈異第六感",
+   "name": "靈異第六感",
+   "category": "建卡專長",
+   "subcategory": null,
+   "file": "建卡專長"
+  },
+  {
+   "id": "specialty_傾城之貌",
+   "name": "傾城之貌",
+   "category": "建卡專長",
+   "subcategory": null,
+   "file": "建卡專長"
+  },
+  {
+   "id": "specialty_狼孩 / 人猿泰山",
+   "name": "狼孩 / 人猿泰山",
+   "category": "建卡專長",
+   "subcategory": null,
+   "file": "建卡專長"
+  }
+ ],
+ "互動系專長": [
+  {
+   "id": "specialty_洞察人心",
+   "name": "洞察人心",
+   "category": "一般專長",
+   "subcategory": "互動系",
+   "file": "互動系專長"
+  },
+  {
+   "id": "specialty_鼓舞士氣",
+   "name": "鼓舞士氣",
+   "category": "一般專長",
+   "subcategory": "互動系",
+   "file": "互動系專長"
+  },
+  {
+   "id": "specialty_酒吧蒼蠅",
+   "name": "酒吧蒼蠅",
+   "category": "一般專長",
+   "subcategory": "互動系",
+   "file": "互動系專長"
+  },
+  {
+   "id": "specialty_魔鬼律師",
+   "name": "魔鬼律師",
+   "category": "一般專長",
+   "subcategory": "互動系",
+   "file": "互動系專長"
+  },
+  {
+   "id": "specialty_千面人",
+   "name": "千面人",
+   "category": "一般專長",
+   "subcategory": "互動系",
+   "file": "互動系專長"
+  },
+  {
+   "id": "specialty_聽我怒吼",
+   "name": "聽我怒吼",
+   "category": "一般專長",
+   "subcategory": "互動系",
+   "file": "互動系專長"
+  },
+  {
+   "id": "specialty_馴獸師",
+   "name": "馴獸師",
+   "category": "一般專長",
+   "subcategory": "互動系",
+   "file": "互動系專長"
+  },
+  {
+   "id": "specialty_幽默（誤）大師",
+   "name": "幽默（誤）大師",
+   "category": "一般專長",
+   "subcategory": "互動系",
+   "file": "互動系專長"
+  }
+ ],
+ "心智系專長": [
+  {
+   "id": "specialty_爆破專家",
+   "name": "爆破專家",
+   "category": "一般專長",
+   "subcategory": "心智系",
+   "file": "心智系專長"
+  },
+  {
+   "id": "specialty_程序猿",
+   "name": "程序猿",
+   "category": "一般專長",
+   "subcategory": "心智系",
+   "file": "心智系專長"
+  },
+  {
+   "id": "specialty_鋼鐵意志",
+   "name": "鋼鐵意志",
+   "category": "一般專長",
+   "subcategory": "心智系",
+   "file": "心智系專長"
+  },
+  {
+   "id": "specialty_廣博知識",
+   "name": "廣博知識",
+   "category": "一般專長",
+   "subcategory": "心智系",
+   "file": "心智系專長"
+  },
+  {
+   "id": "specialty_回春妙手",
+   "name": "回春妙手",
+   "category": "一般專長",
+   "subcategory": "心智系",
+   "file": "心智系專長"
+  },
+  {
+   "id": "specialty_冥想",
+   "name": "冥想",
+   "category": "一般專長",
+   "subcategory": "心智系",
+   "file": "心智系專長"
+  },
+  {
+   "id": "specialty_語言",
+   "name": "語言",
+   "category": "一般專長",
+   "subcategory": "心智系",
+   "file": "心智系專長"
+  }
+ ],
+ "生理系專長": [
+  {
+   "id": "specialty_方向感",
+   "name": "方向感",
+   "category": "一般專長",
+   "subcategory": "生理系",
+   "file": "生理系專長"
+  },
+  {
+   "id": "specialty_鋼鐵胃袋",
+   "name": "鋼鐵胃袋",
+   "category": "一般專長",
+   "subcategory": "生理系",
+   "file": "生理系專長"
+  },
+  {
+   "id": "specialty_荒野求生",
+   "name": "荒野求生",
+   "category": "一般專長",
+   "subcategory": "生理系",
+   "file": "生理系專長"
+  },
+  {
+   "id": "specialty_即時備戰",
+   "name": "即時備戰",
+   "category": "一般專長",
+   "subcategory": "生理系",
+   "file": "生理系專長"
+  },
+  {
+   "id": "specialty_健步如飛",
+   "name": "健步如飛",
+   "category": "一般專長",
+   "subcategory": "生理系",
+   "file": "生理系專長"
+  },
+  {
+   "id": "specialty_精通先攻",
+   "name": "精通先攻",
+   "category": "一般專長",
+   "subcategory": "生理系",
+   "file": "生理系專長"
+  },
+  {
+   "id": "specialty_警覺",
+   "name": "警覺",
+   "category": "一般專長",
+   "subcategory": "生理系",
+   "file": "生理系專長"
+  },
+  {
+   "id": "specialty_空空妙手",
+   "name": "空空妙手",
+   "category": "一般專長",
+   "subcategory": "生理系",
+   "file": "生理系專長"
+  },
+  {
+   "id": "specialty_強健背肌",
+   "name": "強健背肌",
+   "category": "一般專長",
+   "subcategory": "生理系",
+   "file": "生理系專長"
+  },
+  {
+   "id": "specialty_忍耐力",
+   "name": "忍耐力",
+   "category": "一般專長",
+   "subcategory": "生理系",
+   "file": "生理系專長"
+  },
+  {
+   "id": "specialty_特技駕駛",
+   "name": "特技駕駛",
+   "category": "一般專長",
+   "subcategory": "生理系",
+   "file": "生理系專長"
+  },
+  {
+   "id": "specialty_死硬",
+   "name": "死硬",
+   "category": "一般專長",
+   "subcategory": "生理系",
+   "file": "生理系專長"
+  },
+  {
+   "id": "specialty_武器嫺熟",
+   "name": "武器嫺熟",
+   "category": "一般專長",
+   "subcategory": "生理系",
+   "file": "生理系專長"
+  }
+ ],
+ "戰鬥系專長": [
+  {
+   "id": "specialty_暗器大師",
+   "name": "暗器大師",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_鞭撻",
+   "name": "鞭撻",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_撥擋飛箭",
+   "name": "撥擋飛箭",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_長槍騎士",
+   "name": "長槍騎士",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_刀術",
+   "name": "刀術",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_德國雙手劍",
+   "name": "德國雙手劍",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_俄羅斯軍刀術",
+   "name": "俄羅斯軍刀術",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_戰斧士",
+   "name": "戰斧士",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_弓箭手",
+   "name": "弓箭手",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_KungFu",
+   "name": "KungFu",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_棍術",
+   "name": "棍術",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_火力手",
+   "name": "火力手",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_槍刃作戰",
+   "name": "槍刃作戰",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_劍盾戰鬥",
+   "name": "劍盾戰鬥",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_精通盾擊",
+   "name": "精通盾擊",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_巨武戰士",
+   "name": "巨武戰士",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_盲鬥",
+   "name": "盲鬥",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_炮擊大師",
+   "name": "炮擊大師",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_騎乘",
+   "name": "騎乘",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_槍法",
+   "name": "槍法",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_擒拿",
+   "name": "擒拿",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_輕靈戰士",
+   "name": "輕靈戰士",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_掃堂腿",
+   "name": "掃堂腿",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_閃避與格擋",
+   "name": "閃避與格擋",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_雙槍射擊",
+   "name": "雙槍射擊",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_雙武器戰鬥",
+   "name": "雙武器戰鬥",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_霰彈槍",
+   "name": "霰彈槍",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_寓守於攻",
+   "name": "寓守於攻",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_精通擊落武器",
+   "name": "精通擊落武器",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_精通拌摔",
+   "name": "精通拌摔",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_戰鬥射術",
+   "name": "戰鬥射術",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_重武器投擲專家",
+   "name": "重武器投擲專家",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_西部牛仔（Cowboy）",
+   "name": "西部牛仔（Cowboy）",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  },
+  {
+   "id": "specialty_黃銅硬幣",
+   "name": "黃銅硬幣",
+   "category": "戰鬥專長",
+   "subcategory": null,
+   "file": "戰鬥系專長"
+  }
+ ],
+ "輪迴隊專長": [
+  {
+   "id": "specialty_能量池強化",
+   "name": "能量池強化",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_屠龍騎士",
+   "name": "屠龍騎士",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_除魔獵人",
+   "name": "除魔獵人",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_百戰英雄",
+   "name": "百戰英雄",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_守護戰士",
+   "name": "守護戰士",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_變形大師",
+   "name": "變形大師",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_黑夜",
+   "name": "黑夜",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_燈塔",
+   "name": "燈塔",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_盤旋",
+   "name": "盤旋",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_極限駕駛",
+   "name": "極限駕駛",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_施法天才",
+   "name": "施法天才",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_鐵布衫",
+   "name": "鐵布衫",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_咬劍",
+   "name": "咬劍",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_獵鷹神射手",
+   "name": "獵鷹神射手",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_炮術",
+   "name": "炮術",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_巨人戰士",
+   "name": "巨人戰士",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_無畏先鋒戰法",
+   "name": "無畏先鋒戰法",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_竊心者",
+   "name": "竊心者",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_狂野法術",
+   "name": "狂野法術",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_自然魔法",
+   "name": "自然魔法",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_重劍劍法",
+   "name": "重劍劍法",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_多武器戰鬥",
+   "name": "多武器戰鬥",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_寰宇行者",
+   "name": "寰宇行者",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_魔眼使",
+   "name": "魔眼使",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_強者炫招",
+   "name": "強者炫招",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_決鬥大師",
+   "name": "決鬥大師",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_無敵鐵拳",
+   "name": "無敵鐵拳",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_鷹爪力",
+   "name": "鷹爪力",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_一指禪",
+   "name": "一指禪",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_鐵砂掌",
+   "name": "鐵砂掌",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  },
+  {
+   "id": "specialty_肌肉大猩猩",
+   "name": "肌肉大猩猩",
+   "category": "輪迴隊專長",
+   "subcategory": null,
+   "file": "輪迴隊專長"
+  }
+ ],
+ "超魔專長": [
+  {
+   "id": "specialty_穿透",
+   "name": "穿透",
+   "category": "超魔專長",
+   "subcategory": "一階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_增壓",
+   "name": "增壓",
+   "category": "超魔專長",
+   "subcategory": "一階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_增程",
+   "name": "增程",
+   "category": "超魔專長",
+   "subcategory": "一階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_強效",
+   "name": "強效",
+   "category": "超魔專長",
+   "subcategory": "一階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_延時",
+   "name": "延時",
+   "category": "超魔專長",
+   "subcategory": "一階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_定發",
+   "name": "定發",
+   "category": "超魔專長",
+   "subcategory": "一階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_血液超魔",
+   "name": "血液超魔",
+   "category": "超魔專長",
+   "subcategory": "一階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_血之代償",
+   "name": "血之代償",
+   "category": "超魔專長",
+   "subcategory": "一階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_默發",
+   "name": "默發",
+   "category": "超魔專長",
+   "subcategory": "一階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_噩夢法術",
+   "name": "噩夢法術",
+   "category": "超魔專長",
+   "subcategory": "二階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_惡毒法術",
+   "name": "惡毒法術",
+   "category": "超魔專長",
+   "subcategory": "二階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_龍語吟唱",
+   "name": "龍語吟唱",
+   "category": "超魔專長",
+   "subcategory": "二階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_法術瞬發",
+   "name": "法術瞬發",
+   "category": "超魔專長",
+   "subcategory": "二階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_無表徵施法",
+   "name": "無表徵施法",
+   "category": "超魔專長",
+   "subcategory": "二階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_擴展",
+   "name": "擴展",
+   "category": "超魔專長",
+   "subcategory": "二階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_完美",
+   "name": "完美",
+   "category": "超魔專長",
+   "subcategory": "三階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_強力穿透",
+   "name": "強力穿透",
+   "category": "超魔專長",
+   "subcategory": "三階",
+   "file": "超魔專長"
+  },
+  {
+   "id": "specialty_塑形",
+   "name": "塑形",
+   "category": "超魔專長",
+   "subcategory": "三階",
+   "file": "超魔專長"
+  }
+ ]
+}

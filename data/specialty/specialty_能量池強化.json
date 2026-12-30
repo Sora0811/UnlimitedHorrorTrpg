@@ -1,0 +1,57 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_能量池強化",
+  "type": "專長",
+  "name": "能量池強化",
+  "source": "資源/專長/輪迴隊專長",
+  "category": "輪迴隊專長",
+  "subcategory": null,
+  "essence": null,
+  "prerequisite": "擁有通用能量池",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "1",
+          "label": "1級：次級強化",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "選擇一個你當前擁有的通用能量池，一旦選定不可更改，之後該能量池上限增加5點，並且在你每次以該能量池的基礎恢復方式恢復其能量時可額外恢復1點能量。"
+        },
+        {
+          "level": "2",
+          "label": "2級：初級強化",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "你在本專長1級選定的能量池上限再增加10點。"
+        },
+        {
+          "level": "3",
+          "label": "3級：中級強化",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "你在本專長1級選定的能量池上限再增加10點，並且在你每次以該能量池的基礎恢復方式恢復其能量時可再額外恢復2點能量。"
+        }
+      ]
+    },
+    {
+      "kind": "prose",
+      "title": "特殊",
+      "text": "你可以爲不同的能量池分別購買該專長，但你不可爲同一個能量池多次購買本專長。"
+    }
+  ],
+  "notes": []
+}

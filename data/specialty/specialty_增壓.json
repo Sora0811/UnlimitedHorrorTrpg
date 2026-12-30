@@ -1,0 +1,21 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_增壓",
+  "type": "專長",
+  "name": "增壓",
+  "source": "資源/專長/超魔專長",
+  "category": "超魔專長",
+  "subcategory": "一階",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "以魔力增壓，增加法術的強度。在進行法術的豁免時，對方減少 3 個骰子。魔力消耗增加 2 點，施法者等級在 C 以下時無法使用。"
+    }
+  ],
+  "notes": []
+}

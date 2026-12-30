@@ -1,0 +1,21 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_強效",
+  "type": "專長",
+  "name": "強效",
+  "source": "資源/專長/超魔專長",
+  "category": "超魔專長",
+  "subcategory": "一階",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "你可以增幅自己的法術：當你施法時，每額外支付 1 點，則在施法 DP 上獲得 +2DP 的加值。上限爲你的施法者等級 X2 。"
+    }
+  ],
+  "notes": []
+}

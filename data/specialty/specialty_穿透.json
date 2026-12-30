@@ -1,0 +1,21 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_穿透",
+  "type": "專長",
+  "name": "穿透",
+  "source": "資源/專長/超魔專長",
+  "category": "超魔專長",
+  "subcategory": "一階",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "增加法術的穿透力。如果有魔法，精神力，或者超自然能力進行防禦，無視對方的3點防禦，或者 1 點由魔法帶來的 DR 亦或能量抗力。魔力消耗增加 2 點，施法者等級在 C 以下時無法使用。"
+    }
+  ],
+  "notes": []
+}

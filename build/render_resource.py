@@ -251,6 +251,44 @@ def render_skills(sec):
     return '\n'.join(out)
 
 
+def render_items(sec):
+    out = [f'<section class="block"><h2>{esc(sec.get("title", "物品"))}</h2><div class="items">']
+    for j, it in enumerate(sec.get('items', [])):
+        out.append(f'<article class="item-card" id="item-{sec.get("_i", 0)}-{j}">')
+        out.append('<div class="item-head">')
+        out.append(f'<h3>{esc(it.get("name",""))}</h3>')
+        if it.get('essence'):
+            out.append(f'<span class="ibadge ib-ess">{esc(it["essence"])}</span>')
+        if it.get('category'):
+            out.append(f'<span class="ibadge">{esc(it["category"])}</span>')
+        if it.get('level'):
+            out.append(f'<span class="ibadge ib-lv">{esc(it["level"])}</span>')
+        if it.get('size'):
+            out.append(f'<span class="isize">體積 {esc(it["size"])}</span>')
+        if it.get('price'):
+            out.append(f'<span class="price">{esc(it["price"])}</span>')
+        out.append('</div>')
+        stats = it.get('stats') or []
+        if stats:
+            out.append('<div class="imeta">' + ''.join(
+                f'<span><b>{esc(str(s.get("k","")))}</b>{esc(str(s.get("v","")))}</span>' for s in stats) + '</div>')
+        if it.get('text'):
+            out.append(f'<div class="itext">{paras(it["text"])}</div>')
+        if it.get('prerequisite'):
+            out.append(f'<p class="snote"><b>前提：</b>{esc(it["prerequisite"])}</p>')
+        ab = it.get('abilities') or []
+        if ab:
+            out.append('<div class="iabs">')
+            for a in ab:
+                out.append(f'<div class="iabil"><b>{esc(a.get("name",""))}</b><div>{paras(a.get("text",""))}</div></div>')
+            out.append('</div>')
+        if it.get('note'):
+            out.append(f'<p class="snote">{esc(it["note"])}</p>')
+        out.append('</article>')
+    out.append('</div></section>')
+    return '\n'.join(out)
+
+
 def render_attachments(sec):
     out = [f'<section class="block"><h2>{esc(sec.get("title", "附屬"))}</h2><div class="features">']
     for it in sec.get('items', []):
@@ -445,6 +483,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 '''
 
 
@@ -530,7 +584,7 @@ def render(d):
         out.append('<nav class="toc">' + ' '.join(anchors) + '</nav>')
     fns = {'levels': render_levels, 'features': render_features, 'skills': render_skills,
            'attachments': render_attachments, 'matrix': render_matrix, 'prose': render_prose,
-           'children': render_children, 'options': render_options}
+           'children': render_children, 'options': render_options, 'items': render_items}
     branch_vals = []
     for s in secs:
         if s.get('kind') == 'levels':
@@ -565,6 +619,8 @@ def render(d):
             tree_rendered = True
         if s.get('kind') == 'levels':
             html_s = render_levels(s, featmap, opt_all)
+        elif s.get('kind') == 'items':
+            html_s = render_items(dict(s, _i=i))
         else:
             html_s = fns[s['kind']](s)
         # inject anchor id

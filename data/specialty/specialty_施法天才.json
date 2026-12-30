@@ -1,0 +1,32 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_施法天才",
+  "type": "專長",
+  "name": "施法天才",
+  "source": "資源/專長/輪迴隊專長",
+  "category": "輪迴隊專長",
+  "subcategory": null,
+  "essence": null,
+  "prerequisite": "需求神祕學技能4級以上",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "3",
+          "label": "3級：法術全才",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "你獲得神祕學技能上的所有專業，若你在兌換本專長時已經於神祕學技能上具備所有專業，則改爲使你在進行神祕學技能相關檢定時獲得3DP專長加值。同時，你在以神祕學爲關鍵技能進行施法檢定時，你的神祕學技能視作比原本要高2級（最高視作15級），這會影響某些法術的有關神祕學部分的效果（如施法檢定，射程，傷害，持續時間）。但是這不會帶來新的附加成功，也不會成爲施展或者學習某些法術的前提。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_荒野求生",
+  "type": "專長",
+  "name": "荒野求生",
+  "source": "資源/專長/生理系專長",
+  "category": "一般專長",
+  "subcategory": "生理系",
+  "essence": null,
+  "prerequisite": "需求求生技能 3 級",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "1",
+          "label": "1 級：求生專家",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "在野外也能生存下去的技巧。\n\n人物在進行求生（野外求生）相關檢定時獲得等同於本專長等級的專長加值。"
+        },
+        {
+          "level": "2",
+          "label": "2 級：荒野生存",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "比起城市，或許你更適合生活在野外。\n\n每天一次，在進行求生（野外求生）相關檢定時，若你對結果不滿意，則可以重投該次檢定，但你必須接受重投之後的結果，儘管其可能更差。"
+        },
+        {
+          "level": "3",
+          "label": "3 級：貝爺",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "雞肉味，嘎嘣脆。\n\n人物所有由求生技能的專業所獲得的專業加值提升至 3 點，同時在求生（野外求生）相關檢定上獲得 1 個附加成功。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

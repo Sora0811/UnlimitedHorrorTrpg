@@ -1,0 +1,52 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_千面人",
+  "type": "專長",
+  "name": "千面人",
+  "source": "資源/專長/互動系專長",
+  "category": "一般專長",
+  "subcategory": "互動系",
+  "essence": null,
+  "prerequisite": "需求智力 3 ，掩飾技能 3 級",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "1",
+          "label": "1 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在掩飾（易容）與掩飾（僞裝）相關檢定中獲得 1DP 專長加值。"
+        },
+        {
+          "level": "2",
+          "label": "2 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物進行“易容”與“僞裝”動作時所需的時間減半。"
+        },
+        {
+          "level": "3",
+          "label": "3 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在掩飾（易容）與掩飾（僞裝）相關檢定中獲得 1 個附加成功 。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

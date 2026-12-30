@@ -1,0 +1,32 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_巨大身材",
+  "type": "專長",
+  "name": "巨大身材",
+  "source": "資源/專長/建卡專長",
+  "category": "建卡專長",
+  "subcategory": null,
+  "essence": null,
+  "prerequisite": "選擇此專長後不能在缺陷中選擇“侏儒身材”。",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "2",
+          "label": "2 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "你的身高超過 2 米 ，體重超過 120 千克 。\n\n人物的體積提升至 6 點， 在計算負重時，力量值視爲比原本的還要再高 1 點。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

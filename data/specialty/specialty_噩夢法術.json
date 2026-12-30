@@ -1,0 +1,21 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_噩夢法術",
+  "type": "專長",
+  "name": "噩夢法術",
+  "source": "資源/專長/超魔專長",
+  "category": "超魔專長",
+  "subcategory": "二階",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "只有能造成傷害的法術才能搭配此超魔技巧。搭配此技巧的法術，在造成傷害時，會對對方造成等額的戰慄效果，可以以決心 + 沉着豁免，效果點數每輪減少 2 點。魔力消耗增加 6 點，施法者等級在 B 以下無法使用此超魔。"
+    }
+  ],
+  "notes": []
+}

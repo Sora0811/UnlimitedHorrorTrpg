@@ -313,3 +313,13 @@
 - 主線最終：全站 **864 JSON PASS**（title 170／child 26／grimoire 20／xiuzhen 17／doujutsu 30／gaizao 176／bloodline 216／jiyi 209）；技藝 orphan 0、玩家 regex 0、extra features 3；items **12,122 卡**（特性 5,926／技能 5,644／附屬 526／子資源 26）；samples **838**。
 - 完成報告：`JIYI-COMPLETE-2026-12-29.md`。
 - 下一步／未開：能量池 61（待你拍板 schema 方案 A/B＋子頁是否獨立 → pilot）、物品 103、專長 10、狀態/改善表單/批次替換。
+
+### 6.13 物品／能量池／專長完成（2026-12-30 早上）
+
+- **物品 103 檔／1,773 items**（wupin_*；新增 kind "items"：核心 name/essence/price/category/size/level、stats[{k,v}] 通用軸、text、abilities、prerequisite、note）；13 批 writers（W1–W13）＋pilot 6 頁；md-v2 漏標/誤標多處依原文 blocks 補正（劇情物品 81、消耗品 68、升級武器 57…）。
+- **能量池 61 檔**（nengliangchi_*）：本體頁一頁介紹（prose）＋用法拆 skills（674 skills／132 prose）；**不擅自補價**（原文無價→null；603 有價 skills 全有原文出處、71 null；oncePrice 15 檔）；R3 核對 170 組共用/整組價無誤。
+- **專長 130 檔**（specialty_*）：五類＝建卡 5／一般 31（互動 9、心智 7、生理 15）／戰鬥 38／輪迴隊 31／超魔 25；一頁一專長、level 只依原文明示、**price/oncePrice 全 null（房規）**；缺陷/天賦/怪癖不做（歸規則書）。
+- 流程：writers（pilot＋W1–W13＋E1–E6＋SB1–SB4）→ R2 12 位（RW1–7／RE1–3／RS1–2；物品修 RW1 1、RW2 1、RW3 16、RW4 3、RW5 1、RW7 11 items、RW6 0；能量池 RE2 1；專長 0＋RS1 補 3 檔）→ R3 三位（能量池 61 PASS 0 錯、專長 130 PASS 0 錯、物品見 _R3_WUPIN_REVIEW.md）→ 整修對齊 → 整體檢查。
+- 全站 **1,158 JSON PASS**；item 索引 **14,699 卡**（特性 5,926／技能 6,318／附屬 526／子資源 26／物品 1,773／專長 130）；samples **1,132**；物品總覽 
+eader/samples/items_overview.html（三視圖切換：原文目錄／依等級／依類型＋搜尋＋本質篩選）。
+- 完成報告：REMAIN-COMPLETE-2026-12-30.md。剩：缺陷/天賦/怪癖（規則書）、狀態/改善表單/批次替換、P0（樣張首頁文案／篩選／入口）待辦。

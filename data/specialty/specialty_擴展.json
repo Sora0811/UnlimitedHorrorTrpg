@@ -1,0 +1,21 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_擴展",
+  "type": "專長",
+  "name": "擴展",
+  "source": "資源/專長/超魔專長",
+  "category": "超魔專長",
+  "subcategory": "二階",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "將法術的範圍提升一倍（若範圍爲可變數值）。增加 4 點魔力消耗。施法者等級在 C 以下時無法使用。"
+    }
+  ],
+  "notes": []
+}

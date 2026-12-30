@@ -1,0 +1,21 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_龍語吟唱",
+  "type": "專長",
+  "name": "龍語吟唱",
+  "source": "資源/專長/超魔專長",
+  "category": "超魔專長",
+  "subcategory": "二階",
+  "essence": null,
+  "prerequisite": "必須有強效",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "以龍語替換法術中的某些詞句來施展法術。搭配此技巧的法術，可以在施法檢定上獲得 +4DP 加值，並且如果對方需要進行豁免或對抗，那麼那個豁免或對抗的難度提升二點。在對抗解除魔法或類似的能力時，搭配此技巧的法術視爲比原本的要高上一個等級。魔力消耗增加 6 點，施法者等級在 B 以下無法使用此超魔。"
+    }
+  ],
+  "notes": []
+}

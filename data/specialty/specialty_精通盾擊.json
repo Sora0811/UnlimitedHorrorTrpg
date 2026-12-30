@@ -1,0 +1,47 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_精通盾擊",
+  "type": "專長",
+  "name": "精通盾擊",
+  "source": "資源/專長/戰鬥系專長",
+  "category": "戰鬥專長",
+  "subcategory": null,
+  "essence": null,
+  "prerequisite": "需求白刃技能 2",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "你必須使用武器分類爲“大盾”“小盾”“重盾”的武器才能使用和獲得本專長帶來的所有效果。"
+    },
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "2",
+          "label": "2 級：盾牌格擋",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在使用盾牌進行格擋時，在防禦上額外獲得等同於專長等級 *1 點盾牌加值。"
+        },
+        {
+          "level": "3",
+          "label": "3 級：盾牌猛擊",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在進行衝撞對抗時可以將當前持握的盾牌體積計入人物體積中；同時，人物可以使用盾牌進行衝撞，若如此做，人物可以使用白刃技能代替肉搏技能進行衝撞對抗檢定。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

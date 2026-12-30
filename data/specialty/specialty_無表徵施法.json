@@ -1,0 +1,21 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_無表徵施法",
+  "type": "專長",
+  "name": "無表徵施法",
+  "source": "資源/專長/超魔專長",
+  "category": "超魔專長",
+  "subcategory": "二階",
+  "essence": null,
+  "prerequisite": "必須有定發和默發",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "只有使用標準動作以下施法的法術纔可以搭配本超魔專長，當你同時使用法術定法與法術默發時，只消耗一個移動動作施法，特殊的是，你在這樣做的時候，還是可以進行一次普通的移動。。你在使用此方法施法時，會表露出專注於某事而沉默的樣子，但除此之外不會有外在特徵。"
+    }
+  ],
+  "notes": []
+}

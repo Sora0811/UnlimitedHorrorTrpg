@@ -1,0 +1,32 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_撥擋飛箭",
+  "type": "專長",
+  "name": "撥擋飛箭",
+  "source": "資源/專長/戰鬥系專長",
+  "category": "戰鬥專長",
+  "subcategory": null,
+  "essence": null,
+  "prerequisite": "需求敏捷 3 ，感知 3",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "3",
+          "label": "3 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物必須至少空出一隻手或者擁有抓握能力的類手臂結構才能使用本專長。當人物被遠程實彈武器擊中時，可以進行一次敏捷 + 感知的檢定， DC 爲對方即將造成的傷害。如果成功，則人物可以擋開該武器而不受任何傷害。\n\n使用本能力時人物必須能察覺到該攻擊，且不能處於措手不及狀態。人物不能格擋體積大於自己一半或高速大於等於你敏捷與感知取低的武器，每回合能發動此專長的次數不得超過人物的傳奇感知 +1 次。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

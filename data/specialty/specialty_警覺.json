@@ -1,0 +1,52 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_警覺",
+  "type": "專長",
+  "name": "警覺",
+  "source": "資源/專長/生理系專長",
+  "category": "一般專長",
+  "subcategory": "生理系",
+  "essence": null,
+  "prerequisite": "需求感知 3 ，調查技能 2 級",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "1",
+          "label": "1 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在進行調查技能相關檢定時獲得等同於本專長等級的專長加值。"
+        },
+        {
+          "level": "2",
+          "label": "2 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在措手不及時可以保留最大等於本專長等級的基礎防禦。"
+        },
+        {
+          "level": "3",
+          "label": "3 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物獲得 D 級免疫措手不及的能力。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

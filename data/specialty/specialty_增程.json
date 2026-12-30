@@ -1,0 +1,21 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_增程",
+  "type": "專長",
+  "name": "增程",
+  "source": "資源/專長/超魔專長",
+  "category": "超魔專長",
+  "subcategory": "一階",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "以魔力強行提升法術的射程，將最大射程提升爲原來的兩倍。魔力消耗增加 2 點，施法者等級在 C 以下無法使用。只能應用於目標不是自己和近程接觸的法術。"
+    }
+  ],
+  "notes": []
+}

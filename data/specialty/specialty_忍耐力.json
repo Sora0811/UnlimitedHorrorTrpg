@@ -1,0 +1,52 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_忍耐力",
+  "type": "專長",
+  "name": "忍耐力",
+  "source": "資源/專長/生理系專長",
+  "category": "一般專長",
+  "subcategory": "生理系",
+  "essence": null,
+  "prerequisite": "需求耐力 3",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "1",
+          "label": "1 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在進行對抗疾病和對抗毒素的強韌豁免檢定上獲得本專長等級的專長加值。"
+        },
+        {
+          "level": "2",
+          "label": "2 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在窒息狀態下進行的耐力檢定變爲強韌豁免檢定。"
+        },
+        {
+          "level": "3",
+          "label": "3 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "每天一次，支付一點意志力，你可以在接下來的一場景中暫時無視飢渴或者疲憊狀態。 ==========================================================================================================="
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

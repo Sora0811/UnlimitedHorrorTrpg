@@ -1,0 +1,72 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_鋼鐵意志",
+  "type": "專長",
+  "name": "鋼鐵意志",
+  "source": "資源/專長/心智系專長",
+  "category": "一般專長",
+  "subcategory": "心智系",
+  "essence": null,
+  "prerequisite": "需求決心 3 ，沉着 3",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "1",
+          "label": "1 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在進行意志檢定時獲得等同於本專長等級的專長加值。"
+        },
+        {
+          "level": "2",
+          "label": "2 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在使用意志力的基礎用法爲行動增加 DP （或增加防禦）時，額外獲得 1DP 完美加值（或 1 點完美防禦），當此專長等級達到 4 級時再增加 1 點 。"
+        },
+        {
+          "level": "3",
+          "label": "3 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物 在進行意志檢定時額外獲得 1 個附加成功。"
+        },
+        {
+          "level": "4",
+          "label": "4 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "在爲影響心靈的效果所帶來的不良狀態點數和固有不良狀態而進行對抗、豁免或移除它們時，人物的關鍵抵抗屬性之一（由你選擇）視爲比原本的屬性要高出此等同於本專長等級 *1 點 。"
+        },
+        {
+          "level": "5",
+          "label": "5 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "每場景一次，當人物在爲影響心靈的效果所帶來的不良狀態點數和固有不良狀態而進行對抗和豁免時，你可以進行兩次檢定，但你必須接受第二次擲出的結果，即使它更差。人物現在可以在陷入措手不及時使用意志力的基礎用法，同時人物的意志力池擴大 2 點。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

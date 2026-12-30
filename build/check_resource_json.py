@@ -6,7 +6,7 @@ import json
 import sys
 
 TOP = ['schema', 'id', 'type', 'name', 'source', 'essence', 'prerequisite', 'oncePrice', 'summary', 'sections']
-KINDS = {'levels', 'features', 'skills', 'attachments', 'matrix', 'prose', 'children', 'options'}
+KINDS = {'levels', 'features', 'skills', 'attachments', 'matrix', 'prose', 'children', 'options', 'items'}
 
 
 def check(path):
@@ -24,7 +24,7 @@ def check(path):
     if not isinstance(secs, list) or not secs:
         errs.append('sections empty')
         return errs, None
-    n = dict(levels=0, features=0, skills=0, attachments=0, matrix=0, prose=0, children=0, options=0)
+    n = dict(levels=0, features=0, skills=0, attachments=0, matrix=0, prose=0, children=0, options=0, items=0)
     for i, s in enumerate(secs):
         k = s.get('kind')
         if k not in KINDS:
@@ -114,6 +114,23 @@ def check(path):
                 if not it.get('name') or not it.get('id'):
                     errs.append(f'sections[{i}].items[{j}] children item needs name/id')
             n['children'] += len(items)
+        elif k == 'items':
+            items = s.get('items')
+            if not isinstance(items, list) or not items:
+                errs.append(f'sections[{i}] items.items empty')
+                continue
+            for j, it in enumerate(items):
+                if not str(it.get('name', '')).strip():
+                    errs.append(f'sections[{i}].items[{j}] missing/empty name')
+                if 'stats' in it and not isinstance(it['stats'], list):
+                    errs.append(f'sections[{i}].items[{j}] stats not list')
+                for st in (it.get('stats') or []):
+                    if not isinstance(st, dict) or 'k' not in st or 'v' not in st:
+                        errs.append(f'sections[{i}].items[{j}] stats entry needs k/v')
+                for ab in (it.get('abilities') or []):
+                    if not str(ab.get('name', '')).strip() or 'text' not in ab:
+                        errs.append(f'sections[{i}].items[{j}] ability needs name/text')
+            n['items'] += len(items)
         elif k == 'prose':
             if not str(s.get('text', '')).strip():
                 errs.append(f'sections[{i}] prose empty text')

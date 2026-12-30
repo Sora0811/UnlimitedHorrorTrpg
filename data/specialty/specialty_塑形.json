@@ -1,0 +1,21 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_塑形",
+  "type": "專長",
+  "name": "塑形",
+  "source": "資源/專長/超魔專長",
+  "category": "超魔專長",
+  "subcategory": "三階",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "可以改變法術原本的形狀，比如將偃月刀改爲劍形，或者在使用大範圍法術時在中間留出空隙。增加8點魔力消耗。施法者等級在A以下時無法使用。"
+    }
+  ],
+  "notes": []
+}

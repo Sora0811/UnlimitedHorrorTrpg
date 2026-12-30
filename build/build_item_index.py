@@ -116,6 +116,51 @@ def build_cards(d, is_child=False):
             'ref': it.get('ref'),
         }
         cards.append(card)
+    items = [it for s in d.get('sections', []) if s.get('kind') == 'items' for it in s.get('items', [])]
+    for i_idx, it in enumerate(items):
+        name = it.get('name', '')
+        level = it.get('level')
+        card = {
+            'id': f'{rid}/item/{level or "x"}/{slug(name)}/{i_idx}',
+            'name': name,
+            'kind': '物品',
+            'resource_id': rid,
+            'parent_id': d.get('parent') if is_child else rid,
+            'level': level,
+            'price': it.get('price'),
+            'acquisition': None,
+            'prerequisite': it.get('prerequisite') or d.get('prerequisite'),
+            'summary': make_summary(it.get('text') or ''),
+            'ref': None,
+        }
+        cards.append(card)
+    if d.get('type') == '專長':
+        texts = []
+        lvs = []
+        for s in d.get('sections', []):
+            if s.get('kind') == 'levels':
+                for r in s.get('rows', []):
+                    if r.get('level'):
+                        lvs.append(str(r['level']))
+                    if r.get('label'):
+                        texts.append(str(r['label']))
+            elif s.get('kind') == 'prose':
+                texts.append(s.get('text', ''))
+        summ = (d.get('summary') or '') + ' ' + '；'.join(texts)
+        card = {
+            'id': f'{rid}/zhuangzhang',
+            'name': d.get('name', ''),
+            'kind': '專長',
+            'resource_id': rid,
+            'parent_id': d.get('parent') if is_child else rid,
+            'level': '/'.join(lvs) if lvs else None,
+            'price': None,
+            'acquisition': None,
+            'prerequisite': d.get('prerequisite'),
+            'summary': make_summary(summ),
+            'ref': None,
+        }
+        cards.append(card)
     return cards
 
 
@@ -124,7 +169,7 @@ def main():
         paths = sys.argv[1:]
     else:
         paths = []
-        for sub in ('title', 'child', 'grimoire', 'xiuzhen', 'doujutsu', 'gaizao', 'bloodline', 'jiyi'):
+        for sub in ('title', 'child', 'grimoire', 'xiuzhen', 'doujutsu', 'gaizao', 'bloodline', 'jiyi', 'wupin', 'nengliangchi', 'specialty'):
             paths += sorted(glob.glob(os.path.join(ROOT, 'data', sub, '*.json')))
     docs = {}
     for p in paths:

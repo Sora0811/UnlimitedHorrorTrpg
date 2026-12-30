@@ -1,0 +1,32 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_廣博知識",
+  "type": "專長",
+  "name": "廣博知識",
+  "source": "資源/專長/心智系專長",
+  "category": "一般專長",
+  "subcategory": "心智系",
+  "essence": null,
+  "prerequisite": "需求智力 4",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "2",
+          "label": "2級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在進行使用學識技能與科學技能的知識檢定時，不會受到沒有專業懲罰。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

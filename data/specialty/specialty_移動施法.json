@@ -1,0 +1,21 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_移動施法",
+  "type": "專長",
+  "name": "移動施法",
+  "source": "資源/專長/超魔專長",
+  "category": "超魔專長",
+  "subcategory": "一階",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "可以一邊移動一邊施展法術的技巧。魔力消耗增加 1 點，若你施法時間大於等於標準動作，你可以在施法後移動你基礎移動速度一半。對於超過 1 輪施法時間的法術，你每回合可以使用該能力一次。施法者在 C 級以下時無法使用。"
+    }
+  ],
+  "notes": []
+}

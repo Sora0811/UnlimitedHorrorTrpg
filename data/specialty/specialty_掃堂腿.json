@@ -1,0 +1,32 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_掃堂腿",
+  "type": "專長",
+  "name": "掃堂腿",
+  "source": "資源/專長/戰鬥系專長",
+  "category": "戰鬥專長",
+  "subcategory": null,
+  "essence": null,
+  "prerequisite": "需求力量3 ，肉搏技能 2 級",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "2",
+          "label": "2 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "每輪一次，當人物使用近戰肉搏攻擊對目標造成至少 1 點傷害後，人物可以指定其中一名受到傷害的單位，被指定的單位必須進行一次敏捷 + 運動（平衡感）檢定， DC 爲其受到的傷害，若檢定未通過，則立刻倒地。該專長對體積大於目標3點或是力量值超出人物力量值 3 點以上的目標無效。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

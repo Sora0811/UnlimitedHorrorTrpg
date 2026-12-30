@@ -1,0 +1,77 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_狙擊大師",
+  "type": "專長",
+  "name": "狙擊大師",
+  "source": "資源/專長/戰鬥系專長",
+  "category": "戰鬥專長",
+  "subcategory": null,
+  "essence": null,
+  "prerequisite": "需求敏捷 3 ，沉着 3 ，決心 3 ，槍械技能 3 級並擁有專業“步槍”",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "你必須使用分類爲“步槍”的槍械才能使用和獲得本專長帶來的所有效果。"
+    },
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "1",
+          "label": "1 級：射擊專注",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "當你手中持槍時，一切艱險與痛苦你都會忘記。\n\n人物在使用步槍進行遠程攻擊檢定時獲得等同於本專長等級的專長加值。"
+        },
+        {
+          "level": "2",
+          "label": "2 級：耐心瞄準",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "用漫長的寂靜作爲那致命一槍的宣告。\n\n當人物進行瞄準攻擊時，瞄準攻擊可提供的加值上限提升等同於本專長等級的數值；同時，人物在進行遠程槍械攻擊時總是視作已瞄準了 1 輪。"
+        },
+        {
+          "level": "3",
+          "label": "3 級：戰術介入",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "瞬間的選擇和鋼鐵般的意志使你能抓住最微小的有利機會來進行精準的射擊。\n\n當人物進行瞄準攻擊時，每瞄準 1 輪，就可以忽略 1 點對方因掩蔽帶來的防禦加值。你所能忽略的掩蔽加值最多相當於你因瞄準而獲得的加值上限；此外，人物在進行遠程槍械攻擊時總是視作已瞄準了 1 輪，這與本專長 2 級所提供的效果疊加。"
+        },
+        {
+          "level": "4",
+          "label": "4 級：定點打擊",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "以精準的攻擊突破對方防禦上的每一寸縫隙。\n\n當人物在使用步槍進行遠程攻擊時，你可以選擇將因瞄準所獲得攻擊 DP 獎勵的部分或全部轉化爲同樣數值的額外破甲值或者忽略等額的特定部位減值。"
+        },
+        {
+          "level": "5",
+          "label": "5 級：一槍一殺",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "當你拿起你的來復槍時，所有的人都會臥倒，就是這麼簡單。\n\n人物可以以一個迅捷動作，使本輪的所有遠程槍械攻擊承受最多等於此專長等級的無名減值，獲得同等數量的附加成功。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

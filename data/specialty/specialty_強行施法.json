@@ -1,0 +1,21 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_強行施法",
+  "type": "專長",
+  "name": "強行施法",
+  "source": "資源/專長/超魔專長",
+  "category": "超魔專長",
+  "subcategory": "二階",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "當你被打斷時，你可以無視一次打斷效果。你必須在打斷效果使用之前決定是否使用本超魔能力。發動本超魔後，該法術魔力消耗增加一倍，打斷效果的其餘效果照常結算（如傷害）。你在神祕學上每有 1 個附加成功，就可以在一場遭遇裏無視一次。施法者在 B 級以下時無法使用。"
+    }
+  ],
+  "notes": []
+}

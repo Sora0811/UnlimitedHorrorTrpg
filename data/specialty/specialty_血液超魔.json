@@ -1,0 +1,21 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_血液超魔",
+  "type": "專長",
+  "name": "血液超魔",
+  "source": "資源/專長/超魔專長",
+  "category": "超魔專長",
+  "subcategory": "一階",
+  "essence": null,
+  "prerequisite": null,
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "這個超魔允許你用鮮血來支付額外的代價。以對自己造成 1 點耐力傷害爲代價，你可以減少使用超魔時的4點魔力消耗，或者減少增幅法術時的 2 點魔力消耗，但是這些被減少的消耗仍然會被計算到上限中。施法者在 C 級以下無法使用此超魔。"
+    }
+  ],
+  "notes": []
+}

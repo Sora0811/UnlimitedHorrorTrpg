@@ -1,0 +1,42 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_肌肉大猩猩",
+  "type": "專長",
+  "name": "肌肉大猩猩",
+  "source": "資源/專長/輪迴隊專長",
+  "category": "輪迴隊專長",
+  "subcategory": null,
+  "essence": null,
+  "prerequisite": "需求力量9以上，需求耐力9以上",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "2",
+          "label": "2級：腦子裏都是肌肉",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "作爲一名習慣用拳頭和武力解決問題的武者，你的身體本能要比荒廢許久的腦筋更管用。久而久之，你已經習慣了靠延髓反射和身體本能來解決問題……而且還出奇的有效！\n\n當你以智力進行對抗時，你可以以一半的耐力值代替智力進行對抗。"
+        },
+        {
+          "level": "3",
+          "label": "3級：老子沒有智力",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "永久獲得1點智力丟失，你現在以智力進行對抗時，可以以全部的耐力值代替之。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

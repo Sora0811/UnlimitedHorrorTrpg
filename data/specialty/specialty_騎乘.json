@@ -1,0 +1,62 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_騎乘",
+  "type": "專長",
+  "name": "騎乘",
+  "source": "資源/專長/戰鬥系專長",
+  "category": "戰鬥專長",
+  "subcategory": null,
+  "essence": null,
+  "prerequisite": "需求敏捷3，動物溝通技能 3 級",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "1",
+          "label": "1 級：騎乘戰鬥",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在進行動物溝通（騎術）技能相關檢定時獲得等同於本專長的專長加值。"
+        },
+        {
+          "level": "2",
+          "label": "2 級：精通騎乘戰鬥",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物駕馭生物類載具時，在攻擊檢定上獲得等同於本專長等級的專長加值。"
+        },
+        {
+          "level": "3",
+          "label": "3 級：坐騎閃避",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物駕馭生物類載具時，每回合一次，當自身受到攻擊時，人物可以使用坐騎的防禦代替自身的防禦，若如此做，則人物還可以在防禦上獲得 3 點 閃避加值。"
+        },
+        {
+          "level": "4",
+          "label": "4 級：奮力衝鋒",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "當人物進行騎乘衝鋒時，在該次衝鋒中 可以忽略所有體積小於坐騎體積一半且可能阻礙坐騎進行衝鋒的物體（包括生物）。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_鼓舞士氣",
+  "type": "專長",
+  "name": "鼓舞士氣",
+  "source": "資源/專長/互動系專長",
+  "category": "一般專長",
+  "subcategory": "互動系",
+  "essence": null,
+  "prerequisite": "需求風度 3 ，表達技能任意子項達到 3 級",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "1",
+          "label": "1 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物在進行表達 技能 相關檢定時獲得等同於本專長等級的專長加值。"
+        },
+        {
+          "level": "2",
+          "label": "2 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "只要友方輪迴者位於人物敏感範圍內，其（不包括人物自身）便可以在攻擊檢定上獲得 1DP 士氣加值。"
+        },
+        {
+          "level": "3",
+          "label": "3 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "每天一次，人物可以消耗一個小時進行一次風度 + 表達 檢定 ，爲自己敏感範圍內的友方輪迴者（包括自身在內）恢復等同於該次檢定成功數 *1 點意志力，透過此法恢復的意志力上限爲施展者的表達技能。無論如何，每個單位 每天最多隻能透過本專長恢復 1 次意志力 。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

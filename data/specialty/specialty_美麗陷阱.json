@@ -1,0 +1,32 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_美麗陷阱",
+  "type": "專長",
+  "name": "美麗陷阱",
+  "source": "資源/專長/互動系專長",
+  "category": "一般專長",
+  "subcategory": "互動系",
+  "essence": null,
+  "prerequisite": "需求傾城之貌 2 ，掩飾技能 3 級",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "2",
+          "label": "2 級",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物可以以風度代替操控作爲關鍵屬性進行掩飾 技能 相關檢定。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

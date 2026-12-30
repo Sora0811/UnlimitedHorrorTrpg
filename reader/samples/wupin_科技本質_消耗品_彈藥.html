@@ -1,0 +1,680 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>彈藥 — UHTRPG 資源</title>
+<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "wupin_科技本質_消耗品_彈藥", "type": "物品", "name": "彈藥", "source": "資源/物品/科技本質/消耗品/彈藥", "essence": "科技本質", "prerequisite": null, "oncePrice": null, "summary": "", "sections": [{"kind": "prose", "title": "消耗品", "text": "無論如何，除非有特殊說明。否則消耗品分類的物品無法被進行投影。\n\n消耗品的物品意味者若沒有特殊說明，該物品使用一次後即會失去。一般情況下該物品一旦使用，則無法再次使用第二次。"}, {"kind": "prose", "title": "基礎彈藥", "text": "主神空間兌換的彈藥相當廉價，同等級的武器中，所有口徑的彈藥價格相同。\n\n所有彈藥的本質：科技本質\n\n所有彈藥的分類：消耗品\n\n基礎箭矢：所有種類都是1分1000發\n\n基礎弩矢：所有種類都是1分1000發\n\n基礎手槍彈：所有種類都是 1 分 1000 發\n\n基礎步槍彈：所有種類都是 1 分 500 發\n\n基礎機槍彈：所有種類都是 1 分 500 發\n\n基礎霰彈：所有種類都是 1 分 500 發\n\n基礎榴彈：所有種類都是 1 分 20 發\n\n火箭彈（炮彈）：所有種類都是 50 發 / 分。\n\n2MMEC ： 1 分 10 發\n\n4MMEC ： 1 分 1 發\n\n暴矢彈： 1 分 50 發\n\n反器材彈： 100 發 / 分\n\n特種彈鏈：所有種類的特種彈鏈都是原本的子彈價格*2，並且一買就是一千發。"}, {"kind": "prose", "title": "特種彈藥", "text": "殺人的不是槍械，而是子彈。\n\n只有外行人才僅僅看重槍械，子彈的力量一樣重要。\n\n這些特殊用途的彈藥能夠適用於部分特別場合，但是通常都會帶來被稱作‘特種彈藥減值’的器械減值，表現在你的攻擊判定上。"}, {"kind": "prose", "title": "子彈的改造分爲兩種", "text": "一種爲材質改造，一種爲物品改造\n\n每種子彈都可以選擇一種材質改造和一種物品改造，效果疊加。\n\n還有一種爲特殊子彈，這種子彈無法附加任何類型的改造。\n\n注：資源中沒有特殊說明的子彈改造，一般默認爲物品改造。\n\n注：若啓動掃射，火力壓制能特殊能力時若使用經過改造的子彈，則必須本次射出的子彈全部爲同一類型，若類型不同，則視爲射出的皆爲普通子彈。"}, {"kind": "items", "title": "所有子彈可改造類型", "items": [{"name": "紅寶石魔力子彈", "essence": "魔幻本質", "price": "所有彈藥都有這種類型。價格是原來的 50 倍。", "category": "材質改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用本子彈具有『魔法』特質。"}], "prerequisite": null, "text": "用紅寶石粉末製成火藥，彈頭經過特殊的法術祝福製成的彈藥。", "abilities": []}, {"name": "銀彈", "essence": "科技本質", "price": "所有彈藥都有這種類型。價格是原來的 5 倍。", "category": "材質改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "性能相對很差，使用時攻擊承受 2DP 器械減值。但是，具有『銀質』的特質。這可以使其突破某些生物的傷害減免，且可以對某些生物造成特殊效果。"}], "prerequisite": null, "text": "特別定製的銀質彈藥。", "abilities": []}, {"name": "水銀彈", "essence": "魔幻本質", "price": "所有子彈都具有這種類型，價格是原本的十五倍。", "category": "材質改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "射擊獲得『銀』特性，使用時攻擊 -2DP ，對狼人能額外造成二點惡性傷害。若造成傷害時狼人處於變身狀態，那麼每輪會造成一點額外的惡性傷害，狼人可以擲耐力來豁免，每二個成功數降低一級，六個成功數完全抵消。"}], "prerequisite": null, "text": "吸血鬼針對狼人所開發的子彈，雖然說是『水銀彈』，但其實填裝的是液化硝酸銀。", "abilities": []}, {"name": "紫外線彈", "essence": "魔幻本質", "price": "所有子彈都具有這種類型，價格是原本的十五倍。", "category": "材質改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "當傷害到吸血鬼（或具有類似的畏懼陽光特性的種族）時，會額外造成三點惡性傷害，且一輪內行動受到 -3DP 減值，視爲處於光照下。使用時攻擊 -2DP 。"}], "prerequisite": null, "text": "狼人針對吸血鬼所開發的子彈，通過某種技術在彈頭內保存有極強的紫外線，對吸血鬼來說相當於直接照射程度的陽光。", "abilities": []}, {"name": "特攻類穿甲彈", "essence": "科技本質", "price": "所有子彈都具有這種類型，每一發需要花費 100 分。", "category": "材質改造 + 物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用本子彈會 +4 破甲，命中後額外造成 1 點惡性傷害，並且使本次攻擊獲得【貫穿】特性，攻擊物品時可以再忽略 5 點硬度。該彈擊發時產生的後坐力極大，因此在射擊時所需的基本力量提升 3 點，使用本子彈只能單發射擊。"}], "prerequisite": null, "text": "彈頭由白金制就，上面佈滿了細密的螺旋狀紋路，彈頭整體的流線相當銳利，而後方裝填爆炸物的彈身部分卻顯得很粗壯。彈身上有紅黃藍三條螺紋標記。這種特攻類穿甲彈是專門爲了有效徂殺躲在防彈車體內的目標而開發出來的。雖然子彈不是一定可以擊穿防彈車體的裝甲。但是到目前爲止，還沒有任何防彈玻璃或者是避彈衣可以擋得住它的輕輕一擊。無論是從彈頭的設計還是彈體爆炸物的裝填都以提升強穿透力爲前提。但與其超強的穿透力相對應，普通的槍支根本無法承受這種子彈擊發時產生的爆炸力。", "abilities": []}, {"name": "貧鈾穿 甲彈", "essence": "科技本質", "price": "所有彈藥都擁有這種類型，價格爲原本的 10 倍。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用這種彈藥會使武器的破甲 +1 。使用時攻擊 -1DP 。"}], "prerequisite": null, "text": "使用核廢料貧化鈾製作而成的彈頭，長期使用可能導致輻射症狀。", "abilities": []}, {"name": "曳光彈", "essence": "科技本質", "price": "所有的彈藥都擁有這種類型，價格爲原本的 5 倍。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用這種彈藥的武器在連射時獲得 +1 洞察加值並且視爲擁有激光瞄準器，但是通過彈道發現射手位置的目視判定難度降爲 1 。使用時攻擊獲得 2DP 器械減值。"}], "prerequisite": null, "text": "曳光彈能夠顯示子彈的軌跡，用以指示或辯識當前的射擊狀態，通常混裝於其他彈藥之間。", "abilities": []}, {"name": "對靈體子彈", "essence": "魔幻本質", "price": "所有彈藥都有這種類型。價格是原來的 50 倍。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "這種子彈在射擊靈體時，如常造成傷害，但是並不視爲擁有【魔法】和【幽冥】特性。"}], "prerequisite": null, "text": "它們是用來對付鬼魂的。他只對鬼魂和不死生物產生特殊效果，對人類和其他生物造成正常傷害。", "abilities": []}, {"name": "穩定尾翼脫殼穿甲彈", "essence": "科技本質", "price": "除榴彈和霰彈外所有的彈藥都擁有這種類型，價格爲原本的 20 倍。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用這種彈藥會使武器傷害減少 2 點，但是破甲增加 4 點。"}], "prerequisite": null, "text": "這種彈藥擁有強勁的貫穿能力，但脫離後的次口徑彈藥缺乏軟殺傷性。", "abilities": []}, {"name": "燃燒彈／乾冰彈／強酸彈", "essence": "科技本質", "price": "所有彈藥都擁有這種類型，價格爲原本的 50 倍。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用這三種彈藥會讓武器造成的傷害轉化爲火焰／凍寒／腐蝕類型。使用本子彈射程會減半，並且攻擊獲得 2DP 器械減值。"}], "prerequisite": null, "text": "", "abilities": []}]}, {"kind": "items", "title": "手槍彈，步槍彈，機槍彈可改造類型", "items": [{"name": "橡膠彈", "essence": "科技本質", "price": "只有手槍彈，步槍彈和機槍彈具有這種類型。價格不變。", "category": "材質改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用橡膠彈則只能造成衝擊傷害。"}], "prerequisite": null, "text": "這是由橡膠製作成的子彈。", "abilities": []}, {"name": "聖銀彈", "essence": "魔幻本質", "price": null, "category": "材質改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用聖銀彈的射擊可以增加 2 點破甲和 6 點破魔，以及使你的攻擊獲得【魔法】【神聖】【銀】特性。使用時攻擊獲得 2DP 器械減值。"}], "prerequisite": null, "text": "由大量的神職人員們用幾乎一年的時間不間斷的進行祈禱，往一直處於特殊熔化狀態的白銀中注入純淨的聖力，這種子彈被稱作聖銀彈，一年大約只能製造一百發左右。\n\n只有手槍彈，步槍彈和機槍彈具有這種類型，價格爲 50 分 1 發。", "abilities": []}, {"name": "半金屬包覆彈", "essence": "科技本質", "price": "手槍彈、步槍彈和機槍彈擁有這種類型，價格爲原本的 10 倍。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用這種彈藥會爲武器帶來【爆矢】特性，然而這種彈藥的穿透力嚴重不足，被攻擊的目標若有盔甲防禦，其盔甲防禦值視爲比原本值高 2 點。使用時攻擊承受 1DP 器械減值。"}], "prerequisite": null, "text": "即性質惡劣，聲名狼籍的達姆彈。", "abilities": []}, {"name": "破片彈", "essence": "科技本質", "price": "在手槍、步槍、機槍以及霰彈槍擁有這種類型，價格爲5 00 分 1 發。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用這種彈藥的武器攻擊後若成功造成傷害，則對目標額外造成 5 點嚴重穿刺傷害。使用時攻擊承受 1DP 器械減值。"}], "prerequisite": null, "text": "破片手雷的子彈版本。", "abilities": []}, {"name": "腐蝕彈", "essence": "科技本質", "price": "在手槍、步槍、機槍以及霰彈槍擁有這種類型，價格爲 10 分 1 發。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "命中後，目標受到 5 點噁心不良點數，耐力豁免，這些不良狀態會以每輪 1 點的速度自行恢復。"}], "prerequisite": null, "text": "讓你渾身不適的子彈", "abilities": []}, {"name": "震撼彈", "essence": "科技本質", "price": "在手槍、步槍、機槍以及霰彈槍擁有這種類型，價格爲 10 分 1 發。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "命中後，目標受到 5 點耳鳴不良點數，耐力豁免，這些不良狀態會以每輪 1 點的速度自行恢復。"}], "prerequisite": null, "text": "震撼彈的的子彈版本", "abilities": []}, {"name": "閃光彈", "essence": "科技本質", "price": "在手槍、步槍、機槍以及霰彈槍擁有這種類型，價格爲 10 分 1 發。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "命中後，目標受到 5 點目眩不良點數，耐力豁免，這些不良狀態會以每輪 1 點的速度自行恢復。"}], "prerequisite": null, "text": "閃光彈的的子彈版本", "abilities": []}, {"name": "銘文彈藥", "essence": "魔幻本質", "price": "只有手槍彈，步槍彈和機槍彈具有這種類型，價格爲 100 分 1 發。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用這種彈藥攻擊時可以忽略黑暗生物至多 4 點任意類型的防禦，並且可以選擇將這次攻擊造成的傷害一半將轉換成神聖能量傷害，以及使你的攻擊獲得【魔法】【神聖】特性。若你該次攻擊不具備【貫穿】或者【超級貫穿】特性，這種子彈將會留在黑暗生物體內，並且在目標每輪行動開始時造成額外 1 點神聖嚴重傷害，這個傷害無法被抵消吸收，持續到目標拔除了子彈爲止。"}], "prerequisite": null, "text": "這種子彈的彈殼表面通過激光雕刻上了密密麻麻的銘文，並通過了道士灌輸真氣製造而成，對黑暗生物可造成大量傷害。\n\n目標可以以一個迅捷動作強行拔出子彈，這會對其造成 1 點無法吸收減免的穿刺嚴重傷害，也可以花費 15 分鐘進行一次 DC 爲 5 的智力 + 醫療 ( 手術）檢定，若成功則可以取出子彈並無須承受額外傷害。此外，目標也可以整輪動作進行一次 DC 爲 3 的智力 + 醫療（急救）檢定臨時止住傷害，持續 15 分鐘。 如果用這種子彈攻擊非黑暗生物，你將無法從這種子彈中獲得任何好處。\n\n使用這種彈藥時你在遠程槍械攻擊檢定上承受 3DP 器械減值。", "abilities": []}, {"name": "海怪", "essence": "科技本質", "price": "只有步槍彈和機槍彈具有這種類型，價格爲5分1發。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用這種彈藥攻擊時，忽略 5 點由超出基礎射程而帶來的減值。這仍無法使武器的攻擊超出最大射程。同時，使用這種彈藥攻擊時，武器的破甲值會提升 1 。"}], "prerequisite": null, "text": "這是星際陸戰隊用以射擊遠處的目標而改造的彈藥。", "abilities": []}, {"name": "復仇者", "essence": "科技本質", "price": "只有步槍彈和機槍彈具有這種類型，價格爲5分1發。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用這種彈藥攻擊時，槍械的破甲值提升 5點。"}], "prerequisite": null, "text": "星際陸戰隊經常面對皮糙肉厚的敵人。", "abilities": []}, {"name": "地獄火", "essence": "科技本質", "price": "只有步槍彈和機槍彈具有這種類型，價格爲D+100分1發。", "category": "物品改造", "size": null, "level": "D", "stats": [{"k": "效果", "v": "使用這種彈藥攻擊時，無視目標4點傷害減免。"}], "prerequisite": null, "text": "極強的穿透力，幫助星際陸戰隊戰勝巨大的怪物。", "abilities": []}]}, {"kind": "items", "title": "霰彈可改造類型", "items": [{"name": "12 號散彈", "essence": "科技本質", "price": "散彈具有這種類型，價值是原來的的 50 倍。", "category": "材質改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用這種子彈會在進行單發射擊時，自動連射並獲得相應好處（強制攻擊目標四周的目標，哪怕你不想這麼做也不行），同時沒有連射自動攻擊造成的 dp 減值。"}], "prerequisite": null, "text": "這裏面除了火藥之外還裝滿了鐵砂。", "abilities": []}, {"name": "穿甲矛彈", "essence": "科技本質", "price": "霰彈具有這種類型。價格是原來的 2 倍。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "這種子彈在射擊時目標若爲對輕裝甲時，在計算破甲之前其盔甲防禦減半，但是若目標爲載具或者重裝甲時不但沒有加值，而且對方的重甲提供的盔甲防禦或者裝甲值視爲 2 倍。"}], "prerequisite": null, "text": "細小的類似飛鏢的穿甲彈藥。", "abilities": []}, {"name": "24 號散彈", "essence": "科技本質", "price": "散彈具有這種類型，價值是原來的的 50 倍。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用這種子彈會使槍械破甲 -2 ，但是攻擊具有【爆矢】特性。"}], "prerequisite": null, "text": "特裝的彈頭，降低了衝擊力之後換來了爆炸的特性", "abilities": []}, {"name": "獨頭彈", "essence": "科技本質", "price": "散彈具有這種類型，價格是原來的 50 倍。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用這種子彈會使傷害降低 2 點，但是攻擊具有【眩暈】特性。"}], "prerequisite": null, "text": "特裝的具備衝擊力的彈頭，但是降低了其造成傷害的能力", "abilities": []}]}, {"kind": "items", "title": "榴彈可改造類型", "items": [{"name": "破甲彈", "essence": "科技本質", "price": "榴彈具有這種類型。價格是原來的 10 倍。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用本子彈會 +2 破甲。"}], "prerequisite": null, "text": "這種子彈具備非常特殊的彈頭，擁有較強的穿透力。", "abilities": []}, {"name": "電磁脈衝彈", "essence": "科技本質", "price": "榴彈具有這種類型。價格是原來的 20 倍", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "可以在射中目標周圍 10 米內產生EMP力場。"}], "prerequisite": null, "text": "對四周發射巨大的 EMP 力場，使周圍的電子物品癱瘓。", "abilities": []}]}, {"kind": "items", "title": "高斯子彈可改造類型", "items": [{"name": "微聚變高斯子彈", "essence": "科技本質", "price": "2MMEC ， 4MMEC 彈具有這種類型，價格爲 D+500 分。", "category": "物品改造", "size": null, "level": "D", "stats": [{"k": "效果", "v": "使用本子彈命中目標後，除了正常傷害，額外對周圍 100 米半徑內造成 10 點範圍性傷害，反射豁免，你進行槍械攻擊檢定，成功數爲反射的減值，被直接命中的目標無法豁免。"}], "prerequisite": null, "text": "這種子彈爲高斯槍械特有。彈頭處加裝了核聚變的微型爆炸裝置。", "abilities": []}]}, {"kind": "items", "title": "導彈可改造類型", "items": [{"name": "錐型裝藥穿甲彈", "essence": "科技本質", "price": "導彈具有這種類型。價格與原先相同。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用這種火箭彈會使你的炮擊範圍減半，但是破甲增加 2 點。"}], "prerequisite": null, "text": "將火箭頭的體積縮小，增加其穿透力，但是犧牲的是其攻擊範圍。", "abilities": []}, {"name": "高爆人員殺傷彈", "essence": "科技本質", "price": "火箭彈具有這種類型，價格與原先相同。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用這種火箭會使你的炮擊範圍翻倍，但是降低 4 點破甲，若武器的破甲低於 4 則無法使用本改造的火箭彈。"}], "prerequisite": null, "text": "這種火箭彈的殺傷範圍擴大，但是其設計之初就喪失了一定的穿甲能力。", "abilities": []}, {"name": "特質腐壞彈", "essence": "科技本質", "price": "導彈具有這種類型，價格增加 200 分。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用本導彈攻擊目標，若目標在爆炸範圍內且受到了傷害，則目標將身上已有的嚴重或者衝擊傷害最多 5 點轉化爲惡性傷害，這是一個自然本質的毒素效果。"}], "prerequisite": null, "text": "喪心病狂的腐壞彈，可以最大限度的污染被腐壞的地質結構，不單單是破壞土地肥力，甚至可以污染水源與空氣，甚至造成山體松塌，岩石風化。每發特質腐壞彈都可以對擊中的地質結構與植物結構造成極爲惡劣的印象，借用無煙火藥，爆炸產生的爆風可以將毒液吹出很遠，", "abilities": []}, {"name": "空氣燃燒彈", "essence": "科技本質", "price": "導彈具有這種類型，價格增加 200 分。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用本導彈在造成傷害的同時，會點燃周圍的氧氣。立即對範圍內的所有目標再次造成 10 點火焰嚴重傷害。特殊的，因爲會點燃氧氣，在第一輪爆炸時處在傷害範圍內的敵人，若第二輪結束時還在範圍內，則進行一個強韌檢定， DC 爲第一輪受到的火焰傷害，若失敗，則將差值部分的傷害提升爲惡性傷害。該效果對不需要呼吸的目標不起作用。"}], "prerequisite": null, "text": "這種導彈會瞬間爆炸，然後燃起大火，通過大火迅速消耗空氣的氧氣，對敵人造成巨大的傷害。", "abilities": []}, {"name": "鑽地導彈", "essence": "科技本質", "price": "導彈具有這種類型，價格增加 200 分。", "category": "物品改造", "size": null, "level": null, "stats": [{"k": "效果", "v": "使用本導彈進行攻擊時破甲增加 2 點，破壞物體時額外忽略 5 點硬度。這種導彈在命中任何一個載具，堡壘，房間等目標時，會進行鑽入，計算你武器的破甲值與該阻擋物的結構值，若超過，則可以如常鑽入然後在內部進行爆炸，對內部的人員直接造成打擊，忽略對應的掩蔽以及封閉效果。"}], "prerequisite": null, "text": "這是一種針對導彈的改造，使導彈不是擊中目標後爆炸，而是擊中目標後鑽入目標內部進行爆炸。", "abilities": []}]}], "notes": []}</script>
+<style>
+:root{--ink:#1c1916;--muted:#6b6258;--paper:#f7f1e5;--card:#fffdf7;--line:#d9cfbc;--accent:#8c2f21;--gold:#b8862b;--blue:#2f5d7c;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif TC","Source Han Serif TC","Songti TC","Microsoft JhengHei",serif;line-height:1.85;font-size:16.5px;background-image:radial-gradient(rgba(140,47,33,.03) 1px,transparent 1px);background-size:6px 6px}
+main{max-width:880px;margin:0 auto;padding:48px 28px 90px}
+header.kicker{letter-spacing:.35em;font-size:.78rem;color:var(--accent);text-transform:uppercase;margin-bottom:6px}
+h1{font-size:2.5rem;line-height:1.25;margin:0 0 10px;letter-spacing:.04em}
+h1::after{content:"";display:block;width:72px;height:3px;background:var(--accent);margin-top:14px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 6px;font-size:.92rem;color:var(--muted)}
+.meta b{color:var(--ink);font-weight:600;margin-right:6px}
+.summary{margin:18px 0 8px;padding:16px 20px;border-left:3px solid var(--gold);background:linear-gradient(90deg,rgba(184,134,43,.08),transparent 70%)}
+.summary p{margin:.45em 0}
+nav.toc{margin:26px 0 8px;font-size:.88rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 16px}
+nav.toc a{color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--line)}
+section.block{margin:46px 0 0}
+h2{font-size:1.45rem;letter-spacing:.08em;margin:0 0 16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h2::before{content:"◆";color:var(--accent);font-size:.7em;margin-right:10px;vertical-align:middle}
+.levels{display:flex;flex-direction:column;gap:14px}
+.level-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px 22px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.lv-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.lv-badge{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;padding:0 10px;border-radius:50%;background:var(--accent);color:#fff;font-size:1.05rem;letter-spacing:.02em;font-weight:700}
+.lv-label{font-size:1.12rem;font-weight:700;letter-spacing:.03em}
+.price{margin-left:auto;font-family:Georgia,"Times New Roman",serif;font-size:1rem;font-weight:700;color:var(--accent);background:#fbf1df;border:1px solid #e8d3a9;border-radius:999px;padding:2px 14px;white-space:nowrap}
+.lv-branch{font-size:.85rem;color:var(--muted);margin-top:4px}
+.marks{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
+.mark{font-size:.86rem;padding:2px 10px;border-radius:3px;background:#edf2f4;border:1px solid #cfdde3;color:var(--blue)}
+.mark.tree{background:#eef5ee;border-color:#cfdfcf;color:#3b5a38}
+ul.traits{margin:10px 0 2px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px}
+ul.traits li{font-weight:600}
+.rank{display:inline-block;font-size:.74rem;font-weight:600;color:var(--accent);border:1px solid #dcb2a8;background:#fbeeea;border-radius:3px;padding:0 7px;margin-left:8px;vertical-align:1px}
+.special,.lv-text{margin:10px 0 0;font-size:.95rem}
+.features{display:flex;flex-direction:column;gap:16px}
+.feature h3{margin:0 0 6px;font-size:1.08rem;letter-spacing:.02em}
+.lv-mini{display:inline-block;font-size:.74rem;color:#fff;background:var(--accent);border-radius:3px;padding:0 7px;margin-right:8px;vertical-align:1px;font-weight:400}
+.ref{float:right;font-size:.74rem;color:#a59a8b;font-weight:400;font-family:Georgia,serif;letter-spacing:.02em}
+.ftext p{margin:.35em 0}
+.branch-h{margin:26px 0 6px;font-size:1.12rem;letter-spacing:.06em;color:var(--accent);border-left:4px solid var(--accent);padding-left:10px}
+.skill-lv{font-size:.82rem;letter-spacing:.25em;color:var(--muted);margin:16px 0 6px;border-bottom:1px dashed var(--line);padding-bottom:3px}
+.skills{display:flex;flex-direction:column;gap:10px}
+.skill{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px;padding:10px 16px}
+.skill h4{margin:0 0 4px;font-size:1.03rem;letter-spacing:.02em}
+.skill h4 .price{font-size:.82rem;padding:0 10px;margin-left:10px;vertical-align:1px}
+.smeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.84rem;color:var(--muted);margin:2px 0 4px}
+.smeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.skill p{margin:.3em 0;font-size:.95rem}
+.effect{margin:.2em 0}
+.snote{color:var(--muted);font-size:.86rem}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:.92rem}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f0e6d2;letter-spacing:.05em}
+.prose p{margin:.5em 0}
+footer{margin-top:70px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+@media print{body{background:#fff}main{padding:0}.level-card,.skill,.feature{break-inside:avoid}}
+@media (max-width:620px){h1{font-size:2rem}main{padding:28px 16px 60px}.price{margin-left:0}}
+.trait-blocks{margin-top:12px;border-top:1px dashed var(--line);padding-top:8px;display:flex;flex-direction:column;gap:10px}
+.tb-name{font-weight:700;font-size:1.02rem;letter-spacing:.01em}
+.tb-text{margin-top:2px;font-size:.95rem}
+.tb-text p{margin:.3em 0}
+.copy{margin-left:auto;font-size:.78rem;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:4px;padding:3px 10px;font-family:inherit;line-height:1.6}
+.copy:hover{border-color:var(--accent);color:var(--accent)}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#1c1916;color:#fff;padding:8px 18px;border-radius:4px;font-size:.85rem;opacity:0;transition:opacity .2s;pointer-events:none;z-index:99}
+.toast.show{opacity:.92}
+@media print{.copy{display:none}}
+.parent-link{font-size:.85rem;color:var(--muted);margin:0 0 6px}
+.parent-link a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,47,33,.3)}
+.rel-pill{display:inline-block;font-size:.72rem;border:1px solid #dcb2a8;background:#fbeeea;color:var(--accent);border-radius:3px;padding:0 7px;margin-left:6px}
+.children{display:flex;flex-direction:column;gap:8px}
+.child-card{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px;padding:9px 14px;color:var(--ink);text-decoration:none}
+.child-card:hover{border-color:var(--accent);background:#fff}
+.child-name{font-weight:700;font-size:1.02rem}
+.child-go{margin-left:auto;font-size:.8rem;color:var(--muted)}
+.child-card .ref{float:none;margin-left:auto}
+.trait-children{margin-top:5px;font-size:.86rem}
+.trait-children a.child-link{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,47,33,.35);padding-bottom:1px}
+.trait-children a.child-link:hover{border-bottom-color:var(--accent)}
+.tb-choice p{margin:.28em 0}
+.tb-choice.chosen{background:#fbf1df;border-left:3px solid var(--gold);padding:4px 10px;border-radius:3px;margin-top:4px}
+.opt-note{font-size:.9rem;color:var(--muted);margin:0 0 10px}
+.opt-rule{font-size:.86rem;color:var(--muted);background:#fff;border-left:3px solid var(--line);padding:6px 12px;margin:0 0 10px}
+.opt-hint{font-size:.82rem;color:var(--muted);margin:0 0 6px}
+.opt-result{margin-top:10px}
+.opt-item{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 14px;margin:6px 0}
+.opt-item h4{margin:2px 0 4px;font-size:.95rem;color:var(--accent)}
+.opt-result .ob{margin:4px 0;font-size:.92rem}
+.opt-result .ob-key{display:inline-block;font-size:.78rem;background:#fff;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-right:6px;color:var(--muted)}
+.opt-result .ob p{display:inline;margin:0}
+.opt-result .ob p+p{display:block}
+.opt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;margin:4px 0 8px}
+.opt-choice{cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 14px}
+.opt-choice:hover{border-color:var(--accent)}
+.opt-status{font-size:.85rem;color:var(--accent);margin-top:4px}
+.opt-clear{font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:3px 14px;cursor:pointer;font-family:inherit}
+.opt-clear:hover{border-color:var(--accent);color:var(--accent)}
+.branch-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px;font-size:.9rem}
+.bb-label{color:var(--muted)}
+.bb-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.bb-btn:hover{border-color:var(--accent);color:var(--accent)}
+.bb-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bb-status{margin-left:6px;font-size:.8rem;color:var(--muted)}
+.skill-level-group{margin-bottom:8px}
+.branch-h.sub{font-size:.95rem;margin:8px 0 3px;color:var(--muted);border-bottom:none}
+.preview-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:20px}
+.preview-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
+.lvl-pre-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0 8px}
+.lvl-pre-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:2px 12px;cursor:pointer;font-family:inherit}
+.lvl-pre-btn:hover{border-color:var(--accent);color:var(--accent)}
+.lvl-pre-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.pv-ver{margin:8px 0;padding:6px 10px;border-left:3px solid var(--line);background:var(--card);border-radius:4px}
+.pv-ver h4{margin:0 0 2px;font-size:.88rem;color:var(--muted)}
+.pv-tag{font-size:.76rem;margin-left:4px;font-weight:normal}
+.pv-ver.pv-current{border-left-color:var(--accent)}
+.pv-text p{margin:.3em 0}
+del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
+.pv-table{border-collapse:collapse;width:100%;font-size:.85rem;margin:4px 0 10px}
+.pv-table th,.pv-table td{border:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}
+.pv-table th{background:rgba(184,134,43,.12)}
+.options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
+.options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
+.tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
+</style></head><body><main>
+<header><div class="kicker">物品</div>
+<h1>彈藥</h1>
+<div class="meta"><span><b>本質</b>科技本質</span></div>
+</header>
+<nav class="toc"><a href="#s0">消耗品</a> <a href="#s1">基礎彈藥</a> <a href="#s2">特種彈藥</a> <a href="#s3">子彈的改造分爲兩種</a> <a href="#s4">所有子彈可改造類型</a> <a href="#s5">手槍彈，步槍彈，機槍彈可改造類型</a> <a href="#s6">霰彈可改造類型</a> <a href="#s7">榴彈可改造類型</a> <a href="#s8">高斯子彈可改造類型</a> <a href="#s9">導彈可改造類型</a></nav>
+<section id="s0" class="block"><h2>消耗品</h2><div class="prose"><p>無論如何，除非有特殊說明。否則消耗品分類的物品無法被進行投影。</p><p>消耗品的物品意味者若沒有特殊說明，該物品使用一次後即會失去。一般情況下該物品一旦使用，則無法再次使用第二次。</p></div></section>
+<section id="s1" class="block"><h2>基礎彈藥</h2><div class="prose"><p>主神空間兌換的彈藥相當廉價，同等級的武器中，所有口徑的彈藥價格相同。</p><p>所有彈藥的本質：科技本質</p><p>所有彈藥的分類：消耗品</p><p>基礎箭矢：所有種類都是1分1000發</p><p>基礎弩矢：所有種類都是1分1000發</p><p>基礎手槍彈：所有種類都是 1 分 1000 發</p><p>基礎步槍彈：所有種類都是 1 分 500 發</p><p>基礎機槍彈：所有種類都是 1 分 500 發</p><p>基礎霰彈：所有種類都是 1 分 500 發</p><p>基礎榴彈：所有種類都是 1 分 20 發</p><p>火箭彈（炮彈）：所有種類都是 50 發 / 分。</p><p>2MMEC ： 1 分 10 發</p><p>4MMEC ： 1 分 1 發</p><p>暴矢彈： 1 分 50 發</p><p>反器材彈： 100 發 / 分</p><p>特種彈鏈：所有種類的特種彈鏈都是原本的子彈價格*2，並且一買就是一千發。</p></div></section>
+<section id="s2" class="block"><h2>特種彈藥</h2><div class="prose"><p>殺人的不是槍械，而是子彈。</p><p>只有外行人才僅僅看重槍械，子彈的力量一樣重要。</p><p>這些特殊用途的彈藥能夠適用於部分特別場合，但是通常都會帶來被稱作‘特種彈藥減值’的器械減值，表現在你的攻擊判定上。</p></div></section>
+<section id="s3" class="block"><h2>子彈的改造分爲兩種</h2><div class="prose"><p>一種爲材質改造，一種爲物品改造</p><p>每種子彈都可以選擇一種材質改造和一種物品改造，效果疊加。</p><p>還有一種爲特殊子彈，這種子彈無法附加任何類型的改造。</p><p>注：資源中沒有特殊說明的子彈改造，一般默認爲物品改造。</p><p>注：若啓動掃射，火力壓制能特殊能力時若使用經過改造的子彈，則必須本次射出的子彈全部爲同一類型，若類型不同，則視爲射出的皆爲普通子彈。</p></div></section>
+<section id="s4" class="block"><h2>所有子彈可改造類型</h2><div class="items">
+<article class="item-card" id="item-4-0">
+<div class="item-head">
+<h3>紅寶石魔力子彈</h3>
+<span class="ibadge ib-ess">魔幻本質</span>
+<span class="ibadge">材質改造</span>
+<span class="price">所有彈藥都有這種類型。價格是原來的 50 倍。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用本子彈具有『魔法』特質。</span></div>
+<div class="itext"><p>用紅寶石粉末製成火藥，彈頭經過特殊的法術祝福製成的彈藥。</p></div>
+</article>
+<article class="item-card" id="item-4-1">
+<div class="item-head">
+<h3>銀彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">材質改造</span>
+<span class="price">所有彈藥都有這種類型。價格是原來的 5 倍。</span>
+</div>
+<div class="imeta"><span><b>效果</b>性能相對很差，使用時攻擊承受 2DP 器械減值。但是，具有『銀質』的特質。這可以使其突破某些生物的傷害減免，且可以對某些生物造成特殊效果。</span></div>
+<div class="itext"><p>特別定製的銀質彈藥。</p></div>
+</article>
+<article class="item-card" id="item-4-2">
+<div class="item-head">
+<h3>水銀彈</h3>
+<span class="ibadge ib-ess">魔幻本質</span>
+<span class="ibadge">材質改造</span>
+<span class="price">所有子彈都具有這種類型，價格是原本的十五倍。</span>
+</div>
+<div class="imeta"><span><b>效果</b>射擊獲得『銀』特性，使用時攻擊 -2DP ，對狼人能額外造成二點惡性傷害。若造成傷害時狼人處於變身狀態，那麼每輪會造成一點額外的惡性傷害，狼人可以擲耐力來豁免，每二個成功數降低一級，六個成功數完全抵消。</span></div>
+<div class="itext"><p>吸血鬼針對狼人所開發的子彈，雖然說是『水銀彈』，但其實填裝的是液化硝酸銀。</p></div>
+</article>
+<article class="item-card" id="item-4-3">
+<div class="item-head">
+<h3>紫外線彈</h3>
+<span class="ibadge ib-ess">魔幻本質</span>
+<span class="ibadge">材質改造</span>
+<span class="price">所有子彈都具有這種類型，價格是原本的十五倍。</span>
+</div>
+<div class="imeta"><span><b>效果</b>當傷害到吸血鬼（或具有類似的畏懼陽光特性的種族）時，會額外造成三點惡性傷害，且一輪內行動受到 -3DP 減值，視爲處於光照下。使用時攻擊 -2DP 。</span></div>
+<div class="itext"><p>狼人針對吸血鬼所開發的子彈，通過某種技術在彈頭內保存有極強的紫外線，對吸血鬼來說相當於直接照射程度的陽光。</p></div>
+</article>
+<article class="item-card" id="item-4-4">
+<div class="item-head">
+<h3>特攻類穿甲彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">材質改造 + 物品改造</span>
+<span class="price">所有子彈都具有這種類型，每一發需要花費 100 分。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用本子彈會 +4 破甲，命中後額外造成 1 點惡性傷害，並且使本次攻擊獲得【貫穿】特性，攻擊物品時可以再忽略 5 點硬度。該彈擊發時產生的後坐力極大，因此在射擊時所需的基本力量提升 3 點，使用本子彈只能單發射擊。</span></div>
+<div class="itext"><p>彈頭由白金制就，上面佈滿了細密的螺旋狀紋路，彈頭整體的流線相當銳利，而後方裝填爆炸物的彈身部分卻顯得很粗壯。彈身上有紅黃藍三條螺紋標記。這種特攻類穿甲彈是專門爲了有效徂殺躲在防彈車體內的目標而開發出來的。雖然子彈不是一定可以擊穿防彈車體的裝甲。但是到目前爲止，還沒有任何防彈玻璃或者是避彈衣可以擋得住它的輕輕一擊。無論是從彈頭的設計還是彈體爆炸物的裝填都以提升強穿透力爲前提。但與其超強的穿透力相對應，普通的槍支根本無法承受這種子彈擊發時產生的爆炸力。</p></div>
+</article>
+<article class="item-card" id="item-4-5">
+<div class="item-head">
+<h3>貧鈾穿 甲彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">所有彈藥都擁有這種類型，價格爲原本的 10 倍。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用這種彈藥會使武器的破甲 +1 。使用時攻擊 -1DP 。</span></div>
+<div class="itext"><p>使用核廢料貧化鈾製作而成的彈頭，長期使用可能導致輻射症狀。</p></div>
+</article>
+<article class="item-card" id="item-4-6">
+<div class="item-head">
+<h3>曳光彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">所有的彈藥都擁有這種類型，價格爲原本的 5 倍。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用這種彈藥的武器在連射時獲得 +1 洞察加值並且視爲擁有激光瞄準器，但是通過彈道發現射手位置的目視判定難度降爲 1 。使用時攻擊獲得 2DP 器械減值。</span></div>
+<div class="itext"><p>曳光彈能夠顯示子彈的軌跡，用以指示或辯識當前的射擊狀態，通常混裝於其他彈藥之間。</p></div>
+</article>
+<article class="item-card" id="item-4-7">
+<div class="item-head">
+<h3>對靈體子彈</h3>
+<span class="ibadge ib-ess">魔幻本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">所有彈藥都有這種類型。價格是原來的 50 倍。</span>
+</div>
+<div class="imeta"><span><b>效果</b>這種子彈在射擊靈體時，如常造成傷害，但是並不視爲擁有【魔法】和【幽冥】特性。</span></div>
+<div class="itext"><p>它們是用來對付鬼魂的。他只對鬼魂和不死生物產生特殊效果，對人類和其他生物造成正常傷害。</p></div>
+</article>
+<article class="item-card" id="item-4-8">
+<div class="item-head">
+<h3>穩定尾翼脫殼穿甲彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">除榴彈和霰彈外所有的彈藥都擁有這種類型，價格爲原本的 20 倍。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用這種彈藥會使武器傷害減少 2 點，但是破甲增加 4 點。</span></div>
+<div class="itext"><p>這種彈藥擁有強勁的貫穿能力，但脫離後的次口徑彈藥缺乏軟殺傷性。</p></div>
+</article>
+<article class="item-card" id="item-4-9">
+<div class="item-head">
+<h3>燃燒彈／乾冰彈／強酸彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">所有彈藥都擁有這種類型，價格爲原本的 50 倍。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用這三種彈藥會讓武器造成的傷害轉化爲火焰／凍寒／腐蝕類型。使用本子彈射程會減半，並且攻擊獲得 2DP 器械減值。</span></div>
+</article>
+</div></section>
+<section id="s5" class="block"><h2>手槍彈，步槍彈，機槍彈可改造類型</h2><div class="items">
+<article class="item-card" id="item-5-0">
+<div class="item-head">
+<h3>橡膠彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">材質改造</span>
+<span class="price">只有手槍彈，步槍彈和機槍彈具有這種類型。價格不變。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用橡膠彈則只能造成衝擊傷害。</span></div>
+<div class="itext"><p>這是由橡膠製作成的子彈。</p></div>
+</article>
+<article class="item-card" id="item-5-1">
+<div class="item-head">
+<h3>聖銀彈</h3>
+<span class="ibadge ib-ess">魔幻本質</span>
+<span class="ibadge">材質改造</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用聖銀彈的射擊可以增加 2 點破甲和 6 點破魔，以及使你的攻擊獲得【魔法】【神聖】【銀】特性。使用時攻擊獲得 2DP 器械減值。</span></div>
+<div class="itext"><p>由大量的神職人員們用幾乎一年的時間不間斷的進行祈禱，往一直處於特殊熔化狀態的白銀中注入純淨的聖力，這種子彈被稱作聖銀彈，一年大約只能製造一百發左右。</p><p>只有手槍彈，步槍彈和機槍彈具有這種類型，價格爲 50 分 1 發。</p></div>
+</article>
+<article class="item-card" id="item-5-2">
+<div class="item-head">
+<h3>半金屬包覆彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">手槍彈、步槍彈和機槍彈擁有這種類型，價格爲原本的 10 倍。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用這種彈藥會爲武器帶來【爆矢】特性，然而這種彈藥的穿透力嚴重不足，被攻擊的目標若有盔甲防禦，其盔甲防禦值視爲比原本值高 2 點。使用時攻擊承受 1DP 器械減值。</span></div>
+<div class="itext"><p>即性質惡劣，聲名狼籍的達姆彈。</p></div>
+</article>
+<article class="item-card" id="item-5-3">
+<div class="item-head">
+<h3>破片彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">在手槍、步槍、機槍以及霰彈槍擁有這種類型，價格爲5 00 分 1 發。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用這種彈藥的武器攻擊後若成功造成傷害，則對目標額外造成 5 點嚴重穿刺傷害。使用時攻擊承受 1DP 器械減值。</span></div>
+<div class="itext"><p>破片手雷的子彈版本。</p></div>
+</article>
+<article class="item-card" id="item-5-4">
+<div class="item-head">
+<h3>腐蝕彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">在手槍、步槍、機槍以及霰彈槍擁有這種類型，價格爲 10 分 1 發。</span>
+</div>
+<div class="imeta"><span><b>效果</b>命中後，目標受到 5 點噁心不良點數，耐力豁免，這些不良狀態會以每輪 1 點的速度自行恢復。</span></div>
+<div class="itext"><p>讓你渾身不適的子彈</p></div>
+</article>
+<article class="item-card" id="item-5-5">
+<div class="item-head">
+<h3>震撼彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">在手槍、步槍、機槍以及霰彈槍擁有這種類型，價格爲 10 分 1 發。</span>
+</div>
+<div class="imeta"><span><b>效果</b>命中後，目標受到 5 點耳鳴不良點數，耐力豁免，這些不良狀態會以每輪 1 點的速度自行恢復。</span></div>
+<div class="itext"><p>震撼彈的的子彈版本</p></div>
+</article>
+<article class="item-card" id="item-5-6">
+<div class="item-head">
+<h3>閃光彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">在手槍、步槍、機槍以及霰彈槍擁有這種類型，價格爲 10 分 1 發。</span>
+</div>
+<div class="imeta"><span><b>效果</b>命中後，目標受到 5 點目眩不良點數，耐力豁免，這些不良狀態會以每輪 1 點的速度自行恢復。</span></div>
+<div class="itext"><p>閃光彈的的子彈版本</p></div>
+</article>
+<article class="item-card" id="item-5-7">
+<div class="item-head">
+<h3>銘文彈藥</h3>
+<span class="ibadge ib-ess">魔幻本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">只有手槍彈，步槍彈和機槍彈具有這種類型，價格爲 100 分 1 發。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用這種彈藥攻擊時可以忽略黑暗生物至多 4 點任意類型的防禦，並且可以選擇將這次攻擊造成的傷害一半將轉換成神聖能量傷害，以及使你的攻擊獲得【魔法】【神聖】特性。若你該次攻擊不具備【貫穿】或者【超級貫穿】特性，這種子彈將會留在黑暗生物體內，並且在目標每輪行動開始時造成額外 1 點神聖嚴重傷害，這個傷害無法被抵消吸收，持續到目標拔除了子彈爲止。</span></div>
+<div class="itext"><p>這種子彈的彈殼表面通過激光雕刻上了密密麻麻的銘文，並通過了道士灌輸真氣製造而成，對黑暗生物可造成大量傷害。</p><p>目標可以以一個迅捷動作強行拔出子彈，這會對其造成 1 點無法吸收減免的穿刺嚴重傷害，也可以花費 15 分鐘進行一次 DC 爲 5 的智力 + 醫療 ( 手術）檢定，若成功則可以取出子彈並無須承受額外傷害。此外，目標也可以整輪動作進行一次 DC 爲 3 的智力 + 醫療（急救）檢定臨時止住傷害，持續 15 分鐘。 如果用這種子彈攻擊非黑暗生物，你將無法從這種子彈中獲得任何好處。</p><p>使用這種彈藥時你在遠程槍械攻擊檢定上承受 3DP 器械減值。</p></div>
+</article>
+<article class="item-card" id="item-5-8">
+<div class="item-head">
+<h3>海怪</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">只有步槍彈和機槍彈具有這種類型，價格爲5分1發。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用這種彈藥攻擊時，忽略 5 點由超出基礎射程而帶來的減值。這仍無法使武器的攻擊超出最大射程。同時，使用這種彈藥攻擊時，武器的破甲值會提升 1 。</span></div>
+<div class="itext"><p>這是星際陸戰隊用以射擊遠處的目標而改造的彈藥。</p></div>
+</article>
+<article class="item-card" id="item-5-9">
+<div class="item-head">
+<h3>復仇者</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">只有步槍彈和機槍彈具有這種類型，價格爲5分1發。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用這種彈藥攻擊時，槍械的破甲值提升 5點。</span></div>
+<div class="itext"><p>星際陸戰隊經常面對皮糙肉厚的敵人。</p></div>
+</article>
+<article class="item-card" id="item-5-10">
+<div class="item-head">
+<h3>地獄火</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="ibadge ib-lv">D</span>
+<span class="price">只有步槍彈和機槍彈具有這種類型，價格爲D+100分1發。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用這種彈藥攻擊時，無視目標4點傷害減免。</span></div>
+<div class="itext"><p>極強的穿透力，幫助星際陸戰隊戰勝巨大的怪物。</p></div>
+</article>
+</div></section>
+<section id="s6" class="block"><h2>霰彈可改造類型</h2><div class="items">
+<article class="item-card" id="item-6-0">
+<div class="item-head">
+<h3>12 號散彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">材質改造</span>
+<span class="price">散彈具有這種類型，價值是原來的的 50 倍。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用這種子彈會在進行單發射擊時，自動連射並獲得相應好處（強制攻擊目標四周的目標，哪怕你不想這麼做也不行），同時沒有連射自動攻擊造成的 dp 減值。</span></div>
+<div class="itext"><p>這裏面除了火藥之外還裝滿了鐵砂。</p></div>
+</article>
+<article class="item-card" id="item-6-1">
+<div class="item-head">
+<h3>穿甲矛彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">霰彈具有這種類型。價格是原來的 2 倍。</span>
+</div>
+<div class="imeta"><span><b>效果</b>這種子彈在射擊時目標若爲對輕裝甲時，在計算破甲之前其盔甲防禦減半，但是若目標爲載具或者重裝甲時不但沒有加值，而且對方的重甲提供的盔甲防禦或者裝甲值視爲 2 倍。</span></div>
+<div class="itext"><p>細小的類似飛鏢的穿甲彈藥。</p></div>
+</article>
+<article class="item-card" id="item-6-2">
+<div class="item-head">
+<h3>24 號散彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">散彈具有這種類型，價值是原來的的 50 倍。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用這種子彈會使槍械破甲 -2 ，但是攻擊具有【爆矢】特性。</span></div>
+<div class="itext"><p>特裝的彈頭，降低了衝擊力之後換來了爆炸的特性</p></div>
+</article>
+<article class="item-card" id="item-6-3">
+<div class="item-head">
+<h3>獨頭彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">散彈具有這種類型，價格是原來的 50 倍。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用這種子彈會使傷害降低 2 點，但是攻擊具有【眩暈】特性。</span></div>
+<div class="itext"><p>特裝的具備衝擊力的彈頭，但是降低了其造成傷害的能力</p></div>
+</article>
+</div></section>
+<section id="s7" class="block"><h2>榴彈可改造類型</h2><div class="items">
+<article class="item-card" id="item-7-0">
+<div class="item-head">
+<h3>破甲彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">榴彈具有這種類型。價格是原來的 10 倍。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用本子彈會 +2 破甲。</span></div>
+<div class="itext"><p>這種子彈具備非常特殊的彈頭，擁有較強的穿透力。</p></div>
+</article>
+<article class="item-card" id="item-7-1">
+<div class="item-head">
+<h3>電磁脈衝彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">榴彈具有這種類型。價格是原來的 20 倍</span>
+</div>
+<div class="imeta"><span><b>效果</b>可以在射中目標周圍 10 米內產生EMP力場。</span></div>
+<div class="itext"><p>對四周發射巨大的 EMP 力場，使周圍的電子物品癱瘓。</p></div>
+</article>
+</div></section>
+<section id="s8" class="block"><h2>高斯子彈可改造類型</h2><div class="items">
+<article class="item-card" id="item-8-0">
+<div class="item-head">
+<h3>微聚變高斯子彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="ibadge ib-lv">D</span>
+<span class="price">2MMEC ， 4MMEC 彈具有這種類型，價格爲 D+500 分。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用本子彈命中目標後，除了正常傷害，額外對周圍 100 米半徑內造成 10 點範圍性傷害，反射豁免，你進行槍械攻擊檢定，成功數爲反射的減值，被直接命中的目標無法豁免。</span></div>
+<div class="itext"><p>這種子彈爲高斯槍械特有。彈頭處加裝了核聚變的微型爆炸裝置。</p></div>
+</article>
+</div></section>
+<section id="s9" class="block"><h2>導彈可改造類型</h2><div class="items">
+<article class="item-card" id="item-9-0">
+<div class="item-head">
+<h3>錐型裝藥穿甲彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">導彈具有這種類型。價格與原先相同。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用這種火箭彈會使你的炮擊範圍減半，但是破甲增加 2 點。</span></div>
+<div class="itext"><p>將火箭頭的體積縮小，增加其穿透力，但是犧牲的是其攻擊範圍。</p></div>
+</article>
+<article class="item-card" id="item-9-1">
+<div class="item-head">
+<h3>高爆人員殺傷彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">火箭彈具有這種類型，價格與原先相同。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用這種火箭會使你的炮擊範圍翻倍，但是降低 4 點破甲，若武器的破甲低於 4 則無法使用本改造的火箭彈。</span></div>
+<div class="itext"><p>這種火箭彈的殺傷範圍擴大，但是其設計之初就喪失了一定的穿甲能力。</p></div>
+</article>
+<article class="item-card" id="item-9-2">
+<div class="item-head">
+<h3>特質腐壞彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">導彈具有這種類型，價格增加 200 分。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用本導彈攻擊目標，若目標在爆炸範圍內且受到了傷害，則目標將身上已有的嚴重或者衝擊傷害最多 5 點轉化爲惡性傷害，這是一個自然本質的毒素效果。</span></div>
+<div class="itext"><p>喪心病狂的腐壞彈，可以最大限度的污染被腐壞的地質結構，不單單是破壞土地肥力，甚至可以污染水源與空氣，甚至造成山體松塌，岩石風化。每發特質腐壞彈都可以對擊中的地質結構與植物結構造成極爲惡劣的印象，借用無煙火藥，爆炸產生的爆風可以將毒液吹出很遠，</p></div>
+</article>
+<article class="item-card" id="item-9-3">
+<div class="item-head">
+<h3>空氣燃燒彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">導彈具有這種類型，價格增加 200 分。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用本導彈在造成傷害的同時，會點燃周圍的氧氣。立即對範圍內的所有目標再次造成 10 點火焰嚴重傷害。特殊的，因爲會點燃氧氣，在第一輪爆炸時處在傷害範圍內的敵人，若第二輪結束時還在範圍內，則進行一個強韌檢定， DC 爲第一輪受到的火焰傷害，若失敗，則將差值部分的傷害提升爲惡性傷害。該效果對不需要呼吸的目標不起作用。</span></div>
+<div class="itext"><p>這種導彈會瞬間爆炸，然後燃起大火，通過大火迅速消耗空氣的氧氣，對敵人造成巨大的傷害。</p></div>
+</article>
+<article class="item-card" id="item-9-4">
+<div class="item-head">
+<h3>鑽地導彈</h3>
+<span class="ibadge ib-ess">科技本質</span>
+<span class="ibadge">物品改造</span>
+<span class="price">導彈具有這種類型，價格增加 200 分。</span>
+</div>
+<div class="imeta"><span><b>效果</b>使用本導彈進行攻擊時破甲增加 2 點，破壞物體時額外忽略 5 點硬度。這種導彈在命中任何一個載具，堡壘，房間等目標時，會進行鑽入，計算你武器的破甲值與該阻擋物的結構值，若超過，則可以如常鑽入然後在內部進行爆炸，對內部的人員直接造成打擊，忽略對應的掩蔽以及封閉效果。</span></div>
+<div class="itext"><p>這是一種針對導彈的改造，使導彈不是擊中目標後爆炸，而是擊中目標後鑽入目標內部進行爆炸。</p></div>
+</article>
+</div></section>
+<footer><span>來源：資源/物品/科技本質/消耗品/彈藥</span><span>UHTRPG 資源資料 v1</span></footer>
+</main><div id="toast" class="toast"></div>
+<script>
+function copyCard(btn){
+  var card = btn.closest('.level-card');
+  var clone = card.cloneNode(true);
+  clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+  var text = clone.innerText.replace(/\n{3,}/g, '\n\n').trim();
+  function done(){ var t = document.getElementById('toast'); if(!t) return; t.textContent = '已複製本級內容'; t.classList.add('show'); setTimeout(function(){ t.classList.remove('show'); }, 1400); }
+  function fallback(){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(e) {} document.body.removeChild(ta); }
+  if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
+}
+</script>
+<script>
+(function(){
+  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
+  var OPT = null;
+  RES.sections.forEach(function(s){ if (s.kind === 'options') OPT = s; });
+  function escHtml(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function pHtml(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + escHtml(x) + '</p>'; }).join(''); }
+  var BRANCH_SCHOOLS = {};
+  RES.sections.forEach(function(s){
+    if (s.kind === 'levels') (s.rows || []).forEach(function(r){
+      if (r.branch && r.schools && r.schools.length) BRANCH_SCHOOLS[r.branch] = r.schools;
+    });
+  });
+  window.setBranch = function(b){
+    document.querySelectorAll('.level-card').forEach(function(card){
+      var b0 = card.getAttribute('data-branch') || '';
+      card.style.display = (!b || b0 === '' || b0 === b) ? '' : 'none';
+    });
+    if (Object.keys(BRANCH_SCHOOLS).length) {
+      document.querySelectorAll('.skill-branch').forEach(function(w){
+        var br = w.getAttribute('data-branch') || '';
+        var allowed = b ? BRANCH_SCHOOLS[b] : null;
+        if (!allowed) { w.style.display = ''; }
+        else { w.style.display = (br === '' || br === '共通' || allowed.indexOf(br) >= 0) ? '' : 'none'; }
+      });
+      document.querySelectorAll('.skill-level-group').forEach(function(g){
+        var vis = Array.prototype.some.call(g.querySelectorAll('.skill-branch'), function(w){ return w.style.display !== 'none'; });
+        g.style.display = vis ? '' : 'none';
+      });
+    }
+    document.querySelectorAll('.bb-btn').forEach(function(btn){ btn.classList.toggle('on', (btn.getAttribute('data-b') || '') === (b || '')); });
+    var st = document.getElementById('branch-status');
+    if (st) st.textContent = b ? ('目前顯示：' + b + '（其他分支隱藏）') : '目前顯示：全部分支';
+  };
+  if (!OPT) return;
+  window.applyChoice = function(){
+    var ids = [];
+    document.querySelectorAll('input[name="uhtrpg-option"]:checked').forEach(function(cb){ ids.push(cb.value); });
+    var styles = OPT.options.filter(function(o){ return ids.indexOf(o.id) >= 0; });
+    var targets = OPT.traits || ['呼吸法'];
+    document.querySelectorAll('.tb-choice').forEach(function(el){
+      if (targets.indexOf(el.getAttribute('data-trait')) < 0) return;
+      var lv = el.getAttribute('data-choice-level');
+      if (styles.length) { el.innerHTML = styles.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice chosen'; }
+      else { el.innerHTML = OPT.options.map(function(o){ return pHtml(o.benefits[lv] || ''); }).join(''); el.className = 'tb-choice'; }
+    });
+    document.querySelectorAll('.skill-branch').forEach(function(w){
+      var br = w.getAttribute('data-branch') || '';
+      if (!styles.length || br === '' || br === '共通') { w.style.display = ''; }
+      else { w.style.display = styles.some(function(o){ return o.name === br; }) ? '' : 'none'; }
+    });
+    var res = document.getElementById('opt-result');
+    if (res) {
+      var show = styles.length ? styles : OPT.options;
+      res.innerHTML = show.map(function(o){
+        var bh = Object.keys(o.benefits || {}).map(function(k){
+          return '<div class="ob"><span class="ob-key">' + escHtml(k) + '</span>' + pHtml(o.benefits[k] || '') + '</div>';
+        }).join('');
+        return '<div class="opt-item"><h4>' + escHtml(o.name) + '</h4>' + bh + '</div>';
+      }).join('');
+    }
+    var st = document.getElementById('opt-status');
+    if (st) st.textContent = styles.length ? ('目前顯示：' + styles.map(function(o){ return o.name; }).join('、') + '（已選 ' + styles.length + ' 種；僅預覽，不代表規則並存）') : '目前顯示：全部（自由預覽）';
+  };
+  window.clearChoice = function(){
+    document.querySelectorAll('input[name="uhtrpg-option"]').forEach(function(cb){ cb.checked = false; });
+    window.applyChoice();
+  };
+  window.applyChoice();
+})();
+</script>
+<script>
+(function(){
+  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
+  var CFG = RES.level_preview;
+  if (!CFG) return;
+  var LEVELS = CFG.levels || ['D','C','B','A','AA','S'];
+  var CUR = LEVELS[0] || '';
+  function ix(l){ var i = LEVELS.indexOf(l); return i < 0 ? 99 : i; }
+  function eh(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function para(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + eh(x) + '</p>'; }).join(''); }
+  function strikePara(t, list){
+    var out = eh(t);
+    (list || []).forEach(function(s){
+      var e = eh(s);
+      if (e && out.indexOf(e) >= 0) out = out.split(e).join('<del>' + e + '</del>');
+    });
+    return out;
+  }
+  function allFeats(){
+    var a = [];
+    (RES.sections || []).forEach(function(s){ if (s.kind === 'features') a = a.concat(s.items || []); });
+    return a;
+  }
+  function renderTraits(lv){
+    var maxIx = ix(lv);
+    var fs = allFeats().filter(function(f){ return ix(f.level) <= maxIx; });
+    var order = []; var groups = {};
+    fs.forEach(function(f){
+      var nm = f.name || '';
+      var base = nm.replace(/^提升[-—–－]\s*/, '');
+      if (!groups[base]) { groups[base] = []; order.push(base); }
+      groups[base].push(f);
+    });
+    var html = [];
+    order.forEach(function(base){
+      var vs = groups[base].sort(function(a,b){ return ix(a.level) - ix(b.level); });
+      var isChain = vs.length > 1 && vs.some(function(f){ return /^提升[-—–－]/.test(f.name || ''); });
+      if (isChain) {
+        vs.forEach(function(f, i){
+          var later = vs.slice(i + 1);
+          var strikes = [];
+          later.forEach(function(g){ (g.replaces || []).forEach(function(x){ strikes.push(x); }); });
+          var cur = (i === vs.length - 1);
+          var ps = String(f.text || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + strikePara(x, strikes) + '</p>'; }).join('');
+          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '<span class="pv-tag">' + (cur ? '（現行）' : '（舊版）') + '</span></h4><div class="pv-text">' + ps + '</div></div>');
+        });
+      } else {
+        var f = vs[vs.length - 1];
+        html.push('<div class="pv-ver pv-current"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '</h4><div class="pv-text">' + para(f.text) + '</div></div>');
+      }
+    });
+    return html.join('');
+  }
+  function renderMatrix(lv){
+    var html = [];
+    var mat = null;
+    (RES.sections || []).forEach(function(s){ if (s.kind === 'matrix' && s.headers && String(s.headers[0]).indexOf('等級') >= 0 && !mat) mat = s; });
+    if (mat) {
+      var row = null;
+      (mat.rows || []).forEach(function(r){ if (String(r[0]) === String(lv)) row = r; });
+      if (row) {
+        html.push('<table class="pv-table"><thead><tr>' + mat.headers.map(function(h){ return '<th>' + eh(h) + '</th>'; }).join('') + '</tr></thead><tbody><tr>' + row.map(function(c){ return '<td>' + eh(c) + '</td>'; }).join('') + '</tr></tbody></table>');
+      }
+    }
+    (RES.sections || []).forEach(function(s){
+      if (s.kind !== 'levels') return;
+      (s.rows || []).forEach(function(r){
+        if (r.text && ix(r.level) <= ix(lv) && ix(r.level) < 99) {
+          html.push('<div class="pv-ver pv-current"><h4>' + eh((r.label || r.level) + '') + '</h4><div class="pv-text">' + para(r.text) + '</div></div>');
+        }
+      });
+    });
+    return html.join('');
+  }
+  window.showLevel = function(lv){
+    if (LEVELS.indexOf(lv) < 0) return;
+    CUR = lv;
+    var body = document.getElementById('lvl-pre-body');
+    body.innerHTML = ((CFG.mode || 'traits') === 'matrix') ? renderMatrix(lv) : renderTraits(lv);
+    document.querySelectorAll('.lvl-pre-btn').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-level') === lv); });
+    var st = document.getElementById('lvl-pre-status');
+    if (st) st.textContent = '目前檢視：' + lv + ' 級（列出本級以上已取得的內容；紅色刪除線為已被替換的舊句段）';
+  };
+  window.copyPreview = function(){
+    var body = document.getElementById('lvl-pre-body');
+    if (!body) return;
+    var clone = body.cloneNode(true);
+    clone.querySelectorAll('del').forEach(function(d){ d.parentNode.removeChild(d); });
+    clone.querySelectorAll('.pv-tag').forEach(function(d){ d.parentNode.removeChild(d); });
+    clone.style.position = 'absolute'; clone.style.left = '-9999px'; clone.style.top = '0';
+    document.body.appendChild(clone);
+    var text = (clone.innerText || clone.textContent || '').replace(/\n{3,}/g, '\n\n').trim();
+    document.body.removeChild(clone);
+    var pre = (RES.name || '') + '（' + CUR + ' 級）\n\n';
+    text = pre + text;
+    function done(){ var st = document.getElementById('lvl-pre-status'); if (st) st.textContent = '已複製 ' + CUR + ' 級（' + text.length + ' 字）'; }
+    function fallback(){ var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch(e){} document.body.removeChild(ta); done(); }
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
+  };
+  window.showLevel(CUR);
+})();
+</script>
+</body></html>

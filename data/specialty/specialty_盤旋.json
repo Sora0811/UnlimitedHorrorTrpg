@@ -1,0 +1,42 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_盤旋",
+  "type": "專長",
+  "name": "盤旋",
+  "source": "資源/專長/輪迴隊專長",
+  "category": "輪迴隊專長",
+  "subcategory": null,
+  "essence": null,
+  "prerequisite": "需求擁有飛行能力",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "1",
+          "label": "1級：原地打轉",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "當你位於空中時，即使你的飛行機動性爲笨拙或普通，你也可以停留在半空中不進行移動而不會因此墜落，這在畫面效果上視作你在半空中盤旋。"
+        },
+        {
+          "level": "2",
+          "label": "2級：自由升降",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "選擇一項你當前因爲某種永久的效果（如血統或技能）擁有的飛行能力，一旦選定不可更改，之後使該飛行能力的機動性提升1級，若該飛行能力的機動性已爲完美，則改爲使該飛行能力的速度提升1倍。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

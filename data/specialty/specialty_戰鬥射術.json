@@ -1,0 +1,77 @@
+{
+  "schema": "uhtrpg-resource/1",
+  "id": "specialty_戰鬥射術",
+  "type": "專長",
+  "name": "戰鬥射術",
+  "source": "資源/專長/戰鬥系專長",
+  "category": "戰鬥專長",
+  "subcategory": null,
+  "essence": null,
+  "prerequisite": "需求力量 2 ，敏捷 2 ，沉着 3 ，槍械技能 2 級並擁有專業“手槍”。",
+  "oncePrice": null,
+  "summary": "",
+  "sections": [
+    {
+      "kind": "prose",
+      "title": "說明",
+      "text": "你必須使用分類爲“手槍”的槍械才能使用和獲得本專長帶來的所有效果。"
+    },
+    {
+      "kind": "levels",
+      "title": "主體等級",
+      "rows": [
+        {
+          "level": "1",
+          "label": "1 級：射擊優先",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "人物的先攻值提升等同於本專長等級 *1 點。"
+        },
+        {
+          "level": "2",
+          "label": "2 級：戰術填裝",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "每輪一次，人物可以以自由動作爲手槍更換彈夾，或者用上彈器爲左輪手槍填裝子彈。如果沒有上彈器，那麼只能以自由動作爲左輪手槍填裝至多一發子彈。"
+        },
+        {
+          "level": "3",
+          "label": "3 級：雙發射擊",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "當人物在近攻距離使用槍械攻擊時，目標無法忽視槍械的【高速優勢】；此外，人物在遠程槍械攻擊檢定上獲得等同於本專長等級的專長加值。"
+        },
+        {
+          "level": "4",
+          "label": "4 級：致命距離",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "當人物使用長點射或連射時，不會因爲自動攻擊與目標相鄰的額外目標而承受減值；同時，在一場戰鬥中，第一次受到人物遠程槍械攻擊的目標會陷入措手不及，這是一個 D 級措手不及效果。"
+        },
+        {
+          "level": "5",
+          "label": "5 級：快速開火",
+          "price": null,
+          "pool": null,
+          "trees": [],
+          "traits": [],
+          "special": null,
+          "text": "當人物使用手槍進行攻擊時，攻擊檢定獲得等於速射等級的附加成功（短點射 =1 、長點射 =2 、連射 =3 ） 。使用該能力進行長點射與連射時不會且無法波及與目標相鄰的目標。"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}
