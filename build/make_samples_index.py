@@ -56,7 +56,8 @@ def main():
            'footer{margin-top:50px;font-size:.78rem;color:#9a8f7c}',
            '</style></head><body><main>',
            '<h1>UHTRPG 資源樣張</h1>',
-           '<div class="lead">玩家向樣張（由 uhtrpg-resource/1 JSON 生成；稱號 168、改造 2、子資源 26、魔導書 pilot 3，2026-12-27）。點卡片進單一資源頁；連結可直接分享。</div>']
+           '<div class="lead">玩家向樣張（由 uhtrpg-resource/1 JSON 生成；稱號 168、改造 2、子資源 26、魔導書 pilot 3，2026-12-27）。點卡片進單一資源頁；連結可直接分享。</div>',
+           '<div class="lead"><a href="items_overview.html">→ 物品總覽</a>（三視圖切換：原文目錄／依等級／依類型＋搜尋）</div>']
     for d in titles:
         lv, ft, sk, ch, itm = counts(d)
         h = esc(d['id']) + '.html'
