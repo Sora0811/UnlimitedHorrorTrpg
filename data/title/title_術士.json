@@ -26,7 +26,7 @@
     {
      "level": "D",
      "label": "D 級",
-     "price": "D+1000",
+     "price": null,
      "pool": null,
      "trees": [
       "D級術士技能樹"
@@ -36,12 +36,13 @@
      "text": "在獲得稱號的同時，你開啓了術士的 D 級技能樹，並且你必須選擇痛苦，惡魔，毀滅天賦中的一種，選擇後不可更改。並獲得該天賦中的一個 D 級法術。\n\n同時，你還可以召喚惡魔爲自己效力， D 級時只能召喚到小鬼，隨着血統等級的提升，每等級可以召喚到更強大的惡魔 (C 級時可以得到魅魔或者虛空行者中的一個 ,B 級時可以獲得地獄犬或地獄火中的一個 ,A 級時獲得惡魔守衛和末日守衛中的一個 ) 。\n\n從獲得了稱號起，你被視爲黑暗生物。\n\n購買本稱號後你可以購買通用法術，你的施法者等級等於你的稱號等級。",
      "branch": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "C 級",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "C級術士技能樹"
@@ -51,7 +52,8 @@
      "text": "隨着惡魔之力的增強，對自身的天賦有了更深的理解。你開啓了術士的 C 級技能樹，並獲得該天賦中的一個 C 級法術",
      "branch": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -73,7 +75,8 @@
       "痛苦系"
      ],
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -95,7 +98,8 @@
       "惡魔系"
      ],
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -117,12 +121,13 @@
       "毀滅系"
      ],
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "B 級",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "B級術士技能樹"
@@ -132,7 +137,8 @@
      "text": "隨着惡魔之力的增強，對自身的天賦有了更加透徹的理解。你開啓了術士的 B 級技能樹，並獲得該天賦中的一個 B 級法術",
      "branch": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -154,7 +160,8 @@
       "痛苦系"
      ],
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -176,7 +183,8 @@
       "惡魔系"
      ],
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -198,12 +206,13 @@
       "毀滅系"
      ],
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "A 級",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [
       "A級術士技能樹"
@@ -213,7 +222,8 @@
      "text": "自身幾乎已經成爲惡魔的存在，可以自由發揮惡魔的天賦 . 你開啓了術士的 A 級技能樹，並獲得該天賦中的一個 A 級法術",
      "branch": null,
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -235,7 +245,8 @@
       "痛苦系"
      ],
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -257,7 +268,8 @@
       "惡魔系"
      ],
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -279,12 +291,13 @@
       "毀滅系"
      ],
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "AA",
      "label": "AA 級",
-     "price": "AA+12000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [],
@@ -292,7 +305,8 @@
      "text": "成爲惡魔的存在，自由使用惡魔的天賦 .",
      "branch": null,
      "priceDefault": "AA+12000",
-     "effectivePrice": "AA+12000"
+     "effectivePrice": "AA+12000",
+     "priceSource": "規則預設"
     },
     {
      "level": "AA",
@@ -314,7 +328,8 @@
       "痛苦系"
      ],
      "priceDefault": "AA+12000",
-     "effectivePrice": "AA+12000"
+     "effectivePrice": "AA+12000",
+     "priceSource": "規則預設"
     },
     {
      "level": "AA",
@@ -336,7 +351,8 @@
       "惡魔系"
      ],
      "priceDefault": "AA+12000",
-     "effectivePrice": "AA+12000"
+     "effectivePrice": "AA+12000",
+     "priceSource": "規則預設"
     },
     {
      "level": "AA",
@@ -358,7 +374,8 @@
       "毀滅系"
      ],
      "priceDefault": "AA+12000",
-     "effectivePrice": "AA+12000"
+     "effectivePrice": "AA+12000",
+     "priceSource": "規則預設"
     }
    ]
   },

@@ -29,7 +29,8 @@
      "text": "購買此種瞳術後，瞳孔的中心部分會變爲金色，但外圍仍是黑色。你成爲了命運的預知者，能看到3秒之後的世界。",
      "note": "能量池：無",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -46,7 +47,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "你的瞳孔完全變成金色。你成爲了命運的觀察者，能在瞬間將你這雙眼睛曾經看到過的事物在腦海中重放，利用這瞬間完成的效果，在戰鬥中可以反覆觀察來推測和分析對手的動作。",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -63,7 +65,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "你金色的瞳孔外出現一圈環繞的銀線。你成爲了命運的自塑者，通過調整自身來對抗命運。",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -84,7 +87,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "你金色的瞳孔和瞳孔外的銀線之間，由以奇異的軌跡互相纏繞的金線和銀線相連。你成爲了命運的干涉者，你可以直接調整命運。",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

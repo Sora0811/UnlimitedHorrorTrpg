@@ -16,7 +16,7 @@
     {
      "level": "D",
      "label": "欺詐師",
-     "price": "D+1000",
+     "price": null,
      "pool": "精神力",
      "trees": [
       "開啓D級欺愚者技能樹"
@@ -34,12 +34,13 @@
      "special": null,
      "text": "你欺騙自己，用拆東牆補西牆的方式獲得了更強的力量。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "神言師",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓C級欺愚者技能樹"
@@ -61,12 +62,13 @@
      "special": null,
      "text": "你欺騙了時間，將能力的開端悄悄藏了起來。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "以幻入真",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓B級欺愚者技能樹"
@@ -84,7 +86,8 @@
      "special": null,
      "text": "你向世界誇耀這件物品的強大，以至於祂也將信將疑。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     }
    ]
   },

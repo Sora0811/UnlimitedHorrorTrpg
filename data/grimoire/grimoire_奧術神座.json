@@ -28,7 +28,8 @@
      "special": null,
      "text": "D級：\n\n描述：“這個階段你還處於“知其然不知其所以然”的狀態。\n\n效果：你在施展本魔導書下的專有法術時，你的施法檢定並非使用一般的“智力+神祕學”而是使用“智力+科學”作爲施法檢定（包括所有專有法術、魔導書特性和魔力相關技能中，所有神祕學的關鍵詞都由科學取代，例如射程、法術效果、持續時間、法術上限等等），同時魔導書改爲提升你的科學等級而非神祕學等級。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "C",
@@ -40,7 +41,8 @@
      "special": null,
      "text": "C級：\n\n描述：隨着學習的深入，你以科學體系重新闡釋了魔法體系。\n\n效果：你在施展所有體系下的法術時，你的施法檢定並非使用一般的“智力+神祕學”而是使用“智力+科學”作爲施法檢定（包括所有專有法術、魔導書特性和魔力相關技能中，所有神祕學的關鍵詞都由科學取代，例如射程、法術效果、持續時間等等）。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "B",
@@ -52,7 +54,8 @@
      "special": null,
      "text": "B級：\n\n描述：“科學就是整理事實，從中發現規律，做出結論。如果魔法也是事實，那麼研究魔法的過程本身也是科學，魔法理論的實踐應用也是科學”\n\n效果：在所有與神祕學技能相關的檢定上，你都可以用科學技能來代替神祕學技能進行檢定，同時你在科學技能相關檢定上獲得【9加骰】。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "A",
@@ -64,7 +67,8 @@
      "special": null,
      "text": "A級：\n\n描述：科學說萬物之理，魔法說真理之門，道家說道……這一門知識體系深入到這裏己經可以用它來試着闡釋宇宙中的現象，它與其他知識體系對同一現象的解釋無非是描述不同，但是本質是一樣的。你以科學來構建自己的世界觀。\n\n效果：在所有與學識技能相關的檢定上，你都可以用科學技能來代替學識技能進行檢定，同時你在科學技能相關檢定上獲得【8加骰】。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "S",
@@ -76,7 +80,8 @@
      "special": null,
      "text": null,
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   },

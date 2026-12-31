@@ -38,7 +38,8 @@
      "attributes": "無",
      "note": "能量池：無",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -64,7 +65,8 @@
      "text": "當你認爲幻術是正在發生事情之時，它便真實存在。現在幻術變得更爲真實，以至於敵人無法區分。",
      "attributes": "無",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -90,7 +92,8 @@
      "text": "強力的幻術師甚至連自己的身體都可以自由轉換實體虛體。",
      "attributes": "無",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -116,7 +119,8 @@
      "text": "隨着你對幻術的熟練運用，你對那些曾經你認爲的高難度幻術嗤之以鼻，現在你只需打個響指，就能比當初做得更好。",
      "attributes": "無",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

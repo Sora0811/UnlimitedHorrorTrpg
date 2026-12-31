@@ -41,7 +41,8 @@
      "text": null,
      "attributes": "6點自由屬性, 單項屬性可分配的上限至多爲3",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -71,7 +72,8 @@
      "text": "你現在是精銳戰士了。",
      "attributes": "8點自由屬性，單項屬性可分配的上限至多爲4",
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -97,7 +99,8 @@
      "text": "Jenova細胞的作用發揮到了極限，人物需在此等級選擇進化方向。",
      "attributes": "12點自由屬性，但單項屬性可分配的上限至多爲6",
      "priceDefault": null,
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

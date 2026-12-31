@@ -30,7 +30,8 @@
      "attributes": "感知+2，沉着+2",
      "note": "能量池：無",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -48,7 +49,8 @@
      "text": "物質的阻礙在你的眼中失去了效果，你可以直接看到不同距離的景象",
      "attributes": "感知+3，沉着+3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -66,7 +68,8 @@
      "text": "我看到了！我看到了！一切的影像都是虛假的幻影，所有的一切不過是物質在不同空間座標的排序。",
      "attributes": "感知+4，沉着+4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     }
    ]
   },

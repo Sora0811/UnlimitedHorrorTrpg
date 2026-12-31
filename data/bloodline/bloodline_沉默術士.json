@@ -45,7 +45,8 @@
      "text": "諾崇的血液替換了你的血液，給予了你他最基本的力量，你目前還沒有資格稱自己爲沉默術士。",
      "attributes": "智力 +2 ，力量 +1 ，耐力 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -71,7 +72,8 @@
      "text": "你掌控了一部分血脈中的力量，這讓你可以威脅所有的法師。",
      "attributes": "智力 +3 ，力量 +2 ，耐力 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -97,7 +99,8 @@
      "text": "你現在掌控力量越來越純熟，已經非常接近沉默術士 ...... 小時候了。",
      "attributes": "智力 +4 ，力量 +3 ，耐力 +1",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -119,7 +122,8 @@
      "text": "現在，沉默術士降臨於戰場，顫抖吧！！無知的法師們！！",
      "attributes": "智力 +6 ，力量 +6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

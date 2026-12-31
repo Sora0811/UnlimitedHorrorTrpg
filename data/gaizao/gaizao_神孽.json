@@ -32,7 +32,8 @@
      "special": "由於沒有能量池和技能樹，額外獲得2個特性。",
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "D +500"
+     "effectivePrice": "D +500",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -51,7 +52,8 @@
      "attributes": "力量+2 耐力+2",
      "note": "最低神孽等級：D級",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "D",
@@ -74,7 +76,8 @@
      "attributes": "敏捷+2 風度+2",
      "note": "最低神孽等級：D級",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "D",
@@ -97,7 +100,8 @@
      "attributes": "決心+2 智力+2",
      "note": "最低神孽等級：D級",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "C",
@@ -114,7 +118,8 @@
      "special": "由於沒有技能樹，額外獲得1個特性。",
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "C+10 00"
+     "effectivePrice": "C+10 00",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -137,7 +142,8 @@
      "attributes": "力量+3 耐力+3",
      "note": "最低神孽等級：C級",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "C",
@@ -164,7 +170,8 @@
      "attributes": "智力+3 耐力+3",
      "note": "最低神孽等級：C級",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "C",
@@ -187,7 +194,8 @@
      "attributes": "風度+3 耐力+3",
      "note": "最低神孽等級：C級",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "B",
@@ -204,7 +212,8 @@
      "special": "由於沒有技能樹，額外獲得1個特性。",
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -223,7 +232,8 @@
      "attributes": "沉着+4 智力+4",
      "note": "最低神孽等級：B級",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "B",
@@ -246,7 +256,8 @@
      "attributes": "決心+4 智力+4",
      "note": "最低神孽等級：B級",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "A",
@@ -263,7 +274,8 @@
      "special": "由於沒有技能樹，額外獲得1個特性。",
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -286,7 +298,8 @@
      "attributes": "風度+6 耐力+6",
      "note": "最低神孽等級：A級",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "A",
@@ -309,7 +322,8 @@
      "attributes": "風度+4 耐力+4 沉着+4",
      "note": "最低神孽等級：A級",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "A",
@@ -332,7 +346,8 @@
      "attributes": "力量+4 耐力+4 決心+4",
      "note": "最低神孽等級：A級",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   },

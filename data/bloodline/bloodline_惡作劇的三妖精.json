@@ -38,7 +38,8 @@
      "attributes": "感知 +2 ，風度 +3 ，操控 +3",
      "branch": "太陽的妖精",
      "priceDefault": null,
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "原文"
     },
     {
      "level": "一次性",
@@ -65,7 +66,8 @@
      "attributes": "感知 +3 ，風度 +3 ，操控 +2",
      "branch": "月之妖精",
      "priceDefault": null,
-     "effectivePrice": "C +1200"
+     "effectivePrice": "C +1200",
+     "priceSource": "原文"
     },
     {
      "level": "一次性",
@@ -92,7 +94,8 @@
      "attributes": "感知 +3 ，風度 +2 ，操控 +3",
      "branch": "星之妖精",
      "priceDefault": null,
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "原文"
     }
    ]
   },

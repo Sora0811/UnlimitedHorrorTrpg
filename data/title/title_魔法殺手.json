@@ -38,7 +38,8 @@
      "special": "由於沒有能量池，額外獲得1個特性",
      "text": "魔法殺手以超自然的對手爲假想敵，以冥想與超自然的力量相抗，使他們獲得了有限抵抗超自然力量的能力。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -61,7 +62,8 @@
      "special": null,
      "text": "魔法殺手以超自然的對手爲假想敵，以冥想與超自然的力量相抗，使他們獲得了有限抵抗超自然力量的能力。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -88,7 +90,8 @@
      "special": null,
      "text": "魔法殺手可以保持神遊物外的冥想狀態。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -111,7 +114,8 @@
      "special": null,
      "text": "你的身心都已趨於完美。",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

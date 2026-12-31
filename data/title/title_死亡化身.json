@@ -23,31 +23,34 @@
      "special": null,
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
      "label": "死亡選民",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [],
      "special": null,
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "死亡裁判官",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [],
      "special": null,
      "text": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     }
    ]
   },

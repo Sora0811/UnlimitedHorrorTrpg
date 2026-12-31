@@ -38,7 +38,8 @@
      "special": "由於沒有技能樹，額外獲得1個特性",
      "text": "俠客可以通過仔細研究一個特定的目標來讓自己的下一次攻擊更爲迅猛而致命。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -69,7 +70,8 @@
      "special": null,
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     }
    ]
   },

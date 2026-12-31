@@ -35,7 +35,8 @@
      "text": "土，空氣，天空的幼雛，從天地精華中自然而生。",
      "attributes": "敏捷 +1 耐力 +1 感知 +1 風度 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -59,7 +60,8 @@
      "text": null,
      "attributes": "敏捷 +2 耐力 +1 感知 +2 決心 +1",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -83,7 +85,8 @@
      "text": null,
      "attributes": "力量 +1 敏捷 +4 耐力 +2 感知 +2 決心 +1 風度 +2",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -111,7 +114,8 @@
      "text": null,
      "attributes": "力量 +2 敏捷 +6 耐力 +3 智力 +1 感知 +6 決心 +2 風度 +4",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

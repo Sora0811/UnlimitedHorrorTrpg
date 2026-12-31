@@ -43,7 +43,8 @@
      "text": null,
      "attributes": "力量 +1 ，耐力 +2 ，風度 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -69,7 +70,8 @@
      "text": null,
      "attributes": "力量 +2 ，耐力 +3 ，風度 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -95,7 +97,8 @@
      "text": null,
      "attributes": "力量 +3 ，耐力 +4 ，風度 +1",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -117,7 +120,8 @@
      "text": null,
      "attributes": "力量 +4 ，耐力 +6 ，風度 +2",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

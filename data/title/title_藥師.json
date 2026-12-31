@@ -16,7 +16,7 @@
     {
      "level": "D",
      "label": "低階鍊金書",
-     "price": "D+1000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓鍊金工具",
@@ -35,7 +35,8 @@
      "special": null,
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     }
    ]
   },

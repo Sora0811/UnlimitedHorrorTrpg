@@ -16,7 +16,7 @@
     {
      "level": "D",
      "label": "赤音樂師",
-     "price": "D+1000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 D 級樂師技能樹"
@@ -25,12 +25,13 @@
      "special": null,
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "綠音樂師",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 C 級樂師技能樹"
@@ -39,12 +40,13 @@
      "special": null,
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "紫音樂師",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 B 級樂師技能樹"
@@ -53,12 +55,13 @@
      "special": null,
      "text": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "聖音樂師",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 A 級樂師技能樹"
@@ -67,7 +70,8 @@
      "special": null,
      "text": null,
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     }
    ]
   },

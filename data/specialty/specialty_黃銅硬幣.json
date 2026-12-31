@@ -30,7 +30,8 @@
      "special": null,
      "text": "當你使用武器進行遠程槍械攻擊時，若你應用了【短點射】、【長點射】或是【連射】特性，則由該特性本身帶來的加值提升本專長等級*1點。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -42,7 +43,8 @@
      "special": null,
      "text": "當你使用武器進行遠程槍械攻擊時，槍械技能上的專業所提供的專業加值增加3點。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -54,7 +56,8 @@
      "special": null,
      "text": "“彌撒儀式上佈滿了火藥味。”\n\n當你使用武器進行遠程槍械攻擊時，若目標位於倒地狀態，則你可以無視目標6點防禦上的閃避加值，若目標擁有掩蔽物且不位於完全掩蔽狀態下時，該掩蔽物等級降低1級（大量掩蔽→部分掩蔽→少許掩蔽→無掩蔽）。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "4",
@@ -66,7 +69,8 @@
      "special": null,
      "text": "“……馬蹄上的蹄鐵直接打在了明斯克的胸口，他的胸肌塌陷，甚至於他沒有發出慘叫，只是癱軟着四肢，一寸一寸的癱下去；倒在地上，除了風的聲音，什麼都沒有。”\n\n當你使用武器進行遠程槍械攻擊時，該次攻擊的傷害上限提升6點。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "5",
@@ -78,7 +82,8 @@
      "special": null,
      "text": "“熱情起來，親愛的。”\n\n當你僅針對一個目標進行遠程槍械攻擊，且該次攻擊應用了【長點射】或【連射】特性，則在該次攻擊檢定上獲得1個附加成功，並且僅在計算其因受到多次攻擊而需承受的多次攻擊減值時，你該次攻擊視作對其進行了6次攻擊。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

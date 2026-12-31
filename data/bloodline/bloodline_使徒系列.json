@@ -42,7 +42,8 @@
      "attributes": "力量 +4 ，敏捷 +4 ，耐力 +4 ，智力 +3 ，感知 +3 ，決心 +4 ，風度 +3 ，沉着 +4",
      "branch": "第一使徒 Adam 亞當",
      "priceDefault": null,
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "原文"
     },
     {
      "level": "一次性",
@@ -69,7 +70,8 @@
      "attributes": "力量 +3 敏捷 +6 耐力 +4 決心 +3",
      "branch": "第三使徒 Sachiel 水天使",
      "priceDefault": null,
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     },
     {
      "level": "一次性",
@@ -96,7 +98,8 @@
      "attributes": "力量 +3 敏捷 +3 耐力 +4 決心 +3 風度 +3",
      "branch": "第四使徒 Shamshel 書天使",
      "priceDefault": null,
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     },
     {
      "level": "一次性",
@@ -127,7 +130,8 @@
      "attributes": "敏捷 +2 耐力 +4 感知 +4 沉着 +2",
      "branch": "第五使徒 Ramiel 雷天使",
      "priceDefault": null,
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     },
     {
      "level": "一次性",
@@ -154,7 +158,8 @@
      "attributes": "力量 +6 敏捷 +2 耐力 +6 感知 +2",
      "branch": "第六使徒 Gaghiel 魚天使",
      "priceDefault": null,
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     },
     {
      "level": "一次性",
@@ -185,7 +190,8 @@
      "attributes": "力量 +3 敏捷 +3 耐力 +4 風度 +4 沉着 +2",
      "branch": "第七使徒 Israfel 音樂天使",
      "priceDefault": null,
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     },
     {
      "level": "一次性",
@@ -212,7 +218,8 @@
      "attributes": "耐力 +6 ，感知 +2 ，風度 +2 ，沉着 +6",
      "branch": "第八使徒 Sandalphon 胎兒天使",
      "priceDefault": null,
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     },
     {
      "level": "一次性",
@@ -239,7 +246,8 @@
      "attributes": "力量 +3 ，敏捷 +3 ，耐力 +4 ，感知 +3 ，風度 +3",
      "branch": "第九使徒 Matriel 雨天使",
      "priceDefault": null,
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     },
     {
      "level": "一次性",
@@ -274,7 +282,8 @@
      "attributes": "力量 +2 敏捷 +3 耐力 +2 感知 +3 風度 +2",
      "branch": "第十使徒 Sahaquiel 空天使",
      "priceDefault": null,
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     },
     {
      "level": "一次性",
@@ -301,7 +310,8 @@
      "attributes": "智力 +6 操控 +6 決心 +2 沉着 +2",
      "branch": "第十一使徒 Iroul 恐怖天使",
      "priceDefault": null,
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     },
     {
      "level": "一次性",
@@ -328,7 +338,8 @@
      "attributes": "耐力 +3 智力 +2 感知 +6 風度 +6 操控 +6 沉着 +6",
      "branch": "第十二使徒 Leliel 夜天使",
      "priceDefault": null,
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "原文"
     },
     {
      "level": "一次性",
@@ -363,7 +374,8 @@
      "attributes": "耐力 +4 感知 +4 操控 +4",
      "branch": "第十三使徒 Bardiel 霞天使",
      "priceDefault": null,
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     },
     {
      "level": "一次性",
@@ -394,7 +406,8 @@
      "attributes": "力量 +8 敏捷 +2 耐力 +5 感知 +4 決心 +8 風度 +2",
      "branch": "第十四使徒 Zeruel 力天使",
      "priceDefault": null,
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "原文"
     },
     {
      "level": "一次性",
@@ -425,7 +438,8 @@
      "attributes": "力量 +1 敏捷 +5 耐力 +1 感知 +5 操控 +2 沉着 +2",
      "branch": "第十五使徒 Arael 鳥天使",
      "priceDefault": null,
-     "effectivePrice": "A+11000"
+     "effectivePrice": "A+11000",
+     "priceSource": "原文"
     },
     {
      "level": "一次性",
@@ -452,7 +466,8 @@
      "attributes": "敏捷 +3 感知 +3 決心 +3 沉着 +3",
      "branch": "第十七使徒 Tabris 自由天使",
      "priceDefault": null,
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     }
    ]
   },

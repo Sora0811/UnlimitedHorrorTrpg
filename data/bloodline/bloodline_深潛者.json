@@ -41,7 +41,8 @@
      "text": null,
      "attributes": "力量 +2 ，耐力 +2 ，決心 +2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "text": "“你知道克蘇魯嗎？偉大的舊日統治者、外來神的大祭司，我和祂談笑風生！”\n\n這是非常年長的深潛者，它們活了千年以上，一般都居住在拉萊耶伴隨着偉大克蘇魯亦或者父神達貢與母神海德拉。",
      "attributes": "力量 +3 ，耐力 +3 ，決心 +1 ，感知 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -81,7 +83,8 @@
      "text": "這些深潛者活了數萬至數十萬年，它們的生命早於人類任何有文獻的歷史。",
      "attributes": "力量 +4 ，耐力 +4 ，決心 +2 ，感知 +1",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -103,7 +106,8 @@
      "text": "“……宛如獨眼巨人波呂斐摩斯。它就像惡夢中的巨大怪物一樣，飛快地奔向獨石柱，然後在石柱旁猛烈地揮動那雙巨大的、帶鱗的手臂。”",
      "attributes": "力量 +6 ，耐力 +6 ，決心 +2 ，感知 +2",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -129,7 +133,8 @@
      "text": "父神達貢和母神海德拉，是在體積和年齡上均大大成長的深潛者。達貢和海德拉的身高在 20 英尺以上，大概已經活了幾百年。它們支配着深潛者，率領深潛者們崇拜克蘇魯；這一對與克蘇魯及其僕從不同，它們能夠自由行動，但基本不會與我們相遇。達貢與海德拉的能力值基本相同；而正如洛夫克拉夫特的《達貢》中所描寫般、那樣巨大的深潛者，也許遠不止達貢和海德拉兩隻。\n\n—— H ． P ．洛夫克拉夫特",
      "attributes": "力量 +8 ，耐力 +8 ，決心 +7 ，感知 +6",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

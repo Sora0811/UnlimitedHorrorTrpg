@@ -16,7 +16,7 @@
     {
      "level": "D",
      "label": "手持餐刀之人",
-     "price": "D+1000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 D 級《戰場的盛宴》技能樹"
@@ -42,12 +42,13 @@
      "special": "由於沒有能量池，額外獲得 1 個特性",
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "廚師常駐於後幕",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 C 級《戰場的盛宴》技能樹"
@@ -69,12 +70,13 @@
      "special": null,
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "美味正在上桌",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 B 級《戰場的盛宴》技能樹"
@@ -96,12 +98,13 @@
      "special": null,
      "text": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "簡單粗暴的料理",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -125,7 +128,8 @@
      "special": "技能數暫缺",
      "text": null,
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     }
    ]
   },

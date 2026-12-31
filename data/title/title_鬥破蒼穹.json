@@ -39,7 +39,8 @@
      "special": "由於沒有能量池，額外獲得1個特性。",
      "text": "玄階低級，練至大成，可吸千斤巨石，若是遇敵，狂猛吸力，能將人體血液強行吸出！",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -66,7 +67,8 @@
      "special": null,
      "text": "玄階高級，在迦南學院得到，聲波鬥技，獅虎齊嘯，萬獸臣服，有碎金震魂之大威能！",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -93,7 +95,8 @@
      "special": null,
      "text": "地階高級，相傳爲遠古某位鬥帝強者所創，共五式，開山印，翻海印，覆地印，湮天印，古帝印，印印相通。五印大成，有翻江倒海，吞天噬地之能！巔峯時期直逼天階鬥技！",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -124,7 +127,8 @@
      "special": null,
      "text": "風雷閣鎮閣之寶。據悉乃是由遠古流傳而下的鬥技，地階高級，此法修成，能凝雷幻身，雷幻身實力與本體相仿，本體不死。幻身則不滅，此種效外人以四字形容，堪比天階！三千雷幻身固然可怕，但修煉卻是異常困難，條件之一便是得先將三千雷動修煉至最高境界。分身由靈魂所凝。",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -151,7 +155,8 @@
      "special": null,
      "text": "納天地入體，威能可破蒼穹，身爲鬥帝的你，肉身可以橫穿位面。",
      "priceDefault": "S+16000",
-     "effectivePrice": "S+16000"
+     "effectivePrice": "S+16000",
+     "priceSource": "原文"
     }
    ]
   },

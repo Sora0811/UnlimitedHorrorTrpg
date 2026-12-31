@@ -34,7 +34,8 @@
      "attributes": null,
      "branch": "臂刃槽",
      "priceDefault": null,
-     "effectivePrice": "200"
+     "effectivePrice": "200",
+     "priceSource": "原文"
     },
     {
      "level": "無",
@@ -57,7 +58,8 @@
      "attributes": null,
      "branch": "槍槽",
      "priceDefault": null,
-     "effectivePrice": "300"
+     "effectivePrice": "300",
+     "priceSource": "原文"
     },
     {
      "level": "無",
@@ -76,7 +78,8 @@
      "attributes": null,
      "branch": "能源槽",
      "priceDefault": null,
-     "effectivePrice": "100"
+     "effectivePrice": "100",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -103,7 +106,8 @@
      "attributes": null,
      "branch": "腦芯片",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -126,7 +130,8 @@
      "attributes": null,
      "branch": "貧鈾指尖",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -157,7 +162,8 @@
      "attributes": null,
      "branch": "人工丹田",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -188,7 +194,8 @@
      "attributes": null,
      "branch": "龍晶核心",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -219,7 +226,8 @@
      "attributes": null,
      "branch": "章魚博士機械臂",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -254,7 +262,8 @@
      "attributes": null,
      "branch": "重力子護盾陣列",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -285,7 +294,8 @@
      "attributes": null,
      "branch": "電磁加速拳I型",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -316,7 +326,8 @@
      "attributes": null,
      "branch": "電磁加速拳II型",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -347,7 +358,8 @@
      "attributes": null,
      "branch": "高速渦輪機Ｉ型",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -382,7 +394,8 @@
      "attributes": null,
      "branch": "高速渦輪機II型",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -409,7 +422,8 @@
      "attributes": null,
      "branch": "λ- DRIVER （信念之力）",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -436,7 +450,8 @@
      "attributes": null,
      "branch": "D-Ripper",
      "priceDefault": null,
-     "effectivePrice": "S+8000"
+     "effectivePrice": "S+8000",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -467,7 +482,8 @@
      "attributes": null,
      "branch": "等離子聚焦",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -502,7 +518,8 @@
      "attributes": null,
      "branch": "等離子利爪",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -533,7 +550,8 @@
      "attributes": null,
      "branch": "等離子偏斜場",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -564,7 +582,8 @@
      "attributes": null,
      "branch": "等離子之翼",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     }
    ]
   },

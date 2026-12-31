@@ -31,7 +31,8 @@
      "text": null,
      "attributes": "敏捷 +3 ，耐力 +3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -55,7 +56,8 @@
      "text": null,
      "attributes": "敏捷 +4 ，耐力 +4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -79,7 +81,8 @@
      "text": null,
      "attributes": "敏捷 +6 ，耐力 +6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -99,7 +102,8 @@
      "text": null,
      "attributes": "敏捷 +8 ，感知 +8 ，耐力 +8",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

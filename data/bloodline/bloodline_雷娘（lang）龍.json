@@ -33,7 +33,8 @@
      "text": "你的背部長出藍色的絨毛以及一些尖銳的背刺。",
      "attributes": "力量+2，耐力+2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -57,7 +58,8 @@
      "text": "雷狼龍有着矯健的軀幹，和狼一樣的身材，同時也具有所有大型肉食類動物的明銳感官。",
      "attributes": "力量+3，耐力+3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -81,7 +83,8 @@
      "text": "你總算可以完全進入雷狼龍的領域，不再受人形拘束。",
      "attributes": "力量+4，耐力+4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -109,7 +112,8 @@
      "text": "你總算可以完全進入雷狼龍的領域，不再受人形拘束。",
      "attributes": "力量+6，耐力+6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -135,7 +139,8 @@
      "text": "雷娘龍的首領級個體，於藍黃相間的族人不同之處在於他強大的力量和無與倫比的雷電，還有那如同黃金一樣的軀體。",
      "attributes": "力量+16，耐力+8",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

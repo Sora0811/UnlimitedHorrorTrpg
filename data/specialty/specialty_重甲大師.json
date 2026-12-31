@@ -30,7 +30,8 @@
      "special": null,
      "text": "當人物身着重甲時，其承受的盔甲減值降低等同於本專長等級 *1 點。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -42,7 +43,8 @@
      "special": null,
      "text": "當人物身着重甲時，該重甲的盔甲防禦額外提升等同於本專長等級的數值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -54,7 +56,8 @@
      "special": null,
      "text": "當人物身着重甲時，該重甲額外獲得等同於本專長等級的抵破甲值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "4",
@@ -66,7 +69,8 @@
      "special": null,
      "text": "當人物身着重甲時，該重裝甲獲得【封閉 1 】，若該重擊已具備【封閉 1 】，則使其增加 1 點。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

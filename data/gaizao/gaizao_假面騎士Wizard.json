@@ -39,7 +39,8 @@
      "text": "現在你可以變身成爲正義使者了。",
      "attributes": "無",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -63,7 +64,8 @@
      "text": "你現在可以使用更高級的元素指環了。",
      "attributes": "無",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -87,7 +89,8 @@
      "text": "你獲得了龍計時之力。",
      "attributes": "無",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -107,7 +110,8 @@
      "text": "使用“龍計時器”先後分身爲四種魔龍形態後，再使用“Wizard驅動器”，配合“龍計時器”融合變身而成的四合一昇華形態。",
      "attributes": "無",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     }
    ]
   },

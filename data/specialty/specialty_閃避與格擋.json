@@ -25,7 +25,8 @@
      "special": null,
      "text": "當人物進行格擋時，人物在防禦上的格擋加值額外增加 1 點；此外，人物 在進行全力防禦時，人物在防禦上的閃避加值額外增加 1 點 。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -37,7 +38,8 @@
      "special": null,
      "text": "人物的基礎防禦額外增加等同於本專長等級 +1 點。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -49,7 +51,8 @@
      "special": null,
      "text": "當人物進行格擋時，人物在防禦上額外獲得 1 點附加成功，這被視作由格擋帶來的附加成功；此外，人物 在進行全力防禦時，人物在防禦上額外獲得 1 點附加成功，這杯視作基於敏捷和感知帶來的附加成功 。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "4",
@@ -61,7 +64,8 @@
      "special": null,
      "text": "人物在防禦上獲得 6 點閃避加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "5",
@@ -73,7 +77,8 @@
      "special": null,
      "text": "人物在防禦上增加 3 點洞察加值；同時，人物在維持格擋時獲得 1 點全傷害吸收，若一次攻擊將人物在防禦上的格擋加值全數破除或是忽略，則該次攻擊可以忽略本級專長帶來的全傷害吸收能力。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

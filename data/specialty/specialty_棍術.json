@@ -30,7 +30,8 @@
      "special": null,
      "text": "大巧不工。\n\n人物進行近戰白刃攻擊檢定時，獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -42,7 +43,8 @@
      "special": null,
      "text": "摔倒的人沒有威脅。\n\n人物可以使用分類爲“長棍”或者“短棍”的武器進行拌摔，並且近戰觸及範圍增加 5 米。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -54,7 +56,8 @@
      "special": null,
      "text": "一棒子敲暈。\n\n人物使用的武器獲得【眩暈】特性，同時人物進行近戰白刃攻擊檢定時可以忽略等同於本專長等級 *1 點特定部位攻擊減值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "4",
@@ -66,7 +69,8 @@
      "special": null,
      "text": "棍乃神武不殺之器。\n\n人物進行近戰白刃攻擊檢定時，若目標的生命槽已經被嚴重傷害填滿或是被惡性傷害填滿了一半以上，那麼人物可以選擇不對目標造成傷害，而是改爲造成等額的暈眩點數，可以疊加，目標以強韌豁免。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "5",
@@ -78,7 +82,8 @@
      "special": null,
      "text": "一寸長，一寸強。\n\n人物使用武器分類爲“長棍”或者“短棍”的武器時， 在觸及範圍內對所有你的敵對目標視爲自然本質的困難地形。並且只要目標處於你的觸及範圍其全檢定受到5DP環境減值，這是由環境帶來的環境減值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   },

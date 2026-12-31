@@ -1,0 +1,304 @@
+{
+ "note": "2026-12-31 稱號 37 個 feature.level 由 None 補值造成的特性卡 id 變更對照；anchor/uid 不變。舊 id 只在此表成立。",
+ "from_commit": "ebe981a3",
+ "to_commit": "e61f66a3",
+ "count": 37,
+ "map": {
+  "title_neo的傘劍術/feature/x/傘防/0": {
+   "id": "title_neo的傘劍術/feature/C/傘防/0",
+   "name": "傘防",
+   "level": "C",
+   "resource_id": "title_neo的傘劍術",
+   "uid": "title_neo的傘劍術#f-2-0",
+   "anchor": "f-2-0"
+  },
+  "title_neo的傘劍術/feature/x/伺機/1": {
+   "id": "title_neo的傘劍術/feature/C/伺機/1",
+   "name": "伺機",
+   "level": "C",
+   "resource_id": "title_neo的傘劍術",
+   "uid": "title_neo的傘劍術#f-2-1",
+   "anchor": "f-2-1"
+  },
+  "title_neo的傘劍術/feature/x/快速格擋/2": {
+   "id": "title_neo的傘劍術/feature/C/快速格擋/2",
+   "name": "快速格擋",
+   "level": "C",
+   "resource_id": "title_neo的傘劍術",
+   "uid": "title_neo的傘劍術#f-2-2",
+   "anchor": "f-2-2"
+  },
+  "title_你是那樣拉風的男人/feature/x/強烈的存在感/0": {
+   "id": "title_你是那樣拉風的男人/feature/D/強烈的存在感/0",
+   "name": "強烈的存在感",
+   "level": "D",
+   "resource_id": "title_你是那樣拉風的男人",
+   "uid": "title_你是那樣拉風的男人#f-1-0",
+   "anchor": "f-1-0"
+  },
+  "title_古典盜賊訓練/feature/x/大隱於市/0": {
+   "id": "title_古典盜賊訓練/feature/D/大隱於市/0",
+   "name": "大隱於市",
+   "level": "D",
+   "resource_id": "title_古典盜賊訓練",
+   "uid": "title_古典盜賊訓練#f-1-0",
+   "anchor": "f-1-0"
+  },
+  "title_哈迪倫暗殺術/feature/x/空氣手指/0": {
+   "id": "title_哈迪倫暗殺術/feature/C/空氣手指/0",
+   "name": "空氣手指",
+   "level": "C",
+   "resource_id": "title_哈迪倫暗殺術",
+   "uid": "title_哈迪倫暗殺術#f-2-0",
+   "anchor": "f-2-0"
+  },
+  "title_哈迪倫暗殺術/feature/x/要害攻擊/1": {
+   "id": "title_哈迪倫暗殺術/feature/C/要害攻擊/1",
+   "name": "要害攻擊",
+   "level": "C",
+   "resource_id": "title_哈迪倫暗殺術",
+   "uid": "title_哈迪倫暗殺術#f-2-1",
+   "anchor": "f-2-1"
+  },
+  "title_哈迪倫暗殺術/feature/x/快速反應/2": {
+   "id": "title_哈迪倫暗殺術/feature/C/快速反應/2",
+   "name": "快速反應",
+   "level": "C",
+   "resource_id": "title_哈迪倫暗殺術",
+   "uid": "title_哈迪倫暗殺術#f-2-2",
+   "anchor": "f-2-2"
+  },
+  "title_哈迪倫暗殺術/feature/x/高速操作/3": {
+   "id": "title_哈迪倫暗殺術/feature/C/高速操作/3",
+   "name": "高速操作",
+   "level": "C",
+   "resource_id": "title_哈迪倫暗殺術",
+   "uid": "title_哈迪倫暗殺術#f-2-3",
+   "anchor": "f-2-3"
+  },
+  "title_塵埃劍典/feature/x/平生榮顯落塵埃/0": {
+   "id": "title_塵埃劍典/feature/C/平生榮顯落塵埃/0",
+   "name": "平生榮顯落塵埃",
+   "level": "C",
+   "resource_id": "title_塵埃劍典",
+   "uid": "title_塵埃劍典#f-2-0",
+   "anchor": "f-2-0"
+  },
+  "title_塵埃劍典/feature/x/秋蟬先覺/1": {
+   "id": "title_塵埃劍典/feature/C/秋蟬先覺/1",
+   "name": "秋蟬先覺",
+   "level": "C",
+   "resource_id": "title_塵埃劍典",
+   "uid": "title_塵埃劍典#f-2-1",
+   "anchor": "f-2-1"
+  },
+  "title_塵埃劍典/feature/x/破敵/2": {
+   "id": "title_塵埃劍典/feature/C/破敵/2",
+   "name": "破敵",
+   "level": "C",
+   "resource_id": "title_塵埃劍典",
+   "uid": "title_塵埃劍典#f-2-2",
+   "anchor": "f-2-2"
+  },
+  "title_東方不敗/feature/x/刻苦訓練/0": {
+   "id": "title_東方不敗/feature/A/刻苦訓練/0",
+   "name": "刻苦訓練",
+   "level": "A",
+   "resource_id": "title_東方不敗",
+   "uid": "title_東方不敗#f-1-0",
+   "anchor": "f-1-0"
+  },
+  "title_東方不敗/feature/x/明鏡止水/1": {
+   "id": "title_東方不敗/feature/A/明鏡止水/1",
+   "name": "明鏡止水",
+   "level": "A",
+   "resource_id": "title_東方不敗",
+   "uid": "title_東方不敗#f-1-1",
+   "anchor": "f-1-1"
+  },
+  "title_東方不敗/feature/x/兵法大師/2": {
+   "id": "title_東方不敗/feature/A/兵法大師/2",
+   "name": "兵法大師",
+   "level": "A",
+   "resource_id": "title_東方不敗",
+   "uid": "title_東方不敗#f-1-2",
+   "anchor": "f-1-2"
+  },
+  "title_桃花舞/feature/x/仙氣凌然/0": {
+   "id": "title_桃花舞/feature/C/仙氣凌然/0",
+   "name": "仙氣凌然",
+   "level": "C",
+   "resource_id": "title_桃花舞",
+   "uid": "title_桃花舞#f-2-0",
+   "anchor": "f-2-0"
+  },
+  "title_桃花舞/feature/x/味爲食/1": {
+   "id": "title_桃花舞/feature/C/味爲食/1",
+   "name": "味爲食",
+   "level": "C",
+   "resource_id": "title_桃花舞",
+   "uid": "title_桃花舞#f-2-1",
+   "anchor": "f-2-1"
+  },
+  "title_次元支配者/feature/x/黑暗生物/0": {
+   "id": "title_次元支配者/feature/C/黑暗生物/0",
+   "name": "黑暗生物",
+   "level": "C",
+   "resource_id": "title_次元支配者",
+   "uid": "title_次元支配者#f-1-0",
+   "anchor": "f-1-0"
+  },
+  "title_次元支配者/feature/x/妖魔技能/1": {
+   "id": "title_次元支配者/feature/C/妖魔技能/1",
+   "name": "妖魔技能",
+   "level": "C",
+   "resource_id": "title_次元支配者",
+   "uid": "title_次元支配者#f-1-1",
+   "anchor": "f-1-1"
+  },
+  "title_次元支配者/feature/x/次元支配/2": {
+   "id": "title_次元支配者/feature/C/次元支配/2",
+   "name": "次元支配",
+   "level": "C",
+   "resource_id": "title_次元支配者",
+   "uid": "title_次元支配者#f-1-2",
+   "anchor": "f-1-2"
+  },
+  "title_炸彈支配者/feature/x/黑暗生物/0": {
+   "id": "title_炸彈支配者/feature/C/黑暗生物/0",
+   "name": "黑暗生物",
+   "level": "C",
+   "resource_id": "title_炸彈支配者",
+   "uid": "title_炸彈支配者#f-2-0",
+   "anchor": "f-2-0"
+  },
+  "title_炸彈支配者/feature/x/炸彈生物/1": {
+   "id": "title_炸彈支配者/feature/C/炸彈生物/1",
+   "name": "炸彈生物",
+   "level": "C",
+   "resource_id": "title_炸彈支配者",
+   "uid": "title_炸彈支配者#f-2-1",
+   "anchor": "f-2-1"
+  },
+  "title_炸彈支配者/feature/x/活化炸彈/2": {
+   "id": "title_炸彈支配者/feature/C/活化炸彈/2",
+   "name": "活化炸彈",
+   "level": "C",
+   "resource_id": "title_炸彈支配者",
+   "uid": "title_炸彈支配者#f-2-2",
+   "anchor": "f-2-2"
+  },
+  "title_炸彈支配者/feature/x/妖魔技能/3": {
+   "id": "title_炸彈支配者/feature/C/妖魔技能/3",
+   "name": "妖魔技能",
+   "level": "C",
+   "resource_id": "title_炸彈支配者",
+   "uid": "title_炸彈支配者#f-2-3",
+   "anchor": "f-2-3"
+  },
+  "title_片翼我流/feature/x/激突/0": {
+   "id": "title_片翼我流/feature/C/激突/0",
+   "name": "激突",
+   "level": "C",
+   "resource_id": "title_片翼我流",
+   "uid": "title_片翼我流#f-1-0",
+   "anchor": "f-1-0"
+  },
+  "title_片翼我流/feature/x/踏空/1": {
+   "id": "title_片翼我流/feature/C/踏空/1",
+   "name": "踏空",
+   "level": "C",
+   "resource_id": "title_片翼我流",
+   "uid": "title_片翼我流#f-1-1",
+   "anchor": "f-1-1"
+  },
+  "title_片翼我流/feature/x/靈活步伐/2": {
+   "id": "title_片翼我流/feature/C/靈活步伐/2",
+   "name": "靈活步伐",
+   "level": "C",
+   "resource_id": "title_片翼我流",
+   "uid": "title_片翼我流#f-1-2",
+   "anchor": "f-1-2"
+  },
+  "title_肌肉支配者/feature/x/肌肉強化/0": {
+   "id": "title_肌肉支配者/feature/C/肌肉強化/0",
+   "name": "肌肉強化",
+   "level": "C",
+   "resource_id": "title_肌肉支配者",
+   "uid": "title_肌肉支配者#f-1-0",
+   "anchor": "f-1-0"
+  },
+  "title_肌肉支配者/feature/x/肌肉增幅/1": {
+   "id": "title_肌肉支配者/feature/C/肌肉增幅/1",
+   "name": "肌肉增幅",
+   "level": "C",
+   "resource_id": "title_肌肉支配者",
+   "uid": "title_肌肉支配者#f-1-1",
+   "anchor": "f-1-1"
+  },
+  "title_肌肉支配者/feature/x/空氣彈/2": {
+   "id": "title_肌肉支配者/feature/C/空氣彈/2",
+   "name": "空氣彈",
+   "level": "C",
+   "resource_id": "title_肌肉支配者",
+   "uid": "title_肌肉支配者#f-1-2",
+   "anchor": "f-1-2"
+  },
+  "title_肌肉支配者/feature/x/黑暗生物/3": {
+   "id": "title_肌肉支配者/feature/C/黑暗生物/3",
+   "name": "黑暗生物",
+   "level": "C",
+   "resource_id": "title_肌肉支配者",
+   "uid": "title_肌肉支配者#f-1-3",
+   "anchor": "f-1-3"
+  },
+  "title_降龍十八掌/feature/x/剛柔並濟/0": {
+   "id": "title_降龍十八掌/feature/D/剛柔並濟/0",
+   "name": "剛柔並濟",
+   "level": "D",
+   "resource_id": "title_降龍十八掌",
+   "uid": "title_降龍十八掌#f-2-0",
+   "anchor": "f-2-0"
+  },
+  "title_降龍十八掌/feature/x/英魂/1": {
+   "id": "title_降龍十八掌/feature/D/英魂/1",
+   "name": "英魂",
+   "level": "D",
+   "resource_id": "title_降龍十八掌",
+   "uid": "title_降龍十八掌#f-2-1",
+   "anchor": "f-2-1"
+  },
+  "title_靈魂同行者/feature/x/靈魂誓約/0": {
+   "id": "title_靈魂同行者/feature/D/靈魂誓約/0",
+   "name": "靈魂誓約",
+   "level": "D",
+   "resource_id": "title_靈魂同行者",
+   "uid": "title_靈魂同行者#f-2-0",
+   "anchor": "f-2-0"
+  },
+  "title_魔弓術/feature/x/魔弓訓練/0": {
+   "id": "title_魔弓術/feature/C/魔弓訓練/0",
+   "name": "魔弓訓練",
+   "level": "C",
+   "resource_id": "title_魔弓術",
+   "uid": "title_魔弓術#f-1-0",
+   "anchor": "f-1-0"
+  },
+  "title_魔弓術/feature/x/魔弓射藝專精/1": {
+   "id": "title_魔弓術/feature/C/魔弓射藝專精/1",
+   "name": "魔弓射藝專精",
+   "level": "C",
+   "resource_id": "title_魔弓術",
+   "uid": "title_魔弓術#f-1-1",
+   "anchor": "f-1-1"
+  },
+  "title_魔彈射手/feature/x/強化魔彈/0": {
+   "id": "title_魔彈射手/feature/D/強化魔彈/0",
+   "name": "強化魔彈",
+   "level": "D",
+   "resource_id": "title_魔彈射手",
+   "uid": "title_魔彈射手#f-2-0",
+   "anchor": "f-2-0"
+  }
+ }
+}

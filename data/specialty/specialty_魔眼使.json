@@ -25,7 +25,8 @@
      "special": null,
      "text": "你在開啓、維持瞳術以及施展瞳術下的能力（包括瞳術技能樹下的能力）時，每次所需支付的能量減少1點，最低降至1點。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -37,7 +38,8 @@
      "special": null,
      "text": "你在施展施展瞳術下的能力（包括瞳術技能樹下的能力）時，若該能力需要進行檢定，你可以在相關檢定上獲得5DP專長加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -49,7 +51,8 @@
      "special": null,
      "text": "選擇一項你當前已擁有的瞳術，一旦選定不可更改。之後你每場景第一次開啓該瞳術時所需支付的能量降低3點（最低可降至0點），並且所需的動作降低1級（最低降至迅捷動作）。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

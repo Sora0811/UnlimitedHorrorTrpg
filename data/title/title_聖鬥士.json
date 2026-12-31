@@ -44,7 +44,8 @@
      "branch": null,
      "ref": "p4–p15",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -71,7 +72,8 @@
      "branch": null,
      "ref": "p16–p19",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -98,12 +100,13 @@
      "branch": null,
      "ref": "p20–p23",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
      "label": "黃金聖鬥士",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -125,12 +128,13 @@
      "branch": null,
      "ref": "p24–p27",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
      "label": "神鬥士",
-     "price": "S+16000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -156,7 +160,8 @@
      "branch": null,
      "ref": "p28–p32",
      "priceDefault": "S+16000",
-     "effectivePrice": "S+16000"
+     "effectivePrice": "S+16000",
+     "priceSource": "規則預設"
     }
    ]
   },

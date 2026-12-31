@@ -37,7 +37,8 @@
      "text": "由於米諾陶斯的關係，迷宮這個詞彙和牛頭人聯繫在了一起，這給以了你某種魔力或者說詛咒。你不會再因爲任何迷宮中迷路，那怕那是用於囚禁神靈。",
      "attributes": "力量 +2 ，耐力 +2 ，感知 +2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "text": null,
      "attributes": "力量 +3 ，耐力 +3 ，感知 +2",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -85,7 +87,8 @@
      "text": "此時米諾陶斯的力量和傳說都被你所繼承，你將不再被視爲凡物。",
      "attributes": "力量 +4 ，耐力 +4 ，感知 +3",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     }
    ]
   },

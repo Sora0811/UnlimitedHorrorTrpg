@@ -25,7 +25,8 @@
      "special": null,
      "text": "人物的基礎移動速度增加 5 米。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -37,7 +38,8 @@
      "special": null,
      "text": "人物在進行衝鋒攻擊時，在該次攻擊檢定中額外獲得 3DP 專長加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -49,7 +51,8 @@
      "special": null,
      "text": "人物可以以迅捷動作進行移動，但該次移動的距離最多不能超過人物的體積 *2 米。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

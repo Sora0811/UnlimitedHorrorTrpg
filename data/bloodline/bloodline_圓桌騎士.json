@@ -47,7 +47,8 @@
      "text": null,
      "attributes": "力量 +2 耐力 +1 決心 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -75,7 +76,8 @@
      "text": null,
      "attributes": "力量 +2 敏捷 +1 耐力 +2 決心 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -103,7 +105,8 @@
      "text": null,
      "attributes": "力量 +3 敏捷 +1 耐力 +3 決心 +1",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -135,7 +138,8 @@
      "text": null,
      "attributes": "力量 +4 敏捷 +1 耐力 +4 決心 +1 風度 +2",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -167,7 +171,8 @@
      "text": null,
      "attributes": "力量 +6 敏捷 +4 耐力 +6 決心 +4 風度 +4",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "原文"
     }
    ]
   },

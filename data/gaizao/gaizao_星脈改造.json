@@ -41,7 +41,8 @@
      "special": "因爲沒有技能樹並且分數翻倍，額外獲得兩個特性",
      "text": "你現在已經可以感應到萬應素的存在，但是並不能對其進行多少的運用。",
      "priceDefault": null,
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -71,7 +72,8 @@
      "special": "因爲沒有技能樹並且分數翻倍，額外獲得兩個特性",
      "text": "從現在起你已經是一個合格的星脈世代了，你對於星辰力已經具有了熟悉的掌握。",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -101,7 +103,8 @@
      "special": "因爲沒有技能樹並且分數翻倍，額外獲得兩個特性",
      "text": "作爲星脈世代中的佼佼者，你的星辰力已經足以得到煌式武裝的承認並使用。",
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -131,7 +134,8 @@
      "special": "因爲沒有技能樹並且分數翻倍，額外獲得兩個特性",
      "text": "現在你作爲星脈世代中極少數中的極少數，已經可以與純星煌式武裝產生共鳴並與其同步。",
      "priceDefault": null,
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -161,7 +165,8 @@
      "special": "因爲沒有技能樹並且分數翻倍，額外獲得兩個特性",
      "text": "並不需要其他的稱呼，星脈世代，便代表了你的身份。",
      "priceDefault": null,
-     "effectivePrice": "S+16000"
+     "effectivePrice": "S+16000",
+     "priceSource": "原文"
     }
    ]
   },

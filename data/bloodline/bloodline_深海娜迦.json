@@ -35,7 +35,8 @@
      "text": "你的皮膚轉化爲深青色的鱗片，你的頭髮轉化爲拇指粗細的角質觸鬚，你失去了雙腿，取而代之的是一條長長的蛇尾巴，好消息是，你還保留着人類的生殖器，它們平時被鱗片遮蓋着，大多數人類在看到你時會下意識認爲你是黑暗邪惡的。",
      "attributes": "力量 +2 ，耐力 +1 ，敏捷 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -55,7 +56,8 @@
      "text": "你成爲了六臂娜迦。",
      "attributes": "力量 +2 ，敏捷 +2 ，耐力 +1 ，感知 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -79,7 +81,8 @@
      "text": "你開啓了娜迦的皇族血統，你的鱗片更加堅硬，肉體更加強壯。",
      "attributes": "力量 +3 ，敏捷 +3 ，耐力 +1 ，感知 +1",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -103,7 +106,8 @@
      "text": "你的身體長出龍鱗，周身開始產生強大的威壓力場。",
      "attributes": "力量 +5 ，敏捷 +3 ，耐力 +2 ，感知 +2",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

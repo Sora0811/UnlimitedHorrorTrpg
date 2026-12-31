@@ -37,7 +37,8 @@
      "text": "你的肌肉獲取了一些記憶，那是來自烈陽教派的戰鬥技藝。",
      "attributes": "力量+2，耐力+2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "text": "烈陽星靈的力量改造了你的肉身，但你還無法主動掌控這股力量",
      "attributes": "力量+3，耐力+3",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -81,7 +83,8 @@
      "text": "你初步掌握了烈陽星靈的力量，你將閃爍着太陽般的光輝",
      "attributes": "力量+4，耐力+4",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -103,7 +106,8 @@
      "text": "烈陽庇佑着你！你登上山頂看見偉大的烈陽！",
      "attributes": "力量+6，耐力+6",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     }
    ]
   },

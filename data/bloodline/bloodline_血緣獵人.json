@@ -49,7 +49,8 @@
      "text": "尋求蒼白之血，以超越狩獵。",
      "attributes": "7 點屬性自由分配，單項最高 2 點",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -75,7 +76,8 @@
      "text": null,
      "attributes": "6點屬性自由分配，單項最高 3 點",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -103,7 +105,8 @@
      "branch": "處刑人契約：光明",
      "prerequisite": "C級選擇重劍",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -139,7 +142,8 @@
      "branch": "古老獵人",
      "prerequisite": "C 級選擇短刃",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -167,7 +171,8 @@
      "branch": "血族契約：腐敗",
      "prerequisite": "C 級選擇血質",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -195,7 +200,8 @@
      "branch": "聖歌團：祕法",
      "prerequisite": "C級選擇奧祕",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -217,7 +223,8 @@
      "text": null,
      "attributes": "16 點屬性自由分配，單項最高 6 點",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

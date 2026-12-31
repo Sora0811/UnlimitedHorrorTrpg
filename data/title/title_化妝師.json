@@ -21,7 +21,7 @@
     {
      "level": "D",
      "label": "畫面",
-     "price": "D+1000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 D 級化妝師技能樹"
@@ -39,12 +39,13 @@
      "special": "由於沒有能量池，額外獲得 1 個特性。",
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "畫身",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 C 級化妝師技能樹"
@@ -62,12 +63,13 @@
      "special": null,
      "text": "用化妝來讓目標看起來更爲龐大。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "畫心",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 B 級化妝師技能樹"
@@ -85,7 +87,8 @@
      "special": null,
      "text": "你爲目標的靈魂注入光彩，令它從靈魂開始向外散發出光輝。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     }
    ]
   },

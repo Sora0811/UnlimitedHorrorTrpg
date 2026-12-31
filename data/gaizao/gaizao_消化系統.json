@@ -34,7 +34,8 @@
      "attributes": null,
      "branch": "人工消化系統",
      "priceDefault": null,
-     "effectivePrice": "500"
+     "effectivePrice": "500",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -57,7 +58,8 @@
      "attributes": null,
      "branch": "生化熔爐",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -80,7 +82,8 @@
      "attributes": null,
      "branch": "對沖反應爐",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -103,7 +106,8 @@
      "attributes": null,
      "branch": "迷你縮退爐",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -130,7 +134,8 @@
      "attributes": null,
      "branch": "吞天胃",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -153,7 +158,8 @@
      "attributes": null,
      "branch": "S2機關",
      "priceDefault": null,
-     "effectivePrice": "S+8000"
+     "effectivePrice": "S+8000",
+     "priceSource": "原文"
     }
    ]
   },

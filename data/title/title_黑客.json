@@ -16,7 +16,7 @@
     {
      "level": "D",
      "label": "",
-     "price": "D+1000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓黑客 D 級技能樹"
@@ -34,12 +34,13 @@
      "special": "",
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓黑客 C 級技能樹"
@@ -61,12 +62,13 @@
      "special": null,
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓黑客 B 級技能樹"
@@ -88,7 +90,8 @@
      "special": null,
      "text": "將一切發送到你的封包全部捨棄！",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     }
    ]
   },

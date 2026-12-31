@@ -130,7 +130,8 @@
      "branch": null,
      "ref": "p24、p37–p40",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -163,7 +164,8 @@
      "branch": null,
      "ref": "p25、p41–p44",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -196,7 +198,8 @@
      "branch": null,
      "ref": "p26、p45–p48",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -229,7 +232,8 @@
      "branch": null,
      "ref": "p27、p49–p52",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -262,7 +266,8 @@
      "branch": null,
      "ref": "p28、p53–p56",
      "priceDefault": "S+16000",
-     "effectivePrice": "S+16000"
+     "effectivePrice": "S+16000",
+     "priceSource": "規則預設"
     }
    ]
   },

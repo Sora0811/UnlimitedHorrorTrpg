@@ -28,7 +28,8 @@
      "special": "由於沒有能量池，額外獲得 1 個特性。",
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -45,7 +46,8 @@
      "special": null,
      "text": "在影片開始拍攝前，你理所當然需要把一切東西的位置記入腦海，才能拍出想要的畫面――而當鏡頭對向場景，膠片開始滾動，那些美妙的劇情也同時映入了你的腦海。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -62,7 +64,8 @@
      "special": null,
      "text": "你要做好 NG 的準備，特別是重要的鏡頭，膠捲的消耗根本不是問題，劇情必須完全掌握在你的手中。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -79,7 +82,8 @@
      "special": null,
      "text": "用汽油製造炫麗的火球，用消防水槍製造傾盆大雨，用後期特效讓僅僅是站在原地狂吼的演員變身……學會對影片進行處理，你才能更加完美地表現你想表達的東西。",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -96,7 +100,8 @@
      "special": null,
      "text": "將故事切割成各個片段，然後再重新拼裝組合，這纔是真正專屬於你的電影。",
      "priceDefault": "S+16000",
-     "effectivePrice": "S+16000"
+     "effectivePrice": "S+16000",
+     "priceSource": "原文"
     }
    ]
   },

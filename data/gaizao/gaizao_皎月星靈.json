@@ -37,7 +37,8 @@
      "text": "你將身着閃爍着冬夜寒雪之光的鎧甲，永遠佩着月刃。",
      "attributes": "敏捷+2，耐力+2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "text": "你初步獲得了皎月星靈的力量，你將是那追逐月之魂的皎白之光",
      "attributes": "敏捷+3，耐力+3",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -85,7 +87,8 @@
      "text": "現在的你更近一步，逐漸超脫於凡人。",
      "attributes": "敏捷+4，耐力+4",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -111,7 +114,8 @@
      "text": "皎月照耀着你！你登上山頂被月光所洗禮！",
      "attributes": "敏捷+6，耐力+6",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     }
    ]
   },

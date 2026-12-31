@@ -37,7 +37,8 @@
      "text": "在淤泥中生長的王者不相信夢想、否定夢想、拒絕夢想，生於陰暗角落的菌類討厭陽光，一旦接受了這個血統，人類的身份將會消失，取而代之的是有着人類外形的菌類，你的髮色與瞳色會變爲灰色，髮型會變爲及腰的長髮。",
      "attributes": "耐力 +2 ，決心 +2 ，感知 +2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "text": "作爲毒素之主的身體也染上劇烈的毒素。",
      "attributes": "耐力 +3 ，決心 +3 ，感知 +2",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -81,7 +83,8 @@
      "text": null,
      "attributes": "耐力 +4 ，決心 +4 ，感知 +3",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -103,7 +106,8 @@
      "text": "真菌之主獲得了召喚孢子的能力，此外你可以將自身化爲劇毒的標槍，對膽敢站在你對面的敵人施以處罰。",
      "attributes": "耐力 +6 ，決心 +6 ，感知 +4",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -129,7 +133,8 @@
      "text": "只能生存在黑暗角落的菌類，在朝日初生之時便會燃燒爲灰燼，但是永遠不會熄滅的，是少女的夢想……\n\n你即是毒素本身，劇毒的君主，灰色的長髮上會出現七縷如同挑染一樣的不同的髮色，對應你掌握的七種毒素。",
      "attributes": "耐力 +8 ，決心 +8 ，感知 +8 ，沉着 +5",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

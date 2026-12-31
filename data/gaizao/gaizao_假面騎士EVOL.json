@@ -41,7 +41,8 @@
      "text": "現在的你，也就比普通人強上一點點，你連變身都無法做到，你的身體支撐不了星雲氣體的更高度爆發。",
      "attributes": "力量+1敏捷+1耐力+1感知+1",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -63,7 +64,8 @@
      "text": "現在Evolto的遺傳因子開始起效，你漸漸開始，擁有一些奇特的能力，超越凡人。同時你的身體素質接近了可以變身的強度。",
      "attributes": "力量+1敏捷+1耐力+1感知+1",
      "priceDefault": null,
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -81,7 +83,8 @@
      "text": "現在你的身體強度超越了大多數人類，終於可以利用手上的變身煙霧槍進行變身成爲假面騎士了。",
      "attributes": "力量+2敏捷+2耐力+2感知+2",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -103,7 +106,8 @@
      "text": "在你熟悉了變身之後，Evolto的遺傳因子引導出了眼鏡蛇滿裝瓶罐內部的真正力量，並讓你超脫凡人。",
      "attributes": "力量+2敏捷+2耐力+2感知+2",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -121,7 +125,8 @@
      "text": "危險等級達到了五的你，已經達到了人類的極限，現在你可以接受Evolto的力量了，雖然只有百分之二的出力程度。",
      "attributes": "無",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -143,7 +148,8 @@
      "text": "你超越了人類的極限，突破了危險等級來到了新的階層，Evolto的遺傳因子已經開始與你融合，你漸漸展現一些BLOOD一族纔有的能力。",
      "attributes": "力量+2敏捷+2耐力+2感知+2",
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -161,7 +167,8 @@
      "text": "危險等級的再次提升，促進了Evolto的遺傳因子與你的融合，現在即將融合結束，你身上Evol驅動器的真正力量也解放出來了。",
      "attributes": "無",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -179,7 +186,8 @@
      "text": "Evolto的遺傳因子已經完全與你融合，現在你就是黑洞的完全體。",
      "attributes": "力量+3敏捷+3耐力+3感知+3",
      "priceDefault": null,
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -197,7 +205,8 @@
      "text": "你如Evolto所做的一般，精煉了星雲氣體，達到了超脫的境界，已經沒有什麼可以阻止你了。",
      "attributes": "力量+6敏捷+6耐力+6感知+6",
      "priceDefault": null,
-     "effectivePrice": "S+8000"
+     "effectivePrice": "S+8000",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -219,7 +228,8 @@
      "text": "BLOOD一族的最終級形態，能夠利用黑洞進行行星間的空間翹曲移動，還能通過吸收與利用行星能量獲得新的能力並進行進化。",
      "attributes": "力量+6敏捷+6耐力+6感知+6",
      "priceDefault": null,
-     "effectivePrice": "S+16000"
+     "effectivePrice": "S+16000",
+     "priceSource": "原文"
     }
    ]
   },

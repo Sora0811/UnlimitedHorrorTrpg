@@ -37,7 +37,8 @@
      "text": "你是一個聰明的藝術家，沒有人比你更加清楚如何用智慧讓一個人迷亂的舞蹈中走向死亡。",
      "attributes": "智力 +2 ，耐力 +2 ，敏捷 +2 ，感知 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "text": "多麼絢麗的舞姿，每個人爲你而傾倒，沒有人能夠無視你舞蹈中的魅力。",
      "attributes": "智力 +3 ，耐力 +3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -85,7 +87,8 @@
      "text": "終於在溫馨的戲劇下，所有人望向身着黃衣的你，而你摘下了面具將不可名狀的恐怖帶給世人。",
      "attributes": "智力 +4 ，耐力 +4 ，敏捷 +3",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -111,7 +114,8 @@
      "text": "一切都在既定的劇本之中，沒什麼會使你驚訝。",
      "attributes": "智力 +4 ，耐力 +4 ，敏捷 +4",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -137,7 +141,8 @@
      "text": "如今你已經等同於哈斯塔的化身。",
      "attributes": "智力 +6 ，耐力 +6 ，敏捷 +6 ，感知 +6",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

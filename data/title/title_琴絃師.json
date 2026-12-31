@@ -30,7 +30,8 @@
      "special": null,
      "text": "靜默舞踏是琴絃師的實戰技巧，是將原本用於護身的能力，作爲殺人技來使用的技術。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -53,12 +54,13 @@
      "special": null,
      "text": "說到底，琴絃師並不是攻擊性的技巧，而是一對多的防身技術。無論敵人是一人也好，千人也罷，在琴絃師選定的戰場上，他們都只不過是網中的獵物。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
      "label": "",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓B級琴絃師技能樹"
@@ -76,7 +78,8 @@
      "special": null,
      "text": "靜默舞踏是琴絃師的實戰技巧，是將原本用於護身的能力，作爲殺人技來使用的技術。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     }
    ]
   },

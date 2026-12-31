@@ -37,7 +37,8 @@
      "text": "擁有操控分子運動的力量。",
      "attributes": "力量+4 風度+4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -59,7 +60,8 @@
      "text": "象徵毀滅的烈火，能力是可以控制分子運動。",
      "attributes": "力量+6 風度+6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

@@ -16,7 +16,7 @@
     {
      "level": "D",
      "label": "學徒",
-     "price": "D+1000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -32,7 +32,8 @@
      "special": null,
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -49,7 +50,8 @@
      "special": null,
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     }
    ]
   },

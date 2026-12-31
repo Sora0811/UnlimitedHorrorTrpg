@@ -16,7 +16,7 @@
     {
      "level": "B",
      "label": "巫師訓練",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "無（原文 p4「技能樹：無」）"
@@ -38,12 +38,13 @@
      "special": "由於沒有技能樹，額外獲得 1 個特性。",
      "text": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "超魔導士訓練",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [
       "無（原文 p12「技能樹：無」）"
@@ -65,7 +66,8 @@
      "special": "由於沒有技能樹，額外獲得 1 個特性。",
      "text": null,
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     }
    ]
   },

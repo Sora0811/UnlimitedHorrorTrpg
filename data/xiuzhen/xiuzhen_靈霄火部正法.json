@@ -35,7 +35,8 @@
      "special": "你的真氣視爲陽屬性能量。",
      "text": "火力在魂魄中積累至滿溢。到這個時候，將魂魄沉入真火核心，藉助心神合一時候的力量，將魂魄中的真火之精轉化成神火的種子 , 練成煉魔神火，即爲入道。\n\n你獲得真氣能量池，上限爲感知 + 決心。人物可以購買需要內力爲前提的強化，在使用該強化時消耗真氣。\n\n從此後，你不能修習黑暗或邪惡的招式，能量（比如邪王炎殺拳和黑暗原力）。你使用真氣推動的招式，技能來攻擊對陰邪、寒冷、黑暗、邪惡類的對象獲得 +2DP 有利。",
      "priceDefault": null,
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -54,7 +55,8 @@
      "special": null,
      "text": "火分陰陽，取天地自然火之陰，激己身神火之陽。二火陰陽不相生，反仗克而生神風。三吹九回，一身凡胎洗淨，重得己心自然。自此享三百載黃庭靜誦，顏色如故，萬敵莫侵。",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -73,7 +75,8 @@
      "special": null,
      "text": "還丹成，天下之大何處不可去。步履虛空，腳踏乾坤，朝北海而暮蒼梧。天生地承，一顆金丹吞入腹，天地養我。有無限風無限氣，天地以無窮而濟我有窮。",
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -90,7 +93,8 @@
      "special": null,
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -107,7 +111,8 @@
      "special": null,
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "S+16000"
+     "effectivePrice": "S+16000",
+     "priceSource": "原文"
     }
    ]
   },

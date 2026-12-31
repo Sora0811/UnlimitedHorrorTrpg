@@ -25,7 +25,8 @@
      "special": null,
      "text": "你對投擲的控制得心應手。\n\n當人物投擲擁有【重投擲武器】特性的物品時， 遠程投擲攻擊檢定時獲得等同於本專長等級的專長加值 。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -37,7 +38,8 @@
      "special": null,
      "text": "你的投擲可以享受衝鋒的好處。\n\n人物現在可以進行衝鋒投擲。除了衝鋒帶來的好處外（詳見“衝鋒攻擊”規則），人物在衝鋒過程中每移動 1 米，該次投擲攻擊的極限射程便額外增加 2 米，如常受到距離減值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -49,7 +51,8 @@
      "special": null,
      "text": "你投擲的武器如同你手臂的延伸。\n\n人物在投擲時，計算力量需求，極限射程以及傷害上限時，人物的力量可以視爲比原本高出等同於本專長等級/點 。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "4",
@@ -61,7 +64,8 @@
      "special": null,
      "text": "你的投擲穿金洞石，迅猛無比。\n\n人物在進行投擲時可以進行全力一擊。如果這麼做，人物該次投擲攻擊還會獲得相當於專長等級的 【高速優勢】。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "5",
@@ -73,7 +77,8 @@
      "special": null,
      "text": "你可以將全部心力貫注於一次投擲攻擊中。\n\n人物可以以一個迅捷動作，使其本輪內的所有投擲攻擊承受最多等於此專長等級的無名減值，獲得同等數量的附加成功。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

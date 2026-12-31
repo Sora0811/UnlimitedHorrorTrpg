@@ -29,7 +29,8 @@
      "text": "你可以從前世的記憶中回憶戰鬥技巧。",
      "attributes": "智力 +2 ，感知 +2 ，決心 +1 ，沉着 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -51,7 +52,8 @@
      "text": "漫長的永生使得你對於自己的生命極度漠視，也因此你能以一種超然的態度看待凡俗。",
      "attributes": "智力 +3 ，感知 +3 ，決心 +1 ，沉着 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -73,7 +75,8 @@
      "text": "在一次成功的冥想中，你可以進入永恆劍冢――巨大的，插滿十字劍的山丘――你的內心，也是你所有前世的長眠之地。在這裏，你可以與你前世的英靈戰鬥，並從中汲取智慧與經驗。",
      "attributes": "智力 +3 ，感知 +3 ，決心 +1 ，沉着 +1",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -95,7 +98,8 @@
      "text": "無數的戰鬥磨礪了你的殺意，你的感覺變得極爲敏銳，能夠不斷的從周圍環境最輕微的變化中“讀取”到對自己最有利的可能。",
      "attributes": "智力 +6 ，感知 +6 ，決心 +2 ，沉着 +2",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -121,7 +125,8 @@
      "text": "你可以侵蝕現實，將其變爲夕陽殘照的劍冢――你的內心，你的主場。",
      "attributes": "智力 +8 ，感知 +8 ，決心 +4 ，沉着 +4",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

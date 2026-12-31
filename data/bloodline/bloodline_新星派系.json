@@ -43,7 +43,8 @@
      "text": null,
      "attributes": "力量+1、耐力+2、決心+1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -75,7 +76,8 @@
      "text": null,
      "attributes": "力量+2、耐力+3、決心+1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -111,7 +113,8 @@
      "text": null,
      "attributes": "力量+2、耐力+4、決心+2",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -143,7 +146,8 @@
      "text": "在不斷的戰鬥和磨練之中，你的熔核迴路逐漸凝實，並且逐漸凝結出你戰鬥意志的昇華存在——傳奇核心。\n\n從這一階段開始，新星領域的源能武者們已經觸摸到了最強者的壁壘。",
      "attributes": "力量+3、耐力+6、決心+3",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -171,7 +175,8 @@
      "text": "鑄造一個熔核迴路需要一年。\n\n昇華一個熔核迴路需要三年。\n\n凝聚一個傳奇核心需要十年，也許更久。\n\n融化一個傳奇核心，讓其流淌在你的血液和靈魂中。\n\n只需要一瞬間。\n\n燃燒你的靈魂，孤注一擲，粉碎所有理智，直到虛無\n\n丟掉愚蠢的罪惡，忘掉執着的理由，別再作繭自縛\n\n就是現在，超越界限",
      "attributes": "力量+8、耐力+8、決心+8",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

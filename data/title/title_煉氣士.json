@@ -34,7 +34,8 @@
      "special": null,
      "text": "你的氣海開始產生龍氣。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -61,7 +62,8 @@
      "special": null,
      "text": "你心中的龍覺醒了。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -84,7 +86,8 @@
      "special": null,
      "text": "你的天命之龍引導你走上濟世之路。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -111,7 +114,8 @@
      "special": null,
      "text": "你已經領悟了龍氣的本質，你可以將龍氣運用於更廣大的領域",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

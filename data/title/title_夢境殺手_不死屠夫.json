@@ -16,7 +16,7 @@
     {
      "level": "D",
      "label": "",
-     "price": "D+1000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 D 級技能樹"
@@ -34,7 +34,8 @@
      "special": "由於沒有能量池，額外獲得 1 個特性",
      "text": "“我的朋友，我不知你是男是女，是人是鬼，喜歡新鮮的小羊羔還是有嚼頭的老臘肉……但你既然接下了我的手套，就代表你想好好享受一下帶給他人恐懼的滋味，戴上它然後去好好放縱一把吧，你會愛上這種感覺的……”――弗萊迪 克魯格（ Freddy Krueger ）",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -53,12 +54,13 @@
      "special": null,
      "text": "無",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
      "label": "",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 B 級技能樹"
@@ -72,12 +74,13 @@
      "special": null,
      "text": "有什麼事，是比小羊羔一入睡就能看到我更加幸福的呢？",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 A 級技能樹"
@@ -91,7 +94,8 @@
      "special": null,
      "text": "冷靜，我的小羊羔，你要是死得太快，我會覺得寂寞的。",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     }
    ]
   },

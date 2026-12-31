@@ -33,7 +33,8 @@
      "special": null,
      "text": "這門拳法是慈悲的武學，本應導致使用者死亡的攻擊現在僅僅會使人昏迷。\n\n使用這門拳法，依靠的是信念而非蠻力，你可以選擇用決心屬性代替力量作爲肉搏檢定的關鍵屬性。如果你還沒在肉搏技能上受訓，那麼現在你將會視爲已經受訓，並獲得專業 - 拳。",
      "priceDefault": null,
-     "effectivePrice": "500 點"
+     "effectivePrice": "500 點",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -45,7 +46,8 @@
      "special": null,
      "text": "此拳法乃是慈悲的武學，目的是使人悔悟，而非殺生。\n\n運用此拳法進行肉搏攻擊，若攻擊成功，則你可以取消傷害，對對方造成等同於傷害值的眩暈點數，強韌豁免。\n\n在視覺效果上，遭受此拳法攻擊的人必定會被打中面部，並導致面部紅腫或變形。",
      "priceDefault": null,
-     "effectivePrice": "d+1000"
+     "effectivePrice": "d+1000",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -57,7 +59,8 @@
      "special": null,
      "text": "友情破顏拳具有強大無比的衝擊力，當擊中敵人的面部時，可選擇以自由動作對其進行一次衝撞檢定。\n\n在此次衝撞檢定中，你能同時選擇擊退和擊倒效果。",
      "priceDefault": null,
-     "effectivePrice": "d+1500"
+     "effectivePrice": "d+1500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -69,7 +72,8 @@
      "special": null,
      "text": "學會友情破顏拳的人，運用此拳法使人悔悟時，將會有不可思議的行動力。\n\n此次遭遇內，你曾經用友情破顏拳擊中對手，那麼只要你的視線範圍，無論對方怎樣逃離或者製造出怎麼樣障礙，你都可用一個衝鋒攻擊對他使用友情破顏拳。",
      "priceDefault": null,
-     "effectivePrice": "c+2000"
+     "effectivePrice": "c+2000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -81,7 +85,8 @@
      "special": null,
      "text": "以愛與正義驅動的友情破顏拳可無視各種障礙的阻擋。\n\n學會這門拳法的人會提升拳法層數 -1 的破甲值、高速值、破魔值，並且可以無視如同其肉搏附加成功的傷害減免。",
      "priceDefault": null,
-     "effectivePrice": "c+2500"
+     "effectivePrice": "c+2500",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -93,7 +98,8 @@
      "special": null,
      "text": "習得此層拳法使，你就初步領悟了友情破顏拳的真諦，你的每次打擊都將動搖敵人的內心。\n\n每當你用友情破顏拳擊中對手，你都可以用一個自由動作對其進行交涉檢定（嘴炮），這次交涉檢定中你將得到本遭遇中層使用友情破顏次數的附加成功。\n\n在視覺效果上，對於你的每次嘴炮，敵人都會給予回應，但如果你的嘴炮不到家，很可能是類似……呵呵呵之類沒有營養的臺詞。",
      "priceDefault": null,
-     "effectivePrice": "b+3000"
+     "effectivePrice": "b+3000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -105,7 +111,8 @@
      "special": null,
      "text": "習得這層拳法後，你的友情破顏拳將使敵人陷入回憶殺。\n\n被擊中的敵人必須通過一個 dc 如同你決心值的意志檢定，否則他會回想起變成這副模樣的原因，直到你下次行動時他都會陷入震懾狀態。",
      "priceDefault": null,
-     "effectivePrice": "b+4000"
+     "effectivePrice": "b+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -117,7 +124,8 @@
      "special": null,
      "text": "你的友情破顏拳距離最高境界只有一紙之隔。\n\n使用友情破顏拳時，你可以把自己的力量和決心值同時運用在肉搏檢定上。",
      "priceDefault": null,
-     "effectivePrice": "a+5000"
+     "effectivePrice": "a+5000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -129,7 +137,8 @@
      "special": null,
      "text": "此層乃友情破顏拳的最高奧義，習得這層的可以使任何頑固不化的惡人悔悟。\n\n現在使用友情破顏拳進行交涉（嘴炮）時，每個成功數都會給予同時都會不可豁免的魅惑點數。這是一個影響心靈的效果。\n\n運用這個能力帶來的毀滅性後果，並非迷情而是洗白。他在精神上會重新變成一個對社會有益的好人，他會不惜一切代價償還自己曾經犯下的罪孽，即時會傷害自己也不例外。",
      "priceDefault": null,
-     "effectivePrice": "a+6000"
+     "effectivePrice": "a+6000",
+     "priceSource": "原文"
     }
    ]
   }

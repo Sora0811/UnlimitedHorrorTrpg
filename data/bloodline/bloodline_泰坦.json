@@ -41,7 +41,8 @@
      "text": "泰坦的血脈已經逐漸開始表露，泰坦的意志也開始逐漸影響你的靈魂。",
      "attributes": "力量 +2 ，耐力 +2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -63,7 +64,8 @@
      "text": "殘酷的戰爭，讓你對躲避流矢有了一定的心得。",
      "attributes": "力量 +3 ，耐力 +3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -89,7 +91,8 @@
      "text": "泰坦巨人的成人禮，一般是獵殺成年的巨龍。",
      "attributes": "力量 +4 ，耐力 +4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -119,7 +122,8 @@
      "text": "你覺醒了血脈中的力量，你的皮膚強韌無比，你的投擲攻擊精準無誤。",
      "attributes": "力量 +6 ，耐力 +6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -145,7 +149,8 @@
      "text": "你成爲了某種自然力量之源的化身，你將不在被視爲凡物，你就是真正的泰坦。",
      "attributes": "力量 +8 ，耐力 +8 ，風度 +6 ，決心 +2",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

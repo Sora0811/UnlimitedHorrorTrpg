@@ -41,7 +41,8 @@
      "text": "作爲剛剛覺醒的覺，你的能力還不完善。",
      "attributes": "智力+1，感知+2，風度+1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -67,7 +68,8 @@
      "text": null,
      "attributes": "智力+1，感知+3，風度+2",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -89,7 +91,8 @@
      "text": null,
      "attributes": "智力+2，感知+4，風度+2",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -115,7 +118,8 @@
      "text": null,
      "attributes": "智力+3，感知+6，風度+3",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     }
    ]
   },

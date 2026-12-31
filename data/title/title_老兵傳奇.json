@@ -38,7 +38,8 @@
      "special": "由於沒有能量池，額外獲得1個特性。",
      "text": "你可以輕易的發現各種陷阱及爆炸物。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -69,7 +70,8 @@
      "special": "無。",
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -92,7 +94,8 @@
      "special": "無。",
      "text": "“爲了勝利，向我開炮！”",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     }
    ]
   },

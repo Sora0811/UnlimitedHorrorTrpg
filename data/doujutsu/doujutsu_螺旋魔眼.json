@@ -29,7 +29,8 @@
      "text": "開啓本瞳術時，別人可以看到你的瞳孔中有不斷扭曲成螺旋的彩色光圈，在此時你只能看到包裹物體的輪廓線，但你可以隨時在自己視線中描繪迴轉軸，你可以如常看到靈體。",
      "note": "能量池：無",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -46,7 +47,8 @@
      "special": "由於沒有屬性和技能樹，額外獲得3個特性。",
      "text": "現在你可以在一個物體上開啓兩個迴轉軸，從兩個螺旋的交界處捻斷物體。",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -63,7 +65,8 @@
      "special": "由於沒有屬性和技能樹，額外獲得3個特性。",
      "text": null,
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     }
    ]
   },

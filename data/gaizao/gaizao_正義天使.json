@@ -41,7 +41,8 @@
      "text": "你選擇了手持火焰長劍懲戒世間罪惡的方向，正義的眼中容不下絲毫罪惡。",
      "attributes": "智力+3，耐力+3",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -65,7 +66,8 @@
      "text": "現在，你的背後伸出潔白的四翼，你飛翔在天空，距離神界更近一步。",
      "attributes": "智力+4，耐力+4",
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -91,7 +93,8 @@
      "text": "現在的你即將踏入神界，背後的四翼變爲了八翼，你的力量再一次得到了加強。",
      "attributes": "智力+6，耐力+6",
      "priceDefault": null,
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

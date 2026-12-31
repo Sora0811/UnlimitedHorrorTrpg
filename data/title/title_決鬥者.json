@@ -32,12 +32,13 @@
      "branch": null,
      "ref": "p9–p12",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
      "label": "四星決鬥者",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "決鬥者技能樹"
@@ -48,12 +49,13 @@
      "branch": null,
      "ref": "p13–p15",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "六星決鬥者",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "決鬥者技能樹"
@@ -64,12 +66,13 @@
      "branch": null,
      "ref": "p16–p19",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "八星決鬥者",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [
       "決鬥者技能樹"
@@ -80,12 +83,13 @@
      "branch": null,
      "ref": "p20–p23",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
      "label": "決鬥王",
-     "price": "S+16000",
+     "price": null,
      "pool": null,
      "trees": [
       "決鬥者技能樹"
@@ -96,7 +100,8 @@
      "branch": null,
      "ref": "p24–p27",
      "priceDefault": "S+16000",
-     "effectivePrice": "S+16000"
+     "effectivePrice": "S+16000",
+     "priceSource": "規則預設"
     }
    ]
   },

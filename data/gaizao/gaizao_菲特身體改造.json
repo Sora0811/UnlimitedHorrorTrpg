@@ -47,7 +47,8 @@
      "text": "人造魔導師\n\n儘管還年幼，但是你已經被評價爲AAA級的魔導師，這一評價雖然更多的是因爲你出色的魔力潛質，但是那也側面反應出普蕾茜亞人爲培育一流魔導師的計劃是何等的成功。",
      "attributes": "敏捷+2，感知+2",
      "priceDefault": null,
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -79,7 +80,8 @@
      "text": "管理局考生\n\n你靜謐的眼神中，隱藏着堅強的意志、無可動搖的勇氣，和深深的溫柔。懷揣着成爲時空管理局執行官的志向，少女踏上了征途。",
      "attributes": "敏捷+3，感知+3",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -107,7 +109,8 @@
      "text": "正務執行官\n\n一次次的考驗讓你知道了自己真正渴求的到底是什麼，帶着無前的決心和勇氣，你拋下了對過往的一切芥蒂，迎着希望升起的方向，堅定的走了下去。",
      "attributes": "敏捷+4，感知+4",
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -135,7 +138,8 @@
      "text": "雷光分隊長\n\n你現在在擅長中距離～近接戰的同時，也成爲了能應對全距離戰鬥的優秀的S級魔導師，而對廣域殲擊魔法也有所進步。因爲擁有將魔力轉換成電力的優異資質，你使用的魔法多半都伴隨着雷擊。",
      "attributes": "敏捷+6，感知+6",
      "priceDefault": null,
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -161,7 +165,8 @@
      "text": "內心溫柔的金色閃光\n\n“因爲太懦弱，一定會一直反覆地迷惘與苦惱。但是，沒關係。這也是自身的一部分。”你已經努力地掙脫開命運的束縛，面對真實的自我，不再逃避與畏懼。即使不知前路會有多艱險，但依舊鼓起勇氣去嘗試，去戰鬥。",
      "attributes": "耐力+8，敏捷+8，感知+8",
      "priceDefault": null,
-     "effectivePrice": "S+16000"
+     "effectivePrice": "S+16000",
+     "priceSource": "原文"
     }
    ]
   },

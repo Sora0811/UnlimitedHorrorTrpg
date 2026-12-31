@@ -25,7 +25,8 @@
      "special": null,
      "text": "選擇一個你當前擁有的通用能量池，一旦選定不可更改，之後該能量池上限增加5點，並且在你每次以該能量池的基礎恢復方式恢復其能量時可額外恢復1點能量。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -37,7 +38,8 @@
      "special": null,
      "text": "你在本專長1級選定的能量池上限再增加10點。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -49,7 +51,8 @@
      "special": null,
      "text": "你在本專長1級選定的能量池上限再增加10點，並且在你每次以該能量池的基礎恢復方式恢復其能量時可再額外恢復2點能量。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   },

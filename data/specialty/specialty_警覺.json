@@ -25,7 +25,8 @@
      "special": null,
      "text": "人物在進行調查技能相關檢定時獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -37,7 +38,8 @@
      "special": null,
      "text": "人物在措手不及時可以保留最大等於本專長等級的基礎防禦。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -49,7 +51,8 @@
      "special": null,
      "text": "人物獲得 D 級免疫措手不及的能力。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

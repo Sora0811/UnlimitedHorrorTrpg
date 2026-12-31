@@ -41,7 +41,8 @@
      "text": null,
      "attributes": "共 6 點屬性自由分配，最高項不超過 2 。",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -67,7 +68,8 @@
      "text": null,
      "attributes": "共 8 點屬性自由分配，最高項不超過 3 。",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -97,7 +99,8 @@
      "text": null,
      "attributes": "共 8 點屬性自由分配，最高項不超過 4 。",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -123,7 +126,8 @@
      "text": null,
      "attributes": "共 12 點屬性自由分配，最高項不超過 6 。",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -149,7 +153,8 @@
      "text": null,
      "attributes": "共 29 點屬性自由分配，最高項不超過 8 。",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

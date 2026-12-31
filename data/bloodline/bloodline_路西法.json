@@ -45,7 +45,8 @@
      "text": null,
      "attributes": "7 點屬性自由分配（單屬性上限不能超過 2 ）",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -71,7 +72,8 @@
      "text": null,
      "attributes": "6 點屬性自由分配（單屬性上限不能超過 3 ）",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -97,7 +99,8 @@
      "text": null,
      "attributes": "11 點屬性自由分配（單屬性上限不能超過 4 ）",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -127,7 +130,8 @@
      "text": null,
      "attributes": "12 點屬性自由分配，最高不超過 6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -153,7 +157,8 @@
      "text": "不知從什麼時候開始，人物經常被稱爲“天使之友”。他的大名在天界被",
      "attributes": "29 點屬性自由分配，最高不超過 8",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "原文"
     }
    ]
   },

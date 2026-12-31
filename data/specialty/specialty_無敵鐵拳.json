@@ -30,7 +30,8 @@
      "special": null,
      "text": "你雙手的天生武器傷害提升1L，同時在進行近戰肉搏攻擊時可以忽略目標防禦上的1點格擋加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -42,7 +43,8 @@
      "special": null,
      "text": "你雙手的天生武器傷害再提升1L，你的近戰肉搏攻擊獲得1個附加成功，同時受到你近戰肉搏攻擊影響的目標需要通過一個DC爲你該次攻擊傷害值的強韌檢定，若其檢定未通過則會被擊退差值*1米，途中若撞到障礙物則會立刻停止移動並受到剩餘米數*1點物理嚴重傷害。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -54,7 +56,8 @@
      "special": null,
      "text": "你雙手的天生武器傷害再提升2L，你的近戰肉搏攻擊如果命中，還會對目標造成等同於你該次天生武器傷害的麻痹點數，目標以強韌豁免，該麻痹點數不可疊加。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   },

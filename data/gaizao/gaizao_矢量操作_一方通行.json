@@ -43,7 +43,8 @@
      "text": "前提：在科學技能上擁有力學專業\n\n在這個級別裏，你獲得操作動能的能力。",
      "attributes": "智力+2 感知+2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -65,7 +66,8 @@
      "text": "前提：科學技能上擁有熱學專業\n\n在這個級別裏，你獲得操作熱能和電能的能力。",
      "attributes": "智力+3 感知+3",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -87,7 +89,8 @@
      "text": "前提：科學技能上擁有聲學、電磁學專業\n\n在這個級別裏，你獲得操作化學反應、聲音的能力。",
      "attributes": "智力+4 感知+4",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -109,7 +112,8 @@
      "text": "前提：科學技能上擁有光學、重力學\n\n在這個級別裏，你獲得操縱光、核聚變的能力。",
      "attributes": "智力+6 感知+6",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -131,7 +135,8 @@
      "text": "前提：科學技能上擁有量子力學、生物物理學專業\n\n“無用的長物。從這裏開始是一方通行，乖乖地夾着尾巴哭着回去吧…！”\n\n學園都市僅有的七名超能力者（Level 5）排名第一位，性別未知，能力爲「矢量操作」，代號「一方通行」。\n\n在這個級別裏，你獲得微觀粒子、生物電流、血液流動等能力。",
      "attributes": "智力+6 感知+6 決心+6 敏捷+6",
      "priceDefault": null,
-     "effectivePrice": "S+8000"
+     "effectivePrice": "S+8000",
+     "priceSource": "原文"
     }
    ]
   },

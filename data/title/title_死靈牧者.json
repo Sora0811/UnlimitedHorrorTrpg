@@ -34,7 +34,8 @@
      "special": null,
      "text": "「在我親眼看到之前，我無法確信你是否有靈魂。」 召喚出靈體的魔爪對目標的靈魂直接進行破壞。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -53,12 +54,13 @@
      "special": null,
      "text": "「真可惜啊，你應該把它寫下來的。」",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
      "label": "召亡",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓B級死靈法術技能樹"
@@ -76,12 +78,13 @@
      "special": null,
      "text": "你的真名變爲莉蓮娜維斯（Liliana Vess）。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "闇境",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓A級死靈法術技能樹"
@@ -99,12 +102,13 @@
      "special": null,
      "text": "「人們犯下的罪惡是否真的會糾纏到死後？且讓我們瞧瞧。」",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
      "label": "亡者女王",
-     "price": "S+16000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -116,7 +120,8 @@
      "special": null,
      "text": "完成了火花的歷練，你獲得了旅法師：死靈牧者真正的力量。",
      "priceDefault": "S+16000",
-     "effectivePrice": "S+16000"
+     "effectivePrice": "S+16000",
+     "priceSource": "規則預設"
     }
    ]
   },

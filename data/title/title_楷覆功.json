@@ -23,7 +23,8 @@
      "special": null,
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "300"
+     "effectivePrice": "300",
+     "priceSource": "原文"
     },
     {
      "level": "楷覆功二級",
@@ -35,7 +36,8 @@
      "special": null,
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "300+3XP"
+     "effectivePrice": "300+3XP",
+     "priceSource": "原文"
     },
     {
      "level": "楷覆功三級",
@@ -47,7 +49,8 @@
      "special": null,
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "500+3XP"
+     "effectivePrice": "500+3XP",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -59,7 +62,8 @@
      "special": null,
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+500+5XP"
+     "effectivePrice": "D+500+5XP",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -71,7 +75,8 @@
      "special": null,
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000+5XP"
+     "effectivePrice": "D+1000+5XP",
+     "priceSource": "原文"
     },
     {
      "level": "楷覆功六級",
@@ -83,7 +88,8 @@
      "special": null,
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "DD+1000+7XP"
+     "effectivePrice": "DD+1000+7XP",
+     "priceSource": "原文"
     },
     {
      "level": "楷覆功七級",
@@ -95,7 +101,8 @@
      "special": null,
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "DD+1500+10XP"
+     "effectivePrice": "DD+1500+10XP",
+     "priceSource": "原文"
     }
    ]
   }

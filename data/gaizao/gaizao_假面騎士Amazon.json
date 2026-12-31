@@ -47,7 +47,8 @@
      "text": null,
      "attributes": "力量+2，耐力+2",
      "priceDefault": null,
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -77,7 +78,8 @@
      "text": null,
      "attributes": "力量+3，耐力+3",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -111,7 +113,8 @@
      "text": null,
      "attributes": "力量+4，耐力+4",
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     }
    ]
   },

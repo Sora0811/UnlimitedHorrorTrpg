@@ -16,7 +16,7 @@
     {
      "level": "B",
      "label": "十字軍訓練",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓十字軍技能樹"
@@ -34,12 +34,13 @@
      "special": null,
      "text": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "聖殿騎士訓練",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓聖殿騎士技能樹"
@@ -61,7 +62,8 @@
      "special": null,
      "text": null,
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     }
    ]
   },

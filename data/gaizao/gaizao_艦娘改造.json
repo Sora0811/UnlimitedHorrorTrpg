@@ -39,7 +39,8 @@
      "text": "現在你能將驅逐艦的裝備穿戴在身上進行戰鬥。",
      "attributes": "敏捷 +2 耐力 +2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -67,7 +68,8 @@
      "text": "從現在開始，你獲得了艦隊的中堅力量 - 巡洋艦的戰鬥力。",
      "attributes": "敏捷 +3 耐力 +3",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -92,7 +94,8 @@
      "attributes": "敏捷 +4 耐力 +4",
      "branch": "戰列巡洋艦改造",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -117,7 +120,8 @@
      "attributes": "敏捷 +4 耐力 +4",
      "branch": "輕航改造",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -141,7 +145,8 @@
      "branch": "戰列艦改造",
      "note": "前提：只有選擇了戰列巡洋艦改造才能強化該改造。",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -165,7 +170,8 @@
      "branch": "正航改造",
      "note": "前提：只有選擇了輕航改造才能強化該改造。",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     }
    ]
   },

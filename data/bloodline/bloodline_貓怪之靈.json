@@ -41,7 +41,8 @@
      "text": "“是一隻普通的貓，真是對不起啊。”吉吉嘟囔着，舒服地蜷縮起身子。",
      "attributes": "敏捷 +1 ，感知 +1 ，風度 +2 ，操控 +1 ，沉着 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -67,7 +68,8 @@
      "text": "“陛下，我從我那尊貴的領主，克拉巴斯侯爵的養兔場裏給您帶來了一些兔子，他讓我帶來這些，以向您的王威致意。”貓向國王鞠躬，姿態十分優雅。",
      "attributes": "風度 +2 ，感知 +2 ，敏捷 +1 ，操控 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -93,7 +95,8 @@
      "text": "“狗一生氣就狂叫，一高興就搖尾巴。而我在高興的時候狂叫，生氣的時候卻搖尾巴，所以我瘋了。”",
      "attributes": "風度 +2 ，感知 +2 ，敏捷 +1 ，操控 +1 ，沉着 +2",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -119,7 +122,8 @@
      "text": null,
      "attributes": "風度 +6 ，感知 +3 ，敏捷 +2 ，操控 +2 ，沉着 +3",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

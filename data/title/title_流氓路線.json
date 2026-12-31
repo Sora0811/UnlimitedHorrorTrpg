@@ -16,7 +16,7 @@
     {
      "level": "B",
      "label": "流氓訓練",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓流氓技能樹（原文 p4「流氓技能樹開啓」）"
@@ -38,12 +38,13 @@
      "special": "無",
      "text": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "神行太保訓練",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓神性太保技能樹（原文 p12；「神性」疑為「神行」）"
@@ -61,7 +62,8 @@
      "special": "無",
      "text": null,
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     }
    ]
   },

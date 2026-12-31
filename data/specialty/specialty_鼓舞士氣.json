@@ -25,7 +25,8 @@
      "special": null,
      "text": "人物在進行表達 技能 相關檢定時獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -37,7 +38,8 @@
      "special": null,
      "text": "只要友方輪迴者位於人物敏感範圍內，其（不包括人物自身）便可以在攻擊檢定上獲得 1DP 士氣加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -49,7 +51,8 @@
      "special": null,
      "text": "每天一次，人物可以消耗一個小時進行一次風度 + 表達 檢定 ，爲自己敏感範圍內的友方輪迴者（包括自身在內）恢復等同於該次檢定成功數 *1 點意志力，透過此法恢復的意志力上限爲施展者的表達技能。無論如何，每個單位 每天最多隻能透過本專長恢復 1 次意志力 。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

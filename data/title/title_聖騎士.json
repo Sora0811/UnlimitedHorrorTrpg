@@ -34,7 +34,8 @@
      "text": "一名聖騎士需要選擇他的騎士道。在獲得聖騎士訓練時，他必須在三條路線中選擇一條，不得變更。他所選擇的騎士道同時也會影響到他的技能樹。\n\n玩家獲得你優勢技能樹下的一個 C 級技能，或者一個 D 級通用技能",
      "branch": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -58,7 +59,8 @@
       "狂熱系"
      ],
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "D",
@@ -82,7 +84,8 @@
       "狂熱系"
      ],
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "D",
@@ -106,7 +109,8 @@
       "狂熱系"
      ],
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -124,7 +128,8 @@
      "text": "根據所選擇的道路不同，聖騎士的能力獲得不同的提升。\n\n玩家獲得你優勢技能樹下的一個 B 級技能，或者一個 C 級通用技能",
      "branch": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -148,7 +153,8 @@
       "狂熱系"
      ],
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -172,7 +178,8 @@
       "狂熱系"
      ],
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -196,7 +203,8 @@
       "狂熱系"
      ],
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -214,7 +222,8 @@
      "text": "根據所選擇的道路不同，聖騎士的能力獲得不同的提升。\n\n玩家獲得你優勢技能樹下的一個 A 級技能，或者一個 B 級通用技能",
      "branch": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -238,7 +247,8 @@
       "狂熱系"
      ],
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -262,7 +272,8 @@
       "狂熱系"
      ],
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -286,7 +297,8 @@
       "狂熱系"
      ],
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -304,7 +316,8 @@
      "text": "根據所選擇的道路不同，聖騎士的能力獲得不同的提升。\n\n玩家獲得你優勢技能樹下的一個 AA 級技能，或者一個 A 級通用技能",
      "branch": null,
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -328,7 +341,8 @@
       "狂熱系"
      ],
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -352,7 +366,8 @@
       "狂熱系"
      ],
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -376,12 +391,13 @@
       "狂熱系"
      ],
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "AA",
      "label": "AA 級",
-     "price": "AA+12000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -394,7 +410,8 @@
      "text": "根據所選擇的道路不同，聖騎士的能力獲得不同的提升。\n\n玩家獲得一個滿足前提條件的 AA 級技能",
      "branch": null,
      "priceDefault": "AA+12000",
-     "effectivePrice": "AA+12000"
+     "effectivePrice": "AA+12000",
+     "priceSource": "規則預設"
     },
     {
      "level": "AA",
@@ -418,7 +435,8 @@
       "狂熱系"
      ],
      "priceDefault": "AA+12000",
-     "effectivePrice": "AA+12000"
+     "effectivePrice": "AA+12000",
+     "priceSource": "規則預設"
     },
     {
      "level": "AA",
@@ -442,7 +460,8 @@
       "狂熱系"
      ],
      "priceDefault": "AA+12000",
-     "effectivePrice": "AA+12000"
+     "effectivePrice": "AA+12000",
+     "priceSource": "規則預設"
     },
     {
      "level": "AA",
@@ -466,7 +485,8 @@
       "狂熱系"
      ],
      "priceDefault": "AA+12000",
-     "effectivePrice": "AA+12000"
+     "effectivePrice": "AA+12000",
+     "priceSource": "規則預設"
     }
    ]
   },

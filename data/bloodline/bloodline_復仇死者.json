@@ -37,7 +37,8 @@
      "text": null,
      "attributes": "力量+2，感知+2，決心+2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -63,7 +64,8 @@
      "text": null,
      "attributes": "力量+3，決心+3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -93,7 +95,8 @@
      "text": null,
      "attributes": "力量+4，決心+4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -123,7 +126,8 @@
      "text": null,
      "attributes": "力量+6 決心+6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

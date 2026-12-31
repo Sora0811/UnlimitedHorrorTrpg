@@ -23,7 +23,8 @@
      "special": null,
      "text": "嫁衣神功入門，你的真氣開始變得剛猛。以一個標準動作，你的近戰或者肉搏攻擊可以獲得等於你現在層數的攻擊 DP 的能量加值，持續時間爲每點內力 /3 輪。以下所有效果必須在嫁衣神功持續時間內纔可以使用。",
      "priceDefault": null,
-     "effectivePrice": "D+500 或者 8xp"
+     "effectivePrice": "D+500 或者 8xp",
+     "priceSource": "原文"
     },
     {
      "level": "第二層",
@@ -35,7 +36,8 @@
      "special": null,
      "text": "通過初步的學習你開始掌握嫁衣神功的運氣竅門。當你近戰或者肉搏攻擊時你可以選擇消耗 1 點內力，額外獲得你現在層數的破甲，持續一輪。",
      "priceDefault": null,
-     "effectivePrice": "DD+2000 或者 16xp"
+     "effectivePrice": "DD+2000 或者 16xp",
+     "priceSource": "原文"
     },
     {
      "level": "第三層",
@@ -47,7 +49,8 @@
      "special": null,
      "text": "此時你的嫁衣神功已經有所小成了，在持續時間內，你的防禦獲得你現在層數的能量加值。同時，近戰攻擊你的目標受到層數的嚴重火焰傷害。",
      "priceDefault": null,
-     "effectivePrice": "C+1000 或者 24xp"
+     "effectivePrice": "C+1000 或者 24xp",
+     "priceSource": "原文"
     },
     {
      "level": "第四層",
@@ -59,7 +62,8 @@
      "special": null,
      "text": "經過你的刻苦努力，你已經初步領悟到嫁衣神功的精髓了。當你近戰或者肉搏攻擊時，你可以選擇消耗 2 點內力，無視目標 1 點 DR ，每額外消耗 2 點內力，則再無視 1 點。無視的 DR 最多等於你嫁衣神功的層數。",
      "priceDefault": null,
-     "effectivePrice": "CC+4000 或者 32xp"
+     "effectivePrice": "CC+4000 或者 32xp",
+     "priceSource": "原文"
     },
     {
      "level": "第五層",
@@ -71,7 +75,8 @@
      "special": null,
      "text": "此時嫁衣神功威猛的功力開始展現，越挫越勇，遇強越強。每當你受到敵人造成的傷害時，針對該目標，你的下一次近戰或者肉搏攻擊可以將該目標上一次對你造成的嚴重傷害數作爲攻擊 DP 加到你的下一次攻擊中。",
      "priceDefault": null,
-     "effectivePrice": "B+2000 或者 52xp"
+     "effectivePrice": "B+2000 或者 52xp",
+     "priceSource": "原文"
     },
     {
      "level": "第六層",
@@ -83,7 +88,8 @@
      "special": null,
      "text": "此刻你的真氣已如火般猛烈。你可以在運起嫁衣神功時選擇消耗二倍的內力，使你第一層和第三層的攻擊加值和防禦加值部分翻倍。此重境界的你必須把功力轉嫁他人或者毀去重練，否則不能繼續精進。",
      "priceDefault": null,
-     "effectivePrice": "BB+4000 或者 72xp"
+     "effectivePrice": "BB+4000 或者 72xp",
+     "priceSource": "原文"
     },
     {
      "level": "第七層",
@@ -95,7 +101,8 @@
      "special": null,
      "text": "經過銼鋒，嫁衣神功真氣的鋒芒盡收，但威力卻沒有絲毫削減，練的人等於已經將這種功夫練過兩次，對這種真力的性能，自然摸得更熟，非但能將之發揮最大的威力，而且可以收發由心，運用如意了。此時你啓用嫁衣神功的附加效果動作變爲自由動作。同時，在運功之後，你的先攻檢定獲得層數的加值，這可能會改變你的先攻位置。同時你全屬性 +1.",
      "priceDefault": null,
-     "effectivePrice": "A+5000 或者 92xp"
+     "effectivePrice": "A+5000 或者 92xp",
+     "priceSource": "原文"
     },
     {
      "level": "第八層",
@@ -107,7 +114,8 @@
      "special": null,
      "text": "經過第二次修煉，嫁衣神功已漸入巔峯，此時你的功力已和你的身體、靈魂、意志結爲一體，精、氣、神渾厚、內斂。你全屬性 +1 。同時你每次近戰或者肉搏攻擊中，等於你層數部分的傷害向上提升一級，同時，你可以選擇消耗 2 點內力，無視目標 1 點傷害吸收，每額外消耗 2 點內力，則再無視 1 點，無視的傷害吸收最多等於你嫁衣神功的層數。並且你意志檢定獲得層數的 DP 加值。",
      "priceDefault": null,
-     "effectivePrice": "AA+5000 或者 112xp"
+     "effectivePrice": "AA+5000 或者 112xp",
+     "priceSource": "原文"
     },
     {
      "level": "第九層",
@@ -119,7 +127,8 @@
      "special": null,
      "text": "“武道禪宗嫁衣神功”此時的嫁衣神功已然沒有任何功法能與之對抗了。功法收發自如，不會浪費一絲一毫，不爲任何外力所動。你免疫任何能量池吸取或者攻擊能量池的能力或技能。同時，針對嫁衣神功第一層至第八層的所有消耗 X 點內力，獲得 X 點效果的能力，消耗降低一倍，向下取整，最低到 1 。同時嫁衣神功持續的時間延長一倍。並且你在使用其他內力推動的武學招式時，消耗降低 3 點，最低到 1.",
      "priceDefault": null,
-     "effectivePrice": "S+7000 或者 140xp"
+     "effectivePrice": "S+7000 或者 140xp",
+     "priceSource": "原文"
     }
    ]
   },

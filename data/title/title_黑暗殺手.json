@@ -39,12 +39,13 @@
      "special": "由於沒有能量池，額外獲得1個特性。",
      "text": "你揮刀疾斬，爆發出凌厲的劍氣襲向敵人。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
      "label": "",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓C級黑暗殺手技能樹"
@@ -58,12 +59,13 @@
      "special": null,
      "text": "帶――",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓B級黑暗殺手技能樹"
@@ -77,7 +79,8 @@
      "special": null,
      "text": "無",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     }
    ]
   },

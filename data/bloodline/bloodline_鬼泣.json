@@ -39,7 +39,8 @@
      "text": "你解開手上的鎖鏈徹底釋放鬼神之力。",
      "attributes": "智力 +3 ，耐力 +3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -63,7 +64,8 @@
      "text": null,
      "attributes": "智力 +4 ，耐力 +4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -87,7 +89,8 @@
      "text": "你現在已經完全可以控制手上的鬼神封印。",
      "attributes": "智力 +6 ，耐力 +6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -107,7 +110,8 @@
      "text": null,
      "attributes": "智力 +8 ，感知 +8 ，耐力 +8",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

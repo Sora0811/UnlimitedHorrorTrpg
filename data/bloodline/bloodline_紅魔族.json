@@ -35,7 +35,8 @@
      "text": "每一個紅魔族都會有自己的招牌臺詞，格式類似於惠惠的“吾乃惠惠！以大魔法師爲業，操控最強攻擊魔法，爆裂魔法，乃終將窮極爆裂魔法之人・・・・・！”，具體內容由購買者自行編纂。",
      "attributes": "智力+2，感知+2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "text": "每個紅魔族在情緒激動時，眼睛都會變得鮮紅。",
      "attributes": "智力+3，感知+3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -87,7 +89,8 @@
      "text": null,
      "attributes": "智力+4，感知+4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     }
    ]
   },

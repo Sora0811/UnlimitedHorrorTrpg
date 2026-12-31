@@ -33,7 +33,8 @@
      "special": null,
      "text": "在強化後，你開啓了一個能量池，它被稱爲 “ 法力 ”―― 當然，它一般被俗稱爲 “ 藍 ” ，或者 MP 。它沒有任何用法，能且只能用來推動 dota 能力組中的能量。該能量池也無法被通常的能量池強化能力所強化。\n\n在你進行強化時，任意選擇一項生理屬性和一項心智屬性，以這兩個屬性作爲法力池的關鍵屬性決定法力池的容量。法力每日可以恢復 3 倍能量池的大小，平均到每個小時。\n\n你得到 4 個技能槽，並在技能中獲得一個 D 級技能。之後，你可以每個技能 D+500 的價格購買 D 級技能。",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -45,7 +46,8 @@
      "special": null,
      "text": "你在技能中獲得一個 C 級技能，你可以選擇 C 級技能，或者 D 級技能的 C 級版本，以下亦同。之後，你可以每個技能 C+1000 的價格購買 C 級技能。",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -57,7 +59,8 @@
      "special": null,
      "text": "你在技能中獲得一個 B 級技能。之後，你可以每個技能 B+2000 的價格購買 B 級技能。",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -69,7 +72,8 @@
      "special": null,
      "text": "你在技能中獲得一個 A 級技能。之後，你可以每個技能 A+4000 的價格購買 A 級技能。",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     }
    ]
   },

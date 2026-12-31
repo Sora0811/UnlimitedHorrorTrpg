@@ -42,7 +42,8 @@
      "special": "由於沒有能量池，額外獲得1個特性",
      "text": "來自於黑暗中的攻擊,總是最致命的。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -73,12 +74,13 @@
      "special": null,
      "text": "無",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
      "label": "",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓B級潛行者技能樹"
@@ -100,7 +102,8 @@
      "special": null,
      "text": "刺客的極致就是一擊致命。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     }
    ]
   },

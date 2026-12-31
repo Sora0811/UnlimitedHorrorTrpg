@@ -30,7 +30,8 @@
      "special": null,
      "text": "當人物使用帶有【長柄武器】特性的武器進行格擋時，在防禦上額外獲得等同於本專長等級的格擋加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -42,7 +43,8 @@
      "special": null,
      "text": "人物進行衝鋒攻擊時，可以選擇不獲得正常的效果，而是將增加的 DP 轉化爲等額的【破甲】，該【破甲】可以與其他來源的【破甲】疊加，轉化上限爲本專長等級。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -54,7 +56,8 @@
      "special": null,
      "text": "人物可以以標準動作進行一次力量 + 白刃檢定，之後對人物觸及範圍內的敵人造成等同於武器傷害的物理嚴重傷害，受影響的敵人以反射檢定豁免，你的攻擊檢定每有1點成功數則目標的反射豁免失去1DP。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "4",
@@ -66,7 +69,8 @@
      "special": null,
      "text": "人物可以以一個標準動作進行多次近戰白刃攻擊。人物每次攻擊都需要承受等同於（本輪已進行的近戰白刃攻擊次數 +1 ） *5DP 招式減值 。當人物當輪近戰白刃攻擊檢定的 DP 降至 0 或更低時，人物則無法再進行額外攻擊，同一個目標只能受到一次攻擊，同時人物在進行本動作的時候可以一邊以移動動作進行移動，這意味着人物可以進行攻擊後進行移動，然後攻擊然後再移動，直至不再攻擊或者移動距離用完爲止。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "5",
@@ -78,7 +82,8 @@
      "special": null,
      "text": "人物使用帶有【長柄武器】特性的武器時，近戰觸及範圍增加 10 米，以人物爲中心半徑 5 米的範圍 對其敵人而言視作自然本質的困難地形。\n\n當有任何單位進入人物的近戰觸及範圍內時，人物可以消耗一個反射動作並支付 2 點意志，之後立即對其中一個單位進行一次近戰白刃攻擊，該次攻擊不可攀附任何招式與能力，但被動效果照常生效，該次攻擊無論如何只能造成衝擊傷害，即使目標不再有“完好”的生命值，該次攻擊造成的傷害亦不會使目標身上的衝擊傷害轉化爲嚴重或惡性傷害。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

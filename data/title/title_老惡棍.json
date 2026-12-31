@@ -16,7 +16,7 @@
     {
      "level": "D",
      "label": "",
-     "price": "D+1000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓D級老惡棍技能樹"
@@ -42,12 +42,13 @@
      "special": "由於沒有能量池，額外獲得1個特性。",
      "text": "“老子就是能把蝴蝶刀當迴旋鏢用。”撿起地上的麻雀後說道。利用蝴蝶刀的特殊構造配合獨門手法，你可以讓扔出去的蝴蝶刀自行回來。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓C級老惡棍技能樹"
@@ -69,7 +70,8 @@
      "special": null,
      "text": "“天下武功，唯快不破。”",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -100,7 +102,8 @@
      "special": null,
      "text": "“你真以爲他們怕的是這兩塊凡鐵？”扔下變了形的蝴蝶刀。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     }
    ]
   },

@@ -37,7 +37,8 @@
      "text": "阿蘭斯人在絕大多數領域上皆有所涉獵，並以自己的國民身份爲豪。",
      "attributes": "4點屬性自由分配，每項最多2點",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -64,7 +65,8 @@
      "attributes": "智力+3，沉着+3",
      "branch": "科技路線",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -91,7 +93,8 @@
      "attributes": "智力+4，沉着+4",
      "branch": "科技路線",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -114,7 +117,8 @@
      "attributes": "智力+6，沉着+6",
      "branch": "科技路線",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -141,7 +145,8 @@
      "attributes": "力量+2，敏捷+2，耐力+2",
      "branch": "士兵路線",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -164,7 +169,8 @@
      "attributes": "力量+4，敏捷+3，耐力+4",
      "branch": "士兵路線",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -183,7 +189,8 @@
      "attributes": "力量+6，敏捷+4，耐力+6",
      "branch": "士兵路線",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -206,7 +213,8 @@
      "attributes": "力量+8，敏捷+8，耐力+8",
      "branch": "士兵路線",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

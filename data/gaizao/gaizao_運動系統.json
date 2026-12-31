@@ -42,7 +42,8 @@
      "attributes": "耐力+2",
      "branch": "碳化陶瓷合金骨骼",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -69,7 +70,8 @@
      "attributes": "耐力+3",
      "branch": "超合金納米骨骼",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -96,7 +98,8 @@
      "attributes": "耐力+4",
      "branch": "超電磁骨骼",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -123,7 +126,8 @@
      "attributes": "耐力+6",
      "branch": "強作用力骨骼",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -158,7 +162,8 @@
      "attributes": "耐力+2",
      "branch": "骨骼鍊金術",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -189,7 +194,8 @@
      "attributes": "耐力+3",
      "branch": "符咒骨骼",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -220,7 +226,8 @@
      "attributes": "耐力+4",
      "branch": "魔像骨骼",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -251,7 +258,8 @@
      "attributes": "耐力+6",
      "branch": "堅不可摧骨骼",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -286,7 +294,8 @@
      "attributes": "力量+2",
      "branch": "蛋白質生化肌肉",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -317,7 +326,8 @@
      "attributes": "力量+3",
      "branch": "蛋白質生化肌肉II型",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -348,7 +358,8 @@
      "attributes": "力量+4",
      "branch": "納米肌肉",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -379,7 +390,8 @@
      "attributes": "力量+6",
      "branch": "SEERS細胞進化肌肉",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -406,7 +418,8 @@
      "attributes": null,
      "branch": "人工超彈性皮膚",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -433,7 +446,8 @@
      "attributes": null,
      "branch": "裝甲皮膚",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -460,7 +474,8 @@
      "attributes": null,
      "branch": "自由行動皮膚",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -483,7 +498,8 @@
      "attributes": null,
      "branch": "鏡面皮膚",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     }
    ]
   },

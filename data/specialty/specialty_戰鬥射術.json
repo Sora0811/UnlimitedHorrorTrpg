@@ -30,7 +30,8 @@
      "special": null,
      "text": "人物的先攻值提升等同於本專長等級 *1 點。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -42,7 +43,8 @@
      "special": null,
      "text": "每輪一次，人物可以以自由動作爲手槍更換彈夾，或者用上彈器爲左輪手槍填裝子彈。如果沒有上彈器，那麼只能以自由動作爲左輪手槍填裝至多一發子彈。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -54,7 +56,8 @@
      "special": null,
      "text": "當人物在近攻距離使用槍械攻擊時，目標無法忽視槍械的【高速優勢】；此外，人物在遠程槍械攻擊檢定上獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "4",
@@ -66,7 +69,8 @@
      "special": null,
      "text": "當人物使用長點射或連射時，不會因爲自動攻擊與目標相鄰的額外目標而承受減值；同時，在一場戰鬥中，第一次受到人物遠程槍械攻擊的目標會陷入措手不及，這是一個 D 級措手不及效果。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "5",
@@ -78,7 +82,8 @@
      "special": null,
      "text": "當人物使用手槍進行攻擊時，攻擊檢定獲得等於速射等級的附加成功（短點射 =1 、長點射 =2 、連射 =3 ） 。使用該能力進行長點射與連射時不會且無法波及與目標相鄰的目標。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

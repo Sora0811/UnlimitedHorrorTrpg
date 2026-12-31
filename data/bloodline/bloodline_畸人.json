@@ -49,7 +49,8 @@
      "text": "改造的力量初步在你體內顯現，你的身體素質得到了一次提升，但是不穩定的基因讓你痛苦不堪，你的身體在向你渴望着下一次的進化。",
      "attributes": "共 6 點屬性自由分配，最高項不超過 2 。",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -75,7 +76,8 @@
      "text": "基因已經在你體內安居，你的身體素質再一次提升，但是優勝劣汰的法則不可改變，你的身體變化將進一步加劇，不安分的基因在讓你快點變得強大。",
      "attributes": "共 6 點屬性自由分配，最高項不超過 3 。",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -101,7 +103,8 @@
      "text": "基因開始優化你的身體，你的身體已經超越了大多數人，你覺得還是人類嗎？",
      "attributes": "共 11 點屬性，自由分配，最高不超過 4 。",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -127,7 +130,8 @@
      "text": "你的基因已經不滿足你的身體了……",
      "attributes": "共 12 點屬性，自由分配，最高不超過 6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "AA",
@@ -157,7 +161,8 @@
      "text": "你，可以感受到基因的呼吸了嗎？",
      "attributes": "共 16 點屬性，自由分配，最高不超過 6",
      "priceDefault": "AA+10800",
-     "effectivePrice": "AA+10800"
+     "effectivePrice": "AA+10800",
+     "priceSource": "規則預設"
     }
    ]
   },

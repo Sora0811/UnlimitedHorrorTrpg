@@ -34,7 +34,8 @@
      "special": null,
      "text": "「你明知這不是真的，但當它向你揮爪，你知道些什麼可一點也不重要。」",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -57,12 +58,13 @@
      "special": null,
      "text": "「此時空的人民不需要天賦便可複製魔法技藝，令人稱奇，但也令人沮喪。」",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
      "label": "築念師",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓B級心靈法術技能樹"
@@ -80,12 +82,13 @@
      "special": null,
      "text": "在目標身上創造一件幻象盔甲。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "記憶專家",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓A級心靈法術技能樹"
@@ -103,12 +106,13 @@
      "special": null,
      "text": "「那迷宮本身就是一個幻象？還是如另一個迷宮般真實？也許我的心思和龍王一樣狂亂了。」",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
      "label": "揭祕師",
-     "price": "S+16000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓S級心靈法術技能樹"
@@ -122,7 +126,8 @@
      "special": null,
      "text": "「肆虐庫維城之疫病所引致的惡夢，在混入了圓世咒的法術殘片之後，竟爾化爲實體。」",
      "priceDefault": "S+16000",
-     "effectivePrice": "S+16000"
+     "effectivePrice": "S+16000",
+     "priceSource": "規則預設"
     }
    ]
   },

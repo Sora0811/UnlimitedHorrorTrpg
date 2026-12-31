@@ -16,7 +16,7 @@
     {
      "level": "D",
      "label": "先祖傳承",
-     "price": "D+1000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -32,12 +32,13 @@
      "special": "由於無能量池，額外獲得1個特性。",
      "text": "傳承先祖們的力量與意志，金色邊線描繪的太陽圖騰，烙印在你的頭部。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "先祖傳承",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -49,12 +50,13 @@
      "special": null,
      "text": "先祖的智慧，成爲了你的智慧，赤紅色的羣星印記，散落在你的身軀上。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "先祖傳承",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -66,12 +68,13 @@
      "special": null,
      "text": "先祖們的智慧與經驗，你盡數擁有，從心臟爲起點的天藍色線路覆蓋着你的皮膚，遮蔽了你1/4點表面。若能力激發後，線路蔓延覆蓋全身，並散發着淡淡熒光。（線路形象自選，電路板，藤蔓等等）",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "先祖傳承",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -83,7 +86,8 @@
      "special": null,
      "text": "先祖的靈魂，徹底的融入了你。你就是先祖，純黑色的規則圖形，在體表移動。（圖形自選）",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     }
    ]
   },

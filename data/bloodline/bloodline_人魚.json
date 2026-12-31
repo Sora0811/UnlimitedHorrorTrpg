@@ -43,7 +43,8 @@
      "text": "人魚是天生的演唱者，他們的歌聲可以穿透靈魂。",
      "attributes": "風度 +2 ，操控 +2 ，感知 +1 ，敏捷 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -67,7 +68,8 @@
      "text": "你對魚尾的控制力比幼生期強了一些。",
      "attributes": "風度 +3 ，操控 +2 ，感知 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -95,7 +97,8 @@
      "text": "人魚的優雅讓你遇事從容不迫。",
      "attributes": "風度 +4 ，操控 +3 ，感知 +1",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -119,7 +122,8 @@
      "text": "你存在的本身，就是衆人一種對美好追求的嚮往。",
      "attributes": "風度 +6 ，操控 +4 ，感知 +2",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -149,7 +153,8 @@
      "text": "人魚就是海神的眷屬，人魚象徵了海神的威嚴。\n\n此刻你成爲人魚中唯一的皇者，你的尊嚴無法被撼動，你的歌曲深入靈魂，你可以通過演唱與任何有智慧的生命交流，他們可以完全理解你歌曲表達的感情，並且可以通過心中的共鳴來傳達他們的思緒。",
      "attributes": "風度 +8 ，操控 +6 ，感知 +4 ，決心 +3 ，沉着 +3",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

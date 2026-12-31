@@ -23,7 +23,8 @@
      "special": null,
      "text": "獲得等同於身上“機”數量的閃避防禦值，只要你不消耗“機”，這些閃避防禦值就不會減少，上限不得超過你的感知。",
      "priceDefault": null,
-     "effectivePrice": "D 600"
+     "effectivePrice": "D 600",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -35,7 +36,8 @@
      "special": null,
      "text": "在投“機”的數量時獲得一個自動成功。攻擊時，身上每有6個“機”，則加骰提升1級，最高到 8 加骰。",
      "priceDefault": null,
-     "effectivePrice": "C 1200"
+     "effectivePrice": "C 1200",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -47,7 +49,8 @@
      "special": null,
      "text": "當且僅當戰鬥開始的第一回合，若你願意，你可以以一個攻擊動作或移動動作來進行機之集中，但是要在判定時 -2DP 。無論合適，當你使用整輪動作時，你獲得一個自動成功。",
      "priceDefault": null,
-     "effectivePrice": "B 2400"
+     "effectivePrice": "B 2400",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -59,7 +62,8 @@
      "special": null,
      "text": "當且僅當戰鬥開始的第一回合，若你願意，可以以一個自由動作來進行機之集中，但是判定要 -4DP 。",
      "priceDefault": null,
-     "effectivePrice": "A 4800"
+     "effectivePrice": "A 4800",
+     "priceSource": "原文"
     }
    ]
   },

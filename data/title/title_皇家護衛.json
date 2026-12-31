@@ -42,7 +42,8 @@
      "special": "由於沒有能量池，額外獲得1個特性",
      "text": "一張羊皮紙，寫了幾個潦草的字，販賣商說買的人都是屑。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -69,7 +70,8 @@
      "special": "由於沒有能量池，額外獲得1個特性",
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     }
    ]
   },

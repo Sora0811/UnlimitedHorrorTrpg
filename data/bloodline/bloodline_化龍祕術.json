@@ -45,7 +45,8 @@
      "text": null,
      "attributes": "力量 +1 耐力 +1 智力 +1 風度 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -67,7 +68,8 @@
      "text": null,
      "attributes": "力量 +2 耐力 +1 智力 +2 風度 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -89,7 +91,8 @@
      "text": null,
      "attributes": "力量 +2 耐力 +2 智力 +2 風度 +2",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -119,7 +122,8 @@
      "text": "並且開啓精神力能量池。並且具有了氣勢兇猛能力，當其進行噴吐或近戰攻擊時，對周圍 20 米的所有敵方生物造成相當於你風度值一半的恐懼點數，意志豁免，可以疊加。",
      "attributes": "力量 +3 耐力 +3 智力 +3 風度 +3",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

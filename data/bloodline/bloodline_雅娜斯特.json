@@ -35,7 +35,8 @@
      "text": "雅娜斯特一族永世只有兩人的存在，一爲『巡禮者』一爲『魔語者』，決定了發展的娜雅斯特可以和元素精靈進行共生。你爲年輕的元素精靈提供成長所需的能量和安全的環境，元素精靈則爲你提供各種特殊的能力。",
      "attributes": "敏捷 +1 ，感知 +1 ，耐力 +1 ，智力 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -55,7 +56,8 @@
      "text": "和元素精靈共生同契之後，他們也會根據你的發展方向爲你提供不同的能力。",
      "attributes": "智力 +2 ，感知 +1 ，耐力 +1 ，敏捷 +2",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -79,7 +81,8 @@
      "text": "娜雅斯特和精靈不同，他們是自然元素的親和體。",
      "attributes": "智力 +2 ，感知 +2 ，耐力 +2 ，敏捷 +2",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -103,7 +106,8 @@
      "text": "解放血脈蘊藏的力量，將全部的潛力完全不留分毫的激發出來。同樣的，根據所選擇的路線不同，激發的力量也有所不同。",
      "attributes": "智力 +3 ，感知 +3 ，耐力 +3 ，敏捷 +3",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -123,7 +127,8 @@
      "text": null,
      "attributes": "智力 +6 ，感知 +6 ，耐力 +6 ，敏捷 +6",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

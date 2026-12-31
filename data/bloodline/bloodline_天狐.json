@@ -41,7 +41,8 @@
      "text": "你追溯遠古的血統，發掘出你的起源――你是一隻小狐狸。你有兩隻毛茸茸的耳朵和一條狐狸尾巴。",
      "attributes": "敏捷 +1 ，感知 +1 ，風度 +2 ，操控 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -63,7 +64,8 @@
      "text": "你回想起遠古的記憶，你狡詐得簡直成精了。你長出三條尾巴。你的耳朵和尾巴現在可以收起來，這是一個自由動作。但情緒不穩定或失去知覺時它們仍然可能露出來，這取決於你 ST 的檢定。",
      "attributes": "敏捷 +2 ，感知 +2 ，風度 +3 ，操控 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -89,7 +91,8 @@
      "text": "你覺得開始明白將要踏上的道路。你現在有五條尾巴。",
      "attributes": "敏捷 +3 ，感知 +3 ，風度 +4 ，操控 +1",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -115,7 +118,8 @@
      "text": "你現在有七條尾巴。只要你不願意，沒人能讓你把它們露出來。",
      "attributes": "敏捷 +4 ，感知 +4 ，風度 +6 ，操控 +2",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -141,7 +145,8 @@
      "text": "你只是一個傳說，實際見過你的人都瘋了，因爲他們不能相信世上居然有這麼完美的人。你現在有九條尾巴，",
      "attributes": "敏捷 +6 ，感知 +6 ，風度 +8 ，操控 +4",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

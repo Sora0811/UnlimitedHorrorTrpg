@@ -45,7 +45,8 @@
      "text": "你與逝去天使的靈魂相連接。",
      "attributes": "7 點自由屬性 ( 單屬性上限不能超過 2)",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -71,7 +72,8 @@
      "text": "你容納了一些來自天使的力量。",
      "attributes": "6 點自由屬性（單屬性上限不能超過 3 ）",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -97,7 +99,8 @@
      "text": "你的瞳孔變成了金色，背後生出的屬於天使的羽翼。混合了屬於天使的靈魂力量，你已經成爲了艾爾拉思之子。",
      "attributes": "11 點自由屬性（單屬性上限不能超過 4 ）",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -127,7 +130,8 @@
      "text": "你的瞳孔變成了金色，背後生出的屬於天使的羽翼。混合了屬於天使的靈魂力量，你已經成爲了艾爾拉思之子。",
      "attributes": "12 點自由屬性（單屬性上限不能超過 6 ）",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -157,7 +161,8 @@
      "text": "你繼承了至高大天使之力。",
      "attributes": "24 點自由屬性（單屬性上限不能超過 8 ）",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "原文"
     }
    ]
   },

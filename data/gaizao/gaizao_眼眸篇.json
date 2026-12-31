@@ -41,7 +41,8 @@
      "text": "編號：4\n\n分類：移植\n\n位置：雙眼\n\n實驗室將你的雙目替換爲了眼魔的眼梗，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "attributes": "感知+2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "下位眷族僕從級魔眼",
@@ -75,7 +76,8 @@
      "text": "編號：4\n\n分類：移植\n\n位置：雙眼\n\n在你眼魔的眼梗的基礎上通過二次誘變培育出下位眷族僕從級魔眼，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "attributes": "感知+3",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "上位眷族祭祀級魔眼",
@@ -109,7 +111,8 @@
      "text": "編號：4\n\n分類：移植\n\n位置：雙眼\n\n在你下位眷族僕從級魔眼的基礎上通過三次誘變培育出上位眷族祭祀級魔眼，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "attributes": "感知+4",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "選民級魔眼",
@@ -143,7 +146,8 @@
      "text": "編號：4\n\n分類：移植\n\n位置：雙眼\n\n在你上位眷族祭祀級魔眼的基礎上通過四次誘變培育出選民級魔眼，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "attributes": "感知+6",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "降神級魔眼",
@@ -177,7 +181,8 @@
      "text": "編號：4\n\n分類：移植\n\n位置：雙眼\n\n在你選民級魔眼的基礎上有神虛・索托斯親自以鮮血和咒術洗禮通過五次誘變培育出降神級魔眼，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "attributes": "感知+8 風度+4",
      "priceDefault": null,
-     "effectivePrice": "S+8000"
+     "effectivePrice": "S+8000",
+     "priceSource": "原文"
     }
    ]
   },

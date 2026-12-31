@@ -34,7 +34,8 @@
      "special": null,
      "text": "你習得了最基礎的拳術，和最簡單的氣能量運用。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -57,7 +58,8 @@
      "special": "你無法在同一輪戰鬥中同時使用力量和敏捷作爲肉搏攻擊檢定的關鍵屬性。",
      "text": "你習得了更高級的技巧。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -80,7 +82,8 @@
      "special": null,
      "text": "你的拳擊以成爲一門藝術。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -107,7 +110,8 @@
      "special": null,
      "text": "你揮出的拳頭猶如龍捲風般令敵人不寒而慄。",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

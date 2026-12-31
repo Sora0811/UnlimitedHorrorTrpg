@@ -34,7 +34,8 @@
      "branch": null,
      "ref": "p8–p10",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -57,12 +58,13 @@
      "branch": null,
      "ref": "p11–p13",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
      "label": "G 位獵人",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -80,7 +82,8 @@
      "branch": null,
      "ref": "p14–p16",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     }
    ]
   },

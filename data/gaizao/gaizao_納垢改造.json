@@ -45,7 +45,8 @@
      "text": "你在最絕望的主神空間向慈父納垢祈禱，你粗鄙醜陋不堪，但偉大的慈父依舊接納你，賜予你活下去的力量，從此你污濁不堪，但意志卻變得堅定不移。",
      "attributes": "耐力+2、決心+2",
      "priceDefault": null,
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -75,7 +76,8 @@
      "text": "在這一等級，污濁賦予了你更強的生命力，同時在你體內生成了反重力器官，並且在慈父的啓迪之下，你獲得了亞空間移動的能力。",
      "attributes": "耐力+3、決心+3",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -101,7 +103,8 @@
      "text": null,
      "attributes": "耐力+4、決心+4",
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -127,7 +130,8 @@
      "text": "現在你化身成無數病菌與細菌的集結體，你就是瘟疫本身。",
      "attributes": "耐力+6、決心+6",
      "priceDefault": null,
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -157,7 +161,8 @@
      "text": "你在最絕望的主神空間向慈父納垢祈禱，你粗鄙醜陋不堪，但偉大的慈父依舊接納你，賜予你活下去的力量。你的不潔之力越發強大，以至於你的精神和身體都開始產生變化。",
      "attributes": "耐力+16，決心+8",
      "priceDefault": null,
-     "effectivePrice": "S+16000"
+     "effectivePrice": "S+16000",
+     "priceSource": "原文"
     }
    ]
   },

@@ -35,7 +35,8 @@
      "text": "“我是誰？我是巴里・艾倫，世上最快之人，我是――閃電俠。”\n\n自從巴里・艾倫創造了神速力之後，所有時空的極速者就以鏈接神速力來戰鬥。極速者並不是如同超人那樣本身具有能跑出極速的身體素質，他們藉由鏈接神速力來獲得高速，只有在鏈接着神速力的時候，極速者才能如同字面意思那樣行動。",
      "attributes": "敏捷 +2 ，決心 +2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "text": null,
      "attributes": "敏捷 +3 ，決心 +3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -87,7 +89,8 @@
      "text": "雖然除去神速者外還有很多速度極快的生物，諸如超人或是驚奇隊長，但是神速者與其都不相同。神速力是時間的血液，是速度之源，亦是其他高速生物無法逾越的 [ 光速 ] 的本質。",
      "attributes": "敏捷 +4 ，決心 +4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -115,7 +118,8 @@
      "text": null,
      "attributes": "敏捷 +6 ，決心 +6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -145,7 +149,8 @@
      "text": null,
      "attributes": "敏捷 +16 ，決心 +8 ，",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

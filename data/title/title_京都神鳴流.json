@@ -16,38 +16,41 @@
     {
      "level": "D",
      "label": "神鳴流・入門",
-     "price": "D+1000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [],
      "special": null,
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "神鳴流・劍士",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [],
      "special": null,
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "神鳴流・師範",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [],
      "special": null,
      "text": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     }
    ]
   },

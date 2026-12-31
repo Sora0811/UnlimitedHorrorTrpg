@@ -33,7 +33,8 @@
      "text": "部位：腿部\n\n你的雙足發紅，長出長短不一的骨刺，腿部扭曲成如鳥類足爪一般的形狀。",
      "attributes": "力量+2（增強加值）",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "迅足強化 狂野衝刺",
@@ -50,7 +51,8 @@
      "special": null,
      "text": "先決條件：迅足",
      "priceDefault": null,
-     "effectivePrice": "500"
+     "effectivePrice": "500",
+     "priceSource": "原文"
     },
     {
      "level": "腐蝕唾液",
@@ -72,7 +74,8 @@
      "text": "先決條件：無\n\n部位：唾液腺\n\n你分泌的唾液量明顯增加，當你不刻意剋制的時候，一滴滴的（你可以選擇自己喜歡的顏色，比如紫色）唾液落下來，在地上留下一個個冒煙的小坑。\n\n你的唾液現在具有腐蝕性。",
      "attributes": "耐力+3 敏捷+3（增強加值）",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "腐蝕唾液強化 液態死亡",
@@ -93,7 +96,8 @@
      "special": "由於沒有屬性，額外獲得2個特性",
      "text": "先決條件：腐蝕唾液",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "腐蝕唾液強化 黏痰",
@@ -114,7 +118,8 @@
      "special": "由於沒有屬性，額外獲得2個特性",
      "text": "先決條件：腐蝕唾液\n\n你的腐蝕唾液變得粘稠，持久地覆蓋在敵人的肉體上。",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "腐蝕毒性唾液強化 劇毒",
@@ -131,7 +136,8 @@
      "special": "由於沒有屬性，額外獲得2個特性",
      "text": "先決條件：毒性唾液",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "毒性唾液",
@@ -152,7 +158,8 @@
      "special": "由於沒有屬性，額外獲得2個特性",
      "text": "先決條件：腐蝕唾液\n\n部位：唾液腺\n\n你的唾液量並沒有明顯改變，但是任何人只要通過接觸、服下、沾染傷口等途徑接觸了你的唾液，就立即會中毒。",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "腐蝕毒性唾液強化 血清",
@@ -169,7 +176,8 @@
      "special": null,
      "text": "先決條件：腐蝕唾液\n\n在你自願的情況下，你可以分泌出一種液體，服下或注射後產生以下效果：\n\n立即停止你自己產生的毒性唾液影響",
      "priceDefault": null,
-     "effectivePrice": "500"
+     "effectivePrice": "500",
+     "priceSource": "原文"
     },
     {
      "level": "腐蝕毒性唾液強化 毒性蔓延",
@@ -190,7 +198,8 @@
      "special": "由於沒有屬性，額外獲得2個特性",
      "text": "先決條件：毒性唾液",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "毒性唾液強化 毒性擴散",
@@ -211,7 +220,8 @@
      "special": "由於沒有屬性，額外獲得2個特性",
      "text": "先決條件：毒性唾液",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "刺舌",
@@ -236,7 +246,8 @@
      "special": "由於沒有屬性，額外獲得2個特性",
      "text": "先決條件：無\n\n部位：口部\n\n你的下顎變得略大而帶着小刺，當你開口的時候，你充滿攻擊性的舌頭會微微充血，伸出來一個不正常的長度――實際上，你的舌頭已經變爲了一樣危險的兇器……而當你閉上嘴巴的時候它就更危險了。",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "敏銳感官",
@@ -258,7 +269,8 @@
      "text": "部位：口部",
      "attributes": "感知+2（增強加值）",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "敏銳感官強化 攝食觸鬚",
@@ -280,7 +292,8 @@
      "text": "先決條件：敏銳感官",
      "attributes": "感知+2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "口部強化 基因分析觸鬚",
@@ -297,7 +310,8 @@
      "special": "由於沒有屬性，額外獲得2個特性",
      "text": "先決條件：任何口部改造；至少3種C支線或更高的蟲族基因改造或強化\n\n你可以汲取並分析其他物種的基因，併爲自己所用。",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "龍翼",
@@ -319,7 +333,8 @@
      "text": "先決條件：無\n\n部位：背部",
      "attributes": "力量+3 耐力+3（增強加值）",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "螳螂刀",
@@ -349,7 +364,8 @@
      "text": "先決條件：至少1種C支線或更高的蟲族基因改造或強化\n\n部位：背部\n\n兩把巨大的螳螂的刀肢從你背部伸出……帶着對血的渴望，撕扯着敵人。特性：螳螂刀、天生雙刃、嗜血本能、加值類型改變",
      "attributes": "力量+3（增強加值）",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "螳螂刀強化 死亡螳螂刀",
@@ -370,7 +386,8 @@
      "special": "由於沒有屬性，額外獲得2個特性",
      "text": "先決條件：螳螂刀\n\n你的螳螂刀變成了更加可怕的兇器，帶着可怕的利齒和更有力的肌肉",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "刃狀尾骨",
@@ -396,7 +413,8 @@
      "text": "部位：尾部\n\n你長出一條佈滿鋒刃的尾骨，長度等於你的身高",
      "attributes": "力量+2 （增強加值）",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "鞭狀尾骨",
@@ -422,7 +440,8 @@
      "text": "部位：尾部",
      "attributes": "敏捷+2（增強加值）",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "鐮刀爪",
@@ -444,7 +463,8 @@
      "text": "部位：臂部\n\n你的手臂變成刃爪的造型，足以撕裂鋼鐵。",
      "attributes": "無",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "鐮刀爪強化",
@@ -465,7 +485,8 @@
      "special": "由於沒有屬性，額外獲得2個特性",
      "text": "先決條件：鐮刀爪",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "卵囊",
@@ -482,7 +503,8 @@
      "special": "由於沒有屬性，額外獲得2個特性",
      "text": "先決條件：至少1種D支線或更高的蟲族基因改造或強化\n\n你的體內出現了一個能夠不斷繁殖蠕蟲的產卵器，還有一個產卵口。這個產卵口的位置可以由你自己設定於身體的任意部位，包括但不限於五官7孔，排泄道，生殖器。該處出現（或者是融合你原有的管道）一個可擴張的，拳頭大小的蠕動孔道。",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "卵囊強化 撕裂蟲",
@@ -499,7 +521,8 @@
      "special": "由於沒有屬性，額外獲得2個特性。",
      "text": "先決條件：卵囊\n\n你現在可以產出一種新的孩子――撕裂蟲，它們約有小狗大小，有着兇狠的爪子、牙齒和腳爪。在蠕蟲的基礎上，",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "卵囊強化 神經寄生蟲",
@@ -520,7 +543,8 @@
      "special": "由於沒有屬性，額外獲得2個特性",
      "text": "先決條件：卵囊\n\n你現在可以產出一種新的孩子――神經寄生蟲，這種蟲子造型如同蚊子或蟎蟲一般，極難發現。在蠕蟲的基礎上，",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "甲殼",
@@ -542,7 +566,8 @@
      "text": "部位：皮膚",
      "attributes": "耐力+3（增強加值）",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "甲殼強化 角質外殼",
@@ -563,7 +588,8 @@
      "special": "由於沒有屬性，額外獲得2個特性",
      "text": "先決條件：甲殼",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "變色外皮",
@@ -589,7 +615,8 @@
      "text": "部位：皮膚",
      "attributes": "耐力+3（增強加值）",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "腎上腺",
@@ -606,7 +633,8 @@
      "special": "由於沒有屬性，額外獲得2個特性",
      "text": "先決條件：至少1種D支線或更高的蟲族基因改造或強化\n\n部位：腹部\n\n一個很小的腎上腺器官寄生在你的皮膚上，共享你通過飲食獲得的營養，使你每天的食水需求增加1人份。作爲回報，在關鍵時候，它會分泌出激素，爲你提供強大的戰鬥力。",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "強化 碾碎巨鰲",
@@ -631,7 +659,8 @@
      "special": "由於沒有屬性，額外獲得2個特性",
      "text": "先決條件：任何使你獲得天生武器的蟲族基因改造\n\n你的一把天生武器化爲巨大的蟹螯――這隻天生武器失去原來的一切效果",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     }
    ]
   },

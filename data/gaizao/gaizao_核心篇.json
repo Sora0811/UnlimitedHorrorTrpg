@@ -32,7 +32,8 @@
      "special": null,
      "text": "編號：1\n\n分類：移植\n\n位置：心臟\n\n用從活屍身上所人工培育的劣等能源核心植入實驗者，以觀察其反應，並隨時通過主神上傳實驗記錄。",
      "priceDefault": null,
-     "effectivePrice": "500"
+     "effectivePrice": "500",
+     "priceSource": "原文"
     },
     {
      "level": "屍鬼級能源核心",
@@ -57,7 +58,8 @@
      "special": "由於沒有屬性和技能樹，額外獲得3個特性。",
      "text": "編號：1\n\n分類：移植\n\n位置：心臟\n\n在活屍級能源核心的基礎上進行二次培育而產生的次級能源核心植入實驗者，以觀察其反應，並隨時通過主神上傳實驗記錄。",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "下位眷族僕從級能源核心",
@@ -86,7 +88,8 @@
      "special": "由於沒有屬性和技能樹，額外獲得3個特性。",
      "text": "編號：1\n\n分類：移植\n\n位置：心臟\n\n在屍鬼級能源核心的基礎上進行三次培育而產生的次級能源核心植入實驗者，以觀察其反應，並隨時通過主神上傳實驗記錄。",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "上位眷族祭祀級能源核心",
@@ -115,7 +118,8 @@
      "special": "由於沒有屬性和技能樹，額外獲得3個特性。",
      "text": "編號：1\n\n分類：移植\n\n位置：心臟\n\n前提：下位眷族僕從級能源核心\n\n在下位眷族僕從級能源核心的基礎上進行四次培育而產生的次級能源核心植入實驗者，以觀察其反應，並隨時通過主神上傳實驗記錄。",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "選民級能源核心",
@@ -140,7 +144,8 @@
      "special": "由於沒有屬性和技能樹，額外獲得3個特性。",
      "text": "編號：1\n\n分類：移植\n\n位置：心臟\n\n在上位眷族祭祀級能源核心的基礎上進行五次培育而產生的次級能源核心植入實驗者，以觀察其反應，並隨時通過主神上傳實驗記錄。",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "降神級能源核心",
@@ -165,7 +170,8 @@
      "special": "由於沒有屬性和技能樹，額外獲得3個特性。",
      "text": "編號：1\n\n分類：移植\n\n位置：心臟\n\n在選民級能源核心的基礎上進行六次培育而產生的次級能源核心植入實驗者，其中寄宿着神虛・索托斯一絲神念。",
      "priceDefault": null,
-     "effectivePrice": "S+8000"
+     "effectivePrice": "S+8000",
+     "priceSource": "原文"
     }
    ]
   },

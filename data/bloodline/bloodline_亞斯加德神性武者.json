@@ -37,7 +37,8 @@
      "text": "你擁有了西格之父賜與你的豪氣與勇武，成爲不遜於維京男兒的勇士。",
      "attributes": "力量 +2 ，敏捷 +2 ，耐力 +2 ，感知 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "text": "你雖是生者之姿，但你的力量卻足以與歷代英雄王同享永世榮耀。",
      "attributes": "力量 +2 ，敏捷 +2 ，耐力 +3 ，感知 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -85,7 +87,8 @@
      "text": "你對着岡格尼爾的銳鋒發誓，成爲亞斯加德的戰士。你以此換取了強大的力量，如同一個真正的恩赫里亞一般。",
      "attributes": "力量 +3 ，敏捷 +3 ，耐力 +3 ，感知 +2",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -111,7 +114,8 @@
      "text": "你所受的神性已經超越了你作爲凡人的存在，現在你已經有資格跨過神國與人間的分界線。",
      "attributes": "力量 +3 ，敏捷 +3 ，耐力 +6 ，感知 +3 ，風度 +1",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -137,7 +141,8 @@
      "text": "你已經完全超越了凡物，成爲神話英雄般的存在。",
      "attributes": "力量 +6 ，敏捷 +6 ，耐力 +8 ，感知 +5 ，風度 +4",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "原文"
     }
    ]
   },

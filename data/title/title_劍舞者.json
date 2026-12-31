@@ -42,12 +42,13 @@
      "special": "由於沒有能量池，額外獲得1個特性",
      "text": "在最早的傳說中，舞蹈的奧祕是來自於月亮，儘管現在看來這不過是個傳說而已。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
      "label": "",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓C級劍舞者技能樹"
@@ -65,7 +66,8 @@
      "special": null,
      "text": "劍舞者擅長於在小範圍內躲避攻擊，就彷彿飄零的落葉一般。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -92,7 +94,8 @@
      "special": null,
      "text": "劍舞者可以跳起狂野、美麗而致命的舞蹈，在不知不覺之中將死亡帶給她的敵人們。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -119,7 +122,8 @@
      "special": null,
      "text": null,
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

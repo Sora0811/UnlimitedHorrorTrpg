@@ -39,7 +39,8 @@
      "text": "斯卡雷特之血族起源於不死者的始祖，擁有非常強大的再生能力，比起普通的吸血鬼更接近於惡魔。",
      "attributes": "力量 +1 ，敏捷 +1 ，耐力 +2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -63,7 +64,8 @@
      "text": "斯卡雷特之血的濃厚也讓你得到了更多的吸血鬼弱點。",
      "attributes": "力量 +2 ，敏捷 +2 ，耐力 +2",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -91,7 +93,8 @@
      "text": "你的血脈已經接近了你的先祖支。",
      "attributes": "力量 +3 ，敏捷 +3 ，耐力 +2",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -115,7 +118,8 @@
      "text": "你的不死性已經趨近於完美，能夠渡過如天體一般漫長的時光。高位不死族與惡魔的混合性質讓你得到了幾近最高級別的黑暗威嚴。無論直接還是間接觀察到你的人都會意識到你恐怖與黑暗的存在本質。",
      "attributes": "力量 +4 ，敏捷 +4 ，耐力 +4",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

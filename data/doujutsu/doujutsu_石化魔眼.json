@@ -35,7 +35,8 @@
      "attributes": "耐力+1、感知+1、風度+2（內在加值）",
      "note": "能量池：無",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -53,7 +54,8 @@
      "text": null,
      "attributes": "耐力+2、感知+1、風度+3（內在加值）",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -71,7 +73,8 @@
      "text": null,
      "attributes": "耐力+2、感知+2、風度+4（內在加值）",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -89,7 +92,8 @@
      "text": null,
      "attributes": "耐力+3、感知+3、風度+6（內在加值）",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

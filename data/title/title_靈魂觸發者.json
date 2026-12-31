@@ -184,7 +184,7 @@
     {
      "level": "D",
      "label": "D 級",
-     "price": "D+1000",
+     "price": null,
      "pool": "魂力",
      "trees": [],
      "traits": [],
@@ -192,7 +192,8 @@
      "text": "你獲得特殊的能量池：魂力，魂力的上限爲決心 *2+5/ 稱號等級，並且可以 1:1 的轉化爲電力。每天自動回覆等同上限的魂力，均攤到每一個小時，每進行一個小時的休息可進行一次魂力主要屬性的檢定並回復對應數值的魂力。\n\n你需從以下幾個魂力風格中選擇一個獲得，選擇之後不可更改，之後的每一級都只能選擇這個風格。你獲得對應風格的一個 D 級標準魂力武器。",
      "branch": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "D",
@@ -215,7 +216,8 @@
       "刀鋒"
      ],
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "D",
@@ -238,7 +240,8 @@
       "戰刀"
      ],
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "D",
@@ -261,7 +264,8 @@
       "撞針"
      ],
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "D",
@@ -284,7 +288,8 @@
       "權杖"
      ],
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "D",
@@ -307,7 +312,8 @@
       "加農"
      ],
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "D",
@@ -330,7 +336,8 @@
       "大鐮"
      ],
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "D",
@@ -353,12 +360,13 @@
       "戰斧"
      ],
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "C 級",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [],
@@ -366,7 +374,8 @@
      "text": "根據你選擇的風格，你的標準魂力武器提升至 C 級，並且你對應獲得以下特性：",
      "branch": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -389,7 +398,8 @@
       "刀鋒"
      ],
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -412,7 +422,8 @@
       "戰刀"
      ],
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -435,7 +446,8 @@
       "撞針"
      ],
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -458,7 +470,8 @@
       "權杖"
      ],
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -481,7 +494,8 @@
       "加農"
      ],
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -504,7 +518,8 @@
       "大鐮"
      ],
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -527,12 +542,13 @@
       "戰斧"
      ],
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "B 級",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [],
@@ -540,7 +556,8 @@
      "text": "根據你選擇的風格，你的標準魂力武器提升至 B 級，並且你對應獲得以下特性：",
      "branch": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -563,7 +580,8 @@
       "刀鋒"
      ],
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -586,7 +604,8 @@
       "戰刀"
      ],
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -609,7 +628,8 @@
       "撞針"
      ],
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -632,7 +652,8 @@
       "權杖"
      ],
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -655,7 +676,8 @@
       "加農"
      ],
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -678,7 +700,8 @@
       "大鐮"
      ],
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -701,12 +724,13 @@
       "戰斧"
      ],
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "A 級",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [],
@@ -714,7 +738,8 @@
      "text": "根據你選擇的風格，你的標準魂力武器提升至 A 級，並且你對應獲得以下特性：",
      "branch": null,
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -737,7 +762,8 @@
       "刀鋒"
      ],
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -760,7 +786,8 @@
       "戰刀"
      ],
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -783,7 +810,8 @@
       "撞針"
      ],
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -806,7 +834,8 @@
       "權杖"
      ],
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -829,7 +858,8 @@
       "加農"
      ],
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -852,7 +882,8 @@
       "大鐮"
      ],
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -875,7 +906,8 @@
       "戰斧"
      ],
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     }
    ]
   },

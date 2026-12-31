@@ -43,7 +43,8 @@
      "text": "司掌大地程度的能力。",
      "attributes": "力量 +2 ，耐力 +2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -71,7 +72,8 @@
      "text": null,
      "attributes": "力量 +3 ，耐力 +3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -95,7 +97,8 @@
      "text": null,
      "attributes": "力量 +4 ，耐力 +4,",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -119,7 +122,8 @@
      "text": null,
      "attributes": "力量 +6 ，耐力 +6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -141,7 +145,8 @@
      "text": null,
      "attributes": "力量 +8 ，敏捷 +8 ， 耐力 +8",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

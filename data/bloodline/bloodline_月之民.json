@@ -37,7 +37,8 @@
      "text": "你的耳朵逐漸退化消失，同時你的頭上長出一對兔耳，從此你以這個兔耳作爲你的耳朵。作爲月之幻想鄉的一份子，在幼年就需要爲自己的將來選擇道路，是從文，從武，或是從醫。",
      "attributes": "共 6 點屬性自由分配，最高項不超過 2 。",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -63,7 +64,8 @@
      "text": "在年齡成長到一定階段後，月之民能在普通耳朵與兔耳之間切換。",
      "attributes": "共 6 點屬性自由分配，最高項不超過 3 。",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -89,7 +91,8 @@
      "text": null,
      "attributes": "共 8 點屬性自由分配，最高項不超過 4 。",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -119,7 +122,8 @@
      "text": null,
      "attributes": "共 12 點屬性自由分配，最高項不超過 6 。",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

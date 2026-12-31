@@ -43,7 +43,8 @@
      "text": "血族擁有暗夜之賜，對於凡物擁有高度的抵抗能力，血族最爲著名的能力是吸血，在需要發動這項能力時，你的虎牙能變得尖銳而細長，作爲死靈力量的產物，無論血族本人的意願如何，其本質都是黑暗的。",
      "attributes": "見下",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -63,7 +64,8 @@
      "text": "血統爲你帶來了更強大的再生能力。",
      "attributes": "見下",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -99,7 +101,8 @@
      "text": "血族可以在在空中飛行，飛行時身後會出現一對蝠翼作爲表徵，但事實上飛行本身並不是扇動翅膀帶來的能力而是一項超自然能力。",
      "attributes": "見下",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -123,7 +126,8 @@
      "text": "高等血族可以通過噬咬發展自己的下僕。",
      "attributes": "見下",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

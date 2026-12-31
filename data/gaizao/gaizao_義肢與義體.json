@@ -50,7 +50,8 @@
      "attributes": "力量+1，敏捷+1",
      "branch": "義肢：戰鬥型機械臂",
      "priceDefault": null,
-     "effectivePrice": "D+500（一套）"
+     "effectivePrice": "D+500（一套）",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -81,7 +82,8 @@
      "attributes": "力量+1，敏捷+1，耐力+1",
      "branch": "義肢：戰鬥型機械臂ＭＫ２",
      "priceDefault": null,
-     "effectivePrice": "C+1000（一套）"
+     "effectivePrice": "C+1000（一套）",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -116,7 +118,8 @@
      "attributes": "力量+2，敏捷+2",
      "branch": "義肢：戰鬥型機械腿",
      "priceDefault": null,
-     "effectivePrice": "D+500 （一套）"
+     "effectivePrice": "D+500 （一套）",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -135,7 +138,8 @@
      "attributes": null,
      "branch": "義體：狂戰士體",
      "priceDefault": null,
-     "effectivePrice": "B+6000"
+     "effectivePrice": "B+6000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -154,7 +158,8 @@
      "attributes": null,
      "branch": "義體：YoRHa Type B（E）",
      "priceDefault": null,
-     "effectivePrice": "C C+ 4 000"
+     "effectivePrice": "C C+ 4 000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -173,7 +178,8 @@
      "attributes": null,
      "branch": "義體：YoRHa Type S",
      "priceDefault": null,
-     "effectivePrice": "C C+ 4 000"
+     "effectivePrice": "C C+ 4 000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -192,7 +198,8 @@
      "attributes": null,
      "branch": "義體：YoRHa Type A",
      "priceDefault": null,
-     "effectivePrice": "C C+ 4 000"
+     "effectivePrice": "C C+ 4 000",
+     "priceSource": "原文"
     }
    ]
   },

@@ -29,7 +29,8 @@
      "text": "你的身體即是人偶，而身體對你不過是可以隨意製造的載體。",
      "attributes": "智力 +2 ，沉着 +2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -55,7 +56,8 @@
      "text": "由於木偶製成的身體使你失去了自由行動的能力，你學會了用精神來取代身體進行行動，用心靈的力量來輔助動作。",
      "attributes": "智力 +3 ，沉着 +3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -85,7 +87,8 @@
      "text": "你現在可以完全利用心靈的力量來輔助動作。",
      "attributes": "智力 +4 ，沉着 +4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -111,7 +114,8 @@
      "text": null,
      "attributes": "智力 +6 ，沉着 +6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

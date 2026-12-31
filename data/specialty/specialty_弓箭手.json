@@ -30,7 +30,8 @@
      "special": null,
      "text": "你手臂上的每一寸肌肉都是爲了拉弓射箭而生。\n\n當判斷你使用弓箭的力量需求和最大射程時，你的力量被視爲在原來的基礎上獲得等同於本專長等級的加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -42,7 +43,8 @@
      "special": null,
      "text": "你抽箭射箭的速度令人目不暇接，宛若一道閃光。\n\n人物從箭壺或箭袋中抽箭是一個自由動作，並且可以一次性取出人物需要的數量。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -54,7 +56,8 @@
      "special": null,
      "text": "你將箭往高處射，利用拋物線的原理殺傷敵人。\n\n人物使用弓進行遠程攻擊時，基本射程翻倍。若目標在防禦上擁有因掩蔽帶來的加值，你最多可以忽略等同於本專長等級 *1 點該加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "4",
@@ -66,7 +69,8 @@
      "special": null,
      "text": "你同時將數支箭搭在弦上，攻擊多個敵人。\n\n以一個標準動作，你在使用擁有“弓”分類的武器進行遠程攻擊時，這次攻擊可以同時攻擊最多相當於此專長等級數量的目標，不可對同一個目標發動多次攻擊，同一個目標也無法多次受到能夠造成範圍傷害的能力（如連射）所波及。若你花費 1 點意志力，則無需動作，包含在其他的弓箭攻擊動作中。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "5",
@@ -78,7 +82,8 @@
      "special": null,
      "text": "你的射術可以和列禦寇一較高下。\n\n以一個標準動作，你可以使用弓箭進行一次攻擊，並在這次攻擊上獲得弓箭技能等級的專長加值。若你花費 1 點意志力，則無需動作，包含在其他的弓箭攻擊動作中。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

@@ -29,7 +29,8 @@
      "text": "你獲得超視異能，但還處於未激活狀態，不過那已經能使你看見更多東西。",
      "note": "能量池：無",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -46,7 +47,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "你的超視異能得到激活，可以看得比普通人遠，看得比他們清。",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -63,7 +65,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "你得到了偷窺利器，你的眼睛現在可以隨心所欲透視物體，在透視時你的眼睛會微微泛出紅光。",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -80,7 +83,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "你現在連各種能量射線都能看到。",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

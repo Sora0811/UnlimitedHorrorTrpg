@@ -29,7 +29,8 @@
      "text": "荒古聖體的力量天下第一，除卻死敵蒼天霸體之外無有敵手。你比一般人都壯實，而且力量強大。",
      "attributes": "力量+2、耐力+2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -55,7 +56,8 @@
      "text": "荒古聖體無與倫比的力量讓他們對付任何法術的時候有了一種新的選擇：管你千般妙法，我只管一拳轟出！",
      "attributes": "力量+3、耐力+3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -78,7 +80,8 @@
      "attributes": "力量+4、耐力+4",
      "prerequisite": "人物必須至少服用過一種C級以上的藥物（包括但不限於藥水、草藥等，具體可由ST裁定）或者丹藥，亦或者服用過的藥物或者丹藥總價值超過一萬分纔可兌換本級血統，此外，這些藥物或丹藥價格中的每個D級支線可折算爲3000分。特殊的，神源、源、龍髓僅在計算本級血統的前提條件時，其總分數視作比原本高一倍。",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -104,7 +107,8 @@
      "text": null,
      "attributes": "力量+6、耐力+6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -130,7 +134,8 @@
      "text": null,
      "attributes": "力量+8、耐力+8、決心+8",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     },
     {
      "level": "自訂層",
@@ -160,7 +165,8 @@
      "text": null,
      "attributes": "力量+8、耐力+8、決心+8",
      "priceDefault": null,
-     "effectivePrice": "SSS SS + 576 00"
+     "effectivePrice": "SSS SS + 576 00",
+     "priceSource": "原文"
     }
    ]
   },

@@ -30,7 +30,8 @@
      "special": null,
      "text": "從此你的射擊很少會因爲距離而減少威力。\n\n你在進行遠程攻擊時，可以忽略6點距離減值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -42,7 +43,8 @@
      "special": null,
      "text": "你給自己的武器上灌注了致命的力量，你的發射給人感覺是可以穿透矮人的大理石。\n\n你的遠程攻擊能夠忽略目標總計不超過本專長等級-2點降低傷害的能力（包括但不限於全傷害吸收，傷害抵消等），具體忽略哪一項由你在進行該次攻擊前選擇。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "4",
@@ -54,7 +56,8 @@
      "special": null,
      "text": "你的技巧能將弩矢威力最大化，穿透射程距離內的所有敵人。\n\n你可以花費一個移動動作支付1點意志力，使你本回合內下一次遠程攻擊獲得【貫穿】特性，並且受到該次攻擊的單位必須通過一個DC爲該次攻擊傷害值的強韌檢定，否則其會承受差額的流血點數，該流血點數不可疊加。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

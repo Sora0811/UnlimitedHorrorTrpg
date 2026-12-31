@@ -39,7 +39,8 @@
      "text": "剛剛繼承腰帶的你，還沒有學會如何戰鬥，靈石亞瑪達姆再改變着你，你能變成白色的初始形態。",
      "attributes": "力量+2 耐力+2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "text": "身體如同火焰一般深紅，擁有平衡的作戰能力，最擅長使用拳腳攻擊的近身戰，當人物有成爲戰士的決心時，纔會變成此形態，掌司炎之戰士。",
      "attributes": "力量+3 耐力+3",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -80,7 +82,8 @@
      "attributes": "力量+4 耐力+4",
      "prerequisite": "掌控天馬姿態，青龍姿態，泰坦姿態。",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -101,7 +104,8 @@
      "attributes": "力量+6 耐力+6",
      "prerequisite": "掌控昇華天馬姿態，昇華青龍姿態，昇華泰坦姿態。",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -125,7 +129,8 @@
      "text": "空我劇中出現的最強最終形態，擁有四角與黑色的亞瑪達姆，古臨多文記載爲「黑之暗」「究極之暗帶來者」「淒厲的戰士」，「神聖之泉乾枯之時，淒厲的戰士如雷電之態現身，太陽被黑暗埋葬」",
      "attributes": "力量+8 耐力+8 智力+8",
      "priceDefault": null,
-     "effectivePrice": "S+8000"
+     "effectivePrice": "S+8000",
+     "priceSource": "原文"
     }
    ]
   },

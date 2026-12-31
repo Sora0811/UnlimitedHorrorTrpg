@@ -33,7 +33,8 @@
      "text": "人造魔導師\n\n通過科學與生物手段將被改造者的基因以人工方式向那些傳說中的大魔導士的基因進行變異，在某種程度上可以說是人工產生的變種人。這種改造會使人獲得魔法資質並對魔法產生極大的親和力，現時空管理局三巨頭之一的菲特・T・哈洛溫便是培養者之一。",
      "attributes": "智力+2，感知+1，耐力+2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -55,7 +56,8 @@
      "text": "戰鬥機人\n\n培養者在絕大多數受體出現排異反應而失敗，有天才之稱的斯卡利艾蒂嘗試利用魔科技將人體與機械融合而非簡單拼裝，戰鬥機人由此誕生。",
      "attributes": "智力+3，感知+2，耐力+3",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -77,7 +79,8 @@
      "text": "序列者\n\n由於戰鬥機人雖然獲得成功，卻需要投入大量的時間和精力才能完成一個，斯卡利艾蒂博士因而將目光轉向以功能特化爲目的的量產型，即爲序列者。",
      "attributes": "智力+4，耐力+4",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -95,7 +98,8 @@
      "text": "TYPE ZERO是斯卡利艾蒂研究的最初且最優秀的成果，也是序列者系列的理論依據，作爲魔科學的完全融合體，TYPE ZERO有極強的爆發力。",
      "attributes": "感知+4，智力+6，耐力+6",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     }
    ]
   },

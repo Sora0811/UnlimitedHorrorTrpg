@@ -23,7 +23,8 @@
      "special": null,
      "text": "前提： D 級內力\n\n你學會了最簡單的太極套路，在肉搏上提升一個等級，最高到 5 ，並獲得專業（拳法）\n\n你可以用敏捷作爲肉搏攻擊的調整值。\n\n在徒手戰鬥時，攻擊防禦上都獲得 +1 招式加值。",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -35,7 +36,8 @@
      "special": null,
      "text": "前提： C 級內力\n\n你的肉搏技能提升一個等級，最高到 6 。\n\n標準動作啓動， 1 點內力 / 分鐘，最低 5 點\n\n啓動時：\n\n徒手戰鬥時你的攻擊防禦都獲得 +3 招式加值，代替 D 級 +1 效果。\n\n你可以免費獲得一個 C 級太極拳技能。",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -47,7 +49,8 @@
      "special": null,
      "text": "前提： B 級內力\n\n你的肉搏技能提升一個等級，最高到 7\n\n標準動作啓動， 1 點內力 / 分鐘 , 最低 7 點\n\n啓動時：\n\n徒手戰鬥時你的攻擊防禦都獲得 +6 招式加值，代替 C 級 +3\n\n你可以免費獲得一個 B 級太極拳技能。",
      "priceDefault": null,
-     "effectivePrice": "B+3000"
+     "effectivePrice": "B+3000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -59,7 +62,8 @@
      "special": null,
      "text": "前提： A 級內力\n\n你的肉搏技能提升一個等級，最高到 8\n\n標準動作啓動， 1 點內力 / 分鐘，最低 9 點\n\n啓動時：\n\n徒手戰鬥時你的攻擊防禦都獲得 +9 招式加值，代替 B 級 +6\n\n你可以免費獲得一個 A 級太極拳技能。",
      "priceDefault": null,
-     "effectivePrice": "A+5000"
+     "effectivePrice": "A+5000",
+     "priceSource": "原文"
     }
    ]
   },

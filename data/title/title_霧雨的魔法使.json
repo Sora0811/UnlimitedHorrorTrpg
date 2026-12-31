@@ -16,7 +16,7 @@
     {
      "level": "D",
      "label": "",
-     "price": "D+1000",
+     "price": null,
      "pool": "魔力",
      "trees": [
       "開啓專有法術"
@@ -38,7 +38,8 @@
      "special": null,
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     }
    ]
   },

@@ -30,7 +30,8 @@
      "special": null,
      "text": "「首先發現對方的鶸點並狠狠一擊的人，常常是勝者。」",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -53,12 +54,13 @@
      "special": null,
      "text": "「時間對我來說過於迅速，如今收穫的是一無所知的空虛。」",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
      "label": "七曜魔法專家",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 B 級七曜魔法技能樹"
@@ -76,12 +78,13 @@
      "special": null,
      "text": "「掙扎吧，在熔岩的深淵裏！」",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "七曜魔法大師",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 A 級七曜魔法技能樹"
@@ -99,7 +102,8 @@
      "special": null,
      "text": "你身周常伴有許多精靈 / 妖精，你不會寂寞，喜歡聽她們談論各種各樣的事情，看她們進行各種各樣的舞蹈。爲此你在日常中似乎顯得孤僻，靜謐，不如此就較難注意到她們的行爲……",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     }
    ]
   },

@@ -33,7 +33,8 @@
      "text": "就龍族而言你還是剛出生在襁褓中的嬰兒,你稚嫩而又脆弱,羽翼也未豐滿.但是你卻擁有着強大的潛力,你的肉體更加強壯,精神更加堅定。",
      "attributes": "耐力+2 智力+2 風度+2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "少年龍改造",
@@ -59,7 +60,8 @@
      "text": "你慢慢的成長，並且擁有了龍族的基礎能力，你的身上開始展現少許的龍類特徵，這種特徵可能是身上長出鱗片，也有可能是瞳孔的形狀改變，或者髮色追隨着你受到改造的龍類顏色。這種特徵隨機出現，並且並不顯眼。",
      "attributes": "力量+1 耐力+3 智力+1 風度+1",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "成年龍改造",
@@ -85,7 +87,8 @@
      "text": "如今你成年了，強大而又勇敢。你身上的龍類特徵更爲明顯。",
      "attributes": "力量+1 耐力+4 智力+1 感知+1 風度+1",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "太古龍改造",
@@ -111,7 +114,8 @@
      "text": "你的力量越來越強，你終於成爲了太古龍族",
      "attributes": "力量+2 耐力+6 智力+2 風度+2",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "龍神改造",
@@ -137,7 +141,8 @@
      "text": "你的力量越來越強，你終於成爲了太古龍族",
      "attributes": "力量+4 耐力+8 智力+4 感知+4 風度+4",
      "priceDefault": null,
-     "effectivePrice": "S+8000"
+     "effectivePrice": "S+8000",
+     "priceSource": "原文"
     }
    ]
   },

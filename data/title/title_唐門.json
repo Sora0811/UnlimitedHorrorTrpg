@@ -40,7 +40,8 @@
      "text": "你現在懂得利用特殊的手法加快投擲的速度，玩弄毒藥對你來說輕而易舉，就連製毒也是。",
      "branch": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -64,7 +65,8 @@
      "text": "現在你的武器可以射入敵人最細微的破綻、攻擊敵人最脆弱的環節，同時你學會了唐門的解毒手法，畢竟用毒的人當然不能自己先中了毒，是吧？",
      "branch": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -88,7 +90,8 @@
      "text": "現在你的武器不是隨意地投擲，而是看準了目標。你學會唐門獨特的製毒手法，開始在自制的毒藥中加入唐門祕料。",
      "branch": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -112,7 +115,8 @@
      "text": "你的投擲技術已經出神入化，並且學會了如何無限循環地使用毒藥。",
      "branch": null,
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

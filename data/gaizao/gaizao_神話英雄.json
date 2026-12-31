@@ -37,7 +37,8 @@
      "text": "高貴的血脈在神話英雄體內流淌，令人一眼望去就能感到英雄的不凡氣度。",
      "attributes": "力量+2 耐力+2 決心+2",
      "priceDefault": null,
-     "effectivePrice": "D+ 5 00"
+     "effectivePrice": "D+ 5 00",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -63,7 +64,8 @@
      "text": "神話英雄的肉體以天地爲熔爐冶煉，如銅鑄鐵打，堅不可摧。",
      "attributes": "耐力+3 決心+3",
      "priceDefault": null,
-     "effectivePrice": "C+1 0 00"
+     "effectivePrice": "C+1 0 00",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -89,7 +91,8 @@
      "text": "神話英雄出生就可以掐死毒蛇，馴服白象。只有最兇悍暴躁的烈馬，才能配得上神話英雄騎乘；只有最威武的兵器，才能配得上神話英雄握持。",
      "attributes": "力量+3 感知+3",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -111,7 +114,8 @@
      "text": "神話英雄鮮衣怒馬，踏入不平人世，懲奸除惡，所向無敵。",
      "attributes": "力量+4 決心+4",
      "priceDefault": null,
-     "effectivePrice": "B+ 2 000"
+     "effectivePrice": "B+ 2 000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -137,7 +141,8 @@
      "text": "神話英雄但求在人生初始即無懼無畏，如此方能在人生結束時無悔無憾。",
      "attributes": "耐力+4 感知+4",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -159,7 +164,8 @@
      "text": "王中王，人上人，騎士之騎士，神話英雄無論面對何種境遇、走過何種人生，都將成爲出類拔萃的戰士、冠絕古今的勇者，概不例外。",
      "attributes": "力量+6 決心+6",
      "priceDefault": null,
-     "effectivePrice": "A+ 4 000"
+     "effectivePrice": "A+ 4 000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -185,7 +191,8 @@
      "text": "神話英雄無論走到哪裏都將成爲傳奇，帶來新的傳說。",
      "attributes": "耐力+6 感知+6",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -211,7 +218,8 @@
      "text": "話英雄的外表愈加威嚴高貴，肌肉筋骨宛如雕塑，皮膚光滑無瑕如金屬，無論善惡美醜，皆散發着攝人心魄的魅力，令人誓死追隨。",
      "attributes": "力量+8 決心+8 沉着+8",
      "priceDefault": null,
-     "effectivePrice": "S+ 8 000"
+     "effectivePrice": "S+ 8 000",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -237,7 +245,8 @@
      "text": "此時的神話英雄猶如神明一般，神明的威嚴在英雄身上展露無遺。",
      "attributes": "敏捷+8 耐力+8 感知+8",
      "priceDefault": null,
-     "effectivePrice": "S+8000"
+     "effectivePrice": "S+8000",
+     "priceSource": "原文"
     }
    ]
   },

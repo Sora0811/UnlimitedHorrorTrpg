@@ -45,7 +45,8 @@
      "text": "清晨初日的光輝籠罩着你。",
      "attributes": "敏捷 +1 ，耐力 +1 ，智力 +1 ，感知 +2 ，風度 +2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -67,7 +68,8 @@
      "text": "第一株小草輕輕的鑽出大地。",
      "attributes": "敏捷 +1 ，耐力 +1 ，智力 +1 ，感知 +2 ，風度 +3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -89,7 +91,8 @@
      "text": "陽光更加明媚，彷彿，彷彿你在接近最高的太陽。",
      "attributes": "敏捷 +1 ，耐力 +1 ，智力 +2 ，感知 +3 ，風度 +4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -115,7 +118,8 @@
      "text": "灑下的光輝如此強烈，彷彿耀日。",
      "attributes": "敏捷 +2 ，耐力 +2 ，智力 +2 ，感知 +4 ，風度 +6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

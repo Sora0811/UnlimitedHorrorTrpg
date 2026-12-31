@@ -40,7 +40,8 @@
      "special": "由於缺失屬性和技能樹，額外獲得3個特性",
      "text": "編號：12\n\n分類：移植\n\n位置：背\n\n實驗室在在你的後背上移植了六對漆黑的羽翼，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "眷族利爪移植",
@@ -61,7 +62,8 @@
      "special": "由於缺失屬性，技能樹和能量池，額外獲得4個特性",
      "text": "編號：12\n\n分類：移植\n\n位置：手\n\n實驗室在在你的手掌上移植了一對可以隨時彈出的利爪，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "風足魔紋",
@@ -82,7 +84,8 @@
      "special": "由於缺失屬性、技能樹以及能量池，額外獲得4個特性",
      "text": "編號：14\n\n分類：異化\n\n位置：足\n\n實驗室將你的腳掌取下泡在高濃度的液態風元素完成，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "臂風魔紋",
@@ -103,7 +106,8 @@
      "special": "由於缺失屬性和技能樹，額外獲得1個特性",
      "text": "編號：14\n\n分類：異化\n\n位置：手\n\n實驗室將在你的手掌以及手臂上篆刻風元素法陣而形成的魔紋，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "魔化眼眸",
@@ -137,7 +141,8 @@
      "text": "編號：15\n\n分類：異化\n\n位置：手\n\n實驗室以最爲急功近利斷送前途的方式將你的雙目異化完全刺激出了全部潛力，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "attributes": "感知+6",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "破曉",
@@ -158,7 +163,8 @@
      "special": "由於缺失屬性，技能樹和能量池，額外獲得3個特性",
      "text": "編號：16\n\n分類：特殊植入\n\n位置：手\n\n實驗室在你的手中植入了代號“破曉”的增幅器，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "變形肌膚",
@@ -179,7 +185,8 @@
      "special": "由於缺失屬性、能量池和技能樹，額外獲得4個特性",
      "text": "編號：17\n\n分類：特殊植入\n\n位置：頭部\n\n實驗室通過對你的頭部的改良令你獲得了自由改變容顏的能力，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "通明耳",
@@ -200,7 +207,8 @@
      "special": null,
      "text": "編號：3\n\n分類：異化\n\n位置：耳\n\n實驗室通過對你耳朵進行異化而達成的無漏身，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "priceDefault": null,
-     "effectivePrice": "500"
+     "effectivePrice": "500",
+     "priceSource": "原文"
     },
     {
      "level": "結締循環組織",
@@ -221,7 +229,8 @@
      "special": "由於缺失屬性和技能樹，額外獲得3個特性\n\n該改造位置雖然在內臟但不會與其他內臟改造衝突。",
      "text": "編號：17\n\n分類：異化\n\n位置：內臟\n\n實驗室通過特殊誘變與植入結合將你的內臟結構變爲三顆心臟，四顆腎，八顆肝，大幅度增強了你的生命力，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "附屬能量核心",
@@ -242,7 +251,8 @@
      "special": "由於缺失屬性、能量池和技能樹，額外獲得4個特性",
      "text": "編號：19\n\n分類：異化\n\n位置：肝臟\n\n實驗室通將你的肝臟通過特殊誘變賦予它儲存能量的效果，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "手術血液",
@@ -263,7 +273,8 @@
      "special": "由於缺失屬性，額外獲得2個特性",
      "text": "編號：20\n\n分類：異化\n\n位置：血液\n\n前提：具有血液的生物。\n\n實驗室通過特殊詛咒爲你的血液賦予了靈性，每一個紅細胞都視爲具有相當於專業外科醫生級別的醫術，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "降災",
@@ -284,7 +295,8 @@
      "special": "由於缺失屬性、能量池和技能樹，額外獲得4個特性",
      "text": "編號：21\n\n分類：特殊植入\n\n位置：腎臟\n\n實驗室通過將你的腎臟賦予了聚集災厄的力量，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "因果扭曲儀A型",
@@ -309,7 +321,8 @@
      "special": "由於缺失屬性和技能樹，額外獲得3個特性",
      "text": "編號：20\n\n分類：特殊植入\n\n位置：眼睛\n\n實驗室通過扭曲因果將勝利的結果先寫入未來再製造支撐勝利的因，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "因果扭曲儀B型",
@@ -334,7 +347,8 @@
      "special": "由於缺失屬性和技能樹，額外獲得3個特性",
      "text": "編號：14\n\n分類：特殊植入\n\n位置：眼睛\n\n實驗室通過扭曲因果將勝利的結果先寫入未來再製造支撐勝利的因，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "降神命運論",
@@ -355,7 +369,8 @@
      "special": "由於缺失屬性和技能樹，額外獲得3個特性",
      "text": "編號：12\n\n分類：特殊植入\n\n位置：胸口\n\n你的胸口的皮膚被一頁來自神虛・索托斯所書寫的命運論的書頁所覆蓋，上面呈現着每一件事成功的機會，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "priceDefault": null,
-     "effectivePrice": "S+8000"
+     "effectivePrice": "S+8000",
+     "priceSource": "原文"
     },
     {
      "level": "物質共振晶體",
@@ -376,7 +391,8 @@
      "special": "由於缺失屬性和技能樹，額外獲得3個特性",
      "text": "編號：21\n\n分類：特殊植入\n\n位置：心臟\n\n實驗室在你的心臟植入了一顆物質共振晶體，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "半陰影化",
@@ -397,7 +413,8 @@
      "special": "由於缺失屬性和技能樹，額外獲得2個特性",
      "text": "編號：12\n\n分類：異化\n\n位置：血液\n\n實驗室將你的全身血液誘變產生出陰影生物的特質，你的身體將有一般陷入陰影界中，相關實驗數據，通過能源核心上傳至實驗室記錄。",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "廢棄植入",
@@ -414,7 +431,8 @@
      "special": "由於缺失屬性，額外獲得2個特性\n\n若投出的結果沒有找到對應編號的改造，則視爲獲得的廢料完全無用，浪費本次購買。\n\nST有權以任何方式禁止本能力兌換。",
      "text": "編號：0\n\n分類：特殊\n\n位置：特殊\n\n你花費少量支線和獎勵點從實驗室的廢棄材料掏出器官進行植入，它可能是最頂級的S級廢棄物也有可能是無支線的植入物，我們管這項運動叫做賭狗的手術檯。",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     }
    ]
   },

@@ -35,7 +35,8 @@
      "text": "自由的控制、創造理想流體。",
      "attributes": "敏捷+4 風度+4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -57,7 +58,8 @@
      "text": null,
      "attributes": "敏捷+6 風度+6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

@@ -25,7 +25,8 @@
      "special": null,
      "text": "人物在進行強韌檢定時獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -37,7 +38,8 @@
      "special": null,
      "text": "人物的生命值增加 1 點，當本專長等級達到 4 級時再增加 1 點。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -49,7 +51,8 @@
      "special": null,
      "text": "人物不會因爲傷勢失去意識，在進行強韌檢定時額外獲得 1 個附加成功。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "4",
@@ -61,7 +64,8 @@
      "special": null,
      "text": "人物在爲毒素、藥物、疾病或創傷效果所帶來的不良狀態點數和固有不良狀態而進行對抗、豁免或移除它們時，人物的相關檢定獲得此專長等級/DP專長加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "5",
@@ -73,7 +77,8 @@
      "special": null,
      "text": "人物每 1 分鐘就可以移除 1 點衝擊傷害；每經過一次長休息，就可以使生命槽中 等同於耐力值的嚴重傷害轉爲完好。當人物不再有“完好”生命值，則人物在所有檢定上獲得 1DP 士氣加值。人物的生命值若恰好被惡性填滿也不會死亡，之後哪怕受到1點衝擊傷害也會死亡。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

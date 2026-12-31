@@ -21,7 +21,7 @@
     {
      "level": "D",
      "label": "浪客",
-     "price": "D+1000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 D 級拔刀師技能樹與專屬物品購買權"
@@ -43,12 +43,13 @@
      "special": "由於沒有能量池，額外獲得 1 個特性。",
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "劍豪",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 C 級拔刀師技能樹"
@@ -70,12 +71,13 @@
      "special": null,
      "text": "拔刀師擅長於通過冷靜地觀察來尋找出敵人的弱點，或者是攻擊軌跡的預測，又或者是極爲微小的破綻。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "劍聖",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 B 級拔刀師技能樹"
@@ -97,12 +99,13 @@
      "special": null,
      "text": "拔刀師的出手速度已經達到了心動即身動的境界。同時，正因爲居合的要義全在出鞘後的第一斬之上，所以不能隨意的發動攻擊，因此在進攻之前的防禦也是被拔刀師們所看重的。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "免許皆傳",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 A 級拔刀師技能樹"
@@ -124,7 +127,8 @@
      "special": null,
      "text": "拔刀師已經達到能夠利用拔刀的慣性完成連續的連斬的境界。",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     }
    ]
   },

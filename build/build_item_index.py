@@ -6,7 +6,7 @@
   python build/build_item_index.py <json>...      # 指定輸入（輸出仍為 data/index/items.json）
 
 卡片欄位：
-  id, name, kind, resource_id, parent_id, level, price, acquisition,
+  id, uid, name, kind, resource_id, parent_id, level, price, acquisition,
   prerequisite, summary, ref, anchor, extra, category
 
   - anchor：樣張頁內錨點（無則 None；reader 連結會接 #anchor）。
@@ -355,6 +355,10 @@ def main():
     for c in cards:
         seen[c['id']] = c
     cards = list(seen.values())
+    # 穩定識別：uid = resource_id#(anchor 或 id)。anchor（f-/k-/item-/a-/lv-/s-）不隨 level 等欄位修正而變；
+    # id 為人可讀 slug（特性卡的 id 含 level，level 修正時會改名），外部引用請用 anchor 或 uid。
+    for c in cards:
+        c['uid'] = f"{c['resource_id']}#{c['anchor'] or c['id']}"
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     io.open(OUT, 'w', encoding='utf-8').write(json.dumps(cards, ensure_ascii=False, indent=1))
     print('docs', len(docs), 'items', len(cards), '->', OUT)

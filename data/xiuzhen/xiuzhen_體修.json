@@ -42,7 +42,8 @@
      "special": "由於沒有能量池，額外獲得一個特性。",
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "原文"
     },
     {
      "level": "第二層",
@@ -64,7 +65,8 @@
      "text": null,
      "attributes": "力量+2、耐力+2（修行加值）",
      "priceDefault": null,
-     "effectivePrice": "18XP"
+     "effectivePrice": "18XP",
+     "priceSource": "原文"
     },
     {
      "level": "第三層",
@@ -95,7 +97,8 @@
      "special": null,
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "原文"
     },
     {
      "level": "第四層",
@@ -117,7 +120,8 @@
      "text": null,
      "attributes": "力量+3、耐力+3（修行加值）",
      "priceDefault": null,
-     "effectivePrice": "28XP"
+     "effectivePrice": "28XP",
+     "priceSource": "原文"
     },
     {
      "level": "第五層",
@@ -140,7 +144,8 @@
      "special": null,
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "B+2400"
+     "effectivePrice": "B+2400",
+     "priceSource": "原文"
     },
     {
      "level": "第六層",
@@ -166,7 +171,8 @@
      "text": null,
      "attributes": "力量+4、耐力+4（修行加值）",
      "priceDefault": null,
-     "effectivePrice": "54XP"
+     "effectivePrice": "54XP",
+     "priceSource": "原文"
     },
     {
      "level": "第七層",
@@ -193,7 +199,8 @@
      "special": null,
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "A+4800"
+     "effectivePrice": "A+4800",
+     "priceSource": "原文"
     },
     {
      "level": "第八層",
@@ -219,7 +226,8 @@
      "text": null,
      "attributes": "力量+6、耐力+6（修行加值）",
      "priceDefault": null,
-     "effectivePrice": "88XP"
+     "effectivePrice": "88XP",
+     "priceSource": "原文"
     },
     {
      "level": "第九層",
@@ -246,7 +254,8 @@
      "special": null,
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "S+9600"
+     "effectivePrice": "S+9600",
+     "priceSource": "原文"
     }
    ]
   },

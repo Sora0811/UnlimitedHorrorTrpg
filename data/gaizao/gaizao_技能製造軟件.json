@@ -48,7 +48,8 @@
      "special": "由於沒有能量池和分數翻倍，額外獲得2個特性。",
      "text": "你從主神處購買了AP改造，你獲得了一臺搭載了AP程序的虛擬機，AP程序運載後會開始掃描周圍的環境，你的身體結構優先被掃描，掃描完成後你的身體結構會在三維建模重組後呈現在AP程序的內置界面上，你的生理參數詳情也會在分析完成後呈現出來，之後你便可以通過AP程序在你身體的某個部位生成你通過AP程序製造的武器，例如Handsonic；亦或是直接對你自身的生理參數進行調整，例如Overdrive。",
      "priceDefault": null,
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -76,7 +77,8 @@
      "special": "由於分數翻倍，額外獲得1個特性。",
      "text": "購買了這個級別的AP改造之後，你的身體進行了真正意義上的改造，儘管外觀和構造依然和人類沒有什麼差異，但是在你受傷時，你的身體會以肉眼可見的速度開始被修復，這是Distortion的一部分功能。",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -104,7 +106,8 @@
      "special": "由於分數翻倍，額外獲得1個特性。",
      "text": "現在你對AP的理解和應用更近一步，天使能做到的事你基本也能做到了，你不再需要沿用天使已經編寫好的Guard Skill技能樹，你可以開始通過AP自行研發你的專屬技能，也可以使用AP來影響你一定範圍內的環境對自己進行保護。",
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -132,7 +135,8 @@
      "special": "由於分數翻倍，額外獲得1個特性。",
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

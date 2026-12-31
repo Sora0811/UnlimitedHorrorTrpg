@@ -41,7 +41,8 @@
      "text": "你選擇 束縛自己的雙翼並擁抱了人性，還將自己的痛苦和怨恨施加給那些失信和墮落之人。",
      "attributes": "智力+3，耐力+3",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -69,7 +70,8 @@
      "text": "現在，你的背後伸出潔白的四翼，你飛翔在天空，距離神界更近一步。",
      "attributes": "智力+4，耐力+4",
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -95,7 +97,8 @@
      "text": null,
      "attributes": "智力+6，耐力+6",
      "priceDefault": null,
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

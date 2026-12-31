@@ -16,7 +16,7 @@
     {
      "level": "D",
      "label": "第 1 級",
-     "price": "D+1000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -36,12 +36,13 @@
      "special": null,
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "第 2 級",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -53,12 +54,13 @@
      "special": null,
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "第 3 級",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -70,12 +72,13 @@
      "special": null,
      "text": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "第 4 級",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -87,12 +90,13 @@
      "special": null,
      "text": null,
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
      "label": "第 5 級",
-     "price": "S+16000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -104,7 +108,8 @@
      "special": null,
      "text": null,
      "priceDefault": "S+16000",
-     "effectivePrice": "S+16000"
+     "effectivePrice": "S+16000",
+     "priceSource": "規則預設"
     }
    ]
   },

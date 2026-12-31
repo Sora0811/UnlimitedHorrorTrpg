@@ -49,7 +49,8 @@
      "text": "星際陸戰隊是全能的戰士。與那些胡亂砍殺的蠻人以及那些只敢在放冷槍的懦夫不同，星際陸戰隊同時精通遠程射擊與貼身搏鬥，會利用槍械的火力削弱敵人，然後在面對面的戰鬥中憑藉強大的力量與驚人的戰技毀滅對手。",
      "attributes": "力量 +1 ，敏捷 +1 ，耐力 +1. 感知 +1",
      "priceDefault": null,
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -80,7 +81,8 @@
      "attributes": "力量 +2 敏捷 +1 耐力 +2 感知 +1",
      "branch": "血天使",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -111,7 +113,8 @@
      "attributes": "力量 +2 敏捷 +1 耐力 +2 感知 +1",
      "branch": "黑暗聖殿武士",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -138,7 +141,8 @@
      "attributes": "力量 +2 敏捷 +1 耐力 +2 感知 +1",
      "branch": "太空野狼",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -169,7 +173,8 @@
      "attributes": "力量 +3 敏捷 +2 耐力 +2 決心 +1",
      "branch": "血天使",
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -200,7 +205,8 @@
      "attributes": "力量 +3 敏捷 +1 耐力 +3 決心 +1",
      "branch": "黑暗聖殿武士",
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -227,7 +233,8 @@
      "attributes": "力量 +2 敏捷 +1 耐力 +3 感知 +1 決心 +1",
      "branch": "太空野狼",
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -250,7 +257,8 @@
      "attributes": "力量 +2 敏捷 +1 耐力 +2 決心 +2 沉着 +1",
      "branch": "灰騎士",
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -281,7 +289,8 @@
      "attributes": "力量 +4 敏捷 +2 耐力 +4 決心 +2",
      "branch": "血天使",
      "priceDefault": null,
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -312,7 +321,8 @@
      "attributes": "力量 +4 敏捷 +2 耐力 +4 決心 +2",
      "branch": "黑暗聖殿武士",
      "priceDefault": null,
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -343,7 +353,8 @@
      "attributes": "力量 +3 敏捷 +2 耐力 +4 感知 +2 決心 +1",
      "branch": "太空野狼",
      "priceDefault": null,
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -374,7 +385,8 @@
      "attributes": "力量 +3 敏捷 +1 耐力 +2 決心 +3 沉着 +3",
      "branch": "灰騎士",
      "priceDefault": null,
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

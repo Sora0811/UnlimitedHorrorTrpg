@@ -30,7 +30,8 @@
      "special": null,
      "text": "人物進行遠程槍械攻擊檢定時獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -42,7 +43,8 @@
      "special": null,
      "text": "人物使用的霰彈槍視爲具有【爆矢】特性。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -54,7 +56,8 @@
      "special": null,
      "text": "若人物以霰彈槍對距離自身不超過 5 米的單位進行遠程槍械攻擊時，受到傷害的目標必須進行一次 力量 + 運動（平衡感）或是敏捷 + 運動（平衡感）檢定 ， DC 爲目標受到的傷害值，對方每有 1 點體積，則 +1DP無名 加值 。若目標檢定未通過，則人物可以選擇將其擊倒或是擊退等同於差值的米數，若目標在被擊退中途撞到障礙物，則承受剩餘米數的鈍擊衝擊傷害。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "4",
@@ -66,7 +69,8 @@
      "special": null,
      "text": "若人物以霰彈槍對距離自身不超過 5 米的單位進行遠程槍械攻擊時，在此次射擊中人物的霰彈槍視爲具有【眩暈】特性，並且提升 2 點【破甲】。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "5",
@@ -78,7 +82,8 @@
      "special": null,
      "text": "人物可以消耗一個標準動作並支付 1 點意志力，之後進行一次遠程槍械攻擊，該次攻擊還會造成等同於該次檢定成功數的流血點數，目標以強韌豁免。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

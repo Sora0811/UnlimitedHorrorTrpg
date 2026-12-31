@@ -30,7 +30,8 @@
      "special": null,
      "text": "人物可以忽略每專長等級*2的由“重武器”特性帶來的器械減值，若將器械減值減少至於0，則每剩餘2點，人物的攻擊檢定獲得1DP專長加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -42,7 +43,8 @@
      "special": null,
      "text": "在計算炮擊範圍重合區域的傷害時，該區域內的目標所受的傷害額外提升 1點 。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -54,7 +56,8 @@
      "special": null,
      "text": "人物進行炮擊時，可以選擇最多等同於自身槍械技能值 *1 個目標，使其免受人物的炮擊所影響； 同時，人物進行炮擊時，武器傷害提升 1點 。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "4",
@@ -66,7 +69,8 @@
      "special": null,
      "text": "當人物進行炮擊時，其炮擊的範圍視爲自然本質的困難地形。受影響的敵人可以選擇忽視此困難地形，若如此做，則對方在該困難地形內的所有反射檢定成功數減半。\n\n此外，人物炮擊 的影響範圍翻倍；受到人物炮擊影響的目標在以反射檢定豁免人物炮擊造成的傷害時，其在反射檢定上承受等同於本專長等級由自然環境帶來的環境減值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "5",
@@ -78,7 +82,8 @@
      "special": null,
      "text": "當人物進行炮擊時，武器傷害再提升等同於人物槍械技能的一半的數值。若在進行炮擊時支付 1 點意志力，則人物還可以使武器傷害再提升等同於自身傳奇力量或傳奇敏捷數（取高）的數值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

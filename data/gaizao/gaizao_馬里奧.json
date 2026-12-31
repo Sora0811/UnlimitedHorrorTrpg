@@ -33,7 +33,8 @@
      "special": "不提供屬性值，額外獲得2個特性；有沒有能量池和技能樹，額外獲得2個特性。",
      "text": "你現在只差一頂紅帽子，一把大鬍子，一件工裝以及一條紅吊帶褲。",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "special": "不提供屬性值，額外獲得兩個特性；由於沒有技能樹，額外獲得1個特性。",
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     }
    ]
   },

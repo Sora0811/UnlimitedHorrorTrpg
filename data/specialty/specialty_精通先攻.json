@@ -25,7 +25,8 @@
      "special": null,
      "text": "人物的先攻值提升等同於專長等級 *1 點。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -37,7 +38,8 @@
      "special": null,
      "text": "當其他單位的先攻權與你相同時，則由你先行動，若對方擁有相同或類似的能力，則依舊參照先攻規則判定行動順序。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -49,7 +51,8 @@
      "special": null,
      "text": "人物的先攻值再提升 2 點，同時人物的基礎防禦提升 3 點。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

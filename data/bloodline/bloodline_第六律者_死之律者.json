@@ -37,7 +37,8 @@
      "text": "擁有加速生物細胞凋亡的力量。",
      "attributes": "耐力+4 風度+4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -63,7 +64,8 @@
      "text": "象徵靜謐的死亡，能力是創生和凋零。",
      "attributes": "耐力+6 風度+6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

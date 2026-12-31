@@ -38,7 +38,8 @@
      "special": "由於沒有能量池，額外獲得1個特性。",
      "text": "頭可斷，髮型不能亂！",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -65,7 +66,8 @@
      "special": null,
      "text": "你的彈夾中的最後一發子彈總是能起到意想不到的效果，即使之前被你命中N槍依舊活蹦亂跳的boss，在中了這一槍之後也會被打得飆血。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     }
    ]
   },

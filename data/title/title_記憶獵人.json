@@ -16,7 +16,7 @@
     {
      "level": "D",
      "label": "",
-     "price": "D+1000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -32,12 +32,13 @@
      "special": null,
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -53,7 +54,8 @@
      "special": null,
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -74,7 +76,8 @@
      "special": null,
      "text": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     }
    ]
   },
@@ -121,7 +124,7 @@
      "name": "記憶超載",
      "level": "B",
      "rank": "無",
-     "text": "每當你“使用記憶手套”的手進行肉搏攻擊並對目標造成傷害的時候，你可以選擇減少任意數量的傷害，改爲對減少敵人等量的意志。每輪可造成的最高上限爲當前稱號等級 x2 。\n\n---",
+     "text": "每當你“使用記憶手套”的手進行肉搏攻擊並對目標造成傷害的時候，你可以選擇減少任意數量的傷害，改爲對減少敵人等量的意志。每輪可造成的最高上限爲當前稱號等級 x2 。",
      "ref": "p19、p22"
     }
    ]

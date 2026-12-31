@@ -39,7 +39,8 @@
      "text": "對於血肉的渴望並非來自你的惡劣靈魂，而是來自你的血液。",
      "attributes": "敏捷 +2 ，感知 +1 ，決心 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -71,7 +72,8 @@
      "text": null,
      "attributes": "敏捷 +3 ，感知 +2 ，決心 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -95,7 +97,8 @@
      "text": null,
      "attributes": "敏捷 +4 ，感知 +2 ，決心 +2",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -123,7 +126,8 @@
      "text": null,
      "attributes": "敏捷 +6 ，感知 +3 ，風度 +3",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

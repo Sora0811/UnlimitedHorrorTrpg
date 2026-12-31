@@ -30,7 +30,8 @@
      "special": null,
      "text": "“一個只會揮舞重劍的傢伙，只是一個莽夫！懂得利用厚大的重劍進行堅如盤石般的防禦，纔是真正的重劍劍客！”\n\n當你雙手持握一把武器分類包含“重劍”在內的近戰白刃武器時，該武器獲得【格擋】特性，若其已具備【格擋】特性，則該武器體積視作比原本要高等同於本專長等級*1點。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -42,7 +43,8 @@
      "special": null,
      "text": "“砰！”地面倏然留下一個大坑，人影已經彈出五米之外的空地，將面前的敵人砸成肉泥！一個踏步，就能快速的彈出數米之外，以達到衝鋒的效果！\n\n你能夠以一個標準動作進行衝鋒攻擊，但以此法進行的衝鋒距離至多爲你基礎移動速度的一半。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -54,7 +56,8 @@
      "special": null,
      "text": "“前進！前進！再前進！揮砍！揮砍！再揮砍！”你的衝鋒猶如千軍萬馬一般，無人可擋！\n\n當你進行衝鋒攻擊時，你可以使用白刃技能代替運動技能進行闖越，若你在該次闖越對抗中勝出，還會對目標造成差值的物理嚴重傷害。此外，在計算由衝鋒攻擊帶來的增強加值上限時，你的力量視作比原本要高本專長等級+1點。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "4",
@@ -66,7 +69,8 @@
      "special": null,
      "text": "“沒有鋒利的劍刃，只有千鈞的重量，這就是重劍！”\n\n重劍無鋒，大巧不工，這是一種與返璞歸真一樣的境界，沒有鋒利的劍刃，可是卻有厚重的本身。\n\n當你雙手持握一把武器分類包含“重劍”在內的近戰白刃武器時，該武器獲得【威猛】特性，若該武器已具備【威猛】特性，則改爲在使用其進行攻擊時可以無視目標防禦上總計不超過該武器體積值*1點基礎防禦、閃避加值與格擋加值，優先無視哪一項加值由你決定。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "5",
@@ -78,7 +82,8 @@
      "special": null,
      "text": "“喝！”爆喝一聲，配合上重劍帶起的呼嘯劍風，讓所有人都爲此而驚恐！\n\n當你進行近戰白刃攻擊時，你可以額外支付1點意志力，之後該次攻擊會對你觸及範圍內所有單位造成等同於你該次攻擊傷害值的恐懼點數，受影響的單位以意志豁免，這是一個B級影響心靈的效果以及基於聲音施展的能力。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

@@ -39,7 +39,8 @@
      "text": "他發誓在抵達旅程重點之前絕不停息。他不知道自己的預言如此準確。",
      "attributes": "耐力+2，決心+2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "text": "回到生者世界的道路崎嶇而漫長，遊魂未必曉得自己會嚇到所愛之人。",
      "attributes": "耐力+3，決心+3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -85,7 +87,8 @@
      "text": "我願與你們爲伍，好讓你們不至於與我爲伍。",
      "attributes": "耐力+4，決心+4，沉着+3",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -109,7 +112,8 @@
      "text": "不是所有英雄都披甲而亡。",
      "attributes": "耐力+6，決心+6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -133,7 +137,8 @@
      "text": "一切都已塵埃落定，當初爲什麼要留下來呢，我已經快忘記了。。",
      "attributes": "耐力+8，決心+8，沉着+8",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

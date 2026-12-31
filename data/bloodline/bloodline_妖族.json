@@ -39,7 +39,8 @@
      "text": "你所修行的是聯邦所千錘百煉的最基本的化形功法，所得的法力僅僅足夠你化成人形而再無神通。",
      "attributes": "耐力+2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "text": "你吞吐日精月華，暗中修持積累法力。",
      "attributes": "耐力+3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -83,7 +85,8 @@
      "text": "你是真正的妖族",
      "attributes": "耐力+4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -103,7 +106,8 @@
      "text": "你是這妖族中的王者。",
      "attributes": "耐力+6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

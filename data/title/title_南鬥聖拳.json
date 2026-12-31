@@ -34,7 +34,8 @@
      "special": null,
      "text": "你開始專業修行南鬥最強六（五）派中的一支。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -57,7 +58,8 @@
      "special": null,
      "text": "修行小成。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -80,7 +82,8 @@
      "special": null,
      "text": "流派大師。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -107,7 +110,8 @@
      "special": null,
      "text": "你的本命星在閃耀，這一切都是宿命的安排。",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

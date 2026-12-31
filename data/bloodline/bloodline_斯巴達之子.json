@@ -43,7 +43,8 @@
      "text": "身爲斯巴達之子即使角色的父親拯救了人界，但他惡魔的身份同樣不被人忽視即使只是繼承了他們血脈的角色。",
      "attributes": "耐力+2，決心+2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -71,7 +72,8 @@
      "text": "角色體內的血統開始往深處挖掘了，血脈的力量給角色帶來了更強大的身軀與一種與生俱來的血脈能力同時角色可以暫時性的挖掘自己黑暗一方的力量從而展現角色父輩那強大的力量。",
      "attributes": "耐力+3，決心+3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -95,7 +97,8 @@
      "text": null,
      "attributes": "耐力+4，決心+4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -119,7 +122,8 @@
      "text": null,
      "attributes": "耐力+6 決心+6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -143,7 +147,8 @@
      "text": null,
      "attributes": "耐力+8，決心+8，沉着+8",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "原文"
     }
    ]
   },

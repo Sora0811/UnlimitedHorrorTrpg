@@ -43,7 +43,8 @@
      "special": "由於沒有能量池，額外獲得 1 個特性。",
      "text": "每當被捲入肉搏戰時，槍械師們總會用貿然衝向自己的笨蛋給觀衆們上一堂生動的實驗課：六千五百磅重的火炮砸在人身上的威力絕不比一把刺刀差。這只是許多槍械師拔出武器時的習慣動作，但是經常被認爲是一種惡毒的攻擊。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -66,7 +67,8 @@
      "special": "無。",
      "text": "要塞不僅意味着最強的防禦力，還意味着最強勁的火力。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     }
    ]
   },

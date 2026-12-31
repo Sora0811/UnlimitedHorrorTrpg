@@ -21,7 +21,7 @@
     {
      "level": "D",
      "label": "魔術師學徒",
-     "price": "D+1000",
+     "price": null,
      "pool": "魔力池",
      "trees": [],
      "traits": [
@@ -41,12 +41,13 @@
      "special": "無技能樹，額外獲得一個特性",
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "魔術師",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 C 級時間魔術技能樹"
@@ -64,12 +65,13 @@
      "special": null,
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "魔術師範",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 B 級時間魔術技能樹"
@@ -87,12 +89,13 @@
      "special": null,
      "text": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "奇術師",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 A 級時間魔術技能樹"
@@ -110,7 +113,8 @@
      "special": null,
      "text": null,
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     }
    ]
   },

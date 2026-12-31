@@ -37,7 +37,8 @@
      "text": "你失去了除了去頭部的其他一切肢體",
      "attributes": "沉着+2、決心+2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -55,7 +56,8 @@
      "text": "只有怨恨的你，也就只需憑藉怨恨去討取一個公道",
      "attributes": "沉着+3、決心+3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -77,7 +79,8 @@
      "text": "你再陰暗處詛咒着，所有可以享受生者樂趣的存在",
      "attributes": "感知+3、沉着+4、決心+4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -103,7 +106,8 @@
      "text": "你再陰暗處詛咒着，所有可以享受生者樂趣的存在",
      "attributes": "沉着+6、決心+6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

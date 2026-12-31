@@ -47,7 +47,8 @@
      "text": "融合已經開始，你勉強維持住了人類的形狀，不過你也失去了部分你作爲人類以及史萊姆本來具有的能力。",
      "attributes": "力量 +1 ，耐力 +2 ，風度 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -79,7 +80,8 @@
      "text": "經過劇烈的蛻變，你和正常的人類已經沒有什麼區別了，原本的各種生理特徵也開始逐漸恢復。",
      "attributes": "力量 +2 ，耐力 +2 ，決心 +1 ，風度 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -111,7 +113,8 @@
      "text": "你已經來到了一般史萊姆的高級形態。",
      "attributes": "力量 +2 ，耐力 +3 ，決心 +1 ，風度 +2",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -143,7 +146,8 @@
      "text": "你已經是獨當一面的史萊姆女王了，但是成爲魔物之王還是保持人類的生活方式依舊取決於你。",
      "attributes": "力量 +3 ，耐力 +4 ，決心 +2 ，風度 +3",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

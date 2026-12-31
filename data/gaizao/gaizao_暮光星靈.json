@@ -37,7 +37,8 @@
      "text": "當你陷入窘境，若你面前出現一些能夠幫你脫離窘境的道具和一個看起來很好玩的玩具時，你會選擇哪種？",
      "attributes": "感知+2，風度+2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "text": "你已經超然神化，你得到了更多的力量。",
      "attributes": "感知+3，風度+3",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -83,7 +85,8 @@
      "text": "你遨遊在宇宙之中，懂得了更多，但你的心智年齡仍舊如同小孩一般。",
      "attributes": "感知+4，風度+4",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -109,7 +112,8 @@
      "text": "經過詭術之神，或者說是暮光星靈的引導，你已經能熟練的展控操控星辰、操控能量、改變重力、操控空間的力量。",
      "attributes": "感知+6，風度+6",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     }
    ]
   },

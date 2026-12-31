@@ -33,7 +33,8 @@
      "text": "你要這智力有何用\n\n故事裏的龍套總是懵懵懂懂的在主角的說服下忽略了明顯的漏洞，但至少這樣可以活得更長不是麼",
      "attributes": "感知+2、操控+2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -55,7 +56,8 @@
      "text": "理性蒸發\n\n洗白的反派，在故事裏爲主角擋下致命的一擊不是最王道的發展嘛，至於你是不是自願洗白的誰管你啦。",
      "attributes": "感知+3、操控+3",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -77,7 +79,8 @@
      "text": "主角魅力\n\n現在退去還來得及，三十年河東三十年河西，你知道的，如果讓我真的說出來，九天十地沒人救得了你",
      "attributes": "感知+4、操控+4",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -103,7 +106,8 @@
      "text": "真・主角光環\n\n你眼中閃過異彩，明明只是第一次見面，卻爲何覺得如此心動",
      "attributes": "感知+6、操控+6",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     }
    ]
   },

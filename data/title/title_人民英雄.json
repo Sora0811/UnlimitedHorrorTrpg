@@ -21,7 +21,7 @@
     {
      "level": "D",
      "label": "",
-     "price": "D+1000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 D 級人民英雄技能樹"
@@ -43,12 +43,13 @@
      "special": "由於沒有能量池，額外獲得 1 個特性",
      "text": "每一個馬克思主義者，都是一個唯物主義者，而每一個唯物主義者，內心與常人對於世界的看法總是不同的，在唯物主義者眼中，眼中的一切只要是確實存在的，那就是可以解析的，哪怕目前不能解析，也只是因爲技術水平沒有到達可以的程度。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 C 級人民英雄技能樹"
@@ -70,12 +71,13 @@
      "special": null,
      "text": "力拔山兮氣蓋世，時不利兮騅不逝。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 B 級人民英雄技能樹"
@@ -93,7 +95,8 @@
      "special": null,
      "text": "我追尋的，是名爲理想的彼方，在此之前，我不能倒下",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -121,7 +124,8 @@
      "special": null,
      "text": "你獲得一片破舊的紅旗和一個兩米長的杆子用來綁紅旗，這個旗幟和杆子可以用來組合成一個武器――紅旗 .",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

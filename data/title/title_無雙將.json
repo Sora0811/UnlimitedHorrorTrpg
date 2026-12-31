@@ -16,7 +16,7 @@
     {
      "level": "D",
      "label": "歷戰勇士",
-     "price": "D+1000",
+     "price": null,
      "pool": "無雙值",
      "trees": [
       "開啓 D 級無雙將技能樹"
@@ -30,12 +30,13 @@
      "special": null,
      "text": "當無雙將的無雙值達到上限時，他就可以選擇發動無雙將的基本奧義――無雙亂舞。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "一騎當千",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 C 級無雙將技能樹"
@@ -53,12 +54,13 @@
      "special": null,
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "絕世名將",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 B 級無雙將技能樹"
@@ -76,12 +78,13 @@
      "special": null,
      "text": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "天下無雙",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 A 級無雙將技能樹"
@@ -103,7 +106,8 @@
      "special": null,
      "text": null,
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     }
    ]
   },

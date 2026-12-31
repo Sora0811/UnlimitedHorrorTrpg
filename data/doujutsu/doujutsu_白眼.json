@@ -37,7 +37,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "你的視力範圍和動態視力都獲得了增強，程度大約爲可以看見鴿子撲翼全過程的水準",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -54,7 +55,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "你的動態視力再度增強，程度大約可以看清蜂鳥撲翼的每個動作。",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -71,7 +73,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "你的動態視力現在增強到能看清子彈的軌跡，",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -92,7 +95,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "你的白眼抵達了進化的終點――轉生眼。",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

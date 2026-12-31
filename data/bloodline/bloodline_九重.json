@@ -33,7 +33,8 @@
      "text": "九重的血使你擁有比常人更高的智慧並且對機械有一定的認知和操控，並擁有一定程度貓族的迅捷與感知",
      "attributes": "敏捷 +2 ，智力 +2 ，感知 +2 ，決心 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -51,7 +52,8 @@
      "text": "你對機械的狂熱讓你並不滿足於只是操作機械，你更希望你可以製造它，你對自身血統更進一步發掘了潛力。",
      "attributes": "敏捷 +2 ，智力 +2 ，感知 +2 ，",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -73,7 +75,8 @@
      "text": "現在的你已經做好製造機器的準備了，你的智力讓你可以很快的想出辦法來解決代替你所沒有的相關知識。",
      "attributes": "敏捷 +3 ，智力 +3 ，感知 +2 ，",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     }
    ]
   },

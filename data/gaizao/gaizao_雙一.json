@@ -35,7 +35,8 @@
      "text": "蠟燭與釘子，象徵神祕的器械他帶給你力量",
      "attributes": "決心+2，沉着+2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "text": "蠟燭與釘子，象徵神祕的器械他帶給你力量",
      "attributes": "決心+3 ， 沉着+3",
      "priceDefault": null,
-     "effectivePrice": "C+ 1 000"
+     "effectivePrice": "C+ 1 000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -81,7 +83,8 @@
      "text": "蠟燭與釘子，象徵神祕的器械他帶給你力量",
      "attributes": "決心+4 ， 沉着+4",
      "priceDefault": null,
-     "effectivePrice": "B+ 2 000"
+     "effectivePrice": "B+ 2 000",
+     "priceSource": "原文"
     }
    ]
   },

@@ -34,7 +34,8 @@
      "text": "在這個等級，對於你能夠理解其死亡的事物，你可以看到像塗鴉般縱橫交錯的線在事物的表面上浮現，他代表着「容易將對象分割破壞的線」。在這個階段，你只能模糊的看到目標的死線，概念不存在分割，只有存在或消亡兩象，因此這個等級無法消滅概念。",
      "note": "能量池：無",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -51,7 +52,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "通過對於“線”的瞭解，你慢慢明白了“點”的存在。",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -68,7 +70,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "在這個等級，你已經開始瞭解了“點”的意義。",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -85,7 +88,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "死點表示「事物的死」。在這個等級，對於你能夠理解其死亡的事物，對於你能夠理解其死亡的事物，你可以看到事物的死點，甚至包括概念。",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -102,7 +106,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "你現在可以完全理解死點的意義，並引導目標之死。",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

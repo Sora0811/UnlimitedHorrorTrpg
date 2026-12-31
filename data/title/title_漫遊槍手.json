@@ -51,7 +51,8 @@
      "special": "由於沒有能量池，額外獲得1個特性。",
      "text": "槍是好兄弟，不僅能用來殺人，也能用來保護自己。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -74,7 +75,8 @@
      "special": null,
      "text": "漫遊槍手最擅長的，就是在移動中將子彈送進對手的心臟。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -101,7 +103,8 @@
      "special": null,
      "text": "他的雙手瞬間在臉的前方交叉，乍看以爲是要阻擋來自前方的攻擊，但實際上並非如此。他右手的槍朝左邊，左手的槍朝右邊瞄準。兩把槍同時噴出火花。幾顆空彈殼彈了出來，不過左右兩邊的怪物在彈殼還沒落地以前就消失不見。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -120,7 +123,8 @@
      "special": null,
      "text": "對於漫遊槍手來說，用不華麗的方式幹掉敵人簡直是一種恥辱。",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

@@ -25,7 +25,8 @@
      "special": null,
      "text": "眼疾手快，一擊得手。\n\n人物在肉搏（擒抱）技能相關檢定上獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -37,7 +38,8 @@
      "special": null,
      "text": "來個熱情的擁抱如何？\n\n在擒抱對抗中，人物的體積視作比自身原本的體積要高等同於本專長等級 *1 點。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "3",
@@ -49,7 +51,8 @@
      "special": null,
      "text": "知道麼，要讓人不能動彈其實很簡單。\n\n當人物試圖對目標進行壓制時，目標的力量值視爲比其原本的力量值要低等同於此專長等級的數值，如果目標的力量值因此被視作降低到 0 或以下，那麼目標無法針對該次壓制進行對抗。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "4",
@@ -61,7 +64,8 @@
      "special": null,
      "text": "如果不能呼吸，再強的力量也用不出來。\n\n如果人物成功壓制目標，則被人物壓制的目標一切基於語言發動的能力皆自動失敗，包括但不限於諾恩之歌、含有語言成份的法術等，正在維持的能力也會強制結束效果，但已經啓動且不需要主動維持的效果不會受到影響；此外，被人物壓制的目標會進入“窒息”狀態，持續至目標擺脫壓制。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "5",
@@ -73,7 +77,8 @@
      "special": null,
      "text": "分筋矬骨手！\n\n當人物在擒抱狀態下攻擊被自身擒抱的目標時，人物還可以對目標的四肢造成等同於該次攻擊傷害值的肢體妨害點數，可以疊加，目標以強韌豁免。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

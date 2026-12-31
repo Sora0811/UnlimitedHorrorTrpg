@@ -30,7 +30,8 @@
      "attributes": "智力+2 決心+1 沉着+1",
      "note": "能量池：無",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -48,7 +49,8 @@
      "text": "瞳術啓動後，你的計算能力、思維速度、洞察力大幅度的獲得提高。",
      "attributes": "智力+3 感知+1 決心+1 沉着+1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -66,7 +68,8 @@
      "text": "無",
      "attributes": "智力+4 決心+2 沉着+2",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -84,7 +87,8 @@
      "text": "你的思考不再受到任何感情因素的影響，若犧牲一人可拯救十人的話，你會毫不猶豫的犧牲那個人，即使那人是你的至愛。",
      "attributes": "智力+6 感知+2 決心+2 沉着+2",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

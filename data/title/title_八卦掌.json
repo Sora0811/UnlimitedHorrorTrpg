@@ -21,7 +21,7 @@
     {
      "level": "C",
      "label": "八卦掌總綱",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓八卦掌技能樹"
@@ -43,7 +43,8 @@
      "special": null,
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     }
    ]
   },

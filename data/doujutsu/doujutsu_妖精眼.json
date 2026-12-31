@@ -33,7 +33,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性。",
      "text": "你的眼睛現在可以初步看穿咒力流動的軌跡。",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -50,7 +51,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性。",
      "text": "你的眼睛現在可以大體上看穿咒力的流動，並對此做出最恰當的反應，甚至是通過截斷法術中咒力的流動來終止法術的運行。",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -67,7 +69,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性。",
      "text": "任何的法術在你的眼中都被還原成了最原始的咒力流動，並且可以直接看穿超自然生物的內心活動。",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

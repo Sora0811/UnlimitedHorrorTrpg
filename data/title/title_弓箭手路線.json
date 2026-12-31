@@ -16,7 +16,7 @@
     {
      "level": "C",
      "label": "弓箭手訓練",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓弓箭手技能樹"
@@ -38,7 +38,8 @@
      "special": null,
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     }
    ]
   },

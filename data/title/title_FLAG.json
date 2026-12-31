@@ -28,7 +28,8 @@
      "special": "每次劇情世界可攜帶 2 個模因。\n\nFLAG 產生的影響在數值部分獲得的加值上限爲 4.\n\n贈送 2 個模因",
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -40,7 +41,8 @@
      "special": "每次劇情世界可攜帶 4 個模因。\n\nFLAG 產生的影響在數值部分的加值上限爲 8.\n\n再贈送 2 個模因。",
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -52,7 +54,8 @@
      "special": "每次劇情世界可攜帶 6 個模因。\n\nFLAG 產生的影響在數值部分的加值上限爲 12.\n\n再贈送 2 個模因。",
      "text": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -64,7 +67,8 @@
      "special": "每次劇情世界可攜帶 8 個模因。\n\nFLAG 產生的影響在數值部分的加值上限爲 16.\n\n再贈送 2 個模因。",
      "text": null,
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

@@ -23,7 +23,8 @@
      "special": null,
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -35,7 +36,8 @@
      "special": null,
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000+5XP"
+     "effectivePrice": "C+2000+5XP",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -47,7 +49,8 @@
      "special": null,
      "text": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000+10XP"
+     "effectivePrice": "B+4000+10XP",
+     "priceSource": "原文"
     }
    ]
   }

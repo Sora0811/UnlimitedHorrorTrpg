@@ -41,7 +41,8 @@
      "text": "蒸煙灼熱沸騰，瀰漫如瘴，蔽人眼目，擾亂敵人。",
      "attributes": "無",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "第二層",
@@ -59,7 +60,8 @@
      "text": "霞氣圍捲旋轉，繞蕩卸力，四兩撥千斤，挪移來攻擊力。",
      "attributes": "耐力 +2 力量 +2",
      "priceDefault": null,
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "第三層",
@@ -85,7 +87,8 @@
      "text": "渾厚凝結，勢沉如大地",
      "attributes": "無",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "第四層",
@@ -107,7 +110,8 @@
      "text": "冰雲寒氣無孔不入，侵膚入骨，凍徹心肺，氣血經脈皆能霜化凝結。",
      "attributes": "力量 +3 耐力 +3",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "第五層",
@@ -133,7 +137,8 @@
      "text": "剛柔兼備，勁力巧妙如川流暴瀉，衝擊對手四肢百骸，環回破壞。",
      "attributes": "無",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "第六層",
@@ -155,7 +160,8 @@
      "text": "氣勁渾厚凝重，具備最強抗擊力，一切來招均如泥牛入海，難以施展。",
      "attributes": "力量 +4 耐力 +4",
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "第七層",
@@ -185,7 +191,8 @@
      "text": "招意勁道如水，柔韌多變，架式可功可守，毫無破綻。",
      "attributes": "無",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     },
     {
      "level": "第八層",
@@ -207,7 +214,8 @@
      "text": "氣芒若金鳥綻放，奪目傷人，金光護體防身，刀槍不入。",
      "attributes": "力量 +6 耐力 +6",
      "priceDefault": null,
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     },
     {
      "level": "第九層",
@@ -233,7 +241,8 @@
      "text": "真正的神級“血蒼穹”，不僅僅是壯大自身已有生命，而是應當能夠從無生命中創造生命，正如女媧的捏土爲人，也可將沒有生命的天地元氣與自身生命血氣之間自由轉化，天地元氣不竭，自身氣血無盡，壽元無限，甚至血漫蒼穹，氣吞乾坤，這種境界，纔是真正由凡人蛻變爲神明。",
      "attributes": "無",
      "priceDefault": null,
-     "effectivePrice": "S+16000"
+     "effectivePrice": "S+16000",
+     "priceSource": "原文"
     }
    ]
   },

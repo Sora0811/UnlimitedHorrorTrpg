@@ -31,7 +31,8 @@
      "text": "這雙眼睛的外形彷佛就是瞄準器，事實上也是如此。",
      "note": "能量池：無",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -51,7 +52,8 @@
      "text": "你進行精確瞄準，大至目標肌肉每條紋理，小至身邊風向的流動，都在你的監測之下。",
      "note": "能量池：無",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -70,7 +72,8 @@
      "special": "無",
      "text": "現在你可以花費一定的動作進行增幅和調節你的視距，用眼睛代替天文望遠鏡直視仙女座星雲也不是什麼難事。",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -87,7 +90,8 @@
      "special": "由於沒有技能樹，額外獲得一個特性。",
      "text": "現在你能夠同時注視周邊所有的景物，只要對方在你視野內進行過射擊，你便可以察覺到對方所在的位置。",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

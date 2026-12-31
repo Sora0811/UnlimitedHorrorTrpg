@@ -37,7 +37,8 @@
      "text": "你的存在本源接近巨龍中最常見的紅龍，它們是巨龍中最爲弱小的一支，卻有着強烈的收集慾望。",
      "attributes": "共 6 點屬性自由分配，最高項不超過 2 。",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "text": "你的存在本源接近比紅龍更優秀的綠龍。它們不再缺乏耐心，是機敏的獵手。綠龍只要稍微被激怒，甚至根本沒被激怒，就會對任何生物發動攻擊。",
      "attributes": "共 6 點屬性自由分配，最高項不超過 3 。",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -85,7 +87,8 @@
      "text": "你的存在本源接近更上位的黃金龍。它們氣度優雅。",
      "attributes": "共 8 點屬性自由分配，最高項不超過 4 。",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -111,7 +114,8 @@
      "text": "你的存在本源接近更上位的黑龍。它們氣度沉穩，只要你沒有觸及其逆鱗的話。",
      "attributes": "共 12 點屬性自由分配，最高項不超過 6 。",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -137,7 +141,8 @@
      "text": "你的存在就是遠古龍神的後裔。",
      "attributes": "共 24 點屬性自由分配，最高項不超過 8 。",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

@@ -21,7 +21,7 @@
     {
      "level": "B",
      "label": "刀藤流總綱",
-     "price": "B+4000",
+     "price": null,
      "pool": "星辰力",
      "trees": [
       "開啓刀藤流劍技"
@@ -43,7 +43,8 @@
      "special": null,
      "text": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     }
    ]
   },

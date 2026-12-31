@@ -21,7 +21,7 @@
     {
      "level": "D",
      "label": "教員",
-     "price": "D+1000",
+     "price": null,
      "pool": "原力（原文 p10）",
      "trees": [
       "開啓絕地武士一層技能樹（原文 p12）"
@@ -43,12 +43,13 @@
      "special": null,
      "text": "無",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "助理",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓絕地武士二層技能樹（原文 p19）"
@@ -66,12 +67,13 @@
      "special": null,
      "text": "無",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "輔祭",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓絕地武士三層技能樹（原文 p33）"
@@ -89,7 +91,8 @@
      "special": null,
      "text": "無",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     }
    ]
   },

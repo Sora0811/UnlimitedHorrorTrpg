@@ -23,7 +23,8 @@
      "special": null,
      "text": "你學會了招式：飛燕劍。你學會了一類飛燕劍技法。\n\n飛燕劍默認適用於細長的直刃劍（例如突刺劍、西洋劍、長劍）武器，但不能雙持武器使用。\n\n使用飛燕劍招式是一次附加了一個飛燕劍技法的標準白刃攻擊。你可以在攻擊前先進行一次“高速連擊”檢定，檢定結束後正式決定此次飛燕劍攻擊的數值和性質。“高速連擊”檢定規則爲你的力量+白刃檢定對抗敵人的敏捷 + 感知，若你勝出可以減去勝出數再進行一次對抗，重複直至失敗爲止。你每勝出一次可以在此次的飛燕劍招式中額外附加一個不同的飛燕劍技法，上限爲飛燕劍等級。如果附加的飛燕劍技法會提升動作，則此次飛燕劍招式的動作取最高，若你此時沒有動作來施展，則無法附加。\n\n注：由於使用者可能有用其他屬性代替攻擊檢定的屬性能力，如魔人，武器嫺熟等，此時該力量+白刃的檢定中的屬性部分改爲對應屬性。",
      "priceDefault": null,
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -35,7 +36,8 @@
      "special": null,
      "text": "你學會了一類飛燕劍技法。\n\n你在“高速連擊”檢定上可以加上你的風度。",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -47,7 +49,8 @@
      "special": null,
      "text": "你學會了一類飛燕劍技法。\n\n你在“高速連擊”檢定上可以加上你的敏捷。",
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -59,7 +62,8 @@
      "special": null,
      "text": "你學會了一類飛燕劍技法。\n\n你在“高速連擊”檢定上可以加上你的先攻。",
      "priceDefault": null,
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     },
     {
      "level": "S",
@@ -71,7 +75,8 @@
      "special": null,
      "text": "你習得 奧義·飛燕姬神恍舞\n\n飛燕劍的增幅上限解除",
      "priceDefault": null,
-     "effectivePrice": "S+16000"
+     "effectivePrice": "S+16000",
+     "priceSource": "原文"
     }
    ]
   },

@@ -45,7 +45,8 @@
      "text": null,
      "attributes": "智力 +2 ，感知 +1 ，敏捷 +1 ，沉着 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -75,7 +76,8 @@
      "text": "只要你身處非充分照明的區域，別人就看不清你的表情和動作。",
      "attributes": "智力 +3 ，感知 +2 ，沉着 +2 ，敏捷 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -101,7 +103,8 @@
      "text": null,
      "attributes": "智力 +4 ，感知 +2 ，沉着 +3 ，敏捷 +2",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -131,7 +134,8 @@
      "text": null,
      "attributes": "智力 +6 ，感知 +2 ，沉着 +2 ，敏捷 +2",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

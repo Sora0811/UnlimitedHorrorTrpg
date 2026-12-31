@@ -37,7 +37,8 @@
      "text": null,
      "attributes": "4 點屬性自由分配，單屬性不得超過 2 點。",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -59,7 +60,8 @@
      "text": null,
      "attributes": "6 點屬性自由分類，單屬性不得超過 3 點",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -81,7 +83,8 @@
      "text": null,
      "attributes": "8 點屬性自由分類，單屬性不得超過 4 點",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -107,7 +110,8 @@
      "text": null,
      "attributes": "12 點屬性自由分類，單屬性不得超過 6 點",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     }
    ]
   },

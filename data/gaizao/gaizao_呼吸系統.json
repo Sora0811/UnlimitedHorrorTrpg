@@ -42,7 +42,8 @@
      "attributes": null,
      "branch": "人工肺",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -69,7 +70,8 @@
      "attributes": null,
      "branch": "嘴部激光炮",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -96,7 +98,8 @@
      "attributes": null,
      "branch": "龍息",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -119,7 +122,8 @@
      "attributes": null,
      "branch": "使徒十字光線",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     }
    ]
   },

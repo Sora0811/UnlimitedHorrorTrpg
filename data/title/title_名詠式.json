@@ -28,43 +28,47 @@
      "special": null,
      "text": null,
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
      "label": "第三音階名詠（Prime Aria）",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [],
      "special": null,
      "text": null,
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "第二音階名詠（Noble Aria）",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [],
      "special": null,
      "text": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "第一音階名詠（High Noble Aria）",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [],
      "special": null,
      "text": null,
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     }
    ]
   },

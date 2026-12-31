@@ -16,7 +16,7 @@
     {
      "level": "D",
      "label": "",
-     "price": "D+1000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 D 級靈魂奏法技能樹"
@@ -34,12 +34,13 @@
      "special": "由於沒有能量池，額外獲得 1 個特性。",
      "text": "這些是以靈魂演奏爲基礎而改編出的使用方式。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 C 級靈魂奏法技能樹"
@@ -53,7 +54,8 @@
      "special": null,
      "text": "樂曲不只是演奏而已。你明白了世間萬物都是由樂曲創造的。就算是用拳，用刀刃，甚至用槍械，也能打擊出旋律。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     }
    ]
   },

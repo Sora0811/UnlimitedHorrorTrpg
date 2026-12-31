@@ -49,7 +49,8 @@
      "text": "你作爲新生的蠕蟲子嗣誕生了，天生而來天賦讓你即使獨自生存也可以健康成長。",
      "attributes": "力量+2 耐力+2 決心+2 風度+1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -75,7 +76,8 @@
      "text": "現在度過幼年期的你，成長爲青少年了，你逐漸開始覺醒你應該擁有的能力。",
      "attributes": "力量+3 耐力+3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -101,7 +103,8 @@
      "text": "步入青年的你，成爲了可以跟星海漫遊的龐然大物。",
      "attributes": "力量+4 耐力+4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -127,7 +130,8 @@
      "text": "經過漫長的時間，你成爲了宇宙所有種族畏懼的星空巨獸，即使是星球也會被你喫得精光，名副其實的鑽星者。",
      "attributes": "力量+6 耐力+6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

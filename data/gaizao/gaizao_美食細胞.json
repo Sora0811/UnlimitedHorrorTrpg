@@ -41,7 +41,8 @@
      "special": "由於沒有技能樹和分數翻倍，額外獲得2個特性。",
      "text": "主神在你體內注入了美食細胞，這除了讓你覺得食慾大增之外，似乎沒有什麼實際的用處……比起隊友們的各種強力血統，這難道是坑爹嗎？不不，你的美食之路纔剛剛開始呢。",
      "priceDefault": null,
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -71,7 +72,8 @@
      "special": "由於沒有技能樹和分數翻倍，額外獲得2個特性。",
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -101,7 +103,8 @@
      "special": "由於沒有技能樹和分數翻倍，額外獲得2個特性。",
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -131,7 +134,8 @@
      "special": "由於沒有技能樹和分數翻倍，額外獲得2個特性。",
      "text": null,
      "priceDefault": null,
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

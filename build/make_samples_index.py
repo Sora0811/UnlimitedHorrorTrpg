@@ -26,6 +26,14 @@ def counts(d):
     return lv, ft, sk, ch, itm
 
 
+def _lead_html(titles):
+    from collections import Counter
+    tc = Counter(d.get('type') for d in titles)
+    order = ['血統', '改造', '稱號', '瞳術', '修真', '魔導書', '技藝', '物品', '能量池', '專長']
+    parts = '、'.join(f'{k} {tc.get(k, 0)}' for k in order if tc.get(k))
+    return f'玩家向樣張（由 uhtrpg-resource/1 JSON 生成；{parts}，共 {len(titles)} 份）。點卡片進單一資源頁；連結可直接分享。'
+
+
 def main():
     titles = []
     children = {}
@@ -56,12 +64,12 @@ def main():
            'footer{margin-top:50px;font-size:.78rem;color:#9a8f7c}',
            '</style></head><body><main>',
            '<h1>UHTRPG 資源樣張</h1>',
-           '<div class="lead">玩家向樣張（由 uhtrpg-resource/1 JSON 生成；稱號 168、改造 2、子資源 26、魔導書 pilot 3，2026-12-27）。點卡片進單一資源頁；連結可直接分享。</div>',
+           '<div class="lead">' + _lead_html(titles) + '</div>',
            '<div class="lead"><a href="items_overview.html">→ 物品總覽</a>（三視圖切換：原文目錄／依等級／依類型＋搜尋）</div>']
     for d in titles:
         lv, ft, sk, ch, itm = counts(d)
         h = esc(d['id']) + '.html'
-        out.append(f'<a class="card" href="{esc(d["id"])}.html"><span class="go">前往 →</span>')
+        out.append(f'<a class="card" href="{esc(d["id"].replace("/", "__"))}.html"><span class="go">前往 →</span>')
         out.append(f'<span class="name">{esc(d["name"])}</span><span class="type">{esc(d.get("type",""))}</span>')
         meta = [f'等級 {lv}', f'特性 {ft}', f'技能 {sk}']
         if ch:

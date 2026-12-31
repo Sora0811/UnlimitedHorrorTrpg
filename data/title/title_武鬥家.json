@@ -34,7 +34,8 @@
      "special": null,
      "text": "你以初入武道。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -57,7 +58,8 @@
      "special": null,
      "text": "習武至今你已有小成。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -80,7 +82,8 @@
      "special": null,
      "text": "習武至今你以登峯造極。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -99,7 +102,8 @@
      "special": null,
      "text": "你已經成爲了武道巔峯的宗師武者。",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

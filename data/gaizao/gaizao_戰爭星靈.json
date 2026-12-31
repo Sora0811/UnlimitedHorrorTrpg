@@ -37,7 +37,8 @@
      "text": "戰士的血在你的體內流淌，你通過艱苦的鍛鍊，通過了那殘酷的試煉",
      "attributes": "力量+2，耐力+2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -61,7 +62,8 @@
      "text": "偉大的英雄爬上了巨神峯之巔，然後被賜予了神力",
      "attributes": "力量+3，耐力+3",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -87,7 +89,8 @@
      "text": "戰爭星靈已經注入了你的肉體，你已經懂得如何使用這力量了",
      "attributes": "力量+4，耐力+4",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -113,7 +116,8 @@
      "text": "現在的你既是凡人又是神靈 ，你是戰爭之神的肉體化身。",
      "attributes": "力量+6，耐力+6",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     }
    ]
   },

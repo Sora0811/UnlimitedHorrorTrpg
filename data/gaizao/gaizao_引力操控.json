@@ -29,7 +29,8 @@
      "text": null,
      "attributes": "耐力+2 感知+2 決心+2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -51,7 +52,8 @@
      "text": null,
      "attributes": "耐力+2 感知+3 決心+3",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -73,7 +75,8 @@
      "text": null,
      "attributes": "耐力+3 感知+4 決心+4",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     }
    ]
   },

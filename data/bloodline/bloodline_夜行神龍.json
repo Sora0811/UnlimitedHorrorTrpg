@@ -41,7 +41,8 @@
      "text": "你的皮膚變得更具有韌性，同時背後生出雙翼，你可以用斗篷的形式收起它們。",
      "attributes": "力量 +2 ，耐力 +2 ，敏捷 +2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -63,7 +64,8 @@
      "text": "你身上長出一些神祕而帶有美感的紋路。",
      "attributes": "力量 +3 ，耐力 +3 ，敏捷 +2",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -81,7 +83,8 @@
      "text": null,
      "attributes": "力量 +4 ，耐力 +4 ，敏捷 +3",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     }
    ]
   },

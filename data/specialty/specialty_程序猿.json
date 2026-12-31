@@ -25,7 +25,8 @@
      "special": null,
      "text": "人物在進行電腦技能相關檢定時獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "2",
@@ -37,7 +38,8 @@
      "special": null,
      "text": "人物在進行電腦技能相關檢定時，若使用意志力的基礎用法爲該次檢定增加 DP ，則可以再額外獲得 3DP 完美加值 。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   }

@@ -33,7 +33,8 @@
      "special": null,
      "text": "劍魔：選擇劍魔之路，即是以劍駕馭魔法的人物，成爲魔法師和劍士的結合體。你現在即使在施法中也是處在戰鬥狀態，你可以以劍與魔法互相補充。那些想要將你拉入近戰，希望能依近身攻擊來破壞你的法術的人，將會大喫一驚――由三尺青鋒構成的大喫一驚。當對方有需要你施法來發揮的能力時，這個能力對你無效。（包括不限於反擊咒，妖精眼等）",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "C",
@@ -45,7 +46,8 @@
      "special": null,
      "text": "在你進行白刃攻擊時，你可以在攻擊前選擇一個施展時間不超過標準動作，目標不爲自身的已知法術，通過近戰白刃攻擊來施展這一力量。當你白刃攻擊成功命中目標，無論是否造成傷害，則會對目標發動本法術的效果。若該法術造成範圍影響，則變爲單體。\n\n效果猶如該法術一般，如常進行所有檢定和判定。若你擁有多次攻擊的能力，則你只能選擇其中一次施展法術。若你一次攻擊可以攻擊多個目標，則你只能選擇一個目標承受法術效果。\n\n施展該法術的基礎消耗變爲原本的二倍，並且所有法術不可使用增幅效果。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "B",
@@ -62,7 +64,8 @@
      "special": null,
      "text": "劍魔：每輪你可以通過承受一點無法抵消無法豁免的惡性傷害，並額外消耗2點意志，以迅捷動作施法一次，而這個法術的施法時間必須是一個標準動作或者更短。當你對對方造成近戰白刃傷害後，在這個場景中，你的法術針對這個目標，效果提升 3 點，到達 A 級時成爲 6 點。（他需要對抗的 DC 提升 3 ，你造成的傷害提升 3 （類型取決於這個法術原本的類型），以此類推）",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "A",
@@ -83,7 +86,8 @@
      "special": null,
      "text": "劍魔：劍魔用身體、雙手同時和劍溝通，在大揮、大舞、大砍、大砸之間，與劍共舞大概就是這個概念，極盡磅礴壯麗，你現在在用C級的施法能力時，可以如常增幅，並且如常消耗。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     },
     {
      "level": "S",
@@ -95,7 +99,8 @@
      "special": null,
      "text": "劍魔魔導書無法提升至S級。",
      "priceDefault": null,
-     "effectivePrice": null
+     "effectivePrice": null,
+     "priceSource": null
     }
    ]
   },

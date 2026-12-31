@@ -37,7 +37,8 @@
      "text": "PROTOSS 的精神力遠比其他種族要來的強大，他們是天生擅長能量武器的種族，懂得利用由精神力場構成的護盾進行防禦。",
      "attributes": "決心 +1 ，沉着 +1 ，感知 +1 ，敏捷 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -61,7 +62,8 @@
      "text": "PROTOSS 擁有極端發達的科學技術，這些技術包括了能量護罩的生成，利用精神力使它們的部隊以及製作科技物品的能力得到提升。",
      "attributes": "決心 +2 ，敏捷 +2 ，沉着 +1 ，感知 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -91,7 +93,8 @@
      "text": null,
      "attributes": "決心 +2 ，沉着 +2 ，敏捷 +2 ，感知 +2",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -104,7 +107,8 @@
      "text": "高級 PROTOSS 通過對精神力的修煉或自我放逐來提高自己的修爲，從而進化成爲聖堂武士。通過不同的修煉道路所進化的結果也不一樣。主神的基因庫裏記錄了這些基因信息。",
      "branch": "聖堂武士",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -131,7 +135,8 @@
      "attributes": "決心 +4 ，感知 +4 ，智力 +4 ，沉着 +4",
      "branch": "光明聖堂武士",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -158,7 +163,8 @@
      "attributes": "決心 +5 ，沉着 +5 ，敏捷 +5 ，感知 +1",
      "branch": "黑暗聖堂武士",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -171,7 +177,8 @@
      "text": "每個 PROTOSS 都擁有不同層次的心靈能力，這在人類當中是非常罕見的。而 PROTOSS 當中的聖堂武士更是耗盡一生去研究這種技能，這種專注的個體只有依靠對 Khala 絕對的信仰才能晉升爲高級聖堂武士，從而獲得更高層次的力量提升，通過不斷的強化自的能力從而進化成爲超神族。",
      "branch": "末日執政官",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -194,7 +201,8 @@
      "attributes": "智力 +6 ，沉着 +6 ，決心 +6 ，耐力 +6",
      "branch": "光明執政官",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -221,7 +229,8 @@
      "attributes": "決心 +6 ，沉着 +6 ，敏捷 +6 ，耐力 +6",
      "branch": "黑暗執政官",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

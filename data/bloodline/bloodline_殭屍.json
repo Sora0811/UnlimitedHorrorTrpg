@@ -49,7 +49,8 @@
      "text": "一般電影和民間傳說中的殭屍，擁有尖銳的獠牙，面色灰青。力大無窮，渾身堅硬似鐵。然行動緩慢，只能垂直手臂，跳躍行走。經過主神改良後，其負面已被去除，成爲適合輪迴者強化的血統。",
      "attributes": "力量 +2 ，耐力 +2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -75,7 +76,8 @@
      "text": "若將身前習武，力大無窮者或戰場上殺敵無數，身負煞氣者的屍體埋入陰煞之地七天七夜，便可誕生出銅甲屍。銅甲屍身軀粗壯，體表猶如覆蓋一層淺鉛一般。這會使得人物的外形看起來有些發黑。相對於普通殭屍而言，銅甲屍行動迅捷，動作自如，不懼陽光，且不再受僵硬肌肉的困擾。",
      "attributes": "力量 +3 ，耐力 +3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -101,7 +103,8 @@
      "text": "當銅甲屍經過一定歲月的修煉，便能蛻去銅身，成爲更高一級的殭屍",
      "attributes": "力量 +4 ，耐力 +4",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -127,7 +130,8 @@
      "text": "銀甲屍經過更長的修煉後，將全身神魂肉體合一，蛻銀化金，擁有種種不可思議的神通。",
      "attributes": "力量 +6 ，耐力 +6",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -153,7 +157,8 @@
      "text": "殭屍中的至強者，不老，不死，不滅，脫出六道輪迴，陰陽五行之外，即使天人五衰也不受影響。能出入陰陽二界，上能屠龍旱天，下能引渡瘟神。",
      "attributes": "力量 +8 ，耐力 +8 ，決心 +8",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

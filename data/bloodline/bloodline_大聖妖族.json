@@ -45,7 +45,8 @@
      "text": "現在你只是一隻剛剛化形的小妖，一個有點道行的道士就能收服你，在西遊記中你連搖旗吶喊的資格都沒有。",
      "attributes": "無",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -71,7 +72,8 @@
      "text": "現在你已經是有些氣候的妖怪了，半桶水的道士已經無法奈何你了，在西遊記裏面你終於有了搖旗吶喊的資格。",
      "attributes": "無",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -101,7 +103,8 @@
      "text": "好了好了，現在在西遊記裏你已經是一方洞主的級別了，可以做個草頭王，但是別說猴子和老豬，沙和尚都能生撕了你。",
      "attributes": "無",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -127,7 +130,8 @@
      "text": "現在你已經是真正的妖王了，大約是黑熊精的級別。不過你別以爲自己能和猴子較勁，他認真起來還是能夠一棒子敲死你，老豬倒是需要三五耙子才能弄死你。",
      "attributes": "無",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -153,7 +157,8 @@
      "text": "現在你終於熬出了頭，達到了妖族大聖的層次，等閒的天兵天將已經奈何不了你了。也許現在你能和猴子過個幾招，甚至能夠殺掉某些宇宙中的猴子。",
      "attributes": "無",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

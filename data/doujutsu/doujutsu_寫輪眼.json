@@ -39,7 +39,8 @@
      "special": "由於沒有屬性，額外獲得2個特性。",
      "text": "使用寫輪眼對身體負荷極大，只要啓動寫輪眼，勾玉便會在你瞳孔中以右2左1的形態出現，你的洞察能力會稍許增加，並可以稍許預判對方的行動。",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -58,7 +59,8 @@
      "special": "由於沒有屬性，額外獲得2個特性。",
      "text": "現在啓動寫輪眼時，勾玉會以右2左3的形態出現。",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -77,7 +79,8 @@
      "special": "由於沒有屬性，額外獲得2個特性。",
      "text": "現在啓動寫輪眼時，你的洞察能力進一步增強，勾玉會以右3左3的形態出現。",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -96,7 +99,8 @@
      "special": "由於沒有屬性，額外獲得2個特性。",
      "text": "萬花筒寫輪眼，勾玉互相融合，成爲你設計的形狀。萬花筒寫輪眼的本質是“扭曲現實”，因此效果因人而異，沒有絕對一定的效果。但其具體應用表現爲忽視數種物理或精神屬性。",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -116,7 +120,8 @@
      "text": "你的寫輪眼與因陀羅和阿修羅的力量融合，引出六道之力，成爲「輪迴眼」，輪迴眼被稱爲「掌控生死之眼」的最崇高瞳術，並因此可以施展強大的幻術。",
      "note": "能量池：無",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

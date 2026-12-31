@@ -34,12 +34,13 @@
      "special": null,
      "text": "這是魔法的基礎，沒有掌握元素就無法掌握法術。",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
      "label": "魔法學徒",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 C 級魔法職人技能樹"
@@ -57,12 +58,13 @@
      "special": null,
      "text": "藉助大地的力量塑造其自身，可以製造巨像防禦，也可以用於架橋掘洞。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "職業魔法師",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 B 級魔法職人技能樹"
@@ -84,12 +86,13 @@
      "special": null,
      "text": "將自身化爲振盪不息的大地魔力，發射出去。",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "魔導士",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 A 級魔法職人技能樹"
@@ -111,7 +114,8 @@
      "special": null,
      "text": "爲目標賦予重力的詛咒，但強大者可以反過來將其視作祝福，視覺效果爲金色重力光暈。",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     }
    ]
   },

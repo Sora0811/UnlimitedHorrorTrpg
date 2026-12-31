@@ -35,7 +35,8 @@
      "text": "屬性：力量+1 敏捷+1 耐力+2\n\nD級機裝改造是低度的改裝，機械元件的成份只佔人體的一小部分，因此對人體能力的提升還很有限。",
      "branch": null,
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -63,7 +64,8 @@
      "text": "屬性：力量+2 敏捷+2 耐力+2\n\nC級機裝改造以大量的機電元件植入人體，大幅度地強化人體力量，但由於機械裝備大量替代人體結構，人物會失去一些基於身體的好處。C級機裝改造的好處與D級可以疊加。",
      "branch": null,
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -83,7 +85,8 @@
      "text": "屬性：力量+3 敏捷+2 耐力+3\n\n高度的人機改造用大量元件代替人體，這使得被改造者幾乎成爲了完全的機械。",
      "branch": null,
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     }
    ]
   },

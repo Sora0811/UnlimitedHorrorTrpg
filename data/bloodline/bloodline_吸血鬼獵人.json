@@ -53,7 +53,8 @@
      "text": "吸血鬼獵人擁有一半吸血鬼血統，他們擁有超越常人的視覺能力，在面對極端的冷熱溫度時不會像人類那樣脆弱，雖然天生也有着對血的渴望，但也不像正常吸血鬼那麼懼怕陽光。",
      "attributes": "敏捷 +2 ，感知 +2 ，耐力 +2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -75,7 +76,8 @@
      "text": "漫長的煎熬使你的意志與感應能力都獲得了提升。",
      "attributes": "敏捷 +2 ，感知 +2 ，耐力 +2 ，力量 +2",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -101,7 +103,8 @@
      "text": "現在你不再懼怕陽光了。",
      "attributes": "敏捷 +3 ，感知 +3 ，耐力 +3 ，力量 +2",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -131,7 +134,8 @@
      "text": "黑暗會爲你提供更多的力量。",
      "attributes": "敏捷 +3 ，感知 +3 ，耐力 +3 ，力量 +3",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -157,7 +161,8 @@
      "text": "除了心臟以外關於吸血鬼的所有弱點都將沒有。",
      "attributes": "敏捷 +8 ，感知 +8 ，耐力 +8 ，力量 +5",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

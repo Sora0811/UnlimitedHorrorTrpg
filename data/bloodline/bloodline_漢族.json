@@ -37,7 +37,8 @@
      "text": null,
      "attributes": "力量 +1 ，敏捷 +1 ，耐力 +1 ，智力 +1 ，感知 +1 ，決心+1，風度 +1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -68,7 +69,8 @@
      "attributes": "風度 +3 ，沉着 +2 ，耐力 +1",
      "branch": "青龍",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -99,7 +101,8 @@
      "attributes": "敏捷 +3 ，決心 +2 ，感知 +1",
      "branch": "白虎",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -130,7 +133,8 @@
      "attributes": "智力 +3 ，感知 +2 ，敏捷 +1",
      "branch": "朱雀",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -161,7 +165,8 @@
      "attributes": "耐力 +3 ，力量 +2 ，沉着 +1",
      "branch": "玄武",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -180,7 +185,8 @@
      "attributes": "風度 +4 ，沉着 +2 ，耐力 +2",
      "branch": "青龍",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -199,7 +205,8 @@
      "attributes": "敏捷 +4 ，決心 +2 ，感知 +2",
      "branch": "白虎",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -218,7 +225,8 @@
      "attributes": "智力 +4 ，感知 +2 ，敏捷 +2",
      "branch": "朱雀",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -237,7 +245,8 @@
      "attributes": "耐力 +4 ，力量 +2 ，沉着 +2",
      "branch": "玄武",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -259,7 +268,8 @@
      "text": null,
      "attributes": "共 16 點屬性自由分配，最高項不超過 6 。",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

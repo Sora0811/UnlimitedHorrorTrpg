@@ -16,7 +16,7 @@
     {
      "level": "D",
      "label": "D 級",
-     "price": "D+1000",
+     "price": null,
      "pool": "魔力池",
      "trees": [],
      "traits": [],
@@ -25,12 +25,13 @@
      "branch": null,
      "ref": "p14–p16",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
      "label": "C 級",
-     "price": "C+2000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -52,12 +53,13 @@
      "branch": null,
      "ref": "p17–p19",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
      "label": "B 級",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -71,12 +73,13 @@
      "branch": null,
      "ref": "p20–p27",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "A 級",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -90,12 +93,13 @@
      "branch": null,
      "ref": "p28–p34",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "AA",
      "label": "AA 級",
-     "price": "AA+12000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -109,7 +113,8 @@
      "branch": null,
      "ref": "p35–p41",
      "priceDefault": "AA+12000",
-     "effectivePrice": "AA+12000"
+     "effectivePrice": "AA+12000",
+     "priceSource": "規則預設"
     }
    ]
   },

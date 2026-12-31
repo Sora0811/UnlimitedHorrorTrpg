@@ -38,7 +38,8 @@
      "special": "由於沒有能量池，額外獲得一個特性",
      "text": "內功有成的武者，即使是隨處可見的飛花落葉在他們手中也會變成可怕的兇器，這是因爲他們將自己的能量加持在物體上，暫時性的改變其性質。通過這種技巧的加持，薄軟的紙張能夠斬肉切骨，輕薄的布匹可以抵擋掃射的子彈！",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -65,7 +66,8 @@
      "special": null,
      "text": "如果在金庸筆下的武俠世界中，你大概可以混個小有名氣的綽號了。但是不要得意忘形，少林掃地僧武當張真人天山童姥或是石破天都可以輕鬆戰翻上百個你。",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -92,7 +94,8 @@
      "special": null,
      "text": null,
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -115,7 +118,8 @@
      "special": null,
      "text": null,
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

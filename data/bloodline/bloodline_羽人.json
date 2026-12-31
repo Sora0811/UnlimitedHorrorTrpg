@@ -37,7 +37,8 @@
      "text": "羽人身體輕盈，可以在水面、草尖、雪地、流沙上行走，他們總是可以觀察到敵人最細微的破綻，找到敵人最脆弱的環節。",
      "attributes": "敏捷 +2 ，感知 +2",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -63,7 +64,8 @@
      "text": "羽人能感應月之力，明月和暗月凝結成羽人的雙瞳，羽人免疫墜落傷害。永遠不會受到自然墜落傷害，而且只要羽人願意，他們在墜落後永遠處於站立狀態。",
      "attributes": "敏捷 +3 ，感知 +2 ，沉着 +1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -93,7 +95,8 @@
      "text": "羽人能在肩胛後凝結成精神力形成的羽翼，翱翔天際。",
      "attributes": "敏捷 +4 ，感知 +2 ，沉着 +2",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -119,7 +122,8 @@
      "text": "羽人的身姿是如此的輕盈曼妙，以至於任何甲冑都不及他們自身的靈活。",
      "attributes": "敏捷 +6 ，感知 +3 ，沉着 +3",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

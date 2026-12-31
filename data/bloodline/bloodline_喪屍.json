@@ -57,7 +57,8 @@
      "text": null,
      "attributes": "力量 +2 ，敏捷 +2 ，耐力 +2 ，",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -84,7 +85,8 @@
      "branch": "力量型",
      "attributes": "力量 +3 ，耐力 +3 ，",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -111,7 +113,8 @@
      "branch": "敏捷型",
      "attributes": "敏捷 +3 ，感知 +3",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -138,7 +141,8 @@
      "branch": "耐力型",
      "attributes": "耐力 +6",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -166,7 +170,8 @@
      "attributes": "力量 +4 ，耐力 +4",
      "note": "I 型 - 力量型",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -198,7 +203,8 @@
      "attributes": "敏捷 +4 ，感知 +4",
      "note": "I 型 - 敏捷型",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -230,7 +236,8 @@
      "attributes": "耐力 +8",
      "note": "I 型 -耐力 型",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -258,7 +265,8 @@
      "attributes": "力量 +6 ，耐力 +5 ，感知 +1",
      "note": "II 型 - 力量型",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -286,7 +294,8 @@
      "attributes": "敏捷 +6 ，感知 +6",
      "note": "II 型 - 敏捷型",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -314,7 +323,8 @@
      "attributes": "耐力 +12",
      "note": "II 型 - 體質型",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
@@ -344,7 +354,8 @@
      "text": "無論之前選擇的是什麼路線，喪屍的最終形態全部爲進化的最頂端，也就是暴君。",
      "attributes": "共 24 點屬性，自由分配，最高一項不超過 16 ，其餘最高不超過 8",
      "priceDefault": "S+14400",
-     "effectivePrice": "S+14400"
+     "effectivePrice": "S+14400",
+     "priceSource": "規則預設"
     }
    ]
   },

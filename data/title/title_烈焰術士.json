@@ -34,7 +34,8 @@
      "special": null,
      "text": "「你走好運啦，我帶來的夠大家享用。」",
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -53,12 +54,13 @@
      "special": null,
      "text": "「你覺得哪個看起來比較嚇人：裝滿了水的護城河，還是裝滿了火的？」",
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
      "label": "烈焰奇才",
-     "price": "B+4000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 B 級烈焰法術技能樹"
@@ -76,12 +78,13 @@
      "special": null,
      "text": "「在她將被處決的那一刻，她才明白身爲烈焰術士的意義，活着的意義，以及身爲茜卓的意義。」",
      "priceDefault": "B+4000",
-     "effectivePrice": "B+4000"
+     "effectivePrice": "B+4000",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
      "label": "火焰大師",
-     "price": "A+8000",
+     "price": null,
      "pool": null,
      "trees": [
       "開啓 A 級烈焰法術技能樹"
@@ -99,12 +102,13 @@
      "special": null,
      "text": "「好吧，這失控了。」 「這纔是我一直想見到的茜卓。」",
      "priceDefault": "A+8000",
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "規則預設"
     },
     {
      "level": "S",
      "label": "反抗烈炬",
-     "price": "S+16000",
+     "price": null,
      "pool": null,
      "trees": [],
      "traits": [
@@ -116,7 +120,8 @@
      "special": null,
      "text": "完成了火花的歷練，你獲得了旅法師：烈焰術士真正的力量。",
      "priceDefault": "S+16000",
-     "effectivePrice": "S+16000"
+     "effectivePrice": "S+16000",
+     "priceSource": "規則預設"
     }
    ]
   },

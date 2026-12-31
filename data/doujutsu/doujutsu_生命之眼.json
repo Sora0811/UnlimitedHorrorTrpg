@@ -29,7 +29,8 @@
      "text": null,
      "note": "能量池：無",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -46,7 +47,8 @@
      "special": "由於沒有屬性和技能樹，額外獲得3個特性。",
      "text": null,
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "規則預設"
     },
     {
      "level": "B",
@@ -63,7 +65,8 @@
      "special": "由於沒有屬性和技能樹，額外獲得3個特性。",
      "text": null,
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "規則預設"
     },
     {
      "level": "A",
@@ -80,7 +83,8 @@
      "special": "由於沒有屬性和技能樹，額外獲得3個特性。",
      "text": null,
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "規則預設"
     }
    ]
   },

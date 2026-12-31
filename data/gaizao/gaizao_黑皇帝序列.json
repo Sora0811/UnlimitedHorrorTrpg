@@ -41,7 +41,8 @@
      "text": "律師\n\n“黑皇帝”序列中的序列9，擅於發現並利用規則的漏洞和對手的薄弱，擁有極其出色的口才和思辨邏輯，也擅長利用秩序的力量。",
      "attributes": "智力+2，操控+2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -67,7 +68,8 @@
      "text": "野蠻人\n\n“黑皇帝”序列中的序列8，當遇到不能用法律解決的問題時，黑皇帝必將付諸力量，這同樣是規則的一種。對精神方面的影響擁有相當高的抵抗能力。",
      "attributes": "智力+3，操控+3",
      "priceDefault": null,
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -89,7 +91,8 @@
      "text": "賄賂者\n\n“黑皇帝”序列中的序列7，只要給予目標一定的事物，就能在一定時間內較大幅度削弱目標或增強自身的攻擊、防禦、控制。",
      "attributes": "智力+4，操控+4",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -119,7 +122,8 @@
      "text": "腐化男爵\n\n“黑皇帝”序列中的序列6，看似遵守規則，實際卻進行扭曲，不斷汲取秩序力量爲自己服務。通過扭曲目標的語言、行動和意圖，構建一定的有利於自身的秩序，從而達到限制或影響對手的目的。",
      "attributes": "智力+6，操控+6",
      "priceDefault": null,
-     "effectivePrice": "A+8000"
+     "effectivePrice": "A+8000",
+     "priceSource": "原文"
     }
    ]
   },

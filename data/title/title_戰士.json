@@ -60,7 +60,8 @@
       "武器戰技能樹"
      ],
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "D",
@@ -90,7 +91,8 @@
       "狂暴戰技能樹"
      ],
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "D",
@@ -120,7 +122,8 @@
       "防護戰技能樹"
      ],
      "priceDefault": "D+1000",
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -159,7 +162,8 @@
       "武器戰技能樹"
      ],
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -194,7 +198,8 @@
       "狂暴戰技能樹"
      ],
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     },
     {
      "level": "C",
@@ -229,7 +234,8 @@
       "防護戰技能樹"
      ],
      "priceDefault": "C+2000",
-     "effectivePrice": "C+2000"
+     "effectivePrice": "C+2000",
+     "priceSource": "規則預設"
     }
    ]
   },

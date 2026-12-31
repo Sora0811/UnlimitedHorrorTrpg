@@ -29,7 +29,8 @@
      "text": "當你開始戰鬥時，你的眼睛會如霓虹燈般藍黃閃爍或者燃起沒有溫度的藍色火焰。",
      "note": "能量池：無",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -50,7 +51,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "使得其攻擊能按幀數傷害，同時對手也會受到被稱爲KR的減血效果的buff，這種持續傷害被稱爲“業報懲罰（Karmic \r\nRetribution）。",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -67,7 +69,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "你現在可以直接對靈魂進行審判，表現爲目標胸前顯現出具有目標顏色的心型靈魂(怪物靈魂爲白色）。",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+2400"
+     "effectivePrice": "B+2400",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -88,7 +91,8 @@
      "special": "由於沒有技能樹和屬性，額外獲得3個特性",
      "text": "你離你的無所不能SANS前輩更近了一步",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+4800"
+     "effectivePrice": "A+4800",
+     "priceSource": "原文"
     }
    ]
   },

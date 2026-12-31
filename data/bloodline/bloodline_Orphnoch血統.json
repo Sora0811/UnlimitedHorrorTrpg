@@ -31,7 +31,8 @@
      "text": "覺醒成爲Orphnoch的人已經漸漸的偏離了人類的道路。",
      "attributes": "力量＋2 耐力+1 感知＋1",
      "priceDefault": "D+600",
-     "effectivePrice": "D+600"
+     "effectivePrice": "D+600",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -55,7 +56,8 @@
      "text": "Orphnoch的力量必須要捨棄人心才能完全發揮出來，抹殺自己的人性纔是Orphnoch變強的道路。",
      "attributes": "力量+3 耐力+2 感知+1",
      "priceDefault": "C+1200",
-     "effectivePrice": "C+1200"
+     "effectivePrice": "C+1200",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -75,7 +77,8 @@
      "text": "現在的的你已經成爲了Orphnoch的幹部一樣的存在，擁有 SMART BRAIN的幸運四葉草級別能力。",
      "attributes": "力量+4 耐力+2 感知+2",
      "priceDefault": "B+3600",
-     "effectivePrice": "B+3600"
+     "effectivePrice": "B+3600",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -99,7 +102,8 @@
      "text": "你接受了 Orphnoch之王的力量，成爲了王座下的守護者，作爲獎勵，王賜予你永生。",
      "attributes": "力量+6 耐力+3 感知+3",
      "priceDefault": "A+7200",
-     "effectivePrice": "A+7200"
+     "effectivePrice": "A+7200",
+     "priceSource": "原文"
     }
    ]
   },

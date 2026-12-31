@@ -35,7 +35,8 @@
      "text": null,
      "attributes": "風度 +2 ，操控 +2",
      "priceDefault": null,
-     "effectivePrice": "D+1000"
+     "effectivePrice": "D+1000",
+     "priceSource": "原文"
     }
    ]
   },
@@ -150,7 +151,8 @@
      "attributes": "智力 +2 風度 +2 感知 +2",
      "prerequisite": "智力 3 、感知 3",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -169,7 +171,8 @@
      "attributes": "風度 +2 操縱 +2",
      "prerequisite": "風度 4",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -187,7 +190,8 @@
      "text": null,
      "attributes": "風度 +2 操縱 +2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -206,7 +210,8 @@
      "attributes": "無",
      "prerequisite": "全屬性 3 、全技能 1",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -224,7 +229,8 @@
      "text": null,
      "attributes": "無",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -243,7 +249,8 @@
      "attributes": "風度 +2 操縱 +2",
      "prerequisite": "風度 3 、威嚇 3",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -266,7 +273,8 @@
      "attributes": "風度 +2 操縱 +2 （增強加值）",
      "prerequisite": "風度 3 ，掩飾 3",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -285,7 +293,8 @@
      "attributes": "耐力 +2 風度 +2",
      "prerequisite": "耐力 4",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "D",
@@ -304,7 +313,8 @@
      "attributes": "風度 +2 決心 +2",
      "prerequisite": "一章內觸發惡德 3 次",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -327,7 +337,8 @@
      "attributes": "風度 +3 操控 +3",
      "prerequisite": "風度 6",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     }
    ]
   },

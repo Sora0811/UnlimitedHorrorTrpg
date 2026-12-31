@@ -29,7 +29,8 @@
      "text": "相關能量：在這一等級，你獲得了釋放能量的能力，並獲得一個相關能量池，基礎值爲風度+耐力，這個能量池只爲計算方便而存在，並不算你實際擁有某種能量池，這個能量池每天會回覆三倍於能量池上限的能量，並平均分配到每個小時。\n\n這種能量具有兩種基本用法：\n\n第一，你的能量可以引發常態物理現象，例如火可以點燃物質，電可以導通電路，冰可以封凍液體等，但在這一等級你的能力尚不足以產生非常直觀的效果。\n\n第二，這個能量可以用於作爲購買能量射擊技能樹時綁定的能量，而且你可以購買等級不超過你改造等級的能量射擊技巧如同你已經達成購買前提，你可以將能量射擊技巧應用於你本改造中的“能量放出”特性。\n\n最後，你免疫你自己放出的能量。",
      "attributes": "風度+2 耐力+2",
      "priceDefault": null,
-     "effectivePrice": "D+500"
+     "effectivePrice": "D+500",
+     "priceSource": "原文"
     },
     {
      "level": "C",
@@ -51,7 +52,8 @@
      "text": null,
      "attributes": "風度+3 耐力+3",
      "priceDefault": null,
-     "effectivePrice": "C+1000"
+     "effectivePrice": "C+1000",
+     "priceSource": "原文"
     },
     {
      "level": "B",
@@ -73,7 +75,8 @@
      "text": null,
      "attributes": "風度+4 耐力+4",
      "priceDefault": null,
-     "effectivePrice": "B+2000"
+     "effectivePrice": "B+2000",
+     "priceSource": "原文"
     },
     {
      "level": "A",
@@ -95,7 +98,8 @@
      "text": null,
      "attributes": "風度+6 耐力+6",
      "priceDefault": null,
-     "effectivePrice": "A+4000"
+     "effectivePrice": "A+4000",
+     "priceSource": "原文"
     }
    ]
   },
