@@ -119,5 +119,5 @@
 - `data/index/items.json`：**15,831 卡**（特性 6,042／技能 6,332／附屬 526／物品 1,773／專長 130／子資源 26／資源·* 1,002）；feature/skill/attachment 卡 id 尾加 `/{j}` 保唯一（+130 張重複名）、唯讀欄位 anchor/extra/category 新增。
 - `reader/samples/*`：1,158 頁全部重 render（僅加 id；內容語意不變）；`items_overview.html`、`index.html` 重建。
 - data/*.json 未改（全站 1,158 JSON PASS 維持）。
-- 獨立覆核：`_SEARCH_SM_REVIEW.md`（見檔）。
+- 獨立覆核：`_SEARCH_SM_REVIEW.md`（PASS；4 已修、1 未修不阻斷）：修了 ① S2T 表含非 BMP 字（𣈶、𣯶）時以 UTF-16 code unit 切表錯位 → 改 Array.from/for...of/regex u（2,644 對逐對 Node 驗證）；② `mark()` 未跳脫 → 先 escHtml（索引有 `天使：<封解主（Michael）>`）；③ 多詞 snippet 標記長度用 q.length → 改實際命中 token 長度；④ 搜尋併發競態 → 共用 in-flight Promise＋SEARCH_RUN 版本號+submit 清 debounce。未修：樣張 `sec-<hash>` 因 Python hash randomization 抖動（要重 render 1158 檔才修，另案）。commit：`cf92efaa`（S>M 本體）、`5d9cbef0`（R2 修正＋報告）。
 - 仍未做（L/P2）：`search-index.json`（12 MB，1,083 舊頁全文）換成新樣張全文／瘦身；`items_overview` 的 derive_type 對「魔法奇物」等類名仍未對上（0 命中）；「魔法奇物」類別名不在 card；簡→繁表只做單字（詞彙轉換如「滑鼠」→「滑鼠」等照 zhconv 單字）。
