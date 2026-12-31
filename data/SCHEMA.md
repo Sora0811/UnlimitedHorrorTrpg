@@ -72,6 +72,10 @@
 - `pick`／`gift`（選填，可取代 `special`）：擇招限制／贈送內容分列（QA 2026-12-26 Q05 九劍宗師）；頁面顯示為「贈送：…」「擇招：…」兩段。
 - `schools`（選填，字串陣列）：該分支可選的技能樹流派（由 pick 解析；九劍宗師 軍道 5／賢者 6／天誅 3）；頁面分支切換時技能一併只顯示該分支 schools 的 branch（＋共通）。
 - 特性全文對應：`features[]` 可帶 `branch`；渲染器以 (branch, level, name) 對應 levels[].traits（沒有 branch 者退回 (level, name)）。同名同級分支特性不再互相覆蓋。
+- `priceDefault`／`effectivePrice`／`priceSource`（2026-12-31 加，全部 levels rows 都有）：
+  - `priceDefault`：規則書《主神空間》的預設價（血統／瞳術 D+600、C+1200、B+3600、A+7200、AA+10800、S+14400；稱號 D+1000、C+2000、B+4000、A+8000、AA+12000、S+16000）；標準級以外與無預設條文的類型 → `null`。
+  - `effectivePrice`：`price`（原文價）有值用 `price`，否則用 `priceDefault`；填角色卡用這個。
+  - `priceSource`：`原文`（逐字可尋）／`規則預設`（原文無價，由預設承接）／`整理`（由原文格式正規化，如 `[7]XP`→`7XP`、`D 級： +1000`→`D+1000`）／`null`。
 
 ### 2. `features` 特性詳述
 
@@ -166,6 +170,16 @@
   - `"matrix"`：在 matrix 找第一欄含「等級」者，顯示對應等級列（表格列）＋截至該級為止的 `levels[].text` 等級說明（例：CO指揮官）。
 - features[].replaces（字串陣列，選填）：該「提升」特性明確替換的**舊版原句**（要與舊版 text 完全一致）。只有明確替換才劃線；沒有就不劃線、兩段都保留。範例：`data/title/title_太陽階梯.json`（二類生命 D→C→A 有明確「改為／不再」故劃線；血肉根鬚 D→B 無明確替換語，B 是加算「傷害上限／全力攻擊與衝鋒」，不劃線、兩段並存）。
 - 目前套用：太陽階梯（traits）、CO指揮官（matrix）。
+
+## 索引與錨點（`data/index/`，2026-12-31～2027-01-01）
+
+- `data/index/items.json`：搜尋卡索引（18,470 卡）。欄位：`id, uid, name, kind, resource_id, parent_id, level, price, acquisition, prerequisite, summary, ref, anchor, extra, category`。
+  - `uid = resource_id + '#' + (anchor or id)`：穩定識別（唯一）；外部引用／快取請用 `anchor` 或 `uid`。
+  - `anchor`：樣張頁內錨點；特性 `f-{sec}-{j}`、技能 `k-{sec}-{j}`、物品 `item-{sec}-{j}`、附屬 `a-{sec}-{j}`、等級列 `lv-{sec}-{j}`、段 `s{sec}`。目前 17,440 卡的 anchor 可在樣張解析（`work/_anchor_check.py`）。
+  - 等級列卡（2026-12-31 加，2,640 張，kind＝血統／改造／稱號／瞳術／修真／魔導書／技藝）：`anchor=lv-{sec}-{j}`、`price=effectivePrice`。專長已有專長卡，不重複建列卡。
+- `data/index/page_map.json`：舊頁 `p`（去尾斜線）→ 樣張 `resource_id`（來源唯一者；1,000 筆）。
+- `data/index/feature_id_map_2026-12-31.json`：37 張特性卡因 `feature.level` 由 null 補值造成的 `id` 舊→新對照（`anchor`/`uid` 不變）。
+- 樣張頁內嵌 `<script type="application/json" id="uhtrpg-resource">`（＝該 JSON 全文），每頁可獨立抽取；`build/render_resource.py` 產出，`build/build_item_index.py` 產索引。
 
 ## 原則
 

@@ -4,19 +4,12 @@
 - `data/title/<id>.json`：**機器可讀主檔**（純 JSON）
 - `reader/samples/<id>.html`：由同一份 JSON 經 `build/render_resource.py` 產生的**玩家閱讀版**（單檔 HTML＋CSS，可離線開、手機可讀、可列印）
 
-## 目前樣張（3 個大型稱號）
+## 目前樣張（全量，2027-01-01）
 
-| id | 段數 | levels | features | skills | attachments | prose/matrix |
-|---|---:|---:|---:|---:|---:|---|
-| title_死靈法師 | 1427 | 4 | 17 | 44（母檔；風月 8 在子資源） | **22 子資源**（`children` 連結；全文在 `data/child/`） | prose 1 |
-| title_薩滿祭司 | 1090 | 8 | 14 | 63（通用15＋元素17＋增強19＋恢復12） | **4 子資源**（圖騰、幽魂狼、土元素、火元素） | prose 1＋matrix 1（路線矩陣） |
-| title_鬼滅之刃 | 655 | 4 | 8 | 53（呼吸法前綴分組） | 0 | prose 1 |
-| title_唐門 | — | 4 | 8 | 11 | 1（龍鬚針） | prose 1 |
-| title_機裝體 | — | 3 | 32 | 16 | 0 | prose 3 |
-| title_太陽階梯 | — | 5 | 15 | 24 | 0 | — |
-
-- HTML：`reader/samples/title_死靈法師.html`／`title_薩滿祭司.html`／`title_鬼滅之刃.html`
-- JSON 已內嵌一份在 HTML 的 `<script type="application/json" id="uhtrpg-resource">`（同資料，整頁抽取用）
+- **1,158 份樣張**（1,132 個主資源＋26 個子資源）；首頁 `reader/samples/index.html`、物品總覽 `reader/samples/items_overview.html`。
+- 資源數：血統 216、改造 178、稱號 168、瞳術 30、修真 17、魔導書 20、技藝 209、物品 103、能量池 61、專長 130（type 計；+子資源 26）。
+- 舊頁對照：`reader/search-index.json` 1,083 頁（其中 1,000 頁有 `data/index/page_map.json` 指向樣張；其餘 83 頁（規則 64、專長/稱號總綱等 19）仍落舊 reader 頁）。
+- JSON 已內嵌一份在 HTML 的 `<script type="application/json" id="uhtrpg-resource">`（同資料，整頁抽取用；1,158/1,158 逐檔比對一致）。
 
 ## 子資料來源（試行：死靈法師、薩滿祭司）
 
