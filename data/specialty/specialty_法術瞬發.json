@@ -1,21 +1,21 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_法術瞬發",
-  "type": "專長",
-  "name": "法術瞬發",
-  "source": "資源/專長/超魔專長",
-  "category": "超魔專長",
-  "subcategory": "二階",
-  "essence": null,
-  "prerequisite": "必須有定發和默發",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
-    {
-      "kind": "prose",
-      "title": "說明",
-      "text": "你選擇一個標準動作以下級別的法術，施展它，並額外支付 5 點能量。這個法術被 “ 保留 ” ，你可以用一個反射動作激活它併產生效果。法術的等級和增幅在施展時決定，而其他細節在激活時決定。這個法術被保留至你下一次恢復魔法力池。"
-    }
-  ],
-  "notes": []
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_法術瞬發",
+ "type": "專長",
+ "name": "法術瞬發",
+ "source": "資源/專長/超魔專長",
+ "category": "超魔專長",
+ "subcategory": "二階",
+ "essence": null,
+ "prerequisite": "必須有定發和默發",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "你選擇一個標準動作以下級別的法術，施展它，並額外支付 5 點能量。這個法術被 “ 保留 ” ，你可以用一個反射動作激活它併產生效果。法術的等級和增幅在施展時決定，而其他細節在激活時決定。這個法術被保留至你下一次恢復魔法力池。"
+  }
+ ],
+ "notes": []
 }

@@ -1,21 +1,21 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_完美",
-  "type": "專長",
-  "name": "完美",
-  "source": "資源/專長/超魔專長",
-  "category": "超魔專長",
-  "subcategory": "三階",
-  "essence": null,
-  "prerequisite": "必須有龍語施法",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
-    {
-      "kind": "prose",
-      "title": "說明",
-      "text": "以極爲精確而完美的技巧使用法術能量，當需要丟傷害骰時，所有骰子全部自動取 10 （但不會因此而增加加骰）。魔力消耗增加 8 點，施法者等級在 A 以下時無法使用。"
-    }
-  ],
-  "notes": []
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_完美",
+ "type": "專長",
+ "name": "完美",
+ "source": "資源/專長/超魔專長",
+ "category": "超魔專長",
+ "subcategory": "三階",
+ "essence": null,
+ "prerequisite": "必須有龍語施法",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "以極爲精確而完美的技巧使用法術能量，當需要丟傷害骰時，所有骰子全部自動取 10 （但不會因此而增加加骰）。魔力消耗增加 8 點，施法者等級在 A 以下時無法使用。"
+  }
+ ],
+ "notes": []
 }

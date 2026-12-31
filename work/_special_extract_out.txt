@@ -1,0 +1,107 @@
+============ FLAG rows 4 bad 4
+ ROW D '初級 FLAG 使用者' | json='每次劇情世界可攜帶 2 個模因；FLAG 影響數值加值上限 4；贈送 2 個模因'
+   NO HEADING; cands [(12, '初級 FLAG 使用者： D+1000')]
+ ROW C '中級 FLAG 使用者' | json='每次劇情世界可攜帶 4 個模因；FLAG 影響數值加值上限 8；再贈送 2 個模因'
+   NO HEADING; cands [(16, '中級 FLAG 使用者： C+2000')]
+ ROW B '高級 FLAG 使用者' | json='每次劇情世界可攜帶 6 個模因；FLAG 影響數值加值上限 12；再贈送 2 個模因'
+   NO HEADING; cands [(20, '高級 FLAG 使用者： B+4000')]
+ ROW A '終極 FLAG 使用者' | json='每次劇情世界可攜帶 8 個模因；FLAG 影響數值加值上限 16；再贈送 2 個模因'
+   [no 特殊 line] seg first: ['每次劇情世界可攜帶 8 個模因。', 'FLAG 產生的影響在數值部分的加值上限爲 16.', '再贈送 2 個模因。', '每個模因單獨購買的價格爲 D+1000', '我沒有夢想，但我可以守護夢想', '模因成分：語言']
+   heading[24]='終極 FLAG 使用者： A+8000'
+   ORIG special -> '每次劇情世界可攜帶 8 個模因。\n\nFLAG 產生的影響在數值部分的加值上限爲 16.\n\n再贈送 2 個模因。'
+   OK verbatim? True
+============ 一拳超人 rows 5 bad 1
+ ROW D '' | json='+1 特性（由於沒有能量池）'
+   heading[17]='D級：'
+   ORIG special -> '由於沒有能量池，額外獲得1個特性。'
+   OK verbatim? True
+============ 兵聖 rows 4 bad 1
+ ROW D '' | json='+1 特性（沒有能量池）'
+   heading[11]='D：'
+   ORIG special -> '由於沒有能量池，額外獲得1個特性'
+   OK verbatim? True
+============ 劍舞者 rows 4 bad 1
+ ROW D '' | json='+1 特性（沒有能量池）'
+   heading[6]='D級：劍之歌'
+   ORIG special -> '由於沒有能量池，額外獲得1個特性'
+   OK verbatim? True
+============ 化妝師 rows 3 bad 1
+ ROW D '畫面' | json='+1 特性（沒有能量池）'
+   NO HEADING; cands []
+============ 奇蹟劍士 rows 3 bad 2
+ ROW D '菜 鳥劍士' | json='+1 特性（沒有能量池）'
+   NO HEADING; cands []
+ ROW B '榮譽帝王劍士' | json='−1 特性（開啓技能樹，額外減少一個特性）'
+   NO HEADING; cands []
+============ 巫師路線 rows 2 bad 2
+ ROW B '巫師訓練' | json='+1 特性（無技能樹）'
+   heading[2]='巫師訓練'
+   ORIG special -> '由於沒有技能樹，額外獲得 1 個特性。'
+   OK verbatim? True
+ ROW A '超魔導士訓練' | json='+1 特性（無技能樹）'
+   heading[10]='超魔導士訓練'
+   ORIG special -> '由於沒有技能樹，額外獲得 1 個特性。'
+   OK verbatim? True
+============ 植物師 rows 3 bad 1
+ ROW D '' | json='+1 特性（能量池：無）'
+   [no 特殊 line] seg first: ['能量池：無', '技能樹：開啓 D 級植物師技能樹', '特性：禪境花園，戰鬥植物，贈送植物（雙特性）', '禪境花園：培育植物需要空間，放置植物也一樣需要，你開闢了一個', '禪境花園是一個特殊的個人空間，你無法在這裏保存除了栽種植物所', '禪境花園可以積累陽光，當你在太陽下被照射一小時可以獲得 1 ']
+   heading[4]='D 級：'
+   ORIG special -> '能量池：無'
+   OK verbatim? True
+============ 武僧路線 rows 3 bad 1
+ ROW C '服侍訓練' | json='+1 特性（由於沒有技能樹，額外獲得 1 個特性）'
+   heading[1]='服侍訓練'
+   ORIG special -> '由於沒有技能樹，額外獲得 1 個特性。'
+   OK verbatim? True
+============ 漫遊槍手 rows 4 bad 1
+ ROW D '' | json='+1 特性（沒有能量池）'
+   heading[5]='D級'
+   ORIG special -> '由於沒有能量池，額外獲得1個特性。'
+   OK verbatim? True
+============ 牧師路線 rows 2 bad 2
+ ROW B '牧師訓練' | json='+1 特性（無技能樹）'
+   NO HEADING; cands []
+ ROW A '神官訓練' | json='+1 特性（無技能樹）'
+   NO HEADING; cands []
+============ 特工之路 rows 2 bad 1
+ ROW D '' | json='+1 特性（沒有能量池）'
+   heading[6]='D級'
+   ORIG special -> '由於沒有能量池，額外獲得1個特性。'
+   OK verbatim? True
+============ 福音傳道者 rows 4 bad 1
+ ROW D '' | json='+1 特性（由於沒有能量池，額外獲得1個特性）'
+   heading[3]='D級：'
+   ORIG special -> '由於沒有能量池，額外獲得1個特性'
+   OK verbatim? True
+============ 精血養劍術 rows 1 bad 1
+ ROW C '' | json='+2 特性（分數翻倍再翻倍，額外獲得 2 個特性）'
+   NO HEADING; cands []
+============ 老惡棍 rows 3 bad 1
+ ROW D '' | json='+1 特性（由於沒有能量池）'
+   heading[2]='D級'
+   ORIG special -> '由於沒有能量池，額外獲得1個特性。'
+   OK verbatim? True
+============ 詠唱師 rows 3 bad 1
+ ROW D '預詠唱使' | json='+1 特性（無能量池）'
+   NO HEADING; cands []
+============ 鬼畜戰士 rows 5 bad 1
+ ROW D '' | json='+1 特性（沒有能量池）'
+   heading[0]='D級鬼畜戰士'
+   ORIG special -> '由於無能量池，額外獲得1個特性。'
+   OK verbatim? True
+============ 魔法殺手 rows 4 bad 1
+ ROW D '' | json='+1 特性（由於沒有能量池，額外獲得1個特性）'
+   heading[5]='D級：'
+   ORIG special -> '由於沒有能量池，額外獲得1個特性'
+   OK verbatim? True
+============ 黑客 rows 3 bad 1
+ ROW D '' | json='+1 特性（能量池：無）'
+   [no 特殊 line] seg first: ['能量池：無', '技能樹：開啓黑客 D 級技能樹', '特性： Hack \r\none （雙特性），電腦使用（雙特性）', 'Hack \r\none ：你以一個標準動作對敏感範圍內一個目標', '電腦使用：你的電腦技能提升 1 級，最大到 5 ，並且你根據']
+   heading[6]='D 級：'
+   ORIG special -> '能量池：無'
+   OK verbatim? True
+============ 黑暗殺手 rows 3 bad 1
+ ROW D '' | json='+1 特性（由於沒有能量池，額外獲得1個特性）'
+   heading[3]='D級'
+   ORIG special -> '由於沒有能量池，額外獲得1個特性。'
+   OK verbatim? True

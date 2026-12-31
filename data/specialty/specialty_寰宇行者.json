@@ -1,32 +1,34 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_寰宇行者",
-  "type": "專長",
-  "name": "寰宇行者",
-  "source": "資源/專長/輪迴隊專長",
-  "category": "輪迴隊專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求智力9以上，感知9以上，能夠施展具備使自身進行瞬間移動效果的能力。",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_寰宇行者",
+ "type": "專長",
+ "name": "寰宇行者",
+ "source": "資源/專長/輪迴隊專長",
+ "category": "輪迴隊專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求智力9以上，感知9以上，能夠施展具備使自身進行瞬間移動效果的能力。",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "10",
-          "label": "10級：空間跳躍",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "空無一物之處綻開光芒，空間裂隙展開，巫師自其中走出。遙遠的距離在咒法的作用下宛若比鄰——即使跨越宇宙也是如此。\n\n當你對自願目標施展擁有距離限制且能夠使目標進行傳送或瞬間移動的能力時，該次可以傳送的距離翻倍。此外，若目標當前處於太空（即大氣層外），則在確定傳送起始點與終點距離時，每1光年僅視爲1000米，若如此做，則該傳送能力的施展時間提升爲原本的10倍或10分鐘，兩者取高計算。\n\nST有權禁止本專長的使用。"
-        }
-      ]
+     "level": "10",
+     "label": "10級：空間跳躍",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "空無一物之處綻開光芒，空間裂隙展開，巫師自其中走出。遙遠的距離在咒法的作用下宛若比鄰——即使跨越宇宙也是如此。\n\n當你對自願目標施展擁有距離限制且能夠使目標進行傳送或瞬間移動的能力時，該次可以傳送的距離翻倍。此外，若目標當前處於太空（即大氣層外），則在確定傳送起始點與終點距離時，每1光年僅視爲1000米，若如此做，則該傳送能力的施展時間提升爲原本的10倍或10分鐘，兩者取高計算。\n\nST有權禁止本專長的使用。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

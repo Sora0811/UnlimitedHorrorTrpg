@@ -1,67 +1,75 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_鐵砂掌",
-  "type": "專長",
-  "name": "鐵砂掌",
-  "source": "資源/專長/輪迴隊專長",
-  "category": "輪迴隊專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求肉搏技能等級5級以上，並且手能夠造成嚴重傷害",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_鐵砂掌",
+ "type": "專長",
+ "name": "鐵砂掌",
+ "source": "資源/專長/輪迴隊專長",
+ "category": "輪迴隊專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求肉搏技能等級5級以上，並且手能夠造成嚴重傷害",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "你只有在以手作爲天生武器時纔可以獲得本專長帶來的效果。"
+  },
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "prose",
-      "title": "說明",
-      "text": "你只有在以手作爲天生武器時纔可以獲得本專長帶來的效果。"
+     "level": "1",
+     "label": "1級：氣貫掌心",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你的雙手獲得【格擋】特性，並且其體積視作比原本要高1點。",
+     "priceDefault": null,
+     "effectivePrice": null
     },
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1級：氣貫掌心",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你的雙手獲得【格擋】特性，並且其體積視作比原本要高1點。"
-        },
-        {
-          "level": "2",
-          "label": "2級：勁由掌發",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你的雙手武器傷害提升1L，同時獲得【威猛】特性，並且其體積視作比原本要再高2點。"
-        },
-        {
-          "level": "3",
-          "label": "3級：勁達四梢",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你的近戰肉搏攻擊增加等同於你傳奇耐力與傳奇力量之和的【破甲】。"
-        },
-        {
-          "level": "4",
-          "label": "4級：開磚裂石",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "在進行近戰肉搏攻擊時你可以支付1點意志力，之後你該次攻擊可無視目標防禦上的格擋加值。"
-        }
-      ]
+     "level": "2",
+     "label": "2級：勁由掌發",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你的雙手武器傷害提升1L，同時獲得【威猛】特性，並且其體積視作比原本要再高2點。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3級：勁達四梢",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你的近戰肉搏攻擊增加等同於你傳奇耐力與傳奇力量之和的【破甲】。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "4",
+     "label": "4級：開磚裂石",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "在進行近戰肉搏攻擊時你可以支付1點意志力，之後你該次攻擊可無視目標防禦上的格擋加值。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

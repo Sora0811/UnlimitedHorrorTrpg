@@ -6,6 +6,8 @@
    "level": "D",
    "label": "D級：原生體Orphnoch",
    "price": "D+600",
+   "priceDefault": "D+600",
+   "effectivePrice": "D+600",
    "attributes": "力量＋2 耐力+1 感知＋1",
    "pool": null,
    "trees": [
@@ -45,6 +47,8 @@
    "level": "D",
    "label": "D 級：遊刃在黑暗巷口的獵狗",
    "price": null,
+   "priceDefault": "D+600",
+   "effectivePrice": "D+600",
    "attributes": "敏捷 +2 ，感知 +1 ，決心 +1",
    "pool": null,
    "trees": [
@@ -101,6 +105,8 @@
    "level": "D",
    "label": "D級",
    "price": "D+500",
+   "priceDefault": null,
+   "effectivePrice": "D+500",
    "attributes": "耐力+2，風度+2",
    "pool": null,
    "trees": [],
@@ -127,6 +133,8 @@
    "level": "C",
    "label": "C級",
    "price": "C+1000",
+   "priceDefault": null,
+   "effectivePrice": "C+1000",
    "attributes": "風度+3.耐力+3",
    "pool": null,
    "trees": [
@@ -280,6 +288,8 @@
    "level": "D",
    "label": "",
    "price": "D+500",
+   "priceDefault": "D+1000",
+   "effectivePrice": "D+500",
    "attributes": null,
    "pool": null,
    "trees": [
@@ -289,7 +299,7 @@
     {
      "name": "大隱於市",
      "rank": "三特性",
-     "text": null
+     "text": "當你身穿與本部影片和區域中外形和風格類似的服裝，並擁有與該區域中大部分生物相似，總之，不那麼引人注目的外貌（例如，星戰中坐滿了外星人和地球人的酒吧會讓你的外貌不那麼引人注目，但在唐朝的街上穿着襯衫和牛仔褲則極爲顯眼）時，在人流較爲密集（由ST判定，一般來說，非雙休日的步行街即可達到“較爲密集”）的區域中，你獲得“隱身”，這是C級自然本質的反偵測能力；此外，你無視因人潮擁堵而產生的困難地形。\n特殊地，當你身穿一身極爲顯眼、風騷無比、帶着兜帽的歐洲中世紀白袍時，你也可以得到本特性提供的所有效果。"
     }
    ],
    "special": null,
@@ -319,6 +329,8 @@
    "level": "D",
    "label": "低階鍊金書",
    "price": "D+1000",
+   "priceDefault": "D+1000",
+   "effectivePrice": "D+1000",
    "attributes": null,
    "pool": null,
    "trees": [
@@ -348,6 +360,8 @@
    "level": "D",
    "label": "",
    "price": "D+1000",
+   "priceDefault": "D+1000",
+   "effectivePrice": "D+1000",
    "attributes": null,
    "pool": "魔力",
    "trees": [
@@ -357,7 +371,7 @@
     {
      "name": "強化魔彈",
      "rank": "四特性",
-     "text": null
+     "text": "當你進行遠程槍械攻擊時，可以額外支付1點魔力，隨後你該次攻擊發射的彈藥視爲+4彈藥，並且在該次攻擊中你每應用了1個本流派技能樹下的能力，該彈藥的附魔等級便提升1級，最高提升至6級。應用了本流派技能樹下能力的攻擊所發射的彈藥被稱爲“魔彈”。\n你每天最多隻能發射6發“魔彈”，若你當天發射的魔彈超過6發，則每一發的魔彈都會在你該次攻擊結束後以相同的攻擊效果與DP對你進行攻擊，如果你這次攻擊同時將目標與自己作爲攻擊目標一般。“魔彈”的使用次數會在每天0點時重置爲0。\n使用“魔彈”時，你只能選擇單發，並且只能以實體彈藥爲彈藥的槍械纔可以發射“魔彈”。"
     }
    ],
    "special": null,
@@ -392,6 +406,8 @@
    "level": "D",
    "label": "超鏈者",
    "price": "D+1000",
+   "priceDefault": "D+1000",
+   "effectivePrice": "D+1000",
    "attributes": null,
    "pool": null,
    "trees": [

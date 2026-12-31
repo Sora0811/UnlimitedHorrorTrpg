@@ -1,52 +1,58 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_狂野法術",
-  "type": "專長",
-  "name": "狂野法術",
-  "source": "資源/專長/輪迴隊專長",
-  "category": "輪迴隊專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求智力6以上，神祕學技能或學識技能6級以上",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_狂野法術",
+ "type": "專長",
+ "name": "狂野法術",
+ "source": "資源/專長/輪迴隊專長",
+ "category": "輪迴隊專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求智力6以上，神祕學技能或學識技能6級以上",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1級：不穩定因素",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你每次進行施法檢定前必須先投擲1個D10，這不是一個檢定，若結果爲1，則你該次施法檢定失去1個成功數，若結果爲8或9，你該次施法檢定獲得4DP專長加值，若結果爲10，則你該次施法檢定獲得6DP專長加值。"
-        },
-        {
-          "level": "2",
-          "label": "2級：野性法術",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "在施展法術時，若該法術需要且只需要進行1次施法檢定，你可以選擇宣言該次法術爲一個“野性法術”，之後若你在“不穩定因素”專長投擲D10時結果爲1，則你該次法術的威力值視爲0。若結果爲8、9或10，則該法術等級視作比原本要高1級（D→C，C→B，B→A，雙支線視同單支線進行計算），這會改變與法術支線等級掛鉤的數值（如威力值），本能力無法與臨時升階疊加，若該法術等級爲S級，則改爲在該次施法檢定上獲得3個附加成功。"
-        },
-        {
-          "level": "3",
-          "label": "3級：狂野法師",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "若你在“不穩定因素”專長投擲D10時結果爲8、9或10，則你該次施法檢定獲得【9加骰】，同時你可以額外支付2點意志力，使該次施法檢定改爲獲得【8加骰】。"
-        }
-      ]
+     "level": "1",
+     "label": "1級：不穩定因素",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你每次進行施法檢定前必須先投擲1個D10，這不是一個檢定，若結果爲1，則你該次施法檢定失去1個成功數，若結果爲8或9，你該次施法檢定獲得4DP專長加值，若結果爲10，則你該次施法檢定獲得6DP專長加值。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "2",
+     "label": "2級：野性法術",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "在施展法術時，若該法術需要且只需要進行1次施法檢定，你可以選擇宣言該次法術爲一個“野性法術”，之後若你在“不穩定因素”專長投擲D10時結果爲1，則你該次法術的威力值視爲0。若結果爲8、9或10，則該法術等級視作比原本要高1級（D→C，C→B，B→A，雙支線視同單支線進行計算），這會改變與法術支線等級掛鉤的數值（如威力值），本能力無法與臨時升階疊加，若該法術等級爲S級，則改爲在該次施法檢定上獲得3個附加成功。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3級：狂野法師",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "若你在“不穩定因素”專長投擲D10時結果爲8、9或10，則你該次施法檢定獲得【9加骰】，同時你可以額外支付2點意志力，使該次施法檢定改爲獲得【8加骰】。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

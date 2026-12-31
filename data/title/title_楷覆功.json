@@ -1,90 +1,104 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "title_楷覆功",
-  "type": "稱號",
-  "name": "楷覆功",
-  "source": "資源/稱號/遠程類/楷覆功",
-  "essence": null,
-  "prerequisite": null,
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "title_楷覆功",
+ "type": "稱號",
+ "name": "楷覆功",
+ "source": "資源/稱號/遠程類/楷覆功",
+ "essence": null,
+ "prerequisite": null,
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "楷覆功一級",
-          "label": "",
-          "price": "300",
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": null
-        },
-        {
-          "level": "楷覆功二級",
-          "label": "",
-          "price": "300+3XP",
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": null
-        },
-        {
-          "level": "楷覆功三級",
-          "label": "",
-          "price": "500+3XP",
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": null
-        },
-        {
-          "level": "D",
-          "label": "",
-          "price": "D+500+5XP",
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": null
-        },
-        {
-          "level": "D",
-          "label": "",
-          "price": "D+1000+5XP",
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": null
-        },
-        {
-          "level": "楷覆功六級",
-          "label": "",
-          "price": "DD+1000+7XP",
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": null
-        },
-        {
-          "level": "楷覆功七級",
-          "label": "",
-          "price": "DD+1500+10XP",
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": null
-        }
-      ]
+     "level": "楷覆功一級",
+     "label": "",
+     "price": "300",
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": null,
+     "priceDefault": null,
+     "effectivePrice": "300"
+    },
+    {
+     "level": "楷覆功二級",
+     "label": "",
+     "price": "300+3XP",
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": null,
+     "priceDefault": null,
+     "effectivePrice": "300+3XP"
+    },
+    {
+     "level": "楷覆功三級",
+     "label": "",
+     "price": "500+3XP",
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": null,
+     "priceDefault": null,
+     "effectivePrice": "500+3XP"
+    },
+    {
+     "level": "D",
+     "label": "",
+     "price": "D+500+5XP",
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": null,
+     "priceDefault": "D+1000",
+     "effectivePrice": "D+500+5XP"
+    },
+    {
+     "level": "D",
+     "label": "",
+     "price": "D+1000+5XP",
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": null,
+     "priceDefault": "D+1000",
+     "effectivePrice": "D+1000+5XP"
+    },
+    {
+     "level": "楷覆功六級",
+     "label": "",
+     "price": "DD+1000+7XP",
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": null,
+     "priceDefault": null,
+     "effectivePrice": "DD+1000+7XP"
+    },
+    {
+     "level": "楷覆功七級",
+     "label": "",
+     "price": "DD+1500+10XP",
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": null,
+     "priceDefault": null,
+     "effectivePrice": "DD+1500+10XP"
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

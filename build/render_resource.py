@@ -76,22 +76,26 @@ def render_tree_features(items):
     return '\n'.join(out)
 
 
-def render_levels(sec, featmap=None, opt_all=None, feat_anchor=None, used_anchors=None):
+def render_levels(sec, featmap=None, opt_all=None, feat_anchor=None, used_anchors=None, featname=None):
     featmap = featmap or {}
     opt_all = opt_all or {}
     feat_anchor = feat_anchor or {}
     used_anchors = used_anchors if used_anchors is not None else set()
+    featname = featname or {}
+    sid = sec.get('_i', 0)
     out = [f'<section id="sec-{abs(hash(sec.get("title","")))}" class="block"><h2>{esc(sec.get("title", "等級"))}</h2><div class="levels">']
-    for r in sec.get('rows', []):
+    for j, r in enumerate(sec.get('rows', [])):
         badge = r.get('level') or ''
         label = r.get('label') or ''
         price = r.get('price')
-        out.append(f'<article class="level-card" data-branch="{esc(r.get("branch") or "")}">')
+        out.append(f'<article class="level-card" id="lv-{sid}-{j}" data-branch="{esc(r.get("branch") or "")}">')
         out.append(f'<div class="lv-head"><span class="lv-badge">{esc(badge)}</span>')
         if label and label not in (badge, f'{badge} 級', f'{badge}級'):
             out.append(f'<span class="lv-label">{esc(label)}</span>')
         if price:
             out.append(f'<span class="price">{esc(price)}</span>')
+        elif r.get('effectivePrice'):
+            out.append(f'<span class="price price-rule" title="原文未標此級價格；依規則預設價">{esc(r["effectivePrice"])}<small>（預設價）</small></span>')
         out.append('<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>')
         if r.get('branch'):
             out.append(f'<div class="lv-branch">{esc(r["branch"])}</div>')
@@ -116,6 +120,9 @@ def render_levels(sec, featmap=None, opt_all=None, feat_anchor=None, used_anchor
                 k2 = (None, r.get('level'), nm)
                 it = featmap.get(k1) or featmap.get(k2) or {}
                 matched = k1 if k1 in featmap else (k2 if k2 in featmap else None)
+                if not it and featname.get(nm):
+                    it = featname[nm]
+                    matched = (it.get('branch') or None, it.get('level'), nm)
                 anchor = feat_anchor.get(matched) if matched else None
                 id_attr = ''
                 if anchor and anchor not in used_anchors:
@@ -400,6 +407,8 @@ h2::before{content:"◆";color:var(--accent);font-size:.7em;margin-right:10px;ve
 .lv-badge{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;padding:0 10px;border-radius:50%;background:var(--accent);color:#fff;font-size:1.05rem;letter-spacing:.02em;font-weight:700}
 .lv-label{font-size:1.12rem;font-weight:700;letter-spacing:.03em}
 .price{margin-left:auto;font-family:Georgia,"Times New Roman",serif;font-size:1rem;font-weight:700;color:var(--accent);background:#fbf1df;border:1px solid #e8d3a9;border-radius:999px;padding:2px 14px;white-space:nowrap}
+.price-rule{background:#f4f4f2;border-color:#d8d8d3;color:#6b6b66;font-weight:600}
+.price-rule small{font-size:.72rem;font-weight:400;margin-left:2px}
 .lv-branch{font-size:.85rem;color:var(--muted);margin-top:4px}
 .marks{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
 .mark{font-size:.86rem;padding:2px 10px;border-radius:3px;background:#edf2f4;border:1px solid #cfdde3;color:var(--blue)}
@@ -546,6 +555,8 @@ def render(d):
     featmap = {}
     feat_key_anchor = {}
     feat_item_anchor = {}
+    featname = {}
+    featname_cnt = {}
     for si, s in enumerate(secs):
         if s.get('kind') == 'features':
             for j, it in enumerate(s.get('items', [])):
@@ -553,6 +564,10 @@ def render(d):
                 featmap.setdefault(key, it)
                 feat_key_anchor.setdefault(key, f'f-{si}-{j}')
                 feat_item_anchor[id(it)] = f'f-{si}-{j}'
+                nm = it.get('name')
+                featname_cnt[nm] = featname_cnt.get(nm, 0) + 1
+                featname[nm] = it
+    featname = {k: v for k, v in featname.items() if featname_cnt.get(k) == 1}
     used_keys = set()
     for s in secs:
         if s.get('kind') == 'levels':
@@ -638,7 +653,7 @@ def render(d):
             out.append(render_tree_features(tree_leftover))
             tree_rendered = True
         if s.get('kind') == 'levels':
-            html_s = render_levels(s, featmap, opt_all, feat_key_anchor, used_feat_anchors)
+            html_s = render_levels(dict(s, _i=i), featmap, opt_all, feat_key_anchor, used_feat_anchors, featname)
         elif s.get('kind') == 'items':
             html_s = render_items(dict(s, _i=i))
         elif s.get('kind') in ('skills', 'attachments'):

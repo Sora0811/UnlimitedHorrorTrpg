@@ -1,21 +1,21 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_延時",
-  "type": "專長",
-  "name": "延時",
-  "source": "資源/專長/超魔專長",
-  "category": "超魔專長",
-  "subcategory": "一階",
-  "essence": null,
-  "prerequisite": null,
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
-    {
-      "kind": "prose",
-      "title": "說明",
-      "text": "將法術的可用時間延長一倍，但若持續時間是 “ 一個場景 ” 或者 “ 專注 ” 和 “ 永久 ” ， “ 立即 ” ，則無法延長。魔力消耗增加 2 點，施法者等級在 C 以下時無法使用。"
-    }
-  ],
-  "notes": []
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_延時",
+ "type": "專長",
+ "name": "延時",
+ "source": "資源/專長/超魔專長",
+ "category": "超魔專長",
+ "subcategory": "一階",
+ "essence": null,
+ "prerequisite": null,
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "將法術的可用時間延長一倍，但若持續時間是 “ 一個場景 ” 或者 “ 專注 ” 和 “ 永久 ” ， “ 立即 ” ，則無法延長。魔力消耗增加 2 點，施法者等級在 C 以下時無法使用。"
+  }
+ ],
+ "notes": []
 }

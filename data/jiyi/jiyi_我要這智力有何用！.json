@@ -1,37 +1,37 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "jiyi_我要這智力有何用！",
-  "type": "技藝",
-  "name": "我要這智力有何用！",
-  "source": "資源/技藝/其他能力/我要這智力有何用！",
-  "essence": "特異本質",
-  "prerequisite": null,
-  "oncePrice": "D+500",
-  "summary": "這是來自某個無限空間的強（ben）者（dan）冰糖的畢生所學。冰糖曰：“智力這種東西有卵用，還不如換點力量砍死人。”",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "jiyi_我要這智力有何用！",
+ "type": "技藝",
+ "name": "我要這智力有何用！",
+ "source": "資源/技藝/其他能力/我要這智力有何用！",
+ "essence": "特異本質",
+ "prerequisite": null,
+ "oncePrice": "D+500",
+ "summary": "這是來自某個無限空間的強（ben）者（dan）冰糖的畢生所學。冰糖曰：“智力這種東西有卵用，還不如換點力量砍死人。”",
+ "sections": [
+  {
+   "kind": "skills",
+   "title": "我要這智力有何用！",
+   "items": [
     {
-      "kind": "skills",
-      "title": "我要這智力有何用！",
-      "items": [
-        {
-          "name": "我要這智力有何用！",
-          "level": "D",
-          "price": "D+500",
-          "branch": null,
-          "prerequisite": null,
-          "action": "迅捷動作",
-          "cost": "1點意志力",
-          "dc": null,
-          "range": "無",
-          "area": "無",
-          "target": "自身",
-          "duration": "一個場景",
-          "text": null,
-          "effect": "施展本能力時，你可以對自己造成X點不可避免的智力傷害，以此法造成的智力傷害僅能在24小時後自動恢復。\n\n效果持續期間，你在力量相關檢定上獲得X個附加成功，在施展本能力後的24小時內，你無法再次施展本能力，X最多爲你傳奇力量*3點。",
-          "note": null
-        }
-      ]
+     "name": "我要這智力有何用！",
+     "level": "D",
+     "price": "D+500",
+     "branch": null,
+     "prerequisite": null,
+     "action": "迅捷動作",
+     "cost": "1點意志力",
+     "dc": null,
+     "range": "無",
+     "area": "無",
+     "target": "自身",
+     "duration": "一個場景",
+     "text": null,
+     "effect": "施展本能力時，你可以對自己造成X點不可避免的智力傷害，以此法造成的智力傷害僅能在24小時後自動恢復。\n\n效果持續期間，你在力量相關檢定上獲得X個附加成功，在施展本能力後的24小時內，你無法再次施展本能力，X最多爲你傳奇力量*3點。",
+     "note": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

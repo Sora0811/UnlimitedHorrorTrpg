@@ -1,53 +1,55 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "gaizao_漢堡哥",
-  "type": "改造",
-  "name": "漢堡哥",
-  "source": "資源/改造/特異本質改造/契約者/漢堡哥",
-  "essence": "特異本質",
-  "prerequisite": null,
-  "oncePrice": "C +1 0 00",
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "gaizao_漢堡哥",
+ "type": "改造",
+ "name": "漢堡哥",
+ "source": "資源/改造/特異本質改造/契約者/漢堡哥",
+ "essence": "特異本質",
+ "prerequisite": null,
+ "oncePrice": "C +1 0 00",
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "一次性",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "一次性",
-      "rows": [
-        {
-          "level": "一次性",
-          "label": "一次性改造",
-          "price": "C +1 0 00",
-          "pool": null,
-          "trees": [],
-          "traits": [
-            {
-              "name": "超急速閃避",
-              "rank": "四特性"
-            }
-          ],
-          "special": "由於沒有技能樹，額外獲得2點屬性\n\n一次性改造，獲得2個特性",
-          "text": null,
-          "attributes": "力量+3 敏捷+3 耐力+2"
-        }
-      ]
-    },
-    {
-      "kind": "features",
-      "title": "特性詳述",
-      "items": [
-        {
-          "name": "超急速閃避",
-          "level": "一次性",
-          "rank": "四特性",
-          "text": "你的基礎移動速度增加10米。漢堡哥的能力是超高速移動。你可以以反射動作選擇向一個方向移動1D10米，同時下一輪的基礎速度增加20米。\n\n每日可使用你敏捷/次，之後每次使用需消耗1點意志力。"
-        }
-      ]
-    },
-    {
-      "kind": "prose",
-      "title": "代價",
-      "text": "喫一個漢堡包，最小也要兒童型"
+     "level": "一次性",
+     "label": "一次性改造",
+     "price": "C +1 0 00",
+     "pool": null,
+     "trees": [],
+     "traits": [
+      {
+       "name": "超急速閃避",
+       "rank": "四特性"
+      }
+     ],
+     "special": "由於沒有技能樹，額外獲得2點屬性\n\n一次性改造，獲得2個特性",
+     "text": null,
+     "attributes": "力量+3 敏捷+3 耐力+2",
+     "priceDefault": null,
+     "effectivePrice": "C +1 0 00"
     }
-  ],
-  "notes": []
+   ]
+  },
+  {
+   "kind": "features",
+   "title": "特性詳述",
+   "items": [
+    {
+     "name": "超急速閃避",
+     "level": "一次性",
+     "rank": "四特性",
+     "text": "你的基礎移動速度增加10米。漢堡哥的能力是超高速移動。你可以以反射動作選擇向一個方向移動1D10米，同時下一輪的基礎速度增加20米。\n\n每日可使用你敏捷/次，之後每次使用需消耗1點意志力。"
+    }
+   ]
+  },
+  {
+   "kind": "prose",
+   "title": "代價",
+   "text": "喫一個漢堡包，最小也要兒童型"
+  }
+ ],
+ "notes": []
 }

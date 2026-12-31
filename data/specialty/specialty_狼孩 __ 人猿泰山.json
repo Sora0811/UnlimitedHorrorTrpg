@@ -1,32 +1,34 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_狼孩 / 人猿泰山",
-  "type": "專長",
-  "name": "狼孩 / 人猿泰山",
-  "source": "資源/專長/建卡專長",
-  "category": "建卡專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求智力1以下",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_狼孩 / 人猿泰山",
+ "type": "專長",
+ "name": "狼孩 / 人猿泰山",
+ "source": "資源/專長/建卡專長",
+ "category": "建卡專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求智力1以下",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "3",
-          "label": "3級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "被狼所撫養的人類幼童被稱之爲狼孩，身爲人之子按照野獸的方式而活。他們的存在證明了人類的知識與才能不是天賦的，直立行走和言語也並非天生的本能。 你免疫自然環境的困難地形，並獲得專長 - 鋼鐵胃袋，同時你的天生武器可以造成嚴重傷害。 母語僅有狼語，專長和技能僅能分配在與野獸相關的能力上。\n\n若選擇爲人猿泰山，則 你在攀爬時可以不進行攀爬檢定，改爲使用基礎移動速度一半的速度進行攀爬。並且你的跳躍檢定始終視爲已助跑。母語僅有猿語，專長和技能僅能分配在與野獸相關的能力上。 你如同野獸一般畏懼火焰，看見火焰時你會無法避免的獲得 1 點異常情緒點數 - 恐懼。"
-        }
-      ]
+     "level": "3",
+     "label": "3級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "被狼所撫養的人類幼童被稱之爲狼孩，身爲人之子按照野獸的方式而活。他們的存在證明了人類的知識與才能不是天賦的，直立行走和言語也並非天生的本能。 你免疫自然環境的困難地形，並獲得專長 - 鋼鐵胃袋，同時你的天生武器可以造成嚴重傷害。 母語僅有狼語，專長和技能僅能分配在與野獸相關的能力上。\n\n若選擇爲人猿泰山，則 你在攀爬時可以不進行攀爬檢定，改爲使用基礎移動速度一半的速度進行攀爬。並且你的跳躍檢定始終視爲已助跑。母語僅有猿語，專長和技能僅能分配在與野獸相關的能力上。 你如同野獸一般畏懼火焰，看見火焰時你會無法避免的獲得 1 點異常情緒點數 - 恐懼。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

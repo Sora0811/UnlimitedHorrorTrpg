@@ -1,32 +1,34 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_靈異第六感",
-  "type": "專長",
-  "name": "靈異第六感",
-  "source": "資源/專長/建卡專長",
-  "category": "建卡專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求感知 2",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_靈異第六感",
+ "type": "專長",
+ "name": "靈異第六感",
+ "source": "資源/專長/建卡專長",
+ "category": "建卡專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求感知 2",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "2",
-          "label": "2 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你對於超自然事物有第六感。在遇到相關的事物時，身體會有所反應，可能是以頭髮豎起、手臂的雞皮疙瘩、背脊升起的寒氣來感覺判斷，這因人而異。你不一定聽到或看到，也不一定知道究竟是怎麼一回事。 人物在感知的相關檢定上獲得 1 DP 專長加值。"
-        }
-      ]
+     "level": "2",
+     "label": "2 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你對於超自然事物有第六感。在遇到相關的事物時，身體會有所反應，可能是以頭髮豎起、手臂的雞皮疙瘩、背脊升起的寒氣來感覺判斷，這因人而異。你不一定聽到或看到，也不一定知道究竟是怎麼一回事。 人物在感知的相關檢定上獲得 1 DP 專長加值。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

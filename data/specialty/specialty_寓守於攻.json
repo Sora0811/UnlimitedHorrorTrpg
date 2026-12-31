@@ -1,32 +1,34 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_寓守於攻",
-  "type": "專長",
-  "name": "寓守於攻",
-  "source": "資源/專長/戰鬥系專長",
-  "category": "戰鬥專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求智力3",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_寓守於攻",
+ "type": "專長",
+ "name": "寓守於攻",
+ "source": "資源/專長/戰鬥系專長",
+ "category": "戰鬥專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求智力3",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "4",
-          "label": "4 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "人物在進行一次近戰攻擊檢定時，可以選擇在該次檢定中承受最多等同於自身智力或敏捷值（兩者取高） *1 點無名減值，之後使自身在防禦上獲得等額的閃避加值，人物在受到一次攻擊後失去該加值。"
-        }
-      ]
+     "level": "4",
+     "label": "4 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "人物在進行一次近戰攻擊檢定時，可以選擇在該次檢定中承受最多等同於自身智力或敏捷值（兩者取高） *1 點無名減值，之後使自身在防禦上獲得等額的閃避加值，人物在受到一次攻擊後失去該加值。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

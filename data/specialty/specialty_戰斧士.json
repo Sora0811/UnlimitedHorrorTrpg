@@ -1,77 +1,87 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_戰斧士",
-  "type": "專長",
-  "name": "戰斧士",
-  "source": "資源/專長/戰鬥系專長",
-  "category": "戰鬥專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求力量 4 ，白刃技能2級並擁有專業“斧”",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_戰斧士",
+ "type": "專長",
+ "name": "戰斧士",
+ "source": "資源/專長/戰鬥系專長",
+ "category": "戰鬥專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求力量 4 ，白刃技能2級並擁有專業“斧”",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "你必須使用武器分類爲“巨斧”的白刃武器才能使用和獲得本專長帶來的所有效果。"
+  },
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "prose",
-      "title": "說明",
-      "text": "你必須使用武器分類爲“巨斧”的白刃武器才能使用和獲得本專長帶來的所有效果。"
+     "level": "1",
+     "label": "1 級：劈山",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "二郎救母，力劈華山。\n\n人物在進行近戰白刃攻擊檢定時，獲得等同於本專長等級的專長加值。",
+     "priceDefault": null,
+     "effectivePrice": null
     },
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1 級：劈山",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "二郎救母，力劈華山。\n\n人物在進行近戰白刃攻擊檢定時，獲得等同於本專長等級的專長加值。"
-        },
-        {
-          "level": "2",
-          "label": "2 級：裂地",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "裂地之威！！\n\n人物使用的武器獲得【威猛】特性。若其原本具有【威猛】特性，則在攻擊進行格擋的敵人時改爲額外增加等同於武器體積的 DP 加值， 而非原本的一半。"
-        },
-        {
-          "level": "3",
-          "label": "3 級：分海",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "分開大海的不是斧頭，是斧頭中附着的信念。\n\n現在人物所使用武器的【威猛】特性對目標的基礎防禦也開始有效，人物每因【威猛】獲得1點DP，則目標根據格擋防禦，閃避防禦，基礎防禦的順序降低防禦，並且【威猛】特性現在帶來的 DP 加值可以超過目標的格擋防禦值。"
-        },
-        {
-          "level": "4",
-          "label": "4 級：撕天",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "撕破天地的威懾。\n\n人物在進行近戰白刃攻擊時，該武器傷害提升等同於本專長等級的數值。"
-        },
-        {
-          "level": "5",
-          "label": "5 級：破宇",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "混混沌沌暗宇宙，盤古揮斧破乾坤。\n\n人物可以以一個迅捷動作，使其本輪內所有近戰白刃攻擊承受最多等於本專長等級的無名減值，獲得同等數量的附加成功。"
-        }
-      ]
+     "level": "2",
+     "label": "2 級：裂地",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "裂地之威！！\n\n人物使用的武器獲得【威猛】特性。若其原本具有【威猛】特性，則在攻擊進行格擋的敵人時改爲額外增加等同於武器體積的 DP 加值， 而非原本的一半。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3 級：分海",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "分開大海的不是斧頭，是斧頭中附着的信念。\n\n現在人物所使用武器的【威猛】特性對目標的基礎防禦也開始有效，人物每因【威猛】獲得1點DP，則目標根據格擋防禦，閃避防禦，基礎防禦的順序降低防禦，並且【威猛】特性現在帶來的 DP 加值可以超過目標的格擋防禦值。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "4",
+     "label": "4 級：撕天",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "撕破天地的威懾。\n\n人物在進行近戰白刃攻擊時，該武器傷害提升等同於本專長等級的數值。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "5",
+     "label": "5 級：破宇",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "混混沌沌暗宇宙，盤古揮斧破乾坤。\n\n人物可以以一個迅捷動作，使其本輪內所有近戰白刃攻擊承受最多等於本專長等級的無名減值，獲得同等數量的附加成功。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

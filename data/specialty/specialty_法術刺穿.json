@@ -1,21 +1,21 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_法術刺穿",
-  "type": "專長",
-  "name": "法術刺穿",
-  "source": "資源/專長/超魔專長",
-  "category": "超魔專長",
-  "subcategory": "一階",
-  "essence": null,
-  "prerequisite": null,
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
-    {
-      "kind": "prose",
-      "title": "說明",
-      "text": "強化法術的穿透力，使得法術能夠獲得『貫穿』特性。只有射線類法術才能搭配此超魔技巧。魔力消耗增加 2 點，施法者等級在 C 級以下無法使用。"
-    }
-  ],
-  "notes": []
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_法術刺穿",
+ "type": "專長",
+ "name": "法術刺穿",
+ "source": "資源/專長/超魔專長",
+ "category": "超魔專長",
+ "subcategory": "一階",
+ "essence": null,
+ "prerequisite": null,
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "強化法術的穿透力，使得法術能夠獲得『貫穿』特性。只有射線類法術才能搭配此超魔技巧。魔力消耗增加 2 點，施法者等級在 C 級以下無法使用。"
+  }
+ ],
+ "notes": []
 }

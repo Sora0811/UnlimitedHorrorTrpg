@@ -1,38 +1,38 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "jiyi_戰鬥中回覆",
-  "type": "技藝",
-  "name": "戰鬥中回覆",
-  "source": "資源/技藝/護身勁/戰鬥中回覆",
-  "essence": null,
-  "prerequisite": "死硬 5 ，耐力 11+ ，意志 11+",
-  "oncePrice": "C+3000",
-  "summary": "那些弱小的敵人冀望以圍毆取勝，但你的數據告訴他們，不可能！。",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "jiyi_戰鬥中回覆",
+ "type": "技藝",
+ "name": "戰鬥中回覆",
+ "source": "資源/技藝/護身勁/戰鬥中回覆",
+ "essence": null,
+ "prerequisite": "死硬 5 ，耐力 11+ ，意志 11+",
+ "oncePrice": "C+3000",
+ "summary": "那些弱小的敵人冀望以圍毆取勝，但你的數據告訴他們，不可能！。",
+ "sections": [
+  {
+   "kind": "skills",
+   "title": "技能",
+   "items": [
     {
-      "kind": "skills",
-      "title": "技能",
-      "items": [
-        {
-          "name": "戰鬥中回覆",
-          "level": null,
-          "price": null,
-          "branch": "技能",
-          "prerequisite": null,
-          "action": null,
-          "cost": null,
-          "dc": null,
-          "range": null,
-          "area": null,
-          "target": null,
-          "duration": null,
-          "text": "\"10 秒大約 400 嗎。這就是你們對我造成的總傷害，我的等級是 78 ， HP14500 ，戰鬥中回覆帶來的自動回覆是 10 秒 600 點，你們無論打幾小時都殺不了我的。 \"\n\n啓動：當你的生命值全部都是【完好】時，消耗 5 點意志以及一個整輪動作啓動，你獲得以下效果，之後只要繼續消耗整輪動作保持姿勢，則效果依然存在，否則需要重新啓動。\n\n1. 你獲得等同於你耐力值的再生。\n\n2. 你不會因爲生命槽被傷害填滿而陷入昏迷。\n\n3. 若你因爲任何原因受到任何不良狀態達成嚴重後果，則該狀態強制終止。",
-          "effect": null,
-          "note": "護身勁",
-          "produces": null
-        }
-      ]
+     "name": "戰鬥中回覆",
+     "level": null,
+     "price": null,
+     "branch": "技能",
+     "prerequisite": null,
+     "action": null,
+     "cost": null,
+     "dc": null,
+     "range": null,
+     "area": null,
+     "target": null,
+     "duration": null,
+     "text": "\"10 秒大約 400 嗎。這就是你們對我造成的總傷害，我的等級是 78 ， HP14500 ，戰鬥中回覆帶來的自動回覆是 10 秒 600 點，你們無論打幾小時都殺不了我的。 \"\n\n啓動：當你的生命值全部都是【完好】時，消耗 5 點意志以及一個整輪動作啓動，你獲得以下效果，之後只要繼續消耗整輪動作保持姿勢，則效果依然存在，否則需要重新啓動。\n\n1. 你獲得等同於你耐力值的再生。\n\n2. 你不會因爲生命槽被傷害填滿而陷入昏迷。\n\n3. 若你因爲任何原因受到任何不良狀態達成嚴重後果，則該狀態強制終止。",
+     "effect": null,
+     "note": "護身勁",
+     "produces": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

@@ -1,52 +1,58 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_魔眼使",
-  "type": "專長",
-  "name": "魔眼使",
-  "source": "資源/專長/輪迴隊專長",
-  "category": "輪迴隊專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求擁有瞳術",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_魔眼使",
+ "type": "專長",
+ "name": "魔眼使",
+ "source": "資源/專長/輪迴隊專長",
+ "category": "輪迴隊專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求擁有瞳術",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1級：眩術",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你在開啓、維持瞳術以及施展瞳術下的能力（包括瞳術技能樹下的能力）時，每次所需支付的能量減少1點，最低降至1點。"
-        },
-        {
-          "level": "2",
-          "label": "2級：忌諱力量",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你在施展施展瞳術下的能力（包括瞳術技能樹下的能力）時，若該能力需要進行檢定，你可以在相關檢定上獲得5DP專長加值。"
-        },
-        {
-          "level": "3",
-          "label": "3級：魔眼使",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "選擇一項你當前已擁有的瞳術，一旦選定不可更改。之後你每場景第一次開啓該瞳術時所需支付的能量降低3點（最低可降至0點），並且所需的動作降低1級（最低降至迅捷動作）。"
-        }
-      ]
+     "level": "1",
+     "label": "1級：眩術",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你在開啓、維持瞳術以及施展瞳術下的能力（包括瞳術技能樹下的能力）時，每次所需支付的能量減少1點，最低降至1點。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "2",
+     "label": "2級：忌諱力量",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你在施展施展瞳術下的能力（包括瞳術技能樹下的能力）時，若該能力需要進行檢定，你可以在相關檢定上獲得5DP專長加值。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3級：魔眼使",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "選擇一項你當前已擁有的瞳術，一旦選定不可更改。之後你每場景第一次開啓該瞳術時所需支付的能量降低3點（最低可降至0點），並且所需的動作降低1級（最低降至迅捷動作）。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

@@ -236,6 +236,38 @@ def build_cards(d, is_child=False):
         }
         cards.append(card)
 
+    # 等級列卡（D/C/… 可搜、可錨定）：專長已有專長卡（doc 級）故不重複
+    if d.get('type') != '專長':
+        typ = d.get('type') or ''
+        for si, s in enumerate(secs):
+            if s.get('kind') != 'levels':
+                continue
+            for j, r in enumerate(s.get('rows', [])):
+                lv = r.get('level')
+                tr = ' '.join(t.get('name') or '' for t in (r.get('traits') or []))
+                extra = clip(' '.join(x for x in (
+                    r.get('label') or '', r.get('attributes') or '', r.get('special') or '',
+                    r.get('pool') or '', ' '.join(r.get('trees') or []), tr, r.get('text') or '',
+                    d.get('summary') or '') if x), 420)
+                summ_src = ' '.join(x for x in (r.get('label') or '', r.get('text') or '', r.get('special') or '') if x)
+                eff = r.get('effectivePrice') or r.get('price')
+                cards.append({
+                    'id': f'{rid}/level/{si}-{j}',
+                    'name': d.get('name', ''),
+                    'kind': typ,
+                    'resource_id': rid,
+                    'parent_id': d.get('parent') if is_child else rid,
+                    'level': lv,
+                    'price': eff,
+                    'acquisition': None,
+                    'prerequisite': d.get('prerequisite'),
+                    'summary': make_summary(summ_src),
+                    'ref': None,
+                    'anchor': f'lv-{si}-{j}',
+                    'extra': clip((extra + (' 預設價' if (not r.get('price') and r.get('effectivePrice')) else '')).strip(), 430),
+                    'category': typ,
+                })
+
     # 資源頁卡（頁名可搜）：專長已有專長卡、子資源由父頁清單的「子資源」卡代表
     if not is_child and d.get('type') != '專長':
         typ = d.get('type') or ''

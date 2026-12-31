@@ -1,21 +1,21 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_自導",
-  "type": "專長",
-  "name": "自導",
-  "source": "資源/專長/超魔專長",
-  "category": "超魔專長",
-  "subcategory": "二階",
-  "essence": null,
-  "prerequisite": null,
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
-    {
-      "kind": "prose",
-      "title": "說明",
-      "text": "以更強大的魔力，極度提升法術的射程，對於目標不是自己和近程接觸的投射和射線類法術，可以自動跟蹤，制導，忽視目標的掩蔽提供的防禦，射程擴展爲施法者視線所及。魔力消耗增加 6 點，施法者等級在 B 以下時無法使用。"
-    }
-  ],
-  "notes": []
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_自導",
+ "type": "專長",
+ "name": "自導",
+ "source": "資源/專長/超魔專長",
+ "category": "超魔專長",
+ "subcategory": "二階",
+ "essence": null,
+ "prerequisite": null,
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "以更強大的魔力，極度提升法術的射程，對於目標不是自己和近程接觸的投射和射線類法術，可以自動跟蹤，制導，忽視目標的掩蔽提供的防禦，射程擴展爲施法者視線所及。魔力消耗增加 6 點，施法者等級在 B 以下時無法使用。"
+  }
+ ],
+ "notes": []
 }

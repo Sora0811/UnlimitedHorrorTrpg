@@ -1,52 +1,58 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_馴獸師",
-  "type": "專長",
-  "name": "馴獸師",
-  "source": "資源/專長/互動系專長",
-  "category": "一般專長",
-  "subcategory": "互動系",
-  "essence": null,
-  "prerequisite": "操控 3 ，動物溝通技能 3 級",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_馴獸師",
+ "type": "專長",
+ "name": "馴獸師",
+ "source": "資源/專長/互動系專長",
+ "category": "一般專長",
+ "subcategory": "互動系",
+ "essence": null,
+ "prerequisite": "操控 3 ，動物溝通技能 3 級",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "人物在進行動物溝通技能相關檢定時獲得等同於本專長等級的專長加值。"
-        },
-        {
-          "level": "2",
-          "label": "2 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "智力不高於 3 的動物會對你產生本能的好感，這表現爲其對你的態度上升 1 級，最高提升至“親切”（關於態度，詳見“交際”技能說明）。但是你依舊可能因爲交涉不當導致你們成爲敵對狀態。"
-        },
-        {
-          "level": "3",
-          "label": "3 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "人物可以額外指定一個單位，使該單位可以自由命令人物的所有動物夥伴。每天一次，人物可以以一個自由動作更改指定的單位。"
-        }
-      ]
+     "level": "1",
+     "label": "1 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "人物在進行動物溝通技能相關檢定時獲得等同於本專長等級的專長加值。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "2",
+     "label": "2 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "智力不高於 3 的動物會對你產生本能的好感，這表現爲其對你的態度上升 1 級，最高提升至“親切”（關於態度，詳見“交際”技能說明）。但是你依舊可能因爲交涉不當導致你們成爲敵對狀態。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "人物可以額外指定一個單位，使該單位可以自由命令人物的所有動物夥伴。每天一次，人物可以以一個自由動作更改指定的單位。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

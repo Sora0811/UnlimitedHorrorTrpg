@@ -642,7 +642,7 @@
       const ap = (a.prerequisite || '').trim() ? 1 : 0;
       const bp = (b.prerequisite || '').trim() ? 1 : 0;
       if (ap !== bp) return ap - bp;
-      const kindRank = { '附屬': 0, '子資源': 0, '資源': 1, '技能': 2, '特性': 3, '物品': 4, '專長': 4 };
+      const kindRank = { '附屬': 0, '子資源': 0, '資源': 1, '血統': 1, '改造': 1, '稱號': 1, '瞳術': 1, '修真': 1, '魔導書': 1, '技藝': 1, '技能': 2, '特性': 3, '物品': 4, '專長': 4 };
       const ar = a.kind && a.kind.indexOf('資源·') === 0 ? 1 : (kindRank[a.kind] === undefined ? 9 : kindRank[a.kind]);
       const br = b.kind && b.kind.indexOf('資源·') === 0 ? 1 : (kindRank[b.kind] === undefined ? 9 : kindRank[b.kind]);
       return ar - br;

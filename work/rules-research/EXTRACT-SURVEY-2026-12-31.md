@@ -95,3 +95,11 @@
 3. 修特性對位 fallback（37 refs/15 頁）＆稱號 special 16 條改回原文（或加 `derived:true`）。
 4. 加 `rule_version`（doc 級）＋ `data/patches/` overlay（房規/補丁）＋ build 時套用；規則書頁另做 rules 資料集。
 5. UI：等級列卡/facet（D 級血統清單）、物品複製按鈕、「加入角色卡／匯出」。
+
+---
+
+## 後續修補（2026-12-31，已實作 ①~③）
+- ① `priceDefault`／`effectivePrice` 欄位（2,982 列；預設價 1,478 列）
+- ② 稱號 37 個特性對位（feature.level）＋26 個 special 改回原文
+- ③ 等級列索引卡 +2,640（index 18,471 卡、17,441 個 anchor 可解析）＋ `lv-{sec}-{row}` 錨點；搜尋「D級 血統」等可篩出等級列
+- 詳見 `FIX123-2026-12-31.md`；覆核 `_FIX123_R2_REVIEW.md`。

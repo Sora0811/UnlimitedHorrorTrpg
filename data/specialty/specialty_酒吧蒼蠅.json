@@ -1,52 +1,58 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_酒吧蒼蠅",
-  "type": "專長",
-  "name": "酒吧蒼蠅",
-  "source": "資源/專長/互動系專長",
-  "category": "一般專長",
-  "subcategory": "互動系",
-  "essence": null,
-  "prerequisite": "交際 1 ，擁有收集情報專業",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_酒吧蒼蠅",
+ "type": "專長",
+ "name": "酒吧蒼蠅",
+ "source": "資源/專長/互動系專長",
+ "category": "一般專長",
+ "subcategory": "互動系",
+ "essence": null,
+ "prerequisite": "交際 1 ，擁有收集情報專業",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "人物在進行交際（收集情報）相關檢定時獲得等同於本專長等級的專長加值。"
-        },
-        {
-          "level": "2",
-          "label": "2 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "當人物位於酒館，夜總會或是類似的環境下時（具體由 ST 裁定 ），人物進行“收集情報”動作時所需的總時間減半。"
-        },
-        {
-          "level": "3",
-          "label": "3 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "每天一次，當人物位於酒館，夜總會或是類似的環境下時，人物在進行交際（收集情報）相關檢定時可以進行兩次檢定，並取其中成功數較高者作爲該次檢定的結果。 ==========================================================================================================="
-        }
-      ]
+     "level": "1",
+     "label": "1 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "人物在進行交際（收集情報）相關檢定時獲得等同於本專長等級的專長加值。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "2",
+     "label": "2 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "當人物位於酒館，夜總會或是類似的環境下時（具體由 ST 裁定 ），人物進行“收集情報”動作時所需的總時間減半。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "每天一次，當人物位於酒館，夜總會或是類似的環境下時，人物在進行交際（收集情報）相關檢定時可以進行兩次檢定，並取其中成功數較高者作爲該次檢定的結果。 ===========================================================================================================",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

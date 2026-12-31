@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>爆破專家 — UHTRPG 資源</title>
-<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "specialty_爆破專家", "type": "專長", "name": "爆破專家", "source": "資源/專長/心智系專長", "category": "一般專長", "subcategory": "心智系", "essence": null, "prerequisite": "需求智力 3 ，敏捷 3 ，手藝 - 爆炸物技能 2 級", "oncePrice": null, "summary": "", "sections": [{"kind": "levels", "title": "主體等級", "rows": [{"level": "1", "label": "1 級：爆破手", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "你的角色非常擅於處理各種爆炸物。他對於製作爆炸物所需的全部科技都非常熟悉，從製造他自己的爆炸物到識別、啓動製造好的炸彈。你還受過爆炸物處理訓練（ EOD ），而且能拆除自己沒見過的爆炸物。\n\n人物在手藝 - 製作科技本質爆炸物技能 的相關檢定上獲得等同於本專長等級的專長加值。"}, {"level": "2", "label": "2 級：爆破鬼才", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "只有你才能理解炸彈的精華所在。\n\n若一件爆炸物的“爆炸”特性能夠造成傷害，則人物在使用該爆炸物時“爆炸”特性所能造成的傷害增加 1L ，若該“爆炸”特性會造成多次傷害，則只有第一次傷害會增加 1L 。"}, {"level": "3", "label": "3 級：爆破之王", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "你對炸彈的瞭解就如同你對自己的雙手瞭解一般，在別人還沒看清的時候，你已經將你的爆炸藝術完成了。\n\n人物在“安裝”與“引爆”爆炸物時所需花費的動作下降一級（詳見物品中爆炸物特性）。"}]}], "notes": []}</script>
+<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "specialty_爆破專家", "type": "專長", "name": "爆破專家", "source": "資源/專長/心智系專長", "category": "一般專長", "subcategory": "心智系", "essence": null, "prerequisite": "需求智力 3 ，敏捷 3 ，手藝 - 爆炸物技能 2 級", "oncePrice": null, "summary": "", "sections": [{"kind": "levels", "title": "主體等級", "rows": [{"level": "1", "label": "1 級：爆破手", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "你的角色非常擅於處理各種爆炸物。他對於製作爆炸物所需的全部科技都非常熟悉，從製造他自己的爆炸物到識別、啓動製造好的炸彈。你還受過爆炸物處理訓練（ EOD ），而且能拆除自己沒見過的爆炸物。\n\n人物在手藝 - 製作科技本質爆炸物技能 的相關檢定上獲得等同於本專長等級的專長加值。", "priceDefault": null, "effectivePrice": null}, {"level": "2", "label": "2 級：爆破鬼才", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "只有你才能理解炸彈的精華所在。\n\n若一件爆炸物的“爆炸”特性能夠造成傷害，則人物在使用該爆炸物時“爆炸”特性所能造成的傷害增加 1L ，若該“爆炸”特性會造成多次傷害，則只有第一次傷害會增加 1L 。", "priceDefault": null, "effectivePrice": null}, {"level": "3", "label": "3 級：爆破之王", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "你對炸彈的瞭解就如同你對自己的雙手瞭解一般，在別人還沒看清的時候，你已經將你的爆炸藝術完成了。\n\n人物在“安裝”與“引爆”爆炸物時所需花費的動作下降一級（詳見物品中爆炸物特性）。", "priceDefault": null, "effectivePrice": null}]}], "notes": []}</script>
 <style>
 :root{--ink:#1c1916;--muted:#6b6258;--paper:#f7f1e5;--card:#fffdf7;--line:#d9cfbc;--accent:#8c2f21;--gold:#b8862b;--blue:#2f5d7c;}
 *{box-sizing:border-box}
@@ -26,6 +26,8 @@ h2::before{content:"◆";color:var(--accent);font-size:.7em;margin-right:10px;ve
 .lv-badge{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;padding:0 10px;border-radius:50%;background:var(--accent);color:#fff;font-size:1.05rem;letter-spacing:.02em;font-weight:700}
 .lv-label{font-size:1.12rem;font-weight:700;letter-spacing:.03em}
 .price{margin-left:auto;font-family:Georgia,"Times New Roman",serif;font-size:1rem;font-weight:700;color:var(--accent);background:#fbf1df;border:1px solid #e8d3a9;border-radius:999px;padding:2px 14px;white-space:nowrap}
+.price-rule{background:#f4f4f2;border-color:#d8d8d3;color:#6b6b66;font-weight:600}
+.price-rule small{font-size:.72rem;font-weight:400;margin-left:2px}
 .lv-branch{font-size:.85rem;color:var(--muted);margin-top:4px}
 .marks{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
 .mark{font-size:.86rem;padding:2px 10px;border-radius:3px;background:#edf2f4;border:1px solid #cfdde3;color:var(--blue)}
@@ -145,20 +147,20 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="meta"><span><b>前提</b>需求智力 3 ，敏捷 3 ，手藝 - 爆炸物技能 2 級</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-588542422684615489" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card" data-branch="">
+<section id="s0" id="sec-118937341773632224" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" id="lv-0-0" data-branch="">
 <div class="lv-head"><span class="lv-badge">1</span>
 <span class="lv-label">1 級：爆破手</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-text"><p>你的角色非常擅於處理各種爆炸物。他對於製作爆炸物所需的全部科技都非常熟悉，從製造他自己的爆炸物到識別、啓動製造好的炸彈。你還受過爆炸物處理訓練（ EOD ），而且能拆除自己沒見過的爆炸物。</p><p>人物在手藝 - 製作科技本質爆炸物技能 的相關檢定上獲得等同於本專長等級的專長加值。</p></div>
 </article>
-<article class="level-card" data-branch="">
+<article class="level-card" id="lv-0-1" data-branch="">
 <div class="lv-head"><span class="lv-badge">2</span>
 <span class="lv-label">2 級：爆破鬼才</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-text"><p>只有你才能理解炸彈的精華所在。</p><p>若一件爆炸物的“爆炸”特性能夠造成傷害，則人物在使用該爆炸物時“爆炸”特性所能造成的傷害增加 1L ，若該“爆炸”特性會造成多次傷害，則只有第一次傷害會增加 1L 。</p></div>
 </article>
-<article class="level-card" data-branch="">
+<article class="level-card" id="lv-0-2" data-branch="">
 <div class="lv-head"><span class="lv-badge">3</span>
 <span class="lv-label">3 級：爆破之王</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>

@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>決鬥大師 — UHTRPG 資源</title>
-<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "specialty_決鬥大師", "type": "專長", "name": "決鬥大師", "source": "資源/專長/輪迴隊專長", "category": "輪迴隊專長", "subcategory": null, "essence": null, "prerequisite": "需求決心6以上，擁有決鬥者稱號", "oncePrice": null, "summary": "", "sections": [{"kind": "levels", "title": "主體等級", "rows": [{"level": "1", "label": "1級：精神轉化", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "你在防禦上獲得等同於你當前召喚的決鬥怪獸數量*2點偏斜加值。"}, {"level": "2", "label": "2級：決鬥新丁", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "你控制的決鬥怪獸在對抗性檢定與防禦上獲得等同於本專長等級*2點專長加值。"}, {"level": "3", "label": "3級：決鬥者", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "你控制的決鬥怪獸在所有檢定與防禦上獲得等同於本專長等級/個附加成功。"}, {"level": "4", "label": "4級：高階決鬥者", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "你現在無須因額外操縱多隻決鬥怪獸而承受精神束縛點數，並且控制多隻決鬥怪獸所需的動作下降1級，最低降至迅捷動作。"}, {"level": "5", "label": "5級：決鬥之王", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "你控制的決鬥怪獸在所有檢定上獲得【9加骰】。"}]}], "notes": []}</script>
+<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "specialty_決鬥大師", "type": "專長", "name": "決鬥大師", "source": "資源/專長/輪迴隊專長", "category": "輪迴隊專長", "subcategory": null, "essence": null, "prerequisite": "需求決心6以上，擁有決鬥者稱號", "oncePrice": null, "summary": "", "sections": [{"kind": "levels", "title": "主體等級", "rows": [{"level": "1", "label": "1級：精神轉化", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "你在防禦上獲得等同於你當前召喚的決鬥怪獸數量*2點偏斜加值。", "priceDefault": null, "effectivePrice": null}, {"level": "2", "label": "2級：決鬥新丁", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "你控制的決鬥怪獸在對抗性檢定與防禦上獲得等同於本專長等級*2點專長加值。", "priceDefault": null, "effectivePrice": null}, {"level": "3", "label": "3級：決鬥者", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "你控制的決鬥怪獸在所有檢定與防禦上獲得等同於本專長等級/個附加成功。", "priceDefault": null, "effectivePrice": null}, {"level": "4", "label": "4級：高階決鬥者", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "你現在無須因額外操縱多隻決鬥怪獸而承受精神束縛點數，並且控制多隻決鬥怪獸所需的動作下降1級，最低降至迅捷動作。", "priceDefault": null, "effectivePrice": null}, {"level": "5", "label": "5級：決鬥之王", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "你控制的決鬥怪獸在所有檢定上獲得【9加骰】。", "priceDefault": null, "effectivePrice": null}]}], "notes": []}</script>
 <style>
 :root{--ink:#1c1916;--muted:#6b6258;--paper:#f7f1e5;--card:#fffdf7;--line:#d9cfbc;--accent:#8c2f21;--gold:#b8862b;--blue:#2f5d7c;}
 *{box-sizing:border-box}
@@ -26,6 +26,8 @@ h2::before{content:"◆";color:var(--accent);font-size:.7em;margin-right:10px;ve
 .lv-badge{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;padding:0 10px;border-radius:50%;background:var(--accent);color:#fff;font-size:1.05rem;letter-spacing:.02em;font-weight:700}
 .lv-label{font-size:1.12rem;font-weight:700;letter-spacing:.03em}
 .price{margin-left:auto;font-family:Georgia,"Times New Roman",serif;font-size:1rem;font-weight:700;color:var(--accent);background:#fbf1df;border:1px solid #e8d3a9;border-radius:999px;padding:2px 14px;white-space:nowrap}
+.price-rule{background:#f4f4f2;border-color:#d8d8d3;color:#6b6b66;font-weight:600}
+.price-rule small{font-size:.72rem;font-weight:400;margin-left:2px}
 .lv-branch{font-size:.85rem;color:var(--muted);margin-top:4px}
 .marks{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
 .mark{font-size:.86rem;padding:2px 10px;border-radius:3px;background:#edf2f4;border:1px solid #cfdde3;color:var(--blue)}
@@ -145,32 +147,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="meta"><span><b>前提</b>需求決心6以上，擁有決鬥者稱號</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-588542422684615489" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card" data-branch="">
+<section id="s0" id="sec-118937341773632224" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" id="lv-0-0" data-branch="">
 <div class="lv-head"><span class="lv-badge">1</span>
 <span class="lv-label">1級：精神轉化</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-text"><p>你在防禦上獲得等同於你當前召喚的決鬥怪獸數量*2點偏斜加值。</p></div>
 </article>
-<article class="level-card" data-branch="">
+<article class="level-card" id="lv-0-1" data-branch="">
 <div class="lv-head"><span class="lv-badge">2</span>
 <span class="lv-label">2級：決鬥新丁</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-text"><p>你控制的決鬥怪獸在對抗性檢定與防禦上獲得等同於本專長等級*2點專長加值。</p></div>
 </article>
-<article class="level-card" data-branch="">
+<article class="level-card" id="lv-0-2" data-branch="">
 <div class="lv-head"><span class="lv-badge">3</span>
 <span class="lv-label">3級：決鬥者</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-text"><p>你控制的決鬥怪獸在所有檢定與防禦上獲得等同於本專長等級/個附加成功。</p></div>
 </article>
-<article class="level-card" data-branch="">
+<article class="level-card" id="lv-0-3" data-branch="">
 <div class="lv-head"><span class="lv-badge">4</span>
 <span class="lv-label">4級：高階決鬥者</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-text"><p>你現在無須因額外操縱多隻決鬥怪獸而承受精神束縛點數，並且控制多隻決鬥怪獸所需的動作下降1級，最低降至迅捷動作。</p></div>
 </article>
-<article class="level-card" data-branch="">
+<article class="level-card" id="lv-0-4" data-branch="">
 <div class="lv-head"><span class="lv-badge">5</span>
 <span class="lv-label">5級：決鬥之王</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>

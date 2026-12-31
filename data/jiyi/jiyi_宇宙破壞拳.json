@@ -1,38 +1,38 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "jiyi_宇宙破壞拳",
-  "type": "技藝",
-  "name": "宇宙破壞拳",
-  "source": "資源/技藝/任意武器/宇宙破壞拳",
-  "essence": null,
-  "prerequisite": "高貴的宇宙破壞拳，需要擁有一個 A 級以上強化纔有資格進行購買。",
-  "oncePrice": "500 點",
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "jiyi_宇宙破壞拳",
+ "type": "技藝",
+ "name": "宇宙破壞拳",
+ "source": "資源/技藝/任意武器/宇宙破壞拳",
+ "essence": null,
+ "prerequisite": "高貴的宇宙破壞拳，需要擁有一個 A 級以上強化纔有資格進行購買。",
+ "oncePrice": "500 點",
+ "summary": "",
+ "sections": [
+  {
+   "kind": "skills",
+   "title": "技能",
+   "items": [
     {
-      "kind": "skills",
-      "title": "技能",
-      "items": [
-        {
-          "name": "宇宙破壞拳",
-          "level": null,
-          "price": "500 點",
-          "branch": null,
-          "action": null,
-          "cost": null,
-          "dc": null,
-          "range": null,
-          "area": null,
-          "target": null,
-          "duration": null,
-          "text": null,
-          "effect": "在使用一個招式的時候，你可以自行訂製畫面特效，獲得額外 2DP 完美加值。\n\n需要獲得此好處，你必須主動喊出招式的名字。\n\n變體―更加高貴的宇宙破壞拳：\n\n需要使用更加高貴的宇宙破壞拳是個標準動作，理所當然不會和任何低賤招式兼容。\n\n每影片可以使用一次，用完陷入力竭狀態。\n\n作爲好處，你可以獲得 2 點附加成功。\n\n你可以自行定製畫面特效。\n\n畫面特效：比如眩光，飛起，爆炸等，但是這僅僅是特效，不會產生任何實際意義上的效果。",
-          "note": null,
-          "prerequisite": "高貴的宇宙破壞拳，需要擁有一個 A 級以上強化纔有資格進行購買。",
-          "produces": null
-        }
-      ]
+     "name": "宇宙破壞拳",
+     "level": null,
+     "price": "500 點",
+     "branch": null,
+     "action": null,
+     "cost": null,
+     "dc": null,
+     "range": null,
+     "area": null,
+     "target": null,
+     "duration": null,
+     "text": null,
+     "effect": "在使用一個招式的時候，你可以自行訂製畫面特效，獲得額外 2DP 完美加值。\n\n需要獲得此好處，你必須主動喊出招式的名字。\n\n變體―更加高貴的宇宙破壞拳：\n\n需要使用更加高貴的宇宙破壞拳是個標準動作，理所當然不會和任何低賤招式兼容。\n\n每影片可以使用一次，用完陷入力竭狀態。\n\n作爲好處，你可以獲得 2 點附加成功。\n\n你可以自行定製畫面特效。\n\n畫面特效：比如眩光，飛起，爆炸等，但是這僅僅是特效，不會產生任何實際意義上的效果。",
+     "note": null,
+     "prerequisite": "高貴的宇宙破壞拳，需要擁有一個 A 級以上強化纔有資格進行購買。",
+     "produces": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

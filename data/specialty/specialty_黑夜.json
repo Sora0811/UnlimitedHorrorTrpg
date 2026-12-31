@@ -1,52 +1,58 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_黑夜",
-  "type": "專長",
-  "name": "黑夜",
-  "source": "資源/專長/輪迴隊專長",
-  "category": "輪迴隊專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求你因爲某種永久的效果（如血統）而具有黑暗生物特性，脅迫技能1級以上。",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_黑夜",
+ "type": "專長",
+ "name": "黑夜",
+ "source": "資源/專長/輪迴隊專長",
+ "category": "輪迴隊專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求你因爲某種永久的效果（如血統）而具有黑暗生物特性，脅迫技能1級以上。",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "2",
-          "label": "2級：黑暗恐懼",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你在脅迫技能相關檢定上獲得2個附加成功。"
-        },
-        {
-          "level": "3",
-          "label": "3級：黑暗暴政",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你在施展任何帶有黑暗性質的能力或者在以黑暗性質能量池驅動某種能力時（如妖力、黑暗原力和邪王炎殺煉獄焦等，具體由ST裁定），若該能力需要進行檢定，則你在施展該能力的相關檢定上獲得2個附加成功。"
-        },
-        {
-          "level": "4",
-          "label": "4級：黑暗威嚴",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你在施展任何會造成影響心靈效果的能力時，若該能力需要進行檢定，則你在施展該能力的相關檢定上獲得3個附加成功與3DP專長加值。"
-        }
-      ]
+     "level": "2",
+     "label": "2級：黑暗恐懼",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你在脅迫技能相關檢定上獲得2個附加成功。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3級：黑暗暴政",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你在施展任何帶有黑暗性質的能力或者在以黑暗性質能量池驅動某種能力時（如妖力、黑暗原力和邪王炎殺煉獄焦等，具體由ST裁定），若該能力需要進行檢定，則你在施展該能力的相關檢定上獲得2個附加成功。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "4",
+     "label": "4級：黑暗威嚴",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你在施展任何會造成影響心靈效果的能力時，若該能力需要進行檢定，則你在施展該能力的相關檢定上獲得3個附加成功與3DP專長加值。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

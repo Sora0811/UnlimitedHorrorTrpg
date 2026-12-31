@@ -1,52 +1,58 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_健步如飛",
-  "type": "專長",
-  "name": "健步如飛",
-  "source": "資源/專長/生理系專長",
-  "category": "一般專長",
-  "subcategory": "生理系",
-  "essence": null,
-  "prerequisite": "需求力量 2",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_健步如飛",
+ "type": "專長",
+ "name": "健步如飛",
+ "source": "資源/專長/生理系專長",
+ "category": "一般專長",
+ "subcategory": "生理系",
+ "essence": null,
+ "prerequisite": "需求力量 2",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "人物的基礎移動速度增加 5 米。"
-        },
-        {
-          "level": "2",
-          "label": "2 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "人物在進行衝鋒攻擊時，在該次攻擊檢定中額外獲得 3DP 專長加值。"
-        },
-        {
-          "level": "3",
-          "label": "3 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "人物可以以迅捷動作進行移動，但該次移動的距離最多不能超過人物的體積 *2 米。"
-        }
-      ]
+     "level": "1",
+     "label": "1 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "人物的基礎移動速度增加 5 米。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "2",
+     "label": "2 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "人物在進行衝鋒攻擊時，在該次攻擊檢定中額外獲得 3DP 專長加值。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "人物可以以迅捷動作進行移動，但該次移動的距離最多不能超過人物的體積 *2 米。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

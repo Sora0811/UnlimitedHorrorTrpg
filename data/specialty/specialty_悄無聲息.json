@@ -1,52 +1,58 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_悄無聲息",
-  "type": "專長",
-  "name": "悄無聲息",
-  "source": "資源/專長/生理系專長",
-  "category": "一般專長",
-  "subcategory": "生理系",
-  "essence": null,
-  "prerequisite": "需求敏捷 4 ，躲藏技能 2 級",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_悄無聲息",
+ "type": "專長",
+ "name": "悄無聲息",
+ "source": "資源/專長/生理系專長",
+ "category": "一般專長",
+ "subcategory": "生理系",
+ "essence": null,
+ "prerequisite": "需求敏捷 4 ，躲藏技能 2 級",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1 級：無聲無息",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "人物在進行躲藏技能相關檢定時獲得等同於本專長等級的專長加值。"
-        },
-        {
-          "level": "2",
-          "label": "2 級：落葉無蹤",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "其他單位在針對你的追蹤檢定上承受 3DP 專長減值。"
-        },
-        {
-          "level": "3",
-          "label": "3 級：虛無縹緲",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "此時，若你在潛行狀態不下降你的基礎移動速度時，你潛行檢定的成功數失去 1/4."
-        }
-      ]
+     "level": "1",
+     "label": "1 級：無聲無息",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "人物在進行躲藏技能相關檢定時獲得等同於本專長等級的專長加值。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "2",
+     "label": "2 級：落葉無蹤",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "其他單位在針對你的追蹤檢定上承受 3DP 專長減值。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3 級：虛無縹緲",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "此時，若你在潛行狀態不下降你的基礎移動速度時，你潛行檢定的成功數失去 1/4.",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

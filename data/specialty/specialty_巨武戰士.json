@@ -1,77 +1,87 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_巨武戰士",
-  "type": "專長",
-  "name": "巨武戰士",
-  "source": "資源/專長/戰鬥系專長",
-  "category": "戰鬥專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求力量 4 ，白刃技能 3 級",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_巨武戰士",
+ "type": "專長",
+ "name": "巨武戰士",
+ "source": "資源/專長/戰鬥系專長",
+ "category": "戰鬥專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求力量 4 ，白刃技能 3 級",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "你必須雙手持握一把體積不小於 3 點，並且不小於你自身體積一半的近戰武器才能使用和獲得本專長帶來的所有效果。"
+  },
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "prose",
-      "title": "說明",
-      "text": "你必須雙手持握一把體積不小於 3 點，並且不小於你自身體積一半的近戰武器才能使用和獲得本專長帶來的所有效果。"
+     "level": "1",
+     "label": "1 級：猛力攻擊",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "兇猛的一劍令對方膽戰心驚。\n\n人物可以忽略每專長等級*2的由“重武器”特性帶來的器械減值，若將器械減值減少至於0，則每剩餘2點，人物的攻擊檢定獲得1DP專長加值。",
+     "priceDefault": null,
+     "effectivePrice": null
     },
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1 級：猛力攻擊",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "兇猛的一劍令對方膽戰心驚。\n\n人物可以忽略每專長等級*2的由“重武器”特性帶來的器械減值，若將器械減值減少至於0，則每剩餘2點，人物的攻擊檢定獲得1DP專長加值。"
-        },
-        {
-          "level": "2",
-          "label": "2 級：斷筋碎骨",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你的攻擊開山裂石，令人膽戰心驚。\n\n人物可以以一個迅捷動作，使其本輪的近戰白刃攻擊增加相當於武器傷害的【破甲】，但最多不得超過此專長等級。"
-        },
-        {
-          "level": "3",
-          "label": "3級：順勢斬",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你的每一劍都可以帶過一片血肉的疾風。\n\n你以整輪動作進行一次近戰白刃攻擊，對你該次攻擊觸及範圍內的所有單位造成等同於你該次檢定成功數的物理嚴重傷害，反射豁免。你觸及範圍內每有1名單位（不包括你自己），你該次攻擊便承受2DP無名減值。"
-        },
-        {
-          "level": "4",
-          "label": "4 級：全力全開",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "砍倒地精，砍倒大樹，就連小丘都得逃到山上去！\n\n當人物開啓本專長 2 級的效果時，可以選擇支付 1 點意志力，若如此做，則 其的近戰白刃攻擊還能夠忽略目標等同於武器傷害 *1 點 傷害減免能力 ，但無法忽略類型爲 DR/- 的傷害減免能力，且最多隻能忽略等同於本專長等級 *1 點傷害減免能力。"
-        },
-        {
-          "level": "5",
-          "label": "5 級：一刀兩斷",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "一意專心，無物不斷。\n\n當人物開啓本專長 2 級的效果時，可以使 本輪內所有近戰白刃攻擊承受最多等於此專長等級的無名減值，獲得同等數量的附加成功。"
-        }
-      ]
+     "level": "2",
+     "label": "2 級：斷筋碎骨",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你的攻擊開山裂石，令人膽戰心驚。\n\n人物可以以一個迅捷動作，使其本輪的近戰白刃攻擊增加相當於武器傷害的【破甲】，但最多不得超過此專長等級。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3級：順勢斬",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你的每一劍都可以帶過一片血肉的疾風。\n\n你以整輪動作進行一次近戰白刃攻擊，對你該次攻擊觸及範圍內的所有單位造成等同於你該次檢定成功數的物理嚴重傷害，反射豁免。你觸及範圍內每有1名單位（不包括你自己），你該次攻擊便承受2DP無名減值。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "4",
+     "label": "4 級：全力全開",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "砍倒地精，砍倒大樹，就連小丘都得逃到山上去！\n\n當人物開啓本專長 2 級的效果時，可以選擇支付 1 點意志力，若如此做，則 其的近戰白刃攻擊還能夠忽略目標等同於武器傷害 *1 點 傷害減免能力 ，但無法忽略類型爲 DR/- 的傷害減免能力，且最多隻能忽略等同於本專長等級 *1 點傷害減免能力。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "5",
+     "label": "5 級：一刀兩斷",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "一意專心，無物不斷。\n\n當人物開啓本專長 2 級的效果時，可以使 本輪內所有近戰白刃攻擊承受最多等於此專長等級的無名減值，獲得同等數量的附加成功。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

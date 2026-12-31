@@ -1,52 +1,58 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_魔鬼律師",
-  "type": "專長",
-  "name": "魔鬼律師",
-  "source": "資源/專長/互動系專長",
-  "category": "一般專長",
-  "subcategory": "互動系",
-  "essence": null,
-  "prerequisite": "需求操控 3 ，掩飾技能 3 級",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_魔鬼律師",
+ "type": "專長",
+ "name": "魔鬼律師",
+ "source": "資源/專長/互動系專長",
+ "category": "一般專長",
+ "subcategory": "互動系",
+ "essence": null,
+ "prerequisite": "需求操控 3 ，掩飾技能 3 級",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "人物在進行掩飾 技能 相關檢定時獲得等同於本專長等級的專長加值。"
-        },
-        {
-          "level": "2",
-          "label": "2 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "當你透過一個整輪動作進行“匆忙的唬騙檢定”時，你因此所需承受的無名減值減少 3DP 。"
-        },
-        {
-          "level": "3",
-          "label": "3 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "每天一次，人物可以花費 1 個自由動作並支付 1 點意志力來進行一次操控 + 掩飾（唬騙）檢定。若該次檢定成功數大於 5 ，則記錄下所有成功骰，之後直到切換場景之前，你可以將記錄的成功骰與之後進行檢定所投出來的失敗骰相互替換，但透過此法替換的骰子無法獲得任何加骰，同時每次替換最多隻能替換 5 個，且只能替換自己的投骰。你可以在一次投骰結束後並得知行動失敗之後再替換骰子以改變結果。\n\n特殊的，這個專長無法對機運骰和開啓基因鎖的檢定產生效果。"
-        }
-      ]
+     "level": "1",
+     "label": "1 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "人物在進行掩飾 技能 相關檢定時獲得等同於本專長等級的專長加值。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "2",
+     "label": "2 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "當你透過一個整輪動作進行“匆忙的唬騙檢定”時，你因此所需承受的無名減值減少 3DP 。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "每天一次，人物可以花費 1 個自由動作並支付 1 點意志力來進行一次操控 + 掩飾（唬騙）檢定。若該次檢定成功數大於 5 ，則記錄下所有成功骰，之後直到切換場景之前，你可以將記錄的成功骰與之後進行檢定所投出來的失敗骰相互替換，但透過此法替換的骰子無法獲得任何加骰，同時每次替換最多隻能替換 5 個，且只能替換自己的投骰。你可以在一次投骰結束後並得知行動失敗之後再替換骰子以改變結果。\n\n特殊的，這個專長無法對機運骰和開啓基因鎖的檢定產生效果。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

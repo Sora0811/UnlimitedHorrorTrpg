@@ -1,67 +1,75 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_輕靈戰士",
-  "type": "專長",
-  "name": "輕靈戰士",
-  "source": "資源/專長/戰鬥系專長",
-  "category": "戰鬥專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求敏捷3，感知 3",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_輕靈戰士",
+ "type": "專長",
+ "name": "輕靈戰士",
+ "source": "資源/專長/戰鬥系專長",
+ "category": "戰鬥專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求敏捷3，感知 3",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "人物必須身着輕甲或不穿着任何盔甲，才能使用和獲得本專長帶來的所有好處。"
+  },
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "prose",
-      "title": "說明",
-      "text": "人物必須身着輕甲或不穿着任何盔甲，才能使用和獲得本專長帶來的所有好處。"
+     "level": "1",
+     "label": "1 級：身輕如燕",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "人物在運動技能相關檢定上獲得等同於本專長等級的專長加值。",
+     "priceDefault": null,
+     "effectivePrice": null
     },
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1 級：身輕如燕",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "人物在運動技能相關檢定上獲得等同於本專長等級的專長加值。"
-        },
-        {
-          "level": "2",
-          "label": "2 級：快速戰士",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "人物的基礎移動速度增加等同於本專長等級 *3 米。"
-        },
-        {
-          "level": "3",
-          "label": "3 級：閃避嫺熟",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "人物在防禦上獲得等同於本專長等級 +1 點閃避防禦。"
-        },
-        {
-          "level": "4",
-          "label": "4 級：如風神速",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "人物在進行跳躍時無須助跑，並且可以忽略困難地形帶來的影響。同時獲得 1 點防禦附加成功。"
-        }
-      ]
+     "level": "2",
+     "label": "2 級：快速戰士",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "人物的基礎移動速度增加等同於本專長等級 *3 米。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3 級：閃避嫺熟",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "人物在防禦上獲得等同於本專長等級 +1 點閃避防禦。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "4",
+     "label": "4 級：如風神速",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "人物在進行跳躍時無須助跑，並且可以忽略困難地形帶來的影響。同時獲得 1 點防禦附加成功。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

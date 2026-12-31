@@ -1,77 +1,87 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_KungFu",
-  "type": "專長",
-  "name": "KungFu",
-  "source": "資源/專長/戰鬥系專長",
-  "category": "戰鬥專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求敏捷3，肉搏技能2",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_KungFu",
+ "type": "專長",
+ "name": "KungFu",
+ "source": "資源/專長/戰鬥系專長",
+ "category": "戰鬥專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求敏捷3，肉搏技能2",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "你必須以天生武器進行攻擊才能使用和獲得本專長帶來的所有效果。"
+  },
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "prose",
-      "title": "說明",
-      "text": "你必須以天生武器進行攻擊才能使用和獲得本專長帶來的所有效果。"
+     "level": "1",
+     "label": "1 級：靈敏打擊",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "四兩撥千斤。\n\n人物進行近戰肉搏攻擊檢定時，獲得等同於本專長等級的專長加值。",
+     "priceDefault": null,
+     "effectivePrice": null
     },
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1 級：靈敏打擊",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "四兩撥千斤。\n\n人物進行近戰肉搏攻擊檢定時，獲得等同於本專長等級的專長加值。"
-        },
-        {
-          "level": "2",
-          "label": "2 級：硬氣功",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "一力降十會。\n\n人物的近戰肉搏攻擊可以造成嚴重傷害，並且人物在肉搏技能上每有 1 個附加成功，其的天生武器傷害便提升 1L 。"
-        },
-        {
-          "level": "3",
-          "label": "3 級：玄妙身手",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "沒有靈敏身手的力量與人搏鬥，就如同用拖拉機追一隻兔子一般艱難。\n\n人物可以消耗一個標準動作和一個迅捷動作，進行一次近戰肉搏攻擊與肉搏格擋，你可以使用敏捷代替力量進行肉搏攻擊檢定。"
-        },
-        {
-          "level": "4",
-          "label": "4 級：疾風連擊",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "天下武功，唯快不破。\n\n人物可以消耗一個標準動作，進行兩次的近戰肉搏攻擊，這兩次攻擊可以分別攻擊不同的目標，也可以只攻擊同一個目標，這兩次攻擊分別需要承受 5DP 無名減值，並且被視爲同一次攻擊。"
-        },
-        {
-          "level": "5",
-          "label": "5 級：震懾拳",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "哇殺！\n\n人物可以消耗一個標準動作並支付 1 點意志力，之後對一個目標進行一次近戰肉搏攻擊，這次攻擊還會對目標造成等同於該次攻擊成功數的麻痹點數，不可疊加，目標以強韌豁免。若改爲消耗3點意志力則無需動作，包含在其他的近戰肉搏攻擊動作中。"
-        }
-      ]
+     "level": "2",
+     "label": "2 級：硬氣功",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "一力降十會。\n\n人物的近戰肉搏攻擊可以造成嚴重傷害，並且人物在肉搏技能上每有 1 個附加成功，其的天生武器傷害便提升 1L 。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3 級：玄妙身手",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "沒有靈敏身手的力量與人搏鬥，就如同用拖拉機追一隻兔子一般艱難。\n\n人物可以消耗一個標準動作和一個迅捷動作，進行一次近戰肉搏攻擊與肉搏格擋，你可以使用敏捷代替力量進行肉搏攻擊檢定。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "4",
+     "label": "4 級：疾風連擊",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "天下武功，唯快不破。\n\n人物可以消耗一個標準動作，進行兩次的近戰肉搏攻擊，這兩次攻擊可以分別攻擊不同的目標，也可以只攻擊同一個目標，這兩次攻擊分別需要承受 5DP 無名減值，並且被視爲同一次攻擊。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "5",
+     "label": "5 級：震懾拳",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "哇殺！\n\n人物可以消耗一個標準動作並支付 1 點意志力，之後對一個目標進行一次近戰肉搏攻擊，這次攻擊還會對目標造成等同於該次攻擊成功數的麻痹點數，不可疊加，目標以強韌豁免。若改爲消耗3點意志力則無需動作，包含在其他的近戰肉搏攻擊動作中。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

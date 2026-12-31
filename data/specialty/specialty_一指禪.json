@@ -1,67 +1,75 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_一指禪",
-  "type": "專長",
-  "name": "一指禪",
-  "source": "資源/專長/輪迴隊專長",
-  "category": "輪迴隊專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求肉搏技能等級5級以上，並且手能夠造成嚴重傷害",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_一指禪",
+ "type": "專長",
+ "name": "一指禪",
+ "source": "資源/專長/輪迴隊專長",
+ "category": "輪迴隊專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求肉搏技能等級5級以上，並且手能夠造成嚴重傷害",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "你只有在以手作爲天生武器時纔可以獲得本專長帶來的效果。"
+  },
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "prose",
-      "title": "說明",
-      "text": "你只有在以手作爲天生武器時纔可以獲得本專長帶來的效果。"
+     "level": "1",
+     "label": "1級：迅動如雷",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你在進行近戰肉搏攻擊時可以將傷害類型改爲穿刺傷害，並且該次攻擊獲得5點【高速優勢】，若該次攻擊本身已具備【高速優勢】，則改爲提升3點【高速優勢】。",
+     "priceDefault": null,
+     "effectivePrice": null
     },
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1級：迅動如雷",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你在進行近戰肉搏攻擊時可以將傷害類型改爲穿刺傷害，並且該次攻擊獲得5點【高速優勢】，若該次攻擊本身已具備【高速優勢】，則改爲提升3點【高速優勢】。"
-        },
-        {
-          "level": "2",
-          "label": "2級：以點破面",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你在進行全力一擊時，該次攻擊可以改爲獲得等同於你敏捷值一半的增強加值，並且該次攻擊增加等同於你傳奇敏捷*1點【高速優勢】，其他效果維持不變。"
-        },
-        {
-          "level": "3",
-          "label": "3級：精準制導",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你的近戰肉搏攻擊可以忽略5點特定部位減值，同時當你以敏捷作爲關鍵屬性進行近戰肉搏攻擊時，你該次攻擊的傷害上限提升等同於你傳奇敏捷*1點。"
-        },
-        {
-          "level": "4",
-          "label": "4級：唯快不破",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你每次攻擊時目標需要通過一個DC爲你肉搏技能技能+傳奇敏捷的感知+調查（偵查）檢定，若其檢定未通過則無法針對你該次攻擊使用反射動作。"
-        }
-      ]
+     "level": "2",
+     "label": "2級：以點破面",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你在進行全力一擊時，該次攻擊可以改爲獲得等同於你敏捷值一半的增強加值，並且該次攻擊增加等同於你傳奇敏捷*1點【高速優勢】，其他效果維持不變。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3級：精準制導",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你的近戰肉搏攻擊可以忽略5點特定部位減值，同時當你以敏捷作爲關鍵屬性進行近戰肉搏攻擊時，你該次攻擊的傷害上限提升等同於你傳奇敏捷*1點。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "4",
+     "label": "4級：唯快不破",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你每次攻擊時目標需要通過一個DC爲你肉搏技能技能+傳奇敏捷的感知+調查（偵查）檢定，若其檢定未通過則無法針對你該次攻擊使用反射動作。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

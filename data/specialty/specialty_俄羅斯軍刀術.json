@@ -1,67 +1,75 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_俄羅斯軍刀術",
-  "type": "專長",
-  "name": "俄羅斯軍刀術",
-  "source": "資源/專長/戰鬥系專長",
-  "category": "戰鬥專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求敏捷 3 ，白刃技能 2 級並擁有專業“匕首 ”",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_俄羅斯軍刀術",
+ "type": "專長",
+ "name": "俄羅斯軍刀術",
+ "source": "資源/專長/戰鬥系專長",
+ "category": "戰鬥專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求敏捷 3 ，白刃技能 2 級並擁有專業“匕首 ”",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "你必須使用武器分類爲“匕首”的白刃武器才能使用和獲得本專長帶來的所有效果。"
+  },
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "prose",
-      "title": "說明",
-      "text": "你必須使用武器分類爲“匕首”的白刃武器才能使用和獲得本專長帶來的所有效果。"
+     "level": "2",
+     "label": "2級：攻擊預測",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你該怎樣對付這一擊？\n\n當人物手持武器分類爲“匕首”的白刃武器時，其先攻增加相當於此專長等級/點。",
+     "priceDefault": null,
+     "effectivePrice": null
     },
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "2",
-          "label": "2級：攻擊預測",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你該怎樣對付這一擊？\n\n當人物手持武器分類爲“匕首”的白刃武器時，其先攻增加相當於此專長等級/點。"
-        },
-        {
-          "level": "3",
-          "label": "3級：優勢佯攻",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "佯攻不僅可以從正面來，側面甚至背面也可以。\n\n當人物在進行全力一擊時，可以選擇改爲將敏捷值的一半作爲增強加值加入到該次檢定中，而非將力量值的一半作爲增強加值加入攻擊檢定。"
-        },
-        {
-          "level": "4",
-          "label": "4級：要害攻擊",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "鎖定弱點和要害，一擊致命。\n\n人物可以忽略等同於本專長等級的 特定部位攻擊減值 。同時目標在受到特定部位傷害進行豁免時，受到你白刃等級附加成功數的減值。"
-        },
-        {
-          "level": "5",
-          "label": "5級：砍與刺",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "小刀本就該這麼用。\n\n你可以消耗一個標準動作和一個移動動作，對目標做出連續的兩次近戰白刃攻擊，第一擊並不造成傷害，將造成的傷害作爲DP數增加到第二擊的攻擊檢定上，作爲增強加值。這是兩次攻擊，所以第一次攻擊如常造成多次攻擊減值，並且第一次攻擊無法獲得攻擊附加成功。"
-        }
-      ]
+     "level": "3",
+     "label": "3級：優勢佯攻",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "佯攻不僅可以從正面來，側面甚至背面也可以。\n\n當人物在進行全力一擊時，可以選擇改爲將敏捷值的一半作爲增強加值加入到該次檢定中，而非將力量值的一半作爲增強加值加入攻擊檢定。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "4",
+     "label": "4級：要害攻擊",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "鎖定弱點和要害，一擊致命。\n\n人物可以忽略等同於本專長等級的 特定部位攻擊減值 。同時目標在受到特定部位傷害進行豁免時，受到你白刃等級附加成功數的減值。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "5",
+     "label": "5級：砍與刺",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "小刀本就該這麼用。\n\n你可以消耗一個標準動作和一個移動動作，對目標做出連續的兩次近戰白刃攻擊，第一擊並不造成傷害，將造成的傷害作爲DP數增加到第二擊的攻擊檢定上，作爲增強加值。這是兩次攻擊，所以第一次攻擊如常造成多次攻擊減值，並且第一次攻擊無法獲得攻擊附加成功。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

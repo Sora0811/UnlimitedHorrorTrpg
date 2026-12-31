@@ -1,77 +1,87 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_炮術",
-  "type": "專長",
-  "name": "炮術",
-  "source": "資源/專長/輪迴隊專長",
-  "category": "輪迴隊專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求力量6以上，敏捷6以上，白刃或槍械技能3級以上",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_炮術",
+ "type": "專長",
+ "name": "炮術",
+ "source": "資源/專長/輪迴隊專長",
+ "category": "輪迴隊專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求力量6以上，敏捷6以上，白刃或槍械技能3級以上",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "你必須持用體積不小於3的槍械武器才能獲得本專長提供的好處。"
+  },
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "prose",
-      "title": "說明",
-      "text": "你必須持用體積不小於3的槍械武器才能獲得本專長提供的好處。"
+     "level": "1",
+     "label": "1級：砸擊",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你可以將槍械武器作爲武器分類爲“短棍”並具備【格擋】特性的白刃武器使用，造成物理嚴重傷害，並且你不會因此承受使用臨時武器帶來的減值。",
+     "priceDefault": null,
+     "effectivePrice": null
     },
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1級：砸擊",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你可以將槍械武器作爲武器分類爲“短棍”並具備【格擋】特性的白刃武器使用，造成物理嚴重傷害，並且你不會因此承受使用臨時武器帶來的減值。"
-        },
-        {
-          "level": "2",
-          "label": "2級：炮術師",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你能夠使用槍械技能代替白刃技能進行格擋，當你使用槍械武器進行近戰白刃攻擊時，你能夠以槍械技能代替白刃技能進行攻擊。此外，當你進行【炮擊】時，武器傷害提升1點。"
-        },
-        {
-          "level": "3",
-          "label": "3級：快速備戰",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你裝填彈藥所需的動作（包括更換電池在內）降低1級，最低降至迅捷動作。此外，若你的武器具備【支架】特性，則你現在只需要一個移動動作便可以架起支架。"
-        },
-        {
-          "level": "4",
-          "label": "4級：全彈發射",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "當你進行【炮擊】時，你可以額外消耗該武器中最多不超過本專長等級+1發彈藥，每以此法消耗1枚彈藥，便可使該次【炮擊】的武器傷害提升1L。"
-        },
-        {
-          "level": "5",
-          "label": "5級：炮術王",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你持用的槍械武器傷害額外提升等同於你傳奇力量與傳奇敏捷之和*1L。"
-        }
-      ]
+     "level": "2",
+     "label": "2級：炮術師",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你能夠使用槍械技能代替白刃技能進行格擋，當你使用槍械武器進行近戰白刃攻擊時，你能夠以槍械技能代替白刃技能進行攻擊。此外，當你進行【炮擊】時，武器傷害提升1點。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3級：快速備戰",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你裝填彈藥所需的動作（包括更換電池在內）降低1級，最低降至迅捷動作。此外，若你的武器具備【支架】特性，則你現在只需要一個移動動作便可以架起支架。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "4",
+     "label": "4級：全彈發射",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "當你進行【炮擊】時，你可以額外消耗該武器中最多不超過本專長等級+1發彈藥，每以此法消耗1枚彈藥，便可使該次【炮擊】的武器傷害提升1L。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "5",
+     "label": "5級：炮術王",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你持用的槍械武器傷害額外提升等同於你傳奇力量與傳奇敏捷之和*1L。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

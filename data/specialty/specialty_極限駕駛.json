@@ -1,72 +1,82 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_極限駕駛",
-  "type": "專長",
-  "name": "極限駕駛",
-  "source": "資源/專長/輪迴隊專長",
-  "category": "輪迴隊專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求感知4以上，敏捷5以上，駕駛技能5級以上",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_極限駕駛",
+ "type": "專長",
+ "name": "極限駕駛",
+ "source": "資源/專長/輪迴隊專長",
+ "category": "輪迴隊專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求感知4以上，敏捷5以上，駕駛技能5級以上",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1級：速度之魔",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "對你而言，極限速度就是最高速度。\n\n現在你爲載具加速時所需的動作降低1級，最低降至迅捷動作。"
-        },
-        {
-          "level": "2",
-          "label": "2級：奇蹟漂移",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "嘿，想試試不可能彎道麼？\n\n你所操控的所有載具在飛行速度的機動性上提高一級，最高提升至完美。"
-        },
-        {
-          "level": "3",
-          "label": "3級：安全通道",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "子彈、炮火、激光束；凍土、沼澤、廢棄物；魚羣、水壓、雷雨層、空氣亂流；宇宙垃圾、流星羣、日珥爆發，這些都無法阻止你。\n\n當你駕駛載具時，你和你當前駕駛的載具能夠無視困難地形的影響。同時，若你當前駕駛的載具安裝了武器，你能夠花費一個標準動作和一個迅捷動作，分別以安裝在該載具上的一件武器進行一次攻擊並進行一次緊急規避。"
-        },
-        {
-          "level": "4",
-          "label": "4級：活性操作",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "在你的手下，載具彷彿活過來了一般。\n\n當你以標準動作或移動動作操縱你駕駛的載具時，你可以支付3點意志力，之後你能夠額外獲得1個相同的動作，額外獲得的動作只能用於操縱載具，這可以讓你的載具移動的更多或做出更多攻擊或防禦動作，你每回合最多隻能以此獲得1個標準動作和1個移動動作。"
-        },
-        {
-          "level": "5",
-          "label": "5級：機魂",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "人機一體。\n\n你所駕駛的載具在出力與機動上分別增加等同於你最高的傳奇屬性與駕駛上附加成功數之和*1點。"
-        }
-      ]
+     "level": "1",
+     "label": "1級：速度之魔",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "對你而言，極限速度就是最高速度。\n\n現在你爲載具加速時所需的動作降低1級，最低降至迅捷動作。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "2",
+     "label": "2級：奇蹟漂移",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "嘿，想試試不可能彎道麼？\n\n你所操控的所有載具在飛行速度的機動性上提高一級，最高提升至完美。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3級：安全通道",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "子彈、炮火、激光束；凍土、沼澤、廢棄物；魚羣、水壓、雷雨層、空氣亂流；宇宙垃圾、流星羣、日珥爆發，這些都無法阻止你。\n\n當你駕駛載具時，你和你當前駕駛的載具能夠無視困難地形的影響。同時，若你當前駕駛的載具安裝了武器，你能夠花費一個標準動作和一個迅捷動作，分別以安裝在該載具上的一件武器進行一次攻擊並進行一次緊急規避。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "4",
+     "label": "4級：活性操作",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "在你的手下，載具彷彿活過來了一般。\n\n當你以標準動作或移動動作操縱你駕駛的載具時，你可以支付3點意志力，之後你能夠額外獲得1個相同的動作，額外獲得的動作只能用於操縱載具，這可以讓你的載具移動的更多或做出更多攻擊或防禦動作，你每回合最多隻能以此獲得1個標準動作和1個移動動作。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "5",
+     "label": "5級：機魂",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "人機一體。\n\n你所駕駛的載具在出力與機動上分別增加等同於你最高的傳奇屬性與駕駛上附加成功數之和*1點。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

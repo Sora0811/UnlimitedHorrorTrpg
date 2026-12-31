@@ -1,21 +1,21 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_強力穿透",
-  "type": "專長",
-  "name": "強力穿透",
-  "source": "資源/專長/超魔專長",
-  "category": "超魔專長",
-  "subcategory": "三階",
-  "essence": null,
-  "prerequisite": "穿透",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
-    {
-      "kind": "prose",
-      "title": "說明",
-      "text": "改變魔力的排布方式，強行轟穿對方的法術障壁，只有傷害類法術纔可以搭配本專長。該傷害無視對方魔幻本質的 DR 或者能量抗力，傷害抵消，傷害吸收等類似能力。可以跟超魔專長 “ 穿透 ” 共同使用。增加 8 點魔力消耗，施法者等級在 A 以下時無法使用。"
-    }
-  ],
-  "notes": []
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_強力穿透",
+ "type": "專長",
+ "name": "強力穿透",
+ "source": "資源/專長/超魔專長",
+ "category": "超魔專長",
+ "subcategory": "三階",
+ "essence": null,
+ "prerequisite": "穿透",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "改變魔力的排布方式，強行轟穿對方的法術障壁，只有傷害類法術纔可以搭配本專長。該傷害無視對方魔幻本質的 DR 或者能量抗力，傷害抵消，傷害吸收等類似能力。可以跟超魔專長 “ 穿透 ” 共同使用。增加 8 點魔力消耗，施法者等級在 A 以下時無法使用。"
+  }
+ ],
+ "notes": []
 }

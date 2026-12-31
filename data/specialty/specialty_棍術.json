@@ -1,82 +1,92 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_棍術",
-  "type": "專長",
-  "name": "棍術",
-  "source": "資源/專長/戰鬥系專長",
-  "category": "戰鬥專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求力量 3 ，敏捷 2 ，白刃技能 2 級",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_棍術",
+ "type": "專長",
+ "name": "棍術",
+ "source": "資源/專長/戰鬥系專長",
+ "category": "戰鬥專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求力量 3 ，敏捷 2 ，白刃技能 2 級",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "你必須使用武器分類爲“長棍”或者“短棍”的武器才能使用和獲得本專長帶來的所有效果。"
+  },
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "prose",
-      "title": "說明",
-      "text": "你必須使用武器分類爲“長棍”或者“短棍”的武器才能使用和獲得本專長帶來的所有效果。"
+     "level": "1",
+     "label": "1級：神棍",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "大巧不工。\n\n人物進行近戰白刃攻擊檢定時，獲得等同於本專長等級的專長加值。",
+     "priceDefault": null,
+     "effectivePrice": null
     },
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1級：神棍",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "大巧不工。\n\n人物進行近戰白刃攻擊檢定時，獲得等同於本專長等級的專長加值。"
-        },
-        {
-          "level": "2",
-          "label": "2級：拌足",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "摔倒的人沒有威脅。\n\n人物可以使用分類爲“長棍”或者“短棍”的武器進行拌摔，並且近戰觸及範圍增加 5 米。"
-        },
-        {
-          "level": "3",
-          "label": "3級：太陽穴直擊",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "一棒子敲暈。\n\n人物使用的武器獲得【眩暈】特性，同時人物進行近戰白刃攻擊檢定時可以忽略等同於本專長等級 *1 點特定部位攻擊減值。"
-        },
-        {
-          "level": "4",
-          "label": "4級：神武不殺",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "棍乃神武不殺之器。\n\n人物進行近戰白刃攻擊檢定時，若目標的生命槽已經被嚴重傷害填滿或是被惡性傷害填滿了一半以上，那麼人物可以選擇不對目標造成傷害，而是改爲造成等額的暈眩點數，可以疊加，目標以強韌豁免。"
-        },
-        {
-          "level": "5",
-          "label": "5級：危險範圍",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "一寸長，一寸強。\n\n人物使用武器分類爲“長棍”或者“短棍”的武器時， 在觸及範圍內對所有你的敵對目標視爲自然本質的困難地形。並且只要目標處於你的觸及範圍其全檢定受到5DP環境減值，這是由環境帶來的環境減值。"
-        }
-      ]
+     "level": "2",
+     "label": "2級：拌足",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "摔倒的人沒有威脅。\n\n人物可以使用分類爲“長棍”或者“短棍”的武器進行拌摔，並且近戰觸及範圍增加 5 米。",
+     "priceDefault": null,
+     "effectivePrice": null
     },
     {
-      "kind": "prose",
-      "title": "特殊",
-      "text": "長刀、矛和戟等在棍棒的基礎上發展而來的，具備【長柄武器】特性的武器也可使用此係列專長，具體由 ST 裁定。"
+     "level": "3",
+     "label": "3級：太陽穴直擊",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "一棒子敲暈。\n\n人物使用的武器獲得【眩暈】特性，同時人物進行近戰白刃攻擊檢定時可以忽略等同於本專長等級 *1 點特定部位攻擊減值。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "4",
+     "label": "4級：神武不殺",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "棍乃神武不殺之器。\n\n人物進行近戰白刃攻擊檢定時，若目標的生命槽已經被嚴重傷害填滿或是被惡性傷害填滿了一半以上，那麼人物可以選擇不對目標造成傷害，而是改爲造成等額的暈眩點數，可以疊加，目標以強韌豁免。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "5",
+     "label": "5級：危險範圍",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "一寸長，一寸強。\n\n人物使用武器分類爲“長棍”或者“短棍”的武器時， 在觸及範圍內對所有你的敵對目標視爲自然本質的困難地形。並且只要目標處於你的觸及範圍其全檢定受到5DP環境減值，這是由環境帶來的環境減值。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  },
+  {
+   "kind": "prose",
+   "title": "特殊",
+   "text": "長刀、矛和戟等在棍棒的基礎上發展而來的，具備【長柄武器】特性的武器也可使用此係列專長，具體由 ST 裁定。"
+  }
+ ],
+ "notes": []
 }

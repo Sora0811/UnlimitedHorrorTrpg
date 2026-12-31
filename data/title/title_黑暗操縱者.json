@@ -1,30 +1,32 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "title_黑暗操縱者",
-  "type": "稱號",
-  "name": "黑暗操縱者",
-  "source": "資源/稱號/黑暗類/黑暗操縱者",
-  "essence": null,
-  "prerequisite": null,
-  "oncePrice": "D+1000",
-  "summary": "用妖力令周圍無論何時都是一片黑暗，擁有這能力的就是黑暗操縱者。這種黑暗，是火把也無法照亮的魔法之暗，人類誤撞入去等同失去視界，讓操縱者趁黑暗之際襲擊對方。但是，黑暗的能力是輔助性的，要進行戰鬥的話，還是得用力量行動。",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "title_黑暗操縱者",
+ "type": "稱號",
+ "name": "黑暗操縱者",
+ "source": "資源/稱號/黑暗類/黑暗操縱者",
+ "essence": null,
+ "prerequisite": null,
+ "oncePrice": "D+1000",
+ "summary": "用妖力令周圍無論何時都是一片黑暗，擁有這能力的就是黑暗操縱者。這種黑暗，是火把也無法照亮的魔法之暗，人類誤撞入去等同失去視界，讓操縱者趁黑暗之際襲擊對方。但是，黑暗的能力是輔助性的，要進行戰鬥的話，還是得用力量行動。",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "D",
-          "label": "",
-          "price": "D+1000",
-          "pool": "妖力",
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": null
-        }
-      ]
+     "level": "D",
+     "label": "",
+     "price": "D+1000",
+     "pool": "妖力",
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": null,
+     "priceDefault": "D+1000",
+     "effectivePrice": "D+1000"
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

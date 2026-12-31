@@ -1,32 +1,34 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_武器嫺熟",
-  "type": "專長",
-  "name": "武器嫺熟",
-  "source": "資源/專長/生理系專長",
-  "category": "一般專長",
-  "subcategory": "生理系",
-  "essence": null,
-  "prerequisite": "敏捷 3+",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_武器嫺熟",
+ "type": "專長",
+ "name": "武器嫺熟",
+ "source": "資源/專長/生理系專長",
+ "category": "一般專長",
+ "subcategory": "生理系",
+ "essence": null,
+ "prerequisite": "敏捷 3+",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "2",
-          "label": "2 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "人物在進行近戰白刃攻擊檢定時，可以以敏捷代替力量作爲關鍵屬性來進行檢定，同時在該次檢定中獲得 1DP 專長加值 。"
-        }
-      ]
+     "level": "2",
+     "label": "2 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "人物在進行近戰白刃攻擊檢定時，可以以敏捷代替力量作爲關鍵屬性來進行檢定，同時在該次檢定中獲得 1DP 專長加值 。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

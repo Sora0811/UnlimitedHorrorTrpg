@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>盤旋 — UHTRPG 資源</title>
-<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "specialty_盤旋", "type": "專長", "name": "盤旋", "source": "資源/專長/輪迴隊專長", "category": "輪迴隊專長", "subcategory": null, "essence": null, "prerequisite": "需求擁有飛行能力", "oncePrice": null, "summary": "", "sections": [{"kind": "levels", "title": "主體等級", "rows": [{"level": "1", "label": "1級：原地打轉", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "當你位於空中時，即使你的飛行機動性爲笨拙或普通，你也可以停留在半空中不進行移動而不會因此墜落，這在畫面效果上視作你在半空中盤旋。"}, {"level": "2", "label": "2級：自由升降", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "選擇一項你當前因爲某種永久的效果（如血統或技能）擁有的飛行能力，一旦選定不可更改，之後使該飛行能力的機動性提升1級，若該飛行能力的機動性已爲完美，則改爲使該飛行能力的速度提升1倍。"}]}], "notes": []}</script>
+<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "specialty_盤旋", "type": "專長", "name": "盤旋", "source": "資源/專長/輪迴隊專長", "category": "輪迴隊專長", "subcategory": null, "essence": null, "prerequisite": "需求擁有飛行能力", "oncePrice": null, "summary": "", "sections": [{"kind": "levels", "title": "主體等級", "rows": [{"level": "1", "label": "1級：原地打轉", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "當你位於空中時，即使你的飛行機動性爲笨拙或普通，你也可以停留在半空中不進行移動而不會因此墜落，這在畫面效果上視作你在半空中盤旋。", "priceDefault": null, "effectivePrice": null}, {"level": "2", "label": "2級：自由升降", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "選擇一項你當前因爲某種永久的效果（如血統或技能）擁有的飛行能力，一旦選定不可更改，之後使該飛行能力的機動性提升1級，若該飛行能力的機動性已爲完美，則改爲使該飛行能力的速度提升1倍。", "priceDefault": null, "effectivePrice": null}]}], "notes": []}</script>
 <style>
 :root{--ink:#1c1916;--muted:#6b6258;--paper:#f7f1e5;--card:#fffdf7;--line:#d9cfbc;--accent:#8c2f21;--gold:#b8862b;--blue:#2f5d7c;}
 *{box-sizing:border-box}
@@ -26,6 +26,8 @@ h2::before{content:"◆";color:var(--accent);font-size:.7em;margin-right:10px;ve
 .lv-badge{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;padding:0 10px;border-radius:50%;background:var(--accent);color:#fff;font-size:1.05rem;letter-spacing:.02em;font-weight:700}
 .lv-label{font-size:1.12rem;font-weight:700;letter-spacing:.03em}
 .price{margin-left:auto;font-family:Georgia,"Times New Roman",serif;font-size:1rem;font-weight:700;color:var(--accent);background:#fbf1df;border:1px solid #e8d3a9;border-radius:999px;padding:2px 14px;white-space:nowrap}
+.price-rule{background:#f4f4f2;border-color:#d8d8d3;color:#6b6b66;font-weight:600}
+.price-rule small{font-size:.72rem;font-weight:400;margin-left:2px}
 .lv-branch{font-size:.85rem;color:var(--muted);margin-top:4px}
 .marks{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
 .mark{font-size:.86rem;padding:2px 10px;border-radius:3px;background:#edf2f4;border:1px solid #cfdde3;color:var(--blue)}
@@ -145,14 +147,14 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="meta"><span><b>前提</b>需求擁有飛行能力</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-588542422684615489" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card" data-branch="">
+<section id="s0" id="sec-118937341773632224" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" id="lv-0-0" data-branch="">
 <div class="lv-head"><span class="lv-badge">1</span>
 <span class="lv-label">1級：原地打轉</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-text"><p>當你位於空中時，即使你的飛行機動性爲笨拙或普通，你也可以停留在半空中不進行移動而不會因此墜落，這在畫面效果上視作你在半空中盤旋。</p></div>
 </article>
-<article class="level-card" data-branch="">
+<article class="level-card" id="lv-0-1" data-branch="">
 <div class="lv-head"><span class="lv-badge">2</span>
 <span class="lv-label">2級：自由升降</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>

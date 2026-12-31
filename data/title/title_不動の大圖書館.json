@@ -1,50 +1,56 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "title_不動の大圖書館",
-  "type": "稱號",
-  "name": "不動の大圖書館",
-  "source": "資源/稱號/技巧類/不動の大圖書館",
-  "essence": null,
-  "prerequisite": null,
-  "oncePrice": null,
-  "summary": "這稱號來源於一名密室的少女帕秋莉，她把那悠長的生命獻給了比十萬三千本魔導書還廣博的大圖書館。唯有某些不請自來的元氣妹子，才能將她讀書的時間挪動分毫。\n經年累月對書籍研讀那不動如山的執着，使一心讀書的人有了一種特別的選擇。",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "title_不動の大圖書館",
+ "type": "稱號",
+ "name": "不動の大圖書館",
+ "source": "資源/稱號/技巧類/不動の大圖書館",
+ "essence": null,
+ "prerequisite": null,
+ "oncePrice": null,
+ "summary": "這稱號來源於一名密室的少女帕秋莉，她把那悠長的生命獻給了比十萬三千本魔導書還廣博的大圖書館。唯有某些不請自來的元氣妹子，才能將她讀書的時間挪動分毫。\n經年累月對書籍研讀那不動如山的執着，使一心讀書的人有了一種特別的選擇。",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "D",
-          "label": "",
-          "price": "D+1000",
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": null
-        },
-        {
-          "level": "C",
-          "label": "",
-          "price": "C+2000",
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": null
-        },
-        {
-          "level": "B",
-          "label": "",
-          "price": "B+4000",
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": null
-        }
-      ]
+     "level": "D",
+     "label": "",
+     "price": "D+1000",
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": null,
+     "priceDefault": "D+1000",
+     "effectivePrice": "D+1000"
+    },
+    {
+     "level": "C",
+     "label": "",
+     "price": "C+2000",
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": null,
+     "priceDefault": "C+2000",
+     "effectivePrice": "C+2000"
+    },
+    {
+     "level": "B",
+     "label": "",
+     "price": "B+4000",
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": null,
+     "priceDefault": "B+4000",
+     "effectivePrice": "B+4000"
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

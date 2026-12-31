@@ -1,77 +1,87 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_黃銅硬幣",
-  "type": "專長",
-  "name": "黃銅硬幣",
-  "source": "資源/專長/戰鬥系專長",
-  "category": "戰鬥專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求槍械技能等級3級並擁有專業“手槍”",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_黃銅硬幣",
+ "type": "專長",
+ "name": "黃銅硬幣",
+ "source": "資源/專長/戰鬥系專長",
+ "category": "戰鬥專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求槍械技能等級3級並擁有專業“手槍”",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "你必須使用左輪手槍才能獲得本專長帶來的好處（由於規則內將左輪手槍同樣分入“手槍”分類中，因此ST可以讓PC在使用分類具備“手槍”的武器時也能獲得本專長的好處，也可以自行判斷哪類手槍屬於左輪手槍。）"
+  },
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "prose",
-      "title": "說明",
-      "text": "你必須使用左輪手槍才能獲得本專長帶來的好處（由於規則內將左輪手槍同樣分入“手槍”分類中，因此ST可以讓PC在使用分類具備“手槍”的武器時也能獲得本專長的好處，也可以自行判斷哪類手槍屬於左輪手槍。）"
+     "level": "1",
+     "label": "1級：盲目宣泄",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "當你使用武器進行遠程槍械攻擊時，若你應用了【短點射】、【長點射】或是【連射】特性，則由該特性本身帶來的加值提升本專長等級*1點。",
+     "priceDefault": null,
+     "effectivePrice": null
     },
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1級：盲目宣泄",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "當你使用武器進行遠程槍械攻擊時，若你應用了【短點射】、【長點射】或是【連射】特性，則由該特性本身帶來的加值提升本專長等級*1點。"
-        },
-        {
-          "level": "2",
-          "label": "2級：老練玩家",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "當你使用武器進行遠程槍械攻擊時，槍械技能上的專業所提供的專業加值增加3點。"
-        },
-        {
-          "level": "3",
-          "label": "3級：火爆神父",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "“彌撒儀式上佈滿了火藥味。”\n\n當你使用武器進行遠程槍械攻擊時，若目標位於倒地狀態，則你可以無視目標6點防禦上的閃避加值，若目標擁有掩蔽物且不位於完全掩蔽狀態下時，該掩蔽物等級降低1級（大量掩蔽→部分掩蔽→少許掩蔽→無掩蔽）。"
-        },
-        {
-          "level": "4",
-          "label": "4級：阻滯效應",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "“……馬蹄上的蹄鐵直接打在了明斯克的胸口，他的胸肌塌陷，甚至於他沒有發出慘叫，只是癱軟着四肢，一寸一寸的癱下去；倒在地上，除了風的聲音，什麼都沒有。”\n\n當你使用武器進行遠程槍械攻擊時，該次攻擊的傷害上限提升6點。"
-        },
-        {
-          "level": "5",
-          "label": "5級：踢踏舞曲",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "“熱情起來，親愛的。”\n\n當你僅針對一個目標進行遠程槍械攻擊，且該次攻擊應用了【長點射】或【連射】特性，則在該次攻擊檢定上獲得1個附加成功，並且僅在計算其因受到多次攻擊而需承受的多次攻擊減值時，你該次攻擊視作對其進行了6次攻擊。"
-        }
-      ]
+     "level": "2",
+     "label": "2級：老練玩家",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "當你使用武器進行遠程槍械攻擊時，槍械技能上的專業所提供的專業加值增加3點。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3級：火爆神父",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "“彌撒儀式上佈滿了火藥味。”\n\n當你使用武器進行遠程槍械攻擊時，若目標位於倒地狀態，則你可以無視目標6點防禦上的閃避加值，若目標擁有掩蔽物且不位於完全掩蔽狀態下時，該掩蔽物等級降低1級（大量掩蔽→部分掩蔽→少許掩蔽→無掩蔽）。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "4",
+     "label": "4級：阻滯效應",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "“……馬蹄上的蹄鐵直接打在了明斯克的胸口，他的胸肌塌陷，甚至於他沒有發出慘叫，只是癱軟着四肢，一寸一寸的癱下去；倒在地上，除了風的聲音，什麼都沒有。”\n\n當你使用武器進行遠程槍械攻擊時，該次攻擊的傷害上限提升6點。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "5",
+     "label": "5級：踢踏舞曲",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "“熱情起來，親愛的。”\n\n當你僅針對一個目標進行遠程槍械攻擊，且該次攻擊應用了【長點射】或【連射】特性，則在該次攻擊檢定上獲得1個附加成功，並且僅在計算其因受到多次攻擊而需承受的多次攻擊減值時，你該次攻擊視作對其進行了6次攻擊。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

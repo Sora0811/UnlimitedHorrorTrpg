@@ -1,21 +1,21 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_默發",
-  "type": "專長",
-  "name": "默發",
-  "source": "資源/專長/超魔專長",
-  "category": "超魔專長",
-  "subcategory": "一階",
-  "essence": null,
-  "prerequisite": null,
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
-    {
-      "kind": "prose",
-      "title": "說明",
-      "text": "搭配此專長時，不需言語成分即可施法。原本就不需言語成分的法術不受影響。魔力消耗增加 2 點，施法者等級在 C 以下時無法使用。"
-    }
-  ],
-  "notes": []
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_默發",
+ "type": "專長",
+ "name": "默發",
+ "source": "資源/專長/超魔專長",
+ "category": "超魔專長",
+ "subcategory": "一階",
+ "essence": null,
+ "prerequisite": null,
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "搭配此專長時，不需言語成分即可施法。原本就不需言語成分的法術不受影響。魔力消耗增加 2 點，施法者等級在 C 以下時無法使用。"
+  }
+ ],
+ "notes": []
 }

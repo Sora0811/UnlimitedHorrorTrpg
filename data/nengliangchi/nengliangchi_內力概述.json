@@ -1,24 +1,24 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "nengliangchi_內力概述",
-  "type": "能量池",
-  "name": "內力概述",
-  "source": "資源/能量池/內力/內力概述",
-  "essence": null,
-  "prerequisite": null,
-  "oncePrice": null,
-  "summary": "內力：\n\n關鍵屬性爲感知 + 耐力\n\n內力是一個東方通用能量池。",
-  "sections": [
-    {
-      "kind": "prose",
-      "title": "內力的基礎用法",
-      "text": "當你進行生理系技能檢定時，你可以無需動作，消耗1點內力，使該次檢定獲得2DP增強加值。"
-    },
-    {
-      "kind": "prose",
-      "title": "內力的 恢復方式",
-      "text": "自行恢復或者打坐，前者一天恢復完全，後者每次消耗起碼 15 分鐘，做一個關鍵屬性的判定，恢復等同於成功數的點數。"
-    }
-  ],
-  "notes": []
+ "schema": "uhtrpg-resource/1",
+ "id": "nengliangchi_內力概述",
+ "type": "能量池",
+ "name": "內力概述",
+ "source": "資源/能量池/內力/內力概述",
+ "essence": null,
+ "prerequisite": null,
+ "oncePrice": null,
+ "summary": "內力：\n\n關鍵屬性爲感知 + 耐力\n\n內力是一個東方通用能量池。",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "內力的基礎用法",
+   "text": "當你進行生理系技能檢定時，你可以無需動作，消耗1點內力，使該次檢定獲得2DP增強加值。"
+  },
+  {
+   "kind": "prose",
+   "title": "內力的 恢復方式",
+   "text": "自行恢復或者打坐，前者一天恢復完全，後者每次消耗起碼 15 分鐘，做一個關鍵屬性的判定，恢復等同於成功數的點數。"
+  }
+ ],
+ "notes": []
 }

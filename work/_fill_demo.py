@@ -38,7 +38,8 @@ def level_unit(x, lv):
                   for s in x['sections'] if s['kind'] == 'skills' for it in s['items'] if it.get('level') == lv]
         out.append({
             'resource': x['name'], 'type': x.get('type'), 'level': r.get('level'), 'label': r.get('label'),
-            'price': r.get('price'), 'attributes': r.get('attributes'), 'pool': r.get('pool'),
+            'price': r.get('price'), 'priceDefault': r.get('priceDefault'),
+            'effectivePrice': r.get('effectivePrice'), 'attributes': r.get('attributes'), 'pool': r.get('pool'),
             'trees': r.get('trees'), 'traits': traits, 'special': r.get('special'), 'text': r.get('text'),
             'prerequisite': x.get('prerequisite'), 'skills_at_level': skills,
         })

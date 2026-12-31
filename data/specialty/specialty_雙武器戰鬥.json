@@ -1,77 +1,87 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_雙武器戰鬥",
-  "type": "專長",
-  "name": "雙武器戰鬥",
-  "source": "資源/專長/戰鬥系專長",
-  "category": "戰鬥專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求敏捷3，白刃技能2級",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_雙武器戰鬥",
+ "type": "專長",
+ "name": "雙武器戰鬥",
+ "source": "資源/專長/戰鬥系專長",
+ "category": "戰鬥專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求敏捷3，白刃技能2級",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "人物必須雙手各持一把近戰白刃武器才能使用和獲得本專長帶來的所有好處。"
+  },
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "prose",
-      "title": "說明",
-      "text": "人物必須雙手各持一把近戰白刃武器才能使用和獲得本專長帶來的所有好處。"
+     "level": "1",
+     "label": "1 級：雙武器格擋",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你用一手的武器攻擊，另一把武器舞出密不透風的防禦。\n\n當人物進行格擋時，人物在防禦上額外獲得等同於本專長等級的格擋加值。",
+     "priceDefault": null,
+     "effectivePrice": null
     },
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1 級：雙武器格擋",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你用一手的武器攻擊，另一把武器舞出密不透風的防禦。\n\n當人物進行格擋時，人物在防禦上額外獲得等同於本專長等級的格擋加值。"
-        },
-        {
-          "level": "2",
-          "label": "2 級：雙武器虛招",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "無論你用哪一隻手上的武器攻擊，對手都會因你另一把武器的架勢而無法用全部精力進行防禦。\n\n當人物進行近戰白刃攻擊時，人物可以消耗一個移動動作，爲你本回閤中的下一次攻擊帶來等同於你不參與攻擊的武器傷害值的攻擊 DP 加值。"
-        },
-        {
-          "level": "3",
-          "label": "3 級：雙武器大師",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你是崔斯特俱樂部的一員。\n\n人物可以消耗一個整輪動作，用兩手的武器分別進行一次近戰白刃攻擊，但是這兩次攻擊必須針對兩個不同的目標。"
-        },
-        {
-          "level": "4",
-          "label": "4 級：雙武器連擊",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "兩把刀意味着兩倍的攻擊。\n\n現在人物在使用本專長 3 級的效果時，可以針對同一個目標進行攻擊，這不視爲一次攻擊。此外，在使用本專長 3 級的效果時，人物可以在兩次攻擊的間隔中以自由動作移動最多不超過自身白刃技能等級的距離。"
-        },
-        {
-          "level": "5",
-          "label": "5 級：雙武器狂舞",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "最強的劍術，其實就是舞蹈。\n\n人物可以消耗一個整輪動作並支付 1 點意志力 進行最多不超過人物白刃技能等級 *1 次近戰白刃攻擊。人物每次攻擊都需要承受等同於（本輪已進行的近戰白刃攻擊次數 +1 ） *5DP 招式減值，這些攻擊視爲一次攻擊 。當人物當輪近戰白刃攻擊檢定的 DP 降至 0 或更低時，人物則無法再進行額外攻擊，人物可以對同一個目標進行多次攻擊。"
-        }
-      ]
+     "level": "2",
+     "label": "2 級：雙武器虛招",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "無論你用哪一隻手上的武器攻擊，對手都會因你另一把武器的架勢而無法用全部精力進行防禦。\n\n當人物進行近戰白刃攻擊時，人物可以消耗一個移動動作，爲你本回閤中的下一次攻擊帶來等同於你不參與攻擊的武器傷害值的攻擊 DP 加值。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3 級：雙武器大師",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你是崔斯特俱樂部的一員。\n\n人物可以消耗一個整輪動作，用兩手的武器分別進行一次近戰白刃攻擊，但是這兩次攻擊必須針對兩個不同的目標。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "4",
+     "label": "4 級：雙武器連擊",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "兩把刀意味着兩倍的攻擊。\n\n現在人物在使用本專長 3 級的效果時，可以針對同一個目標進行攻擊，這不視爲一次攻擊。此外，在使用本專長 3 級的效果時，人物可以在兩次攻擊的間隔中以自由動作移動最多不超過自身白刃技能等級的距離。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "5",
+     "label": "5 級：雙武器狂舞",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "最強的劍術，其實就是舞蹈。\n\n人物可以消耗一個整輪動作並支付 1 點意志力 進行最多不超過人物白刃技能等級 *1 次近戰白刃攻擊。人物每次攻擊都需要承受等同於（本輪已進行的近戰白刃攻擊次數 +1 ） *5DP 招式減值，這些攻擊視爲一次攻擊 。當人物當輪近戰白刃攻擊檢定的 DP 降至 0 或更低時，人物則無法再進行額外攻擊，人物可以對同一個目標進行多次攻擊。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

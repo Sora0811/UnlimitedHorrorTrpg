@@ -1,67 +1,75 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_鷹爪力",
-  "type": "專長",
-  "name": "鷹爪力",
-  "source": "資源/專長/輪迴隊專長",
-  "category": "輪迴隊專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求肉搏技能等級5級以上，並且手能夠造成嚴重傷害",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_鷹爪力",
+ "type": "專長",
+ "name": "鷹爪力",
+ "source": "資源/專長/輪迴隊專長",
+ "category": "輪迴隊專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求肉搏技能等級5級以上，並且手能夠造成嚴重傷害",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "prose",
+   "title": "說明",
+   "text": "你只有在以手作爲天生武器時纔可以獲得本專長帶來的效果。"
+  },
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "prose",
-      "title": "說明",
-      "text": "你只有在以手作爲天生武器時纔可以獲得本專長帶來的效果。"
+     "level": "1",
+     "label": "1級：鷹隼",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你雙手的天生武器傷害提升1L，並且在進行近戰肉搏攻擊時可以選擇將傷害類型改爲穿刺傷害或揮砍傷害。",
+     "priceDefault": null,
+     "effectivePrice": null
     },
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1級：鷹隼",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你雙手的天生武器傷害提升1L，並且在進行近戰肉搏攻擊時可以選擇將傷害類型改爲穿刺傷害或揮砍傷害。"
-        },
-        {
-          "level": "2",
-          "label": "2級：鐵鉤",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你的雙手現在適於抓住敵人，你肉搏技能上由專業帶來的專業加值提升3點，並且在進行近戰肉搏攻擊時可以忽略目標任意1點非DR/-的傷害減免能力。"
-        },
-        {
-          "level": "3",
-          "label": "3級：留痕",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你的近戰肉搏攻擊如果命中，這次傷害中最多等同於你該次天生武器傷害恢復難度提升1級（如4點快速醫療可以恢復1點嚴重傷害）。"
-        },
-        {
-          "level": "4",
-          "label": "4級：血爪",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "你的近戰肉搏攻擊還會對目標造成等同於你該次攻擊傷害值的流血點數，目標以強韌豁免，該流血點數不可疊加。"
-        }
-      ]
+     "level": "2",
+     "label": "2級：鐵鉤",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你的雙手現在適於抓住敵人，你肉搏技能上由專業帶來的專業加值提升3點，並且在進行近戰肉搏攻擊時可以忽略目標任意1點非DR/-的傷害減免能力。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3級：留痕",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你的近戰肉搏攻擊如果命中，這次傷害中最多等同於你該次天生武器傷害恢復難度提升1級（如4點快速醫療可以恢復1點嚴重傷害）。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "4",
+     "label": "4級：血爪",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "你的近戰肉搏攻擊還會對目標造成等同於你該次攻擊傷害值的流血點數，目標以強韌豁免，該流血點數不可疊加。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  }
+ ],
+ "notes": []
 }

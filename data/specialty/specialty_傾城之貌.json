@@ -1,67 +1,75 @@
 {
-  "schema": "uhtrpg-resource/1",
-  "id": "specialty_傾城之貌",
-  "type": "專長",
-  "name": "傾城之貌",
-  "source": "資源/專長/建卡專長",
-  "category": "建卡專長",
-  "subcategory": null,
-  "essence": null,
-  "prerequisite": "需求風度 4 ， 若人物因易容或其他能力改變容貌後則失去本專長帶來的所有好處。",
-  "oncePrice": null,
-  "summary": "",
-  "sections": [
+ "schema": "uhtrpg-resource/1",
+ "id": "specialty_傾城之貌",
+ "type": "專長",
+ "name": "傾城之貌",
+ "source": "資源/專長/建卡專長",
+ "category": "建卡專長",
+ "subcategory": null,
+ "essence": null,
+ "prerequisite": "需求風度 4 ， 若人物因易容或其他能力改變容貌後則失去本專長帶來的所有好處。",
+ "oncePrice": null,
+ "summary": "",
+ "sections": [
+  {
+   "kind": "levels",
+   "title": "主體等級",
+   "rows": [
     {
-      "kind": "levels",
-      "title": "主體等級",
-      "rows": [
-        {
-          "level": "1",
-          "label": "1 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "人物在交際技能相關檢定上獲得等同於本專長等級的專長加值。"
-        },
-        {
-          "level": "2",
-          "label": "2 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "對人物初始態度爲“冷淡”的單位會對人物產生本能的好感，這表現爲其對人物的初始態度上升 1 級，最高提升至“友善”（關於態度，詳見“交際”技能說明）。但是你依舊可能因爲交涉不當導致你們成爲敵對狀態。"
-        },
-        {
-          "level": "3",
-          "label": "3 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "只要你不主動做出攻擊和敵對行爲（包括但不限於威嚇，說服，給隊友上 BUFF ，給目標上 DEBUFF ），敵人在進行攻擊時，不會優先於你作爲目標（如其射程內有你和另外一個目標，其會優先攻擊另外那個，但是 這意味着你仍可能被範圍攻擊誤傷），這是一個 DD 級影響心靈的效果。"
-        },
-        {
-          "level": "4",
-          "label": "4 級",
-          "price": null,
-          "pool": null,
-          "trees": [],
-          "traits": [],
-          "special": null,
-          "text": "每天一次，人物可以消耗一個整輪動作並支付 2 點意志，選擇一個距離自身不超過 10 米的目標，該目標必須擁有視力且能夠看見人物，之後人物進行一次風度檢定，在這次檢定中可以獲得等同於本專長等級的專長加值，目標以意志檢定進行對抗，若目標對抗失敗，則每有 2 點差值便能夠使該目標對人物的態度提升 1 級 ，最高提升至“親切”，持續至人物離開目標的敏感範圍，當持續時間結束後，目標對人物的態度立刻降至“警惕”，若目標對人物的初始態度爲“警惕”，則降至“敵對”；若目標對抗成功，其對人物的態度立刻降低兩級，最低降至“敵對”。\n\n該能力對針對每個目標僅能使用一次。"
-        }
-      ]
+     "level": "1",
+     "label": "1 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "人物在交際技能相關檢定上獲得等同於本專長等級的專長加值。",
+     "priceDefault": null,
+     "effectivePrice": null
     },
     {
-      "kind": "prose",
-      "title": "注",
-      "text": "本專長只能對擁有與你種族同類的審美纔可以使用，比如你作爲一個人類只能對擁有人類審美的種族使用，具體由 ST 裁定。"
+     "level": "2",
+     "label": "2 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "對人物初始態度爲“冷淡”的單位會對人物產生本能的好感，這表現爲其對人物的初始態度上升 1 級，最高提升至“友善”（關於態度，詳見“交際”技能說明）。但是你依舊可能因爲交涉不當導致你們成爲敵對狀態。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "3",
+     "label": "3 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "只要你不主動做出攻擊和敵對行爲（包括但不限於威嚇，說服，給隊友上 BUFF ，給目標上 DEBUFF ），敵人在進行攻擊時，不會優先於你作爲目標（如其射程內有你和另外一個目標，其會優先攻擊另外那個，但是 這意味着你仍可能被範圍攻擊誤傷），這是一個 DD 級影響心靈的效果。",
+     "priceDefault": null,
+     "effectivePrice": null
+    },
+    {
+     "level": "4",
+     "label": "4 級",
+     "price": null,
+     "pool": null,
+     "trees": [],
+     "traits": [],
+     "special": null,
+     "text": "每天一次，人物可以消耗一個整輪動作並支付 2 點意志，選擇一個距離自身不超過 10 米的目標，該目標必須擁有視力且能夠看見人物，之後人物進行一次風度檢定，在這次檢定中可以獲得等同於本專長等級的專長加值，目標以意志檢定進行對抗，若目標對抗失敗，則每有 2 點差值便能夠使該目標對人物的態度提升 1 級 ，最高提升至“親切”，持續至人物離開目標的敏感範圍，當持續時間結束後，目標對人物的態度立刻降至“警惕”，若目標對人物的初始態度爲“警惕”，則降至“敵對”；若目標對抗成功，其對人物的態度立刻降低兩級，最低降至“敵對”。\n\n該能力對針對每個目標僅能使用一次。",
+     "priceDefault": null,
+     "effectivePrice": null
     }
-  ],
-  "notes": []
+   ]
+  },
+  {
+   "kind": "prose",
+   "title": "注",
+   "text": "本專長只能對擁有與你種族同類的審美纔可以使用，比如你作爲一個人類只能對擁有人類審美的種族使用，具體由 ST 裁定。"
+  }
+ ],
+ "notes": []
 }

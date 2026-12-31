@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>狼孩 / 人猿泰山 — UHTRPG 資源</title>
-<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "specialty_狼孩 / 人猿泰山", "type": "專長", "name": "狼孩 / 人猿泰山", "source": "資源/專長/建卡專長", "category": "建卡專長", "subcategory": null, "essence": null, "prerequisite": "需求智力1以下", "oncePrice": null, "summary": "", "sections": [{"kind": "levels", "title": "主體等級", "rows": [{"level": "3", "label": "3級", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "被狼所撫養的人類幼童被稱之爲狼孩，身爲人之子按照野獸的方式而活。他們的存在證明了人類的知識與才能不是天賦的，直立行走和言語也並非天生的本能。 你免疫自然環境的困難地形，並獲得專長 - 鋼鐵胃袋，同時你的天生武器可以造成嚴重傷害。 母語僅有狼語，專長和技能僅能分配在與野獸相關的能力上。\n\n若選擇爲人猿泰山，則 你在攀爬時可以不進行攀爬檢定，改爲使用基礎移動速度一半的速度進行攀爬。並且你的跳躍檢定始終視爲已助跑。母語僅有猿語，專長和技能僅能分配在與野獸相關的能力上。 你如同野獸一般畏懼火焰，看見火焰時你會無法避免的獲得 1 點異常情緒點數 - 恐懼。"}]}], "notes": []}</script>
+<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "specialty_狼孩 / 人猿泰山", "type": "專長", "name": "狼孩 / 人猿泰山", "source": "資源/專長/建卡專長", "category": "建卡專長", "subcategory": null, "essence": null, "prerequisite": "需求智力1以下", "oncePrice": null, "summary": "", "sections": [{"kind": "levels", "title": "主體等級", "rows": [{"level": "3", "label": "3級", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "被狼所撫養的人類幼童被稱之爲狼孩，身爲人之子按照野獸的方式而活。他們的存在證明了人類的知識與才能不是天賦的，直立行走和言語也並非天生的本能。 你免疫自然環境的困難地形，並獲得專長 - 鋼鐵胃袋，同時你的天生武器可以造成嚴重傷害。 母語僅有狼語，專長和技能僅能分配在與野獸相關的能力上。\n\n若選擇爲人猿泰山，則 你在攀爬時可以不進行攀爬檢定，改爲使用基礎移動速度一半的速度進行攀爬。並且你的跳躍檢定始終視爲已助跑。母語僅有猿語，專長和技能僅能分配在與野獸相關的能力上。 你如同野獸一般畏懼火焰，看見火焰時你會無法避免的獲得 1 點異常情緒點數 - 恐懼。", "priceDefault": null, "effectivePrice": null}]}], "notes": []}</script>
 <style>
 :root{--ink:#1c1916;--muted:#6b6258;--paper:#f7f1e5;--card:#fffdf7;--line:#d9cfbc;--accent:#8c2f21;--gold:#b8862b;--blue:#2f5d7c;}
 *{box-sizing:border-box}
@@ -26,6 +26,8 @@ h2::before{content:"◆";color:var(--accent);font-size:.7em;margin-right:10px;ve
 .lv-badge{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;padding:0 10px;border-radius:50%;background:var(--accent);color:#fff;font-size:1.05rem;letter-spacing:.02em;font-weight:700}
 .lv-label{font-size:1.12rem;font-weight:700;letter-spacing:.03em}
 .price{margin-left:auto;font-family:Georgia,"Times New Roman",serif;font-size:1rem;font-weight:700;color:var(--accent);background:#fbf1df;border:1px solid #e8d3a9;border-radius:999px;padding:2px 14px;white-space:nowrap}
+.price-rule{background:#f4f4f2;border-color:#d8d8d3;color:#6b6b66;font-weight:600}
+.price-rule small{font-size:.72rem;font-weight:400;margin-left:2px}
 .lv-branch{font-size:.85rem;color:var(--muted);margin-top:4px}
 .marks{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
 .mark{font-size:.86rem;padding:2px 10px;border-radius:3px;background:#edf2f4;border:1px solid #cfdde3;color:var(--blue)}
@@ -145,8 +147,8 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="meta"><span><b>前提</b>需求智力1以下</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-588542422684615489" class="block"><h2>主體等級</h2><div class="levels">
-<article class="level-card" data-branch="">
+<section id="s0" id="sec-118937341773632224" class="block"><h2>主體等級</h2><div class="levels">
+<article class="level-card" id="lv-0-0" data-branch="">
 <div class="lv-head"><span class="lv-badge">3</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-text"><p>被狼所撫養的人類幼童被稱之爲狼孩，身爲人之子按照野獸的方式而活。他們的存在證明了人類的知識與才能不是天賦的，直立行走和言語也並非天生的本能。 你免疫自然環境的困難地形，並獲得專長 - 鋼鐵胃袋，同時你的天生武器可以造成嚴重傷害。 母語僅有狼語，專長和技能僅能分配在與野獸相關的能力上。</p><p>若選擇爲人猿泰山，則 你在攀爬時可以不進行攀爬檢定，改爲使用基礎移動速度一半的速度進行攀爬。並且你的跳躍檢定始終視爲已助跑。母語僅有猿語，專長和技能僅能分配在與野獸相關的能力上。 你如同野獸一般畏懼火焰，看見火焰時你會無法避免的獲得 1 點異常情緒點數 - 恐懼。</p></div>
