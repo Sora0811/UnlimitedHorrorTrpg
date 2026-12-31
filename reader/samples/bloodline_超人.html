@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>超人</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>來自氪星的外星血統，具有強大無比的能力。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性血統</span>
@@ -138,43 +154,43 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +32 ，敏捷 +8 ，耐力 +16 ，智力 +4 ，感知 +16 ，決心 +4 ，風度 +4 ，操控 +4 ，沉着 +8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="三屬性上限突破" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="三屬性上限突破" data-level="一次性">
 <div class="tb-name">三屬性上限突破</div>
 <div class="tb-text"><p>三屬性上限突破</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="三屬性上限突破"></div>
 
 </div>
-<div class="tb" data-trait="單屬性上限再突破" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="單屬性上限再突破" data-level="一次性">
 <div class="tb-name">單屬性上限再突破</div>
 <div class="tb-text"><p>單屬性上限再突破</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="單屬性上限再突破"></div>
 
 </div>
-<div class="tb" data-trait="超級負重" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="超級負重" data-level="一次性">
 <div class="tb-name">超級負重</div>
 <div class="tb-text"><p>當超人計算負重時，其力量視爲翻倍。並且，超人的攻擊，拖動等行爲，會對整個物體造成影響，不會因爲其體積過大而無法造成影響，也不會 令它因爲自身結構承載不住重力而斷裂。例如超人可以抓住樓的一角而舉起整個大樓，或者可以抓住飛機的尾翼而讓它完好降落，甚至攻擊山上的一點，可以使整座山體崩塌。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="超級負重"></div>
 
 </div>
-<div class="tb" data-trait="超級飛行" data-level="一次性">
+<div class="tb" id="f-1-3" data-trait="超級飛行" data-level="一次性">
 <div class="tb-name">超級飛行</div>
 <div class="tb-text"><p>超人獲得 7000 米的飛行速度，機動性爲完美。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="超級飛行"></div>
 
 </div>
-<div class="tb" data-trait="超級體質" data-level="一次性">
+<div class="tb" id="f-1-4" data-trait="超級體質" data-level="一次性">
 <div class="tb-name">超級體質<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>超人獲得透視能力，可以在真空和水下生存，免疫水壓，氣壓的環境影響。免疫輻射，失重等環境效果，獲得宇宙生存能力。疾病和毒素無法影響超人，超人不需要呼吸和飲食，超人免疫恐懼效果。並且超人獲得 20/- 的傷害減免以及 20 點全能量抗力。 其 可以消耗一個標準動作凝聚目光，攻擊檢定爲敏捷 + 運動（射線） + 武器傷害，武器傷害爲 20L 的射線，射程爲耐力 / 米，造成火焰嚴重傷害。不僅如此，超人還可以以一個整輪動作吹出巨大的寒風。造成 40L 範圍寒冰傷害。射程爲米 / 耐力，範圍內耐力值 *10 米的束裝或者耐力值 *5 米的 60 度錐形。目標反射豁免，超人進行敏捷 + 運動（噴吐）的檢定，每有 1 個成功數，則目標的反射豁免失去 1DP 。若成功造成傷害，則目標受到等額的凍結點數，強韌豁免。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="超級體質"></div>
 
 </div>
-<div class="tb" data-trait="超級戰鬥" data-level="一次性">
+<div class="tb" id="f-1-5" data-trait="超級戰鬥" data-level="一次性">
 <div class="tb-name">超級戰鬥<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>超人的肉體可以造成嚴重傷害，超人的天生武器視爲 15L ，破甲 8 ，再擊破傷害減免上視爲精金。</p><p>超人每擁有 1 點傳奇敏捷，則可以額外獲得 1 個迅捷動作，並且超人將通過本能力獲得的迅捷動作進行組合， 2 個迅捷組合爲一個移動， 2 個移動組合爲一個標準， 2 個標準組合爲一個整輪，最多組合到整輪動作。</p><p>同時超人在進行衝鋒時，可以造成對沖鋒的路徑上所有目標直接造成相當於其自身力量 *2 的嚴重物理傷害，反射豁免。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="超級戰鬥"></div>
 
 </div>
-<div class="tb" data-trait="氪石" data-level="一次性">
+<div class="tb" id="f-1-6" data-trait="氪石" data-level="一次性">
 <div class="tb-name">氪石<span class="rank">負特性</span></div>
 <div class="tb-text"><p>當超人接觸一枚綠色氪石時，氪石會奪去超人的血統能量，令他成爲一個如同沒有購買這血統的人。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="氪石"></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>龍家劍法</h1>
@@ -134,41 +150,41 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">龍家劍法</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="龍家劍法">
+<article class="skill" id="k-0-0" data-branch="龍家劍法">
 <h4>龍家劍法<span class="price">C+2000</span></h4>
 <p>所使用的武器，必須是力量要求在 6 以上的重劍。</p>
 </article>
 </div>
 <div class="skills">
-<article class="skill" data-branch="龍家劍法">
+<article class="skill" id="k-0-1" data-branch="龍家劍法">
 <h4>踏劍而行</h4>
 <p>學習龍家劍法後自動獲得。</p><p>迅捷動作，消耗 1 點內力，在足下生成一柄黃金劍，可以御劍移動。</p><p>在此輪中，你的移動速度提高學習的龍家劍法技巧數（包括本技能） x10 米。並視爲漂浮移動，不會觸發普通的地雷等。回合結束後，劍氣自動消散。</p><p>你也可以使用反射動作，額外消耗 4 點內力，馬上進行一次移動，距離爲劍法技巧數 x1 米。</p><p>注：進階和基礎的技能算做 2 個技巧。</p><p>在習得之後，進行一個智力 + 白刃的判定， dc=100 ，間隔爲天，成功後可以支付 27XP ，獲得進階招式。</p>
 </article>
-<article class="skill" data-branch="龍家劍法">
+<article class="skill" id="k-0-2" data-branch="龍家劍法">
 <h4>踏劍而歌</h4>
 <p>迅捷動作，消耗 2 點內力，在足下生成一柄黃金劍，可以御劍飛行。</p><p>在此輪中，你的移動速度提高學習的龍家劍法技巧數 x20 米的額外移動速度 , 。並獲得機動性爲良好的飛行能力，回合結束後，你可以以自由動作支付 1 點劍氣，維持飛行狀態。</p><p>特別的，如果你貼地飛行，這個內力會殘留在地上，留下凌厲的劍印，踏足其上的單位都會受到一次等同你白刃等級的範圍傷害。</p><p>計算方式和其他規則等同紅塵一步終。</p><p>在習得踏劍而歌之後，進行一個智力 + 白刃的判定， DC=400 ，間隔爲天，成功後可支付 36xp ，獲得最終招式。</p>
 </article>
-<article class="skill" data-branch="龍家劍法">
+<article class="skill" id="k-0-3" data-branch="龍家劍法">
 <h4>玉龍飛天</h4>
 <p>自由動作，消耗 3 點內力，在足下生成一柄黃金劍，可以御劍飛行。</p><p>在此輪中，你的移動速度提高學習的龍家劍法技巧數 x40 的額外移動速度 , 。並獲得機動性爲完美的飛行能力，回合結束後，你可以以自由動作支付 1 點劍氣，維持飛行狀態。</p><p>在踏劍而歌的基礎上，你在維持劍氣的回合中，均獲得穿行特性，你可以如常穿越敵人，但不可穿越障礙物。</p>
 </article>
-<article class="skill" data-branch="龍家劍法">
+<article class="skill" id="k-0-4" data-branch="龍家劍法">
 <h4>旋殺</h4>
 <p>習得龍家劍法後自動習得。</p><p>消耗 4 點內力，標準動作，對自身周圍劍體積 /2 範圍，造成劍體積 +2 的範圍內敵人造成武器傷害 + 白刃上自動成功 + 力量上自動成功的範圍傷害，且附帶武器效果。</p><p>你進行一個力量+白刃的檢定，在這次檢定中，你每獲得一個成功數，目標的反射檢定承受1DP的招式減值。</p><p>習得旋殺後，在沉着大於 9 ，力量大於 10 的時候，可支付 24xp ，可獲得進階招式。</p>
 </article>
-<article class="skill" data-branch="龍家劍法">
+<article class="skill" id="k-0-5" data-branch="龍家劍法">
 <h4>蟠龍鬧海</h4>
 <p>消耗 5 點內力，整輪動作，對一條距離爲你的力量 x5 米，寬度等於你沉着的範圍上釋放一個不斷旋轉絞殺的劍氣磨盤，進入其中的敵人每次回合開始時都會受到等同你造成武器傷害 + 白刃上自動成功 + 力量上自動成功數的傷害，你進行一個力量+白刃的檢定，在這次檢定中，你每獲得一個成功數，目標的反射檢定承受1DP的無名減值。</p><p>該劍氣磨盤持續到你的下回合開始，你可以花費 1 點內力繼續保持這個劍氣磨盤。</p><p>同一時間可以存在無數劍氣磨盤，只要你能支付的起內力即可。</p>
 </article>
-<article class="skill" data-branch="龍家劍法">
+<article class="skill" id="k-0-6" data-branch="龍家劍法">
 <h4>黃金護體</h4>
 <p>學會至少一種進階招式後，支付 21XP 獲得。</p><p>消耗 4 點內力，移動動作釋放，以劍氣護體，一併殺敵。</p><p>你獲得 4/4 的力場防禦 , 獲得【防彈】特性，任何近戰攻擊你的敵人都會受到 5 點範圍傷害，如果敏捷或感知其中之一沒有 6 ，那麼閃避傷害的反射鑑定 -5DP 。持續你耐力 / 輪。</p><p>獲得黃金護體後，可以投入 27XP ，獲得進階招式。</p>
 </article>
-<article class="skill" data-branch="龍家劍法">
+<article class="skill" id="k-0-7" data-branch="龍家劍法">
 <h4>黑洞護體</h4>
 <p>消耗 5 點內力，標準動作釋放，護體劍氣更強，且幾乎讓人無法進攻。</p><p>你獲得 6/6 的力場防禦， 3 點全能量抗性；</p><p>且啓動的回合內，重劍在你周身旋轉，免疫任何無支線武器的遠程攻擊。且在你周身 20 米內劍氣狂飆，進入該範圍的敵人都受到等同你白刃等級的範圍傷害。如果敏捷和感知其中之一沒有 6 ，那麼就無法閃避。</p><p>持續你內力 / 輪。</p><p>增幅時，每投入 1 點內力，則額外獲得 1/1 防禦，投入超過 4 點，則額外獲得 2 點全能量抗性。上限爲你沉着的附加成功。</p><p>獲得黑洞護體後，使用超過 15 次，且已獲得一個終極招式的前提下，可以投入 42XP ，獲得終極招式。</p>
 </article>
-<article class="skill" data-branch="龍家劍法">
+<article class="skill" id="k-0-8" data-branch="龍家劍法">
 <h4>龍陣護擁</h4>
 <p>消耗 10 點內力，全回合動作，使內力瘋狂爆發，化爲龍形護擁你。</p><p>你獲得一個 30 點臨時生命。</p><p>你獲得 20 點臨時強化點數，可分配到你的助動攻擊或者力場防禦上。</p><p>當分配的防禦大於 15 點時，你額外獲得 4/4 的偏斜防禦。</p><p>當分配的攻擊大於 15 點時，你的基礎攻擊距離提升爲你的感知距離。</p><p>持續你的耐力 / 輪。</p>
 </article>

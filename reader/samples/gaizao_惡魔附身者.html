@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>惡魔附身者</h1>
@@ -130,32 +146,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>這惡魔並不是傳統意義上的惡魔，而是一個世界的人類對殘暴統治的單體異族的稱呼，每當面對殘暴統治，總會有揭竿而起。然而殺死“惡魔”的人類會被“惡魔”附身，最終變成新的“惡魔”。</p></div>
 </header>
 <nav class="toc"><a href="#s0">一次性</a></nav>
-<section id="s0" id="sec-3179637679265827564" class="block"><h2>一次性</h2><div class="levels">
+<section id="s0" id="sec-5773838565387313804" class="block"><h2>一次性</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性改造</span>
 <span class="price">A+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="惡魔侵蝕" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="惡魔侵蝕" data-level="一次性">
 <div class="tb-name">惡魔侵蝕<span class="rank">負特性</span></div>
 <div class="tb-text"><p>每次戰鬥結束或場景切換你都需要進行一次DC爲1的意志檢定，失敗則獲得1點侵蝕值，並且累積的DC歸0。成功，則下一次檢定DC提升1點。每有1點侵蝕值，則你的意志值下降1點，這會使你的意志檢定，意志力等相關內容全部下降。</p><p>當你的意志值下降爲0時，侵蝕值不會再增加，除非你的意志值增加。臨時增加的意志值上限不會影響侵蝕值增加的上限。</p><p>侵蝕值可以在主神處降低，每點花費100點獎勵點。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="惡魔侵蝕"></div>
 
 </div>
-<div class="tb" data-trait="沐浴邪血" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="沐浴邪血" data-level="一次性">
 <div class="tb-name">沐浴邪血<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的基礎防禦增加相當於侵蝕值/點。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="沐浴邪血"></div>
 
 </div>
-<div class="tb" data-trait="惡魔附身" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="惡魔附身" data-level="一次性">
 <div class="tb-name">惡魔附身<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以以一個整輪動作啓動變身，變身後成爲黑暗生物，若你此時沒有盔甲防禦且沒有穿戴盔甲值，你獲得相當於侵蝕點的盔甲防禦。</p><p>變身狀態下，你每輪進行一個意志檢定，DC爲當前的侵蝕點，若你失敗，則你將無法避免的陷入暴走狀態。</p><p>進入暴走狀態後，你無法控制，每輪將儘可能的攻擊距離最近的目標，若有同時最近，則優先攻擊原本的敵對目標。</p><p>此時，你的力量與敏捷相關檢定獲得相當於侵蝕點的DP褻瀆加值。</p><p>暴走狀態下，你每輪進行一個意志檢定，當成功數累積至5次後，脫離暴走狀態。</p><p>在暴走狀態下，即使你的生命值被惡性傷害填滿，你可以將侵蝕值作爲第二條生命值繼續如常戰鬥，如果第二條生命值也被惡性傷害填滿或戰鬥結束時你所受的總傷害數仍然填滿了你的第一條生命值，你會正常死去。若此時，你清除了任何1點侵蝕值，則會立即死亡。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="惡魔附身"></div>
 
 </div>
-<div class="tb" data-trait="共存的適應" data-level="一次性">
+<div class="tb" id="f-1-3" data-trait="共存的適應" data-level="一次性">
 <div class="tb-name">共存的適應<span class="rank">四特性</span></div>
 <div class="tb-text"><p>當你受到任何不良狀態點數時，低於你侵蝕值部分的不良狀態如常累積，但是並不生效，超出的部分正常生效，你需要如常豁免這些不良狀態點數。針對不良狀態點數的效果可以如常針對你身上的所有不良點數。</p><p>例：侵蝕值14時，你受到16點恐懼狀態點數，則此時14點不生效，你只受到2點恐懼點數的作用效果，當依靠休息或者其他能力豁免恐懼點數時，你需要如常豁免16點，此時你受到當你每有1點恐懼點數則受到1點傷害的效果時，你按照16點計算。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="共存的適應"></div>

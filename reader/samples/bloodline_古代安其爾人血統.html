@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>古代安其爾人血統</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>安其爾人（ Anchielic ）生存於宇宙的彼岸、幻想的星羣之中。他們外形與地球人相若，因此短時間的觀察很難將他們與地球人區分開來。但他們是恍若地球人的完美版一樣的個體高優秀度生物。安其爾人使用的語言與中文極端相似，因此可以用中文與其交流。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">安其爾人專有技能樹</a> <a href="#s3">四型靈力掌控</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性血統</span>
@@ -138,13 +154,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓安其爾人專有技能樹</span><span class="mark attr">屬性：耐力 +4 ，感知 +4 ，決心 +4 ，沉着 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="完美基因" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="完美基因" data-level="一次性">
 <div class="tb-name">完美基因</div>
 <div class="tb-text"><p>安其爾人的遺傳信息高度完美，他們的骨骼和肌肉形態更加合理和理想化，因此安其爾人看上去比地球人俊美（但通常更加不性感）。一個安其爾人在 15 歲時進入青少年，具有與同齡地球人相若的身體和神經系統程度，並在之後的近三百年內慢慢成熟，在三百歲時成年。他們的平均壽命是 35000 歲，在成年後不會成長和衰老。</p><p>購買此變化的人物，其年齡成爲 289+ 實際年齡，免疫衰老效果。並且免疫毒素以及疾病，這視爲 C 級的免疫效果。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="完美基因"></div>
 
 </div>
-<div class="tb" data-trait="靈力之軀" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="靈力之軀" data-level="一次性">
 <div class="tb-name">靈力之軀<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>安其爾人是天生的靈力使用者，他們的身體與靈力高度協調，你獲得靈力能量池。每個安其爾人的靈力有其固有色，這是他們識別對方的一種方法。你可以在購買時決定你的固有色。</p><p>你現在可以使用和學習所有的靈力通用技能。</p><p>安其爾人每小時睡眠可以恢復其耐力值的靈感疲勞，他每天最多以此法回覆耐力值數的兩倍。</p><p>安其爾人可以積累靈感疲勞來維持自己的食物和水。每 12 小時積累 3 點靈感疲勞。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="靈力之軀"></div>
@@ -159,22 +175,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">安其爾人專有技能樹</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="安其爾人專有技能樹">
+<article class="skill" id="k-2-0" data-branch="安其爾人專有技能樹">
 <h4>風<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>移動</span><span><b>啓動DC</b>6</span><span><b>持續</b>每持續 1 回合，自動獲得 1 點靈感疲勞。</span></div>
 <div class="effect"><p>這是一個身法，你的基礎移動速度獲得 1 米 / 沉着值的提升。</p><p>並且你獲得 2 點閃避防禦，你的遠程攻擊檢定獲得 2DP 增強加值。</p><p>增幅：每提高 DC1 ，則閃避防禦提升 2 點，遠程攻擊檢定再額外獲得 2DP 增強加值。</p></div>
 </article>
-<article class="skill" data-branch="安其爾人專有技能樹">
+<article class="skill" id="k-2-1" data-branch="安其爾人專有技能樹">
 <h4>水<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>自由</span><span><b>啓動DC</b>6</span><span><b>持續</b>啓動後每持續 1 分鐘，自動獲得 1 點靈感疲勞。</span></div>
 <div class="effect"><p>你獲得 1 點快速醫療。</p><p>並且在持續時間內，你可以以一個標準動作，使自身回覆相當於傳奇決心 + 傳奇沉着的傷害，並獲得等額的靈感疲勞。</p><p>增幅：每提高 DC3 ，則快速醫療增加 1 點。</p></div>
 </article>
-<article class="skill" data-branch="安其爾人專有技能樹">
+<article class="skill" id="k-2-2" data-branch="安其爾人專有技能樹">
 <h4>火<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>自由</span><span><b>啓動DC</b>6</span><span><b>持續</b>每持續 1 回合，自動獲得 1 點靈感疲勞。</span></div>
 <div class="effect"><p>你的徒手攻擊可以造成嚴重傷害。並且你的所有近戰攻擊獲得 6DP 增強加值。同時你的攻擊若成功命中，則額外造成等於你傳奇決心與傳奇沉着之和的嚴重物理傷害。</p><p>增幅：每提高 DC1 ，則近戰攻擊再額外獲得 3DP 增強加值。</p></div>
 </article>
-<article class="skill" data-branch="安其爾人專有技能樹">
+<article class="skill" id="k-2-3" data-branch="安其爾人專有技能樹">
 <h4>地<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>自由</span><span><b>啓動DC</b>6</span><span><b>持續</b>每持續 1 回合，自動獲得 1 點靈感疲勞。</span></div>
 <div class="effect"><p>你獲得 6 點天生防禦，並且獲得 2/- 的傷害減免。</p><p>增幅：每提高 DC1 ，則天生防禦再額外獲得 2 點加值。</p></div>
@@ -182,7 +198,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="安其爾人專有技能樹">
+<article class="skill" id="k-2-4" data-branch="安其爾人專有技能樹">
 <h4>羽翼<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷</span><span><b>啓動DC</b>6</span><span><b>持續</b>每持續 5 回合，自動獲得 1 點靈感疲勞。</span></div>
 <p>安其爾人可以用靈力來構成巨大的羽翼，但這是一種困難且耗能巨大的能力。一般來說，只有職業天使或具有天使實力者能夠學習。因此，具有羽翼的安其爾人在安其爾社會中普遍受到敬重。</p><div class="effect"><p>你展開一對巨大的羽翼。羽翼的顏色爲其靈力固有色。你獲得了基礎移動速度 3 倍的飛行速度，機動性完美。</p><p>增幅：每提高 DC3 ，則飛行速度再提升基礎移動速度一倍。</p></div>

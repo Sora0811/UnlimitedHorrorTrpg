@@ -123,25 +123,41 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>第四律者，風之律者</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能樹</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓風之律者技能樹</span><span class="mark attr">屬性：敏捷+4 風度+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="風啊，伴我左右" data-level="B">
+<div class="tb" id="f-1-0" data-trait="風啊，伴我左右" data-level="B">
 <div class="tb-name">風啊，伴我左右<span class="rank">五特性</span></div>
 <div class="tb-text"><p>只要崩壞能池不空，風之律者就獲得相當於基礎移動速度兩倍的完美飛行能力並獲得血統等級*6的偏斜防禦。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="風啊，伴我左右"></div>
 
 </div>
-<div class="tb" data-trait="風兒，無孔不入" data-level="B">
+<div class="tb" id="f-1-1" data-trait="風兒，無孔不入" data-level="B">
 <div class="tb-name">風兒，無孔不入</div>
 <div class="tb-text"><p>只要崩壞能池不空，你的攻擊無視全掩蔽外的掩蔽防禦。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="風兒，無孔不入"></div>
@@ -155,13 +171,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷+6 風度+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="風啊，伴我左右（提升）" data-level="A">
+<div class="tb" id="f-1-2" data-trait="風啊，伴我左右（提升）" data-level="A">
 <div class="tb-name">風啊，伴我左右（提升）<span class="rank">三特性</span></div>
 <div class="tb-text"><p>只要崩壞能池不空，風之律者就具有八倍基礎移動速度的完美飛行能力並獲得血統等級*8的偏斜防禦和血統等級*1的全傷害吸收。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="風啊，伴我左右（提升）"></div>
 
 </div>
-<div class="tb" data-trait="風兒，悄無聲息" data-level="A">
+<div class="tb" id="f-1-3" data-trait="風兒，悄無聲息" data-level="A">
 <div class="tb-name">風兒，悄無聲息</div>
 <div class="tb-text"><p>只要崩壞能池不空，你的所有攻擊都視爲具有血統等級的特異本質的反偵測效果，如果目標無法偵測到這次攻擊，則這次攻擊具有血統等級的措手不及效果，如果已有則該措手不急等級提升1級。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="風兒，悄無聲息"></div>
@@ -175,17 +191,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>理想流體<span class="price">B+ 2 000</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>5點崩壞能</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>風度值/輪</span></div>
 <div class="effect"><p>你創造一把理想流體的武器：</p><p>理想流體</p><p>分類：見下</p><p>體積：見下</p><p>武器基本屬性：武器傷害12L，高速8</p><p>武器特殊屬性：【魔法】【8加骰】</p><p>理想：你在創造時，選擇一個近戰冷兵器分類，理想流體獲得對應的冷兵器分類，其體積與對應冷兵器相同。</p><p>流體：使用理想流體進行攻擊時，被攻擊的目標承受相當於血統等級的措手不及。</p><p>風動：理想流體的觸及範圍擴大至你的風度值*4米。</p><p>專屬：理想流體脫手後立即消散。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>理想流體環<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點崩壞能</span><span><b>射程</b>風度值*20米</span><span><b>範圍</b>風度值*5米寬路徑</span><span><b>目標</b>所有目標</span><span><b>持續</b>立即</span></div>
 <p>構成一個環裝的理想流體，將其推出，切割路徑上的敵人。</p><div class="effect"><p>當你持有理想流體時，可以使用本技能。</p><p>你將理想流體變成流體環然後發射出去，對路徑上的所有目標造成相當於理想流體武器傷害的力場嚴重傷害，反射豁免。</p><p>你每有1點傳奇風度則可以花費3點崩壞能，同時再發射一個理想流體環（這不需要你多持有一個理想流體），你可以爲其選擇新的路徑，路徑中重合的部分傷害提升1/2。</p><p>使用本能力後，理想流體的持續時間立即結束。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>奧義・龍捲<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5點崩壞能</span><span><b>射程</b>風度*50米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>製造出兩道由理想流體組成的龍捲風共同襲擊向目標地點。</p><div class="effect"><p>你以理想流體作爲武器進行遠程接觸攻擊檢定，若成功命中，則目標受到相當於你風度值的嚴重力場傷害，具備【能量武器】特性，其破甲和破魔相當於“理想流體”的破甲與破魔，強韌豁免。若目標受到傷害，則目標進行一次耐力豁免，DC爲受到的傷害，若失敗，則目標定身一輪。</p></div>

@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>騎士路線</h1>
 <div class="meta"><span><b>前提</b>當你以劍士路線升級後，你選擇以下十字軍訓練或者騎士訓練，一旦選擇不可更改，其決定你後續的升級路線</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">附屬</a> <a href="#s3">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">騎士訓練</span>
@@ -137,13 +153,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓騎士技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="動物夥伴" data-level="B">
+<div class="tb" id="f-1-0" data-trait="動物夥伴" data-level="B">
 <div class="tb-name">動物夥伴<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得神賜坐騎。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="動物夥伴"></div>
 
 </div>
-<div class="tb" data-trait="騎士修行" data-level="B">
+<div class="tb" id="f-1-1" data-trait="騎士修行" data-level="B">
 <div class="tb-name">騎士修行<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你在騎乘狀態下進行攻擊時，加骰提升一級，若已經是 8 加骰，則增加 2 個附加成功。當你以雙手使用一把專業分類爲劍，刀，槍，矛，戟的武器進行格擋時，格擋防禦增加相當於武器傷害的數值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="騎士修行"></div>
@@ -158,19 +174,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓騎士領主技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="猛力格擋" data-level="A">
+<div class="tb" id="f-1-2" data-trait="猛力格擋" data-level="A">
 <div class="tb-name">猛力格擋</div>
 <div class="tb-text"><p>當騎士領主以雙手持用一件帶有【雙手】特性的武器進行格擋時，格擋防禦提升相當於力量的數值，並且防禦增加等於傳奇力量數值的附加成功。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="猛力格擋"></div>
 
 </div>
-<div class="tb" data-trait="極速回復" data-level="A">
+<div class="tb" id="f-1-3" data-trait="極速回復" data-level="A">
 <div class="tb-name">極速回復<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當騎士領主不在戰鬥之中時，可以控制自身肌肉和代謝，加速傷勢癒合，該能力使 C 級特性動靜一體中，改爲你可以恢復全部的惡性傷害，並且其他增益變爲原本的 3 倍，同時你的坐騎也獲得本效果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="極速回復"></div>
 
 </div>
-<div class="tb" data-trait="騎士衝鋒" data-level="A">
+<div class="tb" id="f-1-4" data-trait="騎士衝鋒" data-level="A">
 <div class="tb-name">騎士衝鋒</div>
 <div class="tb-text"><p>當騎士領主發動騎乘衝鋒時，其攻擊檢定獲得風度值的士氣加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="騎士衝鋒"></div>
@@ -180,33 +196,33 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s2" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>神賜坐騎<span class="rank">生成</span><span class="ref">p6</span></h3><div class="ftext"><p>動物夥伴：你獲得神賜坐騎。</p></div></article>
+<article class="feature" id="a-2-0"><h3>神賜坐騎<span class="rank">生成</span><span class="ref">p6</span></h3><div class="ftext"><p>動物夥伴：你獲得神賜坐騎。</p></div></article>
 </div></section>
 <section id="s3" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>長矛連刺<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>當你使用擁有【長柄武器】特性的武器攻擊時，可進行三次連續攻擊，採用三次攻擊中較高的結果</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>雙劍急速<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>使用分類爲劍、刀的武器攻擊時，可再消耗一個移動動作與3點鬥氣再進行一次完全相同的攻擊；兩次攻擊獨立計算；每輪只能生效一次</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-2" data-branch="">
 <h4>反擊<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點鬥氣</span><span><b>射程</b>接觸範圍</span><span><b>範圍</b>無</span><span><b>目標</b>單體</span><span><b>持續</b>立即</span></div>
 <p>你擺出反擊的架勢準備迎接對手的攻擊</p><div class="effect"><p>以雙手使用分類爲劍、刀的武器時，標準動作準備（受到攻擊時觸發）；攻擊檢定加格擋防禦與分配的防禦附加成功，若高於攻擊檢定則擋開；近戰攻擊立刻反擊（獲得同上加值），遠程攻擊完全反轉回去</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-3" data-branch="">
 <h4>投槍攻擊<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>全回合動作</span><span><b>消耗</b>3點鬥氣</span><span><b>射程</b>接觸範圍</span><span><b>範圍</b>無</span><span><b>目標</b>單體</span><span><b>持續</b>立即</span></div>
 <p>當你以騎乘狀態使用分類爲槍，矛，戟的武器時，可以將投擲攻擊結合在騎乘衝鋒中，並以鬥氣推動進行銳化。</p><div class="effect"><p>可移動不超過坐騎速度並進行一次投擲武器攻擊，如衝鋒般獲得攻擊加值與防禦減值（以力量、基礎防禦與坐騎合計）；本次投槍基本射程增至2倍並獲得【貫穿】特性</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-4" data-branch="">
 <h4>傷害增壓<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>3點鬥氣（效果文作5點）</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>下一次攻擊或一個場景，取低</span></div>
 <p>，騎士領主能爲下一次攻擊蓄勢，匯聚的鬥氣化爲狂風成爲下一擊的推進力。</p><div class="effect"><p>以移動動作消耗5點鬥氣，下一次攻擊獲得相當於傳奇力量與稱號等級之和的額外附加成功，直到進行一次攻擊</p></div>
@@ -214,22 +230,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-5" data-branch="">
 <h4>一點突破<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>以分類爲槍、矛、戟的白刃武器騎乘衝鋒並進行部位攻擊時，可支付5點鬥氣，將風度值的一半作爲額外破甲；若破甲將對方盔甲、盾牌、天防降至0，剩餘破甲依次降低格擋防禦、傷害吸收、傷害減免</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-6" data-branch="">
 <h4>螺旋擊刺<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點鬥氣</span><span><b>射程</b>接觸範圍</span><span><b>範圍</b>無</span><span><b>目標</b>單體</span><span><b>持續</b>立即</span></div>
 <p>騎士領主以螺旋貫穿之勢刺擊對手並鑽掘傷口。</p><div class="effect"><p>須以造成穿刺傷害的武器發動：增加12點破甲；若將盔甲與天防降至0，剩餘破甲依次降低力場防禦、偏斜防禦，還有剩餘則將不超過剩餘破甲值的傷害轉爲惡性</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-7" data-branch="">
 <h4>狂怒之槍<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>全回合動作</span><span><b>消耗</b>5點鬥氣與2點意志</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>特殊</span></div>
 <div class="effect"><p>主動進入狂化：無法使用任何主動技能；力量、耐力獲得5點士氣加值，所有受到的傷害降低一級，壓制負面狀態影響（不消失）；死亡後仍可行動，每輪積累疲乏；每輪消耗1點意志並受1點疲乏與1點暈眩；可維持至意志耗盡或疲乏達毀滅狀態</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-8" data-branch="">
 <h4>騎乘猛擊<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點鬥氣</span><span><b>射程</b>接觸範圍</span><span><b>範圍</b>無</span><span><b>目標</b>單體</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>騎乘狀態下，將坐騎的力量加入攻擊檢定作增強加值，坐騎傳奇力量增益視爲你的傳奇力量提升；命中時可自由動作發動一次衝撞（體積與力量視爲自身與坐騎之和）</p></div>

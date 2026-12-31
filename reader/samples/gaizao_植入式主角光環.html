@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>植入式主角光環</h1>
@@ -130,20 +146,20 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>道路級邪神集會萬象組織收集諸世界主角光環研究分析其降智原理，所創造的人工主角光環</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+500</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：感知+2、操控+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="D">
+<div class="tb" id="f-1-0" data-trait="加值轉換" data-level="D">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本級改造提供的屬性加值爲器械加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="降智" data-level="D">
+<div class="tb" id="f-1-1" data-trait="降智" data-level="D">
 <div class="tb-name">降智<span class="rank">三特性</span></div>
 <div class="tb-text"><p>當你進行操控爲主屬性的社交檢定時，目標若需要感受作爲對抗檢定，則其對應的屬性在本次檢定中降低相當於你改造等級/點，若降低至0，則其該對抗直接失敗，若計算成功數，則成功數爲0。</p><p>同時，目標不會因爲對你的態度或者任何DC加成。</p><p>這是一個D級影響心靈的能力</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="降智"></div>
@@ -159,13 +175,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：感知+3、操控+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="C">
+<div class="tb" id="f-1-2" data-trait="加值轉換" data-level="C">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本級改造提供的屬性加值爲器械加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="理性蒸發" data-level="C">
+<div class="tb" id="f-1-3" data-trait="理性蒸發" data-level="C">
 <div class="tb-name">理性蒸發<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以消耗一個標準動作，消耗X點意志力，開啓主角的魅惑之力，以你爲中心，操控值*10米範圍內的所有生物，每輪承受相當於你傳奇操控/點可疊加的魅惑點數。目標以意志進行豁免檢定，DC爲你的操控值，若其成功，則不受魅惑點數影響，否則受到全部魅惑點數影響，光環持續X輪，魅惑點數持續時間如常。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="理性蒸發"></div>
@@ -181,13 +197,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：感知+4、操控+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="B">
+<div class="tb" id="f-1-4" data-trait="加值轉換" data-level="B">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本級改造提供的屬性加值爲器械加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="主角魅力" data-level="B">
+<div class="tb" id="f-1-5" data-trait="主角魅力" data-level="B">
 <div class="tb-name">主角魅力<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你受到一次檢定時，你可以用反射動作消耗5點意志力進行一次以操控爲主屬性的社交檢定，該次檢定每有1點成功數則目標的該次檢定失去1DP，這是無名減值，這是一個B級影響心靈的能力。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="主角魅力"></div>
@@ -203,19 +219,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：感知+6、操控+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="A">
+<div class="tb" id="f-1-6" data-trait="加值轉換" data-level="A">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本級改造提供的屬性加值爲器械加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="主角光環" data-level="A">
+<div class="tb" id="f-1-7" data-trait="主角光環" data-level="A">
 <div class="tb-name">主角光環</div>
 <div class="tb-text"><p>你啓動“主角魅力”之後，在持續時間內任何以你爲目標的行動，如果會對你產生任何負面效果，你可以隨時啓動本能力：</p><p>行動者需要進行意志豁免檢定，DC爲你的操控值+其對你產生的魅惑點數之和，若其失敗，則其無法對你進行本行動，同時失去對應的動作，本效果每場景你可以使用你的傳奇操控/次，這是一個A級影響心靈的能力。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="主角光環"></div>
 
 </div>
-<div class="tb" data-trait="心智破碎" data-level="A">
+<div class="tb" id="f-1-8" data-trait="心智破碎" data-level="A">
 <div class="tb-name">心智破碎</div>
 <div class="tb-text"><p>你可以以整輪動作消耗5點意志力選擇能感知到你的一個目標，然後進行一個以操控爲主屬性的社交檢定對抗目標意志，若勝出則可以命令對方進行一個不涉及知識也不直接傷害自我的動作（即白卡時就可以進行的，衝鋒、普通攻擊、說話、移動、格擋等），目標在其下輪若可以執行，則必須優先執行該行爲並消耗其相應動作，這是一個A級影響心靈的能力。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="心智破碎"></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>泰坦</h1>
@@ -130,32 +146,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>在古希臘和羅馬的傳說中，天國降血落在大地女神蓋雅的膝上，她於是懷孕，產下泰坦族，也就是傳說中的巨人族。巨人族身材高大，力大無窮，性情暴躁，令人望而生畏。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：幼年巨人</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +2 ，耐力 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="泰坦血脈" data-level="D">
+<div class="tb" id="f-1-0" data-trait="泰坦血脈" data-level="D">
 <div class="tb-name">泰坦血脈<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>你與所有龍族和其衍生種族（僅限於西方龍，具體可由 ST 裁定）的初始關係恆定爲“敵對”。你在以人類爲目標的互動系技能相關檢定上承受 2DP 表現減值。你的體積提升 1 點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="泰坦血脈"></div>
 
 </div>
-<div class="tb" data-trait="精通投擲" data-level="D">
+<div class="tb" id="f-1-1" data-trait="精通投擲" data-level="D">
 <div class="tb-name">精通投擲<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你能夠以力量代替敏捷進行任何投擲攻擊。你的運動技能提升 1 級（上限爲 4 ）並獲得“重投擲武器”專業。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="精通投擲"></div>
 
 </div>
-<div class="tb" data-trait="靈敏嗅覺" data-level="D">
+<div class="tb" id="f-1-2" data-trait="靈敏嗅覺" data-level="D">
 <div class="tb-name">靈敏嗅覺</div>
 <div class="tb-text"><p>你獲得靈敏嗅覺。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="靈敏嗅覺"></div>
 
 </div>
-<div class="tb" data-trait="心靈堅韌" data-level="D">
+<div class="tb" id="f-1-3" data-trait="心靈堅韌" data-level="D">
 <div class="tb-name">心靈堅韌</div>
 <div class="tb-text"><p>你每次受到影響心靈的效果影響時，若該效果會造成不良狀態點數，則你可以忽略等同於你血統等級的點數。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="心靈堅韌"></div>
@@ -171,13 +187,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +3 ，耐力 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 泰坦血脈" data-level="C">
+<div class="tb" id="f-1-4" data-trait="提升 - 泰坦血脈" data-level="C">
 <div class="tb-name">提升 - 泰坦血脈<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的體積提升 1 點。你的意志池上限增加 3 點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升 - 泰坦血脈"></div>
 
 </div>
-<div class="tb" data-trait="久戰" data-level="C">
+<div class="tb" id="f-1-5" data-trait="久戰" data-level="C">
 <div class="tb-name">久戰</div>
 <div class="tb-text"><p>你可以忽略 8 點【高速優勢】。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="久戰"></div>
@@ -193,19 +209,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +4 ，耐力 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 泰坦血脈" data-level="B">
+<div class="tb" id="f-1-6" data-trait="提升 - 泰坦血脈" data-level="B">
 <div class="tb-name">提升 - 泰坦血脈</div>
 <div class="tb-text"><p>你的體積提升 4 點。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升 - 泰坦血脈"></div>
 
 </div>
-<div class="tb" data-trait="元素之子" data-level="B">
+<div class="tb" id="f-1-7" data-trait="元素之子" data-level="B">
 <div class="tb-name">元素之子</div>
 <div class="tb-text"><p>當你需要投擲時，大地會在你腳下生成大小合適的岩石。當你站在任何平面上時，你可以花費一個迅捷動作，在腳下生成一塊石塊，石塊的體積等同於你力量值的一半，視作擁有等同於其體積值的武器傷害的重投擲武器，造成嚴重傷害，基礎射程10米，你需要將其撿起來才能用其進行投擲攻擊。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="元素之子"></div>
 
 </div>
-<div class="tb" data-trait="獵龍者" data-level="B">
+<div class="tb" id="f-1-8" data-trait="獵龍者" data-level="B">
 <div class="tb-name">獵龍者<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每戰鬥場景一次，當第一次輪到你行動時，你可以以一個迅捷動作進行一次力量 + 脅迫（威嚇）檢定，所有能夠感知到你存在的敵人都需要以意志檢定對抗，若對方對抗失敗，則承受差值的恐懼點數，該恐懼點數不可疊加。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="獵龍者"></div>
@@ -221,25 +237,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +6 ，耐力 +6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 泰坦血脈" data-level="A">
+<div class="tb" id="f-1-9" data-trait="提升 - 泰坦血脈" data-level="A">
 <div class="tb-name">提升 - 泰坦血脈</div>
 <div class="tb-text"><p>你的體積提升 8 點。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升 - 泰坦血脈"></div>
 
 </div>
-<div class="tb" data-trait="鷹眼" data-level="A">
+<div class="tb" id="f-1-10" data-trait="鷹眼" data-level="A">
 <div class="tb-name">鷹眼</div>
 <div class="tb-text"><p>你的投擲攻擊無須承受射程減值。此外，即使目標位於你模糊範圍內，你也能夠以投擲攻擊對其進行特定部位攻擊，並忽略 5 點特定部位攻擊減值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="鷹眼"></div>
 
 </div>
-<div class="tb" data-trait="鋼鐵肌膚" data-level="A">
+<div class="tb" id="f-1-11" data-trait="鋼鐵肌膚" data-level="A">
 <div class="tb-name">鋼鐵肌膚</div>
 <div class="tb-text"><p>你獲得等同於求生技能的天生防禦，你在求生技能上每有 1 個附加成功，便額外增加 1 點全傷害吸收，該全傷害吸收可與其他來源的傷害吸收能力疊加計算。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="鋼鐵肌膚"></div>
 
 </div>
-<div class="tb" data-trait="巨石" data-level="A">
+<div class="tb" id="f-1-12" data-trait="巨石" data-level="A">
 <div class="tb-name">巨石</div>
 <div class="tb-text"><p>當你以由“元素之子”特性生成的石塊作爲武器進行投擲攻擊時，該石塊還會額外造成一次範圍傷害，以石塊攻擊的目標爲中心半徑等同於石塊體積的球形範圍內的所有單位（包括目標在內）需要承受等同於石塊武器傷害的鈍擊嚴重傷害，反射豁免，你可以額外進行一次力量 + 運動（重投擲武器）檢定，每有 1 點成功，則目標的反射豁免失去 1DP 。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="巨石"></div>
@@ -255,19 +271,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +8 ，耐力 +8 ，風度 +6 ，決心 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 泰坦血脈" data-level="S">
+<div class="tb" id="f-1-13" data-trait="提升 - 泰坦血脈" data-level="S">
 <div class="tb-name">提升 - 泰坦血脈</div>
 <div class="tb-text"><p>你的體積提升 16 點。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="提升 - 泰坦血脈"></div>
 
 </div>
-<div class="tb" data-trait="自然化身" data-level="S">
+<div class="tb" id="f-1-14" data-trait="自然化身" data-level="S">
 <div class="tb-name">自然化身<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你免疫 A 級以下的毒素與疾病效果，你在所有檢定上增加等同於自身傳奇力量 *2 點內在加值。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="自然化身"></div>
 
 </div>
-<div class="tb" data-trait="百臂" data-level="S">
+<div class="tb" id="f-1-15" data-trait="百臂" data-level="S">
 <div class="tb-name">百臂</div>
 <div class="tb-text"><p>你每輪行動結束後獲得一個額外的標準動作，該標準動作只能用來進行投擲攻擊。你在以投擲武器進行遠程攻擊時獲得等同於自身力量值的內在加值。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="百臂"></div>

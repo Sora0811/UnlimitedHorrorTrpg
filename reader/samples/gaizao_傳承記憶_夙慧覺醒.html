@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>傳承記憶_夙慧覺醒</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>隨着仙道與宗教的發展，東西方不約而同的發展出了促進的核心成員快速成長，以增加戰爭潛力的技術，該技術分爲夙慧覺醒和傳承記憶兩個分支，夙慧覺醒即恢復從無始劫來轉生過程中所留存的精華記憶，而傳承記憶則是直接將前代英雄的記憶加以傳承，兩種方式均可快速提升修者能力</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+500</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：4 點屬性自由分配，單屬性不得超過 2 點。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="傳承種子" data-level="D">
+<div class="tb" id="f-1-0" data-trait="傳承種子" data-level="D">
 <div class="tb-name">傳承種子<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你傳承於先代的戰鬥技巧令你可以以更少的代價來獲取這項能力，選擇一項 D 級技能，你獲得它，若該技能需要前提（如施法者等級，血統獨有技能樹，稱號獨有技能樹）則你必須滿足它，本特性可以保留，在你需要的時候發揮效果。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="傳承種子"></div>
 
 </div>
-<div class="tb" data-trait="記憶碎片" data-level="D">
+<div class="tb" id="f-1-1" data-trait="記憶碎片" data-level="D">
 <div class="tb-name">記憶碎片</div>
 <div class="tb-text"><p>無始劫以來，你從流民乞兒到帝王將相你都曾以他們的的身份活過，你看過太多的太多，而這一切都將成你的財富，你明白如何用經驗去代替資源來增強自己，當你選擇兌換低於改造級別的技能時，你可選擇按照自創技能規則，用 xp 代替支線消耗，正常消耗獎勵點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="記憶碎片"></div>
 
 </div>
-<div class="tb" data-trait="屬性自由分配" data-level="D">
+<div class="tb" id="f-1-2" data-trait="屬性自由分配" data-level="D">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>4 點屬性自由分配，單屬性不得超過 2 點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="屬性自由分配"></div>
@@ -164,13 +180,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：6 點屬性自由分類，單屬性不得超過 3 點</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="傳承之心" data-level="C">
+<div class="tb" id="f-1-3" data-trait="傳承之心" data-level="C">
 <div class="tb-name">傳承之心<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你逐漸體會到前代生前的心境，意志收到淬鍊，獲得等同於改造等級的鋼鐵意志和死硬專長。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="傳承之心"></div>
 
 </div>
-<div class="tb" data-trait="屬性自由分配" data-level="C">
+<div class="tb" id="f-1-4" data-trait="屬性自由分配" data-level="C">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>6 點屬性自由分類，單屬性不得超過 3 點</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="屬性自由分配"></div>
@@ -185,13 +201,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：8 點屬性自由分類，單屬性不得超過 4 點</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="傳承之意" data-level="B">
+<div class="tb" id="f-1-5" data-trait="傳承之意" data-level="B">
 <div class="tb-name">傳承之意<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你明悟了戰鬥的真意，獲得心眼・真和心眼・僞。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="傳承之意"></div>
 
 </div>
-<div class="tb" data-trait="屬性自由分配" data-level="B">
+<div class="tb" id="f-1-6" data-trait="屬性自由分配" data-level="B">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>8 點屬性自由分類，單屬性不得超過 4 點</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="屬性自由分配"></div>
@@ -206,19 +222,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：12 點屬性自由分類，單屬性不得超過 6 點</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="傳承本我" data-level="A">
+<div class="tb" id="f-1-7" data-trait="傳承本我" data-level="A">
 <div class="tb-name">傳承本我</div>
 <div class="tb-text"><p>如今隨着你與先代記憶的混合，或許你們並沒有區別了，只是欠缺一些磨練，那麼就接收我最後的祝福，選擇一個能量池，該能量池獲得 B,C,D 級能量池強化。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="傳承本我"></div>
 
 </div>
-<div class="tb" data-trait="第二元神" data-level="A">
+<div class="tb" id="f-1-8" data-trait="第二元神" data-level="A">
 <div class="tb-name">第二元神</div>
 <div class="tb-text"><p>你獲得一個第二元神，當你以主意識行動時，副意識每輪有一個標準動作，可以進行純粹心靈的活動，比如無語言 / 動作成份的法術維持、知識判定、思考推演等。其花費任何能量池都是由你花費。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="第二元神"></div>
 
 </div>
-<div class="tb" data-trait="屬性自由分配" data-level="A">
+<div class="tb" id="f-1-9" data-trait="屬性自由分配" data-level="A">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>12 點屬性自由分類，單屬性不得超過 6 點</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="屬性自由分配"></div>

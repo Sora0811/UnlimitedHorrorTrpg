@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>萌化</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>你萌化了，你的外型被修正爲很萌的形態。例如，萌化狼人會變成犬耳娘 / 犬耳少年，萌化蟲族會變成 Q 版等。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">萌化能力</a> <a href="#s3">萌化能力</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性改造</span>
@@ -138,13 +154,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓萌化能力技能樹</span><span class="mark attr">屬性：風度 +2 ，操控 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="超強社交" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="超強社交" data-level="一次性">
 <div class="tb-name">超強社交<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你的互動系檢定除了威嚇以外全部獲得 2 點附加成功。威嚇的相關檢定失去 2 點成功。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="超強社交"></div>
 
 </div>
-<div class="tb" data-trait="加值轉換" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="加值轉換" data-level="一次性">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本級改造提供的屬性加值爲增強加值。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="加值轉換"></div>
@@ -154,7 +170,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <p class="special"><b>特殊：</b>由於沒有能量池和分數翻倍，額外獲得 2 個特性。</p>
 </article>
 </div></section>
-<section id="s2" id="sec-6883011280673941986" class="block"><h2>萌化能力</h2><div class="levels">
+<section id="s2" id="sec-398601194977312462" class="block"><h2>萌化能力</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">腹黑</span>
@@ -162,7 +178,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力 +2 風度 +2 感知 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="腹黑屬性" data-level="D">
+<div class="tb" id="f-1-2" data-trait="腹黑屬性" data-level="D">
 <div class="tb-name">腹黑屬性</div>
 <div class="tb-text"><p>你是個腹黑的孩子。因爲腹黑是個萌屬性，每場景一次，你可以宣佈發動“腹黑屬性”，本輪內所有和智力相關檢定獲得 1 點附加成功。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="腹黑屬性"></div>
@@ -179,7 +195,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度 +2 操縱 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="傲嬌的大小姐" data-level="D">
+<div class="tb" id="f-1-3" data-trait="傲嬌的大小姐" data-level="D">
 <div class="tb-name">傲嬌的大小姐<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每場景一次，你可以在任何檢定前宣佈發動“傲嬌屬性”，該次檢定獲得 2 點附加成功（特別的，如果在發動時說出“才、纔不是特別爲你們做的”或“嗚嚕噻嗚嚕噻嗚嚕噻”等臺詞，再額外 +2DP ）。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="傲嬌的大小姐"></div>
@@ -196,7 +212,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度 +2 操縱 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="天然是不需要理由的" data-level="D">
+<div class="tb" id="f-1-4" data-trait="天然是不需要理由的" data-level="D">
 <div class="tb-name">天然是不需要理由的<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你太天然了！你可以在丟機運骰時，用 D20 代替 D10 ，如常計算成功和加骰。（注意，這會讓你骰出 10 以上的時候獲得加骰）。你獲得 1 ， 2 級傾城之貌。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="天然是不需要理由的"></div>
@@ -212,7 +228,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="禮服" data-level="D">
+<div class="tb" id="f-1-5" data-trait="禮服" data-level="D">
 <div class="tb-name">禮服<span class="rank">五特性</span></div>
 <div class="tb-text"><p>作爲女僕 / 執事，你得到一套女僕裝 / 執事服。這件衣服視爲輕甲，防禦等於你的風度，但上限爲 6 ，當風度高於 4 時獲得【防彈】屬性，高於 6 時可以抵消等於風度自動成功 +1 的破甲，高於 8 時獲得【防能量武器】屬性。作爲代價，你不能穿着其他任何防具。另外，在 3 系技能中選擇 3/2/1 項技能，你在使用它們時獲得 2DP 的增強加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="禮服"></div>
@@ -229,7 +245,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="雙色" data-level="C">
+<div class="tb" id="f-1-6" data-trait="雙色" data-level="C">
 <div class="tb-name">雙色<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你的瞳孔變成兩種不同的顏色，因此你可以選擇兩種瞳術。但瞳術最多隻能升到該瞳術最高等級的下一級，同時你同一時間只能使用一種瞳術</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="雙色"></div>
@@ -245,7 +261,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度 +2 操縱 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="強氣" data-level="D">
+<div class="tb" id="f-1-7" data-trait="強氣" data-level="D">
 <div class="tb-name">強氣<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你是強氣的女王殿下。針對每個目標每場景一次，你必須處於目標的敏感範圍內且目標可以感知到你，你以標準動作進行風度 + 威嚇（咆哮）檢定，目標以意志豁免，若你成功，則你只要不進行造成傷害或者造成敵意行爲（包括但不限於威嚇，說服，給隊友上 BUFF ，給目標上 DEBUFF ）前目標不會攻擊你，但是目標依然可以以一個範圍攻擊包括你在內。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="強氣"></div>
@@ -262,13 +278,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度 +2 操縱 +2 （增強加值）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="弱氣" data-level="D">
+<div class="tb" id="f-1-8" data-trait="弱氣" data-level="D">
 <div class="tb-name">弱氣<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>敵人認爲你沒有危害，只要你不主動做出攻擊和敵對行爲（包括但不限於威嚇，說服，給隊友上 BUFF ，給目標上 DEBUFF ），敵人在進行攻擊時，不會優先於你作爲目標（如其射程內有你和另外一個目標，其會優先攻擊另外那個）。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="弱氣"></div>
 
 </div>
-<div class="tb" data-trait="加值類型改變" data-level="D">
+<div class="tb" id="f-1-9" data-trait="加值類型改變" data-level="D">
 <div class="tb-name">加值類型改變</div>
 <div class="tb-text"><p>加值類型改變</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="加值類型改變"></div>
@@ -285,7 +301,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力 +2 風度 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="精力充沛" data-level="D">
+<div class="tb" id="f-1-10" data-trait="精力充沛" data-level="D">
 <div class="tb-name">精力充沛<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>永遠元氣！永遠精力充沛！你獲得死硬 1 ， 2 ， 3 的效果，並且傷勢恢復速度加倍。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="精力充沛"></div>
@@ -302,7 +318,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度 +2 決心 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="陰暗" data-level="D">
+<div class="tb" id="f-1-11" data-trait="陰暗" data-level="D">
 <div class="tb-name">陰暗<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你額外獲得一個惡德，並且使用意志力的基礎用法時，獲得的完美加值提升 2 點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="陰暗"></div>
@@ -319,13 +335,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度 +3 操控 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="冷淡" data-level="C">
+<div class="tb" id="f-1-12" data-trait="冷淡" data-level="C">
 <div class="tb-name">冷淡<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你將風度上的自動成功做爲內在加值加到意志豁免中。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="冷淡"></div>
 
 </div>
-<div class="tb" data-trait="幸運" data-level="C">
+<div class="tb" id="f-1-13" data-trait="幸運" data-level="C">
 <div class="tb-name">幸運</div>
 <div class="tb-text"><p>你可以向 ST 提出任意要求， ST 不得拒絕――當然， ST 可以用合理的手段（？）來矯正不合理的要求，這視爲天賦中的劇情需要。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="幸運"></div>

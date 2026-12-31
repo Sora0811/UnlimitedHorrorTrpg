@@ -123,26 +123,42 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>調整者Coordinator</h1>
 <div class="meta"><span><b>本質</b>特異本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">背景</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：初代調整者</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 7 點屬性，自由分配，最高不超過 2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="D">
+<div class="tb" id="f-1-0" data-trait="自由屬性分配" data-level="D">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共 7 點屬性，自由分配，最高不超過 2</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="優秀基因" data-level="D">
+<div class="tb" id="f-1-1" data-trait="優秀基因" data-level="D">
 <div class="tb-name">優秀基因</div>
 <div class="tb-text"><p>你在對抗疾病和毒素時，對抗檢定獲得一個額外附加成功。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="優秀基因"></div>
@@ -157,13 +173,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 8 點屬性，自由分配，最高不超過 3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="C">
+<div class="tb" id="f-1-2" data-trait="自由屬性分配" data-level="C">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共 8 點屬性，自由分配，最高不超過 3</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="優秀基因" data-level="C">
+<div class="tb" id="f-1-3" data-trait="優秀基因" data-level="C">
 <div class="tb-name">優秀基因<span class="rank">提升特性</span></div>
 <div class="tb-text"><p>當你進行解開基因鎖檢定時，你可以進行兩次，取較好的結果。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="優秀基因"></div>
@@ -178,13 +194,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 11 點屬性，自由分配，最高不超過 4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="B">
+<div class="tb" id="f-1-4" data-trait="自由屬性分配" data-level="B">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共 11 點屬性，自由分配，最高不超過 4</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="優秀基因" data-level="B">
+<div class="tb" id="f-1-5" data-trait="優秀基因" data-level="B">
 <div class="tb-name">優秀基因<span class="rank">提升雙特性</span></div>
 <div class="tb-text"><p>你免疫支線等級不超過本血統等級的疾病或毒素。當你進行解開基因鎖檢定時，你可以進行三次，取較好的結果，同時你的解鎖結果增加 1 點。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="優秀基因"></div>
@@ -199,19 +215,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 16 點屬性，自由分配，最高不超過 6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="A">
+<div class="tb" id="f-1-6" data-trait="自由屬性分配" data-level="A">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共 16 點屬性，自由分配，最高不超過 6</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="優秀基因" data-level="A">
+<div class="tb" id="f-1-7" data-trait="優秀基因" data-level="A">
 <div class="tb-name">優秀基因</div>
 <div class="tb-text"><p>當你進行解開基因鎖檢定時，你可以進行四次，取較好的結果，同時你的解鎖結果增加 3 點，代替 B 級的 1 點。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="優秀基因"></div>
 
 </div>
-<div class="tb" data-trait="SEED" data-level="A">
+<div class="tb" id="f-1-8" data-trait="SEED" data-level="A">
 <div class="tb-name">SEED</div>
 <div class="tb-text"><p>調整者的基因構造比一般人更適宜解開基因鎖的狀態，解開基因鎖的調整者不會像普通人那樣受到劇痛和耐力傷害 , 並且基因鎖的持續時間變爲耐力、沉着和決心取高。你打開基因鎖無需動作，並且只要你不處於措手不及的狀態下，就可以在回合外打開。除了四階基因鎖之外，你只要開啓過一次基因鎖，對應該等級的基因鎖熟練度自動爲滿。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="SEED"></div>
@@ -226,19 +242,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 29 點屬性，自由分配，最高不超過 8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="S">
+<div class="tb" id="f-1-9" data-trait="自由屬性分配" data-level="S">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共 29 點屬性，自由分配，最高不超過 8</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="優秀基因" data-level="S">
+<div class="tb" id="f-1-10" data-trait="優秀基因" data-level="S">
 <div class="tb-name">優秀基因</div>
 <div class="tb-text"><p>當你進行解開基因鎖檢定時，你可以進行五次，取較好的結果，同時你的解鎖結果增加 8 點，代替 B 級的 1 點。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="優秀基因"></div>
 
 </div>
-<div class="tb" data-trait="SEED" data-level="S">
+<div class="tb" id="f-1-11" data-trait="SEED" data-level="S">
 <div class="tb-name">SEED<span class="rank">提升特性</span></div>
 <div class="tb-text"><p>你的基因鎖中的所有效果，獲得以下變化。</p><p>一階基因鎖中的被動效果和意志力基礎用法中的取低描述變爲取高。</p><p>二階基因鎖的屬性不再限於生理屬性。</p><p>三階基因鎖投入的經驗當投入到所需的 21 點之後，將全部返還。</p><p>並且你在開啓基因鎖的狀態下使用意志力的基礎用法時，可以獲得等於傳奇感知或者傳奇智力中較高者的附加成功。</p><p>四階基因鎖你沒有心魔，當你熟練度滿時，視爲你直接度過心魔。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="SEED"></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>CO指揮官</h1>
@@ -141,7 +157,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lvl-pre-body" id="lvl-pre-body"></div>
 <div class="opt-status" id="lvl-pre-status"></div></section>
 <div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="紅色恆星" onclick="setBranch(this.dataset.b)">紅色恆星</button><button type="button" class="bb-btn" data-b="藍色月亮" onclick="setBranch(this.dataset.b)">藍色月亮</button><button type="button" class="bb-btn" data-b="黃色彗星" onclick="setBranch(this.dataset.b)">黃色彗星</button><button type="button" class="bb-btn" data-b="綠色大地" onclick="setBranch(this.dataset.b)">綠色大地</button><button type="button" class="bb-btn" data-b="黑洞軍團" onclick="setBranch(this.dataset.b)">黑洞軍團</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
@@ -188,7 +204,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <tr><td>A</td><td>5</td><td>4</td><td>場景開始前選 2 個（仍只 1 個起效），可花 1 迅捷動作切換成另一個風格</td><td>所選風格升至 A</td></tr>
 <tr><td>AA</td><td>無限制</td><td>無限制</td><td>同上</td><td>TAG POWER（須 2 個 A 級風格的大星槽皆達上限）</td></tr>
 </tbody></table></div></section>
-<section id="s3" id="sec-3464872748983282431" class="block"><h2>CO 風格（陣營分支）</h2><div class="levels">
+<section id="s3" id="sec-4041780618749891046" class="block"><h2>CO 風格（陣營分支）</h2><div class="levels">
 <article class="level-card" data-branch="紅色恆星">
 <div class="lv-head"><span class="lv-badge">D–A</span>
 <span class="lv-label">平原羣豹</span>

@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>丹特麗安的書架</h1>
 </header>
 <nav class="toc"><a href="#s0">丹特麗安的書架</a> <a href="#s1">主體等級</a> <a href="#s2">幻書撰寫</a> <a href="#s3">幻書</a> <a href="#s4">附屬物品</a></nav>
 <section id="s0" class="block"><h2>丹特麗安的書架</h2><div class="prose"><p>這是一個唯一存在的物品（因此本強化只能被一個人強化），而你，從現在開始成爲它的持有者。</p><p>有些知識已經禁斷失傳，那麼，應該有人來保管和維護；有些知識已經破碎，那麼，必須再度修復和創造；有些知識已經成了危險的存在，那麼，還是永遠不要知道的好 ...</p><p>每個人都有存在的意義，有些意義不值一提，有些卻如同劃破人生黑夜的利刃，只要還活着，那麼，尋找自己生存的意義吧，那是每個人必須完成的事，就算自己存在的意義微乎其微，也要去尋找，最後讓其閃耀，讓其變得更有意義。</p><p>這些閃耀的生命之光，被特殊的方法記錄下來，即爲幻書。</p><p>丹特麗安的書架，是超越了幻書的境界（存在於現世與幻書世界之間。使本不適合幻書的使用者可以超越境界獲取無限力量），封印着會打破世界平衡危險幻書的迷宮圖書館。其原物收藏着九十萬零六百六十六冊（ 900,666 冊）的幻書。</p><p>被放入書架的幻書不會被任何手段偵測到。</p></div></section>
-<section id="s1" id="sec-8355149936241951490" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7301900002882504022" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D+1000</span>
@@ -156,15 +172,15 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <section id="s3" class="block"><h2>幻書</h2>
 <div class="skill-branch" data-branch="">
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>《刻印之書》<span class="price">20xp</span></h4>
 <p>「這是誓約之吻。」</p><p>傳說是古代的國王向使者傳達敕命時所用的幻書。</p><p>被這本書在精神上銘刺下敕命後，在將它完成之前不會再接受其他命令，絕對無法背叛，這視爲【書架等級】的詛咒效果。</p><p>你可以進行長時間閱讀，骰「智力 + 學識」進行累加， DC10 ，智力上的每一個附加成功可以使 DC 降低 2 點，每次閱讀時長 1 小時，需要連續不斷的閱讀，一旦中斷，重新計算閱讀時間。</p><p>每次閱讀完成後，你獲得一張熠熠發光的契約合同，該合同的效力由世界意識保障其有效性。有效的契約合同的數量爲「書架等級」張。</p><p>每張契約合同佔用使用者自身 2 點魔力用以維持。若使用此幻書者無法提供這兩點魔力，則遭受可疊加的無法豁免的也無法自然恢復的 3 點沮喪點數。直到這些契約合同失效。</p><p>這是雙方完全自願（精神控制等強行自願的無效）才生效的契約，因此契約的內容會轉化爲彼此可以理解的文字，並完整的呈現在雙方面前（也即是說，你不可通過例如“在紙上寫出蠅頭小字”這種方式欺騙對方，但文字遊戲和歧義語句是可以的）。</p><p>違背契約的一方，會遭受來自世界的惡意。這會讓其所有檢定成功數全部 -5 ，這減值是來自詛咒的幸運減值，直到這幻書被封印。也因此，之前的契約合同無論使用與否都會失效。</p><p>該契約永久生效，即使你封存了此幻書也是如此。</p><p>特殊的，若該契約效力消失，契約相關者會同時感應到。</p><p>「我絕對沒騙你，你爲什麼要一臉哀怨的看着我？」</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>《能開啓通往異世界之門》<span class="price">20xp</span></h4>
 <p>「 You jump,I jump. 」</p><p>這是信仰着棲身與次元裂縫的「蕃神」的魔術師所遺留下來的幻書。能隨意出入任何地方。</p><p>你可以進行長時間閱讀，骰「智力 + 學識」進行累加， DC10 ，智力上的每一個附加成功可以使 DC 降低 2 點，每次閱讀時長 3 小時，需要連續不斷的閱讀，一旦中斷，重新計算閱讀時間。</p><p>每次閱讀完成後，你都能打開一扇閃閃發光的通往異世界的門（只能把門開在你感知米內，因此這門最大寬高就是你的感知 *2 米）。但是這「門」會給予所有看到它的生物一種相當危險的感覺，只要通過 DC3 的「智力 + 神祕學（空間）」檢定，就能理解到這「門」的裏邊是危險的時空夾層。</p><p>正以爲進入的是時空夾層，因此不會被「門」外的攻擊所鎖定。在「門」裏的時間是直接流失掉的，誰也不能在「門」裏做任何動作，這一輪輪空後，能自主移動的生物可以選擇進哪扇門，否則隨機出到某扇「門」外。</p><p>「門」的數量上限爲「 2+ 書架等級」個。</p><p>從一扇門穿越到另一扇門的時間，固定爲一輪，無論先後進入這「門」裏，都無法看到對方，但是可以看到來時的門和其它門（如果有的話），能分辨出所有「門」通往的地方的，只有製造者。</p><p>每一扇門佔用使用者自身 2 點魔力用以維持，若使用此幻書者若無法支付，則遭受可疊加的無法豁免的也無法自然恢復的 2 點亢奮點數。直到這「門」失效。</p><p>特殊的，你可以消耗 1 點意志，將長時間閱讀的 DC 提高到 50 ，並且每一次累計的閱讀都需要消耗一點意志，你可以在曾經去過的任何地方（包括異世界）開一扇「門」。</p><p>這些門永久存在，直到這幻書被封印。</p><p>不知道爲什麼，你無法在主神空間「開門」。</p><p>特殊的，作爲開門者，如果「門」的任意一角在你的感知米範圍內，那麼你可以使用兩輪動作，消耗 2 點魔力關閉它。而這被關閉的「門」恰好是最後一扇時，還在「門」裏的生物會徹底地迷失在混亂的時空中。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-2" data-branch="">
 <h4>《神的雷槌》<span class="price">20xp</span></h4>
 <p>「我以此身</p><p>呼喚萬鈞之雷霆</p><p>以此來澆灌</p><p>渴望救贖的大地」</p><p>用紅褐色刻寫着詩文的粘土板，刻着古代的神的名字的幻書。讚美着雷神 kanann 的 ugaritto 的粘土板文書，是最最古老時代的幻書中的其中之一。</p><p>你可以進行長時間閱讀，骰「智力 + 學識」進行累加， DC10 ，智力上的每一個附加成功可以使 DC 降低 2 點，每次閱讀時長 1 小時，需要連續不斷的閱讀，一旦中斷，重新計算閱讀時間。</p><p>每次閱讀完成後（立即支付 2 點魔力，若無法支付，則遭受 2 點不可避免的亢奮點數，可以疊加，直到幻書被封印），你都能從你頭頂上方呼喚出巨大的雷雨雲（最多持續存在 1 小時）。</p><p>隨着你開始持續的吟唱詩篇（任意內容），每一輪佔用標準動作並支付 2 點魔力維持，雷霆會大面積的聲勢浩大的劈下來，覆蓋範圍以吟唱者爲中心直徑「書架等級 *60 米」的傷害值爲「學識等級 + 學識技能上的附加成功」點 AOE 能量傷害，除了吟唱者及其感知米內的友方生物，都會受到這次攻擊。</p><p>因爲這光速的閃電攻擊，以及交叉連鎖的閃電鏈，受攻擊者還要遭受 -8dp 反射檢定的不利，並且每一點傷害還帶來一點麻痹效果，強韌豁免，但可以疊加。</p><p>「蛐蛐凡人。」</p>
 </article>
@@ -175,7 +191,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-0" data-branch="">
 <h4>史爾特的災厄之杖<span class="price">C+2000</span></h4>
 <p>魔幻本質</p><p>長杖前端噴出的是藍白色火焰。</p><p>對於沒有強化丹特麗安的書架技藝的人物來說這是一根結構 13 硬度 4 傷害 1L 的白銀色長杖，具有儀式武器的特性，可以作爲法杖使用。</p><p>特別的，如果人物已強化丹特麗安的書架強化且擁有幻書時可獲得額外效果</p><p>此時長杖類別視爲擁有魔力池的神器，但仍可被 A 級以下的武器破壞</p><p>該魔力池無法通過常規手段充能，但魔力點數仍舊可以被書架強化者利用</p><p>如果單位持有幻書，可通過一個標準動作將其裝填至長杖內，給長杖填充相當於購買該幻書時消費的 XP 點數的魔力值，當此行爲填充的魔力值超過 18 點時，可以將任意點數的魔力值從長杖內去除，選定一個敏感範圍內目標，你進行智力+學識+去除的魔力點數的遠程攻擊檢定，對目標造成相當於成功數的火焰嚴重傷害，如果該效果在裝填回合並未使用，那麼在下一輪開始之前魔力池內的魔力點數就會流逝掉十分之一，額外的，這個效果最終都會爲長杖內魔力池留下一點魔力值</p><p>注：被破壞的幻書會以 1D6 的天數後復活</p>
 </article>

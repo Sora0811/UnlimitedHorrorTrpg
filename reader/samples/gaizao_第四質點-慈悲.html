@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>第四質點-慈悲</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>第四質點，Chesed。慈悲</p><p>用一件綠色的長裙外套覆蓋身體，頭上帶有一個兔耳的帽子。</p><p>識別名：隱居者（Hermit）</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：見靈裝</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="D">
+<div class="tb" id="f-1-0" data-trait="加值轉換" data-level="D">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>見靈裝</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="神威靈裝四番" data-level="D">
+<div class="tb" id="f-1-1" data-trait="神威靈裝四番" data-level="D">
 <div class="tb-name">神威靈裝四番<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>屬性增強：靈裝爲主人在智力上提供2點增強加值，在感知和操控上提供1點增強加值。</p><p>長裙弱氣：敵人認爲你沒有危害，只要你不主動做出攻擊和敵對行爲（包括但不限於威嚇，說服，給隊友上 BUFF ，給目標上 DEBUFF ），敵人在進行攻擊時，不會優先於你作爲目標（如其射程內有你和另外一個目標，其會優先攻擊另外那個）。這是一個D級影響心靈的效果。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="神威靈裝四番"></div>
 
 </div>
-<div class="tb" data-trait="天使：冰結傀儡" data-level="D">
+<div class="tb" id="f-1-2" data-trait="天使：冰結傀儡" data-level="D">
 <div class="tb-name">天使：冰結傀儡<span class="rank">三特性</span></div>
 <div class="tb-text"><p>巨大的傀儡，能在周圍展開雨水和冰凍形成的保護結界，在結界中任何物體都會被凍結，包括隨意領域，防禦力驚人。</p><p>特殊：召喚天使需要一個標準動作，並且自動開啓“寒冰結界”。召喚天使後，你會出現在天使的肩上，這視爲你正在騎乘該構裝體。</p><p>天使視爲一個你直接操縱的構裝體，構裝體體積爲10，擁有3點天生防禦，10點生命值，30米基礎移動速度（未計入屬性影響），沒有心智類屬性，其他屬性和技能皆爲4（無專業）。控制構裝體行動一輪是一個整輪動作，構裝體和一般人一樣每輪也有迅捷、移動、標準動作。</p><p>若天使死亡，在切換場景後可以以一個移動動作重新召喚。</p><p>寒冰結界：使你和天使在防禦上獲得額外3點環境加值。結界範圍爲半徑等同於你傳奇風度上*5米（最少爲5）的範圍。結界內，你可以指定的最多不超過你的傳奇操控+1的目標，其每回合開始時受到1點寒冷衝擊傷害。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="天使：冰結傀儡"></div>
@@ -164,19 +180,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="C">
+<div class="tb" id="f-1-3" data-trait="加值轉換" data-level="C">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>見靈裝</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="提升-神威靈裝四番" data-level="C">
+<div class="tb" id="f-1-4" data-trait="提升-神威靈裝四番" data-level="C">
 <div class="tb-name">提升-神威靈裝四番<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>屬性增強：靈裝爲主人在智力上再提供3點增強加值，在感知上再提供2點增強加值，在操控上再提供1點增強加值。</p><p>超級防護：靈裝爲你提供1點全傷害吸收。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升-神威靈裝四番"></div>
 
 </div>
-<div class="tb" data-trait="提升-天使：冰結傀儡" data-level="C">
+<div class="tb" id="f-1-5" data-trait="提升-天使：冰結傀儡" data-level="C">
 <div class="tb-name">提升-天使：冰結傀儡<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>巨大的傀儡，能在周圍展開雨水和冰凍形成的保護結界，在結界中任何物體都會被凍結，包括隨意領域，防禦力驚人。</p><p>特殊：召喚天使需要一個標準動作，並且自動開啓“寒冰結界”。召喚天使後，你會出現在天使的肩上，這視爲你正在騎乘該構裝體。</p><p>天使視爲一個你直接操縱的構裝體，構裝體體積爲10，擁有6點天生防禦，15點生命值，30米基礎移動速度（未計入屬性影響），沒有心智類屬性，其他屬性爲6，技能皆爲4（無專業）。控制構裝體行動一輪是一個整輪動作，構裝體和一般人一樣每輪也有迅捷、移動、標準動作。</p><p>若天使死亡，在切換場景後可以以一個移動動作重新召喚。</p><p>寒冰結界：使你和天使在防禦上獲得額外4點環境加值。結界範圍爲半徑等同於你傳奇風度上*5米（最少爲5）的範圍。結界內，你可以指定的最多不超過你的傳奇操控+1的目標，其每回合開始時受到1點寒冷嚴重傷害。</p><p>這會替換掉D級“天使：冰結傀儡”帶來的好處。</p><p>此外，你的天使解鎖了一個新的技能：凍鎧。</p><p>凍鎧</p><p>動作：標準動作</p><p>能耗：無</p><p>射程：無</p><p>目標：自身</p><p>範圍：無</p><p>持續：5輪</p><p>描述：冰潔傀儡的二段技能，裝着冰之鎧甲的同時，可以使用寒氣旋風。</p><p>效果：以一個標準動作，在冰潔傀儡身上召喚寒冰鎧甲，冰潔傀儡在原有防禦的基礎上，額外獲得10點盔甲防禦，持續5輪。</p><p>升級：當第四質點提升至B級，獲得的盔甲防禦提升至20點；當第四質點提升至A級，獲得的盔甲防禦提升至30點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升-天使：冰結傀儡"></div>
@@ -191,19 +207,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="B">
+<div class="tb" id="f-1-6" data-trait="加值轉換" data-level="B">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>見靈裝</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="提升-神威靈裝四番" data-level="B">
+<div class="tb" id="f-1-7" data-trait="提升-神威靈裝四番" data-level="B">
 <div class="tb-name">提升-神威靈裝四番<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>屬性增強：靈裝爲主人在智力上再提供4點增強加值，在感知上再提供2點增強加值，在操控上再提供2點增強加值。</p><p>超級防護：靈裝爲你再提供2點全傷害吸收。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-神威靈裝四番"></div>
 
 </div>
-<div class="tb" data-trait="提升-天使：冰結傀儡" data-level="B">
+<div class="tb" id="f-1-8" data-trait="提升-天使：冰結傀儡" data-level="B">
 <div class="tb-name">提升-天使：冰結傀儡<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>巨大的傀儡，能在周圍展開雨水和冰凍形成的保護結界，在結界中任何物體都會被凍結，包括隨意領域，防禦力驚人。</p><p>特殊：召喚天使需要一個標準動作，並且自動開啓“寒冰結界”。召喚天使後，你會出現在天使的肩上，這視爲你正在騎乘該構裝體。</p><p>天使視爲一個你直接操縱的構裝體，構裝體體積爲10，擁有12點天生防禦，40點生命值，50米基礎移動速度（未計入屬性影響），沒有心智類屬性，其他屬性爲9，技能皆爲5（全專業）。控制構裝體行動一輪是一個整輪動作，構裝體和一般人一樣每輪也有迅捷、移動、標準動作。</p><p>若天使死亡，在切換場景後可以以一個移動動作重新召喚。</p><p>寒冰結界：使你和天使在防禦上獲得額外8點環境加值。結界範圍爲半徑等同於你傳奇風度*5米（最少爲5）的範圍。結界內，你可以指定的最多不超過你的傳奇操控+1的目標，其每回合開始時受到2點寒冷嚴重傷害。</p><p>這會替換掉C級“天使：冰結傀儡”帶來的好處。</p><p>此外，你解鎖了一個新的技能：冰霜護盾。</p><p>冰霜護盾</p><p>動作：標準動作</p><p>能耗：無</p><p>射程：無</p><p>目標：自身</p><p>範圍：無</p><p>持續：一個場景</p><p>描述：召喚一道冰霜護盾提供防禦效果。</p><p>效果：每場景一次，以一個標準動作，召喚一道冰霜護盾，護盾爲你提供等同於你智力值的臨時生命，上限爲你的操控值，該臨時生命可與其他來源提供的臨時生命疊加，當切換場景時透過該法術獲得臨時生命值會被清空。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-天使：冰結傀儡"></div>
@@ -218,19 +234,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="A">
+<div class="tb" id="f-1-9" data-trait="加值轉換" data-level="A">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>見靈裝</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="提升-神威靈裝四番" data-level="A">
+<div class="tb" id="f-1-10" data-trait="提升-神威靈裝四番" data-level="A">
 <div class="tb-name">提升-神威靈裝四番<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>屬性增強：靈裝爲主人在智力上再提供5點增強加值，在感知上再提供4點增強加值，在操控上再提供3點增強加值。</p><p>超級防護：靈裝爲你再提供3點全傷害吸收。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-神威靈裝四番"></div>
 
 </div>
-<div class="tb" data-trait="提升-天使：冰結傀儡" data-level="A">
+<div class="tb" id="f-1-11" data-trait="提升-天使：冰結傀儡" data-level="A">
 <div class="tb-name">提升-天使：冰結傀儡<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>巨大的傀儡，能在周圍展開雨水和冰凍形成的保護結界，在結界中任何物體都會被凍結，包括隨意領域，防禦力驚人。</p><p>特殊：召喚天使需要一個標準動作，並且自動開啓“寒冰結界”。召喚天使後，你會出現在天使的肩上，這視爲你正在騎乘該構裝體。</p><p>天使視爲一個你直接操縱的構裝體，構裝體體積爲10，擁有24點天生防禦，60點生命值，100米基礎移動速度（未計入屬性影響），沒有心智類屬性，其他屬性爲11，技能皆爲7（全專業）。控制構裝體行動一輪是一個整輪動作，構裝體和一般人一樣每輪也有迅捷、移動、標準動作。</p><p>若天使死亡，在切換場景後可以以一個移動動作重新召喚。</p><p>寒冰結界：使你和天使在防禦上獲得額外12點環境加值。結界範圍爲半徑等同於你傳奇風度*5米（最少爲5）的範圍。結界內，你可以指定的最多不超過你的傳奇操控+1的目標，其每回合開始時受到3點寒冷嚴重傷害。</p><p>這會替換掉B級“天使：冰結傀儡”帶來的好處。</p><p>此外，你的天使解鎖了一個新的技能：寒氣旋風。</p><p>寒氣旋風</p><p>動作：標準動作</p><p>能耗：無</p><p>射程：無</p><p>目標：自身</p><p>範圍：以自身爲中心，半徑爲操控值*100米的範圍</p><p>持續：立即</p><p>描述：在你周身召喚出巨大的寒氣旋風。</p><p>效果：必須在裝備凍鎧的情況下使用，以一個標準動作，召喚出巨大的寒氣旋風。投一個施法檢定，在這次檢定中，額外增加等同於智力值的增強加值，之後造成等同於成功數的範圍傷害，反射豁免。</p><p>如果在本技能下受到了10點以上的傷害，則在其行動的下一輪會失去一個移動動作，釋放寒氣旋風后會解除凍鎧效果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-天使：冰結傀儡"></div>

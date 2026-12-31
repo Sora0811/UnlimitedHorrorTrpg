@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>波動拳</h1>
@@ -133,31 +149,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>波動拳<span class="price">D+500</span></h4>
 <p>現在你掌握了外放飛行道具的能力。這是任何高深的拳法家都必須掌握的技巧。</p><p>這視爲一次遠程肉搏攻擊。</p><p>使用標準動作，消耗 1 能量，你發射出一枚不大於你 1/3 體積，不小於你拳頭，形狀和顏色任意的波動氣勁。使用敏捷 + 運動 + 你的天生武器傷害作爲攻擊判定，或者力量 + 肉搏 + 你的天生武器傷害作爲攻擊判定。無法附帶你通常在天生武器攻擊中帶有的特性，這是一次遠程攻擊，你在近戰中獨有的各種加值無效。此攻擊額外獲得【高速 5 】和【魔法】，如果你的能量額外具有明顯的陣營和 / 或元素特性，可以加在波動拳中。射程爲 10 米×耐力。</p>
 </article>
 </div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-1" data-branch="">
 <h4>真・波動拳<span class="price">3XP</span></h4>
 <p>從此你所有的波動拳可以自由轉向追蹤目標。目標因爲掩蔽值帶來的防禦 -2 ，全掩蔽目標在 st 同意下可以承受減值命中。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-3" data-branch="">
 <h4>龜派氣功波動拳<span class="price">6XP</span></h4>
 <p>你的波動拳現在不再是飛行的能量團，而改爲束狀延伸，粗細程度不超過你的身高的兩倍。由於你可以控制他的轉向，所以你可以無視對手的掩蔽防禦。甚至全掩蔽都可以命中，你在敏捷和肉搏上每有 1 點附加成功則可以忽略其 1 點掩蔽防禦。</p><p>你使用的波動拳由【高速 5 】特性改爲【高速 10 】。</p>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-2" data-branch="">
 <h4>豪波動<span class="price">C+1000</span></h4>
 <p>用整輪動作使用波動拳，放出不超過你敏捷數量的波動拳，這些波動拳不能攻擊同一個目標。同時每額外放出一個波動拳，需要額外消耗 1 點能量。</p><p>你的波動拳距離現在是耐力 X20 米。</p>
 </article>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-4" data-branch="">
 <h4>真空波動拳<span class="price">B+1500</span></h4>
 <p>當你使用標準動作發射波動拳時，你可以消耗任意點能量，至多不超過你耐力附加成功的 2 倍。你每因此消耗 1 點能量，就在此波動拳的攻擊檢定中獲得 +2DP 加值，並獲得 +1 附加成功加值。</p><p>你現在發射的波動拳可以正常繼承你天生武器的全部效果，並且射程變爲耐力 X30 米。</p>
 </article>

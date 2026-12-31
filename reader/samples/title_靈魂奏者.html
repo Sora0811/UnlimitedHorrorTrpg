@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>靈魂奏者</h1>
@@ -130,20 +146,20 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>心意至，則萬事成，靈魂演奏就是這樣，你將心意融入了演奏當中，用心去演奏，最終無需語言就能將心情傳達給對方。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 D 級靈魂奏法技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="魂之聲" data-level="D">
+<div class="tb" id="f-1-0" data-trait="魂之聲" data-level="D">
 <div class="tb-name">魂之聲<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你在施展任何基於語言和聲音的能力時，你可以無需動作支付 1 點意志力，之後該能力無須任何介質也能直接傳達給所有目標，這意味着你即使在真空等無法傳遞聲音的環境下也可以照常施展該能力。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="魂之聲"></div>
 
 </div>
-<div class="tb" data-trait="靈魂感知" data-level="D">
+<div class="tb" id="f-1-1" data-trait="靈魂感知" data-level="D">
 <div class="tb-name">靈魂感知<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你獲得特殊的靈感視覺，該靈感視覺基於你的聽覺發動，這意味着當你陷入目盲狀態時該靈感視覺仍能正常起效，但當你陷入耳聾狀態時該靈感視覺也會隨之失效。此外，你可以使用操控代替感知進行“察言觀色”檢定，並且免疫 D 級以下的措手不及效果影響。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="靈魂感知"></div>
@@ -159,7 +175,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 C 級靈魂奏法技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="魂之和絃" data-level="C">
+<div class="tb" id="f-1-2" data-trait="魂之和絃" data-level="C">
 <div class="tb-name">魂之和絃<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你每輪行動開始時額外獲得 1 個標準動作，該標準動作只能用來專注維持基於聲音或語言施展的能力，並且你能夠同時專注維持不超過你表達 - 演奏技能附加成功數/個基於聲音或語言施展的能力，但你仍需要擁有足夠的動作才能進行專注維持。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="魂之和絃"></div>
@@ -173,12 +189,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>靈魂奏法・魂共鳴<span class="price">500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>這些是以靈魂演奏爲基礎而改編出的使用方式。</p><div class="effect"><p>當你施展基於聲音或語言施展的能力時，若該次能力需要進行檢定，並且所影響的所有目標在上一輪皆曾受到過任意由你施展的、基於聲音或語言施展的能力影響，則你該次檢定額外獲得1個附加成功。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>靈魂強化<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>你強化了你的靈魂。</p><div class="effect"><p>你現在不會因意志力爲 0 而昏迷。此外，你的意志力上限增加 3 點。</p></div>
@@ -186,12 +202,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>靈魂奏法・音擊<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>樂曲不只是演奏而已。你明白了世間萬物都是由樂曲創造的。</p><div class="effect"><p>本能力可重複購買；每次在肉搏、白刃、槍械中選定一項，之後可用表達-演奏代替該技能檢定並獲得4DP無名加值；攻擊或施法變為基於聲音或語言。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>靈魂奏法・連音踏步<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作或反射動作</span><span><b>消耗</b>1點意志力／無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>表達-演奏技能等級*1輪</span></div>
 <p>跟隨者旋律，你的踏步迷亂，無法讓人辨識。</p><div class="effect"><p>持續期間防禦獲得操控值一半的閃避加值；可額外支付不超過稱號等級的意志力，選取不可重複的選項：+8DP反射、+20米移動、移動後+6DP表達-演奏。</p></div>
@@ -199,7 +215,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>靈魂奏法・爆音震魂<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>3點意志力／無</span><span><b>射程</b>以自身爲中心</span><span><b>範圍</b>半徑等同於你的操控*100米</span><span><b>目標</b>多個目標</span><span><b>持續</b>立即</span></div>
 <p>以靈魂的厲嘯來傷害敵人。</p><div class="effect"><p>進行操控+表達-演奏檢定，成功數上限為操控+表達-演奏+稱號等級*3；對範圍內敵人造成等量精神嚴重傷害與恐懼、精神束縛點數，皆意志豁免。</p></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>假面騎士kaixa</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>巨大企業SMART BRAIN社爲了Orphnoch之王而制的3條腰帶中的其中一條。流星塾的成員裝着變身後的樣子。以希臘文字Χ爲原型設計的假面騎士。數字標記以及變身號碼爲“913”。基本色調爲紫色與黃色。量子流管道的顏色爲黃色，複眼顏色爲紫色。爲了保證提供穩定的高功率量子流設置了兩條量子流管道，也稱作“雙通道”。右腰裝着的Kaixa BLAYGUN是一個X字型的武器，是一件擁有槍模式和劍模式的萬用武器。</p></div>
 </header>
 <nav class="toc"><a href="#s0">一次性</a> <a href="#s2">假面騎士kaixa 專屬物品</a></nav>
-<section id="s0" id="sec-3179637679265827564" class="block"><h2>一次性</h2><div class="levels">
+<section id="s0" id="sec-5773838565387313804" class="block"><h2>一次性</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性改造</span>
@@ -138,13 +154,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="Orphnoch印記" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="Orphnoch印記" data-level="一次性">
 <div class="tb-name">Orphnoch印記<span class="rank">負特性</span></div>
 <div class="tb-text"><p>SMART BRAIN的前社長進行的祕密實驗，在人體裏植入Orphnoch的印記以讓他們可以變身成爲假面騎士kaixa，但是每次變身都會給身體帶來巨大的負荷，你變身時立即進行一次DC爲自身耐力值的強韌檢定，若檢定失敗則立即受到3點不可避免的耐力傷害；當你死亡時會變爲一灘沙子，這意味着你死亡後不可被任何能力復活（主神仍舊可以如常復活你）。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="Orphnoch印記"></div>
 
 </div>
-<div class="tb" data-trait="kaixa變身" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="kaixa變身" data-level="一次性">
 <div class="tb-name">kaixa變身<span class="rank">九特性</span></div>
 <div class="tb-text"><p>購買者獲得 Kaixa Driver和Kaixa Phone，Kaixa Phone外觀爲黑黃銀配色的旋屏蓋手機，擁有正常手機的功能。</p><p>你可以以一個整輪動作變身爲假面騎士Kaixa，變身持續耐力值/輪，期間你獲得一件盔甲，其 具體屬性如下：</p><p>Kaixa裝甲</p><p>分類：重甲</p><p>盔甲基本屬性：盔甲防禦24/24</p><p>盔甲特殊屬性：【防彈】【防能量武器】【三防】【認主】</p><p>光子血液：你在生理系屬性上分別獲得4點器械加值。</p><p>未知眼：你獲得等同自身敏感範圍的盲視和A級別的特異本質偵測能力。</p><p>全金屬梯板：你獲得8點DR/-和4點全傷害吸收。</p><p>騎士武裝：在變身後你裝備 Kaixa Blaygun。</p><p>Kaixa Blaygun爲一把X形狀的武器，擁有兩種模式，可以變爲槍形態和劍形態，切換形態是一個移動動作。</p><p>Kaixa Blaygun（槍形態）</p><p>分類：手槍</p><p>使用前提：擁有假面騎士Kaixa改造</p><p>體積：2</p><p>武器基本屬性：武器傷害6L，破甲3，破魔3，【9加骰】，基本射程50米</p><p>武器特殊屬性：【能量武器】【無限彈藥】</p><p>定型子彈：每次以此武器進行攻擊時，你可以以一個移動動作充能上膛，若此次攻擊成功命中並且造成傷害，則目標以這次所受到的傷害爲DC進行一次反射豁免，若是失敗則被定身1輪。</p><p>Kaixa Blaygun</p><p>分類：長劍</p><p>使用前提：擁有假面騎士Kaixa改造</p><p>體積：2</p><p>描述：這是由特殊物質製造的長劍，即使是對10cm厚的鐵棒斬多少次也絕不會損壞。</p><p>武器基本屬性：武器傷害8L，破甲3，破魔3，【9加骰】</p><p>武器特殊屬性：【能量武器】</p><p>劍刃風暴：以一個標準動作並消耗1點意志力，你進行一次近戰白刃攻擊，這次攻擊檢定獲得8點招式加值，並且武器傷害視爲比原來高2L。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="kaixa變身"></div>
@@ -159,14 +175,14 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">假面騎士kaixa 專屬物品</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="假面騎士kaixa 專屬物品">
+<article class="skill" id="k-2-0" data-branch="假面騎士kaixa 專屬物品">
 <h4>黃金電鑽<span class="price">C+1000</span></h4>
 <p>本質：特異本質</p><p>分類：裝置</p><p>體積：1</p><p>你獲得瞭如同望遠鏡一樣的的物品，可以將它掛在腰帶上，安裝在對應位置後，按動手機『Enter』鍵進行能量填充，發動音效『Exceed Charge』後，便能使出相應的必殺技。</p><p>望遠鏡：佩戴頭盔時無法使用本物品的本特性，同時使用本特性還需要佔用一隻手。 使用時， 本物品可以提升你的視距，你的準確視距和模糊視距皆*2.</p><div class="effect"><p>每場景一次，在Kaixa變身下才能發動，以一個標準動作發動，將Kaixa Pointer裝備在腿上，發射一道光柱射向你移動範圍內的一個目標，目標進行意志豁免對抗，DC爲10，若其失敗，則接下來針對你的飛踢無法進行反射動作。然後你對該目標進行一次飛踢，你移動到目標面前，進行近戰肉搏攻擊檢定， 這次攻擊你獲得【高速8】，並且這次攻擊最多將不超過肉搏技能等級帶來的附加成功/點傷害轉化爲惡性。</p></div>
 </article>
 </div>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="假面騎士kaixa 專屬物品">
+<article class="skill" id="k-2-1" data-branch="假面騎士kaixa 專屬物品">
 <h4>巨大沖擊<span class="price">D+500</span></h4>
 <p>本質：特異本質</p><p>分類：單手拳套</p><p>體積：1</p><p>你獲得了一個拳套，這個拳套也可以當作一個相機使用，可以將它掛在腰帶上，安裝在對應位置後，按動手機『Enter』鍵進行能量填充，發動音效『Exceed Charge』後，便能使出相應的必殺技。</p><div class="effect"><p>在假面騎士kaixa變身下才能發動，以一個整輪動作發動，將拳套安裝在手上，選擇移動範圍內的一個目標，進行一次肉搏攻擊檢定，你本次檢定的成功數上限爲你的肉搏攻擊傷害上限，目標以你成功數爲DC進行一次強韌豁免，若其失敗，則 受到差值/點物理嚴重傷害。</p></div>
 </article>

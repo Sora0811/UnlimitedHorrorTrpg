@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>鳶女變化</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>鳶女具有半人類半猛禽的血統，最初在法師軍隊中充當探子、信使和游擊隊。她們在獸人革命中贏得自由。獸人將她們看做盟友和天父最寵愛的孩子。鳶女有許多不同的種類，分別具有渡鴉、鷹或是禿鷲血統。定居在帕歐島的鳶女有許多來自東方叢林的熱帶猛禽的血統，也因此可以解釋她們所具有的多彩羽毛。</p><p>鳶妖是戰鬥經驗豐富的鳶女，空襲本領高超。驚人的飛行速度和機動能力讓對手無法反擊。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性血統</span>
@@ -138,19 +154,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +2 ，敏捷 +3 ，感知 +2 ，決心 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="半人半鳥" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="半人半鳥" data-level="一次性">
 <div class="tb-name">半人半鳥<span class="rank">三正一負</span></div>
 <div class="tb-text"><p>你的手臂永久變化爲鳥類的羽翼，現在你獲得相當於基礎移動速度 2 倍的飛行速度，機動性爲普通。你無法在進行需要人類的手臂的才能做到的事情（比如持有武器）。</p><p>你的大腿化爲如同猛禽的一般利爪，你獲得武器傷害爲 5L ，高速 2 的天生武器，造成穿刺傷害。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="半人半鳥"></div>
 
 </div>
-<div class="tb" data-trait="迴旋戰法" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="迴旋戰法" data-level="一次性">
 <div class="tb-name">迴旋戰法</div>
 <div class="tb-text"><p>在飛行時，當你進行衝鋒攻擊後，你可以消耗一個迅捷動作立即飛回衝鋒前的位置。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="迴旋戰法"></div>
 
 </div>
-<div class="tb" data-trait="永不爲奴" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="永不爲奴" data-level="一次性">
 <div class="tb-name">永不爲奴</div>
 <div class="tb-text"><p>經歷漫長的奴役，最終靠革命獲得自由。一旦獲得了自由，就再也不想失去這種美好，在天父地母的眷戀，使這種能力刻入了血脈。當一個能力使你降低行動能力時（如失速點數，擒抱等），對抗該能力的檢定你獲得 2 點附加成功。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="永不爲奴"></div>

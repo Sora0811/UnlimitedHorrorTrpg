@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>彭格列家族血統</h1>
@@ -130,20 +146,20 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>彭格列家族（ Vongola ）是《家庭教師》故事的中心。彭格列起源於保護居民的自衛團，在意大利西西里島成立。是一個資產、規模和名望皆備的一流黑手黨組織，在所處的黑手黨聯盟中是核心組織。從彭格列初代創立至今已經擁有 10 位首領，標誌爲死氣之火。</p><p>彭格列家族歷代的首領都被稱爲“大空”，因此每一代的彭哥列首領都會獲得大空屬性的死氣之火，作爲繼承彭哥列家族血統的象徵。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：彭格列之血</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：死氣之火</span><span class="mark attr">屬性：共 6 點屬性，自由分配，最高不超過 2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="D">
+<div class="tb" id="f-1-0" data-trait="自由屬性分配" data-level="D">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>彭格列家族歷代都使用不同的武器和技能，因此彭格列的戰鬥方式並不是固定的，每一代彭格列都有屬於自己的戰鬥風格。彭格列家族血統的每一級都會獲得自由屬性分配特性，這佔用每等級一個特性。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="死氣之火" data-level="D">
+<div class="tb" id="f-1-1" data-trait="死氣之火" data-level="D">
 <div class="tb-name">死氣之火<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得D級 死氣之火的大空屬性。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="死氣之火"></div>
@@ -158,13 +174,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 6 點屬性，自由分配，最高不超過 3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="C">
+<div class="tb" id="f-1-2" data-trait="自由屬性分配" data-level="C">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共 6 點屬性，自由分配，最高不超過 3</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="提升雙特性 - 死氣之火" data-level="C">
+<div class="tb" id="f-1-3" data-trait="提升雙特性 - 死氣之火" data-level="C">
 <div class="tb-name">提升雙特性 - 死氣之火</div>
 <div class="tb-text"><p>隨着你體內的彭格列之血漸漸覺醒，你 D 級選擇的死氣之火提升至 C 級。</p><p>可選：指環爭奪戰：若選擇開啓本特性，則D級購買血統時，贈送黑手黨戒指，並且每次升級血統時，自動升級黑手黨戒指。</p><p>並且當你獲得 C 級血統時，你會遇到一個與你實力相當的 npc 與你爭奪戒指。人物必須與 npc 爭奪，否則視爲“覺悟不夠”而被戒指拒絕點燃死氣之火。這場爭奪通常是戰鬥，但 st 也可以安排認爲合理的劇情取代戰鬥。（比如專精廚藝的 pc 可以安排比賽廚藝）</p><p>npc 通常也是擁有彭格列家族血統的人，也可以是擁有死氣之火的其他血統。若你失敗，則失去黑手黨戒指，並且你之後購買戒指的價格翻倍（支線和分數全部翻倍）。在這場爭奪戰中失去戒指那麼後續的血統也不會爲你補充戒指。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升雙特性 - 死氣之火"></div>
@@ -179,19 +195,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 8 點屬性，自由分配，最高不超過 4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="B">
+<div class="tb" id="f-1-4" data-trait="自由屬性分配" data-level="B">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共 8 點屬性，自由分配，最高不超過 4</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="超直感" data-level="B">
+<div class="tb" id="f-1-5" data-trait="超直感" data-level="B">
 <div class="tb-name">超直感</div>
 <div class="tb-text"><p>通過感受肌肉的微動作和思考的徵兆，可以預先看透對手的行動，也叫作超直感，是彭格列血統所特有的能力。彭哥列血統在戰鬥中，攻擊和防禦上獲得 6 點洞察加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="超直感"></div>
 
 </div>
-<div class="tb" data-trait="提升雙特性 - 死氣之火" data-level="B">
+<div class="tb" id="f-1-6" data-trait="提升雙特性 - 死氣之火" data-level="B">
 <div class="tb-name">提升雙特性 - 死氣之火</div>
 <div class="tb-text"><p>你 的死氣之火提升至 B 級。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升雙特性 - 死氣之火"></div>
@@ -206,19 +222,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 12 點屬性，自由分配，最高不超過6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="A">
+<div class="tb" id="f-1-7" data-trait="自由屬性分配" data-level="A">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共 12 點屬性，自由分配，最高不超過6</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="提升特性 - 超直感" data-level="A">
+<div class="tb" id="f-1-8" data-trait="提升特性 - 超直感" data-level="A">
 <div class="tb-name">提升特性 - 超直感</div>
 <div class="tb-text"><p>隨着血統的覺醒，超直感變得更爲清晰。超直感提供的洞察加值提升 3 點，並且可以將超直感提供的洞察加值運用在所有感知的相關檢定上。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升特性 - 超直感"></div>
 
 </div>
-<div class="tb" data-trait="提升雙特性 - 死氣之火" data-level="A">
+<div class="tb" id="f-1-9" data-trait="提升雙特性 - 死氣之火" data-level="A">
 <div class="tb-name">提升雙特性 - 死氣之火</div>
 <div class="tb-text"><p>你 的死氣之火提升至 A 級。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升雙特性 - 死氣之火"></div>

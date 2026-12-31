@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>拔槍術</h1>
@@ -132,32 +148,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <section id="s0" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>拔槍術<span class="price">500</span></h4>
 <div class="effect"><p>先攻判定 +1 ，在拔槍回合攻擊，命中 +1 ，在槍械技能上每有一個附加成功還可以再 +1 。若先攻檢定比被攻擊者高，則在傷害上獲得 1 個附加成功。在攻擊結束後的當輪，人物的防禦會承受 -2 減值</p></div>
 </article>
 </div>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-1" data-branch="">
 <h4>拔槍術大成<span class="price">D+500</span></h4>
 <p>你的拔槍已經冠絕西部，比利小子再世也不過如此。</p><div class="effect"><p>在進行先攻檢定的時候，你可以同時進行一個“拔槍術”檢定（ DP= 沉着），並將成功數加在先攻檢定上。在使用拔槍術進行攻擊時，若你的先攻檢定高於被攻擊者，則你可以將拔槍術檢定成功數加在攻擊 DP 上。</p></div>
 </article>
 </div>
 <div class="skill-lv">DD</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-2" data-branch="">
 <h4>指那打那<span class="price">DD+2000</span></h4>
 <p>子彈猶如你的手指，它可以溫柔的撫摸愛人，也可以狂暴的掀開顱骨。</p><p>加成：先攻鑑定 +2 ，拔槍術鑑定 +2</p><p>你每在沉着上有一個附加成功，你就可以忽視 2 點部位射擊的減值，並且因爲你對彈道的控制，你可以選擇不造成傷害而直接造成擊暈點數，這是一個特殊的部位射擊， DP-6 。</p>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-3" data-branch="">
 <h4>閃電射擊<span class="price">C+1500</span></h4>
 <p>比利小子的絕技，甚至可以在硬幣落地之前發出四槍，搶槍斃命。</p><div class="effect"><p>你可以以一個標準動作進行拔槍射擊，你在沉着上每有一個附加成功就可以多射擊一個目標，每個目標都視爲單獨射擊，如果你有瞄準的能力，你需要事先說明對那個目標使用。你也可以消耗意志力對一個目標進行多次攻擊，每消耗一點意志力可以對一個目標多開一槍，總上限不可超過你沉着上的附加成功。</p><p>你每天可以使用此招數的次數爲 3+ 你耐力上的附加成功，之後你每次使用都會消耗一點意志力。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-4" data-branch="">
 <h4>警告威懾<span class="price">C+1000</span></h4>
 <p>當你看到一個絡腮鬍子的槍手對你說出這句話的時候，快跑吧孩子！快跑！</p><div class="effect"><p>你可以以一個標準動作進行一次拔槍鑑定，對手以反射對抗。你每比對手多一個成功術，可以讓對手產生一點恐懼點數。這時你可以用一個及時動作開槍，那麼對手的基礎防禦受到等同於恐懼點數的減值。如果不開槍，你可以再進行一次威嚇鑑定，獲得你拔槍判定勝出數的加值 + 你槍械的體形值的加值。</p><p>可選規則：如果人物在進行警告威懾時同時說出臺詞“你覺得你夠幸運嘛？痞子？”可以多對對手造成一點恐懼點數。</p></div>
 </article>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>化龍祕術</h1>
@@ -130,38 +146,38 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>化龍祕術將玩家轉化爲傳說中的阿塔斯魔龍。選擇了此項血統的玩家無論行爲或內心如何。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：魔龍變：</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：魔力</span><span class="mark attr">屬性：力量 +1 耐力 +1 智力 +1 風度 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="體積變化" data-level="D">
+<div class="tb" id="f-1-0" data-trait="體積變化" data-level="D">
 <div class="tb-name">體積變化</div>
 <div class="tb-text"><p>獲得了此項變化的玩家開始呈現龍類的特性。它的身體開始變得粗壯，體重加倍，面部開始稍微拉長，鼻孔變大，脊椎凸起，並且在其肩膀與背部細小的鱗片出現，體積增加 1 點</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="體積變化"></div>
 
 </div>
-<div class="tb" data-trait="魔法本源" data-level="D">
+<div class="tb" id="f-1-1" data-trait="魔法本源" data-level="D">
 <div class="tb-name">魔法本源</div>
 <div class="tb-text"><p>你的體內充滿了魔法粒子，你成爲了天生的施法者，你獲得學習和購買通用法術的能力，你獲得相當於你血統等級的施法者等級。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="魔法本源"></div>
 
 </div>
-<div class="tb" data-trait="鱗片增強" data-level="D">
+<div class="tb" id="f-1-2" data-trait="鱗片增強" data-level="D">
 <div class="tb-name">鱗片增強</div>
 <div class="tb-text"><p>鱗片開始覆蓋全身，獲得 3 點天生防禦。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="鱗片增強"></div>
 
 </div>
-<div class="tb" data-trait="奧靈同調" data-level="D">
+<div class="tb" id="f-1-3" data-trait="奧靈同調" data-level="D">
 <div class="tb-name">奧靈同調</div>
 <div class="tb-text"><p>魔龍依靠自己的魔力，獲得精神力天賦。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="奧靈同調"></div>
 
 </div>
-<div class="tb" data-trait="黑暗生物" data-level="D">
+<div class="tb" id="f-1-4" data-trait="黑暗生物" data-level="D">
 <div class="tb-name">黑暗生物<span class="rank">負特性</span></div>
 <div class="tb-text"><p>黑暗生物</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="黑暗生物"></div>
@@ -176,13 +192,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +2 耐力 +1 智力 +2 風度 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="體積變化" data-level="C">
+<div class="tb" id="f-1-5" data-trait="體積變化" data-level="C">
 <div class="tb-name">體積變化<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>玩家變得更接近爬蟲類。龍的身高與體重繼續增加。身高變爲原先的 2 倍，體重增加到大約 600 磅。全部肢體包括手指與腳趾在內都急劇拉長。龍的脖子也會拉長，肩膀上架着的將是一個典型的爬蟲類動物的腦袋。所有的毛髮都消失了。凸起的脊椎也變得更加明顯，並且開始出現短短的尾巴，體積再增加 2 點。顎部變得異常突出，可以進行傷害 4L 的齧咬攻擊，以及 2L 的爪抓，你的天生武器具備【魔法】特性。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="體積變化"></div>
 
 </div>
-<div class="tb" data-trait="鱗片增強" data-level="C">
+<div class="tb" id="f-1-6" data-trait="鱗片增強" data-level="C">
 <div class="tb-name">鱗片增強</div>
 <div class="tb-text"><p>獲得傷害減免 2DR/ 魔法 。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="鱗片增強"></div>
@@ -197,13 +213,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +2 耐力 +2 智力 +2 風度 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="龍化" data-level="B">
+<div class="tb" id="f-1-7" data-trait="龍化" data-level="B">
 <div class="tb-name">龍化</div>
 <div class="tb-text"><p>玩家此時已經具有了龍類的不朽生命，不再會因爲年齡而承受減值，免疫任何影響年齡的能力，也不再會因爲衰老而死去 -- 直到“千年劫”的到來。雖然還是人類，但玩家已經具有了魔龍之血，它同時也會受到任何影響龍類的效果影響。並且獲得 2 點全能量抗力。它將不再被視爲人類，影響人類的效果已無法再影響它。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="龍化"></div>
 
 </div>
-<div class="tb" data-trait="體積變化" data-level="B">
+<div class="tb" id="f-1-8" data-trait="體積變化" data-level="B">
 <div class="tb-name">體積變化<span class="rank">三特性</span></div>
 <div class="tb-text"><p>此時的龍身上已經很難發現人類的生理特點了。身高與體重繼續增加。其體重變爲 1600 磅左右，長度大約 12 英尺，鱗片遍佈除了下腹和肢體內側以外的整個身體。它的腿已經變得一點也不像人類，擁有粗壯而且向後彎曲的大腿，瘦削的小腿和長着爪子的腳。除此之外它的肩部與腰部急劇彎曲，並且能夠直立行走或用四肢爬行。它的體積再增加 4 點，可以進行飛行，機動性爲良好，速度爲基礎速度的三倍。如果原先具備其他帶來的良好飛行能力，則機動性上升一級，並且獲得 2 點快速醫療 .</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="體積變化"></div>
@@ -218,25 +234,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +3 耐力 +3 智力 +3 風度 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="氣勢兇猛" data-level="A">
+<div class="tb" id="f-1-9" data-trait="氣勢兇猛" data-level="A">
 <div class="tb-name">氣勢兇猛</div>
 <div class="tb-text"><p>氣勢兇猛</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="氣勢兇猛"></div>
 
 </div>
-<div class="tb" data-trait="毀滅龍息" data-level="A">
+<div class="tb" id="f-1-10" data-trait="毀滅龍息" data-level="A">
 <div class="tb-name">毀滅龍息</div>
 <div class="tb-text"><p>現在的龍可以進行噴吐攻擊（灼熱的超高溫沙礫），對前方 120 度 100 米長度錐形範圍造成相當於耐力值一半的範圍嚴重傷害，傷害類型爲任意能量，魔龍每兩次噴吐前必須要相隔 2 輪。龍也可以將噴吐射程翻倍，但若如此做必須將間隔提高到 5 輪。使用噴吐是一個全回合動作。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="毀滅龍息"></div>
 
 </div>
-<div class="tb" data-trait="鱗片增強" data-level="A">
+<div class="tb" id="f-1-11" data-trait="鱗片增強" data-level="A">
 <div class="tb-name">鱗片增強</div>
 <div class="tb-text"><p>你增加相當於你耐力值的天生防禦。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="鱗片增強"></div>
 
 </div>
-<div class="tb" data-trait="龍化" data-level="A">
+<div class="tb" id="f-1-12" data-trait="龍化" data-level="A">
 <div class="tb-name">龍化</div>
 <div class="tb-text"><p>玩家更加接近龍類。同時，玩傢俱有了變爲人形的能力，在人形狀態下外型變爲玩家初始的樣子（視爲獲得傾城之貌 4 級），體積變爲 5 ，一切因體積帶來的身體屬性加值和天生防禦均減半，但仍然需要承受體積所帶來的的減值，可以正常穿戴鎧甲和使用武器，變爲人形與變回龍形都需要一個整輪動作，且在變形期間基於敏捷與感知的防禦視爲 0 。並且此時的體積再提升 4 點。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="龍化"></div>

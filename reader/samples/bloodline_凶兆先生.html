@@ -123,32 +123,48 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>凶兆先生</h1>
 <div class="meta"><span><b>本質</b>特異本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：進化論信徒</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 6 點屬性自由分配，最高項不超過 2 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="超凡進化" data-level="D">
+<div class="tb" id="f-1-0" data-trait="超凡進化" data-level="D">
 <div class="tb-name">超凡進化</div>
 <div class="tb-text"><p>角色免疫 D 級的疾病和毒素。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="超凡進化"></div>
 
 </div>
-<div class="tb" data-trait="心靈之語" data-level="D">
+<div class="tb" id="f-1-1" data-trait="心靈之語" data-level="D">
 <div class="tb-name">心靈之語</div>
 <div class="tb-text"><p>角色可與自己敏感範圍內，數量相當於角色傳奇操控與傳奇風度之和的具有心智的生物進行無視語言障礙的精神交流。因缺乏語言要素，在使用此能力進行互動類檢定時，角色受到 5DP 的內在減值，在交涉技能上的每 1 點附加成功可以減少 1 點減值。由於是精神交流，所以其他角色無法聆聽，也可以在沉默中使用本能力。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="心靈之語"></div>
 
 </div>
-<div class="tb" data-trait="自由屬性分配" data-level="D">
+<div class="tb" id="f-1-2" data-trait="自由屬性分配" data-level="D">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共 6 點屬性自由分配，最高項不超過 2 。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="自由屬性分配"></div>
@@ -164,19 +180,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 6 點屬性自由分配，最高項不超過 3 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="代謝控制" data-level="C">
+<div class="tb" id="f-1-3" data-trait="代謝控制" data-level="C">
 <div class="tb-name">代謝控制</div>
 <div class="tb-text"><p>角色不再需要睡眠，飲食，呼吸。並且角色不會因爲傷勢而昏迷。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="代謝控制"></div>
 
 </div>
-<div class="tb" data-trait="超凡進化" data-level="C">
+<div class="tb" id="f-1-4" data-trait="超凡進化" data-level="C">
 <div class="tb-name">超凡進化</div>
 <div class="tb-text"><p>角色免疫衰老影響。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="超凡進化"></div>
 
 </div>
-<div class="tb" data-trait="自由屬性分配" data-level="C">
+<div class="tb" id="f-1-5" data-trait="自由屬性分配" data-level="C">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共 6 點屬性自由分配，最高項不超過 3 。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="自由屬性分配"></div>
@@ -192,25 +208,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 8 點屬性自由分配，最高項不超過 4 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="超凡進化" data-level="B">
+<div class="tb" id="f-1-6" data-trait="超凡進化" data-level="B">
 <div class="tb-name">超凡進化</div>
 <div class="tb-text"><p>角色不會因爲溫度和氣壓變化感到不適，免疫高溫和低溫以及氣壓造成的環境影響。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="超凡進化"></div>
 
 </div>
-<div class="tb" data-trait="人格力量" data-level="B">
+<div class="tb" id="f-1-7" data-trait="人格力量" data-level="B">
 <div class="tb-name">人格力量</div>
 <div class="tb-text"><p>角色在意志檢定中獲得相當於角色傳奇風度與傳奇操控之和的 DP 內在加值。並且當角色進行一次意志檢定時，可以消耗 1 點意志力嘗試重骰一次，針對一次檢定角色只能使用此能力一次，角色必須接受重骰後的結果。每天最多使用傳奇風度 / 次。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="人格力量"></div>
 
 </div>
-<div class="tb" data-trait="代謝控制" data-level="B">
+<div class="tb" id="f-1-8" data-trait="代謝控制" data-level="B">
 <div class="tb-name">代謝控制</div>
 <div class="tb-text"><p>角色獲得 2 點快速醫療。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="代謝控制"></div>
 
 </div>
-<div class="tb" data-trait="自由屬性分配" data-level="B">
+<div class="tb" id="f-1-9" data-trait="自由屬性分配" data-level="B">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共 8 點屬性自由分配，最高項不超過 4 。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="自由屬性分配"></div>
@@ -226,7 +242,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 12 點屬性自由分配，最高項不超過 6 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="完美進化" data-level="A">
+<div class="tb" id="f-1-10" data-trait="完美進化" data-level="A">
 <div class="tb-name">完美進化<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你獲得 4 點進化點。消耗 1 點進化點可以獲得一個 B 級一次性血統的其中一個特性（若該特性需要 3 個特性，則消耗 3 點進化點）。</p><p>每剩餘一個進化點，則可以獲得“細胞調整”“蠱惑人心”“能量虹吸” 3 個能力中的一個。</p><p>細胞調整： 角色在強韌檢定中獲得相當與角色傳奇風度與傳奇操控之和的 DP 內在加值。並且角色可以任意改變自己的性別（只是改變外部性徵，不會改變本質），外貌，體態，以及不超過血統等級一半的體積變化，小數點後省略，這並不會改變角色的屬性。這會讓角色完全的變成另外一個目標，可以通過虹膜，指紋等檢測，易容檢定獲得 12DP 內在加值。</p><p>蠱惑人心：角色發起一次互動系檢定後，若結果未成功。則受到該互動系檢定影響的目標獲得相當於角色血統等級的魅惑點數，可以疊加，這是一個影響心靈效果。</p><p>能量虹吸：消耗 5 點意志力，以一個標準動作，角色對敏感範圍內不超過自己血統等級的目標發動本能力。雙方進行意志對抗，若角色勝出，則目標失去差值的意志力，若目標擁有通用能量池，則其可以自願選擇每損失 3 點通用能量池來減少 1 點意志力的損失。同時若你使目標每失去 5 點意志力（或者等額的通用能量）你可以選擇你敏感範圍內除你以外的一個目標的意志力回覆 1 點。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="完美進化"></div>

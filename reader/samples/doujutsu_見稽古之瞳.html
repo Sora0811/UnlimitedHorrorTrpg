@@ -123,31 +123,47 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">瞳術</div>
 <h1>見稽古之瞳</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">稱號等級</a></nav>
-<section id="s0" id="sec-3256780172167902029" class="block"><h2>稱號等級</h2><div class="levels">
+<section id="s0" id="sec-2099227901780686046" class="block"><h2>稱號等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">見稽古・明（D）</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="鷹視" data-level="D">
+<div class="tb" id="f-1-0" data-trait="鷹視" data-level="D">
 <div class="tb-name">鷹視<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你在攻擊檢定與防禦上分別獲得3DP洞察加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="鷹視"></div>
 
 </div>
-<div class="tb" data-trait="看破" data-level="D">
+<div class="tb" id="f-1-1" data-trait="看破" data-level="D">
 <div class="tb-name">看破<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你在感知相關檢定上獲得1個附加成功。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="看破"></div>
 
 </div>
-<div class="tb" data-trait="洞察" data-level="D">
+<div class="tb" id="f-1-2" data-trait="洞察" data-level="D">
 <div class="tb-name">洞察</div>
 <div class="tb-text"><p>你在調查相關檢定上獲得3DP洞察加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="洞察"></div>
@@ -162,19 +178,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="lv-label">見稽古・曉（C）</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-鷹視" data-level="C">
+<div class="tb" id="f-1-3" data-trait="提升-鷹視" data-level="C">
 <div class="tb-name">提升-鷹視</div>
 <div class="tb-text"><p>你在攻擊檢定和防禦上再分別獲得3點洞察加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升-鷹視"></div>
 
 </div>
-<div class="tb" data-trait="洞察" data-level="C">
+<div class="tb" id="f-1-4" data-trait="洞察" data-level="C">
 <div class="tb-name">洞察<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你以一個標準動作，消耗1點意志力，觀察一個目標，進行一個感知+調查（偵查）的檢定，然後當你攻擊該目標時，你獲得相當於你檢定成功數的修行加值，持續一個場景，你同一時間只能觀察一個目標。同時根據成功數，你得知該目標對應的信息，具體如下表：</p><p>成功數 效果</p><p>3</p><p>得知對方慣用的武器類別。</p><p>5</p><p>得知對方所有生理技能值的具體數值。</p><p>8</p><p>得知對方曾被你親眼目睹過的一項技藝的大致效果。</p><p>12</p><p>得知對方曾被你親眼目睹過的一項技藝的數值構成（如關鍵屬性、加值類型等）。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="洞察"></div>
 
 </div>
-<div class="tb" data-trait="提升-看破" data-level="C">
+<div class="tb" id="f-1-5" data-trait="提升-看破" data-level="C">
 <div class="tb-name">提升-看破</div>
 <div class="tb-text"><p>你在感知相關檢定上再獲得2個附加成功。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升-看破"></div>
@@ -189,19 +205,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="lv-label">見稽古・悟（B）</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-鷹視" data-level="B">
+<div class="tb" id="f-1-6" data-trait="提升-鷹視" data-level="B">
 <div class="tb-name">提升-鷹視</div>
 <div class="tb-text"><p>你在攻擊檢定和防禦上再分別獲得6DP洞察加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-鷹視"></div>
 
 </div>
-<div class="tb" data-trait="提升-看破" data-level="B">
+<div class="tb" id="f-1-7" data-trait="提升-看破" data-level="B">
 <div class="tb-name">提升-看破</div>
 <div class="tb-text"><p>你在感知相關檢定上再獲得4個附加成功。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-看破"></div>
 
 </div>
-<div class="tb" data-trait="記憶" data-level="B">
+<div class="tb" id="f-1-8" data-trait="記憶" data-level="B">
 <div class="tb-name">記憶<span class="rank">三特性</span></div>
 <div class="tb-text"><p>當你親眼目睹任何單位施展了任意一項能力（包括但不限於血統、稱號技能樹下的技能、魔導書下的法術等）後，你可以一個反射或迅捷動作進行一次感知+調查（偵查）檢定來“看穿”對方的招式，DC爲對方該技能支線等級的五倍（D1C3B5……無支線招式視爲0.5級），向上取整。</p><p>在看穿成功的情況下，你可以立即複製該能力，但此能力只能複製支線等級不超過本瞳術等級的能力。之後在本場景中，你可以施展你複製過來的能力，同時你必須滿足使用條件（即必須擁有推動那種招式或技能的同類型能量，以及滿足技能使用前提。比如在沒有選擇七夜血脈時，你不能複製七夜體術；不是血族則無法複製血族異能；在沒有劍修C級時，也不能複製“紅塵一步終”的劍招，如果是法術，必須完整看到對方施法的全過程，並且自己也擁有相同等級的、對應的施法者職能，並且你習得的法術無論對方是否升階和研發，你只能獲得最初版本，同時你也無法複製有使用次數限制的能力。</p><p>你可以隨時遵循自學技能規則，自學被你“看穿”的能力，但在以此法自學能力時，你只能自學支線等級不超過你見稽古之瞳等級的能力，這項能力必須是能主動開啓的技能，不能是被動能力。同時你必須滿足使用條件，即便已經切換場景你也能隨時花費相應的經驗進行自學。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="記憶"></div>
@@ -216,19 +232,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="lv-label">見稽古・破（A）</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="明晰" data-level="A">
+<div class="tb" id="f-1-9" data-trait="明晰" data-level="A">
 <div class="tb-name">明晰</div>
 <div class="tb-text"><p>你從“鷹眼”特性中獲得的洞察加值再提升12點。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="明晰"></div>
 
 </div>
-<div class="tb" data-trait="提升-記憶" data-level="A">
+<div class="tb" id="f-1-10" data-trait="提升-記憶" data-level="A">
 <div class="tb-name">提升-記憶<span class="rank">三特性</span></div>
 <div class="tb-text"><p>現在針對你能夠親眼目睹的單位，你可以每輪消耗一個標準動作進行一次感知+調查（推演）的延長檢定，當成功數達到60個時，你可以“看穿”對方，得知對方所有A級或以下的主動和被動能力的具體效果，並且你現在可以複製和自學被你“看穿”的被動能力，但在自學時你仍需滿足其使用條件並遵循自學技能規則。</p><p>（複製被動能力包括純被動的能力，以及持續時間爲永久的能力，若該能力需要啓動，則你依然需要啓動，對於無需啓動的能力，則你直接獲得該效果）</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-記憶"></div>
 
 </div>
-<div class="tb" data-trait="提升-看破" data-level="A">
+<div class="tb" id="f-1-11" data-trait="提升-看破" data-level="A">
 <div class="tb-name">提升-看破</div>
 <div class="tb-text"><p>你在感知相關檢定上再獲得8個附加成功。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-看破"></div>

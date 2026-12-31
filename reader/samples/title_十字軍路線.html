@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>十字軍路線</h1>
 <div class="meta"><span><b>前提</b>當你以劍士路線升級後，你選擇以下十字軍訓練或者騎士訓練，一旦選擇不可更改，其決定你後續的升級路線</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">附屬</a> <a href="#s3">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">十字軍訓練</span>
@@ -137,13 +153,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓十字軍技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="動物夥伴" data-level="B">
+<div class="tb" id="f-1-0" data-trait="動物夥伴" data-level="B">
 <div class="tb-name">動物夥伴<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得神賜坐騎。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="動物夥伴"></div>
 
 </div>
-<div class="tb" data-trait="騎士修行" data-level="B">
+<div class="tb" id="f-1-1" data-trait="騎士修行" data-level="B">
 <div class="tb-name">騎士修行<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>十字軍的生命值上限、意志上限提升相當於十字軍稱號等級與傳奇感知之和的數值。同時，十字軍開啓魔力池並獲得相當於稱號等級 -1 的施法者等級，你可以學習和使用通用魔法。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="騎士修行"></div>
@@ -158,19 +174,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓聖殿騎士技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="神威聖音" data-level="A">
+<div class="tb" id="f-1-2" data-trait="神威聖音" data-level="A">
 <div class="tb-name">神威聖音<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>聖殿騎士以信仰和威權聞名，與聖殿騎士爲敵即與神爲敵，這使聖殿騎士在面對對手時如同獲得神力加持一般以聖言喝止對手，以武勇加速對手的潰敗。聖殿騎士發動攻擊時，受到攻擊的對手防禦上受到相當於聖殿騎士風度的士氣減值；聖殿騎士受到攻擊時，攻擊聖殿騎士的對手在攻擊上受到相當於聖殿騎士感知的士氣減值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="神威聖音"></div>
 
 </div>
-<div class="tb" data-trait="聖盾" data-level="A">
+<div class="tb" id="f-1-3" data-trait="聖盾" data-level="A">
 <div class="tb-name">聖盾</div>
 <div class="tb-text"><p>聖殿騎士持有的具有【格擋】特性的武器，其武器傷害提升相當於傳奇感知的數值，並且在相關判定上視爲體積比原本高等量的數值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="聖盾"></div>
 
 </div>
-<div class="tb" data-trait="自動防禦" data-level="A">
+<div class="tb" id="f-1-4" data-trait="自動防禦" data-level="A">
 <div class="tb-name">自動防禦</div>
 <div class="tb-text"><p>當十字軍處於騎乘狀態，並持有具備【格擋】的武器時，十字軍始終視爲處於白刃格擋狀態，並且其格擋防禦值作爲掩蔽加值來加到坐騎的防禦和反射檢定中。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="自動防禦"></div>
@@ -180,28 +196,28 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s2" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>神賜坐騎<span class="rank">生成</span><span class="ref">p7</span></h3><div class="ftext"><p>動物夥伴：你獲得神賜坐騎。</p></div></article>
+<article class="feature" id="a-2-0"><h3>神賜坐騎<span class="rank">生成</span><span class="ref">p7</span></h3><div class="ftext"><p>動物夥伴：你獲得神賜坐騎。</p></div></article>
 </div></section>
 <section id="s3" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>盾擊<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>當十字軍處於騎乘狀態時，其使用具備【格擋】特性的武器發動攻擊時，獲得相當於武器體積的 DP 增強加值</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>反射盾<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點鬥氣或魔力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身與坐騎</span><span><b>持續</b>一個場景</span></div>
 <div class="effect"><p>當十字軍處於騎乘狀態，並持有具備【格擋】特性的武器時，以一個標準動作消耗 3 點魔力或鬥氣</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-2" data-branch="">
 <h4>聖十字攻擊<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>全回合動作</span><span><b>消耗</b>3 點鬥氣或魔力</span><span><b>射程</b>接觸範圍</span><span><b>範圍</b>無</span><span><b>目標</b>單體</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>十字軍用手中的武器畫出十字型攻擊，這視爲兩次獨立的攻擊</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-3" data-branch="">
 <h4>犧牲<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魔力</span><span><b>射程</b>接觸範圍</span><span><b>範圍</b>無</span><span><b>目標</b>單體</span><span><b>持續</b>一個場景</span></div>
 <div class="effect"><p>以一個標準動作，消耗 3 點魔力，十字軍可以與一個自願生物建立生命鏈接</p></div>
@@ -209,22 +225,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-4" data-branch="">
 <h4>捨命攻擊<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>5 點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>1 輪</span></div>
 <p>聖殿十字軍可以進入舍棄防禦的決死戰鬥模式。</p><div class="effect"><p>你可以宣佈進入死鬥模式，然後你在防禦上設定一個無名減值</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-5" data-branch="">
 <h4>連鎖盾擊<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>全回合動作</span><span><b>消耗</b>5 點魔力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>聖殿十字軍可以以一件具有【格擋】特性的武器向一個目標連續發動三次普通近戰白刃攻擊</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-6" data-branch="">
 <h4>長矛急速<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>5 點鬥氣</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>當你使用擁有【長柄武器】特性的武器攻擊結束時，你可以立即再進行一次完全相同的攻擊</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-7" data-branch="">
 <h4>聖十字審判<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>全回合動作</span><span><b>消耗</b>3 點鬥氣與 3 點魔力</span><span><b>射程</b>以自身爲中心</span><span><b>範圍</b>見下</span><span><b>目標</b>範圍所有單位，包括自己</span><span><b>持續</b>立即</span></div>
 <p>十字軍將混合了自身聖血，神力和氣的武器駐入大地，浮現十字聖痕，燒灼神敵，驅除邪祟。</p><div class="effect"><p>以十字軍自身爲中心，造成兩個互相垂直的矩形區域，矩形長爲十字軍或其坐騎體積的兩倍</p></div>

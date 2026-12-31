@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>黑印騎士</h1>
@@ -130,19 +146,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">墮氣</a> <a href="#s1">主體等級</a> <a href="#s3">黑印騎士技能</a> <a href="#s4">魔魂</a> <a href="#s5">魔魂</a> <a href="#s6">神翎</a> <a href="#s7">神翎強化（軍力／攻擊／防禦）</a> <a href="#s8">協力技</a> <a href="#s9">協力技</a> <a href="#s10">附體技</a> <a href="#s11">附體技</a> <a href="#s12">聖咎之劍</a></nav>
 <section id="s0" class="block"><h2>墮氣</h2><div class="prose"><p>墮氣是來自墮界的憤恨力量，與來自地獄的怨念相當，不但會侵蝕使用者的肉體，也同樣侵蝕使用者的神經，只有抱持者足夠覺悟的人才能使用這種能量。</p><p>墮氣無處不在，只要是存在死亡的世界就充盈着墮氣，區別只是能夠動用的多少而已。</p><p>墮氣不被視作是一個能量池。</p><p>墮氣池沒有上限，但人物單次行動中能使用的墮氣值不能超過人物決心上的自動成功數 +1 ，超過的部分每點墮氣會反噬而造成 1 點不可吸收減免的嚴重傷害，上限是此值的兩倍。</p><p>人物在一輪中能使用的墮氣值不超過人物決心和風度上自動成功數之和 +1 ，超過的部分每點墮氣會反噬而造成 1 點不可吸收減免的嚴重傷害，上限是人物的決心值。</p><p>以上三項傷害疊加，例如你一次行動中超限動用了 1 點墮氣，如果這同時超過了你一輪中的使用上限，你一共承受 2 點不可吸收減免的嚴重傷害。</p><p>墮氣的基本用法是可以將墮氣附在近戰攻擊中，以自由動作支付墮氣，每點墮氣可以在一輪中攻擊上獲得 +1DP 來自腐蝕能量的能量加值，以及 +1 破甲，並忽略物品 1 點硬度，此時武器的上會附有蒼白的火焰。</p></div></section>
-<section id="s1" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="墮界聖印" data-level="D">
+<div class="tb" id="f-2-0" data-trait="墮界聖印" data-level="D">
 <div class="tb-name">墮界聖印<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>接受了墮界聖印的黑印騎士，作爲墮氣這種黑暗力量的操縱者，無論本人想法如何，在效果判定上均被視爲黑暗生物。但黑印騎士可以借這種力量看到靈體，也能和徘徊的怨念對話（怨念並不像靈體具有實形）。黑印騎士永久獲得靈視能力從而能看見靈體，並且能和死去不超過 1 天的生物所留下的怨念對話。這種對話受使用語言和智能的限制，只有智能生物纔會留下怨念（至少要有自己的通用規範語言），但也未必所有智慧生物死去時都會留下怨念（儘管大多數會），怨念擁有的記憶直到他死之前，態度和性格也與生前一致，通常被你殺死的生物都會怨恨你，但你也可能可以用通常的交涉方式從怨念的記憶中獲得一些情報。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="墮界聖印"></div>
 
 </div>
-<div class="tb" data-trait="死之風" data-level="D">
+<div class="tb" id="f-2-1" data-trait="死之風" data-level="D">
 <div class="tb-name">死之風</div>
 <div class="tb-text"><p>墮氣的操縱者對於死亡極度敏感，如果在你的感知 *100 米範圍內有智慧生物死亡而產生怨念，你可以立刻得知怨念的具體位置。墮氣的操縱者也能夠平息死者的怨念，通常會留下怨念表示死者有放心不下的事，如果你能以合適的手段了結死者的怨念（由 ST 判斷），死者會願意與你分享其生前智慧，而令你獲得一定的 XP 數，這通常視死者生前的能力和經歷而定，但至少會有 1 點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="死之風"></div>
@@ -155,13 +171,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="魔魂召喚" data-level="C">
+<div class="tb" id="f-2-2" data-trait="魔魂召喚" data-level="C">
 <div class="tb-name">魔魂召喚</div>
 <div class="tb-text"><p>魔魂是怨念的聚集核心，作爲操縱墮氣的黑印騎士有將其具現的能力，它們與其說是生物，不如說是能活動的武器，與無心智無異，在這一階段，你可以喚起罪惡和敵意這兩種魔魂，並獲得了購買高階魔魂的權利（褻瀆和瑕疵都是 D+1000 ，傲慢和憎恨都是 C+2000 ），召喚魔魂是一個標準動作，維持魔魂的存在是一個迅捷動作，向魔魂下令是一個移動動作，每當你的稱號提升1級，則所有上述動作下降1級，最低自由動作。召喚魔魂需要支付一定的墮氣，維持其存在也需要支付等量墮氣，每個魔魂獨立計算，你可以在一次召喚魔魂中召喚直到上限數的全部魔魂，也可以在一次對全部魔魂下令（下令內容可以不同），但每個魔魂每輪只能被下令一次，你現在的魔魂上限數爲風度附加成功+決心附加成功，魔魂能離開你的最大距離是你的風度值 *10 米。</p><p>魔魂的具體描述見黑印騎士技能――魔魂</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="魔魂召喚"></div>
 
 </div>
-<div class="tb" data-trait="戰術優勢" data-level="C">
+<div class="tb" id="f-2-3" data-trait="戰術優勢" data-level="C">
 <div class="tb-name">戰術優勢</div>
 <div class="tb-text"><p>身爲一人的軍團，黑印騎士必須獨自負責戰略戰術的制訂和戰陣的指揮，對於小範圍戰鬥的操縱得心應手。</p><p>任何 10 米 +1 米 / 持用者風度之內被黑印騎士認爲是友方的目標，包括黑印騎士自己可以在攻擊，防禦，對抗判定上獲得 +2DP 士氣加值，黑印騎士在風度上每有一個自動成功，這個加值就會提升 1 點，雖然通常無心智的生物不會受士氣加值影響，但作爲可以和怨念溝通的黑印騎士而言，他自己召喚出的魔兵和魔魂能享受到這一加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="戰術優勢"></div>
@@ -174,13 +190,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">B+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="魔兵集團" data-level="B">
+<div class="tb" id="f-2-4" data-trait="魔兵集團" data-level="B">
 <div class="tb-name">魔兵集團</div>
 <div class="tb-text"><p>通過手上的墮界聖印，你可以呼喚墮界的怨靈化爲魔兵爲你作戰。</p><p>以一個標準動作支付 3 點墮氣和 1 點意志，你可以投決心 + 風度 + 表達，每一個成功都可以使你身邊出現一個魔兵集團，每組魔兵集團有 1D10+10 名魔兵，當這些魔兵的數量超過100時，可以單獨組成一個魔兵集團，該集團擁有集羣特性，魔兵的外形類似螳螂，有着金屬色的光澤，下身四條後肢移動，上身兩條前肢如劍般鋒利。這些魔兵完全服從你的指揮，視爲身體屬性10+你風度的附加成功，相關戰鬥技能5+你決心的附加成功，免疫一切恐懼、魅惑、暗示、操縱和脅迫效果。魔兵可以進行近戰攻擊，武器傷害視爲6L，具有破甲 4 和破魔 4 的【魔法】【幽冥】武器，也可以用口中射出的能量彈進行遠程攻擊，射程10 0 米，同樣武器傷害爲4 L ，具有 8 點高速優勢的能量武器，若你在任何對抗恐懼的檢定中失敗，他們的行動就會承受 -4 減值；若你在能力維持期間失敗兩次，或者在 10 分鐘裏沒有發生任何戰鬥，他們就會立刻消失。</p><p>維持此能力是一個迅捷動作，並且每輪消耗 1 點墮氣，還佔用你的一隻手，那隻手無法持物也無法用於需要肢體的能力。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="魔兵集團"></div>
 
 </div>
-<div class="tb" data-trait="軍團戰陣" data-level="B">
+<div class="tb" id="f-2-5" data-trait="軍團戰陣" data-level="B">
 <div class="tb-name">軍團戰陣</div>
 <div class="tb-text"><p>能夠召喚魔兵集團的黑印騎士擁有將戰術優勢擴大爲戰略優勢的能力，能夠獲得戰術優勢的範圍現在擴展到你視線範圍之內，並且你在決心上每有一個自動成功，也能提升2點加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="軍團戰陣"></div>
@@ -192,12 +208,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <section id="s3" class="block"><h2>黑印騎士技能</h2><div class="prose"><p>神翎 / 魔魂 / 戰陣</p></div></section>
 <section id="s4" class="block"><h2>魔魂</h2><div class="prose"><p>魔魂只有描述，消耗，速度，攻擊，防禦，體積，生命值，以及特殊動作等項，其中防禦不只對單體攻擊使用，爲了對抗傷害或狀態而做出的反射或意志或強韌判定等等都使用防禦值來擲骰，生命值如同構裝類只有一條生命值而不像通常生物有三條，特殊動作中雖然各魔魂都有獨有動作，但也有以下幾條通用動作。</p><p>通用命令</p><p>攻擊：魔魂進行一次移動，上限是其速度值，然後進行一次攻擊，見其攻擊屬性。</p><p>守護：魔魂進行一次移動，上限是其速度值，然後爲與其相鄰的生物提供掩蔽防禦，相當於魔魂的體積。</p><p>佈陣：魔魂進行一次移動，上限是其速度值的兩倍。</p></div></section>
 <section id="s5" class="block"><h2>魔魂</h2><div class="features">
-<article class="feature"><h3>魔魂――罪惡<span class="rank">生成</span><span class="ref">p30–p39</span></h3><div class="ftext"><p>描述：罪惡有着人型的外表，藍色的皮膚，頭戴罩面，身穿皮甲，手持長劍，漂浮在空中，其實其罩面下空無一物。</p><p>消耗：1</p><p>速度：15 米飛行（完美）</p><p>攻擊：近戰攻擊， 16DP+2 自動， 3 點破甲，具有 [ 魔法 ] 特性，造成嚴重揮砍傷害</p><p>防禦：8+1 自動（受單體攻擊時視做 6 閃避 2 盔甲）</p><p>體積：5</p><p>生命值：10</p><p>特殊動作</p><p>墮落：罪惡針對同一個生物攻擊時，每次都會獲得 +1DP 加值。</p></div></article>
-<article class="feature"><h3>魔魂――敵意<span class="rank">生成</span><span class="ref">p40–p49</span></h3><div class="ftext"><p>描述：敵意看起來像一種爬蟲類生物，有着鱗片狀的皮膚，用雙爪握着巨型弓弩，腰椎以下被紫色火焰包圍，沒有下肢，同樣具有飛行能力</p><p>消耗：1</p><p>速度：15 米飛行（完美）</p><p>攻擊：遠程攻擊， 50 米射程上限， 16DP+2 自動， 3 點高速優勢，具有魔法特性，造成嚴重穿刺傷害</p><p>防禦：6 （受單體攻擊時視做 4 閃避 1 體積 1 天防）</p><p>體積：4</p><p>生命值：6</p><p>特殊動作</p><p>誓仇：通過一次下令，敵意可以進入狙擊模式，敵意在狙擊模式下射程上限提升 10 倍，移動速度與防禦歸 0 ，攻擊上獲得 +1 自動和 +3 破甲，解除狙擊模式需要再次下令。</p></div></article>
-<article class="feature"><h3>魔魂――褻瀆<span class="rank">生成</span><span class="ref">p50–p60</span></h3><div class="ftext"><p>描述：褻瀆的外形是灰白色的羽蛇，身上揹着血紅色的團狀物體，頂端有尖刺。</p><p>消耗：2</p><p>速度：20 米飛行（完美）</p><p>攻擊：投擲爆彈， 30 米射程上限， 10DP+1 自動對地點投擲攻擊， 1 成功即可命中變爲爆炸，範圍傷害 7L ，半徑 10 米，具備魔法性質，擲出炸彈後的下一輪無法再投擲，再下一輪會長出來。</p><p>防禦：4 （受單體攻擊時視做 3 閃避 1 天防）</p><p>體積：5</p><p>生命值：2 （揹負的爆彈體積較大）</p><p>特殊動作</p><p>毀滅：褻瀆被殺死時將在原地爆炸。</p><p>災厄：通過一次下令，褻瀆可以俯衝移動至多 40 米並發動 12DP 的接觸攻擊，若接觸攻擊命中，被直接命中的目標無法迴避爆炸傷害，即使接觸攻擊未命中，褻瀆也會在目標位置爆炸。</p></div></article>
-<article class="feature"><h3>魔魂――瑕疵<span class="rank">生成</span><span class="ref">p61–p70</span></h3><div class="ftext"><p>描述：瑕疵的外形蛇首人身，身形精瘦但雙臂肌肉發達，雙足爲紫色火焰包裹，雙手爲長鐵爪。</p><p>消耗：2</p><p>速度：30 米</p><p>攻擊：近戰攻擊， 19DP+3 自動， 3 點破魔，具有 [ 魔法 ] ， [ 黑暗 ] 特性，造成嚴重揮砍及穿刺傷害</p><p>防禦：8+1 自動（受單體攻擊時視做 6 閃避 2 天防）</p><p>體積：5</p><p>生命值：9</p><p>特殊動作</p><p>玷污：通過一次下令，瑕疵可以對相鄰的對手發動兩次近戰攻擊。</p></div></article>
-<article class="feature"><h3>魔魂――傲慢<span class="rank">生成</span><span class="ref">p71–p81</span></h3><div class="ftext"><p>描述：傲慢的外形與黃蜂相似，不同的是翅膀的部分變爲了兩對手臂以及尾刺部位被藍色的火焰包裹，並且全身覆滿了堅實的鱗片。</p><p>消耗：3</p><p>速度：30 米飛行（完美）</p><p>攻擊：近戰攻擊， 11DP+2 自動，具有 [ 魔法 ] ， [ 黑暗 ] 特性，造成衝擊鈍擊傷害（拳擊）</p><p>防禦：24+4 自動（受單體攻擊時視做 6 閃避 12 天防 6 力場）， 3 點全傷害吸收</p><p>體積：5</p><p>生命值：25</p><p>特殊動作</p><p>藐視：被傲慢攻擊命中並至少受到 1 點傷害的生物必須通過一個意志判定，相當於所受傷害數，否則下一輪必須攻擊傲慢，對於無心智的生物自動成功。</p><p>狂傲：傲慢擁有墮氣構成的防禦牆，這給他的防禦提供了 +6 力場加值以及 3 點全傷害吸收（已算入防禦中），並且若對手的近戰攻擊沒有對傲慢造成任何傷害，傲慢可以用他的防禦 DP 和自動成功作爲攻擊立即發動一次反擊。</p></div></article>
-<article class="feature"><h3>魔魂――憎恨<span class="rank">生成</span><span class="ref">p82–p91</span></h3><div class="ftext"><p>描述：憎恨的外形是極爲高大強壯的人類，它的頭上沒有臉，如岩石般隆起的肌肉預示了它巨大的力量。</p><p>消耗：3</p><p>速度：20 米</p><p>攻擊：近戰攻擊， 24DP+4 自動， 3 點破甲， 3 點破魔，具有 [ 魔法 ] ， [ 黑暗 ] ， [ 幽冥 ] ， [ 暈眩 ] 特性，造成鈍擊傷害</p><p>防禦：11+2 自動（受單體攻擊時視做 6 閃避 5 天防）</p><p>體積：6</p><p>生命值：21</p><p>特殊動作</p><p>泄憤：憎恨的攻擊命中時可以以自由動作，使用其攻擊 DP 和自動成功追加衝撞，這次衝撞可以將憎恨攻擊中造成的傷害作爲額外自動成功，並且同時造成擊退和擊倒效果。</p></div></article>
+<article class="feature" id="a-5-0"><h3>魔魂――罪惡<span class="rank">生成</span><span class="ref">p30–p39</span></h3><div class="ftext"><p>描述：罪惡有着人型的外表，藍色的皮膚，頭戴罩面，身穿皮甲，手持長劍，漂浮在空中，其實其罩面下空無一物。</p><p>消耗：1</p><p>速度：15 米飛行（完美）</p><p>攻擊：近戰攻擊， 16DP+2 自動， 3 點破甲，具有 [ 魔法 ] 特性，造成嚴重揮砍傷害</p><p>防禦：8+1 自動（受單體攻擊時視做 6 閃避 2 盔甲）</p><p>體積：5</p><p>生命值：10</p><p>特殊動作</p><p>墮落：罪惡針對同一個生物攻擊時，每次都會獲得 +1DP 加值。</p></div></article>
+<article class="feature" id="a-5-1"><h3>魔魂――敵意<span class="rank">生成</span><span class="ref">p40–p49</span></h3><div class="ftext"><p>描述：敵意看起來像一種爬蟲類生物，有着鱗片狀的皮膚，用雙爪握着巨型弓弩，腰椎以下被紫色火焰包圍，沒有下肢，同樣具有飛行能力</p><p>消耗：1</p><p>速度：15 米飛行（完美）</p><p>攻擊：遠程攻擊， 50 米射程上限， 16DP+2 自動， 3 點高速優勢，具有魔法特性，造成嚴重穿刺傷害</p><p>防禦：6 （受單體攻擊時視做 4 閃避 1 體積 1 天防）</p><p>體積：4</p><p>生命值：6</p><p>特殊動作</p><p>誓仇：通過一次下令，敵意可以進入狙擊模式，敵意在狙擊模式下射程上限提升 10 倍，移動速度與防禦歸 0 ，攻擊上獲得 +1 自動和 +3 破甲，解除狙擊模式需要再次下令。</p></div></article>
+<article class="feature" id="a-5-2"><h3>魔魂――褻瀆<span class="rank">生成</span><span class="ref">p50–p60</span></h3><div class="ftext"><p>描述：褻瀆的外形是灰白色的羽蛇，身上揹着血紅色的團狀物體，頂端有尖刺。</p><p>消耗：2</p><p>速度：20 米飛行（完美）</p><p>攻擊：投擲爆彈， 30 米射程上限， 10DP+1 自動對地點投擲攻擊， 1 成功即可命中變爲爆炸，範圍傷害 7L ，半徑 10 米，具備魔法性質，擲出炸彈後的下一輪無法再投擲，再下一輪會長出來。</p><p>防禦：4 （受單體攻擊時視做 3 閃避 1 天防）</p><p>體積：5</p><p>生命值：2 （揹負的爆彈體積較大）</p><p>特殊動作</p><p>毀滅：褻瀆被殺死時將在原地爆炸。</p><p>災厄：通過一次下令，褻瀆可以俯衝移動至多 40 米並發動 12DP 的接觸攻擊，若接觸攻擊命中，被直接命中的目標無法迴避爆炸傷害，即使接觸攻擊未命中，褻瀆也會在目標位置爆炸。</p></div></article>
+<article class="feature" id="a-5-3"><h3>魔魂――瑕疵<span class="rank">生成</span><span class="ref">p61–p70</span></h3><div class="ftext"><p>描述：瑕疵的外形蛇首人身，身形精瘦但雙臂肌肉發達，雙足爲紫色火焰包裹，雙手爲長鐵爪。</p><p>消耗：2</p><p>速度：30 米</p><p>攻擊：近戰攻擊， 19DP+3 自動， 3 點破魔，具有 [ 魔法 ] ， [ 黑暗 ] 特性，造成嚴重揮砍及穿刺傷害</p><p>防禦：8+1 自動（受單體攻擊時視做 6 閃避 2 天防）</p><p>體積：5</p><p>生命值：9</p><p>特殊動作</p><p>玷污：通過一次下令，瑕疵可以對相鄰的對手發動兩次近戰攻擊。</p></div></article>
+<article class="feature" id="a-5-4"><h3>魔魂――傲慢<span class="rank">生成</span><span class="ref">p71–p81</span></h3><div class="ftext"><p>描述：傲慢的外形與黃蜂相似，不同的是翅膀的部分變爲了兩對手臂以及尾刺部位被藍色的火焰包裹，並且全身覆滿了堅實的鱗片。</p><p>消耗：3</p><p>速度：30 米飛行（完美）</p><p>攻擊：近戰攻擊， 11DP+2 自動，具有 [ 魔法 ] ， [ 黑暗 ] 特性，造成衝擊鈍擊傷害（拳擊）</p><p>防禦：24+4 自動（受單體攻擊時視做 6 閃避 12 天防 6 力場）， 3 點全傷害吸收</p><p>體積：5</p><p>生命值：25</p><p>特殊動作</p><p>藐視：被傲慢攻擊命中並至少受到 1 點傷害的生物必須通過一個意志判定，相當於所受傷害數，否則下一輪必須攻擊傲慢，對於無心智的生物自動成功。</p><p>狂傲：傲慢擁有墮氣構成的防禦牆，這給他的防禦提供了 +6 力場加值以及 3 點全傷害吸收（已算入防禦中），並且若對手的近戰攻擊沒有對傲慢造成任何傷害，傲慢可以用他的防禦 DP 和自動成功作爲攻擊立即發動一次反擊。</p></div></article>
+<article class="feature" id="a-5-5"><h3>魔魂――憎恨<span class="rank">生成</span><span class="ref">p82–p91</span></h3><div class="ftext"><p>描述：憎恨的外形是極爲高大強壯的人類，它的頭上沒有臉，如岩石般隆起的肌肉預示了它巨大的力量。</p><p>消耗：3</p><p>速度：20 米</p><p>攻擊：近戰攻擊， 24DP+4 自動， 3 點破甲， 3 點破魔，具有 [ 魔法 ] ， [ 黑暗 ] ， [ 幽冥 ] ， [ 暈眩 ] 特性，造成鈍擊傷害</p><p>防禦：11+2 自動（受單體攻擊時視做 6 閃避 5 天防）</p><p>體積：6</p><p>生命值：21</p><p>特殊動作</p><p>泄憤：憎恨的攻擊命中時可以以自由動作，使用其攻擊 DP 和自動成功追加衝撞，這次衝撞可以將憎恨攻擊中造成的傷害作爲額外自動成功，並且同時造成擊退和擊倒效果。</p></div></article>
 </div></section>
 <section id="s6" class="block"><h2>神翎</h2><div class="prose"><p>神翎是魔魂的控制核心，也就是墮界聖印的核心部分，對它的強化可以使你對墮氣的控制更強，從而使魔魂獲得更強大的力量，神翎的強化必須在你獲得魔魂後才能逐級購買。</p><p>軍力：軍力分爲三個等級，它加強黑印騎士對墮氣的控制力</p></div></section>
 <section id="s7" class="block"><h2>神翎強化（軍力／攻擊／防禦）</h2><div class="tablewrap"><table><thead><tr>
@@ -218,33 +234,33 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">協力技</h3>
 <div class="skill-lv">一級</div>
 <div class="skills">
-<article class="skill" data-branch="協力技">
+<article class="skill" id="k-9-0" data-branch="協力技">
 <h4>罪惡――屠戮<span class="price">D+1000</span></h4>
 <div class="effect"><p>消耗 1 點墮氣，你和與你合力的罪惡各自移動不超過你們各自速度的距離對同一個目標發動一次近戰攻擊，這兩次攻擊中一次造成的傷害，可以用於抵消另一次攻擊時目標總數相當於傷害數一半的傷害減免和防禦上的自動成功。</p></div>
 </article>
-<article class="skill" data-branch="協力技">
+<article class="skill" id="k-9-1" data-branch="協力技">
 <h4>敵意――針對<span class="price">D+1000</span></h4>
 <div class="effect"><p>消耗 1 點墮氣，你移動不超過你速度的距離對目標發動一次近戰攻擊，與此同時，與你合力的敵意立刻進入狙擊模式並對目標做出一次攻擊，敵意在其攻擊中無視目標相當於你造成傷害數的閃避防禦。</p></div>
 </article>
 </div>
 <div class="skill-lv">二級</div>
 <div class="skills">
-<article class="skill" data-branch="協力技">
+<article class="skill" id="k-9-2" data-branch="協力技">
 <h4>褻瀆――血腥<span class="price">DD+2000</span></h4>
 <div class="effect"><p>消耗 2 點墮氣，你將與你合力的褻瀆捲成一團作爲一件傷害 3L ，破甲 2 ，魔法特性的投擲穿刺武器丟向目標，褻瀆身上的尖刺首先會在撞上目標造成正常傷害，然後爆炸，若目標被投擲攻擊至少造成了 1 點傷害，則無法迴避褻瀆爆炸時產生的範圍傷害。</p></div>
 </article>
-<article class="skill" data-branch="協力技">
+<article class="skill" id="k-9-3" data-branch="協力技">
 <h4>瑕疵――印記<span class="price">DD+2000</span></h4>
 <div class="effect"><p>消耗 2 點墮氣，你對目標發動一次針對特定部位的攻擊，與你合力的瑕疵移動不超過其速度的距離對目標發動攻擊，這次攻擊若選擇攻擊同一特定部位，不但忽略減值，還可以獲得額外的 DP 加值，相當於你造成的傷害數。</p></div>
 </article>
 </div>
 <div class="skill-lv">三級</div>
 <div class="skills">
-<article class="skill" data-branch="協力技">
+<article class="skill" id="k-9-4" data-branch="協力技">
 <h4>傲慢――厄運<span class="price">C+3000</span></h4>
 <div class="effect"><p>消耗 3 點墮氣，你指定一個在你的魔魂最大距離範圍內的目標並進入準備動作，與你合力的傲慢立刻消失並出現在與該目標相鄰的位置，在你的下一輪行動開始之前，若你受到單體攻擊，傲慢將與你以傳送的形式互換位置，從而將攻擊目標轉向傲慢，與此同時，你可以對目標發動一次攻擊，目標對這次攻擊視爲措手不及。</p></div>
 </article>
-<article class="skill" data-branch="協力技">
+<article class="skill" id="k-9-5" data-branch="協力技">
 <h4>憎恨――兇暴<span class="price">C+3000</span></h4>
 <div class="effect"><p>消耗 3 點墮氣，與你合力的憎恨將你擲向目標並進行一次攻擊判定，至多 [30- 你的體積 ] 米，接着你藉着這個力量發動一次近戰攻擊，你的這次攻擊視爲衝鋒，並且這次衝鋒能獲得的加值不受基本防禦和力量限制，還獲得額外的加值，相當於憎恨攻擊判定的成功數。</p></div>
 </article>
@@ -257,33 +273,33 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">附體技</h3>
 <div class="skill-lv">一級</div>
 <div class="skills">
-<article class="skill" data-branch="附體技">
+<article class="skill" id="k-11-0" data-branch="附體技">
 <h4>罪惡――墮印<span class="price">D+1000</span></h4>
 <div class="effect"><p>當你身上附有罪惡時，你獲得罪惡的墮落特性，但能獲得加值的包括你和你所有的魔魂與魔兵。</p></div>
 </article>
-<article class="skill" data-branch="附體技">
+<article class="skill" id="k-11-1" data-branch="附體技">
 <h4>敵意――連坐<span class="price">D+1000</span></h4>
 <div class="effect"><p>當你身上附有敵意時，每輪一次，你可以消耗 1 點墮氣，以一個自由動作射出（或收回，但一輪只有一次）一道怨念之索，使用你的敏捷 + 運動來接觸 100 米內的目標，正向收回時可以選擇對目標拉扯（相當於反向的衝撞），摔絆或繳械（如同試圖擊落武器，若對方對抗失敗，你可以直接將被擊落的武器收回手上），以你的決心代替力量作爲怨念索的拉扯，摔絆或繳械判定中的屬性。反向收回時你可以因此到達目標的相鄰位置，怨念索對物體也可以做同樣的用途。</p></div>
 </article>
 </div>
 <div class="skill-lv">二級</div>
 <div class="skills">
-<article class="skill" data-branch="附體技">
+<article class="skill" id="k-11-2" data-branch="附體技">
 <h4>褻瀆――崩潰<span class="price">DD+2000</span></h4>
 <div class="effect"><p>當你身上附有褻瀆時，你的近戰攻擊上獲得額外的來自火焰能量的自動成功，相當於褻瀆造成的範圍傷害的一半。</p></div>
 </article>
-<article class="skill" data-branch="附體技">
+<article class="skill" id="k-11-3" data-branch="附體技">
 <h4>瑕疵――擴散<span class="price">DD+2000</span></h4>
 <div class="effect"><p>當你身上附有瑕疵時，你的移動速度獲得 30 米提升，並可以在移動後留下殘影，若你移動之後最終停留在你移動路徑上的某個位置，直到下一輪你的行動開始爲止，所有針對你的單體攻擊都有 20% 幾率失手，這視爲一個同等級影響視覺的幻術效果。</p></div>
 </article>
 </div>
 <div class="skill-lv">三級</div>
 <div class="skills">
-<article class="skill" data-branch="附體技">
+<article class="skill" id="k-11-4" data-branch="附體技">
 <h4>傲慢――至尊<span class="price">C+3000</span></h4>
 <div class="effect"><p>當你身上附有傲慢時，你獲得 +6 力場防禦， +2 來自力場的防禦附加成功，以及 3 點全傷害吸收。</p></div>
 </article>
-<article class="skill" data-branch="附體技">
+<article class="skill" id="k-11-5" data-branch="附體技">
 <h4>憎恨――怒火<span class="price">C+3000</span></h4>
 <div class="effect"><p>當你身上附有憎恨時，你獲得 +3 力量， +3 體質， -2 沉着， -2 風度， -2 操縱，你的武器傷害提升 1 ，破甲和破魔各提升 2.</p></div>
 </article>
@@ -291,7 +307,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 </section>
 <section id="s12" class="block"><h2>聖咎之劍</h2><div class="features">
-<article class="feature"><h3>聖咎之劍<span class="rank">裝備</span><span class="ref">p120–p134</span></h3><div class="ftext"><p>價格：C+2000</p><p>分類：概念武裝，特殊附魔，材質附魔</p><p>前提：黑印騎士的專有武器，持有者必須擁有黑印騎士稱號。</p><p>描述：聖咎之劍發揮效果時，對應的武器變爲銀白色，聖咎之劍並非一把特定武器，而是聖法廳教皇授予的概念：以聖罪之名赦免持有者所犯的罪孽，原諒其奪取他人性命的行爲，允許此劍的持有者自由裁定他人的罪與非罪。</p><p>加持武裝：聖咎之劍必須加持在某一物品時，才能發揮其效果，讓該物品獲得對應的效果。</p><p>刀劍限定：聖咎之劍的概念只能加持於分類爲刀，彎刀，長刀或長劍，短劍，吐刺劍的武器上，若武器具有複數種形態，則只有在變爲刀或劍類武器時才能發揮效果。</p><p>救贖之道：聖咎之劍的持有者若是黑暗生物，則此劍概念生效期間（如果武器沒有失去並且是定形狀的武器的話，通常來說永久生效）不再被視爲黑暗生物。但是這並不代表其可以兌換光明生物相關的能力後不會爆體而亡，這只是可以讓其免收某些針對黑暗生物的能力而已，如【光明】特性。</p><p>基督教義：信仰導向爲基督教的目標能理解此劍的意義所在，若持有者沒有過分行爲，會認爲持有者是受到救贖對象，不會因其是黑暗生物或是殺死個別人類予以追究。</p><p>武器提升：聖咎之劍生效期間，被加持的武器獲得以下改變</p><p>武器基本屬性：武器傷害提升 4 點，破甲提升 3 點，破魔提升 3 點。</p><p>武器特殊屬性：【魔法】【光明】</p><p>無視黑暗：若被加持的武器擁有【黑暗】特性，則失去。</p><p>特殊材質：被加持的武器獲得【銀】特性。</p><p>神聖祝福：使用被加持的武器進行攻擊時，若成功命中，則額外造成 1 點神聖傷害。</p></div></article>
+<article class="feature" id="a-12-0"><h3>聖咎之劍<span class="rank">裝備</span><span class="ref">p120–p134</span></h3><div class="ftext"><p>價格：C+2000</p><p>分類：概念武裝，特殊附魔，材質附魔</p><p>前提：黑印騎士的專有武器，持有者必須擁有黑印騎士稱號。</p><p>描述：聖咎之劍發揮效果時，對應的武器變爲銀白色，聖咎之劍並非一把特定武器，而是聖法廳教皇授予的概念：以聖罪之名赦免持有者所犯的罪孽，原諒其奪取他人性命的行爲，允許此劍的持有者自由裁定他人的罪與非罪。</p><p>加持武裝：聖咎之劍必須加持在某一物品時，才能發揮其效果，讓該物品獲得對應的效果。</p><p>刀劍限定：聖咎之劍的概念只能加持於分類爲刀，彎刀，長刀或長劍，短劍，吐刺劍的武器上，若武器具有複數種形態，則只有在變爲刀或劍類武器時才能發揮效果。</p><p>救贖之道：聖咎之劍的持有者若是黑暗生物，則此劍概念生效期間（如果武器沒有失去並且是定形狀的武器的話，通常來說永久生效）不再被視爲黑暗生物。但是這並不代表其可以兌換光明生物相關的能力後不會爆體而亡，這只是可以讓其免收某些針對黑暗生物的能力而已，如【光明】特性。</p><p>基督教義：信仰導向爲基督教的目標能理解此劍的意義所在，若持有者沒有過分行爲，會認爲持有者是受到救贖對象，不會因其是黑暗生物或是殺死個別人類予以追究。</p><p>武器提升：聖咎之劍生效期間，被加持的武器獲得以下改變</p><p>武器基本屬性：武器傷害提升 4 點，破甲提升 3 點，破魔提升 3 點。</p><p>武器特殊屬性：【魔法】【光明】</p><p>無視黑暗：若被加持的武器擁有【黑暗】特性，則失去。</p><p>特殊材質：被加持的武器獲得【銀】特性。</p><p>神聖祝福：使用被加持的武器進行攻擊時，若成功命中，則額外造成 1 點神聖傷害。</p></div></article>
 </div></section>
 <footer><span>來源：資源/稱號/黑暗類/黑印騎士</span><span>UHTRPG 資源資料 v1</span></footer>
 </main><div id="toast" class="toast"></div>

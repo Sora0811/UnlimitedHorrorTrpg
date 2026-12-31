@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>跑路三神技</h1>
@@ -132,7 +148,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>跑，孩子，快跑<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>1點意志</span><span><b>射程</b>敏感範圍</span><span><b>目標</b>單體</span><span><b>持續</b>立即</span></div>
 <p>你遵從內心的善良發出一聲悲鳴，你希望他能夠逃脫魔掌，你希望他能夠平安無事，你的聲音是如此的撕心裂肺，只願他一生平安：“run，kid，run！”。</p><div class="effect"><p>指定一個目標，你進行操控+說服（說服）對抗目標的意志。若成功，則該目標立刻向你所指定的方向移動，距離爲自身速度，之後，目標失去下回合的移動動作。</p></div>
@@ -140,12 +156,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-1" data-branch="">
 <h4>抱頭鼠竄<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>1點意志</span><span><b>目標</b>自己</span><span><b>持續</b>一輪</span></div>
 <p>“怪...怪獸來啦，快跑啊...嗚哇啊啊”</p><div class="effect"><p>消耗1點意志力，本回合你獲得一個額外的移動動作，該移動動作只能用於移動，且本回合無法進行任何主動的攻擊行爲。額外的，如果你擁有任意不良點數（例如恐懼、沮喪、亢奮等），則每有1點不良狀態點數，本回合你的基礎速度增加5米。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-2" data-branch="">
 <h4>奪命狂奔<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>1點意志</span><span><b>目標</b>自己</span><span><b>持續</b>一輪</span></div>
 <p>正如好萊塢電影中的片段一般，你的身後傳來爆炸的聲響，爲了保命，你一邊向前狂奔一邊呼喚旁人趕快撤離，你那與死神爭鋒的英姿深深地震撼了旁觀者。</p><div class="effect"><p>消耗1點意志，本回合你的移動速度翻倍，但標準動作和移動動作只能用於移動。所有目睹你移動的生物被你的行爲震懾，需要進行用意志對抗你的操控+威嚇（威嚇），若對抗失敗，每有一點差值就受到一點恐懼點數，該恐懼點數沒有恐慌對象。</p></div>

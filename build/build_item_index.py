@@ -2,12 +2,17 @@
 """由 uhtrpg-resource/1 JSON 產出「item 級搜尋卡」索引（瘦身版）。
 
 用法：
-  python build/build_item_index.py                # 預設：data/title/*.json + data/child/*.json → data/index/items.json
+  python build/build_item_index.py                # 預設：data/*/*.json → data/index/items.json + data/index/page_map.json
   python build/build_item_index.py <json>...      # 指定輸入（輸出仍為 data/index/items.json）
 
-卡片欄位（維護者 2026-12-21 回饋：別太細）：
+卡片欄位：
   id, name, kind, resource_id, parent_id, level, price, acquisition,
-  prerequisite, summary, ref
+  prerequisite, summary, ref, anchor, extra, category
+
+  - anchor：樣張頁內錨點（無則 None；reader 連結會接 #anchor）。
+  - extra：摘要以外的可搜文字（能力名、stats、全文尾段、類別/關鍵詞…）。
+  - 資源頁卡：每份資源一卡（kind = 「資源·<type>」），讓頁名本身可被搜到；
+    專長以專長卡（kind 專長）作頁卡、子資源以父頁清單的「子資源」卡作頁卡，不重複加。
 """
 import glob
 import io
@@ -15,15 +20,22 @@ import json
 import os
 import re
 import sys
+from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'data', 'index', 'items.json')
+OUT_MAP = os.path.join(ROOT, 'data', 'index', 'page_map.json')
 
 
 def slug(s):
     s = re.sub(r'\s+', '', str(s))
     s = re.sub(r'[^\w\u4e00-\u9fff\-]', '', s)
     return s or 'x'
+
+
+def clip(s, n=360):
+    s = re.sub(r'\s+', ' ', str(s or '')).strip()
+    return s if len(s) <= n else s[:n] + '…'
 
 
 def make_summary(text):
@@ -58,68 +70,115 @@ def price_of_level(d, level):
     return next(iter(prices)) if len(prices) == 1 else None
 
 
+SKILL_META = ('action', 'cost', 'dc', 'range', 'area', 'target', 'duration',
+              'power', 'profession', 'components', 'keywords', 'opposed', 'level')
+
+
 def build_cards(d, is_child=False):
     rid = d.get('id')
+    secs = d.get('sections', [])
     cards = []
-    features = [it for s in d.get('sections', []) if s.get('kind') == 'features' for it in s.get('items', [])]
-    for it in features:
+
+    # 特性錨點：f-{section}-{index}；同名同級同分支重複者只有第一筆有錨點（與 renderer 一致）
+    feat_anchor = {}
+    for si, s in enumerate(secs):
+        if s.get('kind') == 'features':
+            for j, it in enumerate(s.get('items', [])):
+                key = (it.get('branch') or None, it.get('level'), it.get('name'))
+                feat_anchor.setdefault(key, f'f-{si}-{j}')
+
+    for si, s in enumerate(secs):
+        if s.get('kind') != 'features':
+            continue
+        for j, it in enumerate(s.get('items', [])):
+            name = it.get('name', '')
+            level = it.get('level')
+            acq = 'upgrade' if name.startswith('提升') else ('tree' if it.get('tree') else 'direct')
+            key = (it.get('branch') or None, it.get('level'), it.get('name'))
+            own = f'f-{si}-{j}'
+            anchor = own if feat_anchor.get(key) == own else None
+            extra = clip(' '.join(x for x in (it.get('branch') or '', it.get('rank') or '', it.get('tree') or '', it.get('text') or '') if x), 420)
+            card = {
+                'id': f'{rid}/feature/{level or "x"}/{slug(name)}/{j}',
+                'name': name,
+                'kind': '特性',
+                'resource_id': rid,
+                'parent_id': d.get('parent') if is_child else rid,
+                'level': level,
+                'price': price_of_level(d, level),
+                'acquisition': acq,
+                'prerequisite': d.get('prerequisite'),
+                'summary': make_summary(it.get('text', '')),
+                'ref': it.get('ref'),
+                'anchor': anchor,
+                'extra': extra,
+            }
+            cards.append(card)
+
+    for si, s in enumerate(secs):
+        if s.get('kind') != 'skills':
+            continue
+        for j, it in enumerate(s.get('items', [])):
+            name = it.get('name', '')
+            level = it.get('level')
+            text = it.get('effect') or it.get('text') or ''
+            meta_txt = ' '.join(str(it.get(k) or '') for k in ('branch',) + SKILL_META)
+            extra = clip(' '.join(x for x in (meta_txt, it.get('text') or '', it.get('effect') or '') if x), 480)
+            card = {
+                'id': f'{rid}/skill/{level or "x"}/{slug(name)}/{j}',
+                'name': name,
+                'kind': '技能',
+                'resource_id': rid,
+                'parent_id': d.get('parent') if is_child else rid,
+                'level': level,
+                'price': it.get('price'),
+                'acquisition': 'tree',
+                'prerequisite': it.get('prerequisite') or d.get('prerequisite'),
+                'summary': make_summary(text),
+                'ref': it.get('ref'),
+                'anchor': f'k-{si}-{j}',
+                'extra': extra,
+            }
+            cards.append(card)
+
+    for si, s in enumerate(secs):
+        if s.get('kind') != 'attachments':
+            continue
+        for j, it in enumerate(s.get('items', [])):
+            name = it.get('name', '')
+            card = {
+                'id': f'{rid}/attachment/{slug(name)}/{j}',
+                'name': name,
+                'kind': '附屬',
+                'resource_id': rid,
+                'parent_id': d.get('parent') if is_child else rid,
+                'level': None,
+                'price': None,
+                'acquisition': 'attached',
+                'prerequisite': d.get('prerequisite'),
+                'summary': make_summary(it.get('text', '')),
+                'ref': it.get('ref'),
+                'anchor': f'a-{si}-{j}',
+                'extra': clip(' '.join(x for x in (it.get('relation') or '', it.get('text') or '') if x), 360),
+            }
+            cards.append(card)
+
+    items = []
+    for si, s in enumerate(secs):
+        if s.get('kind') != 'items':
+            continue
+        for j, it in enumerate(s.get('items', [])):
+            items.append((si, j, it))
+    for i_idx, (si, j, it) in enumerate(items):
         name = it.get('name', '')
         level = it.get('level')
-        acq = 'upgrade' if name.startswith('提升') else ('tree' if it.get('tree') else 'direct')
-        card = {
-            'id': f'{rid}/feature/{level or "x"}/{slug(name)}',
-            'name': name,
-            'kind': '特性',
-            'resource_id': rid,
-            'parent_id': d.get('parent') if is_child else rid,
-            'level': level,
-            'price': price_of_level(d, level),
-            'acquisition': acq,
-            'prerequisite': d.get('prerequisite'),
-            'summary': make_summary(it.get('text', '')),
-            'ref': it.get('ref'),
-        }
-        cards.append(card)
-    skills = [it for s in d.get('sections', []) if s.get('kind') == 'skills' for it in s.get('items', [])]
-    for it in skills:
-        name = it.get('name', '')
-        level = it.get('level')
-        text = it.get('effect') or it.get('text') or ''
-        card = {
-            'id': f'{rid}/skill/{level or "x"}/{slug(name)}',
-            'name': name,
-            'kind': '技能',
-            'resource_id': rid,
-            'parent_id': d.get('parent') if is_child else rid,
-            'level': level,
-            'price': it.get('price'),
-            'acquisition': 'tree',
-            'prerequisite': it.get('prerequisite') or d.get('prerequisite'),
-            'summary': make_summary(text),
-            'ref': it.get('ref'),
-        }
-        cards.append(card)
-    attachments = [it for s in d.get('sections', []) if s.get('kind') == 'attachments' for it in s.get('items', [])]
-    for it in attachments:
-        name = it.get('name', '')
-        card = {
-            'id': f'{rid}/attachment/{slug(name)}',
-            'name': name,
-            'kind': '附屬',
-            'resource_id': rid,
-            'parent_id': d.get('parent') if is_child else rid,
-            'level': None,
-            'price': None,
-            'acquisition': 'attached',
-            'prerequisite': d.get('prerequisite'),
-            'summary': make_summary(it.get('text', '')),
-            'ref': it.get('ref'),
-        }
-        cards.append(card)
-    items = [it for s in d.get('sections', []) if s.get('kind') == 'items' for it in s.get('items', [])]
-    for i_idx, it in enumerate(items):
-        name = it.get('name', '')
-        level = it.get('level')
+        abilities = it.get('abilities') or []
+        ab_txt = ' '.join(
+            ' '.join(x for x in ((a.get('name') or ''), (a.get('text') or '')) if x) for a in abilities)
+        st_txt = ' '.join(f'{x.get("k", "")} {x.get("v", "")}' for x in (it.get('stats') or []))
+        extra = clip(' '.join(x for x in (
+            it.get('category') or '', it.get('essence') or '', it.get('size') or '',
+            st_txt, ab_txt, it.get('text') or '', it.get('note') or '') if x), 520)
         card = {
             'id': f'{rid}/item/{level or "x"}/{slug(name)}/{i_idx}',
             'name': name,
@@ -132,21 +191,33 @@ def build_cards(d, is_child=False):
             'prerequisite': it.get('prerequisite') or d.get('prerequisite'),
             'summary': make_summary(it.get('text') or ''),
             'ref': None,
+            'anchor': f'item-{si}-{j}',
+            'extra': extra,
+            'category': it.get('category'),
         }
         cards.append(card)
+
     if d.get('type') == '專長':
         texts = []
         lvs = []
-        for s in d.get('sections', []):
+        first_sec = None
+        for si, s in enumerate(secs):
             if s.get('kind') == 'levels':
+                if first_sec is None:
+                    first_sec = si
                 for r in s.get('rows', []):
                     if r.get('level'):
                         lvs.append(str(r['level']))
                     if r.get('label'):
                         texts.append(str(r['label']))
             elif s.get('kind') == 'prose':
+                if first_sec is None:
+                    first_sec = si
                 texts.append(s.get('text', ''))
-        summ = (d.get('summary') or '') + ' ' + '；'.join(texts)
+        cat = d.get('category') or ''
+        sub = d.get('subcategory') or ''
+        prefix = f'【{cat}·{sub}】' if sub else f'【{cat}】'
+        summ = prefix + ' ' + (d.get('summary') or '') + ' ' + '；'.join(texts)
         card = {
             'id': f'{rid}/zhuangzhang',
             'name': d.get('name', ''),
@@ -159,8 +230,39 @@ def build_cards(d, is_child=False):
             'prerequisite': d.get('prerequisite'),
             'summary': make_summary(summ),
             'ref': None,
+            'anchor': f's{first_sec}' if first_sec is not None else None,
+            'extra': clip(' '.join(x for x in (cat, sub, ' '.join(texts)) if x), 420),
+            'category': (cat + ('·' + sub if sub else '')) if cat else None,
         }
         cards.append(card)
+
+    # 資源頁卡（頁名可搜）：專長已有專長卡、子資源由父頁清單的「子資源」卡代表
+    if not is_child and d.get('type') != '專長':
+        typ = d.get('type') or ''
+        summ = d.get('summary') or ''
+        prose_txt = ''
+        if not summ:
+            for s in secs:
+                if s.get('kind') == 'prose' and (s.get('text') or '').strip():
+                    prose_txt = s.get('text')
+                    break
+        extra = clip(' '.join(x for x in (typ, prose_txt, d.get('essence') or '') if x), 360)
+        cards.append({
+            'id': f'{rid}/resource',
+            'name': d.get('name', ''),
+            'kind': '資源·' + typ if typ else '資源',
+            'resource_id': rid,
+            'parent_id': d.get('parent') if is_child else rid,
+            'level': None,
+            'price': None,
+            'acquisition': None,
+            'prerequisite': d.get('prerequisite'),
+            'summary': make_summary(summ or prose_txt),
+            'ref': None,
+            'anchor': None,
+            'extra': extra,
+            'category': typ,
+        })
     return cards
 
 
@@ -188,10 +290,12 @@ def main():
                     cid = it.get('id')
                     child = docs.get(cid)
                     summary = ''
+                    extra = ''
                     if child:
                         for cs in child.get('sections', []):
                             if cs.get('kind') == 'prose':
                                 summary = make_summary(cs.get('text', ''))
+                                extra = clip(cs.get('text', ''), 360)
                                 break
                     card = {
                         'id': cid,
@@ -205,13 +309,16 @@ def main():
                         'prerequisite': d.get('prerequisite'),
                         'summary': summary or make_summary(child.get('summary', '') if child else ''),
                         'ref': it.get('ref'),
+                        'anchor': None,
+                        'extra': extra or (child.get('summary') or '' if child else ''),
+                        'category': '子資源',
                     }
                     cards.append(card)
     # 子資源自己的項目
     for cid, d in docs.items():
         if d.get('parent'):
             cards += build_cards(d, is_child=True)
-    # dedupe id
+    # dedupe id（理論上不再重複；保留保險）
     seen = {}
     for c in cards:
         seen[c['id']] = c
@@ -219,9 +326,17 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     io.open(OUT, 'w', encoding='utf-8').write(json.dumps(cards, ensure_ascii=False, indent=1))
     print('docs', len(docs), 'items', len(cards), '->', OUT)
-    from collections import Counter
     print('kinds', dict(Counter(c['kind'] for c in cards)))
-    print('resources', dict(Counter(c['resource_id'] for c in cards)))
+
+    # page_map：舊頁路徑（search-index 的 p，去尾斜線）→ 樣張 resource_id（僅來源唯一者）
+    src = {}
+    for rid, d in docs.items():
+        s = (d.get('source') or '').strip().rstrip('/')
+        if s:
+            src.setdefault(s, []).append(rid)
+    page_map = {k: v[0] for k, v in src.items() if len(v) == 1}
+    io.open(OUT_MAP, 'w', encoding='utf-8').write(json.dumps(page_map, ensure_ascii=False, indent=1))
+    print('page_map', len(page_map), '->', OUT_MAP)
 
 
 if __name__ == '__main__':

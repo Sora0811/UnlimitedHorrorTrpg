@@ -123,37 +123,53 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>命運火焰</h1>
 <div class="meta"><span><b>本質</b>特異本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">D 級</a> <a href="#s3">C 級</a> <a href="#s4">B 級</a> <a href="#s5">A 級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：氣</span><span class="mark tree">技能樹：開啓 D 級命運火焰技能樹</span><span class="mark attr">屬性：耐力 +2 ，風度 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="瘋狂之血" data-level="D">
+<div class="tb" id="f-1-0" data-trait="瘋狂之血" data-level="D">
 <div class="tb-name">瘋狂之血<span class="rank">三負特性</span></div>
 <div class="tb-text"><p>神之血絕非凡人所能染指的東西，即使初步具備了天國神族的血統，也無法完全掌控這股力量。</p><p>擁有瘋狂之血者，無論其行爲和思考模式如何都被視爲是黑暗生物。</p><p>瘋狂之血是如此的強大，作爲瘋狂之血的傳承者，你被視爲是超自然生物。並且由於大蛇之血的躁動，你的壽命縮減爲三十到四十五年左右。</p><p>你的瞳孔會變成如同蛇類一般的豎瞳，這不會對你的能力產生任何影響，你也可以以一個自由動作將其回覆常人的樣子。但當你使用大蛇之血帶來的力量陷入血之暴走時，雙眼會不可避免的回覆原狀。這個效果使你所有的瞳術失效。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="瘋狂之血"></div>
 
 </div>
-<div class="tb" data-trait="血之暴走" data-level="D">
+<div class="tb" id="f-1-1" data-trait="血之暴走" data-level="D">
 <div class="tb-name">血之暴走<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>大蛇之血無法和凡人之血共存，勉強令兩者接近的後果，只會使瘋狂之血產生暴動。儘管這會大幅度的強化身體和神經，但後遺症也相當嚴重，普通的人類在一瞬間就會被瘋狂之血徹底吞噬。瘋狂之血暴走的同時，還會無限度的增幅人類內心所擁有的負面情感，並將其轉化爲毀滅一切的破壞衝動。</p><p>當人物受到強烈的情緒刺激時，瘋狂之血將自發暴走。人物可以在瘋狂之血暴動時進行一次 DC 爲 2 的意志判定，若成功即可壓制住暴動，但同時也會使下一次壓制的難度提升 2 點。</p><p>或者，當人物並非因爲傷勢而失去意識時，瘋狂之血亦會自行暴走。</p><p>血之暴走中，人物忽略士氣加值，並且耐力和風度上增加 2 點內在加值，沉着降低 2 點。同時人物會失去理智，本能的攻擊在場的一切生物。但你可以設定一些優先條件，例如優先攻擊在場的最強者，或是迫使人物進入血之暴走狀態的敵人等等，需要 ST 的認可。</p><p>在血之暴走狀態下，你每一輪都可以以自由動作進行一次 DC=5 的意志判定，若成功，則可以主動解除暴走狀態。當人物再度失去意識時暴走狀態自動解除。當人物的視線中沒有任何生物時暴走狀態自動解除。</p><p>無論如何，血之暴走結束後 1 分鐘內，所有行動獲得 4 點無名減值，並且受到不可豁免的 5 點疲乏以及 6 點衝擊傷害。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="血之暴走"></div>
 
 </div>
-<div class="tb" data-trait="格鬥本能" data-level="D">
+<div class="tb" id="f-1-2" data-trait="格鬥本能" data-level="D">
 <div class="tb-name">格鬥本能</div>
 <div class="tb-text"><p>當你不穿甲，不使用盾牌，不使用任何武器戰鬥（包括視爲天生武器的人造武器，如拳套和雙節棍等）時，你可以將你的沉着作爲增強加值加到你的肉搏攻擊和防禦上，最多不超過你的肉搏技能等級。你在肉搏技能上每有一個附加成功，此上限就額外 +1 。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="格鬥本能"></div>
 
 </div>
-<div class="tb" data-trait="本源之力" data-level="D">
+<div class="tb" id="f-1-3" data-trait="本源之力" data-level="D">
 <div class="tb-name">本源之力<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你獲得自由召喚火焰的能力，不過現在你只能召喚出沒有特殊能力的、凡俗的火焰。你可以以一個自由動作消耗 1 點氣在手上召喚出大體相當於體積 1 的火焰，將火焰和肉搏攻擊結合在一起可以額外造成等於你傳奇風度點的火焰傷害，此時你的攻擊可以對敵人造成相當於傳奇風度點的燃燒點數，不可疊加，不可豁免，僅持續一輪。你每有 1 點傳奇風度，就能獲得 1 點火焰抗力。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="本源之力"></div>
@@ -167,19 +183,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 C 級命運火焰技能樹</span><span class="mark attr">屬性：耐力 +3 ，風度 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="血之暴走" data-level="C">
+<div class="tb" id="f-1-4" data-trait="血之暴走" data-level="C">
 <div class="tb-name">血之暴走<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>大蛇之血的力量變得更加強大，除了給予你更可怕的力量之外，還將你推落到更深的深淵中去。</p><p>現在當你的瘋狂之血暴走時，壓制的難度提升到 4 ，提前甦醒的難度提升到 6 。你可以以一個移動動作進行一次 DC=5 的意志檢定，若成功即可自行啓動血之暴走，失敗則被神血反噬而震懾一輪。</p><p>你在暴走狀態下的能力獲得了增強，你的耐力和風度再增加 3 點，並且不再承受沉着減值，你額外獲得 3 點閃避防禦。</p><p>你更加難以保持理性，無論是誰，只要靠近你就會受到你的無差別攻擊。但你可以設定一些優先條件，例如優先攻擊附近的最強者，或是迫使人物進入血之暴走狀態的敵人等等，需要 ST 的認可。</p><p>血之暴走結束後，你會受到 10 點衝擊傷害。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="血之暴走"></div>
 
 </div>
-<div class="tb" data-trait="提升—本源之力" data-level="C">
+<div class="tb" id="f-1-5" data-trait="提升—本源之力" data-level="C">
 <div class="tb-name">提升—本源之力<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你每擁有 1 點傳奇感知則會獲得 1 點防禦附加成功。當你進行肉搏攻擊時，你的攻擊檢定獲得相當於目標正在生效的火焰抗力或者全能量抗力/點的附加成功。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升—本源之力"></div>
 
 </div>
-<div class="tb" data-trait="瘋狂之血" data-level="C">
+<div class="tb" id="f-1-6" data-trait="瘋狂之血" data-level="C">
 <div class="tb-name">瘋狂之血<span class="rank">負特性</span></div>
 <div class="tb-text"><p>瘋狂之血</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="瘋狂之血"></div>
@@ -192,13 +208,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 B 級命運火焰技能樹</span><span class="mark attr">屬性：耐力 +4 ，風度 +4,</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="基因擬化" data-level="B">
+<div class="tb" id="f-1-7" data-trait="基因擬化" data-level="B">
 <div class="tb-name">基因擬化</div>
 <div class="tb-text"><p>天國神族終究是高於人類的種族，他們能夠有限制的控制自身的基因鏈。這種能力已經跨入了基因鎖第四階段的領域，然而在天國神族中卻被廣泛的掌握。</p><p>以自由動作支付 2 點意志力，人物獲得 3 點臨時的自由屬性值，可以將其任意分配。在能力持續期間，你可以以移動動作的重新調整這 3 點自由屬性值，這視爲內在加值，可以帶來新的傳奇屬性。</p><p>這個能力的持續時間等於你調整後的耐力值，在能力持續期間，你可以調整屬性的次數等於你的血統等級 +1 。當能力結束之後，你的屬性會恢復正常狀態。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="基因擬化"></div>
 
 </div>
-<div class="tb" data-trait="提升—本源之力" data-level="B">
+<div class="tb" id="f-1-8" data-trait="提升—本源之力" data-level="B">
 <div class="tb-name">提升—本源之力<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你在受到火焰傷害時，獲得 4 點快速醫療，持續 1 輪。你在造成火焰傷害時，可以選擇將等於（血統等級 + 傳奇風度點）的火焰傷害會轉化爲褻瀆傷害。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升—本源之力"></div>
@@ -211,13 +227,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 A 級命運火焰技能樹</span><span class="mark attr">屬性：耐力 +6 ，風度 +6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="神之血" data-level="A">
+<div class="tb" id="f-1-9" data-trait="神之血" data-level="A">
 <div class="tb-name">神之血<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你已經獲得了足夠接納大蛇之血的強健軀體，從此瘋狂之血對你不再是負擔，反而是力量的來源。</p><p>你不再受到血之暴走的負面影響，並且你可以在血之暴走狀態下維持理性——僅僅令神血沸騰來獲得力量。</p><p>每輪一次，你只需要一個自由動作，通過一個 DC=6 的意志檢定就能開啓血之暴走，並且不會因失敗而產生不良後果。</p><p>你在血之暴走狀態下可以免疫所有心靈影響效果，這視爲 A 級的心靈影響效果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="神之血"></div>
 
 </div>
-<div class="tb" data-trait="提升—本源之力" data-level="A">
+<div class="tb" id="f-1-10" data-trait="提升—本源之力" data-level="A">
 <div class="tb-name">提升—本源之力</div>
 <div class="tb-text"><p>你可以直接以風度值作爲基本防禦值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升—本源之力"></div>
@@ -230,13 +246,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +8 ，耐力 +8 ， 風度 +8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="神之血" data-level="S">
+<div class="tb" id="f-1-11" data-trait="神之血" data-level="S">
 <div class="tb-name">神之血<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你無限接近了天國神族的神——大蛇，從此你的本質已經超越了凡俗。</p><p>你的肉體成長被終止，一切因年齡而產生的減值也會一併消失，你的壽命無限。你從此不再被視爲人類，並且免疫 S 級的疾病和毒素，不再需要飲食睡眠呼吸，免疫環境對你的負面影響。你的全檢定和防禦獲得相當於你傳奇耐力的附加成功。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="神之血"></div>
 
 </div>
-<div class="tb" data-trait="覺醒" data-level="S">
+<div class="tb" id="f-1-12" data-trait="覺醒" data-level="S">
 <div class="tb-name">覺醒<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>消當你造成火焰傷害時，則對目標造成等於傷害數的燃燒點數，該燃燒點數不可豁免，無限疊加並且每輪不會降低 1 點。你造成的火焰傷害將變成惡性傷害。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="覺醒"></div>
@@ -250,7 +266,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>屠鏡之炎<span class="price">13XP</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1 點氣</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>向前方小跳一步，並且將火焰纏繞在手腕上，跨步的同時將手從身後向前劈出。</p><div class="effect"><p>你立即移動移動不超過你運動技能級數的距離，並對觸及範圍內的一個敵人發動一次肉搏攻擊，若成功命中，則你可以額外對目標造成等於你肉搏技能等級的附加成功+傳奇風度+1/點火焰嚴重傷害。</p></div>
@@ -263,13 +279,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>摘月之炎<span class="price">27XP</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點氣</span><span><b>射程</b>近戰</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>1 輪</span></div>
 <p>將火焰纏繞在手腕上，並且以“撈月”的動作向上打去。</p><div class="effect"><p>你的手上燃起火焰，並且你可以對觸及範圍內的一個敵人發動一次肉搏攻擊。若成功命中，則你進行一次風度檢定，並將成功數的一半作爲額外火焰嚴重傷害計入最終傷害，額外傷害最多不超過你的肉搏技能等級。受傷害者在任何生理系檢定以及防禦和基礎移動速度上受到等於所受傷害數的褻瀆減值，持續一輪。</p><p>增幅：你可以額外支付 1 點意志，以反射動作啓動摘月之炎。</p></div>
 <p class="snote">關鍵字：火</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>射日之炎<span class="price">27XP</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點氣</span><span><b>射程</b>1 風度 / 米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>身體大幅後仰，雙拳緊握，在身前猛擊打出火焰。</p><div class="effect"><p>你將你的氣化作箭一般的火焰，向前射出。進行一次肉搏攻擊檢定，並且本次檢定以你的風度代替敏捷或力量進行檢定，基礎射程爲 1 風度 / 米，具有【接觸攻擊】【高速 5 】特性。造成火焰且褻瀆的傷害。若攻擊的目標沒有魔幻本質或來源的防禦，則褻瀆傷害部分有一半會提升爲惡性傷害。</p></div>
@@ -282,13 +298,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-0" data-branch="">
 <h4>拂大地之劫火<span class="price">54XP</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點氣</span><span><b>射程</b>近戰</span><span><b>範圍</b>近戰</span><span><b>目標</b>一個或多個目標</span><span><b>持續</b>立即</span></div>
 <p>將大量的火焰纏繞在身上形成炎球，並駕馭炎球突進的技能。</p><div class="effect"><p>你立即移動不超過你基礎移動速度一半的距離，然後對觸及範圍內的一個目標進行近戰肉搏攻擊檢定，若你成功，造成火焰且褻瀆的嚴重傷害。同時對目標發起衝撞檢定，你以肉搏攻擊的成功數作爲結果，並且目標只能選擇擊退，若你成功，則目標除了擊退之外，並且每擊退 1 米，則每點傷害提升 1 級。</p><p>若你移動的路線上的可觸及範圍內有其他目標存在，那麼你可以對他們造成等於你傳奇風度點的範圍火焰傷害，反射豁免。你衝撞的目標不會受到二次傷害。</p></div>
 <p class="snote">關鍵字：火</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-1" data-branch="">
 <h4>吞噬大地之炎<span class="price">54XP</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點氣</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>一個或多個目標（見描述）</span><span><b>持續</b>立即</span></div>
 <p>將拂大地之劫火以射日之炎的形式發射出去的技能。</p><div class="effect"><p>你將你的氣化作大量的火焰纏繞在身上形成炎球，並將炎球像炮彈一樣發射出去。你可以將炎彈直接的發射出去，也可以用來攻擊單一目標。</p><p>直接發射時，射程爲 1 風度 / 米，你進行一個肉搏攻擊檢定，造成相當於成功數的火焰且褻瀆的嚴重範圍傷害，範圍爲半徑 10 米，目標反射豁免；</p><p>攻擊單一目標時，你對 1 風度 / 米的目標發動一次接觸攻擊的肉搏檢定，若成功命中，則對目標造成相當於成功數的火焰且褻瀆的嚴重傷害。</p><p>所有進行反射檢定來降低傷害的目標在反射檢定成功數上受到相當於你傳奇風度點的減值。</p><p>增幅：你的血統等級每提升 1 級，則你可以額外消耗 5 點氣，額外發射一顆炎彈。</p></div>
@@ -301,13 +317,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-5-0" data-branch="">
 <h4>咬四肢之炎<span class="price">88XP</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7 點氣</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>1 輪</span></div>
 <p>針對對手的肢體連續的發動擊打，並將火焰灌入傷口之中。</p><div class="effect"><p>你發動一次肉搏攻擊，並且額外獲得 20DP 褻瀆加值。若成功命中，則你可以額外對目標造成等於你風度值的火焰傷害。受傷害者在任何生理系檢定以及防禦和基礎移動速度上受到等於所受傷害數的褻瀆減值，持續 1 輪，可與摘月之炎的減值疊加。若你針對對方的特定肢體發動攻擊，則你還能使對方受到等於火焰傷害的肢體妨害點數影響。此肢體妨害點數可豁免，但視爲一個 A 級詛咒因而不能自然恢復。受影響者可以以一個自由動作支付不超過其耐力的任意通用能量來抵消肢體妨害點數，每消耗 2 點能量可以抵消 1 點肢體妨害。</p></div>
 <p class="snote">關鍵字：火</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-5-1" data-branch="">
 <h4>暗黑大蛇薙<span class="price">88XP</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7 點氣</span><span><b>射程</b>無</span><span><b>範圍</b>1 風度 / 米的 120 度錐形</span><span><b>目標</b>一個或多個目標</span><span><b>持續</b>立即</span></div>
 <p>將大量的火焰壓縮在指尖上，並且能在瞬間釋放出強大能量的技能。</p><div class="effect"><p>你在指尖召喚出一簇火苗，並且將其向前方揮出，製造出狂暴熾熱的火雲。你對範圍內的目標造成相當於你風度值的火焰且褻瀆的嚴重傷害，目標反射豁免。敏捷和感知低於 11 的人無法通過反射檢定來減輕傷害，而敏捷和感知都高於 11 的人可以正常進行反射檢定，但視爲敏捷比原本的低 10 點。同時你進行一次肉搏攻擊檢定，每有 1 點成功數，則目標的反射豁免失去 1DP 。若目標受到的傷害高於自身的耐力值，則高出的部分轉爲惡性傷害。</p><p>你可以選擇不立刻釋放能量，而是以標準動作蓄力一輪，如果你這麼做，則你的傷害再提升相當於你傳奇風度 / 點。</p></div>

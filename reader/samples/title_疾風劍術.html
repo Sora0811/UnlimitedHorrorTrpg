@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>疾風劍術</h1>
@@ -131,7 +147,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">附屬</a> <a href="#s4">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>你必須使用體積不大於2，分類爲“劍”或“刀”（包括但不限於長劍，短劍，彎刀等）才能施展和獲得本流派下所有能力的效果，你的體積每比5高5點，可應用於本流派的武器體積上限便提升1點。</p><p>## 浪客之道</p><p>價格：C+2000</p><p>技能樹：開啓疾風劍術技能樹</p><p>特性：疾風劍客、劍術大成、百折不撓（雙特性）</p><p>無</p></div></section>
-<section id="s1" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">浪客之道</span>
@@ -139,19 +155,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓疾風劍術技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="疾風劍客" data-level="C">
+<div class="tb" id="f-2-0" data-trait="疾風劍客" data-level="C">
 <div class="tb-name">疾風劍客</div>
 <div class="tb-text"><p>疾風之道使你的速度出類拔萃，你的先攻檢定增加6點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="疾風劍客"></div>
 
 </div>
-<div class="tb" data-trait="劍術大成" data-level="C">
+<div class="tb" id="f-2-1" data-trait="劍術大成" data-level="C">
 <div class="tb-name">劍術大成</div>
 <div class="tb-text"><p>你的白刃技能提升1級，上限爲7.</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="劍術大成"></div>
 
 </div>
-<div class="tb" data-trait="百折不撓" data-level="C">
+<div class="tb" id="f-2-2" data-trait="百折不撓" data-level="C">
 <div class="tb-name">百折不撓<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你開啓一個特殊的刻度，名爲劍意槽，劍意槽的上限等同於你的傳奇敏捷*2點。你每累計主動移動50米的距離，便可增加劍意槽上限/4點劍意（向上取整），劍意達到刻度上限後，當你受到傷害時劍意槽會被清空，隨後你獲得等同於劍意槽上限*1點臨時生命，該臨時生命值視作在你受到該次傷害前獲得，並且可反覆獲得，但其每輪自動減少1點，在該臨時生命被耗盡之前你無法再通過移動的方式來獲得劍意。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="百折不撓"></div>
@@ -161,13 +177,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s3" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>風牆<span class="rank">生成</span><span class="ref">p38–p49</span></h3><div class="ftext"><p>風之障壁</p><p>價格：B+2000</p><p>動作：標準動作</p><p>能耗：無</p><p>射程：觸及</p><p>目標：無</p><p>範圍：見下</p><p>持續：1輪</p><p>描述：形成一個氣流之牆，可以阻擋敵方的所有遠程攻擊。</p><p>效果：你可以在射程內的任意一個位置製作一面風牆，風牆的長度與高度皆爲3米，厚1米。僅針對敵方目標的遠程攻擊，風牆視同能夠提供完全掩蔽效果的掩蔽物。</p><p>你可以花費反射動作並額外支付3點意志力來施展本能力。</p><p>施展本能力後，你需要再經過3個回合才能再次施展本能力。</p></div></article>
+<article class="feature" id="a-3-0"><h3>風牆<span class="rank">生成</span><span class="ref">p38–p49</span></h3><div class="ftext"><p>風之障壁</p><p>價格：B+2000</p><p>動作：標準動作</p><p>能耗：無</p><p>射程：觸及</p><p>目標：無</p><p>範圍：見下</p><p>持續：1輪</p><p>描述：形成一個氣流之牆，可以阻擋敵方的所有遠程攻擊。</p><p>效果：你可以在射程內的任意一個位置製作一面風牆，風牆的長度與高度皆爲3米，厚1米。僅針對敵方目標的遠程攻擊，風牆視同能夠提供完全掩蔽效果的掩蔽物。</p><p>你可以花費反射動作並額外支付3點意志力來施展本能力。</p><p>施展本能力後，你需要再經過3個回合才能再次施展本能力。</p></div></article>
 </div></section>
 <section id="s4" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-0" data-branch="">
 <h4>斬鋼閃<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>見下</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>此劍之勢，愈斬愈烈。</p><div class="effect"><p>你對你武器觸及範圍內一名單位進行一次近戰白刃攻擊，該次攻擊具備【貫穿】特性，並且該次攻擊只要成功命中任意一個目標，你便可以獲得1層“旋風烈斬”，“旋風烈斬”最多隻能擁有2層，持續2輪，獲得“旋風烈斬”層數時會重置其持續時間。</p><p>若你已擁有2層“旋風烈斬”，當你施展本招式時，你會自動消耗2層“旋風烈斬”，隨後該次攻擊的觸及範圍提升你的傳奇敏捷*3米，若你該次攻擊成功命中目標，目標還會被朝空中垂直擊飛1米，被擊飛的目標需要通過一個DC爲你該次攻擊傷害值的力量+運動（平衡感）檢定，其體積每比5高1點便可以在該次檢定中獲得1個附加成功，若其檢定未通過且不具備懸浮能力或飛行能力，則會陷入“浮空”狀態，持續1輪。</p></div>
@@ -175,7 +191,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-1" data-branch="">
 <h4>踏前斬<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷或反射動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>傳奇敏捷*5米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>不可久留於一處。</p><div class="effect"><p>你選擇一名位於觸及內的目標，隨後立刻移動至與其鄰接的格子並對其造成等同於你傳奇敏捷/點物理衝擊傷害，該傷害具備【魔法】特性，若其爲友方目標，則不會對其造成傷害；在通過此法移動的過程中，你可以隨時施展本流派下的“斬鋼閃”（你必須在回合外擁有可以透支標準動作的能力纔可以透支標準施展本能力），若你如此做，則你該次“斬鋼閃”失去【貫穿】特性，但目標改爲你觸及範圍內的所有敵方目標，這意味着你該次“斬鋼閃”可以對觸及範圍內的敵方目標分別進行一次攻擊。</p></div>
@@ -183,12 +199,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-2" data-branch="">
 <h4>風之障壁<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>觸及</span><span><b>範圍</b>見下</span><span><b>目標</b>無</span><span><b>持續</b>1輪</span></div>
 <p>形成一個氣流之牆，可以阻擋敵方的所有遠程攻擊。</p><div class="effect"><p>你可以在射程內的任意一個位置製作一面風牆，風牆的長度與高度皆爲3米，厚1米。僅針對敵方目標的遠程攻擊，風牆視同能夠提供完全掩蔽效果的掩蔽物。</p><p>你可以花費反射動作並額外支付3點意志力來施展本能力。</p><p>施展本能力後，你需要再經過3個回合才能再次施展本能力。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-3" data-branch="">
 <h4>狂風絕息斬<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>敏捷*50米</span><span><b>範圍</b>見下</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>不是你死，就是我亡。</p><div class="effect"><p>本招式僅能對位於空中的單位施展，並且在施展後你需要再經過5個回合才能再次施展本招式。</p><p>你立刻傳送至與目標鄰接的位置並對其進行一次近戰白刃攻擊，若成功造成傷害，則額外對目標造成等同於該次攻擊傷害值的失速點數，目標以強韌檢定豁免。</p><p>隨後，你獲得2層“旋風烈斬”並立刻填滿劍意槽，同時進入“絕息”狀態。</p><p>當你位於“絕息”狀態下時，你的近戰白刃攻擊在計算破甲值之前，可以視同已擊破目標當前一半的硬度、盔甲防禦、天生防禦與盾牌防禦，如同你該次攻擊已擁有這麼多的破甲一般，“絕息”狀態持續2輪。</p><p>特殊的，如果你通過“斬鋼閃”將目標擊飛，則你可以立刻花費一個移動動作對該目標施展本招式。</p></div>

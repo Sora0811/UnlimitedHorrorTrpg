@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>第八質點-榮耀</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>第八質點： Hod 。榮耀</p><p>識別名：狂戰士（ Berserk ）</p><p>分爲兩套（可合併爲一套）</p><p>藍紫色的拘束服，性感且略微暴露。左手和左腳分別裝有斷鏈銬。</p><p>藍紫色的拘束服，性感且略微暴露。右手和右腳分別裝有斷鏈銬。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">BB</span>
 <span class="price">BB+8000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：見靈裝</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="BB">
+<div class="tb" id="f-1-0" data-trait="加值轉換" data-level="BB">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>見靈裝</p></div>
 <div class="tb-choice" data-choice-level="BB" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="神威靈裝 - 八番" data-level="BB">
+<div class="tb" id="f-1-1" data-trait="神威靈裝 - 八番" data-level="BB">
 <div class="tb-name">神威靈裝 - 八番<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你獲得靈裝：神威靈裝 - 八番，八番被分爲兩套靈裝，分別名爲“束縛者”與“穿刺者”，穿着靈裝爲你帶來一下好處：</p><p>屬性增強：“束縛者”爲主人提供 4 點敏捷的增強加值，並在投擲相關檢定上獲得 2 個附加成功。</p><p>屬性增強：“穿刺者”爲主人提供 4 點力量的增強加值，並在白刃相關檢定上獲得 2 個附加成功。</p><p>兩套服裝：第八質點擁有兩套靈裝，你可以只穿着其中一套，亦可以支付一個整輪動作，使兩套靈裝合二爲一併穿着它。</p><p>同時穿着兩套靈裝會在兩套靈裝的基礎上，再額外爲主人在力量和敏捷上提供2點增強加值。</p></div>
 <div class="tb-choice" data-choice-level="BB" data-trait="神威靈裝 - 八番"></div>
 
 </div>
-<div class="tb" data-trait="天使：束縛者 / 穿刺者" data-level="BB">
+<div class="tb" id="f-1-2" data-trait="天使：束縛者 / 穿刺者" data-level="BB">
 <div class="tb-name">天使：束縛者 / 穿刺者<span class="rank">四特性</span></div>
 <div class="tb-text"><p>這是三把武器，召喚三把武器分別需要一個移動動作，它們擁有以下數據：</p><p>颶風騎士（ Raphael ）――束縛者（ El Nahash ）</p><p>本質：魔幻本質</p><p>分類：暗器</p><p>體積： 1</p><p>描述：原本作爲同一能力的天際疾馳者，颶風騎士分解成爲兩把天使中的一把，外形是漆黑之鎖而且前端付有菱形之刃的的鎖鏈靈擺，本是颶風騎士中的弓矢。</p><p>武器基本屬性：武器傷害 9L ，高速 8 ，破甲 3 ，基本射程爲 10 米 * 意志值</p><p>武器特殊屬性：【魔法】【回力】【認主】</p><p>白刃投擲：使用本武器進行投擲攻擊時，可以把你的白刃技能等級作爲器械 DP 加值加入到攻擊檢定中。</p><p>鎖鏈拉扯：使用束縛者對目標造成至少 1 點傷害後，你可以以一個迅捷動作發動此能力，對方進行一次力量 / 敏捷取高 + 運動，對抗你的敏捷 + 運動（投擲）。如果目標失敗，則目標被向你的方向拉扯差值 *3 米的距離。若在拉扯過程中撞到了阻礙運動的物體（有可能是使用者），則目標會停止移動，並額外受到等同於剩餘移動距離的衝擊傷害。</p><p>颶風騎士（ Raphael ）――貫穿者（ El Re&#x27;em ）</p><p>本質：魔幻本質</p><p>分類：長矛</p><p>體積： 7</p><p>前提：力量需求 6</p><p>描述：原本作爲同一能力的颶風騎士分解成爲兩把天使中的一把，外形是一把長度超過身高的巨大突擊槍，本是颶風騎士中的箭矢。</p><p>武器基本屬性：武器傷害 14L ，破甲 6</p><p>武器特殊屬性：【魔法】【認主】【長柄武器】</p><p>長槍衝鋒：用本武器進行衝鋒攻擊時額外獲得 4 點附加成功。</p><p>長槍擊飛：在衝鋒中使用貫穿者並至少對目標造成 1 點傷害後，你可以以一個迅捷動作發動此能力，對方進行一次力量 / 敏捷取高 + 運動，對抗你的力量 + 白刃（槍）。如果目標失敗，將目標向你衝鋒的方向被擊飛等同於差值 *3 米的距離。若在移動中撞到了阻礙運動的物體，則目標會停止移動，並額外受到等同於剩餘移動距離的衝擊傷害。</p><p>天際疾馳者（ El Kanaph ）</p><p>本質：魔幻本質</p><p>分類：弓</p><p>前提：滿足以下條件時，纔可以組合天際疾馳者：力量和敏捷皆大於 14 ，且意志力不爲 0 。</p><p>描述：右邊和左邊肩膀上會個別裝上羽翼狀的無機物，同邊的手部會出現手甲，將兩人羽翼結合成的弓與兩人的天使組合起來就會顯現出天使真正形態的巨大弓箭，以束縛者爲弓貫穿者爲箭，具有強大的破壞力。</p><p>武器基本屬性：武器傷害 16L ，高速 8 ，破甲 3 ，基本射程 2000 米。</p><p>武器特殊屬性：【魔法】【神兵】【認主】</p><p>終結者：當你滿足前提條件時，你可以以一個移動動作召喚天際疾馳者。</p><p>意志之弓：每次使用本武器進行射擊時需要消耗 1 點意志力。</p><p>貫穿之息：以一個整輪動作，進行一次遠程攻擊檢定，你可以在這次攻擊中附帶任意招式。這次攻擊檢定的 DP 數值爲武器傷害 + 你的（力量 / 敏捷取高 + 弓箭 / 白刃 / 運動取高），並額外獲得力量 / 敏捷較低者上和弓箭 / 白刃 / 運動較低者上的附加成功。</p><p>若造成了 10 點以上的傷害，由使用者選擇目標的一條肢體，直接進入肢體殘障狀態； 10 點以上的每個 10 點傷害，就可以多選擇一條肢體，或直接令其失去一條已經進入肢體殘障狀態的肢體。</p><p>束縛之憑：以一個整輪動作，先選擇一個目標作爲中心點，再選擇你射程範圍內的任意數量的目標，之後進行一次射擊。本次攻擊不能應用任何技巧。</p><p>這次攻擊的 DP 數值爲 武器傷害 + 你的（力量 / 敏捷取高 + 弓箭 / 白刃 / 運動取高），並額外獲得力量 / 敏捷較低者上和弓箭 / 白刃 / 運動較低者上的附加成功，這次攻擊忽略目標所有防禦加值，但這次攻擊造成的成功數會被你先前選取的所有目標均攤，所有目標都能以反射豁免這次攻擊，每有一個成功數便抵消 1 點傷害。</p><p>如果作爲中心點的目標因這次攻擊受到了最少 1 點傷害，則其他同樣因這次攻擊而受到傷害的目標會被強制直線拉向中心點目標，最多被拉扯傷害值 *10 米的距離。若在拉扯過程中目標撞到了阻礙運動的物體，則目標會停止移動，並額外受到等同於剩餘移動距離的衝擊傷害。</p></div>
 <div class="tb-choice" data-choice-level="BB" data-trait="天使：束縛者 / 穿刺者"></div>

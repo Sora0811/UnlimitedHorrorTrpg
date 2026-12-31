@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>怨憎歸還者</h1>
@@ -130,25 +146,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>放棄怨恨的人得到安寧，執着怨恨的人化爲厲鬼。但那些執迷於怨憎、卻又無法捨棄良善之本性的人們，卻可以從痛苦中獲得力量――扭曲可怖的力量。那些無法割捨心底最陰沉、最黑暗角落的人可以選擇這一變化，讓主神從你的無數前生中，喚起那些被傷害、被背叛、被人利用割棄的記憶。它們不會被你真正記起來，但它們會盤桓在你的潛意識深處，直到將它們那黑暗的毒汁注入你的每一滴血液。但請注意，這個模版不是爲那些打算成爲怨恨的奴隸的人準備的。一旦你真的被怨恨支配而成爲一個惡人，你就會失去這一變化的所有好處。</p><p>人物可以保留同情心和心狠手辣的特質，但如果人物變得仁愛慈悲或殘忍嗜血，他將失去這一變化的好處，直到贖罪爲止。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">外部特徵</a> <a href="#s3">可選</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +2 ，耐力 +2 ，決心 +2 ，風度 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="我志如鐵" data-level="D">
+<div class="tb" id="f-1-0" data-trait="我志如鐵" data-level="D">
 <div class="tb-name">我志如鐵</div>
 <div class="tb-text"><p>不再信任，不再軟弱。人物的堅定立場相關檢定獲得 3DP 內在加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="我志如鐵"></div>
 
 </div>
-<div class="tb" data-trait="我命如怨" data-level="D">
+<div class="tb" id="f-1-1" data-trait="我命如怨" data-level="D">
 <div class="tb-name">我命如怨</div>
 <div class="tb-text"><p>你每有 1 點傳奇決心，則生命值增加 1 點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="我命如怨"></div>
 
 </div>
-<div class="tb" data-trait="我魂如夜" data-level="D">
+<div class="tb" id="f-1-2" data-trait="我魂如夜" data-level="D">
 <div class="tb-name">我魂如夜<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>抗拒光明，擁抱黑暗，人物獲得黑暗生物特性，獲得黑暗視覺，能夠在黑暗中視物。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="我魂如夜"></div>
@@ -162,13 +178,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +3 ，耐力 +2 ，決心 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 我志如鐵" data-level="C">
+<div class="tb" id="f-1-3" data-trait="提升 - 我志如鐵" data-level="C">
 <div class="tb-name">提升 - 我志如鐵</div>
 <div class="tb-text"><p>人物在對抗心靈影響能力時獲得 6DP 褻瀆加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升 - 我志如鐵"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 我命如怨" data-level="C">
+<div class="tb" id="f-1-4" data-trait="提升 - 我命如怨" data-level="C">
 <div class="tb-name">提升 - 我命如怨</div>
 <div class="tb-text"><p>你每有 1 點傳奇決心，則耐力獲得 1 點內在加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升 - 我命如怨"></div>
@@ -183,19 +199,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +4 ，耐力 +3 ，決心 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="我心如冰" data-level="B">
+<div class="tb" id="f-1-5" data-trait="我心如冰" data-level="B">
 <div class="tb-name">我心如冰</div>
 <div class="tb-text"><p>心已封凍，藉由超自然的體質而外放，人物周圍捲動着永不停息的雪風。人物主動進行的互動系檢定獲得 3DP 內在減值，人物獲得 2 點全傷害吸收以及 6 點偏斜防禦。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="我心如冰"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 我魂如夜" data-level="B">
+<div class="tb" id="f-1-6" data-trait="提升 - 我魂如夜" data-level="B">
 <div class="tb-name">提升 - 我魂如夜</div>
 <div class="tb-text"><p>你的生物類型變爲不死生物，並且獲得生命值調整。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升 - 我魂如夜"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 我命如怨" data-level="B">
+<div class="tb" id="f-1-7" data-trait="提升 - 我命如怨" data-level="B">
 <div class="tb-name">提升 - 我命如怨</div>
 <div class="tb-text"><p>你可以將你決心值得一半作爲內在加值加在你的耐力相關檢定上。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升 - 我命如怨"></div>
@@ -210,19 +226,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +6 ，耐力 +4 ，決心 +6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 我命如怨" data-level="A">
+<div class="tb" id="f-1-8" data-trait="提升 - 我命如怨" data-level="A">
 <div class="tb-name">提升 - 我命如怨</div>
 <div class="tb-text"><p>你獲得等同於你傳奇決心的上的傷害忽略。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升 - 我命如怨"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 我志如鐵" data-level="A">
+<div class="tb" id="f-1-9" data-trait="提升 - 我志如鐵" data-level="A">
 <div class="tb-name">提升 - 我志如鐵</div>
 <div class="tb-text"><p>人物可以經過一個漫長的過程，將自己的意志貫徹進生命之中。每天人物可以進行共計 1 小時的陰暗而痛苦的自省冥想，每總計進行 2 小時，就可以獲得 1 點生命值上限，上限爲人物的決心值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升 - 我志如鐵"></div>
 
 </div>
-<div class="tb" data-trait="不可涉足的陰影" data-level="A">
+<div class="tb" id="f-1-10" data-trait="不可涉足的陰影" data-level="A">
 <div class="tb-name">不可涉足的陰影</div>
 <div class="tb-text"><p>每天一次，你可以將你的所有負面能力集中在一人身上。指定一個目標，你的黑暗能量貫穿自己的身體並誘導你的行動，使你在攻擊此人時忽略他盔甲加值、格擋加值、閃避加值，這一效果持續一場景。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="不可涉足的陰影"></div>

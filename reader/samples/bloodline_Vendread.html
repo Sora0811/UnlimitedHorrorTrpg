@@ -123,31 +123,47 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>Vendread</h1>
 <div class="meta"><span><b>本質</b>特異本質</span><span><b>前提</b>曾經死亡過</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">總述</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+2，決心+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="歸來者" data-level="D">
+<div class="tb" id="f-1-0" data-trait="歸來者" data-level="D">
 <div class="tb-name">歸來者<span class="rank">負特性</span></div>
 <div class="tb-text"><p>你每隔24小時便會失去1點意志力。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="歸來者"></div>
 
 </div>
-<div class="tb" data-trait="復仇死者" data-level="D">
+<div class="tb" id="f-1-1" data-trait="復仇死者" data-level="D">
 <div class="tb-name">復仇死者</div>
 <div class="tb-text"><p>僅針對不死生物，你在攻擊與防禦上分別獲得1個附加成功。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="復仇死者"></div>
 
 </div>
-<div class="tb" data-trait="屠魔俠" data-level="D">
+<div class="tb" id="f-1-2" data-trait="屠魔俠" data-level="D">
 <div class="tb-name">屠魔俠<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你無視前提獲得並可以使用輪迴隊專長：除魔獵人。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="屠魔俠"></div>
@@ -161,19 +177,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+3，決心+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="核" data-level="C">
+<div class="tb" id="f-1-3" data-trait="核" data-level="C">
 <div class="tb-name">核</div>
 <div class="tb-text"><p>你獲得1點全傷害吸收能力。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="核"></div>
 
 </div>
-<div class="tb" data-trait="黑夜夢魘" data-level="C">
+<div class="tb" id="f-1-4" data-trait="黑夜夢魘" data-level="C">
 <div class="tb-name">黑夜夢魘</div>
 <div class="tb-text"><p>你獲得C級免疫措手不及的能力。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="黑夜夢魘"></div>
 
 </div>
-<div class="tb" data-trait="復仇死者誕生" data-level="C">
+<div class="tb" id="f-1-5" data-trait="復仇死者誕生" data-level="C">
 <div class="tb-name">復仇死者誕生</div>
 <div class="tb-text"><p>每回合一次，當你生命值中最好的狀態爲[L]時，你可以支付1點意志力並立刻將自身生命槽中1點惡性傷害或2點嚴重傷害恢復爲完好，並在所有檢定上獲得1DP內在加值，該內在加值可疊加，持續一個場景，這無需動作。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="復仇死者誕生"></div>
@@ -187,19 +203,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+4，決心+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="阿尼瑪・你的女神" data-level="B">
+<div class="tb" id="f-1-6" data-trait="阿尼瑪・你的女神" data-level="B">
 <div class="tb-name">阿尼瑪・你的女神</div>
 <div class="tb-text"><p>由你造成的傷害不會觸發護命玉佩或支線等級低於本血統等級的，與護命玉佩效果類似的能力（包括但不限於替身甲，“福星高照”特性等，具體可由ST裁定）。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="阿尼瑪・你的女神"></div>
 
 </div>
-<div class="tb" data-trait="復仇死者之夜" data-level="B">
+<div class="tb" id="f-1-7" data-trait="復仇死者之夜" data-level="B">
 <div class="tb-name">復仇死者之夜</div>
 <div class="tb-text"><p>你獲得不死生物特性。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="復仇死者之夜"></div>
 
 </div>
-<div class="tb" data-trait="地獄犬與斯特里克斯" data-level="B">
+<div class="tb" id="f-1-8" data-trait="地獄犬與斯特里克斯" data-level="B">
 <div class="tb-name">地獄犬與斯特里克斯<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你失去6點意志力上限，之後你可以在以下兩頭召喚生物中選擇一頭，一旦選定不可更改，之後你可以花費5分鐘召喚該生物，持續時間爲永久。</p><p>你同一時間最多擁有1名以此法召喚的生物，在輪到其行動時，你能夠如同操控自己人物一般操控其行動，該生物死亡或被解除召喚後會立刻化作光點完全消失，不會遺留任何痕跡，解除召喚是一個整輪動作。</p><p>每次召喚時，召喚生物都會重置所有狀態，但召喚生物死亡後必須在8小時後才能再次召喚，主動解除召喚則必須在2個場景後才能再次召喚。</p><p>召喚生物具體屬性如下：</p><p>地獄犬</p><p>體積：3</p><p>力量16 敏捷11 耐力16</p><p>智力6 感知11 決心6</p><p>風度6 操控6 沉着11</p><p>技能：</p><p>肉搏10 求生10 運動10</p><p>躲藏5 調查5 脅迫5</p><p>感受5</p><p>專長：精通先攻3 輕靈戰士4</p><p>攻擊：擁有武器傷害爲12L的天生武器與16點天生防禦。</p><p>心靈鏈接：你與地獄犬共享視野並具有“心靈鏈接”。</p><p>不死生物：地獄犬是不死生物</p><p>疾病撕咬：地獄犬的近戰肉搏攻擊造成的傷害類型爲毒素傷害，這是一個B級毒素效果，並且其在肉搏技能上擁有全專業，在求生與運動技能上擁有自我保護專業。</p><p>斯特里克斯（烏鴉）</p><p>體積：1</p><p>力量6 敏捷16 耐力6</p><p>智力6 感知16 決心6</p><p>風度6 操控6 沉着6</p><p>技能：</p><p>肉搏4 求生8 運動8</p><p>躲藏8 調查10 感受4</p><p>專長：警覺3</p><p>攻擊：擁有武器傷害爲3L的天生武器與3點天生防禦。</p><p>心靈鏈接：你與斯特里克斯共享視野並具有“心靈鏈接”。</p><p>不死生物：斯特里克斯是不死生物</p><p>高空索敵：斯特里克斯擁有等同於自身基礎移動速度兩倍的飛行速度，機動性爲完美，並且其在調查技能上擁有全專業。</p><p>鷹眼視覺：斯特里克斯擁有B級特異本質偵測能力，範圍等同於其敏感範圍。</p><p>死亡指名：斯特里克斯可以花費一個標準動作選擇一名位於其敏感範圍內的單位，之後被選定的目標在受到針對不死生物起效的能力時被視同不死生物，但這不會對目標本身帶來任何實質的影響，該效果持續一個場景。斯特里克斯同一時間只能指定一名目標，主動取消指定是一個迅捷動作。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="地獄犬與斯特里克斯"></div>
@@ -213,19 +229,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+6，決心+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="爆誕" data-level="A">
+<div class="tb" id="f-1-9" data-trait="爆誕" data-level="A">
 <div class="tb-name">爆誕</div>
 <div class="tb-text"><p>你可以花費一個標準動作開啓本特性，效果持續期間只要你位於敵人攻擊範圍內，所有感知到你存在的敵人都必須優先攻擊你，這是一個A級影響心靈的效果，持續一個場景，關閉本特性是一個標準動作。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="爆誕"></div>
 
 </div>
-<div class="tb" data-trait="誅邪俠" data-level="A">
+<div class="tb" id="f-1-10" data-trait="誅邪俠" data-level="A">
 <div class="tb-name">誅邪俠<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>僅針對不死生物，當你對其成功造成傷害時，你可以將該次傷害中不超過你決心值*1點傷害提升至惡性傷害，並且以此法造成的惡性傷害無法治療與恢復，這是一個A級詛咒效果，持續時間爲永久。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="誅邪俠"></div>
 
 </div>
-<div class="tb" data-trait="白晝黎明" data-level="A">
+<div class="tb" id="f-1-11" data-trait="白晝黎明" data-level="A">
 <div class="tb-name">白晝黎明</div>
 <div class="tb-text"><p>只有在具白晝與黑夜之分的位面或星球，你才能獲得本特性提供的好處。</p><p>每8小時一次，當時間由黑夜轉換至白晝時，你所有生命值恢復至完好並清除身上所有不良狀態點數。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="白晝黎明"></div>

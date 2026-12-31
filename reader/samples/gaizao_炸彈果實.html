@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>炸彈果實</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>巴洛克工作室MR5所擁有的果實，炸彈果實的爆炸屬於超自然現象，但是依然會產生化學反應，例如引燃汽油或者引爆其他爆炸物。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">炸彈果實技能樹</a> <a href="#s3">修煉</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">超人系 -超能力</span>
@@ -138,19 +154,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓炸彈果實技能樹</span><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="接觸爆炸" data-level="C">
+<div class="tb" id="f-1-0" data-trait="接觸爆炸" data-level="C">
 <div class="tb-name">接觸爆炸<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你使用自己的天生武器成功命中目標時，則可以發動一次爆炸，爆炸的範圍爲你的傳奇耐力/米，對範圍內的所有目標造成範圍嚴重物理傷害X點，被命中的目標無法反射豁免，範圍內的其餘目標反射豁免。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="接觸爆炸"></div>
 
 </div>
-<div class="tb" data-trait="鼻屎炸彈" data-level="C">
+<div class="tb" id="f-1-1" data-trait="鼻屎炸彈" data-level="C">
 <div class="tb-name">鼻屎炸彈<span class="rank">雙特效</span></div>
 <div class="tb-text"><p>你可以 用你 自己 身體的任何組織 （甚至 包括 鼻屎）作爲分類爲“爆炸物”的物品來使用，其威力相當於普通手雷。或者你可以將原本分類爲“爆炸物”的物品中的“爆炸”特性的範圍傷害提升X點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="鼻屎炸彈"></div>
 
 </div>
-<div class="tb" data-trait="爆炸體" data-level="C">
+<div class="tb" id="f-1-2" data-trait="爆炸體" data-level="C">
 <div class="tb-name">爆炸體<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你免疫自己引發的爆炸，同時當你受到“爆炸”“炮擊”特性造成的傷害時，可以忽略 X點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="爆炸體"></div>
@@ -164,11 +180,11 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="炸彈果實技能樹">
 <h3 class="branch-h">炸彈果實技能樹</h3>
 <div class="skills">
-<article class="skill" data-branch="炸彈果實技能樹">
+<article class="skill" id="k-2-0" data-branch="炸彈果實技能樹">
 <h4>呼吸爆炸</h4>
 <p>你可以用呼出的 空氣直接爆炸 。</p><div class="effect"><p>以一個標準動作，對你前方120°追星範圍，射程5米/耐力值範圍內，所有目標造成X點範圍嚴重物理傷害。你進行一次耐力+運動（吐息）檢定，每有1點成功數，則目標的反射檢定失去1DP。</p></div>
 </article>
-<article class="skill" data-branch="炸彈果實技能樹">
+<article class="skill" id="k-2-1" data-branch="炸彈果實技能樹">
 <h4>惡性爆炸</h4>
 <div class="effect"><p>你現在造成的爆炸傷害中，不超過你傳奇耐力的部分變爲惡性傷害。</p></div>
 </article>

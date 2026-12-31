@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">瞳術</div>
 <h1>緋紅之眼</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>描述：窟廬塔族族人，原來在窟廬塔的深山地區隱居。當他們情緒激動的時候，瞳孔會變成緋紅色。擁有“世上七大美色”之一的窟廬塔族族人，引來了爲了奪取[緋紅之眼]的十三隻蜘蛛――幻影旅團的襲擊，最後，窟廬塔族就只剩下酷拉皮卡一人。</p></div>
 </header>
 <nav class="toc"><a href="#s0">稱號等級</a></nav>
-<section id="s0" id="sec-3256780172167902029" class="block"><h2>稱號等級</h2><div class="levels">
+<section id="s0" id="sec-2099227901780686046" class="block"><h2>稱號等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D級（一次性）</span>
@@ -138,7 +154,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：念能力</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="絕對時間" data-level="D">
+<div class="tb" id="f-1-0" data-trait="絕對時間" data-level="D">
 <div class="tb-name">絕對時間<span class="rank">七特性</span></div>
 <div class="tb-text"><p>當你陷入憤怒中（具體由ST裁定）或觸發惡德：憤怒時，本瞳術會強制開啓，此時你的瞳孔會變爲緋紅色。你也可以花費自由動作支付1點念能力主動開啓本瞳術，之後你每過5輪便需要在當前輪行動開始時支付1點能量以維持本瞳術（這無需動作），否則本瞳術會立刻關閉。主動關閉本瞳術是一個自由動作。</p><p>瞳術開啓期間你會在風度上獲得2點表現加值，決心上獲得2點表現加值。</p><p>並且在使用念能力下的能力時不會因爲念能力系別不同而承受減值，同時還可以如同你的念能力同時屬於念能力所有系別一般獲得對應的加值（比如說，使用應用技“纏”“練”“周”“硬”“堅”時，可以如同強化系能力者一樣獲得DP加值。使用應用技“隱”時，可以如同具現化系能力者一樣獲得DP加值。），如果你已開啓念能力能量池，則無論你的念能力原本爲哪種系別，你的念能力都會改爲特質系，持續一個場景。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="絕對時間"></div>

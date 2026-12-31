@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>西鬥月拳</h1>
@@ -133,14 +149,14 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>操孔針<span class="price">C+2000</span></h4>
 <p>西鬥月拳對穴道的位置無比熟悉，即使隔着十多米也能準確打中，由此開發出隔空打穴的招數。</p><div class="effect"><p>所有點穴打擊的減值減少 2，還可用弓、弩或針類投擲武器，對一個不超過你感知*3 米內的敵人發動點穴打擊。</p></div>
 </article>
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-1" data-branch="">
 <h4>奧義 相雷掌<span class="price">A+6000</span></h4>
 <p>西鬥爲實戰拳法，在戰場上很難保證自己不被擊中，所以最佳的戰術就是在對方擊中自己的同時還擊，並將對手一擊必殺。</p><div class="effect"><p>在遭受一次近戰攻擊的時候，你可消耗 5 點能量宣佈發動本招；本招在面對本次攻擊時你失去基礎防禦，但在被擊中後可瞬間還擊，對方失去閃避與格擋防禦。</p></div>
 </article>

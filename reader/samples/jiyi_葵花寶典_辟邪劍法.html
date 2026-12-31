@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>葵花寶典_辟邪劍法</h1>
@@ -134,7 +150,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <section id="s1" class="block"><h2>先訣</h2>
 <div class="skill-branch" data-branch="">
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-0" data-branch="">
 <h4>先訣<span class="price">500</span></h4>
 <p>欲練神功，引刀自宮。若不自宮，功起熱生。熱從身起，身燃而生。由下竄上，燥亂不定。即便熱止，身傷不止。自宮以後，真氣自生。匯入丹田，無有制礙。氣生之法，思色是苦。厭苦舍離，以達性靜。性靜以後，手若拈花。氣繞任脈諸穴，方匯丹田。氣成之後，人若新生，妙及無比。再配性淡之食草。如木耳、草菇、冬瓜、薯類等，練藥而食。此功一成，出手如雷。招式何用？隨手一招，敵不及防，即是殺招。</p><div class="effect"><p>揮刀自宮：支付500點分數，主神將會立即幫助你進行自宮，沒有任何痛苦及副作用。</p><p>自宮後，你在力量和耐力相關檢定上承受1DP內在減值，在意志檢定上獲得3DP完美加值，在判斷你的性別時，你始終被視爲較不利的一位。</p><p>若你以任何手段修復了你的生殖器官，你立即，且不可避免的失去該強化所有的能力。</p><p>特殊的是，如果你已經自宮，則你的再生或者接續斷肢類能力，你可以選擇不長出生殖器已避免失去本強化。</p></div>
 <p class="snote">特性：揮刀自宮</p>
@@ -142,32 +158,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 </div>
 </section>
-<section id="s2" id="sec-6612865030322704640" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s2" id="sec-7301900002882504022" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">葵花寶典第一重</span>
 <span class="price">D+500</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="葵花真氣" data-level="D">
+<div class="tb" id="f-3-0" data-trait="葵花真氣" data-level="D">
 <div class="tb-name">葵花真氣</div>
 <div class="tb-text"><p>你獲得D級內力，但功法鎖定爲“內丹術”，若你已擁有內力，則使內力上限提高5點，並將功法強制更改爲“內丹術”。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="葵花真氣"></div>
 
 </div>
-<div class="tb" data-trait="真陰意" data-level="D">
+<div class="tb" id="f-3-1" data-trait="真陰意" data-level="D">
 <div class="tb-name">真陰意</div>
 <div class="tb-text"><p>你在敏捷和耐力相關檢定上獲得1DP修行加值，同時你在力量和耐力相關檢定上再承受1DP內在減值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="真陰意"></div>
 
 </div>
-<div class="tb" data-trait="鬼魅身" data-level="D">
+<div class="tb" id="f-3-2" data-trait="鬼魅身" data-level="D">
 <div class="tb-name">鬼魅身</div>
 <div class="tb-text"><p>迅捷動作開啓，支付1點內力，使你的基礎移動速度增加10米，並在防禦上獲得3點閃避加值，你每輪必須以一個自由動作支付1點內力維持此效果，該效果佔用身法位。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="鬼魅身"></div>
 
 </div>
-<div class="tb" data-trait="返老還童" data-level="D">
+<div class="tb" id="f-3-3" data-trait="返老還童" data-level="D">
 <div class="tb-name">返老還童</div>
 <div class="tb-text"><p>練成此功後，你重返壯年時期，停止肉體成長，容顏不再衰老，青春永駐，但這不代表你免疫使你衰老的效果，你依然會壽盡而亡。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="返老還童"></div>
@@ -182,25 +198,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">C+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-真陰意" data-level="C">
+<div class="tb" id="f-3-4" data-trait="提升-真陰意" data-level="C">
 <div class="tb-name">提升-真陰意</div>
 <div class="tb-text"><p>你在敏捷和耐力相關檢定上再獲得2DP修行加值，同時你在力量和耐力相關檢定上再承受2DP內在減值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升-真陰意"></div>
 
 </div>
-<div class="tb" data-trait="剎那" data-level="C">
+<div class="tb" id="f-3-5" data-trait="剎那" data-level="C">
 <div class="tb-name">剎那</div>
 <div class="tb-text"><p>你所持握的任何體積不超過3點的，擁有利刃（具體由ST裁定）的物品總是視爲擁有“匕首”與“劍”分類。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="剎那"></div>
 
 </div>
-<div class="tb" data-trait="提升-鬼魅身" data-level="C">
+<div class="tb" id="f-3-6" data-trait="提升-鬼魅身" data-level="C">
 <div class="tb-name">提升-鬼魅身</div>
 <div class="tb-text"><p>開啓鬼魅身時所需支付的內力提升至3點，增加的基礎移動速度提升至20米，在防禦上提供的閃避加值提升至6點，每輪仍需以一個自由動作支付1點內力維持鬼魅身的效果。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升-鬼魅身"></div>
 
 </div>
-<div class="tb" data-trait="真氣化生" data-level="C">
+<div class="tb" id="f-3-7" data-trait="真氣化生" data-level="C">
 <div class="tb-name">真氣化生</div>
 <div class="tb-text"><p>你的生命值增加2點，你的內力可以視作真氣使用，這意味着你能夠購買以真氣爲前提的強化，並在使用該強化時消耗內力。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="真氣化生"></div>
@@ -215,25 +231,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">B+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-真陰意" data-level="B">
+<div class="tb" id="f-3-8" data-trait="提升-真陰意" data-level="B">
 <div class="tb-name">提升-真陰意</div>
 <div class="tb-text"><p>你在敏捷和耐力相關檢定上再獲得3DP修行加值，同時你在力量和耐力相關檢定上再承受3DP內在減值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-真陰意"></div>
 
 </div>
-<div class="tb" data-trait="提升-剎那" data-level="B">
+<div class="tb" id="f-3-9" data-trait="提升-剎那" data-level="B">
 <div class="tb-name">提升-剎那</div>
 <div class="tb-text"><p>你在遠程投擲攻擊檢定與近戰白刃攻擊檢定上獲得6DP速度加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-剎那"></div>
 
 </div>
-<div class="tb" data-trait="提升-鬼魅身" data-level="B">
+<div class="tb" id="f-3-10" data-trait="提升-鬼魅身" data-level="B">
 <div class="tb-name">提升-鬼魅身</div>
 <div class="tb-text"><p>開啓鬼魅身時所需支付的內力提升至5點，增加的基礎移動速度提升至30米，在防禦上提供的閃避加值提升至12點，你可以在自己回合內的任意時刻進行移動，即使這次移動處於多次攻擊之間、正在維持專注或是對方使用反射動作時也是如此，但你每輪最多可移動的距離仍不得超過你的陸行速度，你每輪需以一個自由動作支付3點內力維持鬼魅身的效果。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-鬼魅身"></div>
 
 </div>
-<div class="tb" data-trait="金丹鑄成" data-level="B">
+<div class="tb" id="f-3-11" data-trait="金丹鑄成" data-level="B">
 <div class="tb-name">金丹鑄成</div>
 <div class="tb-text"><p>只要你的內力池不空，你在每輪開始時恢復等同於你耐力附加成功數+感知附加成功數的內力值，每輪以此法恢復的內力值最多不得超過你葵花寶典的等級（D1C2B3A4S5）。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="金丹鑄成"></div>
@@ -248,25 +264,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">A+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-真陰意" data-level="A">
+<div class="tb" id="f-3-12" data-trait="提升-真陰意" data-level="A">
 <div class="tb-name">提升-真陰意</div>
 <div class="tb-text"><p>你在敏捷和耐力相關檢定上再獲得4DP修行加值，同時你在力量和耐力相關檢定上再承受4DP內在減值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-真陰意"></div>
 
 </div>
-<div class="tb" data-trait="提升-剎那" data-level="A">
+<div class="tb" id="f-3-13" data-trait="提升-剎那" data-level="A">
 <div class="tb-name">提升-剎那</div>
 <div class="tb-text"><p>你在遠程投擲攻擊與近戰白刃攻擊具有18點【高速優勢】，並且可以忽略10點特定部位攻擊減值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-剎那"></div>
 
 </div>
-<div class="tb" data-trait="提升-鬼魅身" data-level="A">
+<div class="tb" id="f-3-14" data-trait="提升-鬼魅身" data-level="A">
 <div class="tb-name">提升-鬼魅身</div>
 <div class="tb-text"><p>鬼魅身持續期間，你受到攻擊時可以以一個反射動作移動最多不超過你基礎移動速度的距離。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-鬼魅身"></div>
 
 </div>
-<div class="tb" data-trait="日出東方" data-level="A">
+<div class="tb" id="f-3-15" data-trait="日出東方" data-level="A">
 <div class="tb-name">日出東方</div>
 <div class="tb-text"><p>每部影片3次，以一個自由動作支付等同於內力池上限四分之三（向上取整）或30點內力（兩者取高），你立刻獲得一個完整的回合。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="日出東方"></div>
@@ -282,17 +298,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">辟邪劍譜</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="辟邪劍譜">
+<article class="skill" id="k-5-0" data-branch="辟邪劍譜">
 <h4>辟邪總訣<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>見效果</span></div>
 <div class="effect"><p>被動-你的基礎移動速度提升20米。</p><p>當你使用武器分類爲“劍”或“匕首”或“暗器”的武器對進行攻擊時，你可以以一個自由動作針對每個受到你攻擊的目標分別進行一次感知+調查（偵查） 檢定，DC爲目標白刃技能的附加成功與敏捷上的附加成功之和+5，若你成功，則該次攻擊可以忽略對方在防禦上的格擋加值。</p></div>
 </article>
-<article class="skill" data-branch="辟邪劍譜">
+<article class="skill" id="k-5-1" data-branch="辟邪劍譜">
 <h4>流星飛墮<span class="price">C+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點內力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span></div>
 <p>辟邪劍法第一十三招。此招必取對方項上人頭。</p><div class="effect"><p>進行一次近戰白刃攻擊檢定，針對目標頭部進行一次特定部位攻擊，但無須承受特定部位攻擊減值，該次攻擊改爲造成等同於傷害數的暈眩點數，目標以強韌檢定豁免；此外，將等同於目標因本招式而承受的暈眩點數*1點傷害加深一級。</p><p>當你身處高處（包括但不限於在空中飛行，站在地勢較高的區域，從高處躍下，具體可由ST裁定）向低處的目標施展本招式時，你在該次檢定上獲得2個附加成功。</p></div>
 </article>
-<article class="skill" data-branch="辟邪劍譜">
+<article class="skill" id="k-5-2" data-branch="辟邪劍譜">
 <h4>江上弄 笛<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點內力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span></div>
 <p>辟邪劍法第二十招，此招重招式連綿不絕。</p><div class="effect"><p>進行一次近戰白刃攻擊檢定，該次檢定獲得等同於你運動技能的速度加值，並且獲得8點招式加值。</p><p>你可以額外支付3點內力，進行一次額外的近戰白刃攻擊檢定，若如此做，你本輪內作出的所有攻擊，包括由這種招數得到的額外攻擊，都需要承受4DP招式減值，並且這次額外攻擊無法享受本招式帶來的速度加值和招式加值。同時，這兩次攻擊視爲同一次攻擊。</p></div>
@@ -300,12 +316,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="辟邪劍譜">
+<article class="skill" id="k-5-3" data-branch="辟邪劍譜">
 <h4>掃蕩羣魔<span class="price">B+4000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點內力</span><span><b>射程</b>無</span><span><b>範圍</b>以你爲中心半徑等同於你基礎移動速度一半的球型範圍</span><span><b>目標</b>無</span></div>
 <p>辟邪劍法第四十二招。劍勢狠辣，橫斬豎劈。</p><div class="effect"><p>進行一次白刃攻擊檢定，該次攻擊獲得等同於你風度值的速度加值，對範圍內的敵人造成等同於成功數的物理嚴重傷害，視爲同時覺有揮砍穿刺鈍擊三種傷害類型，目標以反射豁免；同時，本招式還會對範圍內的敵人造成等同於成功數的目眩點數，目標以強韌豁免。</p></div>
 </article>
-<article class="skill" data-branch="辟邪劍譜">
+<article class="skill" id="k-5-4" data-branch="辟邪劍譜">
 <h4>羣邪辟易<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>見效果</span><span><b>消耗</b>3點內力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>見效果</span></div>
 <p>辟邪劍法第一式。</p><div class="effect"><p>被動效果：你的近戰白刃攻擊獲得8點【高速優勢】，可以與其他來源的【高速優勢】疊加計算。</p><p>進行一次衝鋒攻擊，該次衝鋒攻擊可以自由轉向，無須沿直線移動，同時你可以對沖鋒路徑上的所有敵人各進行一次近戰白刃攻擊，並且每次攻擊都能獲得衝鋒攻擊帶來的衝鋒加值。</p></div>
@@ -313,7 +329,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="辟邪劍譜">
+<article class="skill" id="k-5-5" data-branch="辟邪劍譜">
 <h4>紫氣東來<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>7點內力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span></div>
 <p>辟邪劍法第五十六招。</p><div class="effect"><p>當你受到任何針對你的攻擊時（這意味着你受到範圍攻擊時無法發動本招式），若其可以造成傷害，則你可以以一個反射動作發動本招式，之後僅針對該次攻擊，你可以額外支付內力降低你受到的傷害，在計算傷害減免、吸收、抵消和忽略等能力後，你每額外支付1點內力，便能使你受到的1點傷害降低一級，但針對每點傷害，你只能使其降低一級。（也就是說你在將1點惡性傷害降級至嚴重傷害後，無法再支付內力繼續將該點傷害降級至衝擊傷害。）</p><p>除此之外，當你受到任何針對你的攻擊時，無論其是否能夠造成傷害，只要攻擊者位於你當前所持握的武器的觸及或射程範圍內，你便能進行一次反射檢定，若此次反射檢定的成功數大於對方該次攻擊或施法檢定的成功數，你便能立刻使用持握的武器對其進行一次攻擊，該次攻擊無法攀附任何招式，但是被動能力照常生效。</p></div>

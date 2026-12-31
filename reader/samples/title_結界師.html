@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>結界師</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>擒抱檢定你無法因爲你的體積使對方獲得任何減值。但是對方可以。</p><p>### C 級： C+1500</p><p>#### 結界術 - 滅</p><p>使用時間：標準動作，若爲持咒狀態，則動作下降爲移動動作</p><p>消耗：3</p><p>單手結印，念出一個字“滅”，對你選擇的一個你所釋放的結界中一切目標造成物理傷害（包括靈體或虛體），你只能對被你關在結界裏的目標造成傷害，即使該結界僅困住該目標的一部分，你也可以且只能對結界內的這部分造成傷害。</p><p>進行一次施法骰檢定，以此檢定成功數對該目標造成傷害，強韌減免，但由於其被結界之力削弱，所以此檢定減少你結界師稱號等級的成功數。</p><p>增幅：額外增加 1 點消耗，則額外多選擇一個你所釋放的結界，對該結界內中一切目標造成物理傷害。</p><p>增幅：當你的結界師等級到達 B 級時，額外增加 3 點消耗，所有傷害變爲力場傷害。</p><p>#### 結 - 絕界</p><p>使用時間：標準動作</p><p>消耗：3</p><p>結界的最高領域，顏色爲紫色加渾沌，屬於極黑暗的空間，觸碰到的東西將被結界之力撕碎並吸收進異界，是以保護自己爲目標的結界術。</p><p>你只能在自己身上釋放絕界，在你釋放絕界後，你需要進行一次施法骰檢定，記錄該成功數。</p><p>一切以你爲目標的技能 / 法術 / 攻擊的攻擊成功數或施法骰成功數等需要進行檢定來確定造成效果的檢定都會減少你的這次施法骰成功數點的 DP 數，若該效果無需進行任何檢定即可造成效果，則其需要以意志力進行檢定，獲得等額的減值，若沒有任何一個成功，則其效果對你無效，每次阻擋皆無論成功失敗都會累積 1 點靈感疲勞。</p><p>同時所有你身邊 5 米範圍內的目標和物品每輪都會受到你決心附加成功數 + 神祕學附加成功點力場傷害（無視敵我）。並且你獲得飛行能力，飛行機動性爲完美，飛行速度爲你的基礎速度。</p><p>### B 級： B+3000</p><p>結 - 擬態</p><p>消耗：5</p><p>對目標施展一個結界，並且使結界的外表變得與周圍的環境一樣，同時隱藏的氣味，熱感，重力等可偵察因素。你進行一個施法檢定，成功數必須大於目標的體積纔可對目標施展本法術，成功後目標視爲隱身狀態，在判定其反偵測等級時等於你的稱號等級。</p><p>結界術 - 御</p><p>使用時間：標準動作</p><p>消耗：5</p><p>持續時間：24 小時</p><p>結界師用來保護自己可以在異界生存的結界術，在你身軀外側製造一層貼身的結界，使你自身獲得【三防】特性，外界的任何氣息、光線、輻射，真空，高壓等因素都會被該結界轉換成適宜你生存的情況。但是這並不意味着你可以無視宇宙的無重力環境以及水中的糾纏等環境因素。</p><p>當該法術持續時間結束時，你可以花費一個自由動作花費 3 點消耗，延長法術 24 小時。</p><p>增幅：你施展本法術時，目標可以不爲自身，若如此你需要額外花費 3 點消耗，使一個目標獲得結界術 - 御的效果。</p><p>### A 級： A+6000</p></div></section>
-<section id="s1" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">結界師基礎</span>
@@ -138,7 +154,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 D 級結界師技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="結界術-結" data-level="D">
+<div class="tb" id="f-2-0" data-trait="結界術-結" data-level="D">
 <div class="tb-name">結界術-結</div>
 <div class="tb-text"><p>使用時間：整輪動作</p><p>消耗：1</p><p>目標：一個目標</p><p>單手結印，念出一個字“結”，展開結界，將怪物困在結界裏</p><p>你進行一次施法骰檢定。目標反射豁免。</p><p>你以對抗的結果的勝出數爲該結界的體積。 若結界體積大於目標的體積，則對方被你完全困在結界內，否則結界施展失敗。</p><p>你與目標之間失去效果線，但是依然有視野線，雙方互相視爲全掩蔽，攻擊目標必須先攻擊結界。</p><p>被結界困住的目標無法移動，但可以針對結界進行攻擊。</p><p>結界術 - 結可以如同困住實體一般困住靈體或虛體。</p><p>增幅：後續獲得，你可以同時使用多個增幅效果。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="結界術-結"></div>
@@ -153,13 +169,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 C 級結界師技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="結界術-解" data-level="C">
+<div class="tb" id="f-2-1" data-trait="結界術-解" data-level="C">
 <div class="tb-name">結界術-解</div>
 <div class="tb-text"><p>使用時間：迅捷動作或者反射動作</p><p>消耗：0</p><p>單手結印，念出一個字“解”，解開一個你選擇的你所釋放的結界，使其化光碎片消失。</p><p>增幅：額外增加 1 點消耗，則額外多選擇一個你所釋放的結界，使其化光碎片消失。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="結界術-解"></div>
 
 </div>
-<div class="tb" data-trait="蓄力" data-level="C">
+<div class="tb" id="f-2-2" data-trait="蓄力" data-level="C">
 <div class="tb-name">蓄力</div>
 <div class="tb-text"><p>你花費 1 點消耗，可以以標準動作蓄力，蓄力可以使你下一次施展結界術獲得你神祕學等額的 DP 無名加值，若你蓄力後的下一輪你沒有施展任何結界術則蓄力效果消失，但是你可以花費 1 點魔力繼續蓄力以維持效果，並且再次獲得等額的無名加值（可與之前蓄力的無名加值疊加），你最多蓄力相當於你稱號等級 / 輪。</p><p>並且你打開了 C 級結界師技能樹</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="蓄力"></div>
@@ -174,19 +190,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 B 級結界師技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="瞬息" data-level="B">
+<div class="tb" id="f-2-3" data-trait="瞬息" data-level="B">
 <div class="tb-name">瞬息</div>
 <div class="tb-text"><p>你現在施展結界術――結非常熟練，可以額外消耗 5 點消耗，以迅捷動作或者反射動作施展，但是你一旦以反射動作施展，則你在本輪或下一輪內無法再次使用結界術――結。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="瞬息"></div>
 
 </div>
-<div class="tb" data-trait="擊破" data-level="B">
+<div class="tb" id="f-2-4" data-trait="擊破" data-level="B">
 <div class="tb-name">擊破</div>
 <div class="tb-text"><p>你獲得了擊破他人結界的能力：結界術――破。、</p><p>並且你打開了 B 級結界師技能樹</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="擊破"></div>
 
 </div>
-<div class="tb" data-trait="結界術-破" data-level="B">
+<div class="tb" id="f-2-5" data-trait="結界術-破" data-level="B">
 <div class="tb-name">結界術-破</div>
 <div class="tb-text"><p>讀取結界的波動，並穿透進去。</p><p>使用時間：標準動作</p><p>消耗：5</p><p>你遇到任何結界或專業爲結界的法術，可以使用標準動作解讀在結界內 / 外，解讀該結界。</p><p>單手結印，念出一個字“破”，你進行施法骰檢定，與該結界的施展者進行施法對抗，若沒有施法骰則進行意志對抗，若沒有施法者則根據結界等級確定 DC 。（ D6 ， C12 ， B18 ， A24 ， S30 ）若你成功，則你可以在這個結界上打開一個門戶。這個門戶一開始僅爲一人高，即可以通過 5 體積的單位，你每持續施法 1 輪可將門戶擴大 5 體積，但無論你持續施法多少輪，門戶的面積最大不會超過這個結界面積的一半。你可以使用反射動作將這個門戶關閉</p><p>如果你想解讀具有報警能力的結界而又想不讓施展這個結界的施法者發現，則你必須同時進行一次隱匿檢定，對抗對方的偵查檢定，若檢定未通過，則具有報警能力的結界會正常生效，若檢定通過，則你屏蔽了報警結界對你的感知。</p><p>當你解讀自己的結界時降低爲自由動作，並且視爲自動成功，如果你站在自己的結界並解讀它，你可以不打開門戶立刻進入這個結界內，你也可以用自由動作在該結界上打開門戶。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="結界術-破"></div>
@@ -201,19 +217,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 A 級結界師技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="擴散" data-level="A">
+<div class="tb" id="f-2-6" data-trait="擴散" data-level="A">
 <div class="tb-name">擴散</div>
 <div class="tb-text"><p>你現在施展結界術――結可以一次性施展多個。你每額外花費 1 點消耗，則可以再製造一個結界術――結，多個結可以疊加，上限不超過你決心的附加成功數。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="擴散"></div>
 
 </div>
-<div class="tb" data-trait="無想" data-level="A">
+<div class="tb" id="f-2-7" data-trait="無想" data-level="A">
 <div class="tb-name">無想</div>
 <div class="tb-text"><p>你對周圍的感知能力變得非常敏銳，你的敏感範圍提升感知 *20 米，並且如常擴大你的模糊範圍，你可以感知周邊的風吹草動，視爲偵測等級爲稱號等級的觸覺及聽覺感知能力，可以精確定位，你免疫措手不及。</p><p>你獲得了結界師的最高結界――真界。</p><p>並且你打開了 A 級結界師技能樹</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="無想"></div>
 
 </div>
-<div class="tb" data-trait="真界" data-level="A">
+<div class="tb" id="f-2-8" data-trait="真界" data-level="A">
 <div class="tb-name">真界</div>
 <div class="tb-text"><p>使用時間：標準動作</p><p>消耗：7</p><p>範圍：稱號等級 *1000 米</p><p>持續時間：[ 技能等級 +3]/ 分鐘</p><p>雙手結印，念出兩個字“真界”。</p><p>真界是一種可以創造新世界的術，相比絕界的消滅和排斥，真界是把一切 &quot; 歸零 &quot; ，是一種接近神的術。在真界裏，可以憑藉術者的意志和喜好，生成或修復某樣事物。但是由於原版發動真界消耗過於強大，術者通常會死亡，這是由主神改良（削弱）後的弱化版真界。</p><p>在真界中的所有友軍（你可以自由選擇）每輪都會獲得你施法骰成功數點治療點數，每點治療點數可使其受到的嚴重傷害恢復成完好，每 2 點治療點數可使其受到的惡性傷害恢復爲完好。你可以使用標準動作建造或恢復一件物品或一棟建築，只要結界內有任何人見過或能回憶起某件物品或建築的樣子，即使其化爲粉末你也可以將其完美建造或修復出來，並且使其可以正常使用，但若其具備某些帶有支線的效果，則無法生效。被你憑空建造出來的物品 / 建築離開真界後僅可持續存在 1 天， 1 天后會慢慢化光碎片消散，被你修復的物品 / 建築即使離開真界後也不會消散。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="真界"></div>
@@ -226,13 +242,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>結界術-天穴<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1</span></div>
 <div class="effect"><p>單手結印，念出兩個字“天穴”，你可以在掌心打開天穴，通過天穴將你所想吸入異界的東西吸進去……</p></div>
 <p class="snote">增幅：每提升 1 級可額外花費 2 點消耗提高體積上限</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>結界術-念絲<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1</span></div>
 <div class="effect"><p>單手結印，念出兩個字“念絲”，在結印的那隻手的指尖伸出一條長長的靈力細絲……</p></div>
@@ -241,12 +257,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-2" data-branch="">
 <h4>結界術-滅<span class="price">C+1500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作，若爲持咒狀態，則動作下降爲移動動作</span><span><b>消耗</b>3</span></div>
 <div class="effect"><p>單手結印，念出一個字“滅”，對你選擇的一個你所釋放的結界中一切目標造成物理傷害……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-3" data-branch="">
 <h4>結-絕界<span class="price">C+1500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3</span></div>
 <div class="effect"><p>結界的最高領域，顏色爲紫色加渾沌……</p></div>
@@ -254,12 +270,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-4" data-branch="">
 <h4>結-擬態<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>消耗</b>5</span></div>
 <div class="effect"><p>對目標施展一個結界，並且使結界的外表變得與周圍的環境一樣……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-5" data-branch="">
 <h4>結界術-御<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5</span><span><b>持續</b>24 小時</span></div>
 <div class="effect"><p>結界師用來保護自己可以在異界生存的結界術，在你身軀外側製造一層貼身的結界……</p></div>

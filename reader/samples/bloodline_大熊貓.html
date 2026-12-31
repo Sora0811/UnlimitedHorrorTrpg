@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>大熊貓</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>世界上最萌的是什麼？蘿莉？貓咪？還是毛絨玩具？不不不，這些都不萌，最萌的動物是來自中國的“滾滾”！！</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性血統</span>
@@ -138,25 +154,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+4 耐力+4 風度+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="大熊貓" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="大熊貓" data-level="一次性">
 <div class="tb-name">大熊貓</div>
 <div class="tb-text"><p>你的外貌變成一隻大熊貓，具體的毛皮的黑白花紋佈置你可以自己選擇，但是必須遵守大熊貓的普遍規律，你獲得3級或者是你的母語當前等級的熊族語(你可以照常說人話)，你獲得“攀爬”專業，並且進行相關檢定時獲得2點附加成功。由於你肥嘟嘟的身體，你針對原本就造成衝擊傷害的衝擊傷害獲得4點傷害忽略。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="大熊貓"></div>
 
 </div>
-<div class="tb" data-trait="萌貨" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="萌貨" data-level="一次性">
 <div class="tb-name">萌貨</div>
 <div class="tb-text"><p>沒有任何人可以抵抗滾滾的誘惑！沒有！</p><p>你每有1點傳奇風度，那麼敵人對你進行攻擊時獲得2點士氣減值，你的傾城之貌可以對人類起效。由於你太肥了，所以你的脖子“沒了”，敵人攻擊你咽喉時額外獲得4點特定部位減值。在你進行任何交際的相關檢定時的時候，你可以以風度替換操控進行檢定。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="萌貨"></div>
 
 </div>
-<div class="tb" data-trait="熊人族無所畏懼！" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="熊人族無所畏懼！" data-level="一次性">
 <div class="tb-name">熊人族無所畏懼！<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的基礎移動速度增加40米，衝鋒時你的基礎防禦增加6點，這意味着你可以多衝鋒一些距離，當你進行擒抱相關檢定時你的體積視爲增加5點。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="熊人族無所畏懼！"></div>
 
 </div>
-<div class="tb" data-trait="熊掌" data-level="一次性">
+<div class="tb" id="f-1-3" data-trait="熊掌" data-level="一次性">
 <div class="tb-name">熊掌</div>
 <div class="tb-text"><p>有的人說熊貓這種萌物沒有啥戰鬥力，你對此表示：老子是一隻熊誒，給我一點起碼的尊重好嗎？！</p><p>你的熊掌擁有鋒利的爪子和恐怖的力量，你熊掌是天生武器，擁有等於你傳奇力量+1L的武器傷害，傷害類型爲鈍擊/揮砍/穿刺。當你以天生武器進行肉搏攻擊且成功命中目標時，你可以立即以一個移動動作對目標展開擒抱。</p><p>但是你由於你的熊掌，你無法使用體積小於3的槍械，因爲那玩意兒太小了點，你沒法扣動它的扳機。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="熊掌"></div>

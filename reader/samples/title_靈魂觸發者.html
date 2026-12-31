@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>靈魂觸發者</h1>
@@ -165,7 +181,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="opt-result" id="opt-result"></div>
 </section>
 <div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="刀鋒" onclick="setBranch(this.dataset.b)">刀鋒</button><button type="button" class="bb-btn" data-b="戰刀" onclick="setBranch(this.dataset.b)">戰刀</button><button type="button" class="bb-btn" data-b="撞針" onclick="setBranch(this.dataset.b)">撞針</button><button type="button" class="bb-btn" data-b="權杖" onclick="setBranch(this.dataset.b)">權杖</button><button type="button" class="bb-btn" data-b="加農" onclick="setBranch(this.dataset.b)">加農</button><button type="button" class="bb-btn" data-b="大鐮" onclick="setBranch(this.dataset.b)">大鐮</button><button type="button" class="bb-btn" data-b="戰斧" onclick="setBranch(this.dataset.b)">戰斧</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
-<section id="s4" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s4" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
@@ -180,7 +196,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">刀鋒</div>
 <div class="marks"><span class="mark tree">技能樹：刀鋒技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="刀鋒" data-level="D">
+<div class="tb" id="f-5-0" data-trait="刀鋒" data-level="D">
 <div class="tb-name">刀鋒</div>
 <div class="tb-text"><p>你的白刃提升一級（最高到 5 級），並獲得白刃專業：長刀，若原本已有這個專業則改爲在使用刀攻擊時獲得 3dp 加值，你可以學習刀鋒類的魂技以及購買刀鋒類魂力武器和魂力戰甲。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="刀鋒"></div>
@@ -195,7 +211,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">戰刀</div>
 <div class="marks"><span class="mark tree">技能樹：戰刀技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰刀" data-level="D">
+<div class="tb" id="f-5-4" data-trait="戰刀" data-level="D">
 <div class="tb-name">戰刀</div>
 <div class="tb-text"><p>你的肉搏提升一級（最高到 5 級），並獲得白刃專業：拳劍，若原本已有這個專業則改爲在使用拳劍攻擊時獲得 3dp 加值，你可以學習戰刀類的魂技以及購買戰刀類魂力武器和魂力裝甲。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="戰刀"></div>
@@ -210,7 +226,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">撞針</div>
 <div class="marks"><span class="mark tree">技能樹：撞針技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="撞針" data-level="D">
+<div class="tb" id="f-5-8" data-trait="撞針" data-level="D">
 <div class="tb-name">撞針</div>
 <div class="tb-text"><p>你的槍械提升一級（最高到 5 級），並獲得槍械專業：手槍，若原本已有這個專業則改爲在使用手槍攻擊時獲得 3dp 加值，你可以學習撞針類的魂技以及購買撞針類魂力武器和魂力戰鬥服。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="撞針"></div>
@@ -225,7 +241,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">權杖</div>
 <div class="marks"><span class="mark tree">技能樹：權杖技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="權杖" data-level="D">
+<div class="tb" id="f-5-12" data-trait="權杖" data-level="D">
 <div class="tb-name">權杖</div>
 <div class="tb-text"><p>你的白刃提升一級（最高到 5 級），並獲得白刃專業：巨錘，若原本已有這個專業則改爲在使用錘攻擊時獲得 3dp 加值，你可以學習權杖類的魂技以及購買權杖類魂力武器和魂力戰鬥服。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="權杖"></div>
@@ -240,7 +256,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">加農</div>
 <div class="marks"><span class="mark tree">技能樹：加農技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加農" data-level="D">
+<div class="tb" id="f-5-16" data-trait="加農" data-level="D">
 <div class="tb-name">加農</div>
 <div class="tb-text"><p>你的槍械提升一級（最高到 5 級），並獲得槍械專業：炮，若原本已有這個專業則改爲在使用加農炮攻擊時獲得 3dp 加值，你可以學習加農類的魂技以及購買加農類魂力武器和魂力裝甲。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="加農"></div>
@@ -255,7 +271,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">大鐮</div>
 <div class="marks"><span class="mark tree">技能樹：大鐮技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="大鐮" data-level="D">
+<div class="tb" id="f-5-20" data-trait="大鐮" data-level="D">
 <div class="tb-name">大鐮</div>
 <div class="tb-text"><p>你的白刃提升一級（最高到 5 級），並獲得白刃專業：鐮刀，若原本已有這個專業則改爲在使用鐮刀攻擊時獲得 3dp 加值，你可以學習大鐮類的魂技以及購買大鐮類魂力武器和魂力裝甲。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="大鐮"></div>
@@ -270,7 +286,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">戰斧</div>
 <div class="marks"><span class="mark tree">技能樹：戰斧技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰斧" data-level="D">
+<div class="tb" id="f-5-24" data-trait="戰斧" data-level="D">
 <div class="tb-name">戰斧</div>
 <div class="tb-text"><p>你的白刃提升一級（最高到 5 級），並獲得白刃專業：戰斧，若原本已有這個專業則改爲在使用斧攻擊時獲得 3dp 加值，你可以學習戰斧類的魂技以及購買戰斧類魂力武器和魂力戰甲。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="戰斧"></div>
@@ -291,7 +307,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">刀鋒</div>
 <div class="marks"><span class="mark tree">技能樹：刀鋒技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="刀鋒" data-level="C">
+<div class="tb" id="f-5-1" data-trait="刀鋒" data-level="C">
 <div class="tb-name">刀鋒</div>
 <div class="tb-text"><p>被在自己觸及範圍內的角色選爲攻擊對象時，可以選擇針對本次攻擊失去所有的閃避防禦，若如此做，你可在對方攻擊結束之後立刻以一個反射動作進行一次針對他的不附加招式的反擊。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="刀鋒"></div>
@@ -306,7 +322,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">戰刀</div>
 <div class="marks"><span class="mark tree">技能樹：戰刀技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰刀" data-level="C">
+<div class="tb" id="f-5-5" data-trait="戰刀" data-level="C">
 <div class="tb-name">戰刀</div>
 <div class="tb-text"><p>任何 10 米 +1 米 / 持用者決心之內被你認爲是友方的目標，包括你自己獲得等同你決心附加成功 3 倍的盾牌防禦。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="戰刀"></div>
@@ -321,7 +337,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">撞針</div>
 <div class="marks"><span class="mark tree">技能樹：撞針技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="撞針" data-level="C">
+<div class="tb" id="f-5-9" data-trait="撞針" data-level="C">
 <div class="tb-name">撞針</div>
 <div class="tb-text"><p>每當來源爲你的單體治療效果發生時，在受到治療的對象周圍任何 10 米 +1 米 / 持用者決心之內被你認爲是友方的目標獲得等同其一半的治療效果，這個治療效果的來源不視爲你。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="撞針"></div>
@@ -336,7 +352,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">權杖</div>
 <div class="marks"><span class="mark tree">技能樹：權杖技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="權杖" data-level="C">
+<div class="tb" id="f-5-13" data-trait="權杖" data-level="C">
 <div class="tb-name">權杖</div>
 <div class="tb-text"><p>任何 10 米 +1 米 / 持用者決心之內被你認爲是友方的目標，包括你自己可以在攻擊，防禦，對抗範圍攻擊的判定上獲得 +1DP 士氣加值，你在決心上每有一個自動成功，這個加值就會提升 1 點</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="權杖"></div>
@@ -351,7 +367,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">加農</div>
 <div class="marks"><span class="mark tree">技能樹：加農技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加農" data-level="C">
+<div class="tb" id="f-5-17" data-trait="加農" data-level="C">
 <div class="tb-name">加農</div>
 <div class="tb-text"><p>任何 10 米 +1 米 / 持用者決心之內被你認爲是友方的目標，包括你自己使用消耗能量的能力時，能量消耗減少 1 點，最低 1 點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="加農"></div>
@@ -366,7 +382,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">大鐮</div>
 <div class="marks"><span class="mark tree">技能樹：大鐮技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="大鐮" data-level="C">
+<div class="tb" id="f-5-21" data-trait="大鐮" data-level="C">
 <div class="tb-name">大鐮</div>
 <div class="tb-text"><p>當你周圍敏捷米範圍內的敵人受到來自你的同伴的攻擊後，你可以立刻以一個反射動作移動到他身邊，以你的敏捷 + 白刃對抗他的反射，若你成功，可立刻對其追加一次不附加招式的攻擊。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="大鐮"></div>
@@ -381,7 +397,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">戰斧</div>
 <div class="marks"><span class="mark tree">技能樹：戰斧技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰斧" data-level="C">
+<div class="tb" id="f-5-25" data-trait="戰斧" data-level="C">
 <div class="tb-name">戰斧</div>
 <div class="tb-text"><p>你可以以一個移動動作移動至自己力量米範圍的一個友方角色身邊並同時爲自己和其進行一次格擋，均使用你的數值來計算格擋防禦。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="戰斧"></div>
@@ -402,7 +418,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">刀鋒</div>
 <div class="marks"><span class="mark tree">技能樹：刀鋒技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="刀鋒" data-level="B">
+<div class="tb" id="f-5-2" data-trait="刀鋒" data-level="B">
 <div class="tb-name">刀鋒</div>
 <div class="tb-text"><p>使用 C 級特性進行反擊時，你每失去一點閃避防禦都會使你的反擊獲得 1DP 速度加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="刀鋒"></div>
@@ -417,7 +433,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">戰刀</div>
 <div class="marks"><span class="mark tree">技能樹：戰刀技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰刀" data-level="B">
+<div class="tb" id="f-5-6" data-trait="戰刀" data-level="B">
 <div class="tb-name">戰刀</div>
 <div class="tb-text"><p>任何 10 米 +1 米 / 持用者決心之內被你認爲是友方的目標，包括你自己獲得等同你決心附加成功的防禦附加成功。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="戰刀"></div>
@@ -432,7 +448,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">撞針</div>
 <div class="marks"><span class="mark tree">技能樹：撞針技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="撞針" data-level="B">
+<div class="tb" id="f-5-10" data-trait="撞針" data-level="B">
 <div class="tb-name">撞針</div>
 <div class="tb-text"><p>C 級特性的適用範圍提升至所有來源爲你的治療效果。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="撞針"></div>
@@ -447,7 +463,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">權杖</div>
 <div class="marks"><span class="mark tree">技能樹：權杖技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="權杖" data-level="B">
+<div class="tb" id="f-5-14" data-trait="權杖" data-level="B">
 <div class="tb-name">權杖</div>
 <div class="tb-text"><p>任何 10 米 +1 米 / 持用者決心之內被你認爲是敵方的目標，在攻擊，防禦，對抗範圍攻擊的判定上獲得 -1DP 士氣減值值，你在決心上每有一個自動成功，這個減值就會提升 1 點</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="權杖"></div>
@@ -462,7 +478,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">加農</div>
 <div class="marks"><span class="mark tree">技能樹：加農技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加農" data-level="B">
+<div class="tb" id="f-5-18" data-trait="加農" data-level="B">
 <div class="tb-name">加農</div>
 <div class="tb-text"><p>對於任何 10 米 +1 米 / 持用者決心之內被你認爲是友方的目標，若你決心上有一個附加成功，則可以再減少 1 點能量消耗，最少 1 點。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="加農"></div>
@@ -477,7 +493,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">大鐮</div>
 <div class="marks"><span class="mark tree">技能樹：大鐮技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="大鐮" data-level="B">
+<div class="tb" id="f-5-22" data-trait="大鐮" data-level="B">
 <div class="tb-name">大鐮</div>
 <div class="tb-text"><p>在使用 C 級特性進行追擊時，你的攻擊檢定可以獲得等同之前同伴造成傷害 dp 的士氣加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="大鐮"></div>
@@ -492,7 +508,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">戰斧</div>
 <div class="marks"><span class="mark tree">技能樹：戰斧技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰斧" data-level="B">
+<div class="tb" id="f-5-26" data-trait="戰斧" data-level="B">
 <div class="tb-name">戰斧</div>
 <div class="tb-text"><p>在使用 C 級特性進行格擋時，消耗一點意志，你和對象會獲得等同你決心附加的快療，直到你下次行動結束。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="戰斧"></div>
@@ -513,7 +529,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">刀鋒</div>
 <div class="marks"><span class="mark tree">技能樹：刀鋒技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="刀鋒" data-level="A">
+<div class="tb" id="f-5-3" data-trait="刀鋒" data-level="A">
 <div class="tb-name">刀鋒</div>
 <div class="tb-text"><p>任何 10 米 +1 米 / 持用者決心之內被你認爲是友方的目標獲得你 C 特性的反擊能力以及 B 特性對其的增幅。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="刀鋒"></div>
@@ -528,7 +544,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">戰刀</div>
 <div class="marks"><span class="mark tree">技能樹：戰刀技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰刀" data-level="A">
+<div class="tb" id="f-5-7" data-trait="戰刀" data-level="A">
 <div class="tb-name">戰刀</div>
 <div class="tb-text"><p>你在進行格擋時可把決心作爲格擋加值添加到格擋防禦上，並且額外獲得決心附加的防禦附加</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="戰刀"></div>
@@ -543,7 +559,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">撞針</div>
 <div class="marks"><span class="mark tree">技能樹：撞針技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="撞針" data-level="A">
+<div class="tb" id="f-5-11" data-trait="撞針" data-level="A">
 <div class="tb-name">撞針</div>
 <div class="tb-text"><p>受到你治療以及治療波及的單位，直到其下一次行動結束，所有行動以及防禦上，獲得等同治療量的士氣加值（此處的治療量回復 1 點衝擊傷害視爲 1 點治療量，回覆 1 點嚴重傷害視爲 2 點治療量，回覆 1 點惡性傷害視爲 4 點治療量）。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="撞針"></div>
@@ -558,7 +574,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">權杖</div>
 <div class="marks"><span class="mark tree">技能樹：權杖技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="權杖" data-level="A">
+<div class="tb" id="f-5-15" data-trait="權杖" data-level="A">
 <div class="tb-name">權杖</div>
 <div class="tb-text"><p>任何在 1 米 / 決心內的敵對目標都承受你決心的精神束縛效果（意志對抗）。這個影響不會疊加，只有在範圍內時纔會承受這個效果，但多次出入範圍不會導致變化，除非其意志值有所提升或者某項能力給予其新的對抗機會。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="權杖"></div>
@@ -573,7 +589,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">加農</div>
 <div class="marks"><span class="mark tree">技能樹：加農技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加農" data-level="A">
+<div class="tb" id="f-5-19" data-trait="加農" data-level="A">
 <div class="tb-name">加農</div>
 <div class="tb-text"><p>任何 10 米 +1 米 / 持用者決心之內除你以外的角色使用消耗通用能量的能力時，你可以立刻回覆等量的魂力。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="加農"></div>
@@ -588,7 +604,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">大鐮</div>
 <div class="marks"><span class="mark tree">技能樹：大鐮技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="大鐮" data-level="A">
+<div class="tb" id="f-5-23" data-trait="大鐮" data-level="A">
 <div class="tb-name">大鐮</div>
 <div class="tb-text"><p>任何 10 米 +1 米 / 持用者決心之內被你認爲是友方的目標獲得你 C 特性的追擊能力以及 B 特性對其的增幅。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="大鐮"></div>
@@ -603,7 +619,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">戰斧</div>
 <div class="marks"><span class="mark tree">技能樹：戰斧技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰斧" data-level="A">
+<div class="tb" id="f-5-27" data-trait="戰斧" data-level="A">
 <div class="tb-name">戰斧</div>
 <div class="tb-text"><p>在使用 B 特性獲得快療的同時，你和對象可以立刻回覆快療數值的嚴重傷害或者一半的惡性傷害。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="戰斧"></div>
@@ -613,53 +629,53 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s6" class="block"><h2>刀鋒魂力武器</h2><div class="features">
-<article class="feature"><h3>刀鋒型式 [ 標準 ]<span class="rank">構成</span><span class="ref">p48–p56</span></h3><div class="ftext"><p>本質：特異本質</p><p>分類：刀</p><p>描述：劍身很有特點，屬於標準的長刀，平時是以刀柄加部分刀背的狀態存在。</p><p>基本武器屬性：武器傷害 7L ，破甲 2</p><p>特殊武器屬性：【魔法】</p><p>魂力構造：注入 1 點魂力之後可以構築出魂力的刀刃，持續一個場景或 15 分鐘（取高）。構築出來的武器只能由創造者使用，不可轉交他人。</p><p>靈活：可以使用敏捷作爲攻擊檢定的相關屬性。</p><p>對靈武器：本武器可以正常攻擊靈體。</p></div></article>
-<article class="feature"><h3>刀鋒型式 [ 烈風 ]<span class="rank">構成</span><span class="ref">p57–p60</span></h3><div class="ftext"><p>能夠將注入的魂力汝暴風雨般釋放。</p><p>基本武器屬性：武器傷害提升 3L ，破甲提升 2 點，獲得【 9 加骰】。</p><p>獲得新特性：決心之刃：持有者的信念決定了靈魂之刃的鋒利度，使用時可以將持有者的決心附加成功加在武器傷害上， A 級時可將決心值加在傷害上限上。</p></div></article>
-<article class="feature"><h3>刀鋒型式 [ 月光 ]<span class="rank">構成</span><span class="ref">p61–p64</span></h3><div class="ftext"><p>如月光般靜謐而閃耀，蘊含了持有者的守護之心。</p><p>基本武器屬性：武器傷害再提升 3L ，獲得 4 點破魔。</p><p>獲得新特性：魂力增幅：在使用“魂力構造”特性時，可額外支付不超過武器等級 2 倍的魂力，每一點可以使武器的傷害、破甲和破魔提升一點。</p></div></article>
-<article class="feature"><h3>刀鋒型式 [ 雷電 ]<span class="rank">構成</span><span class="ref">p65–p69</span></h3><div class="ftext"><p>擁有雷電之名，以高攻擊力爲傲。</p><p>基本武器屬性：武器傷害在提升 3L ，破甲提升 2 點，破魔提升 2 點，加骰提升 1 級。</p><p>武器特殊屬性：獲得【神兵】特性。</p><p>獲得新特性：信念之破：當使用本武器進行攻擊時，持有者決心上每一個附加成功可以無視一點 DR 或者傷害吸收或者傷害抵消。</p><p>戰刀（標準魂力武器）</p></div></article>
+<article class="feature" id="a-6-0"><h3>刀鋒型式 [ 標準 ]<span class="rank">構成</span><span class="ref">p48–p56</span></h3><div class="ftext"><p>本質：特異本質</p><p>分類：刀</p><p>描述：劍身很有特點，屬於標準的長刀，平時是以刀柄加部分刀背的狀態存在。</p><p>基本武器屬性：武器傷害 7L ，破甲 2</p><p>特殊武器屬性：【魔法】</p><p>魂力構造：注入 1 點魂力之後可以構築出魂力的刀刃，持續一個場景或 15 分鐘（取高）。構築出來的武器只能由創造者使用，不可轉交他人。</p><p>靈活：可以使用敏捷作爲攻擊檢定的相關屬性。</p><p>對靈武器：本武器可以正常攻擊靈體。</p></div></article>
+<article class="feature" id="a-6-1"><h3>刀鋒型式 [ 烈風 ]<span class="rank">構成</span><span class="ref">p57–p60</span></h3><div class="ftext"><p>能夠將注入的魂力汝暴風雨般釋放。</p><p>基本武器屬性：武器傷害提升 3L ，破甲提升 2 點，獲得【 9 加骰】。</p><p>獲得新特性：決心之刃：持有者的信念決定了靈魂之刃的鋒利度，使用時可以將持有者的決心附加成功加在武器傷害上， A 級時可將決心值加在傷害上限上。</p></div></article>
+<article class="feature" id="a-6-2"><h3>刀鋒型式 [ 月光 ]<span class="rank">構成</span><span class="ref">p61–p64</span></h3><div class="ftext"><p>如月光般靜謐而閃耀，蘊含了持有者的守護之心。</p><p>基本武器屬性：武器傷害再提升 3L ，獲得 4 點破魔。</p><p>獲得新特性：魂力增幅：在使用“魂力構造”特性時，可額外支付不超過武器等級 2 倍的魂力，每一點可以使武器的傷害、破甲和破魔提升一點。</p></div></article>
+<article class="feature" id="a-6-3"><h3>刀鋒型式 [ 雷電 ]<span class="rank">構成</span><span class="ref">p65–p69</span></h3><div class="ftext"><p>擁有雷電之名，以高攻擊力爲傲。</p><p>基本武器屬性：武器傷害在提升 3L ，破甲提升 2 點，破魔提升 2 點，加骰提升 1 級。</p><p>武器特殊屬性：獲得【神兵】特性。</p><p>獲得新特性：信念之破：當使用本武器進行攻擊時，持有者決心上每一個附加成功可以無視一點 DR 或者傷害吸收或者傷害抵消。</p><p>戰刀（標準魂力武器）</p></div></article>
 </div></section>
 <section id="s7" class="block"><h2>戰刀魂力武器</h2><div class="features">
-<article class="feature"><h3>戰刀 [ 石楠 ]<span class="rank">構成</span><span class="ref">p163–p171</span></h3><div class="ftext"><p>本質：特異本質</p><p>分類：特殊武器（拳劍）</p><p>描述：一對擁有着穩定攻擊力的拳劍。</p><p>武器基本屬性：武器傷害 5L ，破甲 2.</p><p>武器特殊屬性：【肉搏武器】【魔法】</p><p>魂力構築：平時是以拳套的狀態存在，注入 1 點魂力之後可以構築出魂力的刀刃，持續一個場景或 15 分鐘（取高），構築出來的武器只能由創造者使用，不可轉交他人。</p><p>靈活：可以使用敏捷作爲攻擊檢定的相關屬性。</p><p>對靈武器：本武器可以正常攻擊靈體。</p></div></article>
-<article class="feature"><h3>戰刀 [ 菟葵 ]<span class="rank">構成</span><span class="ref">p172–p175</span></h3><div class="ftext"><p>刀刃很小，能使出強力一擊。</p><p>基本武器屬性：武器傷害提升 2 點，破甲提升 2 點，獲得【 9 加骰】特性</p><p>獲得新特性：決心之刃：持有者的信念決定了靈魂之刃的鋒利度，使用時可以將持有者的決心附加成功加在武器傷害上， A 級時可將決心值加在傷害上限上。</p></div></article>
-<article class="feature"><h3>戰刀 [ 銀蓮 ]<span class="rank">構成</span><span class="ref">p176–p179</span></h3><div class="ftext"><p>設計高雅，蘊含了持有者的守護之心。</p><p>基本武器屬性：武器傷害再提升 2L ，獲得 4 點破魔。</p><p>獲得新特性：魂力增幅：在使用“魂力構造”特性時，可額外支付不超過武器等級 2 倍的魂力，每一點可以使武器的傷害、破甲和破魔提升一點。</p></div></article>
-<article class="feature"><h3>戰刀 [ 荼蘼 ]<span class="rank">構成</span><span class="ref">p180–p184</span></h3><div class="ftext"><p>閃耀着光輝的刀刃宣示着絕大的攻擊力。</p><p>基本武器屬性：武器傷害在提升 3L ，破甲提升 2 點，破魔提升 2 點，加骰提升 1 級。</p><p>武器特殊屬性：獲得【神兵】特性。</p><p>獲得新特性：信念之破：當使用本武器進行攻擊時，持有者決心上每一個附加成功可以無視一點 DR 或者傷害吸收或者傷害抵消。</p><p>撞針（標準魂力武器）</p></div></article>
+<article class="feature" id="a-7-0"><h3>戰刀 [ 石楠 ]<span class="rank">構成</span><span class="ref">p163–p171</span></h3><div class="ftext"><p>本質：特異本質</p><p>分類：特殊武器（拳劍）</p><p>描述：一對擁有着穩定攻擊力的拳劍。</p><p>武器基本屬性：武器傷害 5L ，破甲 2.</p><p>武器特殊屬性：【肉搏武器】【魔法】</p><p>魂力構築：平時是以拳套的狀態存在，注入 1 點魂力之後可以構築出魂力的刀刃，持續一個場景或 15 分鐘（取高），構築出來的武器只能由創造者使用，不可轉交他人。</p><p>靈活：可以使用敏捷作爲攻擊檢定的相關屬性。</p><p>對靈武器：本武器可以正常攻擊靈體。</p></div></article>
+<article class="feature" id="a-7-1"><h3>戰刀 [ 菟葵 ]<span class="rank">構成</span><span class="ref">p172–p175</span></h3><div class="ftext"><p>刀刃很小，能使出強力一擊。</p><p>基本武器屬性：武器傷害提升 2 點，破甲提升 2 點，獲得【 9 加骰】特性</p><p>獲得新特性：決心之刃：持有者的信念決定了靈魂之刃的鋒利度，使用時可以將持有者的決心附加成功加在武器傷害上， A 級時可將決心值加在傷害上限上。</p></div></article>
+<article class="feature" id="a-7-2"><h3>戰刀 [ 銀蓮 ]<span class="rank">構成</span><span class="ref">p176–p179</span></h3><div class="ftext"><p>設計高雅，蘊含了持有者的守護之心。</p><p>基本武器屬性：武器傷害再提升 2L ，獲得 4 點破魔。</p><p>獲得新特性：魂力增幅：在使用“魂力構造”特性時，可額外支付不超過武器等級 2 倍的魂力，每一點可以使武器的傷害、破甲和破魔提升一點。</p></div></article>
+<article class="feature" id="a-7-3"><h3>戰刀 [ 荼蘼 ]<span class="rank">構成</span><span class="ref">p180–p184</span></h3><div class="ftext"><p>閃耀着光輝的刀刃宣示着絕大的攻擊力。</p><p>基本武器屬性：武器傷害在提升 3L ，破甲提升 2 點，破魔提升 2 點，加骰提升 1 級。</p><p>武器特殊屬性：獲得【神兵】特性。</p><p>獲得新特性：信念之破：當使用本武器進行攻擊時，持有者決心上每一個附加成功可以無視一點 DR 或者傷害吸收或者傷害抵消。</p><p>撞針（標準魂力武器）</p></div></article>
 </div></section>
 <section id="s8" class="block"><h2>撞針魂力武器</h2><div class="features">
-<article class="feature"><h3>撞針 [ 慾望 ]<span class="rank">構成</span><span class="ref">p231–p239</span></h3><div class="ftext"><p>本質：特異本質</p><p>分類：手槍*2</p><p>體積：1</p><p>描述：小型易於操作，子彈如同光速般迅速的手槍。</p><p>武器基本屬性：武器傷害 4L ，破甲 2 ，基本射程 10+1 米 / 持有者決心</p><p>武器特殊屬性：【能量武器】【短點射】【長點射】【魔法】</p><p>魂力構築：注入 1 點魂力以及1個迅捷動作之後可以填充一個彈夾的彈藥，一個彈夾的子彈數量等同持有者的決心。彈夾持續一個場景或 15 分鐘（取高），本武器和彈夾只能由創造者使用，不可轉交他人。</p><p>對靈武器：本武器可以正常攻擊靈體。</p></div></article>
-<article class="feature"><h3>撞針 [ 魂座 ]<span class="rank">構成</span><span class="ref">p240–p243</span></h3><div class="ftext"><p>與手的適應性極高，彷彿可以和人融爲一體。</p><p>基本武器屬性：武器傷害提升 2 點，破甲提升 2 點，獲得【 9 加骰】特性</p><p>獲得新特性：決心之彈：持有者的信念決定了靈魂之彈的強度，使用時可以將持有者的決心附加成功加在武器傷害上， A 級時可將決心值加在傷害上限上。</p></div></article>
-<article class="feature"><h3>撞針 [ 謊言 ]<span class="rank">構成</span><span class="ref">p244–p249</span></h3><div class="ftext"><p>攻擊力進一步提高且易於操作。</p><p>基本武器屬性：武器傷害再提升 2 點，獲得 4 點破魔。</p><p>獲得新特性：魂力增幅與 魂力高速</p><p>魂力增幅：在使用“魂力構築”填充彈藥的時候，可額外支付不超過武器等級的魂力，每一點可以使在使用這些彈藥時武器的傷害、破甲和破魔提升一點。</p><p>魂力高速：使用這把槍攻擊時可無視至多等同你決心的閃避防禦。</p></div></article>
-<article class="feature"><h3>撞針 [ 撒旦 ]<span class="rank">構成</span><span class="ref">p250–p256</span></h3><div class="ftext"><p>宣告了死亡的到來。</p><p>基本武器屬性：武器傷害在提升 2L ，破甲提升 2 點，破魔提升 2 點，加骰提升 1 級。</p><p>武器特殊屬性：獲得【神兵】特性。</p><p>獲得新特性：信念之破信念之愈</p><p>信念之破：當使用本武器進行攻擊時，持有者決心上每一個附加成功可以無視一點 DR 或者傷害吸收或者傷害抵消。</p><p>信念之愈：使用本武器造成治療效果時。那些效果提升持有者決心上每一個附加成功的數值。</p><p>權杖（標準魂力武器）</p></div></article>
+<article class="feature" id="a-8-0"><h3>撞針 [ 慾望 ]<span class="rank">構成</span><span class="ref">p231–p239</span></h3><div class="ftext"><p>本質：特異本質</p><p>分類：手槍*2</p><p>體積：1</p><p>描述：小型易於操作，子彈如同光速般迅速的手槍。</p><p>武器基本屬性：武器傷害 4L ，破甲 2 ，基本射程 10+1 米 / 持有者決心</p><p>武器特殊屬性：【能量武器】【短點射】【長點射】【魔法】</p><p>魂力構築：注入 1 點魂力以及1個迅捷動作之後可以填充一個彈夾的彈藥，一個彈夾的子彈數量等同持有者的決心。彈夾持續一個場景或 15 分鐘（取高），本武器和彈夾只能由創造者使用，不可轉交他人。</p><p>對靈武器：本武器可以正常攻擊靈體。</p></div></article>
+<article class="feature" id="a-8-1"><h3>撞針 [ 魂座 ]<span class="rank">構成</span><span class="ref">p240–p243</span></h3><div class="ftext"><p>與手的適應性極高，彷彿可以和人融爲一體。</p><p>基本武器屬性：武器傷害提升 2 點，破甲提升 2 點，獲得【 9 加骰】特性</p><p>獲得新特性：決心之彈：持有者的信念決定了靈魂之彈的強度，使用時可以將持有者的決心附加成功加在武器傷害上， A 級時可將決心值加在傷害上限上。</p></div></article>
+<article class="feature" id="a-8-2"><h3>撞針 [ 謊言 ]<span class="rank">構成</span><span class="ref">p244–p249</span></h3><div class="ftext"><p>攻擊力進一步提高且易於操作。</p><p>基本武器屬性：武器傷害再提升 2 點，獲得 4 點破魔。</p><p>獲得新特性：魂力增幅與 魂力高速</p><p>魂力增幅：在使用“魂力構築”填充彈藥的時候，可額外支付不超過武器等級的魂力，每一點可以使在使用這些彈藥時武器的傷害、破甲和破魔提升一點。</p><p>魂力高速：使用這把槍攻擊時可無視至多等同你決心的閃避防禦。</p></div></article>
+<article class="feature" id="a-8-3"><h3>撞針 [ 撒旦 ]<span class="rank">構成</span><span class="ref">p250–p256</span></h3><div class="ftext"><p>宣告了死亡的到來。</p><p>基本武器屬性：武器傷害在提升 2L ，破甲提升 2 點，破魔提升 2 點，加骰提升 1 級。</p><p>武器特殊屬性：獲得【神兵】特性。</p><p>獲得新特性：信念之破信念之愈</p><p>信念之破：當使用本武器進行攻擊時，持有者決心上每一個附加成功可以無視一點 DR 或者傷害吸收或者傷害抵消。</p><p>信念之愈：使用本武器造成治療效果時。那些效果提升持有者決心上每一個附加成功的數值。</p><p>權杖（標準魂力武器）</p></div></article>
 </div></section>
 <section id="s9" class="block"><h2>權杖魂力武器</h2><div class="features">
-<article class="feature"><h3>權杖 [ 焦烤燉蛋 ]<span class="rank">構成</span><span class="ref">p310–p319</span></h3><div class="ftext"><p>本質：特異本質</p><p>分類：戰錘</p><p>描述：如同焦糖一樣將沾到的一切烤焦的巨錘。</p><p>武器基本屬性：武器傷害 8L ，破甲 3.</p><p>武器特殊屬性：【威猛】【魔法】</p><p>魂力構築：平時是以權杖的狀態存在，注入 1 點魂力之後可以構築出魂力的錘身，持續一個場景或 15 分鐘（取高），構築出來的武器只能由創造者使用，不可轉交他人。</p><p>重武器：使用者在攻擊時，會在攻擊檢定上承受 -5DP 器械減值以及 +3 附加成功器械加值。</p><p>對靈武器：本武器可以正常攻擊靈體。</p><p>力量之舞：使用本武器時的攻擊檢定只能使用力量作爲相關屬性。</p></div></article>
-<article class="feature"><h3>權杖 [ 鬆餅 ]<span class="rank">構成</span><span class="ref">p320–p324</span></h3><div class="ftext"><p>散發着剛考好的小松餅的香味。</p><p>基本武器屬性：武器傷害提升 3 點，破甲提升 2 點。</p><p>武器特殊屬性：獲得【眩暈】特性</p><p>獲得新特性：決心之錘：持有者的信念決定了靈魂之錘的重量，使用時可以將持有者的決心附加成功加在武器傷害上， A 級時可將決心值加在傷害上限上。</p></div></article>
-<article class="feature"><h3>權杖 [ 凍糕 ]<span class="rank">構成</span><span class="ref">p325–p329</span></h3><div class="ftext"><p>如同冰淇淋一樣受人喜愛。</p><p>基本武器屬性：武器傷害再提升 3 點，破甲再提升 1 點，獲得 6 點破魔。</p><p>祝福之錘：錘身顯現狀態下，人物在爲同伴帶來 DP 或者防禦上的加值時，該加值額外提升你決心附加成功數 / 點，若你有多個能力，則只能選擇一個發動。</p><p>魂力增幅：在使用“魂力構築”時，可額外支付不超過武器等級兩倍的魂力，每一點可以使武器的體積增加一點，對應的 dp 減少兩點，傷害、破甲和破魔提升一點，獲得一點附加成功。</p></div></article>
-<article class="feature"><h3>權杖 [ 布丁 ]<span class="rank">構成</span><span class="ref">p330–p334</span></h3><div class="ftext"><p>告訴你戰場並不想布丁一樣甜（天真）。</p><p>基本武器屬性：武器傷害在提升 4L ，破甲提升 3 點，破魔提升 3 點</p><p>武器特殊屬性：獲得【神兵】特性。</p><p>信念之破：當使用本武器進行攻擊時，持有者決心上每一個附加成功可以無視一點 DR 或者傷害吸收或者傷害抵消。</p><p>加農（標準魂力武器）</p></div></article>
+<article class="feature" id="a-9-0"><h3>權杖 [ 焦烤燉蛋 ]<span class="rank">構成</span><span class="ref">p310–p319</span></h3><div class="ftext"><p>本質：特異本質</p><p>分類：戰錘</p><p>描述：如同焦糖一樣將沾到的一切烤焦的巨錘。</p><p>武器基本屬性：武器傷害 8L ，破甲 3.</p><p>武器特殊屬性：【威猛】【魔法】</p><p>魂力構築：平時是以權杖的狀態存在，注入 1 點魂力之後可以構築出魂力的錘身，持續一個場景或 15 分鐘（取高），構築出來的武器只能由創造者使用，不可轉交他人。</p><p>重武器：使用者在攻擊時，會在攻擊檢定上承受 -5DP 器械減值以及 +3 附加成功器械加值。</p><p>對靈武器：本武器可以正常攻擊靈體。</p><p>力量之舞：使用本武器時的攻擊檢定只能使用力量作爲相關屬性。</p></div></article>
+<article class="feature" id="a-9-1"><h3>權杖 [ 鬆餅 ]<span class="rank">構成</span><span class="ref">p320–p324</span></h3><div class="ftext"><p>散發着剛考好的小松餅的香味。</p><p>基本武器屬性：武器傷害提升 3 點，破甲提升 2 點。</p><p>武器特殊屬性：獲得【眩暈】特性</p><p>獲得新特性：決心之錘：持有者的信念決定了靈魂之錘的重量，使用時可以將持有者的決心附加成功加在武器傷害上， A 級時可將決心值加在傷害上限上。</p></div></article>
+<article class="feature" id="a-9-2"><h3>權杖 [ 凍糕 ]<span class="rank">構成</span><span class="ref">p325–p329</span></h3><div class="ftext"><p>如同冰淇淋一樣受人喜愛。</p><p>基本武器屬性：武器傷害再提升 3 點，破甲再提升 1 點，獲得 6 點破魔。</p><p>祝福之錘：錘身顯現狀態下，人物在爲同伴帶來 DP 或者防禦上的加值時，該加值額外提升你決心附加成功數 / 點，若你有多個能力，則只能選擇一個發動。</p><p>魂力增幅：在使用“魂力構築”時，可額外支付不超過武器等級兩倍的魂力，每一點可以使武器的體積增加一點，對應的 dp 減少兩點，傷害、破甲和破魔提升一點，獲得一點附加成功。</p></div></article>
+<article class="feature" id="a-9-3"><h3>權杖 [ 布丁 ]<span class="rank">構成</span><span class="ref">p330–p334</span></h3><div class="ftext"><p>告訴你戰場並不想布丁一樣甜（天真）。</p><p>基本武器屬性：武器傷害在提升 4L ，破甲提升 3 點，破魔提升 3 點</p><p>武器特殊屬性：獲得【神兵】特性。</p><p>信念之破：當使用本武器進行攻擊時，持有者決心上每一個附加成功可以無視一點 DR 或者傷害吸收或者傷害抵消。</p><p>加農（標準魂力武器）</p></div></article>
 </div></section>
 <section id="s10" class="block"><h2>加農魂力武器</h2><div class="features">
-<article class="feature"><h3>加農 [ 山貓 ]<span class="rank">構成</span><span class="ref">p384–p394</span></h3><div class="ftext"><p>本質：特異本質</p><p>分類：炮</p><p>體積： 3</p><p>描述：減輕了重量，讓女性也能輕易操控的高機動炮擊武器。</p><p>武器基本屬性：武器傷害 6L ，破甲 2 ，基本射程爲 100+10 米 / 持有者決心值</p><p>武器特殊屬性：【魔法】【貫穿】【暴矢】【能量武器】</p><p>魂力構築：平時以炮形態存在，注入 1 點魂力之後可以構築出一發炮彈，持續一個場景或 15 分鐘（取高），本武器和構築出來的炮彈只能由創造者使用，不可轉交他人。</p><p>重武器：使用本武器進行攻擊時，會在攻擊檢定上承受 -5DP 器械減值以及 +3 附加成功器械加值。</p><p>非爆炸武器：本武器雖然分類爲炮，但是無法造成範圍傷害。</p><p>對靈武器：本武器可以正常攻擊靈體。</p></div></article>
-<article class="feature"><h3>加農 [ 豹式 ]<span class="rank">構成</span><span class="ref">p395–p398</span></h3><div class="ftext"><p>與花哨的外表相反，攻擊力相當強悍。</p><p>基本武器屬性：武器傷害提升 3 點，破甲提升 2 點。</p><p>獲得新特性：決心之炮：持有者的信念決定了靈魂之彈的貫穿力，使用時可以將持有者的決心附加成功加在武器傷害上， A 級時可將決心值加在傷害上限上。</p></div></article>
-<article class="feature"><h3>加農 [ 虎式 ]<span class="rank">構成</span><span class="ref">p399–p403</span></h3><div class="ftext"><p>攻擊力再度提升，且比外表看起來要輕。</p><p>基本武器屬性：武器傷害再提升 2 點，獲得 4 點破魔</p><p>減少損耗：使用這件武器發動能力時，可最多減少等同武器等級的能耗（但至少有 1 點能耗），本次技能檢定減少等同減少能耗的成功。</p><p>魂力增幅：在使用“魂力構築”時，可額外支付不超過武器等級兩倍的魂力，每一點可以使在使用這些彈藥時武器的 dp 減少兩點，傷害、破甲和破魔提升一點，獲得一點附加成功。</p></div></article>
-<article class="feature"><h3>加農 [ 獅式 ]<span class="rank">構成</span><span class="ref">p404–p408</span></h3><div class="ftext"><p>提升了對激烈戰鬥的適應性，威力非同小可。</p><p>基本武器屬性：武器傷害在提升 4L ，破甲提升 3 點，破魔提升 3 點</p><p>武器特殊屬性：獲得【神兵】特性。</p><p>信念之破：當使用本武器進行攻擊時，持有者決心上每一個附加成功可以無視一點 DR 或者傷害吸收或者傷害抵消。</p></div></article>
+<article class="feature" id="a-10-0"><h3>加農 [ 山貓 ]<span class="rank">構成</span><span class="ref">p384–p394</span></h3><div class="ftext"><p>本質：特異本質</p><p>分類：炮</p><p>體積： 3</p><p>描述：減輕了重量，讓女性也能輕易操控的高機動炮擊武器。</p><p>武器基本屬性：武器傷害 6L ，破甲 2 ，基本射程爲 100+10 米 / 持有者決心值</p><p>武器特殊屬性：【魔法】【貫穿】【暴矢】【能量武器】</p><p>魂力構築：平時以炮形態存在，注入 1 點魂力之後可以構築出一發炮彈，持續一個場景或 15 分鐘（取高），本武器和構築出來的炮彈只能由創造者使用，不可轉交他人。</p><p>重武器：使用本武器進行攻擊時，會在攻擊檢定上承受 -5DP 器械減值以及 +3 附加成功器械加值。</p><p>非爆炸武器：本武器雖然分類爲炮，但是無法造成範圍傷害。</p><p>對靈武器：本武器可以正常攻擊靈體。</p></div></article>
+<article class="feature" id="a-10-1"><h3>加農 [ 豹式 ]<span class="rank">構成</span><span class="ref">p395–p398</span></h3><div class="ftext"><p>與花哨的外表相反，攻擊力相當強悍。</p><p>基本武器屬性：武器傷害提升 3 點，破甲提升 2 點。</p><p>獲得新特性：決心之炮：持有者的信念決定了靈魂之彈的貫穿力，使用時可以將持有者的決心附加成功加在武器傷害上， A 級時可將決心值加在傷害上限上。</p></div></article>
+<article class="feature" id="a-10-2"><h3>加農 [ 虎式 ]<span class="rank">構成</span><span class="ref">p399–p403</span></h3><div class="ftext"><p>攻擊力再度提升，且比外表看起來要輕。</p><p>基本武器屬性：武器傷害再提升 2 點，獲得 4 點破魔</p><p>減少損耗：使用這件武器發動能力時，可最多減少等同武器等級的能耗（但至少有 1 點能耗），本次技能檢定減少等同減少能耗的成功。</p><p>魂力增幅：在使用“魂力構築”時，可額外支付不超過武器等級兩倍的魂力，每一點可以使在使用這些彈藥時武器的 dp 減少兩點，傷害、破甲和破魔提升一點，獲得一點附加成功。</p></div></article>
+<article class="feature" id="a-10-3"><h3>加農 [ 獅式 ]<span class="rank">構成</span><span class="ref">p404–p408</span></h3><div class="ftext"><p>提升了對激烈戰鬥的適應性，威力非同小可。</p><p>基本武器屬性：武器傷害在提升 4L ，破甲提升 3 點，破魔提升 3 點</p><p>武器特殊屬性：獲得【神兵】特性。</p><p>信念之破：當使用本武器進行攻擊時，持有者決心上每一個附加成功可以無視一點 DR 或者傷害吸收或者傷害抵消。</p></div></article>
 </div></section>
 <section id="s11" class="block"><h2>大鐮魂力武器</h2><div class="features">
-<article class="feature"><h3>大鐮 [ 陣舞 ]<span class="rank">構成</span><span class="ref">p462–p471</span></h3><div class="ftext"><p>大鐮（標準魂力武器）</p><p>本質：特異本質</p><p>分類：特殊武器（鐮刀）</p><p>描述：減輕了重量，可以輕鬆揮舞的大鐮。</p><p>武器基本屬性：武器傷害 4L ，破甲 2 ，【 9 加骰】</p><p>武器特殊屬性：【魔法】</p><p>魂力構築：平時是以可伸縮的鐮柄的狀態存在，注入 1 點魂力之後可以構築出魂力的刀刃，持續一個場景或 15 分鐘（取高），構築出來的武器只能由創造者使用，不可轉交他人。</p><p>靈活：可以使用敏捷作爲攻擊檢定的相關屬性。</p><p>對靈武器：本武器可以正常攻擊靈體。</p></div></article>
-<article class="feature"><h3>大鐮 [ 升舞 ]<span class="rank">構成</span><span class="ref">p472–p475</span></h3><div class="ftext"><p>可以注入更多魂力。</p><p>基本武器屬性：武器傷害提升 3 點，破甲提升 2 點</p><p>獲得新特性：決心之刃：持有者的信念決定了靈魂之刃的鋒利度，使用時可以將持有者的決心附加成功加在武器傷害上， A 級時可將決心值加在傷害上限上。</p></div></article>
-<article class="feature"><h3>大鐮 [ 伊吹 ]<span class="rank">構成</span><span class="ref">p476–p482</span></h3><div class="ftext"><p>攻擊穩定，彷彿能感受到生命的吹息。</p><p>基本武器屬性：武器傷害再提升 2L ，獲得 4 點破魔，加骰提升 1 級。</p><p>特殊武器屬性：獲得【格擋】特性</p><p>武器的傷害提升到 7L ，破甲提升至 4 ，並獲得破魔 4 、 8 加骰及格擋特性。</p><p>撕裂傷口：使用此武器若成功對對手造成傷害，則額外對對手造成等同於持有者決心附加成功的惡性傷害。</p><p>獲得新特性：魂力增幅：在使用“魂力構造”特性時，可額外支付不超過武器等級的魂力，使武器獲得同數值的附加成功，此自動成功造成惡性傷害。</p></div></article>
-<article class="feature"><h3>大鐮 [ 天舞 ]<span class="rank">構成</span><span class="ref">p483–p487</span></h3><div class="ftext"><p>汝黎明般美麗，可使出華麗的攻擊。</p><p>基本武器屬性：武器傷害在提升 3L ，破甲提升 2 點，破魔提升 2 點</p><p>武器特殊屬性：獲得【神兵】特性。</p><p>獲得新特性：信念之破：當使用本武器進行攻擊時，持有者決心上每一個附加成功可以無視一點 DR 或者傷害吸收或者傷害抵消。</p><p>戰斧（標準魂力武器）</p></div></article>
+<article class="feature" id="a-11-0"><h3>大鐮 [ 陣舞 ]<span class="rank">構成</span><span class="ref">p462–p471</span></h3><div class="ftext"><p>大鐮（標準魂力武器）</p><p>本質：特異本質</p><p>分類：特殊武器（鐮刀）</p><p>描述：減輕了重量，可以輕鬆揮舞的大鐮。</p><p>武器基本屬性：武器傷害 4L ，破甲 2 ，【 9 加骰】</p><p>武器特殊屬性：【魔法】</p><p>魂力構築：平時是以可伸縮的鐮柄的狀態存在，注入 1 點魂力之後可以構築出魂力的刀刃，持續一個場景或 15 分鐘（取高），構築出來的武器只能由創造者使用，不可轉交他人。</p><p>靈活：可以使用敏捷作爲攻擊檢定的相關屬性。</p><p>對靈武器：本武器可以正常攻擊靈體。</p></div></article>
+<article class="feature" id="a-11-1"><h3>大鐮 [ 升舞 ]<span class="rank">構成</span><span class="ref">p472–p475</span></h3><div class="ftext"><p>可以注入更多魂力。</p><p>基本武器屬性：武器傷害提升 3 點，破甲提升 2 點</p><p>獲得新特性：決心之刃：持有者的信念決定了靈魂之刃的鋒利度，使用時可以將持有者的決心附加成功加在武器傷害上， A 級時可將決心值加在傷害上限上。</p></div></article>
+<article class="feature" id="a-11-2"><h3>大鐮 [ 伊吹 ]<span class="rank">構成</span><span class="ref">p476–p482</span></h3><div class="ftext"><p>攻擊穩定，彷彿能感受到生命的吹息。</p><p>基本武器屬性：武器傷害再提升 2L ，獲得 4 點破魔，加骰提升 1 級。</p><p>特殊武器屬性：獲得【格擋】特性</p><p>武器的傷害提升到 7L ，破甲提升至 4 ，並獲得破魔 4 、 8 加骰及格擋特性。</p><p>撕裂傷口：使用此武器若成功對對手造成傷害，則額外對對手造成等同於持有者決心附加成功的惡性傷害。</p><p>獲得新特性：魂力增幅：在使用“魂力構造”特性時，可額外支付不超過武器等級的魂力，使武器獲得同數值的附加成功，此自動成功造成惡性傷害。</p></div></article>
+<article class="feature" id="a-11-3"><h3>大鐮 [ 天舞 ]<span class="rank">構成</span><span class="ref">p483–p487</span></h3><div class="ftext"><p>汝黎明般美麗，可使出華麗的攻擊。</p><p>基本武器屬性：武器傷害在提升 3L ，破甲提升 2 點，破魔提升 2 點</p><p>武器特殊屬性：獲得【神兵】特性。</p><p>獲得新特性：信念之破：當使用本武器進行攻擊時，持有者決心上每一個附加成功可以無視一點 DR 或者傷害吸收或者傷害抵消。</p><p>戰斧（標準魂力武器）</p></div></article>
 </div></section>
 <section id="s12" class="block"><h2>戰斧魂力武器</h2><div class="features">
-<article class="feature"><h3>戰斧 [ 塞壬 ]<span class="rank">構成</span><span class="ref">p543–p550</span></h3><div class="ftext"><p>本質：特異本質</p><p>分類：戰斧</p><p>描述：刀刃設計特殊，十分引人注目的戰斧。</p><p>武器基本屬性：武器傷害 6L ，破甲 2</p><p>武器特殊屬性：【魔法】</p><p>魂力構築：平時是以可伸縮的斧柄的狀態存在，注入 1 點魂力之後可以構築出魂力的刀刃，持續一個場景或 15 分鐘（取高），構築出來的武器只能由創造者使用，不可轉交他人。</p><p>對靈武器：本武器可以正常攻擊靈體。</p></div></article>
-<article class="feature"><h3>戰斧 [ 堤豐 ]<span class="rank">構成</span><span class="ref">p551–p554</span></h3><div class="ftext"><p>銳利的刀刃能如同風捲殘雲般打散敵人。</p><p>基本武器屬性：武器傷害提升 3 點，破甲提升 2 點 ，獲得【 9 加骰】特性</p><p>獲得新特性：決心之刃：持有者的信念決定了靈魂之刃的鋒利度，使用時可以將持有者的決心附加成功加在武器傷害上， A 級時可將決心值加在上限上。</p></div></article>
-<article class="feature"><h3>戰斧 [ 蛇女 ]<span class="rank">構成</span><span class="ref">p555–p560</span></h3><div class="ftext"><p>攻守兼備，如同優雅的紳士。</p><p>基本武器屬性：武器傷害再提升 2L ，獲得 4 點破魔</p><p>特殊武器屬性：獲得【格擋】特性</p><p>堅決防禦：使用這把武器格擋時，你的格擋防禦獲得相當於自己決心值的格擋加值， A 級時可將決心上的附加成功加在防禦附加成功上。</p><p>獲得新特性：魂力增幅：在使用“魂力構造”特性時，可額外支付不超過武器等級 2 倍的魂力，每一點可以使武器的傷害、破甲和破魔提升一點。</p></div></article>
-<article class="feature"><h3>戰斧 [ 不死鳥 ]<span class="rank">構成</span><span class="ref">p561–p565</span></h3><div class="ftext"><p>點燃心中的狂戰士之魂。</p><p>基本武器屬性：武器傷害在提升 3L ，破甲提升 2 點，破魔提升 2 點</p><p>武器特殊屬性：獲得【神兵】特性。</p><p>獲得新特性：信念之破：當使用本武器進行攻擊時，持有者決心上每一個附加成功可以無視一點 DR 或者傷害吸收或者傷害抵消。</p></div></article>
+<article class="feature" id="a-12-0"><h3>戰斧 [ 塞壬 ]<span class="rank">構成</span><span class="ref">p543–p550</span></h3><div class="ftext"><p>本質：特異本質</p><p>分類：戰斧</p><p>描述：刀刃設計特殊，十分引人注目的戰斧。</p><p>武器基本屬性：武器傷害 6L ，破甲 2</p><p>武器特殊屬性：【魔法】</p><p>魂力構築：平時是以可伸縮的斧柄的狀態存在，注入 1 點魂力之後可以構築出魂力的刀刃，持續一個場景或 15 分鐘（取高），構築出來的武器只能由創造者使用，不可轉交他人。</p><p>對靈武器：本武器可以正常攻擊靈體。</p></div></article>
+<article class="feature" id="a-12-1"><h3>戰斧 [ 堤豐 ]<span class="rank">構成</span><span class="ref">p551–p554</span></h3><div class="ftext"><p>銳利的刀刃能如同風捲殘雲般打散敵人。</p><p>基本武器屬性：武器傷害提升 3 點，破甲提升 2 點 ，獲得【 9 加骰】特性</p><p>獲得新特性：決心之刃：持有者的信念決定了靈魂之刃的鋒利度，使用時可以將持有者的決心附加成功加在武器傷害上， A 級時可將決心值加在上限上。</p></div></article>
+<article class="feature" id="a-12-2"><h3>戰斧 [ 蛇女 ]<span class="rank">構成</span><span class="ref">p555–p560</span></h3><div class="ftext"><p>攻守兼備，如同優雅的紳士。</p><p>基本武器屬性：武器傷害再提升 2L ，獲得 4 點破魔</p><p>特殊武器屬性：獲得【格擋】特性</p><p>堅決防禦：使用這把武器格擋時，你的格擋防禦獲得相當於自己決心值的格擋加值， A 級時可將決心上的附加成功加在防禦附加成功上。</p><p>獲得新特性：魂力增幅：在使用“魂力構造”特性時，可額外支付不超過武器等級 2 倍的魂力，每一點可以使武器的傷害、破甲和破魔提升一點。</p></div></article>
+<article class="feature" id="a-12-3"><h3>戰斧 [ 不死鳥 ]<span class="rank">構成</span><span class="ref">p561–p565</span></h3><div class="ftext"><p>點燃心中的狂戰士之魂。</p><p>基本武器屬性：武器傷害在提升 3L ，破甲提升 2 點，破魔提升 2 點</p><p>武器特殊屬性：獲得【神兵】特性。</p><p>獲得新特性：信念之破：當使用本武器進行攻擊時，持有者決心上每一個附加成功可以無視一點 DR 或者傷害吸收或者傷害抵消。</p></div></article>
 </div></section>
 <section id="s13" class="block"><h2>魂技技能樹</h2>
 <div class="skill-branch" data-branch="刀鋒">
 <h3 class="branch-h">刀鋒</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="刀鋒">
+<article class="skill" id="k-13-0" data-branch="刀鋒">
 <h4>彈射之翼<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1 點魂力</span></div>
 <div class="effect"><p>啓動後，你每有 1 點決心附加成功，則你的基本速度 +5 米，持續一個場景。若在戰鬥中使用可能會引起先攻順位的改變。</p></div>
@@ -669,7 +685,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 
 OVER LOAD：發動時，任何 10 米 +1 米 / 持用者決心之內被你認爲是友方的目標也享受這些加值</p>
 </article>
-<article class="skill" data-branch="刀鋒">
+<article class="skill" id="k-13-1" data-branch="刀鋒">
 <h4>加速之刃<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1 點魂力</span></div>
 <div class="effect"><p>對敵人進行一次單體攻擊，你直到下次你的行動開始閃避防禦總值提升等同你決心附加成功數 / 點（這個技能帶來的加值取高而不疊加）。</p></div>
@@ -683,7 +699,7 @@ OVER LOAD：效果持續期間，你在基礎速度上再獲得等同本技能�
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="刀鋒">
+<article class="skill" id="k-13-2" data-branch="刀鋒">
 <h4>守護之刃<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>移動至 1 米 / 持有者敏捷範圍內的友方單位身邊，直到下次行動開始，針對該角色的單體攻擊全部轉移爲針對你。</p></div>
@@ -693,7 +709,7 @@ OVER LOAD：效果持續期間，你在基礎速度上再獲得等同本技能�
 
 OVER LOAD：直到你下次行動結束，每次受到傷害立刻觸發一次來自本技能的快療。</p>
 </article>
-<article class="skill" data-branch="刀鋒">
+<article class="skill" id="k-13-3" data-branch="刀鋒">
 <h4>閃雷之刃<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後對敵方單體進行一次攻擊，本次攻擊受到決心檢定成功的速度加值。</p></div>
@@ -703,7 +719,7 @@ OVER LOAD：直到你下次行動結束，每次受到傷害立刻觸發一次�
 
 OVER LOAD：本次攻擊可以同時攻擊 1 米 / 持有者敏捷範圍內的所有敵人。</p>
 </article>
-<article class="skill" data-branch="刀鋒">
+<article class="skill" id="k-13-4" data-branch="刀鋒">
 <h4>伯勞之刃<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>可以同時對前方長度爲 1 米持有者決心，寬度和高度爲 1+1 米 / 持有者決心附加的所有敵方單位進行一次普通攻擊，受到傷害的角色獲得等同傷害的目眩點數，強韌豁免。</p></div>
@@ -713,7 +729,7 @@ OVER LOAD：本次攻擊可以同時攻擊 1 米 / 持有者敏捷範圍內的�
 
 OVER LOAD：無</p>
 </article>
-<article class="skill" data-branch="刀鋒">
+<article class="skill" id="k-13-5" data-branch="刀鋒">
 <h4>暴風之刃<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>可以同時對前方 180 °內距離低於 1 米 / 持有者決心的所有敵方單位進行一次普通攻擊，本次攻擊造成純能量傷害。</p></div>
@@ -722,7 +738,7 @@ OVER LOAD：無</p>
 
 OVER LOAD：</p>
 </article>
-<article class="skill" data-branch="刀鋒">
+<article class="skill" id="k-13-6" data-branch="刀鋒">
 <h4>激震之刃<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後對敵方單體進行一次攻擊，本次攻擊受到決心檢定成功的能量加值，且每 3 個成功數會使你額外獲得一個攻擊附加成功。</p></div>
@@ -732,7 +748,7 @@ OVER LOAD：</p>
 
 OVER LOAD：本次攻擊額外獲得等同你決心附加的附加成功，且計算眩暈特性的武器傷害時視爲再比原來高等同你決心附加的數值。</p>
 </article>
-<article class="skill" data-branch="刀鋒">
+<article class="skill" id="k-13-7" data-branch="刀鋒">
 <h4>勇氣之刃<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後對敵方單體進行一次攻擊，本次攻擊受到決心檢定成功的能量加值，且每 3 個成功數會使你額外獲得一個攻擊附加成功。攻擊獸類生物時，可無視至多等同武器傷害的天生防禦，並將至多等同武器傷害的傷害轉化爲惡性。</p></div>
@@ -744,7 +760,7 @@ OVER LOAD：受到這個技能造成傷害的獸類生物每輪需進行一次 d
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="刀鋒">
+<article class="skill" id="k-13-8" data-branch="刀鋒">
 <h4>衝擊之刃<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後對 10+1 米 / 持有者決心 +3 米 / 持有者決心附加範圍內的敵方單體進行一次攻擊，本次攻擊受到決心檢定成功的能量加值，且每 3 個成功數會使你額外獲得一個攻擊附加成功。攻擊飛行或漂浮在空中的敵人時，本技能帶來的所有加值翻倍。</p></div>
@@ -753,7 +769,7 @@ OVER LOAD：受到這個技能造成傷害的獸類生物每輪需進行一次 d
 
 OVER LOAD：受到本技能攻擊的飛行或漂浮在空中的敵人立刻失去所有飛行速度，持續 3 輪。</p>
 </article>
-<article class="skill" data-branch="刀鋒">
+<article class="skill" id="k-13-9" data-branch="刀鋒">
 <h4>彗星之刃<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後對敵方單體進行一次攻擊，本次攻擊受到決心檢定成功的能量加值，且每 3 個成功數會使你額外獲得一個攻擊附加成功。本次攻擊具有眩暈特性。</p></div>
@@ -764,7 +780,7 @@ OVER LOAD：受到本技能攻擊的飛行或漂浮在空中的敵人立刻失�
 
 OVER LOAD：本技能最終造成的異常點數均提升 1 點 / 持有者決心</p>
 </article>
-<article class="skill" data-branch="刀鋒">
+<article class="skill" id="k-13-10" data-branch="刀鋒">
 <h4>輝煌之刃<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點魂力</span></div>
 <div class="effect"><p>對敵方單體進行一次攻擊，本次攻擊受到等同你決心的能量加值，並且獲得等同你決心附加的附加成功。</p></div>
@@ -776,7 +792,7 @@ OVER LOAD：無</p>
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="刀鋒">
+<article class="skill" id="k-13-11" data-branch="刀鋒">
 <h4>星光爆裂<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>10 點魂力</span></div>
 <div class="effect"><p>進行一次攻擊檢定，本次檢定獲得 [1D100] 的能量加值以及 [1D10] 的附加成功，對周圍 10+1 米 / 持有者決心 +3 米 / 持有者決心附加範圍內的所有敵對單位造成判定成功數的光能範圍傷害，反射減免，但是受到 10 點高速減值。</p></div>
@@ -795,7 +811,7 @@ OVER LOAD：基礎能量加值變爲 100 ，基礎附加成功變爲 10</p>
 <h3 class="branch-h">戰刀</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="戰刀">
+<article class="skill" id="k-13-12" data-branch="戰刀">
 <h4>戰鬥術式 [ 斯特拉 ]<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>2 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後對敵方單體進行一次攻擊，本次攻擊受到決心檢定成功的速度加值。</p></div>
@@ -805,7 +821,7 @@ OVER LOAD：基礎能量加值變爲 100 ，基礎附加成功變爲 10</p>
 
 OVER LOAD：本次攻擊的速度加值提升爲兩倍。</p>
 </article>
-<article class="skill" data-branch="戰刀">
+<article class="skill" id="k-13-13" data-branch="戰刀">
 <h4>戰鬥術式 [ 詛咒 ]<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>2 點魂力</span></div>
 <div class="effect"><p>對敵人進行一次單體攻擊，若成功造成傷害，則進行一次決心檢定，對方直到下次你的行動結束 [ 閃避 + 格擋 ] 防禦總值下降檢定成功數的點數。（這個技能帶來的減值取高而不疊加）。</p></div>
@@ -818,7 +834,7 @@ OVER LOAD：本次攻擊造成的防禦減值持續時間變爲一個場景。</
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="戰刀">
+<article class="skill" id="k-13-14" data-branch="戰刀">
 <h4>防衛術式 [ 北極星 ]<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>選擇一個 10+1 米 / 持有者決心範圍內的單位，直到下次你行動開始，每當該角色受到單體攻擊時，你立刻移動到其身邊並將攻擊對象轉移爲你自己。</p></div>
@@ -827,7 +843,7 @@ OVER LOAD：本次攻擊造成的防禦減值持續時間變爲一個場景。</
 
 OVER LOAD：你可以同時選擇不超過你決心附加的對象。</p>
 </article>
-<article class="skill" data-branch="戰刀">
+<article class="skill" id="k-13-15" data-branch="戰刀">
 <h4>戰鬥術式 [ 流星 ]<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後對 10+1 米 / 持有者決心 +3 米 / 持有者決心附加範圍內的敵方單體進行一次攻擊，本次攻擊受到決心檢定成功的速度加值，攻擊飛行或漂浮在空中的敵人時，本技能帶來的加值翻倍。</p></div>
@@ -836,7 +852,7 @@ OVER LOAD：你可以同時選擇不超過你決心附加的對象。</p>
 
 OVER LOAD：受到本技能攻擊的飛行或漂浮在空中的敵人立刻失去所有飛行速度，直到下次你的行動結束。</p>
 </article>
-<article class="skill" data-branch="戰刀">
+<article class="skill" id="k-13-16" data-branch="戰刀">
 <h4>強化術式 [ 淚珠 ]<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>2 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，你獲得等同檢定成功數的立場防禦，並且獲得等同決心附加的立場來源的防禦附加成功。持續一分鐘。</p></div>
@@ -849,7 +865,7 @@ OVER LOAD：持續期間，若你具有 1 點以上（不包括 1 點）的完�
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="戰刀">
+<article class="skill" id="k-13-17" data-branch="戰刀">
 <h4>戰鬥術式 [ 彗星 ]<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點魂力</span></div>
 <div class="effect"><p>對敵方單體進行一次攻擊，本次攻擊受到等同你決心的能量加值，並且獲得等同你決心附加飛附加成功。</p></div>
@@ -864,7 +880,7 @@ OVER LOAD：無</p>
 <h3 class="branch-h">撞針</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="撞針">
+<article class="skill" id="k-13-18" data-branch="撞針">
 <h4>恢復之槍<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1 點魂力</span></div>
 <div class="effect"><p>選擇一名基礎射程內的角色進行一次遠程攻擊檢定，但不造成傷害，每一個成功可爲其消除 1 點基於生理屬性的異常狀態，上限爲你的決心附加成功數。</p></div>
@@ -873,7 +889,7 @@ OVER LOAD：無</p>
 
 OVER LOAD：本技能對一切異常狀態生效。</p>
 </article>
-<article class="skill" data-branch="撞針">
+<article class="skill" id="k-13-19" data-branch="撞針">
 <h4>濺射之槍<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1 點魂力</span></div>
 <div class="effect"><p>對一個單位進行一次單發射擊攻擊，若成功造成傷害，則該單位周圍 1 米 / 本次傷害範圍內的敵方單位須進行一次反射檢定， DC 爲本次造成的傷害，每失敗一點受到一點能量嚴重傷害。</p></div>
@@ -883,7 +899,7 @@ OVER LOAD：本技能對一切異常狀態生效。</p>
 
 OVER LOAD：額外進行一次敏捷 + 槍械的檢定，成功數作爲本次檢定中敵方反射的減值。</p>
 </article>
-<article class="skill" data-branch="撞針">
+<article class="skill" id="k-13-20" data-branch="撞針">
 <h4>轟鳴之槍<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1 點魂力</span></div>
 <div class="effect"><p>對一個單位進行一次單發射擊攻擊，若成功造成傷害，則該單位的先攻受到等於你決心附加成功數的減值，並且移動速度下降你決心值的數值，直到下次你的行動結束。</p></div>
@@ -896,7 +912,7 @@ OVER LOAD：對方需以強韌對抗傷害，若失敗，則在效果持續期�
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="撞針">
+<article class="skill" id="k-13-21" data-branch="撞針">
 <h4>加速之槍<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>對基礎射程範圍內的一個單位進行一次單發射擊攻擊，該單位的閃避防禦提升等同本次攻擊骰的成功數，直到你下次行動開始（本來源的閃避防禦取高而不疊加）。</p></div>
@@ -910,7 +926,7 @@ OVER LOAD：持續期間你可以將決心的附加成功作爲速度來源的�
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="撞針">
+<article class="skill" id="k-13-22" data-branch="撞針">
 <h4>聖潔之槍<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點魂力</span></div>
 <div class="effect"><p>選擇任意名攻擊觸及內的角色骰一個正常的槍械攻擊判定（不計算角色防禦），但不造成傷害，每一點成功可以使對象身上的一點傷勢減輕一級。</p></div>
@@ -919,7 +935,7 @@ OVER LOAD：持續期間你可以將決心的附加成功作爲速度來源的�
 
 OVER LOAD：額外回覆等同角色最大生命的衝擊傷害，或等同其一半的嚴重傷害，或等同其四分之一的惡性傷害。</p>
 </article>
-<article class="skill" data-branch="撞針">
+<article class="skill" id="k-13-23" data-branch="撞針">
 <h4>滅殺之槍<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點魂力</span></div>
 <div class="effect"><p>對敵方單體進行一次攻擊，本次攻擊受到等同你決心的能量加值，並且獲得等同你決心附加的附加成功。</p></div>
@@ -928,7 +944,7 @@ OVER LOAD：額外回覆等同角色最大生命的衝擊傷害，或等同其�
 
 OVER LOAD：無</p>
 </article>
-<article class="skill" data-branch="撞針">
+<article class="skill" id="k-13-24" data-branch="撞針">
 <h4>激突之槍<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>4 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後對敵方單體進行一次攻擊，本次攻擊受到決心檢定成功的能量加值，且每 3 個成功數會使你額外獲得一個攻擊附加成功。並且本次攻擊的距離上限變爲你的視線所及。攻擊飛行或漂浮在空中的敵人時，本技能帶來的所有加值翻倍。</p></div>
@@ -943,7 +959,7 @@ OVER LOAD：受到本技能攻擊的飛行或漂浮在空中的敵人立刻失�
 <h3 class="branch-h">權杖</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="權杖">
+<article class="skill" id="k-13-25" data-branch="權杖">
 <h4>棉花糖☆助力<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1 點魂力</span></div>
 <div class="effect"><p>選擇距離自己 10+1 米 / 持有者決心範圍之內的一個角色，進行一次決心加白刃檢定，對方在防禦上獲得成功數的能量加值，持續 3 輪。</p></div>
@@ -954,7 +970,7 @@ OVER LOAD：受到本技能攻擊的飛行或漂浮在空中的敵人立刻失�
 
 OVER LOAD：持續期間，對象的攻擊和防禦上獲得等同你決心附加的附加成功，但是隻能作用於一個單位。</p>
 </article>
-<article class="skill" data-branch="權杖">
+<article class="skill" id="k-13-26" data-branch="權杖">
 <h4>曲奇☆衝撞<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>2 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後對敵方單體進行一次攻擊，本次攻擊受到決心檢定成功的器械加值。之後立刻移動到 1 米 / 持有者決心範圍內的一個自願角色身後，針對你的遠程攻擊對象全部轉變爲該角色，且針對你的近戰攻擊要承受 5dp 減值，如同攻擊弱點部位一樣。</p></div>
@@ -963,7 +979,7 @@ OVER LOAD：持續期間，對象的攻擊和防禦上獲得等同你決心附�
 
 OVER LOAD：即使是針對你的近戰攻擊對象也全部變成該對象，且在此期間對象獲得等同你本次攻擊器械加值的立場防禦。</p>
 </article>
-<article class="skill" data-branch="權杖">
+<article class="skill" id="k-13-27" data-branch="權杖">
 <h4>巧克力☆撞擊<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>2 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後對敵方單體進行一次攻擊，本次攻擊受到決心檢定成功的器械加值。</p></div>
@@ -976,7 +992,7 @@ OVER LOAD：對方受到麻痹的最終數值會提升你決心上的附加成�
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="權杖">
+<article class="skill" id="k-13-28" data-branch="權杖">
 <h4>泡芙☆轟炸<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>4 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後進行一次攻擊，本次攻擊獲得等同決心檢定成功數的附加成功，但是在進行攻擊檢定之前，需額外進行一次 1D10 的檢定，若成功數低於 8 則直接視爲失手，本次攻擊無效。</p></div>
@@ -986,7 +1002,7 @@ OVER LOAD：對方受到麻痹的最終數值會提升你決心上的附加成�
 
 OVER LOAD：本次攻擊再額外獲得等同決心附加的附加成功，且若本次攻擊失手，則改爲對以目標爲中心 10+1 米 / 持有者決心範圍所有不具備魂力的單位造成 [ 本次攻擊附加成功 + 武器傷害 +5] 的範圍傷害，反射減免。</p>
 </article>
-<article class="skill" data-branch="權杖">
+<article class="skill" id="k-13-29" data-branch="權杖">
 <h4>糖果☆活力<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>選擇距離自己 10+1 米 / 持有者決心範圍之內的一個角色，該角色獲得 1 點快速治療，持續 3 輪</p></div>
@@ -999,7 +1015,7 @@ OVER LOAD：對象變爲範圍內所有友方目標。</p>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="權杖">
+<article class="skill" id="k-13-30" data-branch="權杖">
 <h4>熔岩蛋糕☆復生<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7 點魂力</span></div>
 <div class="effect"><p>選擇距離自己 10+1 米 / 持有者決心範圍之內的一個因爲某種原因而戰鬥不能的角色，將他身上導致其戰鬥不能的要素削減到使其重新獲得戰鬥能力（例如如果是因爲傷勢而昏迷，則將傷勢恢復到 1 完好而其他穩定的狀態，如果是因爲異常狀態陷入重度狀態，則使不良狀態削減到重度之前的點數……），在對抗詛咒及其他使角色戰鬥不能的能力時，這個技能視爲 A 級。</p></div>
@@ -1016,7 +1032,7 @@ OVER LOAD：對象的生命值全部回覆爲完好，且清除對象身上所�
 <h3 class="branch-h">加農</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="加農">
+<article class="skill" id="k-13-31" data-branch="加農">
 <h4>技擊：搏滅<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>2 點魂力</span></div>
 <div class="effect"><p>進行一次連射攻擊（即使你的武器原本沒有這個特性），本次攻擊中可選擇連射額外攻擊的目標，且不承受連射的減值，但是最多同時攻擊的對象不能超過 1+1 個 / 武器傷害。</p></div>
@@ -1026,7 +1042,7 @@ OVER LOAD：對象的生命值全部回覆爲完好，且清除對象身上所�
 
 OVER LOAD：連射對象不再有上限。</p>
 </article>
-<article class="skill" data-branch="加農">
+<article class="skill" id="k-13-32" data-branch="加農">
 <h4>技擊：暗夜<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>2 點魂力</span></div>
 <div class="effect"><p>進行一次火力壓制攻擊（即使你的武器原本沒有這個特性），本次火力壓制中可以無減值迴避特定單位。</p></div>
@@ -1039,7 +1055,7 @@ OVER LOAD：火力壓制的基礎武器傷害翻倍。</p>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="加農">
+<article class="skill" id="k-13-33" data-branch="加農">
 <h4>技擊：赤炎<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>4 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後進行一次火力壓制攻擊，本次火力壓制中可以無減值迴避特定單位，且火力壓制的傷害提升決心檢定成功數。本次攻擊造成火焰能量傷害，且每造成一點傷害，會使對方的所有會對他人造成傷害的的檢定直到你下一次行動開始失去一點 dp 。</p></div>
@@ -1049,7 +1065,7 @@ OVER LOAD：火力壓制的基礎武器傷害翻倍。</p>
 
 OVER LOAD：本技能帶來的減值延伸到閃避防禦和洞察防禦的總值以及反射檢定上。</p>
 </article>
-<article class="skill" data-branch="加農">
+<article class="skill" id="k-13-34" data-branch="加農">
 <h4>春之曉<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>2 點魂力</span></div>
 <div class="effect"><p>選擇距離自己 10+1 米 / 持有者決心範圍之內的一個角色，該角色在使用消耗能量的技能時消耗減少 1 點（但至少有 1 點消耗，本技能帶來的能量消耗下降取高不疊加），持續 2 輪</p></div>
@@ -1062,7 +1078,7 @@ OVER LOAD：作用範圍提升爲範圍內所有指定目標。</p>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="加農">
+<article class="skill" id="k-13-35" data-branch="加農">
 <h4>技擊：宴飲<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點魂力</span></div>
 <div class="effect"><p>對敵人進行一次單體攻擊，每造成四點傷害就可以回覆一點自身同級別的傷勢至完好。（造成嚴重傷害就可以恢復嚴重，造成惡性就可以恢復惡性）</p></div>
@@ -1072,7 +1088,7 @@ OVER LOAD：作用範圍提升爲範圍內所有指定目標。</p>
 
 OVER LOAD：對方若有除意志以外的能量池，則其還會至多損失等同傷害數值的任意能量，你回覆其數量 1/4 的魂力。</p>
 </article>
-<article class="skill" data-branch="加農">
+<article class="skill" id="k-13-36" data-branch="加農">
 <h4>赤鬃巴巴羅薩<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>6 點魂力</span></div>
 <div class="effect"><p>對射程內的一點射出一發炮彈，該炮彈視爲一個範圍傷害武器，影響範圍爲 1 米 / 持有者決心，傷害爲 [ 決心 + 基礎武器傷害 ] ，造成灼熱傷害，反射減免。</p></div>
@@ -1081,7 +1097,7 @@ OVER LOAD：對方若有除意志以外的能量池，則其還會至多損失�
 
 OVER LOAD：受到本次攻擊的單位會再獲得等同傷害數值的燃燒。</p>
 </article>
-<article class="skill" data-branch="加農">
+<article class="skill" id="k-13-37" data-branch="加農">
 <h4>冬之嵐<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點魂力</span></div>
 <div class="effect"><p>對敵方單體進行一次攻擊，本次攻擊受到等同你決心的能量加值，並且獲得等同你決心附加的附加成功。</p></div>
@@ -1096,7 +1112,7 @@ OVER LOAD：無</p>
 <h3 class="branch-h">大鐮</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="大鐮">
+<article class="skill" id="k-13-38" data-branch="大鐮">
 <h4>斷罪之祝詞<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後對敵方單體進行一次攻擊，本次攻擊受到決心檢定成功的神聖加值。</p></div>
@@ -1108,7 +1124,7 @@ OVER LOAD：本次攻擊額外獲得等同決心附加的附加成功。</p>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="大鐮">
+<article class="skill" id="k-13-39" data-branch="大鐮">
 <h4>永劫之讚美詩<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>進行一次普通攻擊，對方受到等同傷害數值的毒素點數，強韌減免，此時的毒素等級視爲 C 級，並且爲超自然本質，持續 3 輪。</p></div>
@@ -1121,7 +1137,7 @@ OVER LOAD：本次攻擊可同時對觸及內的任意單位進行。
 
 （毒素：身體受到破壞性毒素導致不停流失生命力的狀態，在這個狀態下，人物每次結束行動時都會受到毒素點數的嚴重傷害。通過一個急救檢定可消除成功數的毒素點數。）</p>
 </article>
-<article class="skill" data-branch="大鐮">
+<article class="skill" id="k-13-40" data-branch="大鐮">
 <h4>兩斷之頌歌<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後對敵方單體進行一次攻擊，本次攻擊受到決心檢定成功的神聖加值，且每 3 個成功數會使你額外獲得一個攻擊附加成功。攻擊雙足類生物時，可無視至多等同武器傷害的天生防禦。</p></div>
@@ -1130,7 +1146,7 @@ OVER LOAD：本次攻擊可同時對觸及內的任意單位進行。
 
 OVER LOAD：受到這個技能造成傷害的生物每輪需進行一次 dc 爲來自本技能傷害總值的強韌檢定，每失敗一點，則身上的一點傷害惡化一級。</p>
 </article>
-<article class="skill" data-branch="大鐮">
+<article class="skill" id="k-13-41" data-branch="大鐮">
 <h4>神之羔羊<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後對敵方單體進行一次普通攻擊，本次攻擊受到決心檢定成功的神聖加值，且每 3 個成功數會使你額外獲得一個攻擊附加成功。受到傷害的角色獲得等同傷害的欲睡點數，意志豁免。</p></div>
@@ -1140,7 +1156,7 @@ OVER LOAD：受到這個技能造成傷害的生物每輪需進行一次 dc 爲�
 
 OVER LOAD：本次攻擊可同時對 1 米 / 敏捷範圍內的任意單位進行。</p>
 </article>
-<article class="skill" data-branch="大鐮">
+<article class="skill" id="k-13-42" data-branch="大鐮">
 <h4>疾風之信條<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>2 點魂力</span></div>
 <div class="effect"><p>你的基礎移動速度翻倍，持續 3 分鐘，期間必須一直保持移動，若停止則立刻失去本效果。</p></div>
@@ -1153,7 +1169,7 @@ OVER LOAD：持續期間你可以在任何固體 / 液體表面移動。</p>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="大鐮">
+<article class="skill" id="k-13-43" data-branch="大鐮">
 <h4>彌撒終式<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後對敵方單體進行一次攻擊，本次攻擊受到決心檢定成功的神聖加值，且每 3 個成功數會使你額外獲得一個攻擊附加成功。此外你可以將自己決心上的附加成功用到本次攻擊中。攻擊四足類生物時，可無視至多等同武器傷害的天生防禦，並將至多等同武器傷害的傷害轉化爲惡性。</p></div>
@@ -1163,7 +1179,7 @@ OVER LOAD：持續期間你可以在任何固體 / 液體表面移動。</p>
 
 OVER LOAD：即死檢定可進行兩次，取較好的一次。</p>
 </article>
-<article class="skill" data-branch="大鐮">
+<article class="skill" id="k-13-44" data-branch="大鐮">
 <h4>贖罪之聖誦<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點魂力</span></div>
 <div class="effect"><p>對敵方單體進行一次攻擊，本次攻擊受到等同你決心的神聖加值，並且獲得等同你決心附加的附加成功。</p></div>
@@ -1178,7 +1194,7 @@ OVER LOAD：無</p>
 <h3 class="branch-h">戰斧</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="戰斧">
+<article class="skill" id="k-13-45" data-branch="戰斧">
 <h4>我們是叛逆者<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後對敵方單體進行一次攻擊，本次攻擊受到決心檢定成功的能量加值。攻擊獸類生物時，可無視至多等同武器傷害的天生防禦。</p></div>
@@ -1187,7 +1203,7 @@ OVER LOAD：無</p>
 
 OVER LOAD：受到這個技能造成傷害的獸類生物每輪需進行一次 dc 爲來自本技能傷害總值的強韌檢定，每失敗一點，則身上的一點傷害惡化一級。</p>
 </article>
-<article class="skill" data-branch="戰斧">
+<article class="skill" id="k-13-46" data-branch="戰斧">
 <h4>我們是狂戰士<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>2 點魂力</span></div>
 <div class="effect"><p>對敵人進行一次單體攻擊，對方直到下次你的行動結束 [ 閃避 + 洞察 + 格擋 ] 防禦總值下降等同本次造成傷害的數值（這個技能帶來的減值取高而不疊加）。</p></div>
@@ -1200,7 +1216,7 @@ OVER LOAD：本次攻擊造成的防禦減值持續時間變爲一個場景。</
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="戰斧">
+<article class="skill" id="k-13-47" data-branch="戰斧">
 <h4>我們是風雲兒<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，然後對敵方單體進行一次攻擊，本次攻擊受到決心檢定成功的能量加值，且每 3 個成功數會使你額外獲得一個攻擊附加成功。攻擊機械類單位時，可無視至多等同武器傷害的天生 / 裝甲防禦及硬度。</p></div>
@@ -1209,7 +1225,7 @@ OVER LOAD：本次攻擊造成的防禦減值持續時間變爲一個場景。</
 
 OVER LOAD：本次攻擊無視單位的硬度。</p>
 </article>
-<article class="skill" data-branch="戰斧">
+<article class="skill" id="k-13-48" data-branch="戰斧">
 <h4>我們是謀略家<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>選擇一個單位使用一個標準動作蓄力，發動後直到本次行動結束不能移動，若下一次你行動開始時其仍然在你移動後可觸及範圍內，你可立刻使用一個移動動作移動至其身邊並進行一次攻擊，本次攻擊額外獲得 [1+ 決心附加成功 ] 的能量加值和附加成功。蓄力期間若收到超過力量決心較低者的傷害，則本技能自動失效。</p></div>
@@ -1219,7 +1235,7 @@ OVER LOAD：本次攻擊無視單位的硬度。</p>
 
 OVER LOAD：你的蓄力不再會被打斷，且每一點在此期間受到的傷害都會使蓄力攻擊獲得等量附加成功。</p>
 </article>
-<article class="skill" data-branch="戰斧">
+<article class="skill" id="k-13-49" data-branch="戰斧">
 <h4>我們是超紳士<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點魂力</span></div>
 <div class="effect"><p>選擇一個 10+1 米 / 持有者決心範圍內的單位，直到下次你行動開始，每當該角色受到單體攻擊時，你立刻移動到其身邊並將攻擊對象轉移爲你自己。</p></div>
@@ -1231,7 +1247,7 @@ OVER LOAD：你可以同時選擇不超過你決心附加的對象。</p>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="戰斧">
+<article class="skill" id="k-13-50" data-branch="戰斧">
 <h4>我們安全第一<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點魂力</span></div>
 <div class="effect"><p>進行一次決心檢定，你獲得等同檢定成功數的洞察防禦，並且獲得等同決心附加的防禦附加成功。持續一分鐘。</p></div>
@@ -1241,7 +1257,7 @@ OVER LOAD：你可以同時選擇不超過你決心附加的對象。</p>
 
 OVER LOAD：持續期間，若你具有 1 點以上（不包括 1 點）的完好生命且當某次傷害會使你的生命被傷害填滿時，你會保留 1 點完好生命並防止超過的傷害，之後失去本技能的效果。</p>
 </article>
-<article class="skill" data-branch="戰斧">
+<article class="skill" id="k-13-51" data-branch="戰斧">
 <h4>我們是小丑<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>4 點魂力</span></div>
 <div class="effect"><p>選擇一個 10+1 米 / 持有者決心範圍內的單位，你以決心對抗他的沉着，若成功則對方在本次遭遇中只能以你爲攻擊對象，直到你失去戰鬥能力。且他針對你的一切主動檢定會失去你勝出數的最終成功。</p></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>墨子劍法</h1>
@@ -133,27 +149,27 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <section id="s0" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>【兼愛非攻】</h4>
 <div class="smeta"><span><b>消耗</b>2 點內力</span></div>
 <p>墨談兼愛，兼愛天下，消耗一個移動動作進行白刃格檔，持續一輪，所有在你敏感範圍內的友軍受到攻擊時，在防禦上額外獲得你【亦守】層數的招式加值。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-1" data-branch="">
 <h4>【墨守成規】</h4>
 <div class="smeta"><span><b>消耗</b>2 點內力</span></div>
 <p>架劍藏身，氣運乾坤，消耗一個移動動作進行白刃格檔，額外獲得一層【亦守】，並將你的【亦守】層數作爲招式加值加入防禦中。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-2" data-branch="">
 <h4>【血墨奔騰】</h4>
 <div class="smeta"><span><b>消耗</b>2 點內力</span></div>
 <p>消耗一個標準動作，對目標進行一次白刃攻擊，額外獲得一層【亦攻】，並將你的【亦攻】層數作爲招式加值加入此次攻擊檢定中。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-3" data-branch="">
 <h4>【攻守相連】</h4>
 <div class="smeta"><span><b>消耗</b>2 點內力</span></div>
 <p>架劍藏身，氣運乾坤，消耗一個整輪動作進行一次白刃格檔 + 全防禦，你的周身出現墨色氣旋圍繞保護着你，並立刻平均分配你的【亦攻】、【亦守】層數，如果爲奇數，視爲 +1 層。</p><p>特殊的：此招不會使你在該輪結束時獲得【亦守】而是將【亦攻】、【亦守】各加一層。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-4" data-branch="">
 <h4>【墨點江山】</h4>
 <div class="smeta"><span><b>消耗</b>5 點內力</span></div>
 <p>乘風亂劍，傲點江山，雲劍渾舞，墨定江山！消耗一個整輪動作，這是一次遠程攻擊，可以攻擊一個 15 米內的目標，同時你的【亦攻】、【亦守】每有 1 層，此次攻擊中 +2DP 。</p>

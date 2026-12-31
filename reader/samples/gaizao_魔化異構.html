@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>魔化異構</h1>
@@ -134,7 +150,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>魔化異構是利用超自然力量將人體進行異化而形成的效果，它一般被認爲是一種對生命本質的褻瀆――或至少是一種不敬，因此有些能量和能力無法與魔化異構並存。</p><p>最初的化性應身儀式是從原始的鑄造儀式中常用的血釁和活祭發展而來的。在人類沒有掌握將超自然力量賦與物體的煉造之術的早期年代，這一儀式常常用於打造強力的武器和防具，以保護重要人物。早期的化性應身儀式需要集合大量的施術者、挑選時間和場地，並進行繁複的祭祀過程，因此個人很少擁有足夠的權力和財力來施行。</p><p>近代化性應身儀式得到了長足的發展，將原始巫術與技術拜物教相結合，創造出非人非物的魔性存在。</p></div>
 </header>
 <nav class="toc"><a href="#s0">一次性</a> <a href="#s2">化身掌控（1～2）</a> <a href="#s3">化身強化（1～3）</a></nav>
-<section id="s0" id="sec-3179637679265827564" class="block"><h2>一次性</h2><div class="levels">
+<section id="s0" id="sec-5773838565387313804" class="block"><h2>一次性</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性改造</span>
@@ -142,19 +158,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="化身物品" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="化身物品" data-level="一次性">
 <div class="tb-name">化身物品</div>
 <div class="tb-text"><p>在他變爲物品時，除概念武裝外所有裝備失效，並且不可使用需要動作、語言成分的能力，暫時失去具有生理屬性的能量池，可以使用基礎物品本身的所有功能，如有消耗如常消耗物品能量，且你必須做化身物品時本兌換的其他特性纔會生效</p><p>即使處於人型，人物依然可以通過喝下燃料或喫下能量匣等方式補充能量，視爲物品的正常補充。人物也可以以此方法補充彈藥。</p><p>該物體只能移動自身的可動部件。例如，一把槍可以活動自身的零件以退出彈藥或射擊，但它無法自行瞄準，因爲它沒有可以使自己改變位置的活動部件。而一輛汽車可以開走。由於人物與物品已經結合爲一體，若人物使用自己，則相關檢定獲得3點附加成功（如變成載具進行駕駛檢定，變成槍械進行射擊檢定）。</p><p>該物品成爲【魔法物品】，獲得【魔法】特性，可以在魔法背景的影片世界使用，或者穿透相應的傷害減免。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="化身物品"></div>
 
 </div>
-<div class="tb" data-trait="活化物體" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="活化物體" data-level="一次性">
 <div class="tb-name">活化物體<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>物品的結構值消失，計算時使用人物的生命值，並且如常具備衝擊，嚴重，惡性三條生命槽。若爲戰鬥機器人，則該戰鬥機器人的出力改爲玩家的力量與原本的出力取高。取消機動。並且玩家操控戰鬥機器人由於是自身操控所以按照正常操控，並不按照操控戰鬥機器人規則。同時基礎移動速度變爲戰鬥機器人的一半。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="活化物體"></div>
 
 </div>
-<div class="tb" data-trait="自我增益" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="自我增益" data-level="一次性">
 <div class="tb-name">自我增益<span class="rank">五特性</span></div>
 <div class="tb-text"><p>人物每3點耐力則物品的硬度增加1點，最多增加3點。人物每有1點傳奇耐力，則額外再增加1點。</p><p>若物品提供或具有傷害，人物每3點力量則物品的傷害值或者其攜帶的全部武器傷害增加1點，最多增加3點。人物每有1點傳奇力量值，則傷害值額外再增加1點。</p><p>若物品提供或具有防禦值，人物每3點感知增加1點基礎防禦，最多增加3點基礎防禦。人物在每有1點傳奇感知，基礎防禦額外再增加1點。並且人物的天生防禦全部轉化爲裝甲值，若物品原本具備裝甲值，則改爲增加。</p><p>若物品提供或具有移動速度，則此時人物的速度由人物本身的基礎速度與物品的速度取高，這會影響本能力的計算方式，但是其他與基礎速度有關的能力，則依然計算人物原本的基礎速度。人物每3點敏捷增加十分之一的速度，最多增加十分之三。人物每有1點傳奇敏捷上，額外再加十分之一。</p><p>若物品提供或具有能量抗力，人物每3點風度再增加1點，最多增加3點。人物每有1點傳奇風度，額外再增加1點。</p><p>若物品提供或具有傷害減免，人物每3點決心再增加1點，最多增加3點。人物每有1點傳奇決心，額外再增加1點。</p><p>若物品提供或具備傷害吸收，人物每3點沉着再增加1點，最多增加3點。人物每有1點傳奇沉着，額外再增加1點。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="自我增益"></div>

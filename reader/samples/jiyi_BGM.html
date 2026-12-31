@@ -123,32 +123,48 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>BGM</h1>
 <div class="meta"><span><b>本質</b>特異本質</span><span><b>取得價格</b>C+2000</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">自身演奏能力</a> <a href="#s3">BGM道具</a></nav>
-<section id="s0" id="sec-8355149936241951490" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7301900002882504022" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C+2000</span>
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="絕對唯一" data-level="C">
+<div class="tb" id="f-1-0" data-trait="絕對唯一" data-level="C">
 <div class="tb-name">絕對唯一</div>
 <div class="tb-text"><p>同一場景內只允許一個BGM播放，當有一個BGM已經播放時，若有另外一個BGM開始播放，則雙方進行意志對抗，後面發動BGM的單位爲主動發起方，勝出者可以開始自己的BGM，失敗者的BGM立即停止。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="絕對唯一"></div>
 
 </div>
-<div class="tb" data-trait="BGM" data-level="C">
+<div class="tb" id="f-1-2" data-trait="BGM" data-level="C">
 <div class="tb-name">BGM</div>
 <div class="tb-text"><p>以一個整輪動作，花費1點意志，使用道具來播放BGM，播放後獲得對應的效果，持續一個場景，每場景只能啓動一次。</p><p>BGM基礎效果：</p><p>當你播放BGM時，你的獲得相當於你決心附加成功數+表達附加成功數的BGM點數，該點數用於某些效果。</p><p>BGM效果：</p><p>不畏艱險：持續時間內，你無視困難地形，以及相當於你BGM點數的環境減值。</p><p>英雄無敵：持續時間內，你的對抗性檢定獲得相當於你BGM點數的士氣加值。</p><p>輕靈快捷：持續時間內，你的基礎移動速度增加相當於你BGM點數/米。</p><p>決意之志：持續時間內，你的延長判定中的一次檢定獲得相當於BGM點數的附加成功。</p><p>孤睾勇士：持續時間內，若你可以造成負面點數狀態，並且該點數可以豁免，則目標的豁免檢定失去BGM點數的成功。</p><p>雙倍自信：持續時間內，你獲得相當於BGM點數的附加成功，你可以分配在你想分配的任意檢定或者防禦上，本BGM無法切換與被切換。</p><p>艹你爸爸：你釋放這種帶感的bgm時，所有可以聽到該BGM的目標以意志豁免，DC爲你的BGM點數，你每點勝出都會令目標受到1點腿部肢體妨礙（抖腿），這個狀態點數可以累積成爲嚴重後果，但無法累積成毀滅性後果，bgm停止後立即回覆所有肢體妨礙。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="BGM"></div>
 
 </div>
-<div class="tb" data-trait="調音師" data-level="C">
+<div class="tb" id="f-1-1" data-trait="調音師" data-level="C">
 <div class="tb-name">調音師</div>
 <div class="tb-text"><p>你現在可以購買調音師專長，這是輪迴小隊專長。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="調音師"></div>
@@ -159,8 +175,8 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div></section>
 <section id="s2" class="block"><h2>自身演奏能力</h2><div class="prose"><p>請注意：你無法自己產生BGM，你必須依靠以下能力或者道具才能發動BGM：</p><p>自身演奏能 力：當你自身可以演奏音樂的時候可以自帶BGM。</p><p>此時分兩種情況：</p><p>1. 你擁有產生音樂的能力（如樂師等），你可以在演奏樂師的同時發動BGM，這無需動作，但是一旦該能力停止，則BGM立即結束，同時你無法切換歌曲。</p><p>2. 你通過自然本質的能力自己演奏音樂，此時，你每輪需要花費一個標準動作來維持，並且切換歌曲無需動作。</p></div></section>
 <section id="s3" class="block"><h2>BGM道具</h2><div class="features">
-<article class="feature"><h3>移動音樂設備（錄音機，隨聲聽，手機等現實世界存在可以播放音樂的東西）<span class="rank">道具，裝置</span></h3><div class="ftext"><p>本質：科技本質</p><p>價格：1</p><p>分類：道具，裝置</p><p>音樂播放器：可以發動BGM能力，切換歌曲是一個移動動作。</p><p>耗電：每播放24小時需要1枚標準能量電池。</p></div></article>
-<article class="feature"><h3>應景樂隊<span class="rank">道具，裝置</span></h3><div class="ftext"><p>本質：特異本質</p><p>價格：D+500</p><p>分類：道具，裝置</p><p>描述：哆啦A夢的神奇道具之一，本體是數個微小的機器樂師。</p><p>黑子本質：他們和黑子有異曲同工之妙，他們不會被敵人攻擊，也不會受任何AOE，BUFF或陷阱的效果，場景內他們視爲不存在。</p><p>音樂樂隊：可以發動BGM能力，切換歌曲是一個自由動作。</p><p>演奏升級：你的BGM點數再增加相當於你操控附加成功數的點數。</p></div></article>
+<article class="feature" id="a-3-0"><h3>移動音樂設備（錄音機，隨聲聽，手機等現實世界存在可以播放音樂的東西）<span class="rank">道具，裝置</span></h3><div class="ftext"><p>本質：科技本質</p><p>價格：1</p><p>分類：道具，裝置</p><p>音樂播放器：可以發動BGM能力，切換歌曲是一個移動動作。</p><p>耗電：每播放24小時需要1枚標準能量電池。</p></div></article>
+<article class="feature" id="a-3-1"><h3>應景樂隊<span class="rank">道具，裝置</span></h3><div class="ftext"><p>本質：特異本質</p><p>價格：D+500</p><p>分類：道具，裝置</p><p>描述：哆啦A夢的神奇道具之一，本體是數個微小的機器樂師。</p><p>黑子本質：他們和黑子有異曲同工之妙，他們不會被敵人攻擊，也不會受任何AOE，BUFF或陷阱的效果，場景內他們視爲不存在。</p><p>音樂樂隊：可以發動BGM能力，切換歌曲是一個自由動作。</p><p>演奏升級：你的BGM點數再增加相當於你操控附加成功數的點數。</p></div></article>
 </div></section>
 <footer><span>來源：資源/技藝/其他能力/BGM</span><span>UHTRPG 資源資料 v1</span></footer>
 </main><div id="toast" class="toast"></div>

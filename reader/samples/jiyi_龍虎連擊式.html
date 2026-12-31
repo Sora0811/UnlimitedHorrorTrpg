@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>龍虎連擊式</h1>
@@ -133,14 +149,14 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>虎牙破斬<span class="price">D+500</span></h4>
 <p>你的運動技能永久提高 1 （最多到 5 ）</p><p>你以一個標準動作先對對手發動一次普通近戰攻擊，這次攻擊不會造成任何傷害，而是力爭破開對手的防禦，對手進行一次力量判定，特別的，如果對手原本處於 [ 浮空 ] 狀態，他無法進行這次力量判定。</p><p>接着你高高躍起，藉着重力的加速揮下第二擊，支付 3 點任意能量，你可以躍起至多相當於你陸地移動速度的距離，在這次攻擊中，你無視對手的基本防禦至多 [ 第一次攻擊成功數 - 對手力量判定成功數 - 對手體積 ] 點，並獲得額外的破甲值，相當於 1 點 /5 米高度。你如常承受墜落傷害，並且你爲你獲得的每點額外破甲值承受 1 點衝擊傷害。</p><p>如果這個招式用來對空，你不會獲得第一擊的好處，第二擊中你獲得的額外破甲值爲 1 點 /5 米落差。</p>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-1" data-branch="">
 <h4>虎牙連斬<span class="price">C+1000</span></h4>
 <p>你的運動技能永久提高 1 （最多到 7 ）</p><p>要發動虎牙連斬，你必須在前一輪發動過虎牙破斬，並再支付 5 點能量，若此時對手在地上，你對他發動第二次虎牙破斬，兩次攻擊中都能獲得額外的加值，相當於你第一次虎牙破斬造成的傷害數。若此時對手在空中，你第一次虎牙破斬發動後不會墜落，而是滯空一輪，這一輪中你如同腳踏實地般行動，但你的回合結束時你仍會墜落，如果你在這一輪中再次對該目標發動虎牙破斬，視爲你對他發動了虎牙連斬，這次虎牙破斬如同他在平地上一般，兩次攻擊中獲得額外的加值相當於你第一次虎牙破斬中造成的傷害數。這次虎牙破斬造成傷害後，對手必須進行一次力量判定，並且會被擊落 [ 傷害數 - 力量判定成功數 - 體積 ] 的距離，若因故無法繼續墜落，每米距離造成 1 點嚴重傷害，特殊的， [ 浮空 ] 狀態在虎牙連斬中視做處於空中。</p>
 </article>

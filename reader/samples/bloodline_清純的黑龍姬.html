@@ -123,26 +123,42 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>清純的黑龍姬</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span><span><b>前提</b>此血統限定女性</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">附件</a> <a href="#extra-features">其他特性</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度 +2 ，感知 +2 ，沉着 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="龍息" data-level="D">
+<div class="tb" id="f-1-0" data-trait="龍息" data-level="D">
 <div class="tb-name">龍息<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>龍息</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="龍息"></div>
 
 </div>
-<div class="tb" data-trait="龍姬的魅力" data-level="D">
+<div class="tb" id="f-1-1" data-trait="龍姬的魅力" data-level="D">
 <div class="tb-name">龍姬的魅力</div>
 <div class="tb-text"><p>龍姬總是淡淡的微笑着，頗具親和力以及欺騙性。你在掩飾以及交涉（說服）檢定時獲得 2DP 的內在加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="龍姬的魅力"></div>
@@ -157,13 +173,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度 +3 ，感知 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="語言的暴力" data-level="C">
+<div class="tb" id="f-1-3" data-trait="語言的暴力" data-level="C">
 <div class="tb-name">語言的暴力</div>
 <div class="tb-text"><p>你可以以一個標準動作選定一個不超過你表達技能 *2 米的目標，用風度 + 表達 - 演講進行一次檢定，目標意志豁免。若你成功，則對其造成失敗數的精神束縛點數，不可疊加，這是一個 C 級影響心靈的效果。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="語言的暴力"></div>
 
 </div>
-<div class="tb" data-trait="上一輩的饋贈" data-level="C">
+<div class="tb" id="f-1-4" data-trait="上一輩的饋贈" data-level="C">
 <div class="tb-name">上一輩的饋贈<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得龍姬的黑紗扇，數據如下：</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="上一輩的饋贈"></div>
@@ -178,13 +194,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度 +4 ，感知 +2 ，敏捷 +1 ，沉着 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="幽藍之火" data-level="B">
+<div class="tb" id="f-1-5" data-trait="幽藍之火" data-level="B">
 <div class="tb-name">幽藍之火<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>“這是什麼 ... 好美麗的火焰 ... ”你發現自己的火焰中多了一絲幽藍色的火焰，它具有不可思議的力量。</p><p>你現在用龍火若成功造成傷害，則額外造成相當於傷害數的燃燒點數，不可疊加。並且若你使用龍息攻擊的對象具有心智系能量池，則只要這次攻擊成功造成傷害，則會令其心智系能量池總計損失 8 點能量。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="幽藍之火"></div>
 
 </div>
-<div class="tb" data-trait="變化" data-level="B">
+<div class="tb" id="f-1-6" data-trait="變化" data-level="B">
 <div class="tb-name">變化<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的血脈終於可以支持你進行變化了。一場景一次，你可以通過消耗一個標準動作進行變身成西方巨龍的形態，從身後變出龍翼，頭頂長出龍角，身上長出鱗片。你的體積增加 4 點，獲得 2 點全能量抗力以及 6 點天生防禦，並且獲得相當於基礎移動速度普通飛行能力。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="變化"></div>
@@ -199,13 +215,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度 +6 ，耐力 +6 ，感知 +3 ，沉着 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戀愛的追蹤者" data-level="A">
+<div class="tb" id="f-1-7" data-trait="戀愛的追蹤者" data-level="A">
 <div class="tb-name">戀愛的追蹤者<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>由於腦海中的記憶，你變得分外敏銳。你免疫環境帶來的環境減值。並且你獲得敏感範圍內的盲視能力。並且可以識破 A 級以下的幻覺效果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="戀愛的追蹤者"></div>
 
 </div>
-<div class="tb" data-trait="火浴" data-level="A">
+<div class="tb" id="f-1-8" data-trait="火浴" data-level="A">
 <div class="tb-name">火浴<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你現在獲得血統等級 *2 的火焰抗性，並且若處於火中則獲得血統等級的再生，持續 1 輪。（如受到火焰傷害，身上有燃燒點數）</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="火浴"></div>
@@ -216,10 +232,10 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s2" class="block"><h2>附件</h2><div class="features">
-<article class="feature"><h3>龍姬的黑紗扇<span class="rank">C 級特性「上一輩的饋贈」贈予的裝備</span></h3><div class="ftext"><p>龍姬的黑紗扇</p><p>本質：魔幻本質</p><p>分類：扇子</p><p>前提：“清純的黑龍姬”血統 C 級以上</p><p>體積：閉合時體積 1 ，展開時體積 2</p><p>武器基本屬性：武器傷害 6L ，破甲 2 ，破魔 2</p><p>武器特殊屬性：【魔法】【認主】</p><p>掃浮沉：展開狀態下你使用龍火時的檢定變爲風度 + 表達 + 本武器的武器傷害，同時傷害上限也變爲風度 + 表達 + 本武器的武器傷害。</p><p>招清風：當你持有它時，意志檢定獲得 2DP 器械加值。互動系技能的相關檢定獲得 2DP 器械加值。</p></div></article>
+<article class="feature" id="a-2-0"><h3>龍姬的黑紗扇<span class="rank">C 級特性「上一輩的饋贈」贈予的裝備</span></h3><div class="ftext"><p>龍姬的黑紗扇</p><p>本質：魔幻本質</p><p>分類：扇子</p><p>前提：“清純的黑龍姬”血統 C 級以上</p><p>體積：閉合時體積 1 ，展開時體積 2</p><p>武器基本屬性：武器傷害 6L ，破甲 2 ，破魔 2</p><p>武器特殊屬性：【魔法】【認主】</p><p>掃浮沉：展開狀態下你使用龍火時的檢定變爲風度 + 表達 + 本武器的武器傷害，同時傷害上限也變爲風度 + 表達 + 本武器的武器傷害。</p><p>招清風：當你持有它時，意志檢定獲得 2DP 器械加值。互動系技能的相關檢定獲得 2DP 器械加值。</p></div></article>
 </div></section>
 <section id="extra-features" class="block"><h2>其他特性</h2><div class="features">
-<article class="feature">
+<article class="feature" id="f-1-2">
 <h3><span class="lv-mini">D</span>龍火引爆</h3>
 <div class="ftext"><p>黑龍的血脈正在影響你的生活，你的語言可以在你想的情況下引爆空氣中的火焰元素。你可以選擇一個表達技能 *2 米之內的目標，進行一次風度 + 表達的遠程攻擊檢定，造成成功數的火焰嚴重傷害，傷害上限爲你風度 + 表達。</p></div>
 

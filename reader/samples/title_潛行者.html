@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>潛行者</h1>
@@ -130,32 +146,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>在茫茫多的世界中，有這麼一個職業，他們隱入黑夜，匿入暗影，遁入死角，於最難以想象的角度，用最難以防禦的方式，結果自己的敵人，他們被稱爲――潛行者。割取頭顱，刺穿心臟，掏空臟腑，吮淨鮮血，奪取生命的方法千千萬萬，而潛行者之所以爲潛行者，是因爲他們總能在敵人找到自己之前消滅對方。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓D級潛行者技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="隱匿精通" data-level="D">
+<div class="tb" id="f-1-0" data-trait="隱匿精通" data-level="D">
 <div class="tb-name">隱匿精通</div>
 <div class="tb-text"><p>你的躲藏技能提升1級並獲得“潛行”專業，最高提升至4級。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="隱匿精通"></div>
 
 </div>
-<div class="tb" data-trait="刺殺本能" data-level="D">
+<div class="tb" id="f-1-1" data-trait="刺殺本能" data-level="D">
 <div class="tb-name">刺殺本能</div>
 <div class="tb-text"><p>當你進行特定部位攻擊時，你可以忽略3點特定部位攻擊減值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="刺殺本能"></div>
 
 </div>
-<div class="tb" data-trait="神速消失" data-level="D">
+<div class="tb" id="f-1-2" data-trait="神速消失" data-level="D">
 <div class="tb-name">神速消失<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每次在進行先攻檢定時，你可以消耗一個反射動作進行潛行檢定，如果成功，視爲你開始戰鬥時處於潛行狀態。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="神速消失"></div>
 
 </div>
-<div class="tb" data-trait="高速" data-level="D">
+<div class="tb" id="f-1-3" data-trait="高速" data-level="D">
 <div class="tb-name">高速</div>
 <div class="tb-text"><p>當你進行潛行時，你的基礎移動速度不會再因此下降，也無須因此承受潛行檢定成功數減半的懲罰。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="高速"></div>
@@ -171,25 +187,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓C級潛行者技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-刺殺本能" data-level="C">
+<div class="tb" id="f-1-4" data-trait="提升-刺殺本能" data-level="C">
 <div class="tb-name">提升-刺殺本能</div>
 <div class="tb-text"><p>當你進行特定部位攻擊時，你可以忽略3點特定部位攻擊減值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升-刺殺本能"></div>
 
 </div>
-<div class="tb" data-trait="毒藥精通" data-level="C">
+<div class="tb" id="f-1-5" data-trait="毒藥精通" data-level="C">
 <div class="tb-name">毒藥精通</div>
 <div class="tb-text"><p>你淬毒時DC下降稱號等級/點，並且當你製作毒藥時，你可以選擇支付3倍的製作分數並使毒藥的使用次數減半，若你這麼做，則該毒藥造成的不良狀態點數和毒素傷害會提升你的傳奇智力+2點（請注意，這是指毒藥本身對應的效果提升X點，而非對方豁免後所需承受的不良點數與傷害提升X點）。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="毒藥精通"></div>
 
 </div>
-<div class="tb" data-trait="躲藏高手" data-level="C">
+<div class="tb" id="f-1-6" data-trait="躲藏高手" data-level="C">
 <div class="tb-name">躲藏高手</div>
 <div class="tb-text"><p>你在躲藏技能相關檢定上獲得【9加骰】。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="躲藏高手"></div>
 
 </div>
-<div class="tb" data-trait="突刺" data-level="C">
+<div class="tb" id="f-1-7" data-trait="突刺" data-level="C">
 <div class="tb-name">突刺</div>
 <div class="tb-text"><p>若你的敏捷值比目標當前的敏捷或者感知高，則你的攻擊若成功命中，則額外對目標造成相當於你傳奇敏捷的嚴重物理傷害。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="突刺"></div>
@@ -204,19 +220,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓B級潛行者技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="陰影跳躍" data-level="B">
+<div class="tb" id="f-1-8" data-trait="陰影跳躍" data-level="B">
 <div class="tb-name">陰影跳躍</div>
 <div class="tb-text"><p>如果你處在潛行狀態中並位於黑暗環境下，你可以花費一個移動動作傳送不超你躲藏技能等級*10米的距離，但傳送的位置必須同樣位於黑暗環境下。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="陰影跳躍"></div>
 
 </div>
-<div class="tb" data-trait="精準" data-level="B">
+<div class="tb" id="f-1-9" data-trait="精準" data-level="B">
 <div class="tb-name">精準</div>
 <div class="tb-text"><p>當你針對陷入措手不及的單位進行攻擊時，你該次攻擊獲得B級接觸攻擊的效果。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="精準"></div>
 
 </div>
-<div class="tb" data-trait="不存在之法" data-level="B">
+<div class="tb" id="f-1-10" data-trait="不存在之法" data-level="B">
 <div class="tb-name">不存在之法<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>現在當你針對一個或多個目標進行潛行，併成功潛行時，對方必須能夠免疫B級以下的影響心靈效果才能夠對你進行精確定位，否則最多隻能對你模糊定位，持續至你脫離該潛行狀態爲止。</p><p>此外，即使你正在被目標關注，你也可以如常針對該目標進行潛行。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="不存在之法"></div>
@@ -230,13 +246,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>奇襲<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>來自於黑暗中的攻擊,總是最致命的。</p><div class="effect"><p>攻擊時可進行敏捷＋躲藏（潛行）檢定，對抗目標感知＋調查（偵查）；勝出則目標對本次攻擊措手不及</p></div>
 <p class="snote">相當於稱號等級的措手不及效果</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>目標鎖定<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>對目標使用標記能力後，凡在標記持續期間，對該目標的攻擊與對抗檢定獲得傳奇沉着＋傳奇決心表現加值</p></div>
@@ -244,33 +260,33 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>偷襲高手<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>購買時在近戰白刃與近戰肉搏中擇一（不可改）；用該方式攻擊措手不及目標時可用敏捷代替力量作關鍵屬性</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>暗影遁行<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>立即</span></div>
 <p>無</p><div class="effect"><p>近戰攻擊成功命中後，立即發動本能力潛行，並立刻移動不超過基礎移動速度的距離</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>迷蹤步伐<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>在潛行狀態下受攻擊時，該次攻擊防禦獲得潛行檢定成功數一半的環境加值</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>盜賊的浪漫/刺客的宣言<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>射程</b>見下</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標/物品</span><span><b>持續</b>見下</span></div>
 <div class="effect"><p>需先指定具體物品或目標並於 24 至 48 小時內行動；符合時間後相關檢定加骰＋1（上限 8加骰）；成功回復全部意志力，失敗失去加骰一場影片</p></div>
 <p class="snote">標記能力；不得中途改目標</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>風住塵香花已盡<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>立即</span></div>
 <p>移形換影。</p><div class="effect"><p>受到攻擊後（不論傷害）進入隱形狀態 1 輪（C級特異本質反偵測），並可移動不超過傳奇敏捷×5 米</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-7" data-branch="">
 <h4>湮甲<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>護甲都是紙。</p><div class="effect"><p>近戰白刃攻擊獲 B 級接觸攻擊、8DP 招式加值與 4 點【破甲】</p></div>
@@ -279,23 +295,23 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-8" data-branch="">
 <h4>擾亂<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>發動奇襲後，目標格擋／閃避／基礎防禦依序降低奇襲檢定成功數，總和為 0 仍視為措手不及供某些能力發動</p></div>
 <p class="snote">此措手不及不使目標陷入措手不及</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-9" data-branch="">
 <h4>窒息之刃<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>近戰白刃攻擊造成傷害後，目標以傷害值為 DC 意志豁免；依失敗程度下輪失去迅捷／移動／標準動作</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-10" data-branch="">
 <h4>一擊<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>刺客的極致就是一擊致命。</p><div class="effect"><p>每場景一次，太陽穴特定部位攻擊；目標以本次傷害值為 DC 強韌，失敗立刻死亡（A級即死）；免疫特定部位則不受即死</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-11" data-branch="">
 <h4>瞬殺<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你自信滿滿的發動了必殺的一擊，只有最強大的對手纔有可能在這種攻擊中倖免，對你來說，你的第一次攻擊往往也將是這場戰鬥的最後一擊。</p><div class="effect"><p>僅能對無法定位你的目標施展；每場景一次，近戰白刃攻擊，該次為致命攻擊</p></div>

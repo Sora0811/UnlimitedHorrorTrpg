@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>循環系統</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">人機改-循環系統</a> <a href="#s3">獨立心臟</a></nav>
 <div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="納米循環" onclick="setBranch(this.dataset.b)">納米循環</button><button type="button" class="bb-btn" data-b="納米循環2型" onclick="setBranch(this.dataset.b)">納米循環2型</button><button type="button" class="bb-btn" data-b="納米循環3型" onclick="setBranch(this.dataset.b)">納米循環3型</button><button type="button" class="bb-btn" data-b="微型 “ 月光蝶 ” 系統" onclick="setBranch(this.dataset.b)">微型 “ 月光蝶 ” 系統</button><button type="button" class="bb-btn" data-b="精英元素核心" onclick="setBranch(this.dataset.b)">精英元素核心</button><button type="button" class="bb-btn" data-b="雷因斯聖血" onclick="setBranch(this.dataset.b)">雷因斯聖血</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="納米循環">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+500</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">納米循環</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="快速回復" data-level="D">
+<div class="tb" id="f-1-0" data-trait="快速回復" data-level="D">
 <div class="tb-name">快速回復<span class="rank">三特性</span></div>
 <div class="tb-text"><p>獲得1點快速醫療</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="快速回復"></div>
 
 </div>
-<div class="tb" data-trait="運動增強" data-level="D">
+<div class="tb" id="f-1-1" data-trait="運動增強" data-level="D">
 <div class="tb-name">運動增強</div>
 <div class="tb-text"><p>可以增強運動力。在運動檢定上獲得3DP的器械加值，可以與人機改造中的其他器械加值疊加。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="運動增強"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="D">
+<div class="tb" id="f-1-2" data-trait="能耗" data-level="D">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據3點能源 上限。當你進行運動相關的檢定時，以一個自由動作，每消耗1點能源，運動檢定再獲得1點器械加值，消耗的上限爲2點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能耗"></div>
@@ -165,25 +181,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">納米循環2型</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="快速回復" data-level="C">
+<div class="tb" id="f-1-3" data-trait="快速回復" data-level="C">
 <div class="tb-name">快速回復</div>
 <div class="tb-text"><p>獲得1點再生 。（注意，這並不改變你在D級獲得的快速醫療，此時你獲得1點快速醫療和1點再生）</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="快速回復"></div>
 
 </div>
-<div class="tb" data-trait="納米工程" data-level="C">
+<div class="tb" id="f-1-4" data-trait="納米工程" data-level="C">
 <div class="tb-name">納米工程<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你可以以一個自由動作釋放納米機械在耐力/米的範圍內，他們會跟隨你進行移動對區域內進行偵查，你獲得盲感。可以使範圍內的相當於你“人機改造-循環系統”中的分類爲“血液”改造的支線等級-1以下科技本質分類爲裝置的物品失去所有效果。回收這些納米機械也是一個自由動作。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="納米工程"></div>
 
 </div>
-<div class="tb" data-trait="納米環境" data-level="C">
+<div class="tb" id="f-1-5" data-trait="納米環境" data-level="C">
 <div class="tb-name">納米環境</div>
 <div class="tb-text"><p>在“納米工程”的區域中，有 數以萬計的微弱力場，干擾和偏轉攻擊。區域內所有指定角色獲得X點掩蔽防禦，X爲以下數值取高。</p><p>－如果你有【人工腦】改造，則你傳奇智力爲X。這代表你可以用電子腦附帶運算並優化整個偏轉力場。</p><p>－如果你有【人工神經】改造，則你傳奇敏捷爲X。這代表你可以用電子神經遠程控制並同步調整每個區域間隔的力場強度。</p><p>－如果你同時有【人工腦】和【人工神經】和【人工眼】，則你傳奇感知爲X。</p><p>該區域內的攻擊被偏轉時，攻擊軌跡上會連續亮起一連串細小、連續的半透明六邊形晶格，這是無數納米機械構成的能量場在生效時的表現。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="納米環境"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="C">
+<div class="tb" id="f-1-6" data-trait="能耗" data-level="C">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據9點能源 上限，當你進行運動相關的檢定時，以一個自由動作，每消耗1點能源，運動檢定再獲得2點器械加值，消耗的上限爲4點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="能耗"></div>
@@ -199,19 +215,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">納米循環3型</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="快速回復" data-level="B">
+<div class="tb" id="f-1-7" data-trait="快速回復" data-level="B">
 <div class="tb-name">快速回復<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>再生和快速醫療提升均爲2點</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="快速回復"></div>
 
 </div>
-<div class="tb" data-trait="助推" data-level="B">
+<div class="tb" id="f-1-8" data-trait="助推" data-level="B">
 <div class="tb-name">助推<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>在“納米工程”的區域中，你的所有攻擊均會得到DP加值，這是反向利用了力場效果的運算，對其進行增幅。其數值等同你得到的掩蔽加值，類型爲環境加值。同時你“納米環境”的X不再是取高，而且所有相加。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="助推"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="B">
+<div class="tb" id="f-1-9" data-trait="能耗" data-level="B">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據15點能源 。當你進行運動相關的檢定時，以一個自由動作，每消耗1點能源，運動檢定再獲得1點附加成功，消耗的上限爲4點。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="能耗"></div>
@@ -227,25 +243,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">微型 “ 月光蝶 ” 系統</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="納米血" data-level="A">
+<div class="tb" id="f-1-10" data-trait="納米血" data-level="A">
 <div class="tb-name">納米血</div>
 <div class="tb-text"><p>你免疫流血效果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="納米血"></div>
 
 </div>
-<div class="tb" data-trait="月光" data-level="A">
+<div class="tb" id="f-1-11" data-trait="月光" data-level="A">
 <div class="tb-name">月光</div>
 <div class="tb-text"><p>在“納米工程”的區域中，你每輪可以以一個自由動作，消耗3點能量，然後對該區域範圍內的所有你指定的目標造成X/3點純能量嚴重範圍傷害，這看起來就是在一片彷彿月光的清冷光芒中，一切東西悄然溶解，消失，化爲虛無。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="月光"></div>
 
 </div>
-<div class="tb" data-trait="修復" data-level="A">
+<div class="tb" id="f-1-12" data-trait="修復" data-level="A">
 <div class="tb-name">修復<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>消耗30點能量，可以用一個整輪動作對自己進行修復，恢復全部生命值，這是以分子機械進行的重構，可以完全修復你所有的肢體殘缺，甚至是義肢。這個能力有 3 輪的緩衝時間，即使用一次後需要在第四輪才能繼續使用。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="修復"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="A">
+<div class="tb" id="f-1-13" data-trait="能耗" data-level="A">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據30點能源 。當你進行運動相關的檢定時，以一個自由動作，每消耗1點能源，運動檢定再獲得1點附加成功，消耗的上限爲6點。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="能耗"></div>
@@ -261,31 +277,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">精英元素核心</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="本質改變" data-level="C">
+<div class="tb" id="f-1-14" data-trait="本質改變" data-level="C">
 <div class="tb-name">本質改變</div>
 <div class="tb-text"><p>本物品的本質爲魔幻本質。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="本質改變"></div>
 
 </div>
-<div class="tb" data-trait="魔法產物" data-level="C">
+<div class="tb" id="f-1-15" data-trait="魔法產物" data-level="C">
 <div class="tb-name">魔法產物</div>
 <div class="tb-text"><p>獲得魔力能量池。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="魔法產物"></div>
 
 </div>
-<div class="tb" data-trait="元素" data-level="C">
+<div class="tb" id="f-1-16" data-trait="元素" data-level="C">
 <div class="tb-name">元素<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>選擇一種能量，你獲得2點你所選擇對應的能量抗力，並且若你造成你所選擇的能量傷害，再額外造成2點該傷害。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="元素"></div>
 
 </div>
-<div class="tb" data-trait="法術增強" data-level="C">
+<div class="tb" id="f-1-17" data-trait="法術增強" data-level="C">
 <div class="tb-name">法術增強</div>
 <div class="tb-text"><p>同時你選擇一個不超過C級對應傷害類別的通用法術，獲得它。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="法術增強"></div>
 
 </div>
-<div class="tb" data-trait="耗能" data-level="C">
+<div class="tb" id="f-1-18" data-trait="耗能" data-level="C">
 <div class="tb-name">耗能</div>
 <div class="tb-text"><p>佔據10點能源上限。你可以以一個自由動作，消耗3點魔力，可以額外再造成1點該傷害，或者提升1點對應的能量抗力，持續1輪。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="耗能"></div>
@@ -301,19 +317,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">雷因斯聖血</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="壽命延長" data-level="C">
+<div class="tb" id="f-1-19" data-trait="壽命延長" data-level="C">
 <div class="tb-name">壽命延長</div>
 <div class="tb-text"><p>你的自然壽命延長 1000 年，並以此重新計算你的衰老。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="壽命延長"></div>
 
 </div>
-<div class="tb" data-trait="百毒不侵" data-level="C">
+<div class="tb" id="f-1-20" data-trait="百毒不侵" data-level="C">
 <div class="tb-name">百毒不侵</div>
 <div class="tb-text"><p>用太古魔道技術進行了徹底改造之後，你獲得了百毒不侵的體質，但卻也同時讓你百藥無用。你免疫毒素效果以及毒素傷害，但同時你也無法通過使用消耗品來恢復生命值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="百毒不侵"></div>
 
 </div>
-<div class="tb" data-trait="魔法抗力" data-level="C">
+<div class="tb" id="f-1-21" data-trait="魔法抗力" data-level="C">
 <div class="tb-name">魔法抗力<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>太古魔道技術在你體內打入的咒文，讓你對所有魔法力量有了相當的抵抗力――但是很不幸的是，這對於增強你的法術也是如此。你獲得相當於你傳奇耐力與傳奇決心之和的法術抗力。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="魔法抗力"></div>

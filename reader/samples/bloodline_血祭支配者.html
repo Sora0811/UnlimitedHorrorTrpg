@@ -123,31 +123,47 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>血祭支配者</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">血祭支配者D級技能樹</a> <a href="#s3">血祭支配者C級技能樹</a> <a href="#s4">血祭支配者B級技能樹</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓血祭支配者D級技能樹</span><span class="mark attr">屬性：操控+2、耐力+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="黑暗生物" data-level="D">
+<div class="tb" id="f-1-0" data-trait="黑暗生物" data-level="D">
 <div class="tb-name">黑暗生物<span class="rank">負特性</span></div>
 <div class="tb-text"><p>你變爲黑暗生物。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="黑暗生物"></div>
 
 </div>
-<div class="tb" data-trait="微操" data-level="D">
+<div class="tb" id="f-1-1" data-trait="微操" data-level="D">
 <div class="tb-name">微操</div>
 <div class="tb-text"><p>你能夠使用操控代替力量作爲關鍵屬性進行近戰白刃攻擊檢定。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="微操"></div>
 
 </div>
-<div class="tb" data-trait="敗血" data-level="D">
+<div class="tb" id="f-1-2" data-trait="敗血" data-level="D">
 <div class="tb-name">敗血<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你開啓一個刻度，名爲恩賜點，恩賜點上限等同於你的耐力值。每輪一次，你可以花費一個自由動作對自己造成不超過血統等級*2點不可避免的嚴重傷害，每以此法對自己造成1點嚴重傷害，你便獲得1點恩賜點，以此法獲得的恩賜點在切換場景時會自動清空。</p><p>在進行任意一次檢定時，你可以額外支付不超過血統等級/點的恩賜點，每以此法支付1點恩賜點，便會使你在進行該次檢定時獲得1DP內在加值，這無需動作。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="敗血"></div>
@@ -161,7 +177,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓血祭支配者C級技能樹</span><span class="mark attr">屬性：操控+3、耐力+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="血祭適宜體" data-level="C">
+<div class="tb" id="f-1-3" data-trait="血祭適宜體" data-level="C">
 <div class="tb-name">血祭適宜體<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得1點再生。你身體所有部位（包括但不限於骨頭，器官，大腦等）都可以視同肢體來被再生點數再生，當你通過再生點數再生肢體時，所需的時間單位由小時降低至分鐘。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="血祭適宜體"></div>
@@ -174,13 +190,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓血祭支配者B級技能樹</span><span class="mark attr">屬性：操控+4、耐力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-微操" data-level="B">
+<div class="tb" id="f-1-4" data-trait="提升-微操" data-level="B">
 <div class="tb-name">提升-微操</div>
 <div class="tb-text"><p>當你使用操控代替力量作爲關鍵屬性進行近戰白刃攻擊檢定時，你還可以使用操控代替力量作爲關鍵屬性計算該次傷害上限。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-微操"></div>
 
 </div>
-<div class="tb" data-trait="疤痕之體" data-level="B">
+<div class="tb" id="f-1-5" data-trait="疤痕之體" data-level="B">
 <div class="tb-name">疤痕之體<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得等同於你耐力值三分之一的劇痛點數，該劇痛點數可與其他劇痛點數疊加，持續時間爲永久，無法以任何方式消除，並且其帶來的影響不可以任何方式避免。同時，你在進行任意一次檢定時，可以支付2點恩賜點，使該次檢定獲得等同於你操控值的表現加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="疤痕之體"></div>
@@ -194,13 +210,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：操控+6、耐力+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="血祭場域" data-level="A">
+<div class="tb" id="f-1-6" data-trait="血祭場域" data-level="A">
 <div class="tb-name">血祭場域<span class="rank">三特性</span></div>
 <div class="tb-text"><p>每當你消耗恩賜點時，你便會在所有檢定與防禦上獲得等同於該次消耗的恩賜點*1點褻瀆加值，該褻瀆加值可與本血統提供的其他褻瀆加值疊加計算，持續一個場景，你最多隻能以此法獲得不超過自身當前恩賜點數額的褻瀆加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="血祭場域"></div>
 
 </div>
-<div class="tb" data-trait="血色連鎖" data-level="A">
+<div class="tb" id="f-1-7" data-trait="血色連鎖" data-level="A">
 <div class="tb-name">血色連鎖</div>
 <div class="tb-text"><p>每當你使用本血統技能樹下的能力殺死任意一個目標後，你可以立即得知對方在血緣上9代以內的族親，之後你可以立刻選擇其族親中的一名單位，並施展本血統技能樹下任意一項你已掌握的能力對其進行一次攻擊，該次攻擊視作你能夠對其精確定位且具備視野線，同時射程與觸及範圍無限大，這無須動作，是一個 A 級因果律效果，這意味着如果被你以此法殺死或攻擊的目標能夠免疫S級因果律效果，則本特性無法生效。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="血色連鎖"></div>
@@ -214,13 +230,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：操控+8、耐力+8、感知+8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-敗血" data-level="S">
+<div class="tb" id="f-1-8" data-trait="提升-敗血" data-level="S">
 <div class="tb-name">提升-敗血</div>
 <div class="tb-text"><p>當你施展本血統技能樹下的能力時，若你通過該能力成功對目標造成傷害，則額外對目標造成等同於你該次攻擊傷害值的耐力傷害，目標以強韌豁免，之後你獲得等同於目標因此承受的耐力傷害一半點恩賜點，若該次能力造成了複數傷害，則選擇對其中一個目標造成的耐力傷害獲得恩賜點。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="提升-敗血"></div>
 
 </div>
-<div class="tb" data-trait="獨目" data-level="S">
+<div class="tb" id="f-1-9" data-trait="獨目" data-level="S">
 <div class="tb-name">獨目<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你不可避免地隨機失去一隻眼睛，並且失去的眼睛無法以任何方式恢復，同時你的視距最終值減半。</p><p>當你親眼目睹（這意味着你需要對該次攻擊擁有視野線）任何一次持續時間爲立即的攻擊時（包括不限於使用槍械進行的遠程攻擊，能量武器發出的射線，施展法術發射的火球等，具體可由ST裁定），你可以 無視其反偵測等級 立刻對該次攻擊的施展者精確定位，持續1輪，這是一個S級因果律能力，這意味着如果對方能夠免疫S級因果律效果則你無法通過本能力對其進行定位。</p><p>當你施展本血統技能樹下的能力對其他目標進行攻擊時，若你能夠對其精確定位，則你該次攻擊的射程與觸及範圍視作無限大。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="獨目"></div>
@@ -236,37 +252,37 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">血祭支配者D級技能樹</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="血祭支配者D級技能樹">
+<article class="skill" id="k-2-0" data-branch="血祭支配者D級技能樹">
 <h4>兵刃<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>1點恩賜點</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>耐力值*1輪</span></div>
 <p>你祭獻身體換取了不知名存在的恩賜，將雙手的指甲延展爲兵器。</p><div class="effect"><p>你可以花費一個迅捷動作選定任意一件基礎近戰冷兵器列表中的武器，選定後不可更改。</p><p>隨後在持續時間內，你雙手的指甲會變爲你選定的武器，這視作你以雙手分別持用該武器，武器的數值與列表相同，但其武器傷害、破甲與破魔額外提升等同於你傳奇操控*1點。</p></div>
 </article>
-<article class="skill" data-branch="血祭支配者D級技能樹">
+<article class="skill" id="k-2-1" data-branch="血祭支配者D級技能樹">
 <h4>發箭<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點恩賜點</span><span><b>射程</b>操控值*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>以髮絲化爲利箭射向敵人。</p><p>被動效果：你 可以 使用頭髮作爲武器進行攻擊時，你的頭髮視作武器傷害3L，分類爲鞭，傷害類型爲鈍擊或穿刺的近戰白刃武器，並且體積等同於你當前體積的三分之一。</p><div class="effect"><p>你使用頭髮對目標進行一次近戰白刃攻擊，若該次攻擊成功命中目標，則你可以透支自身下一輪的標準動作並立刻對目標發起一次擒抱對抗，這是一次遠程擒抱。</p></div>
 </article>
-<article class="skill" data-branch="血祭支配者D級技能樹">
+<article class="skill" id="k-2-2" data-branch="血祭支配者D級技能樹">
 <h4>魔化皮膚<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>1點恩賜點</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>耐力值*1輪</span></div>
 <p>你祭獻身體換取了不知名存在的恩賜，將皮膚魔化。</p><p>被動效果：你在操控相關檢定上獲得1個附加成功。</p><div class="effect"><p>你在防禦上獲得等同於自身傳奇操控/點能量加值。</p><p>增幅：你每有1級血統等級，你在施展本能力時便可以額外支付2點恩賜點並在防禦上再獲得2點能量加值。</p></div>
 </article>
-<article class="skill" data-branch="血祭支配者D級技能樹">
+<article class="skill" id="k-2-3" data-branch="血祭支配者D級技能樹">
 <h4>外祭<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點恩賜點</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>耐力值/分鐘</span></div>
 <p>你將其他生物的代替你進行了獻祭</p><p>被動效果：你在操控相關檢定上獲得1個附加成功。</p><div class="effect"><p>你選擇一具位於射程範圍內的屍體，隨後使該屍體完全消失（包括但不限於屍體濺出的血跡，掉落的器官等），隨後你在持續時間內獲得等同於自身傳奇耐力 *2 點臨時生命，該臨時生命不可疊加。</p></div>
 </article>
-<article class="skill" data-branch="血祭支配者D級技能樹">
+<article class="skill" id="k-2-4" data-branch="血祭支配者D級技能樹">
 <h4>骨翼<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>1點恩賜點</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>耐力值*1輪</span></div>
 <p>你背後的骨骼刺破皮肉長出一雙骨翼。</p><div class="effect"><p>你獲得等同於自身操控值+耐力值 / 1米的飛行速度，機動性爲普通。</p><p>增幅：你的血統等級每比D級高1級，你在施展本能力時便可以額外支付3點恩賜點並使該飛行速度的機動性提升1級。</p></div>
 </article>
-<article class="skill" data-branch="血祭支配者D級技能樹">
+<article class="skill" id="k-2-5" data-branch="血祭支配者D級技能樹">
 <h4>祭耳<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>你獻祭掉了一隻耳朵。</p><div class="effect"><p>你不可避免地隨機失去一隻耳朵，因此失去的耳朵無法以任何方式恢復，同時你的在調查（聆聽）相關檢定上失去4個成功數，隨後你獲得範圍等同於自身操控值* 2 0米的盲感。</p></div>
 </article>
-<article class="skill" data-branch="血祭支配者D級技能樹">
+<article class="skill" id="k-2-6" data-branch="血祭支配者D級技能樹">
 <h4>幽毒<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>你獻祭掉了容顏。</p><div class="effect"><p>你變得十分醜陋，你在交際技能相關檢定上失去4個成功數，同時所有單位對你的初始友善度降低1級。</p><p>你在使用本血統技能樹下的能力成功對目標造成傷害時，正常計算本次傷害後，你可以選擇暫時不造成該傷害，而是使該次攻擊直到在進行傷害結算後能夠殺死目標時，又或者本持續時間將結束後再自動進行結算，該效果最多持續24小時，你可以花費一個迅捷動作結束其持續時間。</p></div>
@@ -279,22 +295,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">血祭支配者C級技能樹</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="血祭支配者C級技能樹">
+<article class="skill" id="k-3-0" data-branch="血祭支配者C級技能樹">
 <h4>射指<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點恩賜點</span><span><b>射程</b>操控值*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你將一根手指當做利劍射向了敵人。</p><p>被動效果：你在操控相關檢定上獲得1個附加成功。</p><div class="effect"><p>你選擇自身其中一根手指，之後你失去該手指，這會使該手指所屬的手不可避免地承受3點肢體妨害點數，直到你重新長出該手指前，該肢體妨害點數無法以任何方式消除，該肢體妨害點數可疊加，但不會使你陷入重度不良狀態與毀滅性後果。你手指的體積視作自身體積的十分之一（最低爲1）。</p><p>隨後，你對目標進行一次近戰白刃攻擊檢定，在該次攻擊中你的武器傷害等同於你的傳奇操控與傳奇耐力之和*2L，傷害類型爲穿刺傷害，該次攻擊會使目標陷入B級措手不及狀態。</p></div>
 </article>
-<article class="skill" data-branch="血祭支配者C級技能樹">
+<article class="skill" id="k-3-1" data-branch="血祭支配者C級技能樹">
 <h4>纏舌<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點恩賜點</span><span><b>射程</b>操控值*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>耐力值*1輪</span></div>
 <p>你將舌頭化作邪物纏繞住敵人。</p><div class="effect"><p>你失去舌頭，直到你重新長出該舌頭前，你失去語言能力，你舌頭的體積視作自身體積的十分之一（最低爲1）。</p><p>隨後你以操控+神祕學檢定對目標進行一次遠程接觸攻擊，該次檢定最多隻能獲得不超過你操控+神祕學技能等級+血統等級*3個成功數，若成功命中目標，目標每輪行動開始時都會受到等同於你傳奇操控+傳奇耐力之和*2L的毒素嚴重傷害。</p></div>
 </article>
-<article class="skill" data-branch="血祭支配者C級技能樹">
+<article class="skill" id="k-3-2" data-branch="血祭支配者C級技能樹">
 <h4>血氣<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>鮮血化作了你的力量</p><p>被動效果：你在操控相關檢定上獲得1個附加成功。</p><div class="effect"><p>你可以對自己造成不超過自身傳奇操控+1點不可避免的嚴重傷害，隨後獲得等額的“血氣”層數，當你進行攻擊時，你可以消耗1層“血氣”，使該次攻擊獲得4個附加成功或使其武器傷害提升 4 點。</p><p>“血氣”層數最多持續1個場景，無法疊加，多次施展本能力時會重置“血氣”層數。</p><p>這在畫面效果上表現爲你身邊懸浮着等同於血氣層數的血球。</p></div>
 </article>
-<article class="skill" data-branch="血祭支配者C級技能樹">
+<article class="skill" id="k-3-3" data-branch="血祭支配者C級技能樹">
 <h4>天祈<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>3點恩賜點</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>耐力值*1天</span></div>
 <p>你用生命祈求活下去的權利</p><div class="effect"><p>當你處於任何自然生成的環境中時，你可以對自身造成不可避免的耐力傷害並在持續時間內忽略由該環境帶來的負面影響。</p><p>根據程度不同，所需對自己造成的耐力傷害也不同，以下是部分範例，具體可由ST裁定。</p><p>環境示例 耐力傷害</p><p>窒息、飢餓、脫水 2</p><p>來自環境的疾病和毒素效果 1+該效果支線等級（D1S5）*3</p><p>來自環境的減值 6</p><p>來自環境的傷害（如寒冷、火焰等） 8</p><p>宇宙行動帶來的負面影響 10</p><p>特殊：ST有權不開放本能力。</p></div>
@@ -307,12 +323,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">血祭支配者B級技能樹</h3>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="血祭支配者B級技能樹">
+<article class="skill" id="k-4-0" data-branch="血祭支配者B級技能樹">
 <h4>大椎<span class="price">B+ 2 000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>5點恩賜點</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>你抽出身體的脊椎，將其化作外骨骼將自己包裹起來。</p><div class="effect"><p>你進行一次操控+神祕學檢定，該次檢定中你最多隻能獲得等同於自身操控+神祕學技能等級+血統等級*3個成功數，隨後你在防禦與強韌、反射和意志檢定上獲得該次成功數一半的招式加值，並且獲得等同於傳奇操控的傷害忽略能力，當持續時間結束後，你失去自身的脊椎，脊椎體積視爲你當前體積的一半（最低爲4），在脊椎恢復前你陷入不可避免的定身狀態。</p></div>
 </article>
-<article class="skill" data-branch="血祭支配者B級技能樹">
+<article class="skill" id="k-4-1" data-branch="血祭支配者B級技能樹">
 <h4>腦魔<span class="price">B+ 2 000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點恩賜點</span><span><b>射程</b>以自身爲中心</span><span><b>範圍</b>半徑爲操控值*50米的範圍</span><span><b>目標</b>所有目標</span><span><b>持續</b>立即</span></div>
 <p>你獻祭了除了大腦的全部身體，將自己異化成了只剩下大腦的魔怪。</p><div class="effect"><p>範圍內所有目標需要通過一個DC爲你操控值的意志豁免檢定，若檢定未通過則需承受差值的沮喪點數 ，可以疊加 ，受影響的目標在該次意志豁免檢定上需要承受等同於你操控值的褻瀆減值。</p><p>這在畫面效果上表現爲你獻祭全身，短暫變作一個乾癟的大腦魔怪並以能量虛構的肢體行動，同時你獻祭的身體會在數秒內快速地再生完畢。</p></div>

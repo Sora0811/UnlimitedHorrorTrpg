@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">瞳術</div>
 <h1>鐳射眼</h1>
 <div class="meta"><span><b>本質</b>特異本質</span><span><b>取得價格</b>C+1200</span></div>
 </header>
 <nav class="toc"><a href="#s0">稱號等級</a> <a href="#s2">附屬</a></nav>
-<section id="s0" id="sec-3256780172167902029" class="block"><h2>稱號等級</h2><div class="levels">
+<section id="s0" id="sec-2099227901780686046" class="block"><h2>稱號等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性瞳術</span>
@@ -137,7 +153,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+3，沉着+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="鐳射" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="鐳射" data-level="一次性">
 <div class="tb-name">鐳射<span class="rank">五特性</span></div>
 <div class="tb-text"><p>兌換本瞳術後，你的眼睛變爲鐳射眼，鐳射眼的初始武器傷害爲6L。</p><p>只要你睜開眼睛，你的雙眼便會射出紅色激光，該激光的基礎射程與極限射程皆等同於你的（意志值+感知）*5米，其會在你每輪行動開始時自動對位於你正前方的第一個單位造成等同於鐳射眼武器傷害/點光能嚴重傷害，具備【能量武器】特性，目標以反射豁免。</p><p>在兌換本瞳術的同時，你會獲得一副體積爲1的抑制裝置，該抑制裝置的外形由你自己決定，一旦選定不可更改，在佩戴本裝置時你的雙眼不會再自動射出激光，此時，你可以花費一個標準動作進行一次敏捷+運動（射線攻擊）+鐳射眼武器傷害的攻擊檢定，以鐳射眼作爲武器進行一次遠程攻擊，該次攻擊具備【能量武器】與【貫穿】特性，造成光能嚴重傷害，傷害上限等同於你的運動技能+武器傷害*3，這在畫面效果上表現爲你透過裝置將你眼中的光線聚焦射出。</p><p>本裝置裝置佔用頭盔位，但你可以通過一個週期爲分鐘，DC爲20的智力+手藝-製作科技本質裝置延長檢定來將本裝置安裝在其他頭盔上或從該頭盔上拆下來。</p><p>若你之後遺失了本裝置，你可以以50分一副的價格在主神空間購買。</p><p>你可以支付XP強化自己的鐳射眼，你每支付12XP便能夠使鐳射眼的武器傷害提升2點，但你最多隻能以此法強化自己的鐳射眼X次，X爲你的傳奇耐力*2。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="鐳射"></div>
@@ -149,7 +165,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s2" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>抑制裝置<span class="rank">生成</span><span class="ref">p11–p13</span></h3><div class="ftext"><p>在兌換本瞳術的同時，你會獲得一副體積爲1的抑制裝置，該抑制裝置的外形由你自己決定，一旦選定不可更改，在佩戴本裝置時你的雙眼不會再自動射出激光，此時，你可以花費一個標準動作進行一次敏捷+運動（射線攻擊）+鐳射眼武器傷害的攻擊檢定，以鐳射眼作爲武器進行一次遠程攻擊，該次攻擊具備【能量武器】與【貫穿】特性，造成光能嚴重傷害，傷害上限等同於你的運動技能+武器傷害*3，這在畫面效果上表現爲你透過裝置將你眼中的光線聚焦射出。</p><p>本裝置裝置佔用頭盔位，但你可以通過一個週期爲分鐘，DC爲20的智力+手藝-製作科技本質裝置延長檢定來將本裝置安裝在其他頭盔上或從該頭盔上拆下來。</p><p>若你之後遺失了本裝置，你可以以50分一副的價格在主神空間購買。</p></div></article>
+<article class="feature" id="a-2-0"><h3>抑制裝置<span class="rank">生成</span><span class="ref">p11–p13</span></h3><div class="ftext"><p>在兌換本瞳術的同時，你會獲得一副體積爲1的抑制裝置，該抑制裝置的外形由你自己決定，一旦選定不可更改，在佩戴本裝置時你的雙眼不會再自動射出激光，此時，你可以花費一個標準動作進行一次敏捷+運動（射線攻擊）+鐳射眼武器傷害的攻擊檢定，以鐳射眼作爲武器進行一次遠程攻擊，該次攻擊具備【能量武器】與【貫穿】特性，造成光能嚴重傷害，傷害上限等同於你的運動技能+武器傷害*3，這在畫面效果上表現爲你透過裝置將你眼中的光線聚焦射出。</p><p>本裝置裝置佔用頭盔位，但你可以通過一個週期爲分鐘，DC爲20的智力+手藝-製作科技本質裝置延長檢定來將本裝置安裝在其他頭盔上或從該頭盔上拆下來。</p><p>若你之後遺失了本裝置，你可以以50分一副的價格在主神空間購買。</p></div></article>
 </div></section>
 <footer><span>來源：資源/瞳術/鐳射眼</span><span>UHTRPG 資源資料 v1</span></footer>
 </main><div id="toast" class="toast"></div>

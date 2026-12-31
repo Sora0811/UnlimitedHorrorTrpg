@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>近戰施法者</h1>
@@ -134,11 +150,11 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-0" data-branch="">
 <h4>近戰施法者<span class="price">C+1000</span></h4>
 <p>-&quot; 法師如何加點 , 在線等 , 急 !&quot;</p><p>-&quot; 全點生命 , 耐力 . 技能單手劍 , 雙手劍 , 格擋 , 暴擊 , 衝鋒 , 旋風舞 , 斬首 , 破甲全點滿 . 法術點個聖光就行了 &quot;</p><p>-&quot; 多謝了 &quot;</p><p>取自魔戒世界觀 ,&quot; 灰袍 &quot; 法師甘道夫的技藝魔改後形成 .</p><p>這會改變你所施放法術的形態，如火球術會表現爲你的雙手 / 武器燃着熊熊火光，奧術飛彈會表現爲你的周身圍繞着神祕的色彩。各種具有屬性的法術都會有與其相應的色彩降臨於你。召喚術表現爲揮手間，異界的生物踏破虛空而來聽你號令。治癒類則可能會變爲你恍若瘋魔一般攻擊你的隊友，但是卻不會造成任何的疼痛，傷害和受到的狀態反而在你的攻擊中癒合，化爲煙霧飄散而去。</p><div class="effect"><p>學習這個技藝之後 , 選定白刃和肉搏兩項中的一項技能，該技能等級上升 1 級，最大爲8，以後你的施法檢定可以由智力 + 你所選定的技能來進行，同時改變法術上限。若你這樣做了，則你的法術射程改爲觸及這意味着你使用了範圍性的技能時，可能會誤傷你自己和近戰隊友。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-1" data-branch="">
 <h4>衝鋒施法<span class="price">C+1000</span></h4>
 <p>“當時我衝上去就是一個炎爆糊臉！”</p><div class="effect"><p>現在你可以進行曲線衝鋒。 在衝鋒時，你可以不獲得攻擊上的加值，而改爲獲得攻擊法術施法骰檢定上的加值。結合在此次衝鋒中，你不進行攻擊而是可以施展一個標準動作及以下的攻擊法術，此時法術的射程變爲觸及。</p></div>
 <p class="snote">特殊的，該能力無法與超魔共享。

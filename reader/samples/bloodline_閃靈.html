@@ -123,19 +123,35 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>閃靈</h1>
 <div class="meta"><span><b>本質</b>特異本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">D 級閃靈技能樹</a> <a href="#s3">C 級閃靈技能樹： C+1000</a> <a href="#s4">B 級閃靈技能樹</a> <a href="#s5">A 級閃靈技能樹</a> <a href="#s6">閃靈技能樹（高速類，精神類，特殊類共三類）</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：D 級閃靈技能樹開啓</span><span class="mark attr">屬性：力量 +1 敏捷 +2 沉着 +2 決心 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="閃靈高速" data-level="D">
+<div class="tb" id="f-1-0" data-trait="閃靈高速" data-level="D">
 <div class="tb-name">閃靈高速<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>人物可以在短時間內大幅度提升自己的速度。以一個迅捷動作，消耗1點意志力，人物可以進入“閃靈高速”的狀態。在此狀態下，人物的基礎移動速度增加 10 米，並且敏捷相關的檢定獲得 1DP 速度加值，並且其所有攻擊都具有【高速 3 】效果，若已具備高速，則改爲增加 1 點高速。人物每天總共可以進入的輪數等同於決心和沉着中較高者。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="閃靈高速"></div>
@@ -149,7 +165,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：C 級閃靈技能樹開啓</span><span class="mark attr">屬性：敏捷 +3 ，決心 +1 ，沉着 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="閃靈高速" data-level="C">
+<div class="tb" id="f-1-1" data-trait="閃靈高速" data-level="C">
 <div class="tb-name">閃靈高速<span class="rank">提升雙特性</span></div>
 <div class="tb-text"><p>現在改爲以一個自由動作進入“閃靈高速”的狀態，該狀態下進行攻擊時改爲獲得【高速 8 】效果，若已具備數值更高的高速，則改爲增加 3 點高速。基礎移動速度在D級的基礎上再增加 20 米，並且敏捷相關的檢定在D級的基礎上再獲得2 DP 速度加值，每天能使用的總輪數增加到（決心 + 沉着） *1 輪。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="閃靈高速"></div>
@@ -162,7 +178,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：B 級閃靈技能樹開啓</span><span class="mark attr">屬性：敏捷 +4 ，決心 +2 ，感知 +1 ，沉着 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="閃靈高速" data-level="B">
+<div class="tb" id="f-1-2" data-trait="閃靈高速" data-level="B">
 <div class="tb-name">閃靈高速<span class="rank">提升三特性</span></div>
 <div class="tb-text"><p>現在人物可以以一個反射動作進入“閃靈高速”的狀態，每天可以使用的總輪數改爲（決心 + 沉着） *2 輪。</p><p>在“閃靈高速”狀態下，你的基礎移動速度在C級的基礎上再增加 40 米，並且敏捷相關的檢定在C級的基礎上再獲得 4DP 速度加值。你每有 1 點傳奇敏捷，則增加 2 點閃避防禦以及提升 1 點先攻。並且進行攻擊時改爲獲得【高速 12 】效果，若已具備數值更高的高速，則改爲增加 6 點高速。同時，你獲得高速漂移的能力，閃靈高速的移動會造成一種漂浮狀態，可以在各種平面上空 1 公分高度漂浮移動。這使得閃靈可以在水面進行移動，忽困難地形的影響，以及免疫糾纏點數。但是，在此狀態下，閃靈必須保持每輪移動不少於 20 米的距離，若不能滿足此要求，則會失去“閃靈漂移”所帶來的好處（沉入水中，陷入沼澤泥地，並且被藤蔓所糾纏）。該狀態下，你可以以反射動作或者迅捷動作，移動最大不超過你敏捷值 *2 米的距離。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="閃靈高速"></div>
@@ -175,7 +191,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：A 級閃靈技能樹開啓</span><span class="mark attr">屬性：敏捷 +6 ，決心 +2 ，感知 +2 ，沉着 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="閃靈高速" data-level="A">
+<div class="tb" id="f-1-3" data-trait="閃靈高速" data-level="A">
 <div class="tb-name">閃靈高速<span class="rank">提升三特性</span></div>
 <div class="tb-text"><p>現在人物可以隨時開啓“閃靈高速”的狀態，每天可以使用的總輪數改爲（決心 + 沉着） *4 輪。</p><p>在“閃靈高速”狀態下，你的基礎移動速度在B級的基礎上再增加 80 米，並且敏捷相關的檢定在B級的基礎上再獲得8 DP 速度加值。你每有 1 點傳奇敏捷，則在B級的基礎上，當你使用敏捷作爲主屬性進行攻擊檢定時額外獲得 1 點附加成功，同時你的防禦也獲得1點防禦附加成功。你在進行攻擊時改爲獲得【高速 18 】效果，若已具備數值更高的高速，則改爲增加 10 點高速，若你的高速在減少完目標的基礎防禦，閃避防禦，格擋防禦後還有剩餘，每點可以將你本次攻擊造成的 1 點傷害上升 1 級。同時你獲得“閃靈提速”的能力。</p><p>閃靈提速：當你處於閃靈高速狀態下，你每輪結束時，你的先攻提升 3 點，這會改變你的先攻順序，甚至可以讓你達成某些技能的發動條件。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="閃靈高速"></div>
@@ -188,7 +204,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +6 ，決心 +6 ，感知 +6 ，沉着 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="閃靈高速" data-level="AA">
+<div class="tb" id="f-1-4" data-trait="閃靈高速" data-level="AA">
 <div class="tb-name">閃靈高速<span class="rank">提升五特性</span></div>
 <div class="tb-text"><p>每天可以使用的總輪數改爲（決心 + 沉着） *8 輪。</p><p>在“閃靈高速”狀態下，你的基礎移動速度在A級的基礎上再增加8 0 米，並且敏捷相關的檢定在A級的基礎上再獲得8 DP 速度加值。此時你的防禦附加成功不會消耗，而是改爲每次受到攻擊都可以自動使用。同時，你在該狀態下獲得“絕對先手”和“速度爆發” 2 個能力。</p><p>絕對先手：你可以隨時（包括回合外）立即讓自己的當前先攻值翻倍，這會改變你的先攻順序，甚至可以讓你達成某些技能的發動條件，持續 1 輪。這個效果每場戰鬥只能使用一次。</p><p>速度爆發：你可以在開啓“閃靈高速”下，縮短時間從而提前獲得“閃靈提速”的效果，比如你可以在結束時主動縮短 1 輪持續時間，讓你的先攻提升 6 點（基礎 3 點 + 額外 3 點）。</p></div>
 <div class="tb-choice" data-choice-level="AA" data-trait="閃靈高速"></div>
@@ -203,12 +219,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">高速類</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="高速類">
+<article class="skill" id="k-2-0" data-branch="高速類">
 <h4>殘影<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>高速閃靈的可用時間一輪</span><span><b>射程</b>特殊</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>1輪</span></div>
 <p>高速移動中產生殘像，讓攻擊者無法準確掌握使用者的動向。</p><div class="effect"><p>以一個移動動作消耗一輪閃靈高速的可用時間並且進行一次單移動；人物只要在這次移動中移動了超過 10 米的距離，本回閤中在防禦上就會額外獲得 4 點閃避加值。此加值在血統爲 C 級時提升爲 6 點， B 級時 8 點， A 級時 10 點， AA 級時 12 點。</p><p>這是一個幻覺能力。</p><p>升級：</p><p>鏡像</p><p>前置： C 級閃靈血統</p><p>價格： C+1000</p><p>描述：通過在多個位置之間高速移動，閃靈產生數個鏡像，令對方難以判斷哪個纔是真身。</p><p>效果：當人物使用“殘影”能力時，可以改爲高速閃靈的可用時間三輪。若其如此做，則在使用“殘影”能力時還可以在防禦上獲得 2 個附加成功。此加值在血統爲 B 級時提升爲 4 個， A 級時 6 個， AA 級時 8 個。</p><p>這是一個幻覺能力。</p></div>
 </article>
-<article class="skill" data-branch="高速類">
+<article class="skill" id="k-2-1" data-branch="高速類">
 <h4>牙突<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>高速閃靈的可用時間一輪</span><span><b>射程</b>特殊</span><span><b>目標</b>單個敵人</span></div>
 <div class="effect"><p>以一個標準動作，消耗一輪閃靈高速的可用時間，閃靈可以進行一次直線移動，移動的最大距離不得超過自己的基礎移動速度，然後進行一次攻擊，本次攻擊檢定上獲得 1 點附加成功。</p><p>升級：</p><p>前置： C/B/A/AA 級閃靈血統</p><p>價格： 10xp/18xp/28xp/40xp</p><p>消耗：高速閃靈的可用時間一 / 三 / 五 / 七輪</p><p>效果： C 級時，閃靈本次的最大移動距離改爲自身基礎移動速度的 2 倍並且在攻擊上改爲獲得 2 個附加成功， B 級時本次的最大移動距離改爲自身基礎移動速度的 4 倍並且在攻擊上改爲獲得 4 個附加成功， A 級時本次的最大移動距離改爲自身基礎移動速度的 6 倍並且在攻擊上改爲獲得 6 個附加成功， AA 級時本次的最大移動距離改爲自身基礎移動速度的 12 倍並且在攻擊上改爲獲得 12 個附加成功。</p></div>
@@ -219,7 +235,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">精神類</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="精神類">
+<article class="skill" id="k-2-2" data-branch="精神類">
 <h4>精神追蹤<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>高速閃靈的可用時間一輪</span><span><b>射程</b>特殊</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>當人物承受任何影響心靈的能力時，可以以一個反射動作消耗高速閃靈的可用時間一輪，瞭解到使用此能力者的具體位置。此位置的誤差不超過 100 米，且人物可以進行一個感知 +感受 的檢定，每 1 個成功都可以減少 10 米誤差，最多減少爲 0 米。</p><p>這是一個特異本質 D 級的偵測能力。</p></div>
@@ -232,12 +248,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">高速類</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="高速類">
+<article class="skill" id="k-3-0" data-branch="高速類">
 <h4>影遁<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>高速閃靈的可用時間三輪</span><span><b>射程</b>特殊</span><span><b>目標</b>自身</span></div>
 <p>在陰影中高速行動，閃過敵人的視線，在轉瞬間佔據優勢和主動。</p><div class="effect"><p>以一個移動動作消耗高速閃靈的可用時間三輪，人物進行一次單移動，在移動進入數量足夠的陰影時立刻進行一次潛行檢定並獲得 4DP 招式加值，此加值在血統爲 B 級時提升爲 8DP ， A 級時 12DP ， AA 級時 16DP ，即使是被人注意時也可以正常潛行。</p></div>
 </article>
-<article class="skill" data-branch="高速類">
+<article class="skill" id="k-3-1" data-branch="高速類">
 <h4>龍捲真空波<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>高速閃靈的可用時間三輪</span><span><b>射程</b>觸及</span><span><b>範圍</b>半徑 100 米 120 °錐形範圍</span><span><b>目標</b>所有敵對目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>高速揮動武器形成真空波，消耗高速閃靈的可用時間三輪，以一個標準動作，進行一個近戰攻擊檢定，成功數爲範圍傷害。所有受影響的單位反射豁免，並且此次豁免受到等同於你高速 + 破甲 + 破魔的環境減值。這是一個範圍攻擊的效果。</p></div>
@@ -248,7 +264,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">精神類</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="精神類">
+<article class="skill" id="k-3-2" data-branch="精神類">
 <h4>高度集中<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>閃靈可以讓自己的精神處於高度集中狀態，此時所做的任何需要集中注意力的行爲都可以有非常好的表現。</p><div class="effect"><p>基於敏捷、智力與沉着的延長週期性檢定獲得 8DP 內在加值。血統提升爲 B 級時此加值提升爲 16DP ， A 級時此加值提升爲 24DP ， AA 級時此加值提升爲 32DP 。</p></div>
@@ -261,12 +277,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">高速類</h3>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="高速類">
+<article class="skill" id="k-4-0" data-branch="高速類">
 <h4>分身<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>高速閃靈的可用時間五輪</span><span><b>射程</b>特殊</span><span><b>目標</b>單個敵人</span></div>
 <p>通過在多個位置之間高速移動，產生數個分身一起攻擊敵人，令敵人避無可避。</p><div class="effect"><p>以一個標準動作消耗高速閃靈的可用時間五輪，移動等同於人物敏捷值的距離，進行敏捷檢定，每 1 個成功都可以製造出一個幻影般的分身，然後與人物一起進行一次近戰或遠程攻擊。分身進行的攻擊並不會造成傷害，但會使得被攻擊者承受多次攻擊減值。此外，直到人物的下一個回合開始、分身消失之前，每 1 個分身都可以使人物增加 1 點基礎防禦。</p><p>這是一個幻覺能力。</p></div>
 </article>
-<article class="skill" data-branch="高速類">
+<article class="skill" id="k-4-1" data-branch="高速類">
 <h4>影躍<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作或移動動作</span><span><b>消耗</b>高速閃靈的可用時間五輪</span><span><b>射程</b>特殊</span></div>
 <div class="effect"><p>使用此能力時，人物必須本身處於陰影之中。消耗高速閃靈的可用時間五輪，以一個迅捷動作，人物從自身所處的陰影中傳送至距離不超過自身基礎移動速度 *10 米的另一處陰影中；或者以一個移動動作，傳送至距離不超過自身基礎移動速度 *100 米的另一處陰影中。人物與傳送目的地之間不需要效果線，但是若使用處與目標位置任意一處沒有陰影，則傳送失敗，能量和動作照常消耗。人物每輪只能使用此能力 1 次。</p><p>這是一個傳送，空間類能力。</p></div>
@@ -277,7 +293,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">精神類</h3>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="精神類">
+<article class="skill" id="k-4-2" data-branch="精神類">
 <h4>心靈屏障<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>類似精神力中的“遮蔽心靈”的效果，但是反偵測手段變爲 A 級，同時這是一個被動效果。</p></div>
@@ -290,7 +306,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">高速類</h3>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="高速類">
+<article class="skill" id="k-5-0" data-branch="高速類">
 <h4>音障<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>無</span><span><b>消耗</b>高速閃靈的可用時間七輪</span><span><b>射程</b>特殊</span><span><b>目標</b>單個敵人與其周圍的任意其他生物</span></div>
 <p>通過瞬間的行動產生的風壓，閃靈可以切割周圍的所有敵人。</p><div class="effect"><p>每當閃靈對單個敵人進行近戰攻擊時，他可以使用消耗高速閃靈的可用時間七輪。若他如此做，則他同時攻擊除被攻擊者外你的敏捷值 *1 米半徑範圍內任意數量的其他生物，並且所有這些被他攻擊的生物無法使用防禦附加成功。每個目標單獨計算傷害傷害，攻擊上的附加成功可以重複使用。</p><p>特殊：這個技能可以與分身一同使用。</p></div>
@@ -301,7 +317,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">精神類</h3>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="精神類">
+<article class="skill" id="k-5-1" data-branch="精神類">
 <h4>精神空白<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>無</span><span><b>消耗</b>高速閃靈的可用時間七輪</span></div>
 <div class="effect"><p>在承受任何影響心靈的效果時，你可以消耗高速閃靈的可用時間七輪，無視這次效果的一切影響。</p></div>
@@ -312,17 +328,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">特殊類</h3>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="特殊類">
+<article class="skill" id="k-5-2" data-branch="特殊類">
 <h4>疾風步（身法）<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>高速閃靈的可用時間七輪</span><span><b>目標</b>自己</span></div>
 <p>閃靈通過極高速的運動使空氣在身側高速流動，扭曲光線而形成隱形效果。</p><div class="effect"><p>你只能在“閃靈高速”下才能啓動本身法。以一個移動動作，消耗高速閃靈的可用時間七輪，人物可以啓動此能力。此能力的持續時間爲你“閃靈高速”結束爲止。</p><p>在此狀態下，人物獲得隱形。這是一個 A 級的自然本質反偵測效果。並且人物的攻擊檢定上獲得 6DP 速度加值（可以與閃靈高速的速度加值疊加）與 2 點附加成功；在防禦上增加 6 點閃避加值和 2 點附加成功。同時你攻擊中的所有攻擊附加成功皆不計算在你的傷害上限內，試做額外傷害。</p></div>
 </article>
-<article class="skill" data-branch="特殊類">
+<article class="skill" id="k-5-3" data-branch="特殊類">
 <h4>閃靈共生<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span><span><b>目標</b>自己</span></div>
 <p>人物獲得一個類似於如同守護靈一般的護體靈魂，抵禦一切攻擊。</p><div class="effect"><p>當你受到傷害時，若你處於“閃靈高速”下，你可以選擇消耗任意數量的高速閃靈的可用輪數來抵消傷害，每抵消一點 B 傷和 L 傷需要消耗一輪，每抵消一點 A 傷消耗兩輪。你每通過這種方法消耗一輪可用輪數，反射檢定就獲得 1DP 幸運加值，防禦上也獲得 1 點幸運加值，持續到你本次“閃靈高速”結束。</p></div>
 </article>
-<article class="skill" data-branch="特殊類">
+<article class="skill" id="k-5-4" data-branch="特殊類">
 <h4>絕對速度<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span><span><b>目標</b>自己</span></div>
 <p>人物的行動超過了時間的限制，導致了短暫的時間停止效果。</p><div class="effect"><p>當你的輪開始時，你可以消耗高速閃靈的可用時間一輪，本回合獲得一個額外的迅捷動作；若消耗二輪，則改爲獲得一個移動動作，若消耗三輪，則獲得一個標準動作。你可以疊加本效果，如消耗四輪，獲得一個迅捷動作與一個標準動作，但是一個動作你不能獲得 2 次，但是依然可以向下轉換動作。這意味着你不能消耗六輪獲得 2 個標準動作，但是可以消耗五輪來獲得一個標準動作和一個移動動作，然後標準動作轉化爲移動動作而變成獲得兩個移動動作。</p><p>每回合你只能使用一次本能力。</p></div>

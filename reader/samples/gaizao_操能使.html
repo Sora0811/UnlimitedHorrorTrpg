@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>操能使</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>操能使，顧名思義就是操縱某種能量程度的能力，是一種非常常見的能量放出系超能力。</p><p>操焰使，電擊使以及冰凍的超能力是非常常見的操能使分類</p><p>操能使本身的強度雖然由操能能力決定，但每種能量都可能有些特殊的作用或引發其他物理現象，從而使使用者可以衍生出新的用法。</p><p>對於常態的物理現象，強度判定由ST決定。</p><p>當你選擇操能使作爲改造時，必須選擇一種具體的能量，以下以常見的冰，火，電爲例，不得選擇光能和力場。</p><p>覺醒超能力改變了你的內在本質，本改造提供的屬性加值是內在加值</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">LV1-低能力</span>
@@ -138,7 +154,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：相關能量</span><span class="mark attr">屬性：風度+2 耐力+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="能量放出" data-level="D">
+<div class="tb" id="f-1-0" data-trait="能量放出" data-level="D">
 <div class="tb-name">能量放出<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你能以三種方式來釋放你的能量</p><p>第一種，消耗1點相關能量，以一個標準動作進行一次能量射擊，這次攻擊檢定使用風度+科學（對應能量）進行，武器傷害爲4L，造成相應能量傷害，具有【能量武器】特性，射程爲風度*10米，傷害上限爲武器傷害*3。</p><p>第二種，消耗1點相關能量，以一個標準動作轟擊一個區域，在風度*10米半徑內選擇一個不超過風度值的範圍，造成4L相應能量傷害的範圍攻擊，躲閃這個範圍攻擊的反射檢定需要承受能量武器的高速減值，並且你如同【火力壓制】一般進行一次攻擊檢定（同樣是風度+科學的判定）來減少對方的反射檢定。</p><p>第三種，消耗1點相關能量，你以一個自由動作使能量纏繞在自身或手持近戰武器上，你在防禦和近戰攻擊上獲得1DP能量加值，並獲得1點對應能量抗力，效果持續一個場景。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能量放出"></div>
@@ -155,13 +171,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度+3 耐力+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-能量放出" data-level="C">
+<div class="tb" id="f-1-1" data-trait="提升-能量放出" data-level="C">
 <div class="tb-name">提升-能量放出<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你對於能量的物理現象的顯現現在變得更爲直觀，其用法不應限於下數，但強度和消耗的能量可以下數作爲參考。</p><p>你的火焰能點燃目標，支付3點能量，讓你可以在造成火焰傷害後給予等量的燃燒點數，反射豁免，不可疊加。同時使目標受到該傷害一半的劇痛點數（向下取整，該傷害會獨立計算到下一輪），強韌豁免，不可疊加。</p><p>你的電力能導通電路，支付3點能量，讓你可以在造成電擊傷害後給予等量的麻痹點數，該點數需要正常解除和豁免。你也可以支付3點能量以一個整輪動作來提供相當於一枚標準能量電池的電力</p><p>你的寒冷能凍結液體，支付3點能量，讓你可以在造成寒冷傷害後給予等量的凍結點數，該點數需要正常解除和豁免。你也可以支付3點能量以一個移動動作啓動，啓動你移動過的地方會覆蓋冰面，這會讓你獲得水上行走的能力（請注意，本身炎熱的液體不會受到本能力影響，如岩漿），持續一個場景。</p><p>消耗2點額外能量，你可以強化D級能量放出中的三種模式：</p><p>*第一種：武器傷害提升至8L</p><p>*第二種：範圍傷害提升至8L</p><p>*第三種：相關加值提升至3</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升-能量放出"></div>
 
 </div>
-<div class="tb" data-trait="能量強化" data-level="C">
+<div class="tb" id="f-1-2" data-trait="能量強化" data-level="C">
 <div class="tb-name">能量強化</div>
 <div class="tb-text"><p>你的相關能量池大小+5點，你進行能量射擊時能附加的能量射擊技巧上限提升至2</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="能量強化"></div>
@@ -177,13 +193,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度+4 耐力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-能量放出" data-level="B">
+<div class="tb" id="f-1-3" data-trait="提升-能量放出" data-level="B">
 <div class="tb-name">提升-能量放出<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你對於能量的物理現象的顯現現在變得更爲直觀，其用法不應限於下數，但強度和消耗的能量可以下數作爲參考。</p><p>你的火焰能點燃通常難以點燃的事物，支付5點能量，讓你獲得C級效果，並使目標獲得的劇痛點數變爲傷害全額，同時豁免劇痛時受到目標身上燃燒點數等額的減值，</p><p>你的電力能爲大型設備供電，支付5點能量，讓你獲得C級效果，你造成的電擊傷害中，不超過你改造等級和你風度上附加成功數之和的部分提升一級。你也可以支付5點能量以一個整輪動作，提供相當於一枚大型能量電池的電力。</p><p>你的寒冷能使大多數事物結冰，支付5點能量，讓你獲得C級效果，並且你冰凍傷害帶來的凍結狀態點數在能量抗力，傷害吸收，硬度等之前計算。你也可以支付5點能量以一個移動動作來啓動，啓動後你可以凍結空氣從而凌空而行，你獲得相當於你基礎速度的飛行速度，機動性完美，持續一個場景</p><p>消耗2點額外能量，你可以強化C級能量放出中的三種模式</p><p>*第一種：武器傷害提升至12L</p><p>*第二種：範圍傷害提升至16L</p><p>*第三種：相關加值提升至6</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-能量放出"></div>
 
 </div>
-<div class="tb" data-trait="提升-能量強化" data-level="B">
+<div class="tb" id="f-1-4" data-trait="提升-能量強化" data-level="B">
 <div class="tb-name">提升-能量強化</div>
 <div class="tb-text"><p>你的相關能量池大小+10點，你進行能量射擊時能附加的能量射擊技巧上限提升至3</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-能量強化"></div>
@@ -199,13 +215,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度+6 耐力+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-能量放出" data-level="A">
+<div class="tb" id="f-1-5" data-trait="提升-能量放出" data-level="A">
 <div class="tb-name">提升-能量放出<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你對於能量的物理現象的顯現現在變得更爲直觀，其用法不應限於下數，但強度和消耗的能量可以下數作爲參考。</p><p>你的火焰能點燃幾乎沒有無法燃盡的東西，支付7點能量，讓你獲得B級效果，並且你進行一次風度+科學（對應能量）判定，成功數作爲對手抵抗劇痛和燃燒點數的豁免判定中的減值。</p><p>你的電力足以爲一系列設施乃至整座城市供電，支付7點能量，讓你獲得B級效果，並且你進行一次風度+科學判定，成功數作爲對手抵抗麻痹點數的豁免判定中的減值。你也可以支付7點能量以一個整輪動作，讓你能提供相當於一枚核融能量電池的電力。</p><p>你的寒冷能在瞬間冰封萬物，支付7點能量，讓你獲得B級效果，並且你進行一次風度+科學判定，成功數作爲對手抵抗凍結的豁免判定中的減值。你也可以支付7點能量，以一個標準動作，以自身爲起點，豎起至多風度*耐力立方米的冰牆，這些冰牆必須連續，其硬度視爲3，每立方米冰牆具有15點生命值，受到雙倍火焰傷害，持續風度輪，這視爲凍結了非生物表面，你甚至可以用這個能力凍結岩漿表面（儘管可能下一輪你行動開始時冰牆就因爲傷害消融）</p><p>消耗2點額外能量，你可以強化B級能量放出中的三種模式</p><p>*第一種：武器傷害提升至16L</p><p>*第二種：範圍傷害提升至32L</p><p>*第三種：相關加值提升至10</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-能量放出"></div>
 
 </div>
-<div class="tb" data-trait="提升-能量強化" data-level="A">
+<div class="tb" id="f-1-6" data-trait="提升-能量強化" data-level="A">
 <div class="tb-name">提升-能量強化</div>
 <div class="tb-text"><p>你的相關能量池大小+20點，你進行能量射擊時能附加的能量射擊技巧上限提升至4</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-能量強化"></div>

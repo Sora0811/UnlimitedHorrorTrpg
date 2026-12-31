@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>熔岩果實</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>海軍大將“赤犬”所使用的果實，食用後體質變成岩漿，普通攻擊對其無效。可以通過身體制造岩漿，甚至可以燃燒火。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">岩漿果實技能樹</a> <a href="#s3">修煉</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">自然系</span>
@@ -138,25 +154,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓岩漿果實技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="火焰免疫" data-level="A">
+<div class="tb" id="f-1-0" data-trait="火焰免疫" data-level="A">
 <div class="tb-name">火焰免疫<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你免疫火焰傷害和高溫環境減值和環境效果，你免疫燃燒點數。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="火焰免疫"></div>
 
 </div>
-<div class="tb" data-trait="熔岩直拳" data-level="A">
+<div class="tb" id="f-1-1" data-trait="熔岩直拳" data-level="A">
 <div class="tb-name">熔岩直拳</div>
 <div class="tb-text"><p>你令自己的天生武器覆蓋岩漿， 你現在使用天生武器進行攻擊可以造成火焰傷害，並且若成功 命中 ，可以 額外造成 8點火焰嚴重傷害。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="熔岩直拳"></div>
 
 </div>
-<div class="tb" data-trait="焚燒" data-level="A">
+<div class="tb" id="f-1-2" data-trait="焚燒" data-level="A">
 <div class="tb-name">焚燒</div>
 <div class="tb-text"><p>若你對目標成功造成火焰傷害，則目標所有的快速醫療或者再生下降2點，持續你耐力附加成功數/輪。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="焚燒"></div>
 
 </div>
-<div class="tb" data-trait="高溫皮膚" data-level="A">
+<div class="tb" id="f-1-3" data-trait="高溫皮膚" data-level="A">
 <div class="tb-name">高溫皮膚</div>
 <div class="tb-text"><p>當你受到近戰攻擊時，攻擊者若成功命中你，其受到8點火焰嚴重傷害。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="高溫皮膚"></div>
@@ -170,19 +186,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="岩漿果實技能樹">
 <h3 class="branch-h">岩漿果實技能樹</h3>
 <div class="skills">
-<article class="skill" data-branch="岩漿果實技能樹">
+<article class="skill" id="k-2-0" data-branch="岩漿果實技能樹">
 <h4>犬齧紅蓮<span class="price">16XP</span></h4>
 <p>暴熱！熔岩！紅蓮拳！</p><div class="effect"><p>你的天生武器在造成火焰傷害時，擁有【能量武器】特性。</p><p>當你 使用天生武器 成功 造成傷害並且該傷害爲火焰傷害時 ，你每造成1點火焰傷害，則對手受到等額的【燃燒 點數 】。該點數持續時間爲你的耐力附加成功+1/輪 。</p></div>
 </article>
-<article class="skill" data-branch="岩漿果實技能樹">
+<article class="skill" id="k-2-1" data-branch="岩漿果實技能樹">
 <h4>大噴火<span class="price">32XP</span></h4>
 <div class="effect"><p>以一個標準動作，你的近戰攻擊可以攻擊遠距離的目標， 射程 爲力量/米 ，若如此做，你本次造成的傷害必須爲火焰傷害 。你也可以將本次攻擊變爲 火焰 範圍攻擊，距離爲力量/米，範圍爲九十度錐形，傷害爲你的天生武器傷害，你進行一次力量+肉搏的判定， 每有1點 成功 則 目標 的 反射檢定 失去1DP 。</p></div>
 </article>
-<article class="skill" data-branch="岩漿果實技能樹">
+<article class="skill" id="k-2-2" data-branch="岩漿果實技能樹">
 <h4>流星火山<span class="price">64XP</span></h4>
 <div class="effect"><p>以一個整輪動作花費5點意志力，你以天生武器進行一次攻擊檢定，本次攻擊額外獲得你力量*5米的射程。若成功造成傷害，則以該目標爲中心，造成等於你本次傷害一半的範圍火焰嚴重傷害，範圍最大爲你的體積*3米，所有目標範圍豁免，被你直接命中的目標不會受到二次傷害。</p><p>同時，若有目標受到範圍傷害，則其受到其受到傷害數一半的【眩暈】【目眩】【耳鳴】點數，分別進行強韌豁免。</p><p>另外此範圍內相當於受到煙霧彈的效果。</p></div>
 </article>
-<article class="skill" data-branch="岩漿果實技能樹">
+<article class="skill" id="k-2-3" data-branch="岩漿果實技能樹">
 <h4>燃燒火焰<span class="price">80XP</span></h4>
 <div class="effect"><p>你現在造成的火焰傷害無視目標的能量抗力，傷害吸收能力。</p><p>在面對火焰免疫或者類似的特性時，目標的火焰免疫特性變爲16點火焰傷害抵消。</p></div>
 </article>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>無雙將</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>百萬軍中取上將首級如探囊取物，這是對一個勇士的最高評價，能做到這一點的勇士往往被稱爲萬人敵，或天下無雙。</p><p>不管是刀槍劍戟斧鉞鉤叉，在他們眼中早已超越了武器的範疇，而成爲自己靈魂的一部分。</p><p>這羣人有着共同的稱號，那就是『無雙將』。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">歷戰勇士</span>
@@ -138,7 +154,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：無雙值</span><span class="mark tree">技能樹：開啓 D 級無雙將技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="獨門兵器" data-level="D">
+<div class="tb" id="f-1-0" data-trait="獨門兵器" data-level="D">
 <div class="tb-name">獨門兵器<span class="rank">四特性</span></div>
 <div class="tb-text"><p>所有的無雙將都有一件自己珍愛的兵器，對他們來說，這把兵器就是自己靈魂的一部分。</p><p>在獲得無雙將稱號時，人物必須選擇一件武器作爲自己的獨門兵器。這件兵器必須是可以以白刃武器、肉搏武器、天生武器或者弓箭來使用的，但弩不算。</p><p>武器沒有支線要求，本能力視爲特殊附魔。</p><p>人物必須尋找一處安靜、適於冥想的地方進行 24 小時不間斷的冥想，在冥想結束之後，與武器建立特別的聯繫。特別的，如果無雙將所選擇的獨門兵器是自己的天生武器，那麼雙腿和雙手分別計算，並且必須把全部同類的天生武器都算上（也就是說選擇手的話必須雙手都選擇，除非是楊過）。</p><p>以原本的武器爲藍本，獲得以下提升：</p><p>武器基本屬性：武器傷害獲得本稱號等級 *2 的提升。破甲獲得本稱號等級的提升。破魔獲得本稱號等級的提升。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="獨門兵器"></div>
@@ -154,13 +170,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 C 級無雙將技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="一騎當千" data-level="C">
+<div class="tb" id="f-1-1" data-trait="一騎當千" data-level="C">
 <div class="tb-name">一騎當千<span class="rank">三特性</span></div>
 <div class="tb-text"><p>對無雙將來說，以一人之力挑戰千軍萬馬根本是家常便飯。</p><p>無雙將在受到等於自己敏捷值的攻擊次數之前，不會因爲承受多次攻擊減值。並且周圍的敵人越多，無雙將反而越能在亂軍之中找到機會，無雙將在攻擊和防禦上獲得自身敏感範圍內的敵人總數的環境加值，但至多不超過你的感知值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="一騎當千"></div>
 
 </div>
-<div class="tb" data-trait="橫掃千軍" data-level="C">
+<div class="tb" id="f-1-2" data-trait="橫掃千軍" data-level="C">
 <div class="tb-name">橫掃千軍</div>
 <div class="tb-text"><p>你現在使用任何武器都可以獲得“順勢斬”專長。同時，若你已經擁有“順勢斬”專長，則不會因爲攻擊多個目標而獲得減值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="橫掃千軍"></div>
@@ -175,13 +191,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 B 級無雙將技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="人馬一體" data-level="B">
+<div class="tb" id="f-1-3" data-trait="人馬一體" data-level="B">
 <div class="tb-name">人馬一體<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>除了武器，戰馬也是無雙將最好的夥伴。</p><p>當無雙將處於騎乘狀態下他或者他的坐騎受到傷害時，他可以和他的坐騎平均分擔所受到的傷害。</p><p>當無雙將處於騎乘狀態時，他和他的坐騎的基礎防禦增加相當於無雙將動物溝通技能等級 / 點。</p><p>當無雙將處於騎乘狀態時，他的他的坐騎在對抗範圍傷害的對抗檢定上獲得相當於無雙將動物溝通等級的修行加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="人馬一體"></div>
 
 </div>
-<div class="tb" data-trait="背水一戰" data-level="B">
+<div class="tb" id="f-1-4" data-trait="背水一戰" data-level="B">
 <div class="tb-name">背水一戰<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>無雙將不會因爲傷勢而昏迷。同時無雙將每失去一個完好的生命值，其攻擊檢定都會獲得 1DP 士氣加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="背水一戰"></div>
@@ -196,19 +212,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 A 級無雙將技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="霸者無雙" data-level="A">
+<div class="tb" id="f-1-5" data-trait="霸者無雙" data-level="A">
 <div class="tb-name">霸者無雙<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>所謂的霸者無雙，既是一種獨一無二狂猛無匹摧枯拉朽的戰鬥氣勢。</p><p>現在當無雙將爲行動而使用意志力基礎用法的時候，他將爲使用的每點意志力而得到一個額外的附加成功，並且他可以爲一次行動多使用一點意志力。</p><p>除此之外，每當無雙將成功的對敵人進行了一次攻擊並命中，那麼他就在攻擊和防禦上獲得 1DP 士氣加值，若他爲這次攻擊而使用了意志力的基礎用法，那麼額外再增加 1 點，最多持續一個場景，使用本方法獲得的士氣加值最多不能超過無雙將的意志值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="霸者無雙"></div>
 
 </div>
-<div class="tb" data-trait="無雙鬥氣" data-level="A">
+<div class="tb" id="f-1-6" data-trait="無雙鬥氣" data-level="A">
 <div class="tb-name">無雙鬥氣</div>
 <div class="tb-text"><p>當你的生命值有一半不爲完好後，你的無雙值每輪自動回覆 1 點。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="無雙鬥氣"></div>
 
 </div>
-<div class="tb" data-trait="獨門兵器" data-level="A">
+<div class="tb" id="f-1-7" data-trait="獨門兵器" data-level="A">
 <div class="tb-name">獨門兵器</div>
 <div class="tb-text"><p>所有的無雙將都有一件自己珍愛的兵器，對他們來說，這把兵器就是自己靈魂的一部分。</p><p>在獲得無雙將稱號時，人物必須選擇一件武器作爲自己的獨門兵器。這件兵器必須是可以以白刃武器、肉搏武器、天生武器或者弓箭來使用的，但弩不算。</p><p>武器沒有支線要求，本能力視爲特殊附魔。</p><p>人物必須尋找一處安靜、適於冥想的地方進行 24 小時不間斷的冥想，在冥想結束之後，與武器建立特別的聯繫。特別的，如果無雙將所選擇的獨門兵器是自己的天生武器，那麼雙腿和雙手分別計算，並且必須把全部同類的天生武器都算上（也就是說選擇手的話必須雙手都選擇，除非是楊過）。</p><p>以原本的武器爲藍本，獲得以下提升：</p><p>武器基本屬性：武器傷害獲得本稱號等級 *2 的提升。破甲獲得本稱號等級的提升。破魔獲得本稱號等級的提升。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="獨門兵器"></div>
@@ -221,17 +237,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>神速<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>無雙將的陸行移動速度增加相當於稱號等級 / 倍。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>鼎碎<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>包含在一次攻擊動作中</span><span><b>消耗</b>3 點無雙值</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>造成傷害超過目標體積時，可把目標擊退傷害數 / 米，撞障礙額外受剩餘米數鈍擊衝擊傷害；增幅：每級稱號可額外耗 1 點無雙值換 1 附加成功與傷害上限</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>無雙亂舞<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>見下</span><span><b>消耗</b>見習</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>見下</span></div>
 <p>當無雙將的無雙值達到上限時，他就可以選擇發動無雙將的基本奧義――無雙亂舞。</p><div class="effect"><p>購買時二選一：1. 空：反射或迅捷動作耗 20 點無雙值持續 1 輪（2DR/-、2 點全能量抗力、近戰自動打觸及內所有敵人不減值）；2. 結合一個已習得招式視爲自創技能（8DP 招式加值、2 附加成功、觸及或基礎射程+1倍）；特殊：可冥想改選項</p></div>
@@ -239,17 +255,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>猛進<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點無雙值</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>所有敵對目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>立即移動基礎移動速度距離，對沿途觸及所有敵對目標造成獨門兵器武器傷害範圍傷害（帶武器全部特性），目標反射豁免，每 1 成功使範圍豁免失 1DP；特殊：獨門兵器為弓箭則不能用</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>旋迴<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>格擋中受攻擊時若攻擊者在觸及內，可立即在攻擊後反擊一次；承受對方攻擊成功數的無名減值，無法應用攻擊附加成功；特殊：反擊無法觸發反擊</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>真・無雙亂舞<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>生命槽全被嚴重填滿或至少一半被惡性填滿時，發動無雙亂舞自動升級：空 4DR/- 與 4 點全能量抗力、命中再對半徑5米敵方造成10點純能量範圍嚴重傷害（2次傷害）；選招式則改 16DP 招式加值、4 附加成功、射程+1倍</p></div>
@@ -257,17 +273,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>旋風<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>10 點無雙值</span><span><b>射程</b>以自身爲中心</span><span><b>範圍</b>觸及爲半徑</span><span><b>目標</b>所有敵對目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>被動：觸及永久+5米；攻擊檢定對範圍造成成功數的範圍嚴重傷害（受傷害上限），帶攻擊全部特性，反射豁免；增幅：每額外 1 點無雙值範圍擴大一倍</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-7" data-branch="">
 <h4>粉碎<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>10 點無雙值</span><span><b>射程</b>接觸</span><span><b>範圍</b>見下</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>近戰攻擊命中後，對目標與其臨近敵對目標造成武器傷害+傳奇力量+傳奇敏捷+傳奇耐力之物理嚴重傷害，反射豁免、攻擊成功數作減值；目標無完好生命槽+2附加成功、嚴重填滿改+4；增幅：每額外1點無雙值攻擊+1附加成功</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-8" data-branch="">
 <h4>極・無雙亂舞<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>只要有 20 點無雙值即可發動無雙亂舞而不再消耗；可額外投入無雙值：每 3 點 DR 與全能量抗力各+1，或每 1 點招式加值+1、每 3 點再+1附加成功</p></div>
@@ -275,7 +291,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-9" data-branch="">
 <h4>激・無雙亂舞<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>發動無雙亂舞或真・無雙亂舞時，可選敏感範圍內互見之目標同時發動，先結算你；目標二選一（選招式下輪失去對應動作）；你若用極・無雙亂舞增幅，目標一併獲得</p></div>

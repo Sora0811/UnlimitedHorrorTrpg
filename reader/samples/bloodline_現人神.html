@@ -123,26 +123,42 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>現人神</h1>
 <div class="meta"><span><b>本質</b>特異本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D ：</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：決心 +2 ，風度 +2 ，操控 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="引發奇蹟程度的能力" data-level="D">
+<div class="tb" id="f-1-0" data-trait="引發奇蹟程度的能力" data-level="D">
 <div class="tb-name">引發奇蹟程度的能力<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>說是引發奇蹟的能力，實際上只是將可能性增加的能力。現在你的任何對抗性的檢定可以獲得相當於傳奇操控的 DP 內在加值，同時你每有 2 點傳奇操控，你就可以選擇一個屬性，獲得該屬性最低級的傳奇屬性帶來的額外效果（如敏捷獲得 1 點閃避防禦），可重複獲得，一旦選擇不可更改。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="引發奇蹟程度的能力"></div>
 
 </div>
-<div class="tb" data-trait="信仰之力" data-level="D">
+<div class="tb" id="f-1-1" data-trait="信仰之力" data-level="D">
 <div class="tb-name">信仰之力</div>
 <div class="tb-text"><p>每次進入新的恐怖片之後，你的初始皆爲 0 ，每當你花一小時向別人宣傳教義時，你進行一次操控 + 表達 - 演講檢定，每一點成功獲得一點信仰之力指示物，上限爲當前的宣講人數，你的隊友也可視爲傳教對象，但每個人只能提供一點。一場恐怖片內對每個第一次見面的人只能宣傳一次。這不是一個能量池，但是你同一時間保有的仰之力指示物上限爲爲（操控 + 決心）。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="信仰之力"></div>
@@ -157,7 +173,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：決心 +2 ，風度 +2 ，操控 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="神籤之術" data-level="C">
+<div class="tb" id="f-1-2" data-trait="神籤之術" data-level="C">
 <div class="tb-name">神籤之術<span class="rank">三特性</span></div>
 <div class="tb-text"><p>現在你可以使用操控代替智力施法，這並不會改變你的施法上限，若你在施法時額外使用信仰之力，則法術上限的關鍵屬性變爲操控，同時你還可以獲得相應的增幅效果，並該法術威力增加支付信仰之力的點數，你最多可以支付同等你血統等級的信仰之力，這些信仰之力不能代替原本的能量池作爲基礎消耗。</p><p>現在你使用信仰之力時，接下來你在全檢定上額外獲得相當於操控附加成功數 + 血統等級的神聖加值，持續支付信仰之力的輪數，若之後你再次使用了信仰之力，則會繼續增加持續時間。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="神籤之術"></div>
@@ -172,13 +188,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：決心 +2 ，風度 +2 ，操控 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="信仰是爲了虛幻之人" data-level="B">
+<div class="tb" id="f-1-3" data-trait="信仰是爲了虛幻之人" data-level="B">
 <div class="tb-name">信仰是爲了虛幻之人<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>以一個自由動作，使用 3 點信仰之力，你可以選擇以下的其中一個能力發動：</p><p>1 ：你立即在本輪獲得一個額外的迅捷動作。</p><p>2 ：你本輪中使用下一個法術時，若其允許增幅，並且擁有增幅上限，則視爲已經增幅到你現在所能增幅的最大上限。</p><p>3 ：使一個目標獲得 3 點快速治療，持續 3 輪。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="信仰是爲了虛幻之人"></div>
 
 </div>
-<div class="tb" data-trait="奇術「閃耀的五芒星" data-level="B">
+<div class="tb" id="f-1-4" data-trait="奇術「閃耀的五芒星" data-level="B">
 <div class="tb-name">奇術「閃耀的五芒星<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每場景一次，消耗 5 點信仰之力，整輪動作開啓，你可以縮短一個法術的施法動作，你進行一次操控 + 決心的檢定，每有 5 點成功則可以使動作下降 1 級，最低爲迅捷，縮短後該法術在本場景內的施法動作變爲下降後的動作。</p><p>動作等級：迅捷 移動 標準 整輪 2 個回合 5 個回合 1 分鐘 10 分鐘 1 小時 8 小時 24 小時 1 周 1 個月 1 年</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="奇術「閃耀的五芒星"></div>
@@ -193,7 +209,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：決心 +4 ，風度 +4 ，操控 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="現人神" data-level="A">
+<div class="tb" id="f-1-5" data-trait="現人神" data-level="A">
 <div class="tb-name">現人神<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你現在成爲了一名現人神，但還沒有達到神的程度。你的力量雖然不可以稱之爲神，但是你可以使他們降臨。你使用所有的信仰之力召喚一位神明，它會暫時和你的意志融合，你的所有能量池和意志全部恢復至滿值，並且獲得 0 級的超凡神聖，持續時間內你本血統下的所有特性不再消耗信仰之力而是消耗意志力。</p><p>你召喚時每消耗 1 點信仰之力則持續 1 輪。結束後你的意志力清空，直到進行一次長休息之前無法再次使用此能力。變身期間內，你可以以一個迅捷動作，使用一點意志力，使敏感範圍內的一個目標下次檢定的獲得相當於你傳奇操控的附加成功。若爲機運檢定或者基因鎖檢定，則改爲最終結果增加相當於你的傳奇操控的點數。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="現人神"></div>

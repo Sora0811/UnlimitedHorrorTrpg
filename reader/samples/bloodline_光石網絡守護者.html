@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>光石網絡守護者</h1>
@@ -130,19 +146,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>部分設定出自於起點作家哈貝達斯的小說《獵場》</p><p>光石，作爲宇宙中的神祕存在，能夠使用特定的方法，使用光石製造一個至少 5 顆光石的光石網絡，而每個光石網絡之內，它的擁有者“光石網絡守護者”就是無所不能並且幾乎無敵的。唯有從外部才能夠攻破一個光石網絡，所以，一個勢力光石網絡的大小往往能夠成爲衡量一個勢力實力的標準。作爲光石網絡外圍的傳統網絡，則是一個新的光石網絡守護者起步之處。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力 +2 ，敏捷 +1 ，感知 +1 ，耐力 +1 ，沉着 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="光石守護者知識學習" data-level="D">
+<div class="tb" id="f-1-0" data-trait="光石守護者知識學習" data-level="D">
 <div class="tb-name">光石守護者知識學習<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你選擇兩項手藝技能的子項（不包括丹道，仙工等特殊子項），使其與你的電腦技能分別提升 1 級，最高提升至 5 級。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="光石守護者知識學習"></div>
 
 </div>
-<div class="tb" data-trait="身懷光石" data-level="D">
+<div class="tb" id="f-1-1" data-trait="身懷光石" data-level="D">
 <div class="tb-name">身懷光石<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>你體內懷有光石，因此容易引起對能量敏感的生物（例如以吞噬能量爲生的怪物，靠光合作用維生的樹妖等，具體由 ST 裁定）的注意，若該類生物沒有智慧，則與你的初始態度恆定爲敵對；若擁有智慧，則會根據其性格特徵進行不同的行爲以試圖獲取你身上的光石，具體由 ST 裁定。</p><p>由於你可以在造物時用光石反覆進行模擬，因此你在進行任何手藝技能相關的檢定時獲得 3DP 內在加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="身懷光石"></div>
@@ -157,7 +173,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力 +3 ，敏捷 +1 ，感知 +1 ，沉着 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="光石守護者知識學習" data-level="C">
+<div class="tb" id="f-1-2" data-trait="光石守護者知識學習" data-level="C">
 <div class="tb-name">光石守護者知識學習<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你在進行科學技能相關檢定時可以用電腦技能代替科學技能進行檢定，並在科學技能相關檢定中獲得 3DP 內在加值。你在 D 級所選擇的兩項手藝技能的子項分別再提升 1 級，最高提升至 7 級。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="光石守護者知識學習"></div>
@@ -172,13 +188,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力 +4 ，敏捷 +1 ，感知 +1 ，沉着 +1 ，耐力 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="光石守護者知識熟悉" data-level="B">
+<div class="tb" id="f-1-3" data-trait="光石守護者知識熟悉" data-level="B">
 <div class="tb-name">光石守護者知識熟悉<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你在進行 D 級所選擇的兩項手藝技能的子項相關的檢定中分別獲得 4 個附加成功。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="光石守護者知識熟悉"></div>
 
 </div>
-<div class="tb" data-trait="生物皿" data-level="B">
+<div class="tb" id="f-1-4" data-trait="生物皿" data-level="B">
 <div class="tb-name">生物皿<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>光石守護者可以使用高能有機物製造出任何不超過自身血統等級的科技本質的物品，要製造這些物品，光石守護者無須先得到圖紙，光石守護者可以在無圖紙的情況下使用自帶的光石網絡獲得圖紙信息並進行解讀（但仍需要支付購買圖紙的分數），若這麼做，則他在解讀圖紙時需要以智力 + 電腦（電腦使用）專業來代替智力 + 科學（對應專業）進行解讀圖紙的延長檢定，但他仍需要在科學技能上有對應專業，但你可以用電腦技能代替科學技能來滿足解讀圖紙的技能需求。</p><p>在這之後，光石守護者可以消耗高能有機物來製作對應的物品，特殊的，光石守護者以高能有機物製造出來的消耗品只有形狀，不具備任何效果，這意味着光石守護者無法以此方式製造消耗品。</p><p>光石守護者以高能有機物造成的物品只能存在 1 個小時，之後就會因能量耗盡而變成一灘爛肉並在 6 秒內溶解爲一灘膿水並蒸發。但你可以往物品中投入高能有機物延長其存在時間，你每往物品投入等同於物品支線等級（ D1C3B5A7S9 ） *10 枚高能有機物，便能延長物品存在時間 1 個小時，最多延長至 24 小時。</p><p>使用高能有機物進行造物時除了以下幾點，其餘皆與正常造物相同：</p><p>1. 使用高能有機物進行造物時無須支付支線和分數購買材料，也不需要機牀，而是改爲消耗該物品的分數 + 支線等級 *100 （ D1C3B5A7S9 ）的高能有機物，同時製造該物品所花費的天數每有 1 天，便需要額外消耗物品支線等級（ D1C3B5A7S9 ） *100 塊高能有機物。</p><p>2. 以此方式製作出來的物品若需要耗費能源，則每 10 塊高能有機物可以視作 1 塊標準能量電池使用。</p><p>3. 你只能以此法制造不超過你血統等級的科技本質物品，但以此法造出來的物品視作特異本質。</p><p>4.. 以此方式製造對應的物品時，每次檢定都會根據下表承受對應的減值或加值，具體可由 ST 裁定：</p><p>從未見過物品的實物</p><p>承受 20DP 表現減值</p><p>見過物品的實物</p><p>承受 15DP 表現減值</p><p>曾經使用過該物品</p><p>承受 10DP 表現減值</p><p>長期使用該物品（持用過 1 個月以上）</p><p>承受 5DP 表現減值</p><p>曾經製造出過該物品</p><p>無須承受減值</p><p>多次製造出過該物品（ 2 次或以上）</p><p>獲得 5DP 表現加值</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="生物皿"></div>
@@ -193,13 +209,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力 +6 ，感知 +2 ，敏捷 +2 ，耐力 +1 ，沉着 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="光石瞬移" data-level="A">
+<div class="tb" id="f-1-5" data-trait="光石瞬移" data-level="A">
 <div class="tb-name">光石瞬移<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你現在能夠將你的光石從體內剝離出來並隱藏其氣息，被剝離出來的光石會在你身旁圍繞着你移動，但對於能量敏感的生物不會再感應到光石的氣息，這意味着你不會再受到“身懷光石”特性的負面效果影響。此外，你所有移動方式改爲瞬間移動，並且你可以花費迅捷動作和反射動作移動不超過你基礎移動速度的距離。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="光石瞬移"></div>
 
 </div>
-<div class="tb" data-trait="光石誘發" data-level="A">
+<div class="tb" id="f-1-6" data-trait="光石誘發" data-level="A">
 <div class="tb-name">光石誘發<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你在施法檢定中獲得等同於你智力值的內在加值。你可以花費 1 個自由行動並支付 X 點意志，使你下一次檢定獲得 X 點附加成功，以此法獲得的附加成功數不得超過你的智力值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="光石誘發"></div>

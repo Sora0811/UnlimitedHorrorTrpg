@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>天賦英豪</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>在傳統評書中往往出現這樣的強者。他們生來力大無窮，粗魯豪放，擅使沉重兵刃，萬人難敵。他們往往不太聰明，但死心塌地、一往無前。他們是項羽、是李元霸、是羅士信、是李逵、是路通、是牛皋……是你。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性血統</span>
@@ -138,19 +154,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +3 ，耐力 +3 ，決心 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="蠻勇" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="蠻勇" data-level="一次性">
 <div class="tb-name">蠻勇<span class="rank">三特性</span></div>
 <div class="tb-text"><p>當你在主神空間購買近戰兵器時，只有一次，你可以免費獲得“武器改造：重量級”。這一般包括鳳翅鎦金钂、一字鑌鐵鐧、金剛降魔杵、八楞紫金錘等，具體請與 ST 商議。同時你可以無視【雙手】特性，並且你不會因爲傷勢而昏迷。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="蠻勇"></div>
 
 </div>
-<div class="tb" data-trait="粗放" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="粗放" data-level="一次性">
 <div class="tb-name">粗放<span class="rank">負特性</span></div>
 <div class="tb-text"><p>你使用非力量屬性進行的攻擊檢定，獲得 6DP 內在減值。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="粗放"></div>
 
 </div>
-<div class="tb" data-trait="飛毛腿" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="飛毛腿" data-level="一次性">
 <div class="tb-name">飛毛腿<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的基礎移動速度增加 10 米。並且當你以標準動作轉爲移動動作進行移動時，本次移動你可以多移動一倍的距離。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="飛毛腿"></div>

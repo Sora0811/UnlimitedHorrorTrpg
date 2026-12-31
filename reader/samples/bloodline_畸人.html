@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>畸人</h1>
@@ -130,43 +146,43 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>爲了力量，你無視危險充當了基因工程的實驗體，但是同樣，你也因此獲得了力量，你的自愈能力得到了加強，並且由於體內基因的力量，你的成長變得不可預料。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">身體部件</a> <a href="#s3">基因暴走</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 6 點屬性自由分配，最高項不超過 2 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="D">
+<div class="tb" id="f-1-0" data-trait="屬性自由分配" data-level="D">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>共 6 點屬性自由分配，最高項不超過 2 。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="變異" data-level="D">
+<div class="tb" id="f-1-1" data-trait="變異" data-level="D">
 <div class="tb-name">變異<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你投擲一個 1D4 ，根據結果你獲得一種身體部件。可獲得的身體部件和效果見附“身體部件”欄。注意，身體部件是可以重複獲得的。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="變異"></div>
 
 </div>
-<div class="tb" data-trait="基因暴動" data-level="D">
+<div class="tb" id="f-1-2" data-trait="基因暴動" data-level="D">
 <div class="tb-name">基因暴動</div>
 <div class="tb-text"><p>你的基因並不完全屬於你，因此，你投擲 1D4 選擇變化的種類，可獲得的變化和效果見附“基因暴走”欄。血統每提升一個等級，你即可再進入一次基因暴動，每次你獲得的好處是隨機的，但不可重複（投擲 1d4 決定，扔到重複的就再扔一次，直到獲得不重複的變化爲止）。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="基因暴動"></div>
 
 </div>
-<div class="tb" data-trait="畸人自愈" data-level="D">
+<div class="tb" id="f-1-3" data-trait="畸人自愈" data-level="D">
 <div class="tb-name">畸人自愈<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>因爲外來基因的排他性，你對毒素、疾病的抗性得到提升，對抗毒素和疾病類效果時獲得 1DP 內在加值。同時，所有分類爲藥水，毒品，丹藥的效果對你無法再生效。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="畸人自愈"></div>
 
 </div>
-<div class="tb" data-trait="控制負擔" data-level="D">
+<div class="tb" id="f-1-4" data-trait="控制負擔" data-level="D">
 <div class="tb-name">控制負擔<span class="rank">負特性</span></div>
 <div class="tb-text"><p>你的身體部件每比普通人（ 1 頭 2 手 0 尾）多 1 個，則你的基礎移動速度將會下降 3 米。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="控制負擔"></div>
 
 </div>
-<div class="tb" data-trait="殘缺" data-level="D">
+<div class="tb" id="f-1-5" data-trait="殘缺" data-level="D">
 <div class="tb-name">殘缺<span class="rank">負特性</span></div>
 <div class="tb-text"><p>當你第一次購買這個血統之後，你將失去一隻手臂，因爲只有一隻手臂，你失去對應的裝備位。</p><p>這個負特性將在你以本血統的【變異】特性獲得手臂時自動消除。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="殘缺"></div>
@@ -181,19 +197,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 6 點屬性自由分配，最高項不超過 3 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="C">
+<div class="tb" id="f-1-6" data-trait="屬性自由分配" data-level="C">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>共 6 點屬性自由分配，最高項不超過 3 。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="畸人自愈" data-level="C">
+<div class="tb" id="f-1-7" data-trait="畸人自愈" data-level="C">
 <div class="tb-name">畸人自愈</div>
 <div class="tb-text"><p>你獲得 1 點再生。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="畸人自愈"></div>
 
 </div>
-<div class="tb" data-trait="變異" data-level="C">
+<div class="tb" id="f-1-8" data-trait="變異" data-level="C">
 <div class="tb-name">變異</div>
 <div class="tb-text"><p>你投擲一個 1D4 ，根據結果你獲得一種身體部件。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="變異"></div>
@@ -209,19 +225,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 11 點屬性，自由分配，最高不超過 4 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="B">
+<div class="tb" id="f-1-9" data-trait="屬性自由分配" data-level="B">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>共 11 點屬性，自由分配，最高不超過 4 。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="畸人自愈" data-level="B">
+<div class="tb" id="f-1-10" data-trait="畸人自愈" data-level="B">
 <div class="tb-name">畸人自愈</div>
 <div class="tb-text"><p>你獲得 2 點再生。你免疫低於你血統等級的毒素和疾病效果。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="畸人自愈"></div>
 
 </div>
-<div class="tb" data-trait="變異" data-level="B">
+<div class="tb" id="f-1-11" data-trait="變異" data-level="B">
 <div class="tb-name">變異</div>
 <div class="tb-text"><p>你投擲兩個 1D4 ，根據結果你獲得兩種身體部件。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="變異"></div>
@@ -237,19 +253,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 12 點屬性，自由分配，最高不超過 6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="A">
+<div class="tb" id="f-1-12" data-trait="屬性自由分配" data-level="A">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>共 12 點屬性，自由分配，最高不超過 6</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="畸人自愈" data-level="A">
+<div class="tb" id="f-1-13" data-trait="畸人自愈" data-level="A">
 <div class="tb-name">畸人自愈<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得 4 點再生。並且獲得了幾近完美的身體控制能力，你免疫擒抱效果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="畸人自愈"></div>
 
 </div>
-<div class="tb" data-trait="變異" data-level="A">
+<div class="tb" id="f-1-14" data-trait="變異" data-level="A">
 <div class="tb-name">變異</div>
 <div class="tb-text"><p>你投擲四個 1D4 ，根據結果你獲得四種身體部件。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="變異"></div>
@@ -264,25 +280,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 16 點屬性，自由分配，最高不超過 6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="AA">
+<div class="tb" id="f-1-15" data-trait="屬性自由分配" data-level="AA">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>共 16 點屬性，自由分配，最高不超過 6</p></div>
 <div class="tb-choice" data-choice-level="AA" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="畸人自愈" data-level="AA">
+<div class="tb" id="f-1-16" data-trait="畸人自愈" data-level="AA">
 <div class="tb-name">畸人自愈<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得 6 點再生。此時你免疫流血點數。並且你現在免疫 A 級的毒素和疾病效果。</p></div>
 <div class="tb-choice" data-choice-level="AA" data-trait="畸人自愈"></div>
 
 </div>
-<div class="tb" data-trait="變異" data-level="AA">
+<div class="tb" id="f-1-17" data-trait="變異" data-level="AA">
 <div class="tb-name">變異</div>
 <div class="tb-text"><p>你投擲四個 1D4 ，根據結果你獲得四種身體部件。</p></div>
 <div class="tb-choice" data-choice-level="AA" data-trait="變異"></div>
 
 </div>
-<div class="tb" data-trait="變異殼" data-level="AA">
+<div class="tb" id="f-1-18" data-trait="變異殼" data-level="AA">
 <div class="tb-name">變異殼<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>基因的力量溢出你的身體，在你的體外形成一層防護結構，你獲得 4 點能量抗力。你的動作總是快人一步，當你受到攻擊時，若攻擊者再你的觸及範圍內，你可以消耗 3 點意志力，在其攻擊你之前進行一次不附加任何招式的近戰攻擊。</p></div>
 <div class="tb-choice" data-choice-level="AA" data-trait="變異殼"></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">瞳術</div>
 <h1>黑與白之瞳</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>描述：“紫色的櫻，是罪孽深重的人類靈魂寄宿的花。你就在那不斷飄落紫色櫻花的樹下，接受定罪吧！”</p><p>黑與白，是人類過去所做過的種種事物之稱。而這一切，全部都裸露在黑與白之瞳下。沒有任何人能夠欺騙它，它所看到的，是一切事物的真實的歷史。</p></div>
 </header>
 <nav class="toc"><a href="#s0">稱號等級</a></nav>
-<section id="s0" id="sec-3256780172167902029" class="block"><h2>稱號等級</h2><div class="levels">
+<section id="s0" id="sec-2099227901780686046" class="block"><h2>稱號等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C級（一次性）</span>
@@ -138,19 +154,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共6點屬性自由分配，最高項不超過3。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="C">
+<div class="tb" id="f-1-0" data-trait="自由屬性分配" data-level="C">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共6點屬性自由分配，最高項不超過3。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="是與非的判別" data-level="C">
+<div class="tb" id="f-1-1" data-trait="是與非的判別" data-level="C">
 <div class="tb-name">是與非的判別<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以花費自由動作選擇一名位於你敏感範圍內的單位，之後你可以向其詢問一個答案爲“是”或“否”的問題（目標不需要聽到你的問題亦可生效，但是你一定要親口說出來，這意味着這是一個基於語言發動的能力），這個問題不能是目標的計劃或打算（如“你明天會不會開團”，“你在兩小時後會不會咕咕”等，具體由ST裁定），只能是已發生的事實（如“你有沒有鴿過我的團”，“你是不是女裝大佬。”等）。之後你就可以“看到”答案――這個答案以使用者能理解的方式漂浮在目標身邊，只有你能夠看見，這個答案必然爲“是”或“否”，不會有曖昧的回答，如果你的問題會造成曖昧的回答，則視爲該次你沒有使用本能力，這個能力不會給你任何加值或對目標和環境造成任何影響。它只會讓你知道你問題的答案。這是一個C級影響心靈的效果。</p><p>本能力與“黑與白的裁決”公佔使用次數，每天最多可以使用不超過你互動系傳奇屬性之和+1/次。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="是與非的判別"></div>
 
 </div>
-<div class="tb" data-trait="黑與白的裁決" data-level="C">
+<div class="tb" id="f-1-2" data-trait="黑與白的裁決" data-level="C">
 <div class="tb-name">黑與白的裁決<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以花費自由動作選擇一名位於你敏感範圍內的單位，之後你可以向其詢問一個問題，你不能提出任何會造成曖昧的回答的答案，否則會視作你該次沒有使用本能力。你可以得到該問題的答案（目標不需要聽到你的問題亦可生效，但是你一定要親口說出來，這意味着這是一個基於語言發動的能力），這個問題不能是目標的計劃或打算（如“你明天會不會開團”，“你在兩小時後會不會咕咕”等，具體由ST裁定），只能是已發生的事實（如“你有沒有鴿過我的團”，“你是不是女裝大佬。”等）。之後你就可以“看到”答案――這個答案以使用者能理解的方式漂浮在目標身邊，只有你能夠看見，但是你所能獲得的答案最多隻有20個字，如果超過20個字，那麼只會顯示前20個字，你在使用本瞳術的能力時可以選擇額外消耗任意次使用次數，每額外消耗1次使用次數便可以使答案多顯示20字，你必須在使用該次能力前選擇你總共要消耗的次數。這是一個C級影響心靈的效果。</p><p>本能力與“是與非的判別”公佔使用次數，每天最多可以使用不超過你互動系傳奇屬性之和+1/次。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="黑與白的裁決"></div>

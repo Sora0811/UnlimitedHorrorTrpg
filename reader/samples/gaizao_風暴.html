@@ -123,26 +123,42 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>風暴</h1>
 <div class="meta"><span><b>本質</b>特異本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+500</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度+2 感知+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="大氣掌控" data-level="D">
+<div class="tb" id="f-1-0" data-trait="大氣掌控" data-level="D">
 <div class="tb-name">大氣掌控<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以感知到1公里*感知範圍內的天氣在一小時內的變化，如果範圍內有不自然的氣象產生，你可以得知其是來自於科學還是超自然力量的影響。你免疫天氣與溫度變化對你的影響。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="大氣掌控"></div>
 
 </div>
-<div class="tb" data-trait="操縱天氣" data-level="D">
+<div class="tb" id="f-1-1" data-trait="操縱天氣" data-level="D">
 <div class="tb-name">操縱天氣<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得了控制天氣的能力。以一個整輪動作並消耗一點意志，你可以改變10米*感知範圍內的 氣溫 ，你可以將氣溫升高或降低一級，例如從“嚴寒”降低爲“極寒”，或是“高溫”到“極度高溫”。持續一個場景。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="操縱天氣"></div>
@@ -157,13 +173,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度+3 感知+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="操縱天氣" data-level="C">
+<div class="tb" id="f-1-2" data-trait="操縱天氣" data-level="C">
 <div class="tb-name">操縱天氣<span class="rank">提升雙特性</span></div>
 <div class="tb-text"><p>操縱天氣的範圍提升爲20米*感知。現在你 除了氣溫之外，你還可以調節天氣， 你 可以 改變風力，可以將風力提升或降低一級，例如從“強風”提升到“烈風”，或是“龍捲風”降低到“颶風 ”。並且你可以 操縱降水，你在範圍內造成“降雨”，並且若氣溫不高於“寒冷”，“降雨”將轉變爲“降雪”。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="操縱天氣"></div>
 
 </div>
-<div class="tb" data-trait="召喚閃電" data-level="C">
+<div class="tb" id="f-1-3" data-trait="召喚閃電" data-level="C">
 <div class="tb-name">召喚閃電</div>
 <div class="tb-text"><p>你現在可以從手中射出一道閃電來打擊你視線範圍內的一個目標，投感知+運動（射線攻擊）作爲接觸命中判定，只要有一個成功便視爲命中，造成改造等級*2+傳奇感知+生存技能附加成功的雷電嚴重傷害，擁有【能量武器】特性。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="召喚閃電"></div>
@@ -178,13 +194,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度+4 感知+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="操縱天氣" data-level="B">
+<div class="tb" id="f-1-4" data-trait="操縱天氣" data-level="B">
 <div class="tb-name">操縱天氣<span class="rank">提升雙特性</span></div>
 <div class="tb-text"><p>操縱天氣的範圍提升爲100米*感知。你現在可以以一個標準動作同時操縱氣溫與天氣，並且操縱天氣的能力可以同時改變降水與風力。你獲得機動性完美的飛行能力，速度等於基礎速度。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="操縱天氣"></div>
 
 </div>
-<div class="tb" data-trait="召喚閃電" data-level="B">
+<div class="tb" id="f-1-5" data-trait="召喚閃電" data-level="B">
 <div class="tb-name">召喚閃電<span class="rank">提升特性</span></div>
 <div class="tb-text"><p>你獲得了召喚閃電的新用法。以一個標準動作召喚一道閃電，在你的操縱天氣範圍內造成半徑爲感知米的範圍攻擊，造成與單體攻擊相同的點擊傷害，反射豁免，並且你投感知+運動（射線攻擊），每有一點成功，對方在反射檢定上失去1DP。若對方受到傷害，則進行一次強韌檢定，DC等於受到的傷害，若失敗則每有一點差值都會受到一點麻痹（不疊加只取高），若對方離開操縱天氣的範圍，則麻痹點數每輪下降一點。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="召喚閃電"></div>

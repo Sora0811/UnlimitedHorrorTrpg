@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>東方不敗</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>未來世紀 56 年 , 亞洲尊者爲了重新使得高達武鬥會迴歸正統 , 參加了第十二屆大會 , 成功以自己的力量使得已經變味的高達武鬥會 , 重新成爲拳與拳的格鬥大會 . 流派東方不敗誇張的強，是經由歷代的累積和苛刻的修行才能獲得的力量，而尊者已經達到了空手拆機的水準。</p><p>特性：刻苦訓練（雙特性），明鏡止水，兵法大師</p><p>## 刻苦訓練</p><p>因爲艱苦的修煉，你的全屬性獲得 2 點修行加值。你可以使用敏捷代替力量作爲你的肉搏攻擊檢定以及擒抱檢定，並且你的天生武器可以造成嚴重傷害。</p><p>### 明鏡止水</p><p>若你處於明鏡止水的狀態下，你全身包括頭髮，衣物都將變爲金黃色，此時你獲得相當於你傳奇風度的 DR/- 的傷害減免，同時你的三豁免檢定也獲得相當於傳奇風度的附加成功。</p><p>### 兵法大師</p><p>當你的學識擁有“戰爭”專業時，你的攻擊和防禦獲得相當於智力值的修行加值，上限爲肉搏等級，你在肉搏上每有 1 點附加成功，則你的攻擊和防禦也獲得 1 點附加成功。當你面對機械或類機械生物（比如魔像，石像，構裝體，機械載具等）時，不會因爲對方體積而受到任何減值，對方僅僅針對你不會因體積獲得加值。</p><p>### 東方不敗技能樹</p><p>#### 神之颱風斬</p><p>價格：C+1000</p><p>動作：整輪動作</p><p>能耗：3 點氣</p><p>射程：觸及</p><p>目標：所有目標</p><p>範圍：無</p><p>持續：立即</p><p>效果：你進行一次移動，本次移動距離最大爲你移動速度的一半。然後你對移動路徑中所有處於你觸及範圍內的目標造成範圍傷害，傷害值爲武器傷害 + 肉搏技能成功數。目標反射豁免，你進行一個肉搏攻擊檢定，每有 1 點成功數，則目標的反射豁免失去 1DP 。</p><p>若你處於明鏡止水的狀態下，則傷害變爲武器傷害 + 肉搏技能等級。</p><p>#### 超級霸王電影彈</p><p>價格：C+1000</p><p>動作：整輪動作</p><p>能耗：3 點氣</p><p>射程：觸及</p><p>目標：所有目標</p><p>範圍：無</p><p>持續：立即</p><p>效果：你進行一次移動，本次移動距離最大爲你移動速度的一半。然後你對移動路徑中所有處於你觸及範圍內的敵人進行近戰肉搏攻擊，每個敵人只能受到一次攻擊，在這次攻擊中，你每多攻擊一名敵人則你的攻擊 DP 受到 2DP 無名減值。</p><p>若你處於明鏡止水的狀態下，則你不受到減值影響。</p><p>#### 醉舞・再現江湖</p><p>價格：C+1000</p><p>動作：標準動作</p><p>能耗：3 點氣</p><p>射程：觸及</p><p>目標：一個目標</p><p>範圍：無</p><p>持續：立即</p><p>效果：你進行一次近戰肉搏攻擊，本次攻擊武器傷害提升 2 點，破甲提升 2 點，並且無視目標 2 點 DR 。同時若你造成的傷害超過目標的體積，則目標被擊退差值 / 米，若目標的後退路線上有障礙物，每因此少退 1 米都會受 1 點衝擊傷害。</p><p>若你處於“明鏡止水”的狀態下，則你成功將目標擊退後，你可以立即消耗一個迅捷動作以及 5 點氣，瞬間移動至目標身後，然後立即再發動一次“醉舞，再現江湖”。</p><p>#### 十二王方牌大車輪</p><p>價格：C+1000</p><p>動作：整輪動作</p><p>能耗：見下</p><p>射程：敏感範圍</p><p>目標：見下</p><p>範圍：無</p><p>持續：3 輪</p><p>效果：你以氣模擬放出數個小人，外貌爲你自己的外貌，體積爲 1 。放出後這些小人會攀附在你敏感範圍內選擇的目標身上，這些小人由於是氣組成的，所以不會受到任何影響。目標每有一個小人攀附，則其全檢定承受 2DP 無名減值並且失去 1 點附加成功。</p><p>增幅：你每有 1 點傳奇感知，則可以額外花費 1+2* 次數 / 點氣來召喚一個小人。</p><p>舉例：召喚第一個需要消耗 1 點，召喚第二個需要消耗 3 點，召喚第三個需要消耗 5 點。</p><p>場上最多存在的小人不得超過你的傳奇感知 / 個。若你處於“明鏡止水”的狀態下，則上限翻倍。</p><p>#### 歸山笑紅塵</p><p>價格：B+2000</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a> <a href="#extra-features">其他特性</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="price">A+4000</span>
@@ -159,22 +175,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>神之颱風斬<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>3 點氣</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>所有目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>你進行一次移動，本次移動距離最大爲你移動速度的一半。然後你對移動路徑中所有處於你觸及範圍內的目標造成範圍傷害</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>超級霸王電影彈<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>3 點氣</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>所有目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>你進行一次移動，移動距離最大爲你移動速度的一半。然後你對移動路徑中所有處於你觸及範圍內的敵人進行近戰肉搏攻擊</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>醉舞・再現江湖<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點氣</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>你進行一次近戰肉搏攻擊，本次攻擊武器傷害提升 2 點，破甲提升 2 點，並且無視目標 2 點 DR</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>十二王方牌大車輪<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>見下</span><span><b>射程</b>敏感範圍</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>3 輪</span></div>
 <div class="effect"><p>你以氣模擬放出數個小人，外貌爲你自己的外貌，體積爲 1</p></div>
@@ -182,12 +198,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>歸山笑紅塵<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>3 點氣</span><span><b>射程</b>敏感範圍</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>見下</span></div>
 <div class="effect"><p>你將所有放出的小人全部集中到一個目標身上</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>爆熱神手指 / 閃光手指 / 暗黑手指（三選一，一旦選擇不可改變）<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5 點氣</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>你發動一次衝鋒，你如常獲得衝鋒帶來的加值與減值。本次攻擊你只能選擇攻擊目標的頭部，並且不受到特定部位減值的影響</p></div>
@@ -195,12 +211,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>石破天驚拳<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>2 個整輪動作</span><span><b>消耗</b>見下</span><span><b>射程</b>敏感範圍</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>發動本技能必須處於明鏡止水狀態。第一輪，你在明鏡止水狀態下將所有氣壓縮融合，集中於你的一拳上</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-7" data-branch="">
 <h4>神之分身<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>當你處於“明鏡止水”下時自動生效。你忽略敏捷與感知取高的高速優勢</p></div>
@@ -209,17 +225,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 </section>
 <section id="extra-features" class="block"><h2>其他特性</h2><div class="features">
-<article class="feature">
+<article class="feature" id="f-1-0">
 <h3>刻苦訓練 <span class="rank">雙特性</span><span class="ref">p7、p8</span></h3>
 <div class="ftext"><p>因爲艱苦的修煉，你的全屬性獲得 2 點修行加值。你可以使用敏捷代替力量作爲你的肉搏攻擊檢定以及擒抱檢定，並且你的天生武器可以造成嚴重傷害。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-1">
 <h3>明鏡止水<span class="ref">p7、p9</span></h3>
 <div class="ftext"><p>若你處於明鏡止水的狀態下，你全身包括頭髮，衣物都將變爲金黃色，此時你獲得相當於你傳奇風度的 DR/- 的傷害減免，同時你的三豁免檢定也獲得相當於傳奇風度的附加成功。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-2">
 <h3>兵法大師<span class="ref">p7、p10</span></h3>
 <div class="ftext"><p>當你的學識擁有“戰爭”專業時，你的攻擊和防禦獲得相當於智力值的修行加值，上限爲肉搏等級，你在肉搏上每有 1 點附加成功，則你的攻擊和防禦也獲得 1 點附加成功。當你面對機械或類機械生物（比如魔像，石像，構裝體，機械載具等）時，不會因爲對方體積而受到任何減值，對方僅僅針對你不會因體積獲得加值。</p></div>
 

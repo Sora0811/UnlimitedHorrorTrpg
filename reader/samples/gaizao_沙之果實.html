@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>沙之果實</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>王下七武海，克羅克達爾所用的果實。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">沙之果實技能樹</a> <a href="#s3">修煉</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">自然系</span>
@@ -138,25 +154,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓沙之果實技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="怕水" data-level="B">
+<div class="tb" id="f-1-0" data-trait="怕水" data-level="B">
 <div class="tb-name">怕水</div>
 <div class="tb-text"><p>若你被浸溼，則失去元素化特性。或者普通的物理攻擊被水浸溼，則依然可以無視元素化特性。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="怕水"></div>
 
 </div>
-<div class="tb" data-trait="乾裂" data-level="B">
+<div class="tb" id="f-1-1" data-trait="乾裂" data-level="B">
 <div class="tb-name">乾裂<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你用天生武器進行攻擊時， 可以吸收目標體內的水分和消解其結構， 若成功命中目標，對目標造成 2點耐力傷害，該耐力傷害可以通過喝水或者浸泡在水中恢復。若你命中的爲物品，則你可以無視硬度與體積直接對其結構值造成10點惡性傷害，若其結構值爲0，則變爲一堆沙子飛走。若你使用本能力影響大地，則你可以將不超過你耐力值*10米的區域變爲沙漠，花費的時間爲每10米/輪，這需要引導。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="乾裂"></div>
 
 </div>
-<div class="tb" data-trait="沙走" data-level="B">
+<div class="tb" id="f-1-2" data-trait="沙走" data-level="B">
 <div class="tb-name">沙走<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以用風沙將自己捲起，在地面高速掠行，你的基礎移動速度提 翻倍 ， 同時免疫 困難地形 ，並且你獲得相當於你基礎移動速度的飛行速度，機動性爲靈活。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="沙走"></div>
 
 </div>
-<div class="tb" data-trait="沙化" data-level="B">
+<div class="tb" id="f-1-3" data-trait="沙化" data-level="B">
 <div class="tb-name">沙化<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你獲得 5點全傷害吸收，當你全身被水浸溼時，你失去本特性。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="沙化"></div>
@@ -170,11 +186,11 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="沙之果實技能樹">
 <h3 class="branch-h">沙之果實技能樹</h3>
 <div class="skills">
-<article class="skill" data-branch="沙之果實技能樹">
+<article class="skill" id="k-2-0" data-branch="沙之果實技能樹">
 <h4>沙漠向日葵<span class="price">16XP</span></h4>
 <div class="effect"><p>只能在沙漠地形上使用。</p><p>以一個整輪動作，以你爲中心，不超過你耐力值 /米的範圍變爲喫人流沙。</p></div>
 </article>
-<article class="skill" data-branch="沙之果實技能樹">
+<article class="skill" id="k-2-1" data-branch="沙之果實技能樹">
 <h4>沙漠寶刀<span class="price">16XP</span></h4>
 <div class="effect"><p>以一個標準動作，你可以將手臂變爲巨大的沙刃放出，你進行一次近戰白刃或者近戰肉搏攻擊作爲本次攻擊檢定，武器傷害爲你的天生武器傷害，觸及擴展至耐力/米，破甲增加4點。</p><p>若本次攻擊時四周的地形爲沙漠，則武器傷害爲天生武器傷害*2.</p></div>
 </article>

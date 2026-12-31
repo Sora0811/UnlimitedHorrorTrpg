@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>能量射擊術</h1>
@@ -131,26 +147,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>由於沒有能量池，額外獲得1個特性。</p><p>### 能量綁定</p><p>購買此技能樹時，選擇使用一種通用能量池，不可更改。選擇能量池的一種關鍵屬性作爲能量射擊的關鍵屬性，你必須依照如下優先級順序從高到低選擇：決心，智力，敏捷，耐力，沉着，力量，感知，風度，操控。使用靈力作爲能射的能量池，消耗變爲等額累積靈感疲勞。</p><p>### 能量射擊</p><p>擊發基礎能量彈是一個標準動作，消耗 1 點能量，你創造併發射出一枚能量彈，能量彈傷害爲 1L ，這是一次能量射擊，射擊判定爲：</p><p>敏捷+運動（射擊）+能量彈傷害，或智力 + 神祕學（塑能） + 能量彈傷害。</p><p>基礎射程和最大射程爲能量射擊關鍵屬性* 10 米。</p><p>造成純能量傷害，</p><p>傷害上限爲能量射擊的關鍵屬性 + 運動技能等級 + 能量彈傷害。</p><p>### 非傷殺模式</p><p>你可以將能量射擊設定爲非傷殺模式，若你如此做，你的能量射擊造成衝擊傷害，並且在目標失去意識後不會繼續造成傷害。物體或機械免疫這種射擊。</p><p>### 能量強化</p><p>你發射能量彈的時候，獲得一種增幅方式：支付 1 點能量，本次攻擊檢定獲得2DP能量加值，你每擁有一個能量射擊技巧，則其可以增幅 1 次。</p><p>## 基礎能量彈</p></div></section>
-<section id="s1" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓能量射擊術技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="能量綁定" data-level="D">
+<div class="tb" id="f-2-0" data-trait="能量綁定" data-level="D">
 <div class="tb-name">能量綁定</div>
 <div class="tb-text"><p>購買此技能樹時，選擇使用一種通用能量池，不可更改。選擇能量池的一種關鍵屬性作爲能量射擊的關鍵屬性，你必須依照如下優先級順序從高到低選擇：決心，智力，敏捷，耐力，沉着，力量，感知，風度，操控。使用靈力作爲能射的能量池，消耗變爲等額累積靈感疲勞。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能量綁定"></div>
 
 </div>
-<div class="tb" data-trait="能量射擊" data-level="D">
+<div class="tb" id="f-2-1" data-trait="能量射擊" data-level="D">
 <div class="tb-name">能量射擊<span class="rank">三特性</span></div>
 <div class="tb-text"><p>擊發基礎能量彈是一個標準動作，消耗 1 點能量，你創造併發射出一枚能量彈，能量彈傷害爲 1L ，這是一次能量射擊，射擊判定爲：</p><p>敏捷+運動（射擊）+能量彈傷害，或智力 + 神祕學（塑能） + 能量彈傷害。</p><p>基礎射程和最大射程爲能量射擊關鍵屬性* 10 米。</p><p>造成純能量傷害，</p><p>傷害上限爲能量射擊的關鍵屬性 + 運動技能等級 + 能量彈傷害。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能量射擊"></div>
 
 </div>
-<div class="tb" data-trait="能量強化" data-level="D">
+<div class="tb" id="f-2-2" data-trait="能量強化" data-level="D">
 <div class="tb-name">能量強化<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你發射能量彈的時候，獲得一種增幅方式：支付 1 點能量，本次攻擊檢定獲得2DP能量加值，你每擁有一個能量射擊技巧，則其可以增幅 1 次。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能量強化"></div>
@@ -163,34 +179,34 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <section id="s3" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>基礎能量彈<span class="price">500</span></h4>
 <p>能量射擊的根基！</p><div class="effect"><p>此時你進行“能量射擊”的能量彈傷害變爲2L。</p></div>
 </article>
 </div>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>炮擊<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>最單純的運用方式，卻是使用起來最方便的。</p><div class="effect"><p>你通過 “ 能量強化 ” 增幅消耗的能量，每增幅 1 次，則你能量彈傷害增加 1L 。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-2" data-branch="">
 <h4>連射<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>密集射擊是最重要的制敵手段</p><div class="effect"><p>你通過 “ 能量強化 ” 增幅消耗的能量，根據增幅的次數，獲得以下效果</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-3" data-branch="">
 <h4>崩破<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>閃躲魔法師涅吉的單支魔法箭是很容易的事情</p><div class="effect"><p>將能量彈纏繞在天生武器或你持握的人造武器上進行攻擊</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-4" data-branch="">
 <h4>實彈<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>鐵錘騎士維塔可以破壞任何東西</p><div class="effect"><p>你將實彈包含在能量彈中發射。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-5" data-branch="">
 <h4>誘導<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>有人說，神聖射手的精要就在於“發射”</p><div class="effect"><p>你通過 “ 能量強化 ” 增幅消耗的能量，根據增幅的次數，獲得以下效果</p></div>
@@ -198,32 +214,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-6" data-branch="">
 <h4>加速<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>更快 ! 還要更加快 !C8763!!!</p><div class="effect"><p>你通過 “ 能量強化 ” 增幅消耗的能量，根據增幅的次數，獲得以下效果</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-7" data-branch="">
 <h4>鑽掘<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>苦練魔貫光殺炮的時候，比克從未想過它真的能殺掉孫悟空</p><div class="effect"><p>你通過 “ 能量強化 ” 增幅消耗的能量，根據增幅的次數，獲得以下效果</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-8" data-branch="">
 <h4>破靈<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>你的能量彈上充滿了神聖或者邪惡，等等的超自然力量</p><div class="effect"><p>你通過 “ 能量強化 ” 增幅消耗的能量，根據增幅的次數，獲得以下效果</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-9" data-branch="">
 <h4>轉換<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>能夠瞄準敵人弱點的武器纔是好武器。</p><div class="effect"><p>你通過 “ 能量強化 ” 增幅消耗的能量，根據增幅的次數，獲得如下效果</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-10" data-branch="">
 <h4>彈幕<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>幻想鄉的少女們創造了彈幕遊戲</p><div class="effect"><p>使用本技能，會額外消耗你本輪的移動動作</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-11" data-branch="">
 <h4>爆裂<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>你的能量彈會造成強烈的爆炸</p><div class="effect"><p>你本次的能量射擊造成範圍傷害。</p></div>
@@ -231,22 +247,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-12" data-branch="">
 <h4>雙發<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>兩個比一個好：不止是頭，彈藥也是一樣。</p><div class="effect"><p>使用本技能，會額外消耗你本輪的移動動作</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-13" data-branch="">
 <h4>斬擊<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>事實證明，地球人的創造力不容小看</p><div class="effect"><p>你通過 “ 能量強化 ” 增幅消耗的能量，每增幅1次</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-14" data-branch="">
 <h4>預置<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span></div>
 <p>有人說光子槍騎是七歲的女童也能掌握的法術。</p><div class="effect"><p>你將能量彈凝結成預置發射體</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-15" data-branch="">
 <h4>暴虐<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>當你使用“轉換”使傷害變爲火焰，寒冰，雷電時，可以發動本能力。</p></div>
@@ -254,7 +270,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-16" data-branch="">
 <h4>次元射擊<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span><span><b>消耗</b>7</span></div>
 <div class="effect"><p>你可以對任何處於你能量射擊射程範圍內的目標進行能量射擊。</p></div>

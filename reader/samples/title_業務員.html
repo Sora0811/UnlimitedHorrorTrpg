@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>業務員</h1>
 <div class="summary"><p>“一個業務員呀～來到新華里呀～”</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s1">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">初級業務員</span>
@@ -159,12 +175,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-0" data-branch="">
 <h4>增員操（1）<span class="price">D+1000</span></h4>
 <div class="effect"><p>使用十分鐘時間做增員操，同時嘴裏必須喊出增員口號，你可以在接下來的一個場景中，獲得決心+2的神聖加值，並在社交系判定上獲得+3dp加值，你可以說服最多不能超過你的操控值的更多人跟着你一起做增員操，每多一個人，你就可以在說服判定上再獲得+1dp加值。</p></div>
 <p class="snote">升級：你可以花費16xp學會增員操（2）。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-2" data-branch="">
 <h4>原文無此欄（未具名技能）<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>隨時</span><span><b>消耗</b>1點意志力</span></div>
 <div class="effect"><p>被動：你的社交相關檢定獲得相當於你傳奇決心/點增強加值。 效果：你在進行社交相關檢定時，可以啓動本能力。 啓動後，你可以燃燒你的靈魂，獲得相當於傳奇決心/點附加成功，但是每個附加成功，都會帶來兩點不可豁免的情緒異常（亢奮）。</p></div>
@@ -172,7 +188,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-1" data-branch="">
 <h4>增員操（2）<span class="price">C+2000</span></h4>
 <div class="effect"><p>類似增員操（2）,但你可以在社交系判定上獲得+5加值。見到你做增員操的生物做一個沉着+決心判定，對抗你的風度+表達判定。如果失敗，敵人會陷入震懾狀態，持續3輪。盟友可以跟着你一起做增員操，在接下去的一個場景中獲得決心+1，恢復1點意志，但同時智力-1。你可以消耗3意志，以一個整輪動作來使用此能力，但這樣使用會讓你獲得等同於你所影響到的所有生物數目的疲乏點數，你可以進行一次耐力判定，最終獲得的疲乏點數減去此次判定的成功數。</p></div>
 </article>

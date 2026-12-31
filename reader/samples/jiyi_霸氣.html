@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>霸氣</h1>
@@ -139,7 +155,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">武裝色霸氣</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="武裝色霸氣">
+<article class="skill" id="k-4-0" data-branch="武裝色霸氣">
 <h4>武裝色霸氣<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>見下</span></div>
 <div class="effect"><p>你獲得了使用武裝色霸氣的能力，啓動時，你進行一次耐力＋決心的檢定，可維持成功數/輪，每次戰鬥中，你可發動武裝色霸氣的次數爲你傳奇決心+1/次。</p><p>在發動武裝色霸氣的期間，你的攻擊檢定獲得4DP增強加值並額外增加4點傷害上限，同時你的攻擊獲得【魔法】特性。</p></div>
@@ -147,7 +163,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="武裝色霸氣">
+<article class="skill" id="k-4-1" data-branch="武裝色霸氣">
 <h4>武裝色霸氣<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>見下</span></div>
 <div class="effect"><p>你獲得了使用武裝色霸氣的能力，啓動時，你進行一次耐力＋決心的檢定，可維持成功數/輪，每次戰鬥中，你可發動武裝色霸氣的次數爲你傳奇決心+1/次。</p><p>在發動武裝色霸氣的期間，你的攻擊在D級的基礎上再額外獲得4DP的增強加值並再額外增加4點傷害上限。</p><p>同時你獲得相當於你傳奇決心*2點天生防禦，若你裝備盔甲你可以將其作爲盔甲加值疊加進盔甲原有的防禦值內，同時你的肉體獲得【防彈】特性。</p></div>
@@ -155,7 +171,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="武裝色霸氣">
+<article class="skill" id="k-4-2" data-branch="武裝色霸氣">
 <h4>武裝色霸氣<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>見下</span></div>
 <div class="effect"><p>你獲得了使用武裝色霸氣的能力，啓動時，你進行一次耐力＋決心的檢定，可維持成功數/輪，每次戰鬥中，你可發動武裝色霸氣的次數爲你傳奇決心+1/次。</p><p>在發動武裝色霸氣的期間，你的攻擊在C級的基礎上再額外增加8DP的增強加值並額外增加8點傷害上限。</p><p>同時你增加相當於你傳奇決心/點全傷害吸收（可以與其他傷害吸收能力疊加）。</p></div>
@@ -163,7 +179,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="武裝色霸氣">
+<article class="skill" id="k-4-3" data-branch="武裝色霸氣">
 <h4>武裝色霸氣<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>見下</span></div>
 <div class="effect"><p>你獲得了使用武裝色霸氣的能力，啓動時，你進行一次耐力＋決心的檢定，可維持成功數/輪，每次戰鬥中，你可發動武裝色霸氣的次數爲你傳奇決心+1/次。</p><p>在發動武裝色霸氣的期間，你的攻擊在B級的基礎上再額外增加10DP的增強加值並額外增加10點傷害上限。同時你的肉體獲得【防能量武器】特性，並且當你受到物理傷害時，你受到的傷害向下轉化1級，（惡性-嚴重-衝擊）最低爲衝擊傷害。</p></div>
@@ -174,7 +190,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">見聞色霸氣</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="見聞色霸氣">
+<article class="skill" id="k-4-4" data-branch="見聞色霸氣">
 <h4>見聞色霸氣<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>見下</span></div>
 <div class="effect"><p>你獲得了使用武裝色霸氣的能力，啓動時，你進行一次感知＋決心的檢定，可維持成功數/輪，每次戰鬥中，你可發動見聞色霸氣的次數爲你傳奇決心+1/次。</p><p>在發動見聞色霸氣的期間，你的攻擊檢定與防禦獲得4點洞察加值。</p><p>你現在可以通過見聞色霸氣來得知目標的傷勢情況。你的感知範圍爲你的敏感範圍。</p><p>・毫髮無損：生物沒有受傷。</p><p>・輕微受傷：將生物所受的所有傷害折算成衝擊傷害（1點嚴重=2點衝擊，1點惡性=3點）後，沒有超過目標的生命值。</p><p>・中度受傷：將生物所受的所有傷害折算成衝擊傷害（1點嚴重=2點衝擊，1點惡性=3點）後，沒有超過目標的生命值的兩倍。</p><p>・嚴重受傷：將生物所受的所有傷害折算成衝擊傷害（1點嚴重=2點衝擊，1點惡性=3點）後，沒有超過目標的生命值的三倍。</p><p>・死亡：生物已經死亡。</p></div>
@@ -182,7 +198,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="見聞色霸氣">
+<article class="skill" id="k-4-5" data-branch="見聞色霸氣">
 <h4>見聞色霸氣<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>見下</span></div>
 <div class="effect"><p>你獲得了使用武裝色霸氣的能力，啓動時，你進行一次感知＋決心的檢定，可維持成功數/輪，每次戰鬥中，你可發動見聞色霸氣的次數爲你傳奇決心+1/次。</p><p>在發動見聞色霸氣的期間，你的攻擊檢定與防禦在D級的基礎上再額外增加4DP洞察加值。</p><p>同時，你獲得基於聽覺的盲感（這意味你若你陷入耳聾則失去本能力），範圍爲你的敏感範圍，同時你免疫多次攻擊減值。</p></div>
@@ -190,7 +206,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="見聞色霸氣">
+<article class="skill" id="k-4-6" data-branch="見聞色霸氣">
 <h4>見聞色霸氣<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>見下</span></div>
 <div class="effect"><p>你獲得了使用武裝色霸氣的能力，啓動時，你進行一次感知＋決心的檢定，可維持成功數/輪，每次戰鬥中，你可發動見聞色霸氣的次數爲你傳奇決心+1/次。</p><p>在發動見聞色霸氣的期間，你的攻擊檢定與防禦在C級的基礎上再額外增加6DP洞察加值。</p><p>同時，你可以與在你敏感範圍內的任意對象進行精神交流，但無法強迫目標與你對話，現在你免疫相當於你見聞色等級的措手不及。</p></div>
@@ -198,7 +214,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="見聞色霸氣">
+<article class="skill" id="k-4-7" data-branch="見聞色霸氣">
 <h4>見聞色霸氣<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>見下</span></div>
 <div class="effect"><p>你獲得了使用武裝色霸氣的能力，啓動時，你進行一次感知＋決心的檢定，可維持成功數/輪，每次戰鬥中，你可發動見聞色霸氣的次數爲你傳奇決心+1/次。</p><p>在發動見聞色霸氣的期間，你的攻擊檢定與防禦在B級的基礎上額外增加10DP洞察加值。</p><p>同時你可以聽到與在你敏感範圍內的任意對象的心聲，這代表你能夠不進行準備動作宣言即針對對方的行動透支動作進行行動，如同你已經進行了準備動作一般。</p></div>
@@ -209,7 +225,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">霸王色霸氣</h3>
 <div class="skill-lv">S</div>
 <div class="skills">
-<article class="skill" data-branch="霸王色霸氣">
+<article class="skill" id="k-4-8" data-branch="霸王色霸氣">
 <h4>霸王色霸氣<span class="price">S+8000</span></h4>
 <div class="effect"><p>被動：現在你可以以一個迅捷動作開啓霸王色霸氣，你進行一個耐力+感知+決心的檢定，可維持成功數/輪，每次戰鬥中，你可發動霸王色霸氣的次數爲你傳奇決心+1次。</p><p>啓動後視爲同時開啓武裝色霸氣和見聞色霸氣，並且在啓動的瞬間你獲得如下效果：</p><p>所有處於你風度*50米範圍內的任意可選對象，若你的傳奇決心高於其最高傳奇屬性，其在差值輪內陷入無法豁免的震懾狀態，若差值超過3點，則直接陷入昏迷，持續差值*10分鐘。</p><p>每場景同一目標只會受到本效果影響一次。</p><p>同樣具有霸王色霸氣的目標直接免疫本能力。</p><p>在發動霸王色霸氣的期間，武裝色霸氣和見聞色霸氣中的數值部分全部翻倍（從D級到A級）。見聞色的免疫措手不及等級提升至S級。</p></div>
 </article>

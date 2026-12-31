@@ -123,38 +123,54 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>金剛狼</h1>
 <div class="meta"><span><b>本質</b>特異本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">金剛狼技能樹</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+500</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="野性直覺" data-level="D">
+<div class="tb" id="f-1-0" data-trait="野性直覺" data-level="D">
 <div class="tb-name">野性直覺</div>
 <div class="tb-text"><p>你擁有野生動物般的感知力。獲得靈敏嗅覺與昏暗視覺。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="野性直覺"></div>
 
 </div>
-<div class="tb" data-trait="強勁體格" data-level="D">
+<div class="tb" id="f-1-1" data-trait="強勁體格" data-level="D">
 <div class="tb-name">強勁體格<span class="rank">三特性</span></div>
 <div class="tb-text"><p>獲得快速醫療 1 。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="強勁體格"></div>
 
 </div>
-<div class="tb" data-trait="野性堅韌" data-level="D">
+<div class="tb" id="f-1-2" data-trait="野性堅韌" data-level="D">
 <div class="tb-name">野性堅韌</div>
 <div class="tb-text"><p>獲得死硬 1 和鋼鐵意志 1.</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="野性堅韌"></div>
 
 </div>
-<div class="tb" data-trait="骨爪" data-level="D">
+<div class="tb" id="f-1-3" data-trait="骨爪" data-level="D">
 <div class="tb-name">骨爪</div>
 <div class="tb-text"><p>你可以從你的手部伸出爪子，這視爲 3L 的天生武器，破甲 1 。當你購買“金剛狼”鐵骨時，失去本特性。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="骨爪"></div>
@@ -169,19 +185,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓C級金剛狼技能樹</span><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="野性堅韌" data-level="C">
+<div class="tb" id="f-1-4" data-trait="野性堅韌" data-level="C">
 <div class="tb-name">野性堅韌<span class="rank">提升特性</span></div>
 <div class="tb-text"><p>你的死硬與鋼鐵意志專長，分別提升至3級。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="野性堅韌"></div>
 
 </div>
-<div class="tb" data-trait="野性直覺" data-level="C">
+<div class="tb" id="f-1-5" data-trait="野性直覺" data-level="C">
 <div class="tb-name">野性直覺</div>
 <div class="tb-text"><p>你的感知能力進一步加強，你嗅覺與視覺的發達程度已經超過了尋常的野獸。你獲得了敏感範圍內自然本質的盲感能力。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="野性直覺"></div>
 
 </div>
-<div class="tb" data-trait="強勁體格" data-level="C">
+<div class="tb" id="f-1-6" data-trait="強勁體格" data-level="C">
 <div class="tb-name">強勁體格<span class="rank">提升特性 - 雙特性</span></div>
 <div class="tb-text"><p>D 級的快速醫療變爲 2 點 .</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="強勁體格"></div>
@@ -196,25 +212,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="強勁體格" data-level="B">
+<div class="tb" id="f-1-7" data-trait="強勁體格" data-level="B">
 <div class="tb-name">強勁體格<span class="rank">提升特性 - 雙特性</span></div>
 <div class="tb-text"><p>只要大腦不被徹底破壞，就不會死去――哪怕心臟都能再生。 你在 C 級的快速醫療變爲 4 點再生。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="強勁體格"></div>
 
 </div>
-<div class="tb" data-trait="野性堅韌" data-level="B">
+<div class="tb" id="f-1-8" data-trait="野性堅韌" data-level="B">
 <div class="tb-name">野性堅韌</div>
 <div class="tb-text"><p>你的死硬與鋼鐵意志專長，分別提升至5級。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="野性堅韌"></div>
 
 </div>
-<div class="tb" data-trait="野性直覺" data-level="B">
+<div class="tb" id="f-1-9" data-trait="野性直覺" data-level="B">
 <div class="tb-name">野性直覺</div>
 <div class="tb-text"><p>你的感知能力進一步加強，你嗅覺與視覺的發達程度已經超過了尋常的野獸。你獲得了敏感範圍內自然本質的盲視能力。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="野性直覺"></div>
 
 </div>
-<div class="tb" data-trait="強壯" data-level="B">
+<div class="tb" id="f-1-10" data-trait="強壯" data-level="B">
 <div class="tb-name">強壯</div>
 <div class="tb-text"><p>你的生命值上限獲得12點提升。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="強壯"></div>
@@ -229,11 +245,11 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">金剛狼技能樹</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="金剛狼技能樹">
+<article class="skill" id="k-2-0" data-branch="金剛狼技能樹">
 <h4>金剛狼鐵骨<span class="price">C+2000</span></h4>
 <p>你的骨骼被注入艾德曼合金，這大大提高了你的戰鬥力。</p><p>特性：肉體加強（雙特性），超合金爪（雙特性）</p><div class="effect"><p>你獲得2點天生防禦，你的肉體獲得DR2/神兵和1DR/－。你的肌肉與超合金骨骼無法完美結合，這會導至你受到2的嚴重傷害，無法恢復與治療，並且你的肉體視爲金屬物品。</p><p>此外，你可以從兩手的手背上彈出三條超合金爪。</p><p>超合金爪</p><p>武器基本屬性：武器傷害6L，破甲6</p><p>武器特殊屬性：【肉搏武器】</p><p>拳套佔用：由於其特殊性，這視爲天生武器和人造武器，但是你無法佩戴拳套。</p><p>埃德曼材質：獲得【精金】材質。</p><p>硬度突破：使用本武器進行攻擊時，額外忽略4點硬度。</p><p>收縮剛爪：你可以以一個自由動作彈出和回收剛爪，每次彈出對自己造成1點嚴重傷害。</p></div>
 </article>
-<article class="skill" data-branch="金剛狼技能樹">
+<article class="skill" id="k-2-1" data-branch="金剛狼技能樹">
 <h4>狂戰士之怒<span class="price">C+1000</span></h4>
 <p>在狂戰士之怒這個狀態下，就算是金剛狼自己也不知道他下一步會幹出來什麼事。</p><div class="effect"><p>此狀態無法主動進入，在你受到惡性傷害或受到影響心靈的負面效果時將自動觸發。此狀態下，你增加2點力量，2點敏捷，2點耐力，這些都是增強加值，同時減少1點智力與1點沉着，持續一個場景。此狀態下對抗心靈效果時，你的意志檢定變爲【9加骰】。</p></div>
 </article>

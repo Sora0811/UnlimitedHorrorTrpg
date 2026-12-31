@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>殺威棒</h1>
@@ -135,17 +151,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-0" data-branch="">
 <h4>拍豆腐<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點能量</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>殺威棒這一手絕活向來都是口耳相傳，牢實的很，唯有老獄卒手把手帶着新人學習方纔有成，出師之時，殺威棒一棍之下打的空氣爆響，整根棍子打在一塊豆腐之上，將墊在豆腐上的一張鎮紙打破，而不傷豆腐分毫，便可出師了。</p><div class="effect"><p>你在使用符合本技藝施展條件的武器進行近戰白刃攻擊時，你可以啓動本能力，使你本次攻擊獲得等同於你白刃技能等級*1點【高速優勢】【威猛】以及B級接觸攻擊的效果，這在畫面上表現爲你的棍棒勁道滲透進了對方的身軀之中。</p><p>特殊的，如果ST開啓物品的硬度和生命值規則，則在你的攻擊對目標造成傷害時，你可以選擇改爲使目標當前穿戴的盔甲/頭盔/鞋子/腰帶/盾牌/披風來代替目標承受該次傷害，並且該次傷害無視該物品本身的硬度。這在畫面效果上表現爲你這一棍威猛無比，卻不傷人皮肉，而是將他身上的甲衣一棍打的緩緩出現裂痕，最終損壞。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-1" data-branch="">
 <h4>沉雷<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點能量</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>當一個小卒子混在這個位置上十多年之後，浸淫的一手老辣棍法就會讓每一個面對他的人感覺到膽戰心驚。你揮起長棍，彷彿是重若千鈞，咋看之下毫無威勢，但是隻有真正面對的人才會知道這一棍的可怕。</p><div class="effect"><p>你對目標進行一次近戰白刃攻擊，你該次攻擊會使目標陷入C級措手不及中，若成功造成傷害，你還可以將該次傷害中不超過你白刃技能等級*1點傷害提高1級。</p><p>此外，目標還需要通過一個DC等同於你白刃技能等級*2的智力+學識（武學知識）檢定，若目標未通過，則僅針對你這次攻擊，目標會失去所有防禦上的洞察防禦。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-2" data-branch="">
 <h4>迅電<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點能量</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>見下</span></div>
 <p>你手中的長棍猛然揮舞起來，就好像是迅猛的閃電一樣讓人驚歎，這雖然看上去是一次力大招猛的攻擊，但實際上卻是一次虛招，然而面對你的人卻感覺到了由衷的恐懼。</p><div class="effect"><p>你對目標進行一次近戰白刃攻擊，該次攻擊具備8點【高速優勢】，若成功命中目標，則你可以進行一次力量/敏捷取高+白刃檢定，目標以智力+學識（武學知識）對抗，若你勝出，則使目標在所有檢定上失去等同於你白刃技能等級/2個成功數，持續你的白刃技能等級*1輪。</p><p>增幅：若你白刃技能等級不低於7級，則你可以額外支付2點能量並以移動動作施展本能力，若你這麼做，則該次近戰白刃攻擊不會造成傷害。</p></div>

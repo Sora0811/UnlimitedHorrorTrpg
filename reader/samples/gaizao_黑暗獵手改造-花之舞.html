@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>黑暗獵手改造-花之舞</h1>
 <div class="meta"><span><b>本質</b>特異本質</span><span><b>取得價格</b>D+1000</span></div>
 </header>
 <nav class="toc"><a href="#s0">一次性</a></nav>
-<section id="s0" id="sec-3179637679265827564" class="block"><h2>一次性</h2><div class="levels">
+<section id="s0" id="sec-5773838565387313804" class="block"><h2>一次性</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性改造</span>
@@ -137,25 +153,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="花之舞" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="花之舞" data-level="一次性">
 <div class="tb-name">花之舞<span class="rank">四特性</span></div>
 <div class="tb-text"><p>當你手握花朵時，你可以以一個標準動作，對一個接觸的目標骰“智力+醫學（急救）”檢定，每一個成功數可以治療1點衝擊傷害，每3個成功數可以治療1點嚴重傷害或將目標身上的一個不良點數下降一點，每9個成功數可以治療1點惡性傷害。花朵會因爲生命力被全部調走而迅速凋零，你所消耗的花朵每具有一個D級支線等級，則你的檢定獲得1點附加成功。（D1C3B9A27S81），同時持有多朵花朵只會取最高支線等級計算，並且只消耗最高支線等級的那朵花。這個能力每場景對每個目標只能生效一次。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="花之舞"></div>
 
 </div>
-<div class="tb" data-trait="生命湧流" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="生命湧流" data-level="一次性">
 <div class="tb-name">生命湧流<span class="rank">三特性</span></div>
 <div class="tb-text"><p>獵手的能量在你體內流轉，太陽對你而言不再是損傷，反而是一種保護。如果你曾經會被陽光所傷害（如完美生物等），則現在，你不會因陽光受到傷害或獲得減值。若本便不會被太陽傷害，則你獲得1點快速醫療。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="生命湧流"></div>
 
 </div>
-<div class="tb" data-trait="死亡綻放" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="死亡綻放" data-level="一次性">
 <div class="tb-name">死亡綻放<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以以死亡爲代價，將自身的能力給予他人。當你死亡時，你變成一個D級的概念武裝，你的靈魂一併沉睡在其中，你無法被B級以下能力復活。裝備者獲得花之舞，獵手概念和生命湧流特性。並且，裝備這件概念武裝的人每以“花之舞”和“生命湧流”恢復1點生命值，則受到1點不可避免的沮喪點數，無限疊加，但不會進入重度和毀滅不良狀態，持續一個場景。只有完整吞噬（食用）你的軀體才能裝備本概念武裝。當你復活時，該概念武裝自動失效。st有權禁用本特性，改爲當你死亡時，你可以指定傳奇智力*1個敏感範圍內的友方目標，立即釋放一次花之舞。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="死亡綻放"></div>
 
 </div>
-<div class="tb" data-trait="獵手概念" data-level="一次性">
+<div class="tb" id="f-1-3" data-trait="獵手概念" data-level="一次性">
 <div class="tb-name">獵手概念<span class="rank">負特性</span></div>
 <div class="tb-text"><p>黑暗獵手是由不知何時誕生的物種附身，才具備強大能力的存在，因此，你的概念武裝位永久被佔據。並且一位黑暗獵手只有在接觸到自己的獵手時才能使用能力。若需要本改造生效，必須佔用一個手持物品位用以手持一朵未凋零的花朵。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="獵手概念"></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">修真</div>
 <h1>體修</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>在那荒古之前的紀元，有巨人追逐太陽，有聖手射落大日，有先民在大地之上行走，與蠻荒的野獸抗爭至死。</p><p>在那遙遠的年代，我們只能用拳和血，殺出一條生路。</p></div>
 </header>
 <nav class="toc"><a href="#s0">修煉層級</a> <a href="#s2">附屬</a> <a href="#s3">技能</a></nav>
-<section id="s0" id="sec-7362192160619211697" class="block"><h2>修煉層級</h2><div class="levels">
+<section id="s0" id="sec-2670974282431236379" class="block"><h2>修煉層級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">第一層</span>
 <span class="lv-label">淬體（D）</span>
@@ -138,25 +154,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓D級武技</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="練皮膜" data-level="第一層">
+<div class="tb" id="f-1-0" data-trait="練皮膜" data-level="第一層">
 <div class="tb-name">練皮膜<span class="rank">四特性</span></div>
 <div class="tb-text"><p>初入境，練皮膜，皮膜如錦緞，刀劍不傷，暗器難侵。你提升體修層數*1點天生防禦，並且肉身獲得【防彈】特性。</p></div>
 <div class="tb-choice" data-choice-level="第一層" data-trait="練皮膜"></div>
 
 </div>
-<div class="tb" data-trait="千日苦修" data-level="第一層">
+<div class="tb" id="f-1-1" data-trait="千日苦修" data-level="第一層">
 <div class="tb-name">千日苦修</div>
 <div class="tb-text"><p>體修入門需自年幼起便開始苦修，每日進行各種超越極限的鍛鍊，雖傷痕累累，卻不改初心。如此千日，終入門。這使得你的自然恢復的速度翻倍。</p></div>
 <div class="tb-choice" data-choice-level="第一層" data-trait="千日苦修"></div>
 
 </div>
-<div class="tb" data-trait="強健" data-level="第一層">
+<div class="tb" id="f-1-2" data-trait="強健" data-level="第一層">
 <div class="tb-name">強健</div>
 <div class="tb-text"><p>入境淬體，你的軀體將會成爲最健康的那種姿態，這不會改變你的具體屬性，也不會消除你的生理缺陷（請交錢在主神處消除）。你的生命力澎湃，這使得你的生命值上限提升了3點。</p></div>
 <div class="tb-choice" data-choice-level="第一層" data-trait="強健"></div>
 
 </div>
-<div class="tb" data-trait="至尊練體" data-level="第一層">
+<div class="tb" id="f-1-3" data-trait="至尊練體" data-level="第一層">
 <div class="tb-name">至尊練體<span class="rank">雙負特性</span></div>
 <div class="tb-text"><p>體修不兼容改造位和瞳術位，這表現爲體修在每層額外獲得一個特性，在第九層獲得2個特性。並且體修不兼容沒有生理屬性作爲關鍵屬性的能量池。除此之外，體修還不兼容查克拉。</p></div>
 <div class="tb-choice" data-choice-level="第一層" data-trait="至尊練體"></div>
@@ -172,13 +188,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+2、耐力+2（修行加值）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="煉骨換髓" data-level="第二層">
+<div class="tb" id="f-1-4" data-trait="煉骨換髓" data-level="第二層">
 <div class="tb-name">煉骨換髓<span class="rank">三特性</span></div>
 <div class="tb-text"><p>後天二境乃練骨，煉骨換髓，肌肉強橫，筋骨齊鳴如虎嘯龍吟，驚煞旁人。你現在全身都視爲體修層數*1L的天生武器。在畫面效果上，當你受到攻擊時，你的骨骼給人的感覺無比堅硬，彷彿擁有體修層數*2的硬度和抵破甲一般，但這沒有任何實際效果，僅僅是在畫面和觸感上會給人這樣的感覺。</p></div>
 <div class="tb-choice" data-choice-level="第二層" data-trait="煉骨換髓"></div>
 
 </div>
-<div class="tb" data-trait="至尊煉體" data-level="第二層">
+<div class="tb" id="f-1-5" data-trait="至尊煉體" data-level="第二層">
 <div class="tb-name">至尊煉體<span class="rank">負特性</span></div>
 <div class="tb-text"><p>體修不兼容改造位和瞳術位，這表現爲體修在每層額外獲得一個特性，在第九層獲得2個特性。並且體修不兼容沒有生理屬性作爲關鍵屬性的能量池。除此之外，體修還不兼容查克拉。</p></div>
 <div class="tb-choice" data-choice-level="第二層" data-trait="至尊煉體"></div>
@@ -193,25 +209,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓C級武技</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="煉血燃髒" data-level="第三層">
+<div class="tb" id="f-1-6" data-trait="煉血燃髒" data-level="第三層">
 <div class="tb-name">煉血燃髒<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>後天三境，煉血燃髒，若能成功，即超脫凡人，入先天境！煉血，血如鉛汞，色如朝日，紅中泛金，以血爲引，燃肺腑，換臟器！你免疫特定部位攻擊，並且獲得1點再生。</p></div>
 <div class="tb-choice" data-choice-level="第三層" data-trait="煉血燃髒"></div>
 
 </div>
-<div class="tb" data-trait="渾然一體" data-level="第三層">
+<div class="tb" id="f-1-7" data-trait="渾然一體" data-level="第三層">
 <div class="tb-name">渾然一體</div>
 <div class="tb-text"><p>體修煉血燃髒後內外渾然一體，無法攻破。你的天生防禦和DR現在可以對自內而外的攻擊或效果生效，並且你現在基於功法D級練皮膜的天生防禦對不超過功法等級的接觸攻擊也起效。</p></div>
 <div class="tb-choice" data-choice-level="第三層" data-trait="渾然一體"></div>
 
 </div>
-<div class="tb" data-trait="強健" data-level="第三層">
+<div class="tb" id="f-1-8" data-trait="強健" data-level="第三層">
 <div class="tb-name">強健</div>
 <div class="tb-text"><p>你現在每有1點傳奇耐力，在計算生命值時你的最大生命值就再提升1點。</p></div>
 <div class="tb-choice" data-choice-level="第三層" data-trait="強健"></div>
 
 </div>
-<div class="tb" data-trait="至尊煉體" data-level="第三層">
+<div class="tb" id="f-1-9" data-trait="至尊煉體" data-level="第三層">
 <div class="tb-name">至尊煉體<span class="rank">負特性</span></div>
 <div class="tb-text"><p>體修不兼容改造位和瞳術位，這表現爲體修在每層額外獲得一個特性，在第九層獲得2個特性。並且體修不兼容沒有生理屬性作爲關鍵屬性的能量池。除此之外，體修還不兼容查克拉。</p></div>
 <div class="tb-choice" data-choice-level="第三層" data-trait="至尊煉體"></div>
@@ -226,13 +242,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+3、耐力+3（修行加值）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="百毒不侵" data-level="第四層">
+<div class="tb" id="f-1-10" data-trait="百毒不侵" data-level="第四層">
 <div class="tb-name">百毒不侵<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你從此免疫功法支線等級的疾病和毒素效果，以及詛咒效果。</p></div>
 <div class="tb-choice" data-choice-level="第四層" data-trait="百毒不侵"></div>
 
 </div>
-<div class="tb" data-trait="至尊煉體" data-level="第四層">
+<div class="tb" id="f-1-11" data-trait="至尊煉體" data-level="第四層">
 <div class="tb-name">至尊煉體<span class="rank">負特性</span></div>
 <div class="tb-text"><p>體修不兼容改造位和瞳術位，這表現爲體修在每層額外獲得一個特性，在第九層獲得2個特性。並且體修不兼容沒有生理屬性作爲關鍵屬性的能量池。除此之外，體修還不兼容查克拉。</p></div>
 <div class="tb-choice" data-choice-level="第四層" data-trait="至尊煉體"></div>
@@ -247,13 +263,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓B級神通</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="無雙肉身" data-level="第五層">
+<div class="tb" id="f-1-12" data-trait="無雙肉身" data-level="第五層">
 <div class="tb-name">無雙肉身<span class="rank">四特性</span></div>
 <div class="tb-text"><p>凡體肉身臻至圓滿，堅不可摧，滴血如水銀。你每有1點傳奇耐力，你就獲得1點DR/精金，並且你每有1點傳奇力量，你在以力量進行攻擊檢定時就提升1點破甲。</p></div>
 <div class="tb-choice" data-choice-level="第五層" data-trait="無雙肉身"></div>
 
 </div>
-<div class="tb" data-trait="至尊煉體" data-level="第五層">
+<div class="tb" id="f-1-13" data-trait="至尊煉體" data-level="第五層">
 <div class="tb-name">至尊煉體<span class="rank">負特性</span></div>
 <div class="tb-text"><p>體修不兼容改造位和瞳術位，這表現爲體修在每層額外獲得一個特性，在第九層獲得2個特性。並且體修不兼容沒有生理屬性作爲關鍵屬性的能量池。除此之外，體修還不兼容查克拉。</p></div>
 <div class="tb-choice" data-choice-level="第五層" data-trait="至尊煉體"></div>
@@ -268,19 +284,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+4、耐力+4（修行加值）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="無盡力量" data-level="第六層">
+<div class="tb" id="f-1-14" data-trait="無盡力量" data-level="第六層">
 <div class="tb-name">無盡力量<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你每有2點傳奇耐力，你的力量就提升1點，這是修行加值。每影片一次，你可以宣言釋放你所有的力量。如果你這麼做，那麼這個力量加值再額外提升修真層數*1點，持續傳奇耐力*1輪。在持續時間結束後，你失去無盡力量的額外力量加值，直到你進行了一次長休息後恢復。</p></div>
 <div class="tb-choice" data-choice-level="第六層" data-trait="無盡力量"></div>
 
 </div>
-<div class="tb" data-trait="先天生靈" data-level="第六層">
+<div class="tb" id="f-1-15" data-trait="先天生靈" data-level="第六層">
 <div class="tb-name">先天生靈</div>
 <div class="tb-text"><p>後天蛻先天，天地之間再無束縛。天劫？可笑！神罰！可笑！神鬼辟易，威能莫測（但還是不會飛）。你從先天-無雙肉身中得到的DR/精金變爲全傷害吸收。</p></div>
 <div class="tb-choice" data-choice-level="第六層" data-trait="先天生靈"></div>
 
 </div>
-<div class="tb" data-trait="至尊煉體" data-level="第六層">
+<div class="tb" id="f-1-16" data-trait="至尊煉體" data-level="第六層">
 <div class="tb-name">至尊煉體<span class="rank">負特性</span></div>
 <div class="tb-text"><p>體修不兼容改造位和瞳術位，這表現爲體修在每層額外獲得一個特性，在第九層獲得2個特性。並且體修不兼容沒有生理屬性作爲關鍵屬性的能量池。除此之外，體修還不兼容查克拉。</p></div>
 <div class="tb-choice" data-choice-level="第六層" data-trait="至尊煉體"></div>
@@ -295,19 +311,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓A級神通</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="不朽體" data-level="第七層">
+<div class="tb" id="f-1-17" data-trait="不朽體" data-level="第七層">
 <div class="tb-name">不朽體<span class="rank">三特性</span></div>
 <div class="tb-text"><p>肉身不朽，金剛不壞，滴血成海，吐氣如雷。你的肉身獲得耐力值*1點天生防禦，並且，如果一次攻擊造成的傷害小於你的天生防禦值*2，那麼針對本次傷害，你獲得傳奇耐力*1點的傷害忽略。由於你已不朽，你的三豁免檢定獲得體修層數/2個附加成功（向下取整）。</p></div>
 <div class="tb-choice" data-choice-level="第七層" data-trait="不朽體"></div>
 
 </div>
-<div class="tb" data-trait="不滅" data-level="第七層">
+<div class="tb" id="f-1-18" data-trait="不滅" data-level="第七層">
 <div class="tb-name">不滅</div>
 <div class="tb-text"><p>即使你死亡，你的肉身也不會朽壞，並且你的年齡被永遠固定在16-24歲中的任意一個年齡，選定後不可更改，這意味着你長生不老，也使得你免疫衰老，這是一個A級的免疫效果。</p></div>
 <div class="tb-choice" data-choice-level="第七層" data-trait="不滅"></div>
 
 </div>
-<div class="tb" data-trait="至尊煉體" data-level="第七層">
+<div class="tb" id="f-1-19" data-trait="至尊煉體" data-level="第七層">
 <div class="tb-name">至尊煉體<span class="rank">負特性</span></div>
 <div class="tb-text"><p>體修不兼容改造位和瞳術位，這表現爲體修在每層額外獲得一個特性，在第九層獲得2個特性。並且體修不兼容沒有生理屬性作爲關鍵屬性的能量池。除此之外，體修還不兼容查克拉。</p></div>
 <div class="tb-choice" data-choice-level="第七層" data-trait="至尊煉體"></div>
@@ -322,19 +338,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+6、耐力+6（修行加值）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="碎蒼穹" data-level="第八層">
+<div class="tb" id="f-1-20" data-trait="碎蒼穹" data-level="第八層">
 <div class="tb-name">碎蒼穹<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你擁有5點傳奇力量時，你的近戰攻擊獲得“地陷”效果。</p><p>地陷：大地崩塌，地表震裂，你在近戰攻擊命中時，半徑你的傳奇力量*1米內的敵人受到等同你本次攻擊成功數的物理衝擊傷害並被擊退受到傷害米，強韌豁免。</p><p>當你擁有10點傳奇力量時，你的近戰攻擊獲得“天崩”效果。</p><p>天崩：天空崩碎，極光乍現，由地陷帶來的傷害變爲力場嚴重傷害，並且強韌豁免時要承受相當於你力量值一半的無名減值。</p></div>
 <div class="tb-choice" data-choice-level="第八層" data-trait="碎蒼穹"></div>
 
 </div>
-<div class="tb" data-trait="先天極境" data-level="第八層">
+<div class="tb" id="f-1-21" data-trait="先天極境" data-level="第八層">
 <div class="tb-name">先天極境</div>
 <div class="tb-text"><p>你免疫環境帶來的負面效果。</p></div>
 <div class="tb-choice" data-choice-level="第八層" data-trait="先天極境"></div>
 
 </div>
-<div class="tb" data-trait="至尊煉體" data-level="第八層">
+<div class="tb" id="f-1-22" data-trait="至尊煉體" data-level="第八層">
 <div class="tb-name">至尊煉體<span class="rank">負特性</span></div>
 <div class="tb-text"><p>體修不兼容改造位和瞳術位，這表現爲體修在每層額外獲得一個特性，在第九層獲得2個特性。並且體修不兼容沒有生理屬性作爲關鍵屬性的能量池。除此之外，體修還不兼容查克拉。</p></div>
 <div class="tb-choice" data-choice-level="第八層" data-trait="至尊煉體"></div>
@@ -349,19 +365,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓S級神通</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="終極聖體" data-level="第九層">
+<div class="tb" id="f-1-23" data-trait="終極聖體" data-level="第九層">
 <div class="tb-name">終極聖體<span class="rank">三特性</span></div>
 <div class="tb-text"><p>天下無物可破！你受到的所有傷害下降一級，最低到衝擊，你由於耐力帶來的額外生命值翻三倍計算（原先傳奇耐力1提供1點額外生命，現在提供3點），並且你的肉身獲得等同傳奇耐力/點硬度，你獲得8點再生。</p></div>
 <div class="tb-choice" data-choice-level="第九層" data-trait="終極聖體"></div>
 
 </div>
-<div class="tb" data-trait="極境" data-level="第九層">
+<div class="tb" id="f-1-24" data-trait="極境" data-level="第九層">
 <div class="tb-name">極境<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的肉體以及天生武器全部獲得【神兵】特性。此時，你用XP提升屬性時消耗變爲原來的四分之一。</p></div>
 <div class="tb-choice" data-choice-level="第九層" data-trait="極境"></div>
 
 </div>
-<div class="tb" data-trait="至尊煉體" data-level="第九層">
+<div class="tb" id="f-1-25" data-trait="至尊煉體" data-level="第九層">
 <div class="tb-name">至尊煉體<span class="rank">雙負特性</span></div>
 <div class="tb-text"><p>體修不兼容改造位和瞳術位，這表現爲體修在每層額外獲得一個特性，在第九層獲得2個特性。並且體修不兼容沒有生理屬性作爲關鍵屬性的能量池。除此之外，體修還不兼容查克拉。</p></div>
 <div class="tb-choice" data-choice-level="第九層" data-trait="至尊煉體"></div>
@@ -371,80 +387,80 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s2" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>偷天弓<span class="rank">生成</span><span class="ref">p429–p440</span></h3><div class="ftext"><p>你手中出現一把黑石大弓和九隻箭，大弓體積等於你，箭適應大弓體積，屬性如下：</p><p>偷天弓</p><p>本質：魔幻本質</p><p>分類：長弓</p><p>武器基本屬性：武器傷害32L，【高速12】【破甲12】【破魔12】</p><p>武器特殊屬性：【認主】【神兵】【幽冥】【神聖】【威猛】【貫穿】【雙手】</p><p>偷天換日：本武器只能使用換日箭進行射擊，且召喚本武器後必須連射九箭，九箭射畢，弓毀。</p><p>蠻荒之力：偷天弓使用力量進行攻擊檢定。</p><p>換日箭：針對擁有“太陽”、“火”或者“光明生物”特性的血統，改造或其他類似效果持有者，偷天弓造成的傷害全部轉化爲不可避免的惡性傷害.</p><p>射日：本武器的基礎和最大射程爲你的感知*100米，無視攻擊目標的掩蔽防禦。</p><p>九星連珠：在召喚此弓後你必須立刻進行九次攻擊，這九次攻擊不視爲一次攻擊。</p><p>獨有：偷天弓只能以被該技能召喚的方式出現。</p></div></article>
-<article class="feature"><h3>換日箭<span class="rank">生成</span><span class="ref">p429、p437–p439</span></h3><div class="ftext"><p>你手中出現一把黑石大弓和九隻箭，大弓體積等於你，箭適應大弓體積，屬性如下：</p><p>換日箭：針對擁有“太陽”、“火”或者“光明生物”特性的血統，改造或其他類似效果持有者，偷天弓造成的傷害全部轉化爲不可避免的惡性傷害.</p><p>射日：本武器的基礎和最大射程爲你的感知*100米，無視攻擊目標的掩蔽防禦。</p><p>九星連珠：在召喚此弓後你必須立刻進行九次攻擊，這九次攻擊不視爲一次攻擊。</p></div></article>
-<article class="feature"><h3>三足金烏<span class="rank">生成</span><span class="ref">p215–p216</span></h3><div class="ftext"><p>研發：當你的修行等級提升至A級時，支付BB+2000進行研發。現在離的射程變爲感知*50米，接觸攻擊變爲A級，並獲得【貫穿】。同時獲得了一個額外的用法。你可以以一個標準動作製造神祕學附加成功+1只三足金烏，三足金烏沒有實體，飛行速度等於你耐力值*1米，最多存在10輪，你以自由動作可以對其下令攻擊敵人，三足金烏會自動衝向敵人並且爆炸，在半徑你耐力/5米內不分敵我的造成等同你傳奇耐力+武器傷害點火焰嚴重傷害，反射豁免，你進行耐力+神祕學檢定，每有1點成功數，則目標的反射豁免失去1DP。目標受到可疊加的等同傷害的燃燒點數，持續你傳奇風度*1輪。同樣來自金烏的的燃燒點數也可以疊加。</p><p>研發：當你的修行等級提升至S級，並已經凝結了真元力時，支付AA+4000進行研發。現在三足金烏的爆炸範圍變爲你的耐力*100米，傷害翻倍。該範圍將變爲一片火海，處於該爆炸空間內每輪受到等同於金烏傷害值的灼熱傷害和燃燒點數，不可豁免。並且此時目標在火焰嚴重傷害進行豁免時受到你耐力+神祕學檢定成功數的減值變爲直接減少成功數。若爆炸的空間包括地面，則地表會留下灼熱的火焰，變爲困難地形。</p></div></article>
+<article class="feature" id="a-2-0"><h3>偷天弓<span class="rank">生成</span><span class="ref">p429–p440</span></h3><div class="ftext"><p>你手中出現一把黑石大弓和九隻箭，大弓體積等於你，箭適應大弓體積，屬性如下：</p><p>偷天弓</p><p>本質：魔幻本質</p><p>分類：長弓</p><p>武器基本屬性：武器傷害32L，【高速12】【破甲12】【破魔12】</p><p>武器特殊屬性：【認主】【神兵】【幽冥】【神聖】【威猛】【貫穿】【雙手】</p><p>偷天換日：本武器只能使用換日箭進行射擊，且召喚本武器後必須連射九箭，九箭射畢，弓毀。</p><p>蠻荒之力：偷天弓使用力量進行攻擊檢定。</p><p>換日箭：針對擁有“太陽”、“火”或者“光明生物”特性的血統，改造或其他類似效果持有者，偷天弓造成的傷害全部轉化爲不可避免的惡性傷害.</p><p>射日：本武器的基礎和最大射程爲你的感知*100米，無視攻擊目標的掩蔽防禦。</p><p>九星連珠：在召喚此弓後你必須立刻進行九次攻擊，這九次攻擊不視爲一次攻擊。</p><p>獨有：偷天弓只能以被該技能召喚的方式出現。</p></div></article>
+<article class="feature" id="a-2-1"><h3>換日箭<span class="rank">生成</span><span class="ref">p429、p437–p439</span></h3><div class="ftext"><p>你手中出現一把黑石大弓和九隻箭，大弓體積等於你，箭適應大弓體積，屬性如下：</p><p>換日箭：針對擁有“太陽”、“火”或者“光明生物”特性的血統，改造或其他類似效果持有者，偷天弓造成的傷害全部轉化爲不可避免的惡性傷害.</p><p>射日：本武器的基礎和最大射程爲你的感知*100米，無視攻擊目標的掩蔽防禦。</p><p>九星連珠：在召喚此弓後你必須立刻進行九次攻擊，這九次攻擊不視爲一次攻擊。</p></div></article>
+<article class="feature" id="a-2-2"><h3>三足金烏<span class="rank">生成</span><span class="ref">p215–p216</span></h3><div class="ftext"><p>研發：當你的修行等級提升至A級時，支付BB+2000進行研發。現在離的射程變爲感知*50米，接觸攻擊變爲A級，並獲得【貫穿】。同時獲得了一個額外的用法。你可以以一個標準動作製造神祕學附加成功+1只三足金烏，三足金烏沒有實體，飛行速度等於你耐力值*1米，最多存在10輪，你以自由動作可以對其下令攻擊敵人，三足金烏會自動衝向敵人並且爆炸，在半徑你耐力/5米內不分敵我的造成等同你傳奇耐力+武器傷害點火焰嚴重傷害，反射豁免，你進行耐力+神祕學檢定，每有1點成功數，則目標的反射豁免失去1DP。目標受到可疊加的等同傷害的燃燒點數，持續你傳奇風度*1輪。同樣來自金烏的的燃燒點數也可以疊加。</p><p>研發：當你的修行等級提升至S級，並已經凝結了真元力時，支付AA+4000進行研發。現在三足金烏的爆炸範圍變爲你的耐力*100米，傷害翻倍。該範圍將變爲一片火海，處於該爆炸空間內每輪受到等同於金烏傷害值的灼熱傷害和燃燒點數，不可豁免。並且此時目標在火焰嚴重傷害進行豁免時受到你耐力+神祕學檢定成功數的減值變爲直接減少成功數。若爆炸的空間包括地面，則地表會留下灼熱的火焰，變爲困難地形。</p></div></article>
 </div></section>
 <section id="s3" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>基本拳腳<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>打好基礎用的功法，樸實無華。</p><div class="effect"><p>你的天生武器傷害提升1+功法等級/2點。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>定識<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>你無視8點高速的影響。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-2" data-branch="">
 <h4>吞元<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>你能通過進食來快速恢復身體的傷勢和疲憊的心，你能拆解食物的構造直接獲得元氣，以此修補身體.</p><div class="effect"><p>只要你吞喫了至少100分的丹藥，藥材或藥水，你都可以選擇不獲得其效果，而是將其拆解爲元氣。</p><p>你每吞食100分的丹藥，藥材或藥水時，你都可以恢復1點嚴重傷害，如果其沒有支線等級，則你只能恢復嚴重傷害。</p><p>當你吞食帶有支線等級的丹藥，藥材或藥水時，首先將每個D級支線換算爲1000分，之後計算其分數。</p><p>每吞食500分的丹藥，藥材或藥水時，你就可以恢復1點惡性傷害。</p><p>每吞食2000分的丹藥，藥材或藥水時，你就可以恢復1點屬性傷害。</p><p>劇情中的天材地寶由ST判定其價值。</p><p>你每次短休息或長休息之間最多以此法吞喫耐力*10體積的普通食物。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-3" data-branch="">
 <h4>打坐<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>當你進行一次長休息時，你的嚴重傷害將視爲衝擊傷害來恢復。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-4" data-branch="">
 <h4>壹式・震勁<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>無名的拳法壹式，似乎是流傳了很久的拳法，如果連續擊出的話連巨石也可以擊碎，使用者的拳法造詣越深厚，威力越足.</p><div class="effect"><p>你以力量進行一次近戰肉搏攻擊檢定，在本次檢定中，你獲得相當於你肉搏技能等級/點招式加值以及破甲。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-5" data-branch="">
 <h4>混沌體<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>你的眼瞳中浮現出五色十光，那是故鄉的呼喚，最深的眷戀，即使轉世百次也不會消逝的愛.</p><div class="effect"><p>你從以下相體中選擇兩個取得，選擇後不可更改。</p><p>乾天生</p><p>天子帝位：你的機運骰和基因鎖檢定結果+1。</p><p>坤地成</p><p>地隱暗勢：你的生命值上限增加體修層數/2點。</p><p>震雷劫</p><p>劫雷震雨：你的先攻增加4點。</p><p>巽風行</p><p>天行風影：你的基礎移動速度增加功法等級*3米。</p><p>離火歌</p><p>襝火長嘯：你每有1點傳奇力量，則你在以力量進行攻擊檢定時，你就獲得1點破魔。</p><p>坎水寒</p><p>寒鐵鑄心：你每有2點傳奇智力，你的（通用能量）的消耗就減少1點，不超過你的功法等級，最低到1。</p><p>兌澤陷</p><p>陷魂落魄：你造成的心智不良點數提升傳奇沉着*1點。</p><p>艮山千</p><p>千山不盡：你受到的心智不良點數降低傳奇決心*1點。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-6" data-branch="">
 <h4>乾<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點東方生理系能量，隨研發提升爲3/5/7/9點</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>單個目標</span><span><b>持續</b>立即</span></div>
 <p>八相決之一！你轟出至強的一拳。</p><div class="effect"><p>此招無法兼容其他任何招式或技藝，哪怕是動作不衝突也不行。同時也無法使用物品所帶來的能力，你使用天生武器進行一次近戰肉搏攻擊，在本次攻擊中，你獲得等同自身傳奇力量+傳奇感知/點能量加值。本次攻擊無法留手。</p><p>在使用乾的一輪內，你的“坤”無法起效，你也不能進行格擋，即使自動格擋也不行。</p><p>研發：當你的修行等級提升至C級時，支付DD+500進行研發。你在這次攻擊中額外等同於該技能提供的能量加值那麼多的傷害上限。</p><p>研發：當你的修行等級提升至B級時，支付CC+1000進行研發。本次攻擊若成功命中，則額外造成6點純能量嚴重傷害和6點神聖嚴重傷害。</p><p>研發：當你的修行等級提升至A級時，支付BB+2000進行研發。本次攻擊不再獲得自身傳奇力量+傳奇感知/點能量加值，而是改爲自身力量值或者感知值/點能量加值。同時本次攻擊無視目標防禦上的閃避加值。本次攻擊將會使目標的所有關鍵抵抗屬性含有生理屬性的不良點數清零，並額外對目標造成清空的不良點數/點純能量嚴重傷害。</p><p>研發：當你的修行等級提升至S級，並已經凝結了真元力時，支付AA+4000進行研發。在本次攻擊時，你無視目標的所有超凡神聖能力，並且對方的強化每有一個D級支線（D1，C3，B9，以此類推），你在本次攻擊就獲得1DP招式加值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-7" data-branch="">
 <h4>坤<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>八相決之二！乾天坤地，厚德載物.</p><div class="effect"><p>當你腳踏實地，確切的踩在地面上時，你獲得1點快速醫療。</p><p>研發：當你的修行等級提升至C級時，支付DD+500進行研發。當你腳踏實地時，在考慮擒抱，負重能力，基礎投擲距離時，視爲你的力量比實際上高6點，並且，只要你的雙腳不離開地面，你就在耐力*10米內獲得顫動感知能力。</p><p>研發：當你的修行等級提升至B級時，支付CC+1000進行研發。當你腳踏實地時，你就免疫擊倒，擊退，擊飛效果。並且在力量相關檢定上獲得傳奇耐力*1個附加成功。</p><p>研發：當你的修行等級提升至A級時，支付BB+2000進行研發。只要你腳踏實地，你就免疫即死，時間，因果律效果，這些都是A級的免疫能力。</p><p>研發：當你的修行等級提升至S級，並已經凝結了真元力時，支付AA+4000進行研發。坤的所有免疫提升爲S級，並且你現在就是大地本身，無需腳踏實地也能發動之前的效果。並且在力量相關檢定上獲得相當於耐力值/點無名加值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-8" data-branch="">
 <h4>震<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點東方生理系能量，隨研發提升爲3/5/7/9點</span><span><b>射程</b>耐力*10米</span><span><b>範圍</b>耐力*1米</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>八相決之三！你召喚一片雷雲，雷霆怒劈敵人。</p><div class="effect"><p>你在射程內召喚一片雷雲，大小爲範圍大小，然後立即以耐力+神祕學+武器傷害（震的研發等級*2L）對雷雲下方的一個敵人進行一次遠程攻擊，造成雷電嚴重傷害。</p><p>研發：當你的修行等級提升至C級時，支付DD+500進行研發。你召喚的雷雲可以最多呼喚出傳奇耐力/道雷霆攻擊別人，這些雷霆只能攻擊雷雲下方的目標，可以攻擊不同的目標，也可以攻擊同一個目標，在攻擊同一個目標時，視爲一次攻擊，但傷害上限額外提高震的研發等級*3點，並獲得【能量武器】【高速8】特性。</p><p>研發：當你的修行等級提升至B級時，支付CC+1000進行研發。雷雲進行的遠程攻擊變爲接觸攻擊，並且召喚雷雲的射程變爲耐力*50米，範圍變成耐力*10米。</p><p>研發：當你的修行等級提升至A級時，支付BB+2000進行研發。你現在可以選擇將喚出的雷雲劈下的雷霆改爲在落點的半徑你風度米內造成等同你耐力值的電擊傷害，目標反射豁免，你進行耐力+神祕學+武器傷害（震的研發等級*2L）檢定，成功數爲目標的反射減值，若多道雷霆劈中一人，則依舊多次攻擊。</p><p>研發：當你的修行等級提升至S級，並已經凝結了真元力時，支付AA+4000進行研發。現在雷雲的持續時間變爲一個場景。指揮雷雲只需一個自由動作，攻擊方式由你選擇。並且你主動召喚雷雲劈落雷霆的數量翻倍。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-9" data-branch="">
 <h4>坎<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點東方生理系能量，隨研發提升爲3/5/7/9點</span><span><b>射程</b>以自身爲中心</span><span><b>範圍</b>耐力*1米</span><span><b>目標</b>所有敵人</span><span><b>持續</b>見下</span></div>
 <p>八相決之四！冷啊。</p><div class="effect"><p>範圍內的氣溫下降至零下10攝氏度，且範圍內的敵人每輪都需要用強韌對抗你的耐力+神祕學檢定，受到差值的凍結點數，不疊加。你耐力+神祕學的成功數上限爲耐力+神祕學。</p><p>你需要每輪花費1點東方生理系能量以及移動動作維持這個能力，如果你取消使用這個能力，則氣溫會在一分鐘內回升至之前的狀態。</p><p>研發：當你的修行等級提升至C級時，支付DD+500進行研發。範圍擴大至耐力*5米，並且你在進行本技能的耐力+神祕學檢定時額外獲得傳奇風度*2點能量加值，同時上限獲得等額的提升。</p><p>研發：當你的修行等級提升至B級時，支付CC+1000進行研發。範圍擴大至耐力*20米，現在凍結點數可以疊加。並且維持本能力只需要迅捷動作了。</p><p>研發：當你的修行等級提升至A級時，支付BB+2000進行研發。你現在的範圍擴大至耐力*50米。並且目標每次獲得凍結點數時，還會獲得相當於獲得凍結點數/點寒冰嚴重傷害。當你維持坎時，在畫面效果上，天空中會出現一輪淡藍色的新月。</p><p>研發：當你的修行等級提升至S級，並已經凝結了真元力時，支付AA+4000進行研發。範圍擴大至耐力*100米.並且凍結點數每到達10的倍數時都會冰封一輪，你現在耐力+神祕學檢定獲得的成功數沒有上限。</p><p>如果你學習了S級的離，那麼冰凍點數和燃燒點數不會反制，也不會因爲溫度而使凍結點數降低。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-10" data-branch="">
 <h4>艮<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>你獲得了一個刻度，名爲“艮”，上限爲6。“艮”可以作爲臨時生命使用，在一次短休息後自動恢復至上限。</p><p>研發：當你的修行等級提升至C級時，支付DD+500進行研發。現在“艮”在每輪開始時都會恢復研發等級/點。</p><p>研發：當你的修行等級提升至B級時，支付CC+1000進行研發。現在“艮”的上限提升爲12點。並且，“艮”現在可以作爲武器使用，武器傷害等同於研發等級*1L，觸及等同於研發等級*1米，視爲巨錘，正常進行攻擊檢定。</p><p>研發：當你的修行等級提升至A級時，支付BB+2000進行研發。現在“艮”的上限提升爲24點。你獲得等同“艮”值的力場防禦，敵人能看到你身邊如同星辰一般環繞你的山巒虛影。</p><p>研發：當你的修行等級提升至S級，並已經凝結了真元力時，支付AA+4000進行研發。現在“艮”的上限提升爲48點。並且可以爲你耐力*10米周圍的友方如同臨時生命一般吸收傷害。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-11" data-branch="">
 <h4>巽<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點東方生理系能量，隨研發提升爲3/5/7/9點</span><span><b>射程</b>以自身爲中心</span><span><b>範圍</b>耐力*1米</span><span><b>目標</b>所有友方目標</span><span><b>持續</b>一個場景</span></div>
 <div class="effect"><p>提升範圍內友方基礎移動速度10米，並且獲得你傳奇耐力*1點偏斜防禦。針對友方的效果，友方離開範圍內時依然有效。</p><p>研發：當你的修行等級提升至C級時，支付DD+500進行研發。範圍提升爲耐力*5米，並且可以改變周遭的風相。你可以使風吹往特定方向、使用特定形式吹、增強或減弱風力，你改變後的風力形勢會持續到“巽”效果結束，或直到你再加以改變。你最多可以改變“巽”等級*1級的風力，最多至暴風，並且獲得的偏斜防禦改爲傳奇耐力*2點。</p><p>改變周遭風相的範圍爲使用本能力時的範圍，不會跟隨移動而改變。</p><p>研發：當你的修行等級提升至B級時，支付CC+1000進行研發。範圍提升爲耐力*10米，現在範圍內的友方在持續時間內獲得完美飛行能力，速度等於其基礎移動速度。</p><p>研發：當你的修行等級提升至A級時，支付BB+2000進行研發。現在你可以操控風力吹出龍捲風了，此時龍捲風的DC增加你“巽”等級*4點。你進行耐力+神祕學檢定，每有1點成功數則目標在與風力進行對抗時承受1DP無名減值。</p><p>研發：當你的修行等級提升至S級，並已經凝結了真元力時，支付AA+4000進行研發。範圍提升爲耐力*100米。現在在任何地方，即便在宇宙空間，風力也會出現。並且敵方在與風力進行對抗時會受到你耐力+神祕學檢定成功數的減值變爲直接減少成功數。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-12" data-branch="">
 <h4>離<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點東方生理系能量，隨研發提升爲3/5/7/9點</span><span><b>射程</b>感知*5米</span><span><b>範圍</b>無</span><span><b>目標</b>單個目標</span><span><b>持續</b>立即</span></div>
 <p>真男人以眼烤肉。</p><div class="effect"><p>你將目光彙集在一人身上，然後你進行一次耐力+神祕學+武器傷害（離研發等級*2L）的遠程攻擊檢定，造成火焰嚴重傷害。這次攻擊可以點燃可燃物，被該技能攻擊的生物如同被正午的太陽聚焦後直射一分鐘。</p><p>研發：當你的修行等級提升至C級時，支付DD+500進行研發。射程變爲感知*10米，獲得【能量武器】【高速8】【9加骰】特性。</p><p>研發：當你的修行等級提升至B級時，支付CC+1000進行研發。現在釋放離時，射程變爲感知*20米，可以以耐力+風度與目標意志進行對抗，若你成功，則可以無視其所有掩蔽加值進行攻擊。現在這個遠程攻擊變爲B級遠程接觸攻擊，命中後額外造成4點火焰嚴重傷害。</p><p>研發：當你的修行等級提升至A級時，支付BB+2000進行研發。現在離的射程變爲感知*50米，接觸攻擊變爲A級，並獲得【貫穿】。同時獲得了一個額外的用法。你可以以一個標準動作製造神祕學附加成功+1只三足金烏，三足金烏沒有實體，飛行速度等於你耐力值*1米，最多存在10輪，你以自由動作可以對其下令攻擊敵人，三足金烏會自動衝向敵人並且爆炸，在半徑你耐力/5米內不分敵我的造成等同你傳奇耐力+武器傷害點火焰嚴重傷害，反射豁免，你進行耐力+神祕學檢定，每有1點成功數，則目標的反射豁免失去1DP。目標受到可疊加的等同傷害的燃燒點數，持續你傳奇風度*1輪。同樣來自金烏的的燃燒點數也可以疊加。</p><p>研發：當你的修行等級提升至S級，並已經凝結了真元力時，支付AA+4000進行研發。現在三足金烏的爆炸範圍變爲你的耐力*100米，傷害翻倍。該範圍將變爲一片火海，處於該爆炸空間內每輪受到等同於金烏傷害值的灼熱傷害和燃燒點數，不可豁免。並且此時目標在火焰嚴重傷害進行豁免時受到你耐力+神祕學檢定成功數的減值變爲直接減少成功數。若爆炸的空間包括地面，則地表會留下灼熱的火焰，變爲困難地形。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-13" data-branch="">
 <h4>兌<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點東方生理系能量</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>半徑耐力值/米</span><span><b>目標</b>友方目標</span><span><b>持續</b>傳奇耐力*1輪</span></div>
 <div class="effect"><p>你召喚一片雨雲，並立刻降下雨滴。範圍內的友軍不會被雨滴打溼，而是會解除其身上的D級及以下的疾病和毒素，並在三豁免檢定上獲得你傳奇耐力*1點增強加值。</p><p>研發：當你的修行等級提升至C級時，支付DD+500進行研發。現在兌的雨雲大小變爲你耐力*5米，並且被雨淋中的友軍立即解除C級及以下的疾病，毒素與詛咒效果，並獲得1點快速醫療。</p><p>研發：當你的修行等級提升至B級時，支付CC+1000進行研發。現在兌可以解除B級及以下的疾病，毒素，詛咒，變形效果，快速醫療提升至2點。</p><p>研發：當你的修行等級提升至A級時，支付BB+2000進行研發。現在兌可以解除A級及以下的疾病，毒素，詛咒，變形，附身效果。並且每輪目標身上的每個心智係爲抵抗屬性的不良點數都減少相當於你傳奇耐力*1點，快速醫療提升至4點。</p><p>研發：當你的修行等級提升至S級，並已經凝結了真元力時，支付AA+4000進行研發。現在兌可以解除S級以下的疾病，毒素，詛咒，變形，附身，封印效果，並且每輪目標身上的每個不良點數都減少相當於你耐力值/3點，快速醫療改爲再生。</p></div>
@@ -452,23 +468,23 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-14" data-branch="">
 <h4>貳式・崩勁<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>觸及</span><span><b>範圍</b>單體</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>無名的拳法貳式，似乎是流傳了很久的拳法，擁有非常可怕的衝擊力.</p><div class="effect"><p>你以力量進行一次近戰肉搏攻擊檢定，在本次檢定中，你獲得等同你傳奇力量+傳奇耐力/點招式加值。</p><p>如果你上一次攻擊使用壹式・震勁，那麼你因爲貳式・崩勁而得到的加值增加肉搏等級/點。</p><p>如果這次攻擊造成了傷害，那麼你獲得如下加成：</p><p>如果你下一次攻擊仍然使用貳式・崩勁，且命中的目標爲同一個目標，那麼你通過本能力獲得的傳奇力量+傳奇耐力/點招式加值翻倍。</p></div>
 <p class="snote">前提：習得壹式・震勁，基本拳腳</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-15" data-branch="">
 <h4>神力無雙<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>X點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>生機勃勃醒神力，無雙神力震天穹！</p><div class="effect"><p>你支付相當於你傳奇耐力/點意志力，接下來，持續時間內，你所有的以力量進行的攻擊檢定獲得等額的附加成功。你每因此獲得1個附加成功，你以力量進行的攻擊檢定便額外獲得2點破甲。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-16" data-branch="">
 <h4>心念<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>感知*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>被動：你獲得等同敏感範圍的盲感</p><p>主動：你可以用神念凝聚成實體攻壓迫敏感範圍內的敵人。你對目標進行一次意志對抗，若你勝出，則目標受到差值的恐懼點數，可以疊加。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-17" data-branch="">
 <h4>混沌體・萬象<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>前思太陽日也，後思太陰月也，左存青龍，右存白虎，思頭戴朱雀，足履玄武此存想四神也。</p><div class="effect"><p>你從下列四個星宿護神中選擇一個獲得，選擇後不可更改.</p><p>北方凜冬太陰玄武：</p><p>你獲得等同傳奇耐力/2的全傷害忽略。</p><p>西方肅秋少陰白虎：</p><p>你造成的傷害中等同你傳奇力量*1的部分上升一級。</p><p>東方幼春少陽青龍：</p><p>你獲得等同傳奇沉着/2的再生</p><p>南方常夏太陽朱雀：</p><p>你的近戰攻擊可以將傷害全部轉爲火焰傷害，並且在近戰攻擊造成傷害時，額外造成等同武器傷害的燃燒點數，強韌豁免，每輪自動下降1點，不可疊加。</p></div>
@@ -477,32 +493,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-18" data-branch="">
 <h4>神通・逐日<span class="price">B+4000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>3點意志</span><span><b>射程</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>立即</span></div>
 <p>夸父與日逐走，入日；渴，欲得飲，飲於河、渭；河、渭不足，北飲大澤。未至，道渴而死。棄其杖，化爲鄧林。</p><div class="effect"><p>你進行一次移動，這次移動你可以跨越更遠的距離。在本次移動中，你只能使用陸行速度進行移動，本次移動中你的基礎移動速度增加30米，然後將基礎移動速度翻十三倍計算陸行速度。這在畫面效果上視爲你體積的提升導致的速度的提升。</p><p>你每使用這個神通一次，你就需要消耗3點意志，並且，你在24小時內若使用過這個能力，則你每再使用這個能力一次，你就受到10*（已使用次數）點不可避免的疲乏點數，這個疲乏點數只能通過長休息和飲水來減免，你可以無視體積喝下水，每喝下十噸水你就可以減免1點疲乏點數，每次至多喝下已有的疲乏點數*10噸水。</p><p>這個能力無法用於發動某些依靠速度發動的攻擊能力，如閃電俠，逐日是追逐太陽，不是射日。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-19" data-branch="">
 <h4>神通・擲山<span class="price">B+4000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點意志</span><span><b>射程</b>力量*50米</span><span><b>範圍</b>力量*10米</span><span><b>目標</b>射程內一點</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>你召喚出太古神山的虛影並將其高高舉起，然後用它碾碎不敬者.</p><p>首先，在畫面效果上，你召喚出了一座體積等同你力量值*1000的山峯虛影，這個山峯虛影可用於重投擲，並且在命中目標前都視爲幻覺。</p><p>之後，你以力量+運動（重武器投擲）進行一次遠程投擲攻擊檢定，然後在範圍內造成等同你力量值/2點物理嚴重傷害，目標反射豁免，你每有1點成功數，則範圍內的目標的反射檢定承受等額的減值。</p><p>擲山的傷害可以正常的影響靈體和虛體。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-20" data-branch="">
 <h4>神通・碎嶽<span class="price">B+4000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>3點意志</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>連太古的神山都能一擊破碎，有天崩地裂之威.</p><div class="effect"><p>你瞬間衝鋒至目標面前，然後進行一次近戰攻擊接觸檢定，本次攻擊獲得等同你力量的高速，如果命中，那麼你能夠將全部的力量傾斜至目標身上。</p><p>你的拳勁和氣勁在目標的體內完全爆發，本次攻擊不造成傷害，而是直接造成等同你（傳奇力量+傳奇耐力）*2的嚴重物理傷害。你在肉搏上每有1個附加成功，這個傷害就可以額外爆發一次，每次爆發的傷害分開計算傷害減免/吸收/忽略/抵消。</p><p>對載具/物體/山體/建築而言，碎嶽可以無視打擊點，直接對整個物體造成傷害，並且造成的傷害提升五倍。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-21" data-branch="">
 <h4>神通・虎嘯/龍吟/鳳鳴<span class="price">B+4000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點意志</span><span><b>射程</b>無</span><span><b>範圍</b>以自己爲中心，半徑耐力*10米的圓</span><span><b>目標</b>範圍內所有敵人</span><span><b>持續</b>立即</span></div>
 <p>平地驚雷，怒嘯神威，一吼山河碎.</p><div class="effect"><p>你選擇一種嘯音，選定後不可更改.</p><p>首先你對範圍內所有敵人造成等同你力量值的嚴重聲波傷害，強韌豁免，但你每有一點傳奇力量，目標的成功數就減少1，並且，根據你選擇的嘯音不同而獲得不同的效果：</p><p>虎嘯：如果目標受到了傷害，則先被擊退傷害*1米，如果撞上障礙物則受到等同剩餘移動米數的嚴重傷害，然後目標進行一次意志豁免，若成功數低於最終傷害，則驚懼一輪。</p><p>龍吟：目標進行一次意志豁免，DC爲你的耐力/風度取低，若失敗，則震懾2輪。</p><p>鳳鳴：如果目標受到了傷害，則其攻擊檢定和防禦受到等同傷害一半的無名減值，不可疊加，持續一個場景。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-22" data-branch="">
 <h4>叄式・碎勁<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點意志</span><span><b>射程</b>近戰</span><span><b>範圍</b>單體</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>無名的拳法叄式，似乎是流傳了很久的拳法，專精於【破】【碎】的拳法，已達神通之境.</p><div class="effect"><p>你以力量進行一次近戰肉搏攻擊檢定，你獲得等同你傳奇力量+傳奇耐力+肉搏等級的招式加值和等額的破甲，若你的破甲仍有剩餘，那麼剩餘的每點破甲額外造成1點不可豁免的肢體妨礙點數和眩暈點數。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-23" data-branch="">
 <h4>混沌體・歸元<span class="price">B+2000</span></h4>
 <p>天地之襲精爲陰陽，陰陽之專精爲四時，四時之散精力萬物。積陽之熱氣生火，火氣之精者爲日；積陰之寒氣爲水，水氣之精者爲月。</p><div class="effect"><p>被動：當你受到任意傷害時消耗3點意志力，獲得等同受到傷害/點任意通用能量，最多不超過15點，並且已有的再生/快速醫療提升2點，持續1輪。</p><p>主動：附加在一次任意攻擊中，你可以消耗3點意志，使這次攻擊的傷害類型任意轉化爲以下傷害類型：火焰，寒冰，雷電，音波，神聖，褻瀆，腐蝕和光能。</p><p>本次傷害同時具有轉換前和轉換後的傷害類型，視爲混合傷害.（例如造成電擊/聲波混合傷害，神聖/褻瀆混合傷害，寒冷/火焰混合傷害）。</p></div>
 <p class="snote">前提：習得混沌體・萬象</p>
@@ -510,28 +526,28 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-24" data-branch="">
 <h4>輪迴千疊浪<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>尋常攻殺法門乃是真氣破體成型凝實質有去無回，混元道人獨創連環攻殺道法，輪迴千疊浪，或稱混元百連環，在體內形成數個小周天，真氣一出連環疊加往復循環，一道勁力可轟出百倍力道，但是對經脈的損害也不容小覷，使用過多甚至會損及根基.</p><div class="effect"><p>你每有1點傳奇耐力即可鑄造一個微型周天。</p><p>當你有一個微型周天時，且你使用能量推動的技能造成了傷害，這時你可以額外消耗1點能量，並對自己造成1點不可避免的衝擊傷害，使這次攻擊額外造成等同你傳奇力量/點同類型傷害，這被稱爲一疊。</p><p>當你有兩個微型周天時，且你使用能量推動的技能造成了傷害，這時你可以額外消耗2點能量，並對自己造成2點不可避免的衝擊傷害，使這次攻擊額外造成等同你傳奇力量*2的同類型傷害，這被稱爲二疊。</p><p>當你有三個微型周天時，且你使用能量推動的技能造成了傷害，這時你可以額外消耗3點能量，並對自己造成3*2點不可避免的衝擊傷害，使這次攻擊額外造成等同你傳奇力量*3點的同類型傷害，這被稱爲三疊。</p><p>以此類推，但可以使用之前的效果。</p><p>每疊的傷害分開計算傷害減免/吸收/忽略/抵消。</p><p>計算公式：</p><p>支付N點能量，對自己造成N*（N-1）點不可避免的衝擊傷害，額外造成（傳奇力量）*N點同類型傷害。</p><p>如果使用輪迴千疊浪，從三疊開始對自己造成的傷害變爲嚴重，五疊開始變爲惡性，並且從六疊開始每疊一次都會使自己受到的傷害翻倍。</p><p>如果生命值被惡性傷害填滿了四分之三及以上，那便無法使用輪迴千疊浪。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-25" data-branch="">
 <h4>肆式・滅勁<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>無名的拳法肆式，似乎是流傳了很久的拳法，擁有大破滅意志的恐怖拳法，單從殺傷力而言甚至不弱於劍道神通.</p><div class="effect"><p>你以力量進行一次近戰肉搏攻擊檢定，在本次檢定中，你獲得等同你（傳奇力量+傳奇耐力）*2+肉搏等級的招式加值和等額的破甲，並且忽視目標不超過你力量值*1點非天生防禦，盔甲防禦與盾牌防禦外的任意防禦和以及傳奇力量/點傷害吸收和類似能力，若你的破甲仍有剩餘，那麼剩餘的每點破甲額外造成1點不可豁免的惡性物理傷害，流血和眩暈點數，不可豁免，可以疊加。</p></div>
 <p class="snote">前提：習得壹式・震勁，貳式・崩勁，叄式・碎勁，至少三個B級武學技能或稱號，且力量，耐力皆達到26</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-26" data-branch="">
 <h4>神通・通天徹地<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>7點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景，自由動作消解</span></div>
 <p>徹地體，通天身，百千世，不滅魂.</p><div class="effect"><p>通天：你的體積增加24點。</p><p>徹地：在你進入通天徹地狀態時，你獲得等同自身體積值的臨時生命，持續到通天徹地狀態結束，並且你每有8點體積，你的力量值就提升1點，這是修行加值。不會帶來體積調整的體積不會使你獲得徹地的效果。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-27" data-branch="">
 <h4>神通・百臂<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>7點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景，自由動作消解</span></div>
 <p>你的肩膀會延伸出層層疊疊的手臂。</p><div class="effect"><p>持續時間內：你獲得等同耐力值的基礎防禦，不會受到多次攻擊減值，防禦上的附加不會被消耗，並且總是視爲已經肉搏格擋和全力防禦，並且你在以力量進行的攻擊檢定上獲得等同耐力值的增強加值，且每輪獲得一個額外的標準動作，這個標準動作只能用於上肢相關動作。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-28" data-branch="">
 <h4>一念花開<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>7點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自己</span><span><b>持續</b>一場景</span></div>
 <p>“原本她是要死的，作爲我成爲永恆的祭品，她死了，天道就失去了最後翻盤的希望，你也不會出現.”</p><p>“但她！忤逆了我的意志！只爲了讓她的孩子，能夠睜開一瞬的眼！”</p><p>“你因此而活...你因她而活，也將因我而死...”</p><p>“就算你今日入造化境又如何！你的小星海根本無法承擔完整的天道，你今日便要同她一起去死啊！！！”</p><div class="effect"><p>被動：只要你願意，你的行動都可以表現爲天崩地裂，星河倒懸等天地異像，在他人看來，你也許是摘了一片花葉，便壓塌了半片山河，也許是流了一滴淚，就崩碎了整片天空。</p><p>你的近戰肉搏攻擊無需肢體動作（但仍需照常支付動作）並且可以直接攻擊敏感感知範圍內的目標，但是這不會影響你的觸及（雖然你可以如此做發動近戰攻擊）。</p><p>主動：在使用不同的異像時，你獲得不同的加成，開啓/切換異像是一個整輪動作，異像之間不可疊加，持續一個場景，新的異像會取代舊的。</p><p>千秋鼎：你的攻擊若成功造成傷害，則對目標額外造成等同你感知值的精神束縛和魅惑點數，可疊加，不可豁免。</p><p>萬古鍾：你的攻擊若成功造成傷害，則對目標額外造成等同你力量值的聲波嚴重傷害和耳鳴點數，可疊加，不可豁免。</p><p>軒轅劍：你的攻擊對非人生物造成傷害時額外造成等同你風度值的神聖嚴重傷害和恐懼點數，可疊加，不可豁免.</p><p>陰陽魚：你獲得等同你耐力值的力場防禦，你的防禦額外獲得傳奇耐力點附加成功，由此能力獲得的防禦附加成功不會被消耗。</p><p>洞天尺：每輪額外獲得一個整輪動作，基礎移動視爲傳送，範圍爲你的移動範圍內。</p><p>彼岸花：敏感範圍內的友方單位每輪獲得等同你傳奇操控/點治療點數，可以1:1的回覆衝擊或嚴重傷害，2:1的恢復惡性傷害或不良點數。</p><p>金烏樹：增加等同你決心值的天生防禦和等同你傳奇決心/點的全傷害吸收。你的三豁免檢定獲得相當於你傳奇耐力/點附加成功。</p><p>暗天淵：你的攻擊若成功造成傷害，則對目標造成等同你智力值的目盲點數和恐懼點數，可疊加，不可豁免。</p><p>幻星海：選擇一個範圍內的敵人，他的防禦和心智系屬性檢定受到等同你沉着值的無名減值，持續一個場景，同一場景你只能選擇一個目標。</p></div>
@@ -539,18 +555,18 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">S</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-29" data-branch="">
 <h4>神通・射日<span class="price">S+8000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5意志</span><span><b>射程</b>見下</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>你拉開如同黑石鑄造的大弓，連挽九次，樸實無華的黑色光輝刺破天際，和那金色層疊的光.</p><div class="effect"><p>你手中出現一把黑石大弓和九隻箭，大弓體積等於你，箭適應大弓體積，屬性如下：</p></div>
 <p class="snote">規格見附屬「偷天弓」「換日箭」。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-30" data-branch="">
 <h4>神通・摘星手<span class="price">S+8000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>手握日月摘星辰，世間無我這般人。</p><div class="effect"><p>你以天生武器進行的攻擊，只要你能夠看到或感知到目標（需求效果線），就可以無視距離直接進行近戰攻擊或擒抱檢定，當你以手進行攻擊或擒抱檢定時，你可以將其變爲範圍攻擊/擒抱，最大半徑爲你的（體積+力量值）/米，表現爲一隻巨大無比的手從天而降，一把拍平/錘爆/攥住所有敵人。這種情況下，你與目標視爲處於遠程擒抱的狀態下。</p><p>作爲範圍攻擊時，若對目標造成傷害，則其中等同於你武器傷害的部分轉化爲惡性傷害。</p><p>判斷擒抱體積時，你的摘星手的體積爲（你的體積+力量值）點，並且在計算防禦時取你自身的防禦。</p><p>你可以使用摘星手進行一些其他動作，如同使用你自身的手一般。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-31" data-branch="">
 <h4>伍式・殺勁<span class="price">S+16000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>30點意志力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>無名的拳法伍式，似乎是流傳了很久的拳法，如果擊出的話，似乎沒有什麼可以抵擋，乃是至殺之拳，達到了【道】的境界.</p><div class="effect"><p>你以力量進行一次近戰肉搏攻擊檢定，本次攻擊造成惡性力場傷害，你每學會的一個A級及以上的武學技能（包括體修技能樹中的神通）都會使你獲得8點完美加值和8點傷害上限，並獲得等同你（傳奇力量+傳奇耐力）*2+肉搏技能等級的招式加值和等額的傷害上限。</p><p>這次攻擊的骰子自動取10，這不會帶來加骰。</p><p>如果這次攻擊確實命中，那麼目標還會受到相當於目標在受到本次攻擊之前等同其非完好生命值的不可避免的惡性物理傷害。</p><p>針對本次攻擊造成的所有傷害，目標的物理免疫能力暫時無法生效（全傷害吸收等有效），在這之後，目標永久損失等同你傳奇力量的體積，如果因此體積降低到0，則立即死亡且無法復活，這在畫面上表現爲目標連同周圍的虛空都被你一拳轟成徹底的無。</p></div>

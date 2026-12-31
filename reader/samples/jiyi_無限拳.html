@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>無限拳</h1>
@@ -133,35 +149,35 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>無限拳<span class="price">D+500</span></h4>
 <p>“這呼之欲出的心跳……手牽手，心連心，高漲的鼓動……將這心意傳達至蒼穹吧！無限拳！！”</p><p>支付 1 點任意能量，你可以進行一次正常的肉搏近戰攻擊，你在使用天武進行攻擊時額外 +1L 傷害。</p><p>你可以每額外支付1點能量使傷害上限增加 1 點，上限是你的耐力。</p><p>你可以每額外支付 1 點能量，使你的射程增加 10 米，上限是你的決心。</p>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-1" data-branch="">
 <h4>C 級無限拳<span class="price">C+1500</span></h4>
 <p>在 D 級的基礎上，你在使用天武進行攻擊時額外 +2L 傷害，你的肉搏技能變爲 9 加骰，。如果已有則檢定獲得 1 自動成功。</p><p>你可以每額外支付2點能量就可以使天生武器傷害增加 1L ，上限爲你的耐力。</p><p>你可以每額外支付 2 點能量，你可以再進行進行一次攻擊，但是目標必須是同一個人，這多次攻擊具備完全一樣的技巧與性質（也就是說支付一次增加傷害的能量， 2 次皆可生效），這多次攻擊視爲同一次攻擊，同時每增加一次攻擊，則所有攻擊受到 -5DP 減值。</p>
 </article>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-2" data-branch="">
 <h4>B 級無限拳<span class="price">B+4000</span></h4>
 <p>在 C 級的基礎上，你在使用天武進行攻擊時額外 +2L 傷害。</p><p>你現在天生武器可以造成鈍擊 / 穿刺 / 揮砍傷害。</p><p>此時你額外支付的能力提升的射程變爲觸及。</p><p>你可以每額外支付 1 點能量，使你獲得 2 點破甲，上限是你的力量。</p><p>你可以每額外支付 1 點能量，使你獲得 2 點高速，上限是你的敏捷。</p><p>你可以每額外支付 1 點能量，使你獲得 2 點破魔，上限是你的風度。</p>
 </article>
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-3" data-branch="">
 <h4>A 級無限拳<span class="price">A+8000</span></h4>
 <p>此時你在肉搏攻擊檢定上，你可以自由選擇另外一個屬性，將該屬性作爲無名加值加到你的攻擊檢定中。</p><p>你可以每額外支付 3 點能量，使本次檢定 +1 附加成功，上限是你的感知值。</p><p>進行先攻檢定時纔可發動，你可以每額外支付 1 點能量，使你的先攻檢定 +1 ，上限是你的沉着值。</p><p>你可以每額外支付 1 點能量，則可以以目標爲中心範圍 1 米造成範圍傷害（傷害爲你的近戰肉搏攻擊檢定），範圍內所有生物進行反射豁免。</p>
 </article>
 </div>
 <div class="skill-lv">S</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-4" data-branch="">
 <h4>真・無限拳<span class="price">S+12000</span></h4>
 <p>“這呼之欲出的心跳……手牽手，心連心，高漲的鼓動……將這心意傳達至蒼穹吧！無限拳！！”</p><p>支付 9 點能量，你可以做出一次近戰肉搏攻擊，但是這被視爲進行距離無限大。當然前提是你必須知道對手的位置。</p><p>並且本次攻擊無視對手防禦上的任何掩蔽加和環境加值。使用該技巧時，不能使用 C 級的連擊效果。</p><p>你每額外支付 5 點能量，你可以額外再攻擊一個目標。</p>
 </article>

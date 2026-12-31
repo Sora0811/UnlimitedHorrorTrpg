@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>人彘</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>人彘乃是一種刑罰，就是把四肢剁掉，挖出眼睛，用銅注入耳朵，使其失聰（燻聾），用喑藥灌進喉嚨，割去舌頭，破壞聲帶，使其</p><p>不能言語，遭受此等酷刑之人，卻不得一死，日夜怨恨之下化爲了妖怪，同樣這種妖怪也可以在術士或陰陽師的主動操作下被人工製造</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">原典</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D級：初生的妖怪</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：妖力</span><span class="mark attr">屬性：沉着+2、決心+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="黑暗生物" data-level="D">
+<div class="tb" id="f-1-0" data-trait="黑暗生物" data-level="D">
 <div class="tb-name">黑暗生物<span class="rank">負特性</span></div>
 <div class="tb-text"><p>你變爲黑暗生物</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="黑暗生物"></div>
 
 </div>
-<div class="tb" data-trait="人彘軀體" data-level="D">
+<div class="tb" id="f-1-1" data-trait="人彘軀體" data-level="D">
 <div class="tb-name">人彘軀體<span class="rank">七 正四負</span></div>
 <div class="tb-text"><p>你的體積降低爲1，並且失去除去頭部以外的所有肢體，並且無法以任何方式再生這些軀體，這也意味着你失去除了頭部（如頭盔，眼鏡等）和頸部（如項鍊等）以外的所有裝備位。</p><p>你也無法使用對應軀體的義肢，若強行使用，則義肢不會產生任何效果。</p><p>你的生命值不再與耐力和體積掛鉤而改爲沉着+決心，並且傳奇耐力不再爲你帶來額外的生命值，你可以用決心代替力量或者敏捷之一進行攻擊檢定，你必須在購買該血統時選擇，在劇情效果上視爲你用心靈的力量取代肉體進行施法或揮舞武器，這意味你可以進行帶有肢體和姿勢要素的動作，同樣，若當你處於類似擒抱等正常情況下無法使用肢體的動作時，你也無法施展對應動作。</p><p>這不會改變你的負重，計算重量時如常根據力量進行判斷。</p><p>你失去陸地移動能力，獲得機動性爲笨拙的飛行能力，速度等同於你的意志值/米。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="人彘軀體"></div>
 
 </div>
-<div class="tb" data-trait="妖魔技能" data-level="D">
+<div class="tb" id="f-1-2" data-trait="妖魔技能" data-level="D">
 <div class="tb-name">妖魔技能</div>
 <div class="tb-text"><p>你現在可以使用和學習相當於血統等級的妖力通用技能。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="妖魔技能"></div>
@@ -165,7 +181,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：沉着+3、決心+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="萬物唯心" data-level="C">
+<div class="tb" id="f-1-3" data-trait="萬物唯心" data-level="C">
 <div class="tb-name">萬物唯心<span class="rank">三特性</span></div>
 <div class="tb-text"><p>由於你只剩下頭部，所以你的一切力量也由你的怨恨的意志而誕生，你根據你D級的選擇，現在你可以用決心代替力量或者敏捷決定傷害上限。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="萬物唯心"></div>
@@ -181,13 +197,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：感知+3、沉着+4、決心+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="倘若我心中有恨" data-level="B">
+<div class="tb" id="f-1-4" data-trait="倘若我心中有恨" data-level="B">
 <div class="tb-name">倘若我心中有恨<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你釋放一個低於你血統等級的魔幻本質能力時你可以爲它添加【詛咒】的關鍵詞，此時這個能力將不再受效果線到的限制，但是依然受到視野線以及其他的限制（如射程等）。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="倘若我心中有恨"></div>
 
 </div>
-<div class="tb" data-trait="心即爲力" data-level="B">
+<div class="tb" id="f-1-5" data-trait="心即爲力" data-level="B">
 <div class="tb-name">心即爲力<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以將你的傳奇決心和傳奇沉着之和作爲褻瀆DP加值，加在全部檢定以及防禦上。並且，此時你的心靈已經足夠強大，你施展帶有肢體和姿勢要素的動作時，取消這些要素，這意味着當你處於類似擒抱等正常情況下無法使用肢體的動作時，你可以如常使用這些能力。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="心即爲力"></div>
@@ -203,19 +219,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：沉着+6、決心+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="極致恐懼" data-level="A">
+<div class="tb" id="f-1-6" data-trait="極致恐懼" data-level="A">
 <div class="tb-name">極致恐懼</div>
 <div class="tb-text"><p>一下兩下，我的恐怖如影隨形，當你的攻擊命中敵人，敵人將承受等同於你傳奇決心與傳奇沉着之和的恐懼點數，不可豁免，可以疊加，若目標因此陷入驚懼，你在用怨靈空間進行傳送時可以無視距離傳送至他的身邊。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="極致恐懼"></div>
 
 </div>
-<div class="tb" data-trait="怨靈空間" data-level="A">
+<div class="tb" id="f-1-7" data-trait="怨靈空間" data-level="A">
 <div class="tb-name">怨靈空間</div>
 <div class="tb-text"><p>故事裏的怨靈都會瞬間出現在受害者的背後，而你也一樣，你的移動變爲瞬移。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="怨靈空間"></div>
 
 </div>
-<div class="tb" data-trait="大羅" data-level="A">
+<div class="tb" id="f-1-8" data-trait="大羅" data-level="A">
 <div class="tb-name">大羅<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的怨恨與飢渴讓你將自己吞噬，你可以用反射動作將自己吞噬，進入一個介於存在與不存在的空間，在該空間內你無法影響任何存在也沒有任何存在可以影響你，但你可以在該空間內觀察現實世界，如果你在這個空間內移動這個空間與現實的交匯點也會隨之移動，這可以讓你觀察不同的地點，你的觀察能力如同你在現實世界的觀察能力一樣，如果你的觀察能力會導致與現實世界產生互動（如產生對抗）則在接觸到目標時立即失效，即表現爲你的觀察產生裏一塊空白，如果你想要回歸現實世界，你需要花費一個整輪動作，且下一輪無法進行任何行動。</p><p>這是一個A級空間能力，任何有能力影響空間的效果都可以影響到你。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="大羅"></div>

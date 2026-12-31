@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>原力女巫_暗夜姐妹</h1>
@@ -131,7 +147,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">附屬</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>在任何形式的原力感知上，女巫都視爲黑暗原力的使用者，但原力女巫的原力並不會轉化爲黑暗原力。</p><p>如果絕地武士成爲原力女巫，或原力女巫成爲絕地武士，則同時視爲光明原力和黑暗原力的使用者，可以同時學習光明原力和黑暗原力的招式。</p><p>必須是女性才能成爲原力女巫，並且每個輪迴小隊只能有 1 名原力女巫。</p></div></section>
-<section id="s1" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">教員</span>
@@ -139,19 +155,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：原力（原文 p10）</span><span class="mark tree">技能樹：開啓絕地武士一層技能樹（原文 p12）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="原力激化" data-level="D">
+<div class="tb" id="f-2-0" data-trait="原力激化" data-level="D">
 <div class="tb-name">原力激化</div>
 <div class="tb-text"><p>當你目前承受的與情緒異常相關的不良狀態點數高於或等於你的決心或沉着值取低者的一半，你在施展法術時便會自動增幅等同於本稱號等級 *1 次，但這會計入增幅上限，也無法增幅你目前尚未能進行增幅的法術。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="原力激化"></div>
 
 </div>
-<div class="tb" data-trait="原力法師" data-level="D">
+<div class="tb" id="f-2-1" data-trait="原力法師" data-level="D">
 <div class="tb-name">原力法師<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得魔力能量池，並且獲得學習和購買通用法術的權利，並獲得等同於本稱號等級的施法者等級。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="原力法師"></div>
 
 </div>
-<div class="tb" data-trait="達索米爾鍊金術" data-level="D">
+<div class="tb" id="f-2-2" data-trait="達索米爾鍊金術" data-level="D">
 <div class="tb-name">達索米爾鍊金術</div>
 <div class="tb-text"><p>你自動獲得手藝 - 鍊金術子技能，並且 你在進行手藝 - 鍊金術技能相關檢定時獲得等同於本稱號等級/DP修行加值 。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="達索米爾鍊金術"></div>
@@ -167,13 +183,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓絕地武士二層技能樹（原文 p19）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="煉製生命之水" data-level="C">
+<div class="tb" id="f-2-3" data-trait="煉製生命之水" data-level="C">
 <div class="tb-name">煉製生命之水<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得煉製生命之水的能力。同時，你的手藝-鍊金術技能相關檢定獲得9加骰。</p><p>要煉製生命之水，你需要先施展一個你已掌握的，不超過本稱號等級的通用法術，該法術不會產生任何效果，也無法進行增幅，它會被儲存在你體內，之後你需要在施展該法術之後的 8 小時內收集等同於該法術支線等級（ D1S5 ，雙支線視作單支線） *1 份源自達索米爾的原材料，該材料每份需要花費 50 分在主神空間購買，但如果 PC 進入的影片背景合適， ST 也可以允許 PC 在影片世界中自行獲取該材料，你支付等同於該法術能耗的原力並花費 1 個小時與等同於該法術支線等級 *1 份材料，進行一次 DC 等同於該法術支線等級 *3 的感知 + 手藝 - 鍊金術檢定，若中途被打斷則該次檢定自動失敗，已支付的原力和材料不會返還，你儲存在體內的法術也會自動消散，若檢定通過，則你儲存在體內法術會被消耗並煉製爲一瓶生命之水，在你消耗掉儲存於體內的法術前，你無法往體內儲存更多的法術，你每天只能製造不超過本稱號等級 *1 瓶生命之水，生命之水具體屬性如下：</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="煉製生命之水"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 原力法師" data-level="C">
+<div class="tb" id="f-2-4" data-trait="提升 - 原力法師" data-level="C">
 <div class="tb-name">提升 - 原力法師<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>位於本稱號的施法者職能體系下的法術及其產生的效果皆視作特異本質而非魔幻本質。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升 - 原力法師"></div>
@@ -189,13 +205,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓絕地武士三層技能樹（原文 p33）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 原力學習" data-level="B">
+<div class="tb" id="f-2-5" data-trait="提升 - 原力學習" data-level="B">
 <div class="tb-name">提升 - 原力學習<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你目前承受的與情緒異常相關的不良狀態點數高於或等於你的決心或沉着值取高者時，由“原力激化”特性帶來的自動增幅將不會計入增幅上限。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升 - 原力學習"></div>
 
 </div>
-<div class="tb" data-trait="達索米爾鍊金術" data-level="B">
+<div class="tb" id="f-2-6" data-trait="達索米爾鍊金術" data-level="B">
 <div class="tb-name">達索米爾鍊金術<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>本特性效果等同於“ A 級法術恆定術”，但特殊的是你只能選擇一個你掌握的 B 級或以下的法術，之後需要花費 1 天並支付等同於該法術支線等級（ D1C3B5 ） *4 點 XP 才能將其恆定在一個自願的單位身上，若中途被打斷則照常消耗 XP ，該單位可以花費自由動作永久解除恆定在其身上的法術，之後除非該生物身上以此法恆定的法術被永久解除，否則你無法再使用本特性，除此之外皆與 A 級法術恆定術相同。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="達索米爾鍊金術"></div>
@@ -206,7 +222,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s3" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>生命之水<span class="rank">生成</span><span class="ref">p24–p29</span></h3><div class="ftext"><p>本質：特異本質</p><p>分類：藥水，消耗品</p><p>體積： 1</p><p>描述：無</p><p>法術封存：該生命之水中封存着你製造時所選擇的法術，使用者可以如同親自施展該法術一般使用該生命之水，但使用者無須支付施展該法術所需的能耗。</p><p>保質期：生命之水最多隻能保持儲存在內的法術的支線等級（ D1S5 ，雙支線視作單支線） *24 小時。</p></div></article>
+<article class="feature" id="a-3-0"><h3>生命之水<span class="rank">生成</span><span class="ref">p24–p29</span></h3><div class="ftext"><p>本質：特異本質</p><p>分類：藥水，消耗品</p><p>體積： 1</p><p>描述：無</p><p>法術封存：該生命之水中封存着你製造時所選擇的法術，使用者可以如同親自施展該法術一般使用該生命之水，但使用者無須支付施展該法術所需的能耗。</p><p>保質期：生命之水最多隻能保持儲存在內的法術的支線等級（ D1S5 ，雙支線視作單支線） *24 小時。</p></div></article>
 </div></section>
 <footer><span>來源：資源/稱號/施法類/原力女巫_暗夜姐妹</span><span>UHTRPG 資源資料 v1</span></footer>
 </main><div id="toast" class="toast"></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>最屌之人</h1>
@@ -132,7 +148,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <nav class="toc"><a href="#s0">特殊</a> <a href="#s1">主體等級</a> <a href="#s3">選開</a></nav>
 <section id="s0" class="block"><h2>特殊</h2><div class="prose"><p>同時你強化對應等級後，無論你以前叫什麼，你的真名將會變成強化的名字，預言、言靈、真名、簽約等效果將對之前的名字無效。</p><p>同時作爲最屌之人，你無懼任何困難。任何需要你做出逃避、退讓、降格的強化都無法使用（你可以通過瞬移進行旅行，可以空想製造出合適的武器用於作戰，可以通過隱藏的手段來接近敵人，但你不能使用隱身，幻術、召喚小弟這種懦弱的躲在後方的招式，以及躲在異次元都是不行的！）若你作爲逃避等行爲時，本場恐怖片失去所有本能力。</p></div></section>
 <div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="李殺神" onclick="setBranch(this.dataset.b)">李殺神</button><button type="button" class="bb-btn" data-b="王誅魔" onclick="setBranch(this.dataset.b)">王誅魔</button><button type="button" class="bb-btn" data-b="劉斬仙" onclick="setBranch(this.dataset.b)">劉斬仙</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
-<section id="s1" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">葉良辰</span>
@@ -140,31 +156,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度+3 操縱+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="高貴之軀" data-level="C">
+<div class="tb" id="f-2-0" data-trait="高貴之軀" data-level="C">
 <div class="tb-name">高貴之軀<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>居然敢觸碰我高貴的身體，你是不想活了！你在進行對抗判定時，你獲得相當於你表達等級的DP內在加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="高貴之軀"></div>
 
 </div>
-<div class="tb" data-trait="百種方式" data-level="C">
+<div class="tb" id="f-2-1" data-trait="百種方式" data-level="C">
 <div class="tb-name">百種方式<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>我葉良辰在本地，有一百種方法讓你活不下去！你在任何技能技巧上都視爲 擁有至少1級，並且擁有全專業。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="百種方式"></div>
 
 </div>
-<div class="tb" data-trait="必有重謝" data-level="C">
+<div class="tb" id="f-2-2" data-trait="必有重謝" data-level="C">
 <div class="tb-name">必有重謝</div>
 <div class="tb-text"><p>只要各位這次給我一個面子，日後良辰必有重謝！每個恐怖片最多可以使用你傳奇操控+1次，你宣言日後必有重謝，那麼任何 非敵對以下的 npc都會賣你一個面子，在該場景內視爲態度上升1級。（這並不影響你接下來的行動會導致態度再降回去）。同時在該影片結束前，必須將重謝奉還（ST判定），若你沒有奉還，你違背了自己的誓言，你使用該能力的次數永久下降 2 次。若降爲0，則你失去本能力。（哪怕之後你的操控再得到附加成功，本能力也不會再次獲得）</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="必有重謝"></div>
 
 </div>
-<div class="tb" data-trait="人類限定" data-level="C">
+<div class="tb" id="f-2-3" data-trait="人類限定" data-level="C">
 <div class="tb-name">人類限定<span class="rank">負特性</span></div>
 <div class="tb-text"><p>人類限定</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="人類限定"></div>
 
 </div>
-<div class="tb" data-trait="絕不後退" data-level="C">
+<div class="tb" id="f-2-4" data-trait="絕不後退" data-level="C">
 <div class="tb-name">絕不後退<span class="rank">負特性</span></div>
 <div class="tb-text"><p>絕不後退</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="絕不後退"></div>
@@ -182,19 +198,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">李殺神</div>
 <div class="marks"><span class="mark attr">屬性：敏捷+4 風度+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="超凡氣概" data-level="B">
+<div class="tb" id="f-2-5" data-trait="超凡氣概" data-level="B">
 <div class="tb-name">超凡氣概</div>
 <div class="tb-text"><p>你可以簡單 的 注視他人，給予他你傳奇風度/點的士氣加值或減值 ，每輪以迅捷動作維持。並且你在全檢定上獲得你傳奇風度的內在加值。（與劉斬仙疊加）</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="超凡氣概"></div>
 
 </div>
-<div class="tb" data-trait="魅惑" data-level="B">
+<div class="tb" id="f-2-6" data-trait="魅惑" data-level="B">
 <div class="tb-name">魅惑</div>
 <div class="tb-text"><p>當你進行一次互動系相關的主動檢定時，你對目標造成相當於你傳奇風度+對應互動系技能附加成功數/點的魅惑點數，意志豁免，無法疊加， 隊友會覺得你魅力非凡，而敵人則覺得你義正言辭，讓他自慚形穢。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="魅惑"></div>
 
 </div>
-<div class="tb" data-trait="同時習得" data-level="B">
+<div class="tb" id="f-2-7" data-trait="同時習得" data-level="B">
 <div class="tb-name">同時習得</div>
 <div class="tb-text"><p>你獲得本級別之後，你還可以購買“王誅魔”與“劉斬仙”。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="同時習得"></div>
@@ -211,13 +227,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">王誅魔</div>
 <div class="marks"><span class="mark attr">屬性：力量+4 耐力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="無限之血" data-level="B">
+<div class="tb" id="f-2-8" data-trait="無限之血" data-level="B">
 <div class="tb-name">無限之血<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的身體如同鋼澆鐵鑄，你的血液熾熱的如同岩漿 ， 你的天生防禦 提升6點， 並且再額外獲得你傳奇耐力的天生防禦 ， 你失去要害部位 ， 針對你的特定部位打擊不會出現任何效果 ，同時 你獲得了再生1 。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="無限之血"></div>
 
 </div>
-<div class="tb" data-trait="同時習得" data-level="B">
+<div class="tb" id="f-2-9" data-trait="同時習得" data-level="B">
 <div class="tb-name">同時習得</div>
 <div class="tb-text"><p>你獲得本級別之後，你還可以購買“李殺神”與“劉斬仙”。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="同時習得"></div>
@@ -234,13 +250,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">劉斬仙</div>
 <div class="marks"><span class="mark attr">屬性：智力+4 感知+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="智商爆表" data-level="B">
+<div class="tb" id="f-2-10" data-trait="智商爆表" data-level="B">
 <div class="tb-name">智商爆表<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你做過一次IQ測試，很可惜沒有得到你的分數，因爲考官現在開始重讀小學了 ，並且你在全檢定上獲得你傳奇智力上的內在加值（與李殺神疊加）。同時你在進行智力類延長檢定時可以兩次投骰取高。每場影片結束時，你可以獲得額外6點經驗作爲紅利，任何情況下，紅利無法產生紅利。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="智商爆表"></div>
 
 </div>
-<div class="tb" data-trait="同時習得" data-level="B">
+<div class="tb" id="f-2-11" data-trait="同時習得" data-level="B">
 <div class="tb-name">同時習得</div>
 <div class="tb-text"><p>你獲得本級別之後，你還可以購買“王誅魔”與“李殺神”。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="同時習得"></div>
@@ -256,19 +272,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度+6 決心+3 沉着+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="舉世無雙" data-level="A">
+<div class="tb" id="f-2-12" data-trait="舉世無雙" data-level="A">
 <div class="tb-name">舉世無雙</div>
 <div class="tb-text"><p>你的天資超羣，無所不包，無所不精。如果你的基礎屬性與內在屬性之和沒有提升到 6 的，全部提升至 6。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="舉世無雙"></div>
 
 </div>
-<div class="tb" data-trait="主角光環" data-level="A">
+<div class="tb" id="f-2-13" data-trait="主角光環" data-level="A">
 <div class="tb-name">主角光環</div>
 <div class="tb-text"><p>主角，就是這麼自信。所有出現在你面前的陌生女性對你的好感度初始提高1級（敵人除外） ， 與你同一場景內的敵人的 攻擊和防禦 皆受到等同於你改造等級X2的減值，無法豁免和抵消。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="主角光環"></div>
 
 </div>
-<div class="tb" data-trait="傲天之氣" data-level="A">
+<div class="tb" id="f-2-14" data-trait="傲天之氣" data-level="A">
 <div class="tb-name">傲天之氣</div>
 <div class="tb-text"><p>虎軀一震，天地臣服！其威力之大，前無古人後無來者！你花費一個移動動作發動“虎軀一震”，所有能感受到你的敵對目標進行一個意志對抗，DC爲你的風度值，若其失敗，則接下來一個場景，其消耗意志發動招式技能，增加DP等用途時，消耗翻倍 ， 若 你剩餘的成功數 超過 目標決心值 ，則其同時跪倒在地，大汗淋漓額外震懾1輪 ， 每場景發動一次。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="傲天之氣"></div>
@@ -285,13 +301,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度+8 決心+8 沉着+8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="老子最屌" data-level="S">
+<div class="tb" id="f-2-15" data-trait="老子最屌" data-level="S">
 <div class="tb-name">老子最屌</div>
 <div class="tb-text"><p>任何針對你的效果，你在對抗時可以投骰2次取高。同時，你可以花費5點意志力，在任何檢定中獲得你風度值的加值。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="老子最屌"></div>
 
 </div>
-<div class="tb" data-trait="日天艹地" data-level="S">
+<div class="tb" id="f-2-16" data-trait="日天艹地" data-level="S">
 <div class="tb-name">日天艹地<span class="rank">三特性</span></div>
 <div class="tb-text"><p>所有因果律、詛咒、空間、時間、即死效果在你面前土崩瓦解，你獲得對應該能力的S級免疫能力，同時天地在你面前黯然失色 。你 無視任何環境帶來的減值 ， 可以在宇宙作戰。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="日天艹地"></div>

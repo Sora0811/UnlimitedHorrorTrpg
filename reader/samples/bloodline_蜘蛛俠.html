@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>蜘蛛俠</h1>
 <div class="meta"><span><b>本質</b>特異本質</span><span><b>取得價格</b>B+3600</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性血統</span>
@@ -137,19 +153,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +1 敏捷 +4 感知 +4 耐力 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="蜘蛛敏銳" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="蜘蛛敏銳" data-level="一次性">
 <div class="tb-name">蜘蛛敏銳<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>蜘蛛俠的平衡器官大幅度增強，獲得敏感範圍內的顫動感知，以及免疫 B 級的措手不及，同時由於超凡的感官，蜘蛛俠免疫 8 點高速。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="蜘蛛敏銳"></div>
 
 </div>
-<div class="tb" data-trait="蛛絲運動" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="蛛絲運動" data-level="一次性">
 <div class="tb-name">蛛絲運動</div>
 <div class="tb-text"><p>蜘蛛俠獲得蛛行術，如蜘蛛一般在垂直表面上攀爬移動，甚至天花板上也可以。在這種情況下，蜘蛛俠必須騰出雙手來爬行。他獲得等同於基礎速度的攀爬速度，並且在垂直或水平表面（甚至是天花板頂下）爬時不需要進行運動檢定。使用此能力時防禦不會有減值。同時在非戰鬥相關的運動（平衡感）相關的檢定直接成功，</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="蛛絲運動"></div>
 
 </div>
-<div class="tb" data-trait="蛛絲" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="蛛絲" data-level="一次性">
 <div class="tb-name">蛛絲<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>蜘蛛俠可從手腕處射出蛛絲。蛛絲可如捕網一般進行糾纏攻擊。蛛絲基礎射程與最大射程皆爲蜘蛛俠耐力 *10 米。</p><p>蜘蛛俠可以用蛛絲進行遠程擒抱。</p><p>蜘蛛俠可以用蛛絲進行遠程捆綁，這變爲一個標準動作，並且目標並非必須處於無助或者自願狀態。</p><p>在進行捆綁檢定時，若對手當回合沒有掙脫，則蜘蛛俠每回合可以以一個標準動作進行加固，每次加固，對手的掙脫 DC 增加 3 點。</p><p>蜘蛛俠還可以利用蛛絲協助移動，在任何周圍有高大物體的地區，以一個移動動作，蜘蛛俠可以移動相當於基礎陸行速度 *3 米的，無視困難地形影響，並且可如飛行一般到達高度不超過所在位置周圍 3 米內最高大物體的高處。高度變化需要計算在移動距離之內。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="蛛絲"></div>

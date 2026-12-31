@@ -123,31 +123,47 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>皮膚篇</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">生體改造</a></nav>
-<section id="s0" id="sec-8377345061377853385" class="block"><h2>生體改造</h2><div class="levels">
+<section id="s0" id="sec-8224144424003704310" class="block"><h2>生體改造</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">角質層肌膚</span>
 <span class="price">D+500</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="角質" data-level="角質層肌膚">
+<div class="tb" id="f-1-0" data-trait="角質" data-level="角質層肌膚">
 <div class="tb-name">角質<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你獲得3點天生防禦以及1點封閉，並且你獲得1點防禦上的附加成功。</p></div>
 <div class="tb-choice" data-choice-level="角質層肌膚" data-trait="角質"></div>
 
 </div>
-<div class="tb" data-trait="不破" data-level="角質層肌膚">
+<div class="tb" id="f-1-1" data-trait="不破" data-level="角質層肌膚">
 <div class="tb-name">不破<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得1DR/銀。</p></div>
 <div class="tb-choice" data-choice-level="角質層肌膚" data-trait="不破"></div>
 
 </div>
-<div class="tb" data-trait="內耗" data-level="角質層肌膚">
+<div class="tb" id="f-1-2" data-trait="內耗" data-level="角質層肌膚">
 <div class="tb-name">內耗</div>
 <div class="tb-text"><p>佔據3點內耗上限。</p></div>
 <div class="tb-choice" data-choice-level="角質層肌膚" data-trait="內耗"></div>
@@ -162,25 +178,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">C+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="鱗甲" data-level="鱗甲層肌膚">
+<div class="tb" id="f-1-3" data-trait="鱗甲" data-level="鱗甲層肌膚">
 <div class="tb-name">鱗甲<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你增加5點天生防禦以及1點封閉，並且獲得【三防】特性，同時你再獲得2點防禦上的附加成功。</p></div>
 <div class="tb-choice" data-choice-level="鱗甲層肌膚" data-trait="鱗甲"></div>
 
 </div>
-<div class="tb" data-trait="不破" data-level="鱗甲層肌膚">
+<div class="tb" id="f-1-4" data-trait="不破" data-level="鱗甲層肌膚">
 <div class="tb-name">不破</div>
 <div class="tb-text"><p>你獲得2點硬度。</p></div>
 <div class="tb-choice" data-choice-level="鱗甲層肌膚" data-trait="不破"></div>
 
 </div>
-<div class="tb" data-trait="內耗" data-level="鱗甲層肌膚">
+<div class="tb" id="f-1-5" data-trait="內耗" data-level="鱗甲層肌膚">
 <div class="tb-name">內耗</div>
 <div class="tb-text"><p>佔據6點內耗上限。</p></div>
 <div class="tb-choice" data-choice-level="鱗甲層肌膚" data-trait="內耗"></div>
 
 </div>
-<div class="tb" data-trait="差價升級" data-level="鱗甲層肌膚">
+<div class="tb" id="f-1-6" data-trait="差價升級" data-level="鱗甲層肌膚">
 <div class="tb-name">差價升級</div>
 <div class="tb-text"><p>若你擁有 “角質層肌膚”，則你可以直接支付差價升級。</p></div>
 <div class="tb-choice" data-choice-level="鱗甲層肌膚" data-trait="差價升級"></div>
@@ -195,25 +211,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">B+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="咒文" data-level="咒文層肌膚">
+<div class="tb" id="f-1-7" data-trait="咒文" data-level="咒文層肌膚">
 <div class="tb-name">咒文<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你增加10點天生防禦，你免疫B級接觸攻擊，並且你再獲得4點防禦上的附加成功。</p></div>
 <div class="tb-choice" data-choice-level="咒文層肌膚" data-trait="咒文"></div>
 
 </div>
-<div class="tb" data-trait="不破" data-level="咒文層肌膚">
+<div class="tb" id="f-1-8" data-trait="不破" data-level="咒文層肌膚">
 <div class="tb-name">不破</div>
 <div class="tb-text"><p>你獲得2點全傷害吸收。</p></div>
 <div class="tb-choice" data-choice-level="咒文層肌膚" data-trait="不破"></div>
 
 </div>
-<div class="tb" data-trait="內耗" data-level="咒文層肌膚">
+<div class="tb" id="f-1-9" data-trait="內耗" data-level="咒文層肌膚">
 <div class="tb-name">內耗</div>
 <div class="tb-text"><p>佔據12點內耗上限。</p></div>
 <div class="tb-choice" data-choice-level="咒文層肌膚" data-trait="內耗"></div>
 
 </div>
-<div class="tb" data-trait="差價升級" data-level="咒文層肌膚">
+<div class="tb" id="f-1-10" data-trait="差價升級" data-level="咒文層肌膚">
 <div class="tb-name">差價升級</div>
 <div class="tb-text"><p>若你擁有 “鱗甲層肌膚”，則你可以直接支付差價升級。</p></div>
 <div class="tb-choice" data-choice-level="咒文層肌膚" data-trait="差價升級"></div>
@@ -228,25 +244,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">A+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="詛咒" data-level="詛咒層肌膚">
+<div class="tb" id="f-1-11" data-trait="詛咒" data-level="詛咒層肌膚">
 <div class="tb-name">詛咒<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你增加20點天生防禦，免疫A級接觸攻擊。</p><p>當你受到攻擊的時候，你可以選擇激發皮膚下的詛咒，每消耗1點內耗，你獲得1點防禦附加成功。當你需要進行豁免檢定的時候，你也可以如此做，每消耗1點內耗，你的該次豁免檢定獲得1點附加成功。</p><p>針對每一次，你所消耗的內耗上限爲你傳奇耐力/點。</p></div>
 <div class="tb-choice" data-choice-level="詛咒層肌膚" data-trait="詛咒"></div>
 
 </div>
-<div class="tb" data-trait="不破" data-level="詛咒層肌膚">
+<div class="tb" id="f-1-12" data-trait="不破" data-level="詛咒層肌膚">
 <div class="tb-name">不破</div>
 <div class="tb-text"><p>你獲得傳奇耐力/點的全傷害吸收。</p></div>
 <div class="tb-choice" data-choice-level="詛咒層肌膚" data-trait="不破"></div>
 
 </div>
-<div class="tb" data-trait="內耗" data-level="詛咒層肌膚">
+<div class="tb" id="f-1-13" data-trait="內耗" data-level="詛咒層肌膚">
 <div class="tb-name">內耗</div>
 <div class="tb-text"><p>佔據24點內耗上限。</p></div>
 <div class="tb-choice" data-choice-level="詛咒層肌膚" data-trait="內耗"></div>
 
 </div>
-<div class="tb" data-trait="差價升級" data-level="詛咒層肌膚">
+<div class="tb" id="f-1-14" data-trait="差價升級" data-level="詛咒層肌膚">
 <div class="tb-name">差價升級</div>
 <div class="tb-text"><p>若你擁有 “咒文層肌膚”，則你可以直接支付差價升級。</p></div>
 <div class="tb-choice" data-choice-level="詛咒層肌膚" data-trait="差價升級"></div>
@@ -261,19 +277,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">S+8000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="降神" data-level="降神層肌膚">
+<div class="tb" id="f-1-15" data-trait="降神" data-level="降神層肌膚">
 <div class="tb-name">降神<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你化身成爲一團永不停息的歌頌着神虛・索托斯的人形，周身散發着無盡的光暈，你如同集羣生一般免疫單體攻擊或技能，並且低於你耐力值部分的傷害將降低一級。這表現爲你身上的光暈與聖歌中顯現神虛・索托斯的虛影將攻擊攔截下來了一部分，只留下輕微的餘波作用在你的身上。</p></div>
 <div class="tb-choice" data-choice-level="降神層肌膚" data-trait="降神"></div>
 
 </div>
-<div class="tb" data-trait="內耗" data-level="降神層肌膚">
+<div class="tb" id="f-1-16" data-trait="內耗" data-level="降神層肌膚">
 <div class="tb-name">內耗</div>
 <div class="tb-text"><p>佔據48點內耗上限。</p></div>
 <div class="tb-choice" data-choice-level="降神層肌膚" data-trait="內耗"></div>
 
 </div>
-<div class="tb" data-trait="差價升級" data-level="降神層肌膚">
+<div class="tb" id="f-1-17" data-trait="差價升級" data-level="降神層肌膚">
 <div class="tb-name">差價升級</div>
 <div class="tb-text"><p>若你擁有 “詛咒層肌膚”，則你可以直接支付差價升級。</p></div>
 <div class="tb-choice" data-choice-level="降神層肌膚" data-trait="差價升級"></div>

@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>病毒性不死者</h1>
 <div class="meta"><span><b>本質</b>特異本質</span><span><b>取得價格</b>D+500</span></div>
 </header>
 <nav class="toc"><a href="#s0">一次性</a></nav>
-<section id="s0" id="sec-3179637679265827564" class="block"><h2>一次性</h2><div class="levels">
+<section id="s0" id="sec-5773838565387313804" class="block"><h2>一次性</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性改造</span>
@@ -137,31 +153,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +2 ，敏捷 +2 ，耐力 +2，感知+1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="黑暗生物" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="黑暗生物" data-level="一次性">
 <div class="tb-name">黑暗生物<span class="rank">負特性</span></div>
 <div class="tb-text"><p>黑暗生物（負特性）</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="黑暗生物"></div>
 
 </div>
-<div class="tb" data-trait="血肉溶解" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="血肉溶解" data-level="一次性">
 <div class="tb-name">血肉溶解<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>兌換此技能的輪迴者，生命上限五分之一的生命值永久轉化爲惡性，該狀態不可治癒與抵消。同時你皮膚下的結締組織已經被某種奇怪的東西溶解了，你當前的所有互動屬性永久變爲 1 點，且無法使用相關的技能檢定。你所有的肌肉塊都會生長出黑色的肉須，來支撐身體的一切行動，從此後你免疫肢體妨礙，肢體殘障，噁心點數以及反胃影響。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="血肉溶解"></div>
 
 </div>
-<div class="tb" data-trait="死硬" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="死硬" data-level="一次性">
 <div class="tb-name">死硬</div>
 <div class="tb-text"><p>你不會因爲傷勢而失去意識，即使惡性傷害填滿了你所有的生命槽，你也不會失去意識，但是之後哪怕再承受一點衝擊傷害也會導致你的死亡。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="死硬"></div>
 
 </div>
-<div class="tb" data-trait="緩慢恢復" data-level="一次性">
+<div class="tb" id="f-1-3" data-trait="緩慢恢復" data-level="一次性">
 <div class="tb-name">緩慢恢復<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>作爲一種新的生命，你不再有毛孔，你的已有的毛髮會被緊縮的肌肉擠出去，你也不會再進行一般意義上的新陳代謝，所有被你攝入體內的物質將在你體內進行永久的死循環。你不再需要食物，你獲得 1 點再生，並且你可以完美的繼續斷肢。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="緩慢恢復"></div>
 
 </div>
-<div class="tb" data-trait="黏着體液" data-level="一次性">
+<div class="tb" id="f-1-4" data-trait="黏着體液" data-level="一次性">
 <div class="tb-name">黏着體液<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的皮膚與皮下組織相當的有韌性，你獲得 2 點天生防禦。當你主動發起擒抱檢定時，目標的掙脫檢定獲得相當於你傳奇耐力的環境減值。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="黏着體液"></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>特工之路</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>在茫茫的平行世界中，總是有這麼一羣人，他們被大家稱爲“主角”</p><p>也許最開始他們只是一個普通的片警，但是經歷的各種狗血事件使他們快速成長，最終成爲一名可以拯救世界的超級特工</p><p>“Welcometo the club” ――里昂</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓D級特工技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="墜崖不死" data-level="D">
+<div class="tb" id="f-1-0" data-trait="墜崖不死" data-level="D">
 <div class="tb-name">墜崖不死<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你免疫墜落傷害。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="墜崖不死"></div>
 
 </div>
-<div class="tb" data-trait="百毒不侵" data-level="D">
+<div class="tb" id="f-1-1" data-trait="百毒不侵" data-level="D">
 <div class="tb-name">百毒不侵</div>
 <div class="tb-text"><p>你免疫D級毒素效果，並且僅針對毒素效果，你在對抗性檢定上獲得1DP修行加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="百毒不侵"></div>
 
 </div>
-<div class="tb" data-trait="基本素養" data-level="D">
+<div class="tb" id="f-1-2" data-trait="基本素養" data-level="D">
 <div class="tb-name">基本素養</div>
 <div class="tb-text"><p>在槍械、白刃和肉搏技能中選定一項，選定後不可更改，隨後該技能提升1級，最高提升至4級。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="基本素養"></div>
@@ -165,19 +181,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓C級特工技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="墜機不亡" data-level="C">
+<div class="tb" id="f-1-3" data-trait="墜機不亡" data-level="C">
 <div class="tb-name">墜機不亡</div>
 <div class="tb-text"><p>每部影片1次，當你搭乘的載具在飛行過程中因任何原因墜落或爆炸時，若你會因此受到傷害，且該傷害會導致你死亡，則你可以使自己免疫該次傷害，若你這麼做則會不可避免地昏迷等同於該次傷害值*10分鐘，此期間你無法以任何方式清醒過來。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="墜機不亡"></div>
 
 </div>
-<div class="tb" data-trait="快速醫療" data-level="C">
+<div class="tb" id="f-1-4" data-trait="快速醫療" data-level="C">
 <div class="tb-name">快速醫療</div>
 <div class="tb-text"><p>你獲得1點快速醫療。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="快速醫療"></div>
 
 </div>
-<div class="tb" data-trait="嘴炮無敵" data-level="C">
+<div class="tb" id="f-1-5" data-trait="嘴炮無敵" data-level="C">
 <div class="tb-name">嘴炮無敵<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得互動系技能上的所有專業，並在所有表達與交際技能相關檢定上獲得1個附加成功與2DP修行加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="嘴炮無敵"></div>
@@ -191,17 +207,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>風度翩翩<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>頭可斷，髮型不能亂！</p><div class="effect"><p>只要你願意，無論發生什麼情況，你的髮型都不會發生任何變化</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>迎面一腳<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>這平淡無奇，破綻大露的一腳</p><div class="effect"><p>當你使用腿作爲天生武器進行近戰肉搏攻擊時，該次攻擊獲得【眩暈】特性</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>威力射擊<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>等同於武器的射程</span><span><b>範圍</b>無</span><span><b>目標</b>傳奇敏捷/個目標</span><span><b>持續</b>立即</span></div>
 <p>你使用華麗的動作連開數槍將身邊的敵人全部擊退。</p><div class="effect"><p>你可以花費標準動作使用你當前持用的一把槍械武器對射程內不超過你傳奇敏捷/名單位分別進行一次遠程槍械攻擊</p></div>
@@ -209,7 +225,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>最後一擊<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>你的彈夾中的最後一發子彈總是能起到意想不到的效果</p><div class="effect"><p>每場景一次，當你手持的槍械武器只剩下1發彈藥時，你在使用該武器進行的遠程槍械攻擊檢定上獲得2個附加成功</p></div>

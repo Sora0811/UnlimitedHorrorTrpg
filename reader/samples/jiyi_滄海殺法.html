@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>滄海殺法</h1>
@@ -137,28 +153,28 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">滄海殺法（招式）</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="滄海殺法（招式）">
+<article class="skill" id="k-2-0" data-branch="滄海殺法（招式）">
 <h4>雷氣鳴破擊<span class="price">D+1000</span></h4>
 <p>滄海殺法的最初拳招，因爲拳勁帶雷而得名。使用此招式時，傷害中不超過肉搏級數的部分造成電擊傷害。每次需要支付 1 內力。</p>
 </article>
 </div>
 <div class="skill-lv">DD</div>
 <div class="skills">
-<article class="skill" data-branch="滄海殺法（招式）">
+<article class="skill" id="k-2-1" data-branch="滄海殺法（招式）">
 <h4>雷鳴氣殺破<span class="price">DD+1500</span></h4>
 <p>威力比雷氣鳴破擊更強的拳招，擊物之時若沒有壓抑會生出沉雷之響而得名。使用此招式時，傷害中不超過肉搏級數的部分造成電擊傷害。連續的以此招式擊中目標傷害會遞增，第二次擊中時 +1 音波傷害，第二次 +2 ，第三次 +4 ，類推，但是一旦失手就必須重頭計算。每次需要支付 2 內力。</p>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="滄海殺法（招式）">
+<article class="skill" id="k-2-2" data-branch="滄海殺法（招式）">
 <h4>雷牙破碎襲<span class="price">C+2000</span></h4>
 <p>威力比雷鳴氣殺破更強大的招式，因爲招式純以一點爆發，拳勁在虛空中會留下一道微彎如牙的雷痕而得名。使用此招式時，傷害中不超過肉搏級數的部分造成電擊傷害。在虛空中留下的雷痕會持續 3 輪，佔據 1 格的位置，經過或在此停留的敵人會受到等於此次攻擊傷害的的範圍傷害（範圍 1 格），可以通過敏捷 + 體育來減少傷害。每次需要支付 3 內力</p>
 </article>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="滄海殺法（招式）">
+<article class="skill" id="k-2-3" data-branch="滄海殺法（招式）">
 <h4>雷龍怒鳴擊<span class="price">B+3000</span></h4>
 <p>滄海遺書上篇的最後一式，一拳打出仿似雷龍怒威而得名。此招轟中對方時，大量的雷勁侵入對方體內然後爆發，傷害中不超過肉搏級數 + 支付內力數的部分全部轉化爲電擊傷害。造成傷害後再以等於傷害數值的 DP 進行攻擊，忽略一切防禦，重複直到沒有傷害爲止。每次使用至少需要 5 內力，最多可支付 10 內力。</p>
 </article>
@@ -171,21 +187,21 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">訣義</h3>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="訣義">
+<article class="skill" id="k-4-0" data-branch="訣義">
 <h4>帝式――帝雷殲碎爆山河<span class="price">A+4000</span></h4>
 <p>以帝字訣義悟成的可怕拳招，招式一出會以爲以發招點中心造出極巨形的雷氣球，而雷球當中會有着強烈的雷勁互擊。這是一次近戰肉搏攻擊，該近戰攻擊額外增加消耗內力的 DP 加值。若命中，則造成成功數的範圍傷害。攻擊時雷勁在招式命中處急劇的收縮膨脹收縮膨脹，形成半徑 1 米 /2 內力的雷氣球。雷球中的所有生物（不包括自己）會受到等於使用內力數的電擊嚴重範圍傷害，被命中的目標不可做反射豁免檢定。其餘生物可以以反射來豁免，但受到 -8 減值。並且受到最終傷害等額的麻痹點數，強韌豁免。每次使用至少需要 10 內力，最多一次可支付 30 內力，但每多支付 5 點就會對自身造成一點不可吸收的電系衝擊傷害。</p>
 </article>
 </div>
 <div class="skill-lv">AA</div>
 <div class="skills">
-<article class="skill" data-branch="訣義">
+<article class="skill" id="k-4-1" data-branch="訣義">
 <h4>霸式――霸雷破道毀十方<span class="price">AA+6000</span></h4>
 <p>以霸字訣義悟成的可怕拳招，招式一出，強暴霸道之極的雷勁會大量聚集於發招點，藉此擊出造成極爲強猛的破壞。這是一次近戰肉搏攻擊，該近戰攻擊額外增加消耗內力的附加成功。若命中則造成成功數的範圍傷害。攻擊時雷勁在招式命中處急劇的收縮膨脹收縮膨脹，形成半徑 1 米 /2 內力的雷氣球。雷球中的所有生物（不包括自己）會受到等於使用內力數的電擊嚴重範圍傷害，被命中的目標不可做反射豁免檢定。其餘生物可以以反射來豁免，但受到 -8 減值，針對此傷害雷電抗力和全能量抗力不能完全抵消，只能將傷害上調一級。並且受到最終傷害等額的麻痹點數，強韌豁免。每次使用至少需要 10 內力，最多一次可支付 30 內力，但每多支付 5 點就會對自身造成一點不可吸收的電系衝擊傷害。</p>
 </article>
 </div>
 <div class="skill-lv">S</div>
 <div class="skills">
-<article class="skill" data-branch="訣義">
+<article class="skill" id="k-4-2" data-branch="訣義">
 <h4>皇式――皇雷殺極滅寰宇<span class="price">S+8000</span></h4>
 <p>以皇字訣義悟成的毀滅拳招，招式一出，究極強猛的雷勁會完全聚集於發招點並且雷勁會在發招點進行極大限度的重複性互擊，作出究極的破壞。這是一次近戰肉搏攻擊，該近戰攻擊額外增加消耗內力的 DP ，每 3 點內力則額外在獲得 1 點成功。若命中則造成成功數的範圍傷害。形成半徑 1 米 /2 內力的雷氣球。雷球中的所有生物（不包括自己）會受到等於使用內力數的電擊嚴重範圍傷害，被命中的目標不可做反射豁免檢定。其餘生物可以以反射來豁免，但受到 -8 減值，無視能量抗力以及傷害吸收。並且受到最終傷害等額的麻痹點數，強韌豁免。</p><p>同時，你可以等於傷害數值的 DP 繼續進行攻擊，重複直到沒有傷害爲止。每次命中都會造成雷球，同時重複上述效果，直至本招數結束。</p><p>使用至少需要 10 內力，最多一次可支付 30 內力，但每多支付 2 點就會對自身造成一點不可吸收的電系嚴重傷害。</p>
 </article>

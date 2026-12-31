@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>勁柔拳</h1>
@@ -133,16 +149,16 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>柔勁拳入門<span class="price">D+500</span></h4>
 <p>剛柔轉換：在使用內力加強生理屬性時，你可以以一個自由動作改變該加值所增強的屬性。</p><p>肉搏技能永久 +1 （最多到 4 ）</p><p>若該輪使用了任何需要支付內力的能力（或者該能力在持續中），那麼你的拳頭造成嚴重傷害。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-1" data-branch="">
 <h4>外式 ・ 穿<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>消耗</b>2 點內力</span></div>
 <p>你一拳擊出，將氣直接透入對方體內，通過來回的震盪，造成傷害。</p><p>啓動時： 傷害 +2DP ，並且相當於天生武器傷害一半的傷害上調一級。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-2" data-branch="">
 <h4>裏式 ・ 疾<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>消耗</b>2 點內力</span></div>
 <p>你對對方進行一次強有力的肘擊，利用氣勁的震盪使對方難以行動。</p><p>啓動時： DP+2 ，你該次傷害減爲四分之一，對方進行體質檢定，如果成功數低於你該次的傷害數，那麼他減少等於你該次傷害一半的能量（如果不只一種，種類由你選擇）。</p>
@@ -150,7 +166,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">CC</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-3" data-branch="">
 <h4>外式 ・ 削<span class="price">CC+2000</span></h4>
 <div class="smeta"><span><b>消耗</b>5 點內力</span></div>
 <p>你伴隨着拳頭巨大的氣勁衝出，澎湃的氣勁甚至直接在空氣中引起爆炸。</p><p>啓動時：你以標準動作向前移動 15 米，無視任何無法完全阻擋你的障礙物（也就是說，除了牆之類的東西），但是你的落腳點必須空着。然後骰肉搏攻擊（ DP+2 ），對路徑上所有生物造成等於成功數一半的傷害，他們可以通過骰敏捷 + 運動來抵消等於該次成功數的傷害。</p>
@@ -158,7 +174,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-4" data-branch="">
 <h4>裏式 ・ 溯<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>消耗</b>8 點內力</span></div>
 <p>你高速亂舞拳腳，震盪的氣勁伴隨着無規律的拳打腳踢，輕易地衝入對手體內。</p><p>啓動時： DP+5 ， 你可以把每1 點傷害轉化爲 1 點惡性傷害（最多轉化12 點致命傷害）。每轉化1點，額外消耗1點內力。</p>
@@ -166,7 +182,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-5" data-branch="">
 <h4>始式 ・ 流刃<span class="price">A+3500</span></h4>
 <div class="smeta"><span><b>消耗</b>15 點內力</span></div>
 <p>你直接在周圍放出渦旋的氣勁，巧妙地將對手逼入絕境。</p><p>啓動時： DP+6 ， 你每造成1 點傷害，使對方下次基於生理系檢定和基礎防禦則減少 1 點。該效果一直持續到你下次行動結束的時候。</p>
@@ -174,7 +190,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">S</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-6" data-branch="">
 <h4>終式 ・ 無痕<span class="price">S+12000</span></h4>
 <div class="smeta"><span><b>消耗</b>30 點內力</span></div>
 <p>最終，你能夠配合打入對方體內的氣勁進行完美的攻擊。</p><p>啓動時：你先進行一次攻擊，該次攻擊對方不能使用 DR ，該次攻擊不造成傷害，而是使對方減少等於傷害數一半（向下取整）的防禦。然後你再次進行普通攻擊（ DP+6 ）。防禦減少效果一直持續到你下次行動的時候。</p>

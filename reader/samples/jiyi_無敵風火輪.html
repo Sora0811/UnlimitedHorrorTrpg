@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>無敵風火輪</h1>
@@ -132,7 +148,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <section id="s0" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>古武 - 無敵風火輪<span class="price">500</span></h4>
 <p>使用該基礎招式，你需要和對手站在一個較高臺階的邊緣。</p><p>通過一次成功擒抱檢定，你可以以 69 式的姿勢抱住對手。接着，你再進行一次壓制檢定，如果壓制成功，則你會和對手一起從臺階上滾下。</p><p>每一級臺階都將對對手造成 1 點衝擊傷害。同時，你只會受到 0.5 點衝擊傷害。小數無條件進位。</p><p>當然沒有臺階的高處，如山坡之類，也能造成類似效果。只不過沒有特定的棱角，效果會弱於階梯。在這種情況下，每下降 5 米，等同於在臺階上跌落一級。</p><p>你的速度每有1米，則 你每輪能夠跌落1級臺階 。</p>
 <p class="snote">招式</p>
@@ -140,7 +156,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-1" data-branch="">
 <h4>古武 - 金蛇纏絲手<span class="price">D+600</span></h4>
 <p>中國古拳法裏面的王牌防守絕技，一定要用貨車訓練大法纔可速成，這種功夫要訣只有一個字，就是鎖！</p><p>這是一種易於學會，簡單好用的功夫。是中華古武傳人，魔鬼筋肉人的防守絕招之一。購買這種古武后，必須花費 300 分，購買一輛大卡車和對應的“特別專用金絲手訓練用自動駕駛模塊”。並在個人空間中訓練一個星期後，才能夠使用。</p><p>學會該身法後，你在肉搏技能上獲得專業：擒抱。</p><p>使用這種身法後，你的所有擒抱檢定都獲得 +3 無名加值。且你可以進行一次特殊的擒抱判定，如果檢定成功，則你整個人順利地纏到他拳頭打不到的地方。被擒抱對手的任何攻擊檢定都必須額外減去你的擒抱檢定勝出數。</p>
 <p class="snote">身法</p>
@@ -151,12 +167,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">古武 - 心理戰術</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="古武 - 心理戰術">
+<article class="skill" id="k-0-2" data-branch="古武 - 心理戰術">
 <h4>第一層<span class="price">D+500</span></h4>
 <p>中國古拳法的最高境界。</p><p>使用該招式時，首先要背對敵人。此時任何攻擊使用者的敵人都必須投擲通感對抗使用者的掩飾或者操縱。如果該敵人勝出，則該能力在一天之內無法影響他。如果使用者勝出，則攻擊者還需要通過一次 DC 等於此前對抗失敗值的堅毅的檢定。若失敗，這一輪中他不能攻擊使用者。每一輪，攻擊者都可以進行一次堅毅檢定。</p><p>強化：通過輿論，周圍人的神色都可以讓被唬騙者疑神疑鬼。在同一場景中，使用者可以聯繫儘量多的人對被唬騙者進行影響。每多一個人加入，則使用者的掩飾和操控獲得 +1 環境加值，上限爲 10 。</p>
 <p class="snote">招式</p>
 </article>
-<article class="skill" data-branch="古武 - 心理戰術">
+<article class="skill" id="k-0-3" data-branch="古武 - 心理戰術">
 <h4>第二層<span class="price">D+1000</span></h4>
 <p>這一層的心理戰術需要兩個人同時購買，並加以配合。戰鬥時，一個人進行主攻，一個人掠陣。掠陣者必須身上帶有一件以上的投擲武器。</p><p>在使用時，掠陣者冷笑着將投擲武器拋向高空，這是一個標準動作。然後被攻擊的對手必須通過一次 DC 爲投擲武器傷害的意志檢定，否則會立刻失去下一個標準動作。而在這一輪中，對手對於主攻者來說視爲措手不及狀態。</p><p>本招式，一輪能夠對一個目標只能使用一次。</p><p>特別：第二層心理戰術可以跟在第一層心理戰術之後使用。在這個場景中，對手的對抗第二層心理戰術的意志檢定，永遠受到相當於第一層中主攻者的掩飾 / 操縱在與對手的通感對抗勝出數的減值。</p>
 <p class="snote">招式</p>
@@ -165,7 +181,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 </section>
 <section id="s1" class="block"><h2>配套裝備</h2><div class="features">
-<article class="feature"><h3>歡樂大滾輪<span class="rank">配套裝備</span></h3><div class="ftext"><p>本質：特異本質</p><p>價格： D+600</p><p>分類：裝置</p><p>描述：這是一個非常巨大的滾輪。</p><p>膠囊附贈：購買本裝置時，附贈一個空間膠囊，讓你可以在任何情況下取出和放置本裝置。</p><p>超級滾輪：習得古武 - 無敵風火輪的人，可以抱着敵人滾入其中。每滾動一圈就如同跌下一級臺階。但是單次最多隻能滾動 20 圈，軸承就會斷裂。</p><p>軸承修復：軸承必須通過 DC 爲 5 的手藝檢定重新焊接修復，或者在主神空間中花費 10 分。</p><p>軸承強化：你可以在主神空間中強化滾輪。每 50 分能夠讓滾輪多轉動 1 圈。最多可以強化到 30 圈，每支付 1 個 D 能夠讓此上限增加 10 圈。當你在此項裝備上強化超過 B 的時候，大滾輪發生突變。當你在其中使用無敵風火輪時，無敵風火輪自動進化成超級無敵風火輪！可以對敵人造成嚴重傷害！威猛無比！</p></div></article>
+<article class="feature" id="a-1-0"><h3>歡樂大滾輪<span class="rank">配套裝備</span></h3><div class="ftext"><p>本質：特異本質</p><p>價格： D+600</p><p>分類：裝置</p><p>描述：這是一個非常巨大的滾輪。</p><p>膠囊附贈：購買本裝置時，附贈一個空間膠囊，讓你可以在任何情況下取出和放置本裝置。</p><p>超級滾輪：習得古武 - 無敵風火輪的人，可以抱着敵人滾入其中。每滾動一圈就如同跌下一級臺階。但是單次最多隻能滾動 20 圈，軸承就會斷裂。</p><p>軸承修復：軸承必須通過 DC 爲 5 的手藝檢定重新焊接修復，或者在主神空間中花費 10 分。</p><p>軸承強化：你可以在主神空間中強化滾輪。每 50 分能夠讓滾輪多轉動 1 圈。最多可以強化到 30 圈，每支付 1 個 D 能夠讓此上限增加 10 圈。當你在此項裝備上強化超過 B 的時候，大滾輪發生突變。當你在其中使用無敵風火輪時，無敵風火輪自動進化成超級無敵風火輪！可以對敵人造成嚴重傷害！威猛無比！</p></div></article>
 </div></section>
 <footer><span>來源：資源/技藝/特殊招式/無敵風火輪</span><span>UHTRPG 資源資料 v1</span></footer>
 </main><div id="toast" class="toast"></div>

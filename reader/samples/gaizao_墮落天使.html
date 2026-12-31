@@ -123,38 +123,54 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>墮落天使</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span><span><b>前提</b>正義星靈D級，暗與光中選擇“黑影”</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">墮落天使B級技能樹</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力+3，耐力+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="C">
+<div class="tb" id="f-1-0" data-trait="加值轉換" data-level="C">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本改造獲得的屬性加值爲增強加值</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="靈魂吸取" data-level="C">
+<div class="tb" id="f-1-1" data-trait="靈魂吸取" data-level="C">
 <div class="tb-name">靈魂吸取<span class="rank">二特性</span></div>
 <div class="tb-text"><p>你施展的法術，若關鍵詞中有【暗】，則施法檢定獲得本改造等級*4點內在DP加值.</p><p>魔力榨取 ：每當你通過法術造成8點嚴重傷害或者4點惡性傷害，你就可以回覆1點魔力，每輪你最多恢復不超過自身傳奇智力/點魔力。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="靈魂吸取"></div>
 
 </div>
-<div class="tb" data-trait="束縛的雙翼" data-level="C">
+<div class="tb" id="f-1-2" data-trait="束縛的雙翼" data-level="C">
 <div class="tb-name">束縛的雙翼</div>
 <div class="tb-text"><p>與正義天使不同，雖然你們都生出雙翼，但你不想通過這漆黑的羽翼來飛翔，你可以以反射/迅捷動作並消耗3點魔力來進行一次移動距離不超過你基礎移動速度1/10的傳送，這是一個C級別的空間傳送能力。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="束縛的雙翼"></div>
 
 </div>
-<div class="tb" data-trait="黑暗生物" data-level="C">
+<div class="tb" id="f-1-3" data-trait="黑暗生物" data-level="C">
 <div class="tb-name">黑暗生物<span class="rank">負特性</span></div>
 <div class="tb-text"><p>智力+3，耐力+3</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="黑暗生物"></div>
@@ -170,19 +186,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓墮落天使B級技能樹</span><span class="mark attr">屬性：智力+4，耐力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="B">
+<div class="tb" id="f-1-4" data-trait="加值轉換" data-level="B">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本改造獲得的屬性加值爲增強加值</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="靈魂吸取―提升" data-level="B">
+<div class="tb" id="f-1-5" data-trait="靈魂吸取―提升" data-level="B">
 <div class="tb-name">靈魂吸取―提升</div>
 <div class="tb-text"><p>你施展的法術中若關鍵詞有【暗】，其威力值額外增加3點。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="靈魂吸取―提升"></div>
 
 </div>
-<div class="tb" data-trait="束縛的雙翼" data-level="B">
+<div class="tb" id="f-1-6" data-trait="束縛的雙翼" data-level="B">
 <div class="tb-name">束縛的雙翼</div>
 <div class="tb-text"><p>與正義天使不同，雖然你們都生出雙翼，但你不想通過這漆黑的羽翼來飛翔，你可以以反射/迅捷動作並消耗3點魔力來進行一次移動距離不超過你基礎移動速度1/10的傳送，這是一個C級別的空間傳送能力。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="束縛的雙翼"></div>
@@ -198,19 +214,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力+6，耐力+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="A">
+<div class="tb" id="f-1-7" data-trait="加值轉換" data-level="A">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本改造獲得的屬性加值爲增強加值</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="靈魂鐐銬" data-level="A">
+<div class="tb" id="f-1-8" data-trait="靈魂鐐銬" data-level="A">
 <div class="tb-name">靈魂鐐銬<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>一場景一次，你可以以一個標準動作消耗7點意志力選擇敏感範圍內不超過你傳奇智力/名目標，在他們的靈魂上戴上鐐銬，鐐銬持續3輪，你進行一個施法檢定，受影響的目標意志豁免，若其失敗，則受到差值可疊加的糾纏點數，同時在每輪結束時都會得到不可避免的相當於你傳奇智力值/點的可疊加的糾纏點數，在3輪後鐐銬破碎，目標會陷入昏迷，昏迷持續1輪，並且同時對目標造成相當於其身上所有因本能力糾纏點數/點褻瀆嚴重傷害。</p><p>被靈魂鐐銬綁定的目標與你身上會出現一道淡紫色的鎖鏈，你可以通過鎖鏈得到被只針對你鎖住目標的真實視覺。</p><p>若目標超出你的敏感範圍則鎖鏈會斷開，斷開後不會因爲目標再次回到你的敏感範圍而重新連上。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="靈魂鐐銬"></div>
 
 </div>
-<div class="tb" data-trait="墮落天使" data-level="A">
+<div class="tb" id="f-1-9" data-trait="墮落天使" data-level="A">
 <div class="tb-name">墮落天使</div>
 <div class="tb-text"><p>你施展任何關鍵詞包含【暗】的施法檢定時，會額外獲得自身傳奇智力/點DP內在加值和等額的附加成功。</p><p>墮落天使B級技能樹</p><p>暗之禁錮</p><p>關鍵字：【暗】</p><p>價格：B+3000</p><p>專業：咒法</p><p>威力值：6</p><p>動作：標準動作</p><p>能耗：5</p><p>成份：語言、姿勢</p><p>射程：智力值*20米</p><p>目標：一個目標</p><p>範圍：無</p><p>描述：你 擲出一團星火來禁錮命中的第一個敵人。</p><p>效果：你進行一次施法檢定，本次檢定獲得12DP褻瀆加值，向一個目標擲出一團星火，目標以反射豁免，若失敗則會受到差值的褻瀆嚴重傷害，並受到傷害等額的可疊加糾纏點數，糾纏點數以反射豁免。</p><p>折磨之影</p><p>關鍵字：【暗】</p><p>價格：B+3000</p><p>專業：咒法、 死靈</p><p>威力值：6</p><p>動作：移動動作</p><p>能耗：5</p><p>成份：語言、姿勢</p><p>射程：智力值*20米</p><p>目標：所有敵對目標</p><p>範圍：以落點爲圓心，半徑爲神祕學/米的圓形</p><p>持續：神祕學/輪</p><p>描述：點燃一個區域，對站在其中的所有人造成傷害。</p><p>效果：你指定一個區域，你進行一次施法檢定，站在其中的所有角色都需要在你輪結束時進行一次強韌豁免與你此次的施法檢定進行對抗，若失敗則受到本法術威力值+傳奇智力+你神祕學等級帶來的附加成功/點腐蝕嚴重傷害，若目標因此受到傷害，且當前沒有完好生命，最差的生命爲惡性生命，則額外再受到同等於其當前惡性生命值/點的褻瀆嚴重傷害，最大爲威力值+傳奇智力+神祕學等級帶來的附加成功。</p><p>增幅：你每有一級施法者等級，則可以額外支付3點魔力來使範圍增加神祕學/米。</p><p>黑暗之盾</p><p>關鍵字：【暗】</p><p>價格： B+ 3 000</p><p>專業：咒法、 防護</p><p>威力值：6</p><p>動作：移動動作</p><p>能耗：5</p><p>成份：語言、姿勢</p><p>射程：智力值*20米</p><p>目標：一個目標</p><p>範圍：無</p><p>持續：神祕學/輪</p><p>描述：製造黑暗之盾來守護一名角色</p><p>效果：你爲一名目標製造黑暗之盾，該盾能夠爲目標提供等同你（傳奇智力+神祕學技能等級帶來的附加成功）/點法術抗力，你進行一次施法檢定，記錄成功數。當該法術抗力成功降低相當於該成功數的成功後，本效果結束。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="墮落天使"></div>
@@ -225,17 +241,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">墮落天使B級技能樹</h3>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="墮落天使B級技能樹">
+<article class="skill" id="k-2-0" data-branch="墮落天使B級技能樹">
 <h4>暗之禁錮<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5</span><span><b>射程</b>智力值*20米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>威力值</b>6</span><span><b>專業</b>咒法</span><span><b>成分</b>語言、姿勢</span><span><b>關鍵詞</b>【暗】</span></div>
 <p>你 擲出一團星火來禁錮命中的第一個敵人。</p><div class="effect"><p>你進行一次施法檢定，本次檢定獲得12DP褻瀆加值，向一個目標擲出一團星火，目標以反射豁免，若失敗則會受到差值的褻瀆嚴重傷害，並受到傷害等額的可疊加糾纏點數，糾纏點數以反射豁免。</p></div>
 </article>
-<article class="skill" data-branch="墮落天使B級技能樹">
+<article class="skill" id="k-2-1" data-branch="墮落天使B級技能樹">
 <h4>折磨之影<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>5</span><span><b>射程</b>智力值*20米</span><span><b>範圍</b>以落點爲圓心，半徑爲神祕學/米的圓形</span><span><b>目標</b>所有敵對目標</span><span><b>持續</b>神祕學/輪</span><span><b>威力值</b>6</span><span><b>專業</b>咒法、 死靈</span><span><b>成分</b>語言、姿勢</span><span><b>關鍵詞</b>【暗】</span></div>
 <p>點燃一個區域，對站在其中的所有人造成傷害。</p><div class="effect"><p>你指定一個區域，你進行一次施法檢定，站在其中的所有角色都需要在你輪結束時進行一次強韌豁免與你此次的施法檢定進行對抗，若失敗則受到本法術威力值+傳奇智力+你神祕學等級帶來的附加成功/點腐蝕嚴重傷害，若目標因此受到傷害，且當前沒有完好生命，最差的生命爲惡性生命，則額外再受到同等於其當前惡性生命值/點的褻瀆嚴重傷害，最大爲威力值+傳奇智力+神祕學等級帶來的附加成功。</p><p>增幅：你每有一級施法者等級，則可以額外支付3點魔力來使範圍增加神祕學/米。</p></div>
 </article>
-<article class="skill" data-branch="墮落天使B級技能樹">
+<article class="skill" id="k-2-2" data-branch="墮落天使B級技能樹">
 <h4>黑暗之盾<span class="price">B+ 3 000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>5</span><span><b>射程</b>智力值*20米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>神祕學/輪</span><span><b>威力值</b>6</span><span><b>專業</b>咒法、 防護</span><span><b>成分</b>語言、姿勢</span><span><b>關鍵詞</b>【暗】</span></div>
 <p>製造黑暗之盾來守護一名角色</p><div class="effect"><p>你爲一名目標製造黑暗之盾，該盾能夠爲目標提供等同你（傳奇智力+神祕學技能等級帶來的附加成功）/點法術抗力，你進行一次施法檢定，記錄成功數。當該法術抗力成功降低相當於該成功數的成功後，本效果結束。</p></div>

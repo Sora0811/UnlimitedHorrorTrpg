@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>神孽</h1>
@@ -130,20 +146,20 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>獵殺之星潛者之印記</p><p>風之奇奇莫克之羽</p><p>恐懼之血魔之爪</p><p>創造之阿納希姆之齒輪</p><p>背叛之瀆神者之黯光</p><p>時間之費阿尼之行</p><p>褻瀆之地獄火之驕傲</p><p>死亡之阿特羅帕之衰敗</p><p>夢境之夢蛹之幻想</p><p>火之法厄同之熔岩</p><p>冰之宙克斯克爾之徹骨寒冷</p><p>神之百臂巨人海克託凱利斯之無盡憎恨</p><p>世界之泰拉斯奎之無邊力量</p><p>神孽是一個錯誤，是不應該有的和沒預見到的神力的產物。作爲夭折的靈魂， 神孽繼續活着，從它們的近於神的的力量和對它們祖先以及一切自然產物的純粹仇恨中吸取營養。當神孽的本質充盈於你體內時，你亦具有了那令人恐懼的憎恨之力。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">特殊</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D級總綱</span>
 <span class="price">D +500</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="強化之力" data-level="D">
+<div class="tb" id="f-1-0" data-trait="強化之力" data-level="D">
 <div class="tb-name">強化之力</div>
 <div class="tb-text"><p>本級別的主要強化數值爲3，次要強化數值爲1。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="強化之力"></div>
 
 </div>
-<div class="tb" data-trait="黑暗生物" data-level="D">
+<div class="tb" id="f-1-1" data-trait="黑暗生物" data-level="D">
 <div class="tb-name">黑暗生物<span class="rank">負特性</span></div>
 <div class="tb-text"><p>黑暗生物</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="黑暗生物"></div>
@@ -158,7 +174,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+2 耐力+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="獵殺印記" data-level="D">
+<div class="tb" id="f-1-2" data-trait="獵殺印記" data-level="D">
 <div class="tb-name">獵殺印記<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你可以以一個迅捷動作，指定感知範圍內的一個生物，使其被自己的獵物印記縮標記。你在對獵物進行攻擊檢定時，獲得等同於“主要強化數值”的褻瀆加值，與“特異強化數值”的附加成功加值。</p><p>此外，每天你可以進行“次要強化數值”次，以一個標準動作消耗1點意志力，立刻得知獵物的距離與方向，如果獵物在視距範圍內，即使他處於隱形狀態你也可以對他進行模糊定位，這視爲一個等同於你神孽等級的偵查手段。</p><p>你最多同時具有“次級強化數值”個獵殺印記</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="獵殺印記"></div>
@@ -173,13 +189,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷+2 風度+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="風之子" data-level="D">
+<div class="tb" id="f-1-3" data-trait="風之子" data-level="D">
 <div class="tb-name">風之子<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得相當於“次要強化數值”的雷電抗力。在對抗任何造成雷電傷害的對抗檢定上獲得“次要強化數值”附加成功。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="風之子"></div>
 
 </div>
-<div class="tb" data-trait="天羽" data-level="D">
+<div class="tb" id="f-1-4" data-trait="天羽" data-level="D">
 <div class="tb-name">天羽<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得等同於你基礎移動速度*“特異強化數值”（D級爲0）的飛行速度，機動性爲笨拙。當神孽攻擊任何處於飛行狀態的目標時，在攻擊檢定上獲得等同於【特異強化數值】的附加成功加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="天羽"></div>
@@ -194,13 +210,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：決心+2 智力+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="血魔之爪" data-level="D">
+<div class="tb" id="f-1-5" data-trait="血魔之爪" data-level="D">
 <div class="tb-name">血魔之爪<span class="rank">三特性</span></div>
 <div class="tb-text"><p>當你使用天生武器攻擊時，其破甲和高速值增加“主要強化數值”，天生武器傷害提升“次要強化數值”。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="血魔之爪"></div>
 
 </div>
-<div class="tb" data-trait="恐懼之源" data-level="D">
+<div class="tb" id="f-1-6" data-trait="恐懼之源" data-level="D">
 <div class="tb-name">恐懼之源</div>
 <div class="tb-text"><p>所有可以感知神孽的生物，其在對抗造成恐懼的效果時，其對抗檢定失去相當於“次要強化點數”的DP。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="恐懼之源"></div>
@@ -215,7 +231,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">C+10 00</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="強化之力" data-level="C">
+<div class="tb" id="f-1-7" data-trait="強化之力" data-level="C">
 <div class="tb-name">強化之力</div>
 <div class="tb-text"><p>本級別的主要強化數值爲 6 ，次要強化數值爲2，特異強化數值爲1。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="強化之力"></div>
@@ -230,13 +246,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+3 耐力+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="黯光" data-level="C">
+<div class="tb" id="f-1-8" data-trait="黯光" data-level="C">
 <div class="tb-name">黯光</div>
 <div class="tb-text"><p>光明與黑暗的能量在神孽的體內交匯重裝，奏出不協調的雜亂樂章，你在對光明生物或黑暗生物的攻擊檢定上獲得等同於“主要強化數值”的內在加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="黯光"></div>
 
 </div>
-<div class="tb" data-trait="天命" data-level="C">
+<div class="tb" id="f-1-9" data-trait="天命" data-level="C">
 <div class="tb-name">天命<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你在三豁免檢定上，獲得等同於“次要強化數值”的附加成功。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="天命"></div>
@@ -251,19 +267,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力+3 耐力+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="逆流" data-level="C">
+<div class="tb" id="f-1-10" data-trait="逆流" data-level="C">
 <div class="tb-name">逆流</div>
 <div class="tb-text"><p>你獲得了掌控時間流動的能力，以一個迅捷動作，神孽可以將一個自身所承受的異常狀態點數減少“次要強化數值”點，每輪1次。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="逆流"></div>
 
 </div>
-<div class="tb" data-trait="衰老" data-level="C">
+<div class="tb" id="f-1-11" data-trait="衰老" data-level="C">
 <div class="tb-name">衰老</div>
 <div class="tb-text"><p>你可以對被你接觸的生物（包括但不限於用天生武器攻擊或普通的觸碰）造成等同於“次要強化數值”的劇痛點數、疲乏點數、暈眩點數，目標進行一次強韌豁免，每點成功數目標選擇其中一點成功豁免。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="衰老"></div>
 
 </div>
-<div class="tb" data-trait="漂浮" data-level="C">
+<div class="tb" id="f-1-12" data-trait="漂浮" data-level="C">
 <div class="tb-name">漂浮</div>
 <div class="tb-text"><p>你可以如煙霧般飄浮，距離地面最高5米。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="漂浮"></div>
@@ -278,13 +294,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度+3 耐力+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="驕傲" data-level="C">
+<div class="tb" id="f-1-13" data-trait="驕傲" data-level="C">
 <div class="tb-name">驕傲<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>褻瀆之火無視凡人的技倆，你在三豁免上獲得等同於“主要強化數值”點數的內在加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="驕傲"></div>
 
 </div>
-<div class="tb" data-trait="烈焰" data-level="C">
+<div class="tb" id="f-1-14" data-trait="烈焰" data-level="C">
 <div class="tb-name">烈焰</div>
 <div class="tb-text"><p>地獄邊緣：當你在使用造成恐懼點數的效果時，該恐懼點數額外增加相當於你“次級強化等級”的數值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="烈焰"></div>
@@ -298,7 +314,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">B+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="強化之力" data-level="B">
+<div class="tb" id="f-1-15" data-trait="強化之力" data-level="B">
 <div class="tb-name">強化之力</div>
 <div class="tb-text"><p>本級別的主要強化數值爲 12 ，次要強化數值爲4，特異強化數值爲2。</p><p>X加強：X爲4</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="強化之力"></div>
@@ -313,7 +329,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：沉着+4 智力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="構造" data-level="B">
+<div class="tb" id="f-1-16" data-trait="構造" data-level="B">
 <div class="tb-name">構造<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你在強韌與意志檢定上獲得數值等同於等同於“主要強化數值”的內在加值，等同於“特異強化數值”的dr/-的傷害減免，並且免疫特定部位打擊造成的額外效果，同時你不會因爲傷勢而陷入昏迷</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="構造"></div>
@@ -328,13 +344,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：決心+4 智力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="衰敗" data-level="B">
+<div class="tb" id="f-1-17" data-trait="衰敗" data-level="B">
 <div class="tb-name">衰敗</div>
 <div class="tb-text"><p>你的身上散發着死亡與枯萎的氣息，當你使用任何與“死亡”“亡靈”“負能量”相關或類似效果的能力時，在該檢定上獲得等同於“主要強化數值”的內在加值</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="衰敗"></div>
 
 </div>
-<div class="tb" data-trait="腐化" data-level="B">
+<div class="tb" id="f-1-18" data-trait="腐化" data-level="B">
 <div class="tb-name">腐化<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以選擇將你攻擊的傷害類型轉變爲褻瀆傷害，這視爲你使用了【能量武器】進行攻擊，並且你在攻擊後追加風度附加成功+“特異強化數值”點數的褻瀆傷害，在判斷能量抗性時，這視爲一次攻擊</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="腐化"></div>
@@ -348,7 +364,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">A+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="強化之力" data-level="A">
+<div class="tb" id="f-1-19" data-trait="強化之力" data-level="A">
 <div class="tb-name">強化之力</div>
 <div class="tb-text"><p>本級別的主要強化數值爲 24 ，次要強化數值爲8，特異強化數值爲4。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="強化之力"></div>
@@ -363,13 +379,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度+6 耐力+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="夢魘" data-level="A">
+<div class="tb" id="f-1-20" data-trait="夢魘" data-level="A">
 <div class="tb-name">夢魘</div>
 <div class="tb-text"><p>神孽的身體總是籠罩在對手最恐懼的噩夢的幻影之中，任何可以感知到你的敵人，必須進行一次DC爲你風度值的意志豁免，承受差值點數的恐懼，不可疊加，持續異常恐怖片，無論如何每個場景只會進行一次該檢定。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="夢魘"></div>
 
 </div>
-<div class="tb" data-trait="夢殺" data-level="A">
+<div class="tb" id="f-1-21" data-trait="夢殺" data-level="A">
 <div class="tb-name">夢殺<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>任何針對你陷入恐懼的敵人，你針對其的攻擊檢定獲得“主要強化數值” +恐懼點數的表現加值，若目標對你陷入驚懼，則你可以對其進行致死攻擊，如同針對無助的目標一般。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="夢殺"></div>
@@ -384,13 +400,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度+4 耐力+4 沉着+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="熔岩" data-level="A">
+<div class="tb" id="f-1-22" data-trait="熔岩" data-level="A">
 <div class="tb-name">熔岩</div>
 <div class="tb-text"><p>當 你 使用任何 具有 【火焰】關鍵字的能力時，在檢定上獲得等同於 “ 主要強化數值 ” 的 內在 加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="熔岩"></div>
 
 </div>
-<div class="tb" data-trait="火之孽子" data-level="A">
+<div class="tb" id="f-1-23" data-trait="火之孽子" data-level="A">
 <div class="tb-name">火之孽子<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你對目標進行攻擊時，若成功命中，將額外造成相當於“次要強化數值”+風度附加成功的火焰傷害。 你獲得相當於“次要強化點數”的火焰抗力。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="火之孽子"></div>
@@ -406,13 +422,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+4 耐力+4 決心+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="徹骨寒冷" data-level="A">
+<div class="tb" id="f-1-24" data-trait="徹骨寒冷" data-level="A">
 <div class="tb-name">徹骨寒冷<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你 以天生武器攻擊目標時， 若成功造成傷害，則你可以將等同於天生武器傷害值的傷害轉變爲惡性傷害，且 目標必須通過強韌檢定（DC= “ 主要強化數值 ” ），否則會額外承受 “ 次要強化數值 ” 點寒冷惡性傷害。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="徹骨寒冷"></div>
 
 </div>
-<div class="tb" data-trait="冰之孽子" data-level="A">
+<div class="tb" id="f-1-25" data-trait="冰之孽子" data-level="A">
 <div class="tb-name">冰之孽子</div>
 <div class="tb-text"><p>你獲得相當於“次要強化點數”的寒冰抗力。並且你可以將你敏感範圍內的溫度向下降低 1級。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="冰之孽子"></div>

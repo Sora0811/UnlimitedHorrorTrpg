@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>月之民</h1>
@@ -130,25 +146,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>就如地球中的幻想鄉一樣，月球的“內部”也存在一個幻想鄉——月之都。而月之都的居民——月之民在很久以前便居住於月之都中。他們與人類相似，但是卻有着極長的壽命和一雙兔的耳朵，因此無法確定他們是否曾經是人類的一員。他們有着很高的科技水準，就連幻想鄉最強的妖怪八雲紫也曾敗在他們的手下。不過他們是和平主義者，一直以來都和平地居住在月球“內部”。直到阿波羅計劃的成功，令他們憤怒的以爲地球人企圖進攻月球，產生了進攻地球的計劃。但最終在月之頭腦永琳的推動下取消了計劃。之後八雲紫又進行了第二次進攻，儘管在名義上屬於失敗，但是其領導者綿月家還是以一人之力擊倒了咲夜，蕾米麗亞，魔裏沙，靈夢四位幻想鄉中數一數二的強者，足以可見月之民的強大實力。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 6 點屬性自由分配，最高項不超過 2 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="D">
+<div class="tb" id="f-1-0" data-trait="屬性自由分配" data-level="D">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>共 6 點屬性自由分配，最高項不超過 2 。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="月民領域" data-level="D">
+<div class="tb" id="f-1-1" data-trait="月民領域" data-level="D">
 <div class="tb-name">月民領域</div>
 <div class="tb-text"><p>你在以下領域選擇一項並獲得對應的好處，一旦選定不可更改。</p><p>士兵之路：你在弓箭，槍械，白刃，運動技能中選擇一項並提升一級，最多提升至 5 級。</p><p>科技之路：你的科學技能提升 1 級，最多提升至 5 級。</p><p>醫藥之路：你的醫學技能提升 1 級，最多提升至 5 級。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="月民領域"></div>
 
 </div>
-<div class="tb" data-trait="兔耳" data-level="D">
+<div class="tb" id="f-1-2" data-trait="兔耳" data-level="D">
 <div class="tb-name">兔耳<span class="rank">雙正特性一負特性</span></div>
 <div class="tb-text"><p>你獲得靈敏聽覺。當你有一回合沒有主動進行過移動時，你獲得等同於你感知值 *1 米的盲感，持續至你主動進行移動，該盲感基於聽覺，因此一旦你失去聽力，則同樣會失去該盲感能力。敵人可以承受 4 點特定部位攻擊減值對你的兔耳進行攻擊，對你造成等同於傷害值的耳鳴點數，你以強韌豁免。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="兔耳"></div>
@@ -163,19 +179,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 6 點屬性自由分配，最高項不超過 3 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="C">
+<div class="tb" id="f-1-3" data-trait="屬性自由分配" data-level="C">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>共 6 點屬性自由分配，最高項不超過 3 。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 月民領域" data-level="C">
+<div class="tb" id="f-1-4" data-trait="提升 - 月民領域" data-level="C">
 <div class="tb-name">提升 - 月民領域</div>
 <div class="tb-text"><p>根據你在 D 級選擇的路線，你獲得以下對應的一項好處：</p><p>士兵之路：你在弓箭，槍械，白刃，運動技能中選擇一項並在其相關檢定中獲得【 9 加骰】，若已爲【 9 加骰】則改爲獲得 1 點附加成功。</p><p>科技之路：你在進行電腦相關檢定時可以用科技技能代替電腦技能進行檢定，你所製造的科技本質的防具可以額外增加 1 點盔甲防禦，你所製造的科技本質的武器可以額外增加 1 點武器傷害。</p><p>醫藥之路：你獲得 1 點快速醫療。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升 - 月民領域"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 兔耳" data-level="C">
+<div class="tb" id="f-1-5" data-trait="提升 - 兔耳" data-level="C">
 <div class="tb-name">提升 - 兔耳</div>
 <div class="tb-text"><p>你獲得等同於你敏感範圍的盲感，這種盲感基於聽力，因此一旦你失去聽力，則同樣會失去該盲感能力。你現在可以使用一個移動動作將你的兔耳切換成普通耳朵，切換成普通耳朵後其他單位無法對你的兔耳進行特定部位攻擊，但本特性提供的盲感範圍會減少一半。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升 - 兔耳"></div>
@@ -190,19 +206,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 8 點屬性自由分配，最高項不超過 4 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="B">
+<div class="tb" id="f-1-6" data-trait="屬性自由分配" data-level="B">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>共 8 點屬性自由分配，最高項不超過 4 。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 兔耳" data-level="B">
+<div class="tb" id="f-1-7" data-trait="提升 - 兔耳" data-level="B">
 <div class="tb-name">提升 - 兔耳</div>
 <div class="tb-text"><p>現在你不會再因敵人攻擊你的兔耳而承受耳鳴點數，你在展現兔耳時獲得等同於你敏感範圍兩倍的盲感，這種盲感基於聽力，因此一旦你失去聽力，則同樣會失去該盲感能力。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升 - 兔耳"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 月民領域" data-level="B">
+<div class="tb" id="f-1-8" data-trait="提升 - 月民領域" data-level="B">
 <div class="tb-name">提升 - 月民領域<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>根據你在 D 級選擇的路線，你獲得以下對應的一項好處：</p><p>士兵之路：你在弓箭，槍械，白刃，運動技能中選擇一項並在防禦上獲得等同於該技能等級的的閃避加值，並且你在使用該項技能作爲關鍵技能進行攻擊檢定時，你在該檢定中獲得等同於你感知值一半的內在加值。</p><p>科技之路：你在使用由你自己製作的物品進行對應的檢定時（如槍械射擊，駕駛載具等），你獲得等同你科學技能值的內在加值。</p><p>並且任何目標若使用你所製造的物品，其對應的使用上獲得相當於你傳奇智力的器械加值（如防具則在防禦獲得器械加值，如攻擊則在攻擊檢定上獲得器械加值等）。</p><p>醫藥之路：當你位於戰鬥場景中時，你每輪行動開始時都可以選擇壓制你身上任意點快速醫療和再生效果，這會導致你該回合無法享受被你壓制的快速醫療和再生帶來的效果，之後你獲得等額的“醫藥”點數，你最多隻能儲存等同於你耐力值 *1 點“醫藥”點數，但你每有 1 個傳奇耐力或是在醫學技能上有 1 個附加成功，便可以使你能儲存的“醫藥”點數上限增加 5 點。你可以花費 1 個迅捷動作，消耗任意點“醫藥”點數同時爲你視距範圍內（必須有視野線與效果線）的不超過你醫學技能上的附加成功數 +1 名單位恢復生命值，每 2 點“醫藥”點數可以恢復 1 點惡性傷害或 2 點嚴重傷害或 4 點衝擊傷害。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升 - 月民領域"></div>
@@ -216,25 +232,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 12 點屬性自由分配，最高項不超過 6 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 領域大師" data-level="A">
+<div class="tb" id="f-1-9" data-trait="提升 - 領域大師" data-level="A">
 <div class="tb-name">提升 - 領域大師</div>
 <div class="tb-text"><p>根據你在 D 級選擇的路線，你獲得以下對應的一項好處：</p><p>士兵之路：你在弓箭，槍械，白刃，運動技能中選擇一項，你在使用該項技能作爲關鍵技能進行攻擊檢定時，你在該檢定中再獲得等同於你傳奇力量和傳奇敏捷之和的內在加值，並且獲得對應技能的全部專業，同時其檢定變爲【 8 加骰】，若已爲【 8 加骰】則改爲獲得 3 點附加成功。</p><p>科技之路：你所擁有的全部手藝子技能提升 1 級，最高到 9 級。並且你現在若解讀了一個物品的圖紙，則你可以將該物品拆解，如同製造檢定一般， DC 等同於製作該物品的 DC ，拆解成功則獲得相當於該物品 1/3 支線和價格的材料用於製造其他物品。</p><p>醫藥之路：你的醫學技能提升 1 級，最高提升至 11 級。你以任何方式造成傷害時，可以進行一次 DP 數等同於該次傷害值的檢定，將該次檢定的成功數作爲“醫藥”點數儲存起來。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升 - 領域大師"></div>
 
 </div>
-<div class="tb" data-trait="真實之月" data-level="A">
+<div class="tb" id="f-1-10" data-trait="真實之月" data-level="A">
 <div class="tb-name">真實之月</div>
 <div class="tb-text"><p>在夜晚（不同世界對於夜晚的定義可能各不相同，具體可由 ST 裁定），你在所有屬性上獲得 1 點環境加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="真實之月"></div>
 
 </div>
-<div class="tb" data-trait="幻想鄉絕不按常理出牌" data-level="A">
+<div class="tb" id="f-1-11" data-trait="幻想鄉絕不按常理出牌" data-level="A">
 <div class="tb-name">幻想鄉絕不按常理出牌</div>
 <div class="tb-text"><p>根據你在 D 級月民領域特性選擇的路線，你獲得以下對應的一項好處：</p><p>士兵之路：你立刻獲得一個 C 級（包括 CC 級）強化（包括瞳術，招式，心法，身法，改造、物品等，但這不能讓你擁有雙血統、改造、瞳術、修真功法等），你仍需滿足其前提要求，但若該強化有無支線、 D 級或 C 級，則你可以一併獲得。</p><p>科技之路：你現在可以製造魔幻本質的物品以及【神兵】特性的物品。</p><p>醫藥之路：你可以獲得支線總和不超過 B 級的，能夠恢復生命值的技能（包括但不限於提供臨時的快速醫療的技能、直接恢復生命值的技能、提供臨時生命的技能等）並獲得它們，雙支線的技能依舊視作雙支線計算。（ 1 個 DD 級技能 =1 個 C 級技能； 1 個 DD 級技能 +2 個 D 級技能 =2 個 C 級技能； 2 個 C 級技能 =1 個 B 級技能，以此類推。）由於“能夠恢復生命值”這一描述較爲含糊，因此在挑選技能時請與 ST 溝通並達成共識，具體可挑選哪些技能由 ST 裁定。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="幻想鄉絕不按常理出牌"></div>
 
 </div>
-<div class="tb" data-trait="屬性自由分配" data-level="A">
+<div class="tb" id="f-1-12" data-trait="屬性自由分配" data-level="A">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>共 12 點屬性自由分配，最高項不超過 6 。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="屬性自由分配"></div>

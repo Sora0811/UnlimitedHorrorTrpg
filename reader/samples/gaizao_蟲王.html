@@ -123,26 +123,42 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>蟲王</h1>
 <div class="meta"><span><b>本質</b>特異本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">改造與強化</a></nav>
-<section id="s0" id="sec-8760703237315176139" class="block"><h2>改造與強化</h2><div class="levels">
+<section id="s0" id="sec-8044407357703118100" class="block"><h2>改造與強化</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">變異軀體</span>
 <span class="price">B+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷+4（增強加值）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值類型改變" data-level="變異軀體">
+<div class="tb" id="f-1-1" data-trait="加值類型改變" data-level="變異軀體">
 <div class="tb-name">加值類型改變</div>
 <div class="tb-text"><p>屬性：敏捷+4（增強加值）</p></div>
 <div class="tb-choice" data-choice-level="變異軀體" data-trait="加值類型改變"></div>
 
 </div>
-<div class="tb" data-trait="變異軀體" data-level="變異軀體">
+<div class="tb" id="f-1-0" data-trait="變異軀體" data-level="變異軀體">
 <div class="tb-name">變異軀體<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你的手指末端進化出比鑽石更堅硬的撕裂爪――而且不止雙手，因爲另一對手臂從你的肩膀處伸出。這是四把傷害6L，破甲4，8加骰的天生武器，你可以使用白刃或者肉搏技能作爲關鍵技能檢定以及傷害上限，你在使用其進行攻擊時，自動視爲具有“武器嫺熟”專長，即使你不滿足專長的先決條件。</p><p>此外，在投擲先攻之後，每個回合開始時，你都可以改變身體的形態，產生某些效果，持續到你的下一回合開始時。你不可以選擇與上一回合相同的形態。你可以從以下形態中選擇：</p><p>劈裂爪：變異軀體爲你帶來的天生武器在攻擊檢定上獲得4點附加成功。</p><p>防禦本能：本回閤中，你的防禦獲得4點附加成功。</p><p>保護甲殼：若你具有任何皮膚強化，則你在天生防禦上增加6點，並且獲得 2點全傷害吸收。</p></div>
 <div class="tb-choice" data-choice-level="變異軀體" data-trait="變異軀體"></div>
@@ -158,19 +174,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：感知+6（增強加值）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="軀體增強" data-level="強化 巢穴領主">
+<div class="tb" id="f-1-2" data-trait="軀體增強" data-level="強化 巢穴領主">
 <div class="tb-name">軀體增強</div>
 <div class="tb-text"><p>你撕裂爪的傷害現在提升爲9L，獲得等同於自身基礎速度的攀爬速度，處於你觸及範圍內的生物承受5點恐懼點數，無法豁免，同時你可以同時獲得“變異軀體”的所有狀態。</p></div>
 <div class="tb-choice" data-choice-level="強化 巢穴領主" data-trait="軀體增強"></div>
 
 </div>
-<div class="tb" data-trait="加值類型改變" data-level="強化 巢穴領主">
+<div class="tb" id="f-1-3" data-trait="加值類型改變" data-level="強化 巢穴領主">
 <div class="tb-name">加值類型改變</div>
 <div class="tb-text"><p>屬性：感知+6（增強加值）</p></div>
 <div class="tb-choice" data-choice-level="強化 巢穴領主" data-trait="加值類型改變"></div>
 
 </div>
-<div class="tb" data-trait="單屬性上限突破" data-level="強化 巢穴領主">
+<div class="tb" id="f-1-4" data-trait="單屬性上限突破" data-level="強化 巢穴領主">
 <div class="tb-name">單屬性上限突破</div>
 <div class="tb-text"><p>屬性：感知+6（增強加值）</p></div>
 <div class="tb-choice" data-choice-level="強化 巢穴領主" data-trait="單屬性上限突破"></div>
@@ -186,25 +202,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓靈能技能樹</span><span class="mark attr">屬性：共12點屬性，自由分配，單屬性最高獲得6點 ，屬性加值爲增強加值</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值類型改變" data-level="皇帝/女皇">
+<div class="tb" id="f-1-7" data-trait="加值類型改變" data-level="皇帝/女皇">
 <div class="tb-name">加值類型改變</div>
 <div class="tb-text"><p>屬性：共12點屬性，自由分配，單屬性最高獲得6點 ，屬性加值爲增強加值</p></div>
 <div class="tb-choice" data-choice-level="皇帝/女皇" data-trait="加值類型改變"></div>
 
 </div>
-<div class="tb" data-trait="屬性自由分配" data-level="皇帝/女皇">
+<div class="tb" id="f-1-8" data-trait="屬性自由分配" data-level="皇帝/女皇">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>屬性：共12點屬性，自由分配，單屬性最高獲得6點 ，屬性加值爲增強加值</p></div>
 <div class="tb-choice" data-choice-level="皇帝/女皇" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="不可抗拒之誘惑" data-level="皇帝/女皇">
+<div class="tb" id="f-1-5" data-trait="不可抗拒之誘惑" data-level="皇帝/女皇">
 <div class="tb-name">不可抗拒之誘惑</div>
 <div class="tb-text"><p>購買時，選擇一個種族（通常是人類）。你獲得了一個該種族的完美形態，對審美觀符合你的外型的異性生物――或者同性生物，如果它是同性戀。你的舉手抬足，一顰一笑，隻言片語都具有莫大的威力。在對他們進行表達、威嚇、說服與社交檢定時，你獲得12DP表現加值。</p></div>
 <div class="tb-choice" data-choice-level="皇帝/女皇" data-trait="不可抗拒之誘惑"></div>
 
 </div>
-<div class="tb" data-trait="王者之逆鱗" data-level="皇帝/女皇">
+<div class="tb" id="f-1-6" data-trait="王者之逆鱗" data-level="皇帝/女皇">
 <div class="tb-name">王者之逆鱗</div>
 <div class="tb-text"><p>購買時，指定一種你絕對無法容忍的行爲。當你目睹、感知到這種行爲在你身邊發生，王者的怒火將燒盡一切觸犯了你禁忌的無知者――你立即陷入一種令人驚怖的狂暴狀態，你的所有蟲族基因，無論顯性植入還是隱性植入，都會覺醒並被展現。你承受不可避免不可無視的8點亢奮點數，以及如下效果：</p><p>在一切力量、敏捷與耐力相關檢定上，你獲得12DP表現加值以及4點附加成功。此外，你意志檢定獲得4點附加成功。</p><p>若你移動，則只要場景允許，你必須向着觸犯你禁忌的生物移動。若你攻擊且該生物在你觸及範圍/射程之內，則你必須以該生物爲第一目標。</p></div>
 <div class="tb-choice" data-choice-level="皇帝/女皇" data-trait="王者之逆鱗"></div>
@@ -220,25 +236,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共12點屬性，自由分配，單屬性最高獲得6點 ，屬性加值爲增強加值</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值類型改變" data-level="蟲巢暴君">
+<div class="tb" id="f-1-11" data-trait="加值類型改變" data-level="蟲巢暴君">
 <div class="tb-name">加值類型改變</div>
 <div class="tb-text"><p>屬性：共12點屬性，自由分配，單屬性最高獲得6點 ，屬性加值爲增強加值</p></div>
 <div class="tb-choice" data-choice-level="蟲巢暴君" data-trait="加值類型改變"></div>
 
 </div>
-<div class="tb" data-trait="屬性自由分配" data-level="蟲巢暴君">
+<div class="tb" id="f-1-12" data-trait="屬性自由分配" data-level="蟲巢暴君">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>屬性：共12點屬性，自由分配，單屬性最高獲得6點 ，屬性加值爲增強加值</p></div>
 <div class="tb-choice" data-choice-level="蟲巢暴君" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="巢穴指揮官" data-level="蟲巢暴君">
+<div class="tb" id="f-1-9" data-trait="巢穴指揮官" data-level="蟲巢暴君">
 <div class="tb-name">巢穴指揮官<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>只要你沒有陷入驚懼、無助或死亡的狀態，任何與你同一場景的盟友就在攻擊檢定以及對抗性檢定上獲得10DP表現加值。此外，當這些生物攻擊措手不及的對手時，則可以在攻擊檢定上投2次，並選擇較好的結果。</p></div>
 <div class="tb-choice" data-choice-level="蟲巢暴君" data-trait="巢穴指揮官"></div>
 
 </div>
-<div class="tb" data-trait="無法形容的恐怖" data-level="蟲巢暴君">
+<div class="tb" id="f-1-10" data-trait="無法形容的恐怖" data-level="蟲巢暴君">
 <div class="tb-name">無法形容的恐怖</div>
 <div class="tb-text"><p>只要你沒有陷入驚懼、無助或死亡的狀態，任何與你同一場景的敵人就承受無豁免的15點恐懼點數。此外，若你的觸及範圍有單位時，則在其每輪開始時，必須與你進行意志對抗，每失敗1點，恐懼點數增加1點，持續到你的下個回合開始時。</p></div>
 <div class="tb-choice" data-choice-level="蟲巢暴君" data-trait="無法形容的恐怖"></div>
@@ -254,25 +270,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓靈能技能樹</span><span class="mark attr">屬性：耐力+8，智力+8，感知+8（增強加值）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值類型改變" data-level="腦蟲">
+<div class="tb" id="f-1-16" data-trait="加值類型改變" data-level="腦蟲">
 <div class="tb-name">加值類型改變</div>
 <div class="tb-text"><p>屬性：耐力+8，智力+8，感知+8（增強加值）</p></div>
 <div class="tb-choice" data-choice-level="腦蟲" data-trait="加值類型改變"></div>
 
 </div>
-<div class="tb" data-trait="心靈感應" data-level="腦蟲">
+<div class="tb" id="f-1-13" data-trait="心靈感應" data-level="腦蟲">
 <div class="tb-name">心靈感應</div>
 <div class="tb-text"><p>你能夠感覺到同一場景內所有的生物，以及每感知值1000米範圍內的所有生物，除非他們被超自然能力所屏蔽。你也能夠和他們自由的心靈對話。以一個迅捷動作，以你的智力+理解（洞察）對抗其中任意一個生物的意志檢定，你每勝出1點，就可以瞭解該生物的一段思想，包括他記得或記不得的記憶、潛意識，等等。此外，你每勝出1點，就在對該生物的攻擊檢定中獲得1點附加成功，持續1輪。</p></div>
 <div class="tb-choice" data-choice-level="腦蟲" data-trait="心靈感應"></div>
 
 </div>
-<div class="tb" data-trait="無盡識海" data-level="腦蟲">
+<div class="tb" id="f-1-14" data-trait="無盡識海" data-level="腦蟲">
 <div class="tb-name">無盡識海</div>
 <div class="tb-text"><p>通過與遙遠的種族羣體意識合一，你的靈魂永遠不會消散，肉體的毀滅對你來說不過是一個容器被打破然後再次重組的過程，你也免疫衰老。同時，你免疫因傷害，即死而造成的死亡效果（屬性傷害會讓你死去）。當你死亡時，你的惡性傷害填滿，但是不會死亡，此時你陷入昏迷。直到你的生命值回覆爲1點完好後你會立即醒來，但是，具有【神兵】屬性的武器會切斷你與種羣識海的鏈接，使你死亡，也就是說，造成你致死傷害或者效果帶有【神兵】特性，你將死亡。</p></div>
 <div class="tb-choice" data-choice-level="腦蟲" data-trait="無盡識海"></div>
 
 </div>
-<div class="tb" data-trait="羣體意識" data-level="腦蟲">
+<div class="tb" id="f-1-15" data-trait="羣體意識" data-level="腦蟲">
 <div class="tb-name">羣體意識</div>
 <div class="tb-text"><p>你可以將諸多生物的心靈緊緊的鏈接在一起，你們是一些個體，但你們又是一個羣體；你可以使用一個標準動作，將一個自願的生物加入自身的羣體意識網絡，或者同樣以一個標準動作將之逐出。該生物也可以選擇隨時中斷與此羣體意識網絡之間的聯繫。你最多可以在此羣體意識網絡中添加不超過你感知值數量的自願生物，這會帶來以下效果：</p><p>只要你們中任意一個生物針對某攻擊不是措手不及，那麼所有人都不是。</p><p>你們可以任意消耗網絡中其他生物的意志力。只要整個羣體意識網絡中有任意一個生物的意志力池不爲空，你們就全部視爲意志力槽未空。</p><p>羣體意識網絡中的所有生物視爲心靈鏈接。</p></div>
 <div class="tb-choice" data-choice-level="腦蟲" data-trait="羣體意識"></div>

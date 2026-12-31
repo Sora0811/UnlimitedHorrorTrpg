@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>示現流</h1>
@@ -134,7 +150,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>示現流<span class="price">D + 500</span></h4>
 <div class="effect"><p>你的白刃或駕駛提升一級，最高到 5. 你的先攻 +2.</p></div>
 </article>
@@ -145,25 +161,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-0" data-branch="">
 <h4>斬艦刀 ・ 電光石火<span class="price">D+500</span></h4>
 <p>雖然名字叫做斬艦刀 ・ 電光石火，其實使用其他分類爲刀或者劍的武器也能使用。</p><div class="effect"><p>標準動作使用，進行一次白刃近戰攻擊檢定，使出電光石火的一擊，對此次攻擊，這視爲 D 級的措手不及。同時你的先攻提升 4 點，持續一輪，這會影響你下一輪的行動順序。</p></div>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-1" data-branch="">
 <h4>斬艦刀 ・ 大車輪<span class="price">C+1000</span></h4>
 <div class="effect"><p>標準動作使用，將手中的武器丟出去，此時武器視爲投擲武器，使用白刃代替投擲進行一次投擲攻擊。武器旋轉呼嘯的飛向敵方，基本投擲距離 100 米，具有【威猛 6 】。下輪你會和開始時，武器會回到你的手上。如果載具使用此招式，則在攻擊檢定上獲得 4DP 招式加值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-2" data-branch="">
 <h4>斬艦刀 ・ 雷光斬<span class="price">C+2000</span></h4>
 <div class="effect"><p>整輪動作使用，進行一次衝鋒攻擊，此次攻擊中你獲得飛行效果，機動性良好，且可以曲線衝鋒。此次攻擊額外具有 6 點速度加值，造成傷害後，對方可以使用反射動作，進行一次反射檢定並進行一次移動（若如此做，下回合無法再進行移動，但是依然保有移動動作），減免造成的傷害。</p></div>
 </article>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-3" data-branch="">
 <h4>斬艦刀 ・ 雲耀的太刀<span class="price">B+4000</span></h4>
 <div class="effect"><p>標準動作使用，選擇一名敵人，額外增加相當於該敵人體積的 DP ，然後對目標進行從上到下進行一刀兩斷的攻擊。對目標以及攻擊直線（斬艦刀體積 / 米）上的角色造成範圍傷害，除攻擊目標以外的角色可進行反射豁免降低傷害，此次攻擊會將敵人從頭到腳劈成兩半，因此可以視爲對頭部進行攻擊，並且忽略頭部特殊部位減值，並且忽略 6 點任意類型傷害減免、傷害抵消或傷害吸收。</p></div>
 </article>

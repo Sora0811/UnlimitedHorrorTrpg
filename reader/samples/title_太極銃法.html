@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>太極銃法</h1>
@@ -131,7 +147,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>無。</p></div></section>
-<section id="s1" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">太極銃法總綱</span>
@@ -139,13 +155,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：內力</span><span class="mark tree">技能樹：開啓太極銃法技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="《射銃》" data-level="D">
+<div class="tb" id="f-2-0" data-trait="《射銃》" data-level="D">
 <div class="tb-name">《射銃》</div>
 <div class="tb-text"><p>當你進行遠程槍械攻擊時，若你該次攻擊使用的是實彈，則這次攻擊獲得3DP招式加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="《射銃》"></div>
 
 </div>
-<div class="tb" data-trait="《藏銃》" data-level="D">
+<div class="tb" id="f-2-1" data-trait="《藏銃》" data-level="D">
 <div class="tb-name">《藏銃》<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你只需花費1個自由動作便能將1把體積不大於自身體積-2的槍械武器收入衣物內，以此法收入的槍械武器不會被任何方式發現，取出任意把以此法收入的槍械是1個自由動作，你同一時間只能以此法收起4把槍械武器。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="《藏銃》"></div>
@@ -158,22 +174,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>《避銃》<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>藉由對槍械的深刻理解，掌握太極銃法的武者可以輕鬆閃避普通的槍械射擊</p><div class="effect"><p>《射銃》特性提供的招式加值提升2點，並且現在你能夠忽略8點【高速優勢】</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>《爆銃》<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點內力</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>所有敵方目標</span><span><b>持續</b>立即</span></div>
 <p>藉由內力的灌輸，可以將子彈化爲迸發的載體。</p><div class="effect"><p>被動效果：《射銃》招式加值提升2點；選一方向作遠程槍械攻擊檢定，對該方向20米內敵方造成武器傷害*1點物理嚴重傷害，反射豁免</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-2" data-branch="">
 <h4>《甩銃》<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>現在你學會用太極勁甩動槍械，令到子彈飛出神奇的弧線</p><div class="effect"><p>被動效果：《射銃》招式加值提升2點；實彈遠程槍械攻擊能無視目標防禦上最多8點掩蔽加值</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-3" data-branch="">
 <h4>《飛銃》<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>無</span><span><b>射程</b>見下</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>1輪</span></div>
 <p>被稱爲“佛朗機跳”的神奇技巧。</p><div class="effect"><p>單手持槍械作遠程攻擊（不造成效果、耗1發彈藥），反向移動最多100米；移動中視同笨拙飛行與懸浮</p></div>
@@ -181,7 +197,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-4" data-branch="">
 <h4>《銃鬥勢》<span class="price">C+2000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>將雙槍尾端相對，進入一蠅不能落的聽勁境界。</p><div class="effect"><p>防禦+8洞察加值；受攻擊後可花反射動作對攻擊方作一次遠程槍械攻擊；佔用身法位</p></div>

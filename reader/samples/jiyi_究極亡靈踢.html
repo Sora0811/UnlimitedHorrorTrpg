@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>究極亡靈踢</h1>
@@ -134,7 +150,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-0" data-branch="">
 <h4>究極亡靈踢<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>消耗</b>3 點能量</span></div>
 <p>於無限接近又無限遙遠的世界的格鬥技巧 , 有人說，那是個機械才能使用的戰術動作，有人說，只要領悟了武技與氣魄的完美組合，就算是一般人也能使出這驚人的一擊。不管這一技巧的起源如何，它熱血豪邁的風格深受一批格鬥家的推崇。如果你在冒險中見到有人咆哮着飛踢對手，也許，他已經修習了究極亡靈踢。</p><p>可選：這是一個需要氣魄的戰鬥招勢，如果你在發動他的時候配合雄壯的吶喊，熱血的臺詞，可以在攻擊 DP 中得到不超過風度數值一半的士氣加值（上限 5 ）</p><div class="effect"><p>：全力攻擊發動，因此基礎防禦 -4 ，射程等於你的運動數值米，你高高跳起飛踢對手，對射程內的一個目標發起基本近戰攻擊時，以敏捷 + 運動對抗對手的敏捷 + 運動，若你勝出，則可減少對手等於差值的防禦自動，若你給對手造成傷害，以你的力量 + 肉搏對抗對手的體魄 + 體積，你每勝出一點，可追加一點不可避免的嚴重傷害，這屬於士氣加值，這一擊結束後，你落在你離目標最近的相鄰格</p></div>

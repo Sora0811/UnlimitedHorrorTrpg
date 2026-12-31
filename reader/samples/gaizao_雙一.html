@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>雙一</h1>
@@ -130,20 +146,20 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>其特徵是有明顯的黑眼圈，頭髮油膩，並且喜歡在嘴裏含釘子。有預言和詛咒的能力，對神祕事物 如妖魔鬼怪等十分感興趣。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能樹</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+500</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：靈力</span><span class="mark tree">技能樹：開啓雙一D級技能樹</span><span class="mark attr">屬性：決心+2，沉着+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="詛咒之力" data-level="D">
+<div class="tb" id="f-1-0" data-trait="詛咒之力" data-level="D">
 <div class="tb-name">詛咒之力</div>
 <div class="tb-text"><p>當你攻擊時，你可以無需動作將嘴裏的釘子刺破自己的嘴脣，對自己造成不超過你傳奇決心或傳奇沉着點不可避免的褻瀆嚴重傷害，並在下一次攻擊檢定上獲得所承受的傷害值*2點DP的洞察加值，並且你的嘴裏永遠視爲擁有足夠量的釘子，但這個釘子只能用於施展本特性。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="詛咒之力"></div>
 
 </div>
-<div class="tb" data-trait="靈力技能" data-level="D">
+<div class="tb" id="f-1-1" data-trait="靈力技能" data-level="D">
 <div class="tb-name">靈力技能</div>
 <div class="tb-text"><p>你現在可以使用和學習相當於改造等級的靈力通用技能。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="靈力技能"></div>
@@ -158,13 +174,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓雙一C級技能樹</span><span class="mark attr">屬性：決心+3 ， 沉着+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="雙一的蠟燭頭冠" data-level="C">
+<div class="tb" id="f-1-2" data-trait="雙一的蠟燭頭冠" data-level="C">
 <div class="tb-name">雙一的蠟燭頭冠<span class="rank">雙正一負</span></div>
 <div class="tb-text"><p>你獲得了一個綁着兩根永遠燃燒的蠟燭的頭冠，這個頭冠無法摘下，也無法摧毀。從此後，你無法穿戴盔甲，但是你可以在防禦上獲得等同於傳奇決心+傳奇沉着點數的能量防禦。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="雙一的蠟燭頭冠"></div>
 
 </div>
-<div class="tb" data-trait="詛咒之力" data-level="C">
+<div class="tb" id="f-1-3" data-trait="詛咒之力" data-level="C">
 <div class="tb-name">詛咒之力</div>
 <div class="tb-text"><p>當你施展帶有【詛咒】關鍵詞的能力時 ， 獲得相當於傳奇決心以及傳奇沉着取高 /點DP 褻瀆加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="詛咒之力"></div>
@@ -179,13 +195,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：決心+4 ， 沉着+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="替身" data-level="B">
+<div class="tb" id="f-1-4" data-trait="替身" data-level="B">
 <div class="tb-name">替身<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>獲得目標的毛髮皮屑或生辰八字之後，你可以花費10分鐘的時間做成一個持續時間爲成功數*1分鐘的體積1的不會損壞的娃娃，你可以對娃娃施展任何具有【詛咒】關鍵詞的能力 ， 這些能力都會同步影響目標 。 這是一個 B 級因果律源的效果 。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="替身"></div>
 
 </div>
-<div class="tb" data-trait="歸一" data-level="B">
+<div class="tb" id="f-1-5" data-trait="歸一" data-level="B">
 <div class="tb-name">歸一</div>
 <div class="tb-text"><p>當你進行意志檢定時，你獲得相當於你沉着值一半的DP內在加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="歸一"></div>
@@ -201,12 +217,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">D級</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="D級">
+<article class="skill" id="k-2-0" data-branch="D級">
 <h4>咒魂<span class="price">D + 5 00</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>啓動DC</b>4</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>你的靈力啓動檢定的成功數/輪</span></div>
 <div class="effect"><p>持續時間內，你獲得相當於改造等級/點快速醫療。</p></div>
 </article>
-<article class="skill" data-branch="D級">
+<article class="skill" id="k-2-1" data-branch="D級">
 <h4>苦水<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>啓動DC</b>4</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>見下</span></div>
 <p>苦水太澀，卻還能解渴</p><div class="effect"><p>你進行以此靈力檢定製造出一碗黃色的散發着黃連氣味的苦水，飲用者獲得等同於你傳奇決心+傳奇沉着/點天生防禦，同時獲得等額不可豁免的噁心點數。</p><p>水和飲用後的效果公用持續時間，持續時間爲你 的靈力啓動檢定的成功數/分鐘。</p><p>增幅：每提升3點DC，則天生防禦提升1點，同時噁心點數等額提升。</p></div>
@@ -217,17 +233,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">C級</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="C級">
+<article class="skill" id="k-2-2" data-branch="C級">
 <h4>燃燭<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>啓動DC</b>6</span><span><b>射程</b>決心* 10 米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>傳奇決心+1輪</span></div>
 <p>你的生命就像這燭火一般燃燒殆盡</p><div class="effect"><p>目標進行強韌豁免 ，DC爲你的靈力啓動檢定的成功數。 若你勝出，則在持續時間內，目標每輪行動開始時都會受到差值的腐蝕嚴重傷害，每次受到的傷害上限爲傳奇沉着 +1點， 同一個單位同一時間只能受到1個由你施展的本效果影響。</p><p>增幅：每提升3點DC，則傷害上限增加1點。</p><p>研發：支付12XP進行研發，隨後你可以將本能力結合在一次攻擊中施展 ， 此時動作改爲 “附加在一次攻擊動作中”，射程改爲“與該次攻擊相同” 。</p><p>這是一個 C級 詛咒效果 。</p></div>
 </article>
-<article class="skill" data-branch="C級">
+<article class="skill" id="k-2-3" data-branch="C級">
 <h4>厭咒<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>當敵人進行攻擊時，若其攻擊範圍內有除你以外的其他攻擊目標時，其進行一個意志檢定，DC爲你的沉着值，若其失敗敵人將會在選擇攻擊目標時忽略你，即使範圍攻擊也會不自覺的避開你，這是一個B級影響心靈的能力。</p></div>
 </article>
-<article class="skill" data-branch="C級">
+<article class="skill" id="k-2-4" data-branch="C級">
 <h4>蠟像<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>啓動DC</b>6</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個資源目標</span><span><b>持續</b>靈力檢定成功數*1分鐘</span></div>
 <p>是我？還是蠟像？</p><div class="effect"><p>你可以選擇一個自願目標爲其製作一個蠟像，蠟像的外貌造型與目標完全一致，包括裝備衣着等，但蠟像的裝備不具備任何效果，也不具備任何特殊能力，生命值爲1，蠟像可以如同正常人一樣移動或說話，除非擁有免疫詛咒能力，否則無法通過觀察發現蠟像與本人的區別，你可指揮這個蠟像按照你的要求行動，</p><p>你們之間視爲具有傳心術，在判斷屬性時蠟像視爲全屬性爲1，沒有任何技能等級，也沒有任何專長，具有正常人類的智能，你最多可以同時擁有不超過傳奇決心+傳奇沉着個蠟像。這些蠟像無法獲得任何強化和兌換（除了物品），若機緣巧合之下，蠟像完成的任務或者殺死的目標，你不會獲得任何獎勵。</p></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">瞳術</div>
 <h1>銀白之瞳</h1>
@@ -130,13 +146,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>描述：據說這是主神在複製某位輪迴者時衍生的失敗作品，儘管部分的模擬了那名輪迴者一定程度的智慧，然而卻幾乎百分之百的繼承了那名輪迴者絕對冷漠的性格。在無數次調整未果之後，主神將這個能力偷偷的在空間裏出售，期望有人能夠破解這個無盡的死循環。</p><p>這個瞳術在使用時，瞳孔會變成純粹的銀白色，並且此時人物會進入『絕對理智』的狀態，計算能力、思維速度、洞察力大幅度提高，但同時也會失去感情，以絕對理性的方式進行思考。</p></div>
 </header>
 <nav class="toc"><a href="#s0">稱號等級</a></nav>
-<section id="s0" id="sec-3256780172167902029" class="block"><h2>稱號等級</h2><div class="levels">
+<section id="s0" id="sec-2099227901780686046" class="block"><h2>稱號等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力+2 決心+1 沉着+1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="絕對理智" data-level="D">
+<div class="tb" id="f-1-0" data-trait="絕對理智" data-level="D">
 <div class="tb-name">絕對理智<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你可以花費一個自由動作或反射動作支付1點意志力開啓本瞳術，持續一個場景，但你可以花費一個自由動作主動關閉本瞳術。</p><p>本瞳術開啓期間，你免疫相當於瞳術等級的影響心靈的效果影響，當你使用意志力的基礎用法強化你一次包含智力或感知在內的檢定時，你在該次檢定中額外獲得3DP完美加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="絕對理智"></div>
@@ -151,7 +167,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力+3 感知+1 決心+1 沉着+1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-絕對理智" data-level="C">
+<div class="tb" id="f-1-1" data-trait="提升-絕對理智" data-level="C">
 <div class="tb-name">提升-絕對理智<span class="rank">三特性</span></div>
 <div class="tb-text"><p>現在本瞳術開啓期間，你在智力與感知相關檢定上獲得2DP洞察加值，當你使用意志力的基礎用法強化你一次包含智力或感知在內的檢定時，你還可以在該次檢定中獲得2個附加成功，其他效果與D級相同。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升-絕對理智"></div>
@@ -166,7 +182,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力+4 決心+2 沉着+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-絕對理智" data-level="B">
+<div class="tb" id="f-1-2" data-trait="提升-絕對理智" data-level="B">
 <div class="tb-name">提升-絕對理智<span class="rank">三特性</span></div>
 <div class="tb-text"><p>現在本瞳術開啓期間，你在使用意志力的基礎用法強化你一次包含智力或感知在內的檢定時，你在該次檢定中還可以獲得相當於你傳奇智力與傳奇感知之和的完美加值，並且本次的檢定獲得【9加骰】，其他效果與D級和C級相同。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-絕對理智"></div>
@@ -181,7 +197,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力+6 感知+2 決心+2 沉着+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-絕對理智" data-level="A">
+<div class="tb" id="f-1-3" data-trait="提升-絕對理智" data-level="A">
 <div class="tb-name">提升-絕對理智<span class="rank">三特性</span></div>
 <div class="tb-text"><p>現在本瞳術開啓期間，你改爲可以免疫A級以下影響心靈的效果影響，你在使用意志力的基礎用法強化你一次包含智力或感知在內的檢定時，可以選擇額外花費1點意志力強化該次檢定，若你以此法投入了至少2點意志力來強化該次檢定，那麼該次檢定還會獲得【8加骰】，其他效果與D級、C級和B級相同。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-絕對理智"></div>

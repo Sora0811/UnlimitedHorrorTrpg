@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>煉氣士</h1>
@@ -130,20 +146,20 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>華人自稱龍的傳人，自古以來，龍氣與龍脈的概念早已滲透入華夏文化的方方面面，這些氣運不僅關係到國運，族運，更可以用間接的方式影響普通人，如果你已經能夠生成龍氣，你甚至可以自由的運用這股強大的力量，爲了獲取更多的力量，爲了防止龍脈被破壞，爲了對抗強敵，基於種種目的，越來越多的人開始形成組織，這些運用龍氣的人們自稱爲循龍者，這裏介紹的是其中一支煉氣士。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：龍氣</span><span class="mark tree">技能樹：開啓煉氣士D級技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="練氣" data-level="D">
+<div class="tb" id="f-1-0" data-trait="練氣" data-level="D">
 <div class="tb-name">練氣<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你每有1級稱號等級，你的龍氣池上限+10（D10～A40）</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="練氣"></div>
 
 </div>
-<div class="tb" data-trait="煉體" data-level="D">
+<div class="tb" id="f-1-1" data-trait="煉體" data-level="D">
 <div class="tb-name">煉體<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你每有1級稱號等級，你的基礎移動速度增加5米。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="煉體"></div>
@@ -158,19 +174,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓煉氣士C級技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="御氣" data-level="C">
+<div class="tb" id="f-1-2" data-trait="御氣" data-level="C">
 <div class="tb-name">御氣</div>
 <div class="tb-text"><p>通過有效的駕御龍氣，當你驅動龍氣使用任何技能，招式時，若該技能需要檢定，則該技能中你所有的檢定額外獲得2個附加成功。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="御氣"></div>
 
 </div>
-<div class="tb" data-trait="觀氣" data-level="C">
+<div class="tb" id="f-1-3" data-trait="觀氣" data-level="C">
 <div class="tb-name">觀氣</div>
 <div class="tb-text"><p>查顏觀相，煉氣士們可以通過觀察龍氣的脈動了解一個人的命數和氣運，煉氣士感受技能的相關檢定上獲得6DP洞察加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="觀氣"></div>
 
 </div>
-<div class="tb" data-trait="導氣" data-level="C">
+<div class="tb" id="f-1-4" data-trait="導氣" data-level="C">
 <div class="tb-name">導氣<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>奔流的龍氣激發你的血脈活力，你的快速醫療+1.</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="導氣"></div>
@@ -185,13 +201,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓煉氣士B級技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="凝氣" data-level="B">
+<div class="tb" id="f-1-5" data-trait="凝氣" data-level="B">
 <div class="tb-name">凝氣</div>
 <div class="tb-text"><p>你將龍氣凝聚成無形之刃，強化武器的攻擊力，選擇一種分類的武器作爲自己的偏好武器，使用該武器的加骰提升1級。你在持有該武器時，你攻擊和防禦上獲得相當於傳奇感知/點的洞察加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="凝氣"></div>
 
 </div>
-<div class="tb" data-trait="提升-觀氣" data-level="B">
+<div class="tb" id="f-1-6" data-trait="提升-觀氣" data-level="B">
 <div class="tb-name">提升-觀氣<span class="rank">三特性</span></div>
 <div class="tb-text"><p>查顏觀相，煉氣士們可以通過觀察龍氣的脈動了解一個人的命數和氣運，煉氣士感受技能的相關檢定上獲得6DP洞察加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-觀氣"></div>
@@ -206,19 +222,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓煉氣士A級技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="絕氣" data-level="A">
+<div class="tb" id="f-1-7" data-trait="絕氣" data-level="A">
 <div class="tb-name">絕氣</div>
 <div class="tb-text"><p>煉氣士免疫A級的心靈效果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="絕氣"></div>
 
 </div>
-<div class="tb" data-trait="觀氣" data-level="A">
+<div class="tb" id="f-1-8" data-trait="觀氣" data-level="A">
 <div class="tb-name">觀氣<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>查顏觀相，煉氣士們可以通過觀察龍氣的脈動了解一個人的命數和氣運，煉氣士感受技能的相關檢定上獲得6DP洞察加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="觀氣"></div>
 
 </div>
-<div class="tb" data-trait="改命" data-level="A">
+<div class="tb" id="f-1-9" data-trait="改命" data-level="A">
 <div class="tb-name">改命</div>
 <div class="tb-text"><p>當你受到一個加值類型影響時，你可以修改改加值的類型變爲其他加值類型，你最多可以修改相當於你傳奇決心/次加值類型，不可修改爲無名，幸運和完美加值。</p><p>說明：比如你受到了一個+2力量增強加值的BUFF，則你可以將其修改爲器械加值，這會讓你再次獲得力量增強加值的BUFF時可以疊加，但是這並不意味着你可以重複獲得同一個能力或者同一個BUFF的多次影響。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="改命"></div>
@@ -232,12 +248,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>直覺閃避<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>憑藉對龍氣的掌握，你擁有超人的反射直覺。</p><div class="effect"><p>你的基礎防禦增加相當於稱號等級/點（D1～A4）</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>潛龍昇天<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>1點龍氣</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>1輪</span></div>
 <div class="effect"><p>持續時間內，你的基本移動速度提升相當於稱號等級*5米</p></div>
@@ -245,37 +261,37 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>雲龍擊<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點龍氣</span><span><b>射程</b>50米+10米*決心值</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你在武器上灌注飛騰之力</p><div class="effect"><p>你以手中的武器發動一次近戰攻擊，本次攻擊獲得【貫穿】效果</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>吸靈<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>你的每次攻擊都可以藉助天地靈氣來輔助龍氣的效力。</p><div class="effect"><p>若成功造成傷害，同時目標擁有通用能量池，則該通用能量池直接損失等同你造成傷害的能量</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>青鱗之佑<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>3點龍氣</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>1輪</span></div>
 <div class="effect"><p>你獲得相當於你稱號等級/點快速醫療。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>白鱗之雷<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>包含在一次攻擊動作中</span><span><b>消耗</b>3點龍氣</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>你本次攻擊獲得【能量武器】【神聖】特性</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>赤鱗之牙<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>包含在一次攻擊動作中</span><span><b>消耗</b>3點龍氣</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>本次攻擊共計可以無視目標相當於你稱號等級*2點傷害吸收</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-7" data-branch="">
 <h4>暗鱗之爪<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>包含在一次攻擊動作中</span><span><b>消耗</b>3點龍氣</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>你本次攻擊獲得【能量武器】【褻瀆】特性</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-8" data-branch="">
 <h4>黃鱗之盾<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>3點龍氣</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>1輪</span></div>
 <div class="effect"><p>你獲得相當於稱號等級/點全傷害吸收</p></div>
@@ -283,52 +299,52 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-9" data-branch="">
 <h4>探龍脈<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>龍脈所處，必有生門，而循龍者對龍脈龍氣的天生敏感</p><div class="effect"><p>煉氣士只要每回合主動移動過，在移動結束後就可以宣佈佔住生門之位</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-10" data-branch="">
 <h4>陣崩<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>5點龍氣</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>見下</span></div>
 <div class="effect"><p>你可以發動本能力的主動能力，你進行風度+決心檢定</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-11" data-branch="">
 <h4>龍罰<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>當你使用龍氣驅動的招數，技能給敵人造成傷害時</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-12" data-branch="">
 <h4>龍 氣噬身<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點龍氣</span><span><b>射程</b>以自身爲中心</span><span><b>範圍</b>決心值/米爲半徑</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>你將洶湧的龍氣化做龍形，吞噬敵人的肉體和靈魂</p><div class="effect"><p>若成功造成傷害，則可以選擇範圍內的第二個目標進行攻擊</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-13" data-branch="">
 <h4>草木皆兵<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點龍氣</span><span><b>射程</b>決心值*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你以濃厚的原始龍氣籠罩敵人。</p><div class="effect"><p>你對目標造成相當於你決心值的腐蝕嚴重傷害，目標耐力+決心豁免。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-14" data-branch="">
 <h4>五雷封界<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點龍氣</span><span><b>射程</b>決心值*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你從天空降下雷鳴般的龍氣攻擊敵人。</p><div class="effect"><p>你對目標造成相當於你決心值的雷電嚴重傷害，目標反射豁免。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-15" data-branch="">
 <h4>炎龍烈火<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點龍氣</span><span><b>射程</b>決心值*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你召喚出灼熱的龍氣焚燒對手。</p><div class="effect"><p>你對目標造成相當於你決心值的火焰嚴重傷害，目標意志豁免</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-16" data-branch="">
 <h4>長空冰瀑<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點龍氣</span><span><b>射程</b>決心值*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你的龍氣化爲極寒的冰瀑席捲敵人。</p><div class="effect"><p>你對目標造成相當於你決心值的寒冰嚴重傷害，目標強韌豁免</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-17" data-branch="">
 <h4>地龍捲甲<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點龍氣</span><span><b>射程</b>決心值*20米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>見下</span></div>
 <p>你的龍氣化爲撕裂敵人爪牙。</p><div class="effect"><p>你增加6點天生防禦</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-18" data-branch="">
 <h4>大逆天譴<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5點龍氣</span><span><b>射程</b>以你爲中心</span><span><b>範圍</b>50米半徑</span><span><b>目標</b>所有敵對目標</span><span><b>持續</b>立即</span></div>
 <p>你將洶湧的龍氣化做天怒的雷光，懲罰污穢的靈魂</p><div class="effect"><p>範圍內所有目標受到相當於你決心值的純能量衝擊傷害，無豁免。</p></div>
@@ -336,7 +352,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-19" data-branch="">
 <h4>封龍訣<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>7點龍氣</span><span><b>射程</b>以你爲中心</span><span><b>範圍</b>敏感範圍</span><span><b>目標</b>見下</span><span><b>持續</b>意志值/輪</span></div>
 <p>對龍氣的掌握讓你更熟練的運用這股力量</p><div class="effect"><p>每場景本能力只能使用一次。</p></div>

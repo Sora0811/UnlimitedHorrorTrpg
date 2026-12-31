@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>黑暗殺手</h1>
@@ -130,20 +146,20 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>如無特殊說明，本稱號所提及的施法檢定DP皆爲智力+神祕學技能+稱號等級*2。</p></div></section>
-<section id="s1" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓D級黑暗殺手技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="極藝" data-level="D">
+<div class="tb" id="f-2-0" data-trait="極藝" data-level="D">
 <div class="tb-name">極藝<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你開啓一個刻度，名爲集中值，上限等同於本稱號等級*10點。當一次攻擊沒有命中你，或是你一次攻擊成功命中目標時，你會立刻獲得3點集中值，你每有5點集中值便可以在攻擊檢定上獲得1個附加成功。但是，當你一次攻擊沒有命中目標，或是你被其他單位的攻擊命中時，你會立刻失去5點集中值，集中值每次切換場景時自動清空。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="極藝"></div>
 
 </div>
-<div class="tb" data-trait="戰鬥風格" data-level="D">
+<div class="tb" id="f-2-1" data-trait="戰鬥風格" data-level="D">
 <div class="tb-name">戰鬥風格<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你在白刃技能與神祕學技能中選擇一項並使其提升1級（最高提升至5級），同時獲得該技能上所有專業，一旦選定不可更改。</p><p>此外，你能夠花費一個迅捷動作進入“剋制狀態”，隨後你失去防禦上的所有閃避加值與洞察加值，持續1輪，但在你位於本狀態下的第一次攻擊命中目標時，你立刻獲得等同於你所選技能等級*1點集中值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="戰鬥風格"></div>
@@ -159,7 +175,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓C級黑暗殺手技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-戰鬥風格" data-level="C">
+<div class="tb" id="f-2-2" data-trait="提升-戰鬥風格" data-level="C">
 <div class="tb-name">提升-戰鬥風格<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你在白刃技能與神祕學技能中選擇一項並使其提升1級（最高提升至5級），同時獲得該技能上所有專業，一旦選定不可更改。</p><p>此外，你能夠花費一個迅捷動作進入“剋制狀態”，隨後你失去防禦上的所有閃避加值與洞察加值，持續1輪，但在你位於本狀態下的第一次攻擊命中目標時，你立刻獲得等同於你所選技能等級*1點集中值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升-戰鬥風格"></div>
@@ -174,7 +190,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓B級黑暗殺手技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-戰鬥風格" data-level="B">
+<div class="tb" id="f-2-3" data-trait="提升-戰鬥風格" data-level="B">
 <div class="tb-name">提升-戰鬥風格<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你在白刃技能與神祕學技能中選擇一項並使其提升1級（最高提升至5級），同時獲得該技能上所有專業，一旦選定不可更改。</p><p>此外，你能夠花費一個迅捷動作進入“剋制狀態”，隨後你失去防禦上的所有閃避加值與洞察加值，持續1輪，但在你位於本狀態下的第一次攻擊命中目標時，你立刻獲得等同於你所選技能等級*1點集中值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-戰鬥風格"></div>
@@ -188,32 +204,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>居合<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你揮刀疾斬，爆發出凌厲的劍氣襲向敵人。</p><div class="effect"><p>位於剋制狀態時進行近戰白刃攻擊，攻擊獲【威猛】，觸及範圍+當前集中值/2米；每5點集中值武器體積視作+1；攻擊後可進入剋制狀態</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>二連<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>上砍下撩</p><div class="effect"><p>對目標進行兩次近戰白刃攻擊，第二次+4DP招式並使目標陷入D級措手不及，兩次共用一次攻擊傷害上限</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-2" data-branch="">
 <h4>重攆<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>高舉武器，勢大力沉的一記下劈。</p><div class="effect"><p>一次近戰白刃攻擊，+傳奇力量*2DP招式；每5點集中值+2點【破甲】；對空中目標擊退並計算墜落傷害</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-3" data-branch="">
 <h4>上挑<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>正前方一次有力的向上斬擊。</p><div class="effect"><p>一次近戰白刃攻擊，每2點集中值武器體積視作+1；目標以力量+運動（平衡感）對抗，失敗挑飛至離地2米並可浮空1輪</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-4" data-branch="">
 <h4>幻影劍主劍<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>1個小時</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>永久</span></div>
 <p>無</p><div class="effect"><p>選擇一把持握、認主且分類含刀或劍的武器綁定；武器獲【能量武器】，若已有則傷害+1；可迅捷動作收入或取出體內</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-5" data-branch="">
 <h4>飛馬踏燕<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>無</p><div class="effect"><p>位於空中時每次近戰攻擊後可迅捷動作跳躍檢定，移動不超過成功數米；空中攻擊浮空目標命中可使浮空時間+1輪</p></div>
@@ -221,17 +237,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-6" data-branch="">
 <h4>疾走居合<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>結合在一次衝鋒攻擊中</span><span><b>消耗</b>無</span><span><b>射程</b>觸及</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>帶――</p><div class="effect"><p>衝鋒移動期間進入觸及範圍的單位需通過DC為本次衝鋒目標所受傷害值的反射檢定，失敗受差值純能量嚴重傷害</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-7" data-branch="">
 <h4>幻影劍陣<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>見下</span></div>
 <p>召喚四把的幻影劍環繞自身旋轉。</p><div class="effect"><p>施法檢定後，以自身為中心半徑2米內敵人每輪行動開始時受幻影劍武器傷害的力場嚴重傷害，反射豁免；持續1場景或累計傷害達施法成功數</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-8" data-branch="">
 <h4>疾風幻影劍<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>智力*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>召喚6枚幻影劍環繞目標其身旋轉。</p><div class="effect"><p>施法檢定遠程攻擊，命中後目標下輪開始受幻影劍武器傷害的力場嚴重傷害，反射豁免受施法成功數無名減值；另對抗擊退1米、可浮空</p></div>
@@ -239,27 +255,27 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-9" data-branch="">
 <h4>幻影劍投擲<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>智力*20米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>無</p><div class="effect"><p>必須持握幻影劍；以施法檢定遠程攻擊，造成成功數力場嚴重傷害，上限智力+神祕學等級+稱號等級*2</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-10" data-branch="">
 <h4>次元斬<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>感知*20米</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>“don’t move”</p><div class="effect"><p>僅剋制狀態可用；選射程內一點進行近戰白刃檢定，+集中值招式加值；對該點半徑當前集中值+5米內敵人造成成功數力場嚴重傷害，反射豁免</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-11" data-branch="">
 <h4>五月雨<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>無</span><span><b>射程</b>智力*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>在目標上空召喚出懸停的幻影劍陣，當目標行動時，劍陣化爲劍雨落下，封鎖其活動空間。</p><div class="effect"><p>施法檢定遠程攻擊，造成成功數力場嚴重傷害，上限智力+神祕學等級+稱號等級*2；目標強韌檢定失敗受差值糾纏點數，可疊加</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-12" data-branch="">
 <h4>完美次元斬<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>每回合一次，集中值達上限時可無需動作消耗全部集中值施展一次次元斬，之後可無需動作進入剋制狀態</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-13" data-branch="">
 <h4>提升-剋制狀態<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>以本稱號B級能力進行「反擊」時，僅針對該次攻擊，可抵消對方相當於本次近戰攻擊檢定成功數三分之一的成功數</p></div>

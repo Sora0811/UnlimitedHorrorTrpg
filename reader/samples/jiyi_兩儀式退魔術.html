@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>兩儀式退魔術</h1>
@@ -135,27 +151,27 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>虎落笛<span class="price">D+1000</span></h4>
 <p>高高躍起，武士刀朝着跳起的對手的面門斫去。</p><div class="effect"><p>被動：在你使用此招式的三回合內的所有跳躍檢定獲得 +1 附加成功，攻擊 DP+3 增強加值。</p><p>主動：整輪動作使用，進行一次跳躍判定，這次跳躍會跳躍成功數米距離，並對目標敵人進行一次近戰白刃攻擊，此次攻擊獲得高速 5.</p><p>標籤：【步】【起始技】【力】</p><p>進化追加： 15XP 。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>虎落笛 - 斷<span class="price">D+1000</span></h4>
 <div class="effect"><p>發動條件：上回合或者本回合使用了【起始技】。</p><p>下肢迅速着地彎曲，重心下調，向前撲進進行一次切割式的掃堂腿。</p><p>被動：使用後【力】被動追加，在本回合內力量判定 +5DP 增強加值；在本回合只要你宣言了非正常移動的移動方式，你就可以同時宣言格擋。</p><p>主動：標準動作使用，進行一次無減值的攻擊腿部的近戰攻擊。這視爲一次攻擊部位，你需將造成的肢體妨害平均分配在對方的下肢上。</p><p>標籤：【步】【接續技】【力】</p><p>進化追加： 20XP 。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-2" data-branch="">
 <h4>虎落笛 - 返<span class="price">D+1000</span></h4>
 <p>欺進身體，刀橫在胸前，身體迴旋一百八十度，刀劍迴旋二百七十度，給予不能躲避之人切裂。</p><div class="effect"><p>發動條件：對方受到了肢體妨害或者不能行動的異常狀態，上回合或本回合使用了【接續技】。</p><p>主動：標準動作使用，若你用力量作爲主屬性攻擊，則增加相當於敏捷的招式加值，若你用敏捷作爲主屬性攻擊，則增加相當於力量的招式加值，對方的傷害減免和防禦附加合計減少對方腿部受到的肢體妨害異常狀態點數的數值。</p><p>標籤：【步】【終結技】【力】。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-3" data-branch="">
 <h4>無明之月<span class="price">D+1000</span></h4>
 <p>向前一步突進，微小的溫柔錯步，武器從身子的中央橫掃，組織被切開的聲音。</p><div class="effect"><p>被動：突進的移動式身法，在你使用此招式的三回合內移動距離 +2 ，人物不會受到因多次攻擊導致的基礎防禦的減值。</p><p>主動：在你的體積與本招式被動所帶的移動距離之和的距離內，你可以標準動作使用此招式，小步跳躍到目標的身側，並進行一次 -2DP 的普通攻擊。</p><p>標籤【步】【起始技】【速】。</p><p>進化追加： 15xp 。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-4" data-branch="">
 <h4>無名之月二式<span class="price">D+1000</span></h4>
 <div class="effect"><p>發動條件：上回合或者本回合使用了【起始技】。</p><p>突進之後上挑，冰冷的光華點綴着紅色，人影隨之飛起落下。</p><p>被動：使用後【速】被動追加，直到你下個回合結束閃避防禦 +3 速度加值，可以以迅捷動作進行一次移動。</p><p>主動：標準動作 +2DP 進行一次白刃攻擊，對方需以敏捷 + 運動對抗這次攻擊檢定的成功數，失敗則無可避免的被擊倒；如果在空中，則視爲失去飛行速度而墜落。</p><p>標籤：【步】【接續技】【速】</p><p>進化追加： 20XP 。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-5" data-branch="">
 <h4>無名之月三式<span class="price">D+1000</span></h4>
 <p>身體隨之浮空，匕首依靠重力加速度狠狠的向下貫通，敵人隨之獲得確切的死。</p><div class="effect"><p>發動條件：對方處於擊倒狀態，上回合或本回合使用了【接續技】。</p><p>主動：移動動作使用，使用時，進行一次敏捷 + 運動的跳躍，人物高高跳起，將判定結果作爲攻擊 DP 加在下次攻擊上，且對方視爲措手不及。若本次攻擊造成了 5 點以上的傷害，則敵人會陷入震懾一輪。</p><p>標籤：【步】【終結技】【速】</p></div>
 </article>
@@ -167,27 +183,27 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-5-0" data-branch="">
 <h4>鐘樓·清姬通史<span class="price">C+2000</span></h4>
 <p>在你眼中，對方的一切無處遁形，哪怕隱藏在視線之外。</p><div class="effect"><p>被動：只要對方對你進行過遠程攻擊，直到戰鬥結束，你對其獲得 5 洞察防禦。</p><p>主動：移動動作使用，進行一次感知 + 感受判定，你受到攻擊的高速或者威猛對你的作用降低你判定成功數的點數，持續三回合。</p><p>標籤：【眼】【初始技】【識】</p><p>進化追加： 15XP</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-5-1" data-branch="">
 <h4>雙鐘樓：數珠連成<span class="price">C+2000</span></h4>
 <p>對方的弱點，盡皆知曉，雙眼目視着對方的任意一個角落，最薄弱的環節，加以進攻。</p><div class="effect"><p>發動條件：上回合或本回合使用了【初始技】。</p><p>被動：戰鬥每經過一回合，你的所有對抗判定就 +2dp 洞察加值，上限爲 10 ，你可以看見靈體，並視爲自然本質的 C 級偵測手段。若你進化到雙鐘樓：陰陽螺旋，偵測手段改爲 B 級。</p><p>主動：移動動作使用，進行一次感知 + 感受判定，你的下一次攻擊忽視成功數的傷害吸收或者防禦附加。</p><p>標籤：【眼】【接續技】【識】</p><p>進化追加： 20XP</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-5-2" data-branch="">
 <h4>雙鐘樓：陰陽螺旋<span class="price">C+2000</span></h4>
 <p>目視對方確切的死，之後的攻擊，都實實在在的觸摸到了對手的死亡。</p><div class="effect"><p>發動條件：針對你的對手，雙鐘樓 ? 數珠連成帶來的對抗判定的洞察加值超過了 5 。</p><p>被動：只要你沒有切換其他瞳術，直到戰鬥結束，你的所有攻擊，你都能將你造成的傷害中，不超過雙鐘樓 ? 數珠連成帶來的【對抗判定的洞察加值一半】部分轉爲惡性傷害。</p><p>標籤：【眼】【識】</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-5-3" data-branch="">
 <h4>玻璃之月<span class="price">C+2000</span></h4>
 <p>閉起眼睛，風和空氣在流動，你是 ..... 打不中我的。</p><div class="effect"><p>被動：在你使用這個招式之後，直到戰鬥結束，你獲得 1 米 / 感知的盲視，不會措手不及。</p><p>主動：移動動作使用，進行一次意志的判定，本場戰鬥之中，你可以忽略對非影響生理屬性的異常狀態的點數最多成功數部分，但是，仍然會進入惡性後果。</p><p>標籤：【眼】【初始技】【覺】</p><p>進化追加 15xp</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-5-4" data-branch="">
 <h4>玻璃之月鳶<span class="price">C+2000</span></h4>
 <p>明白了 ... 世界運轉的合理性，就在這裏，心靈溝通到了【源】。</p><div class="effect"><p>發動條件：上回合或者本回合使用了【起始技】，自願目盲。</p><p>被動：在你使用這個招式之後，直到戰鬥結束，你免疫影響精神的能力， C 級免疫；你的意志判定獲得 4 附加成功。若你進化到玻璃之月舎迦，改爲 B 級免疫。</p><p>主動：標準動作使用，進行一次意志判定，你的下一次技能或攻擊判定增加意志判定成功數的 dp 。</p><p>標籤：【眼】【接續技】【覺】</p><p>進化追加 20XP</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-5-5" data-branch="">
 <h4>玻璃之月舎迦<span class="price">C+2000</span></h4>
 <p>輕輕一刀揮砍在空氣中，你的身上卻確實出現了傷痕。</p><p>來自自然的攻擊，距離是沒有作用的。</p><div class="effect"><p>發動條件：以一個整輪動作，對抗跟敏感範圍內的人對抗一次意志並獲得成功。</p><p>被動：你對其的攻擊無視距離限制，只要在敏感範圍內就可以攻擊，並忽視對方防禦上的所有掩蔽和機運加值。</p></div>
 </article>
@@ -199,11 +215,11 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-7-0" data-branch="">
 <h4>無我識 - 心空妙有<span class="price">B+4000</span></h4>
 <p>我心一切皆已成空，即爲空者乃稱爲無。</p><p>人是由五蘊假和合而成，沒有常恆自在的主體，法都由種種因緣和合而生，不斷變遷，沒有常恆。</p><p>五色五味，和光同塵。</p><div class="effect"><p>被動：使用後，直到本場戰鬥結束，只要你未切換其他心法，免疫 A 級以下精神有關的一切影響，不會受到士氣加值和減值，敏感範圍增加一倍。</p><p>主動：整輪動作使用，本場戰鬥中，只要你未切換其他心法，對方攻擊你時失去一切招式加值。</p><p>標籤：【心】【被動技】【生】</p><p>40XP 進化</p><p>以自己的意識，溝通星球（主神）的意識，無論是多麼可怕的攻擊，認知到【無】的話，就會抹平。</p><p>效果：一部影片一次，反射動作使用，進行一次攻擊檢定，將造成傷害在你本次檢定成功數以下的一次攻擊（包括範圍攻擊）無效化。</p><p>從視覺效果來看，是你一刀斬開了對面的攻擊 , 而將其化爲虛無。</p><p>標籤：【心】【被動技】【生】</p><p>D 級以下的物品對你來說視爲沒有硬度。</p><p>40XP 進化</p><p>你獲得了一種特殊的防禦方式：移動動作宣言開啓格擋，不獲得防禦加成，下一回合如果被攻擊，則你使用不附加能量的普通攻擊對抗，將成功數抵消對方的傷害。</p><p>標籤：【心】【被動技】【生】</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-7-1" data-branch="">
 <h4>無垢識 - 空之境界<span class="price">B+4000</span></h4>
 <p>死，別站在我面前！無垢識，開境！</p><p>再見了！只要是活着的話，就算神也給你殺掉！無垢識，開境！</p><div class="effect"><p>被動：脫出人類的概念，使用後你不再被認爲是人類。針對命運的效果對你毫無影響可言， B 級免疫。</p><p>主動：整輪動作使用，本場戰鬥中，在你敏感範圍內的所有敵人的快速醫療，再生，以及回覆生命值的道具，法術，技能都失去作用。</p><p>標籤：【心】【被動技】【死】</p><p>40XP 進化</p><p>幾千年的生命，幾萬年的進化，如果能目視到確切的死，那麼就不可能有無法切碎的肉體，以及靈魂。</p><p>被動：你所造成的傷害治療難度同惡性，如果一次攻擊確實的殺死了敵人（打滿惡性傷害），那麼復活，假死等效果統統無效。</p><p>你現在可以自由的看到，觸碰靈體，並且攻擊獲得【幽冥】。</p><p>標籤：【心】【被動技】【死】</p><p>40xp 進化</p><p>被動：確切的命中後，你可以選擇放棄本次攻擊的傷害，把對手 非完好 生命槽的1/3向上轉化一級（衝擊——嚴重——惡性）。</p><p>且你現在攻擊到外殼的話，隱藏在其中的本體也會受到損傷，這代表着：</p><p>攻擊高達，會對駕駛員造成等量傷害。</p><p>攻擊賢者之石的使用者，會對賢者之石造成等量傷害。</p><p>攻擊法術書，會對法術書本體造成等量傷害。</p><p>或者類似的效果，由 ST 判定。</p><p>標籤：【心】【被動技】【死】</p></div>
 </article>

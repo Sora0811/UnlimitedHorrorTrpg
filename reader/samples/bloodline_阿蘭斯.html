@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>阿蘭斯</h1>
@@ -131,26 +147,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">特殊</a> <a href="#s3">升級路線</a></nav>
 <div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="科技路線" onclick="setBranch(this.dataset.b)">科技路線</button><button type="button" class="bb-btn" data-b="士兵路線" onclick="setBranch(this.dataset.b)">士兵路線</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D級：阿蘭斯公民</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：4點屬性自由分配，每項最多2點</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="D">
+<div class="tb" id="f-1-0" data-trait="屬性自由分配" data-level="D">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>4點屬性自由分配，每項最多2點</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="多項全能" data-level="D">
+<div class="tb" id="f-1-1" data-trait="多項全能" data-level="D">
 <div class="tb-name">多項全能</div>
 <div class="tb-text"><p>購買本血統時，你必須在學識、電腦、白刃與槍械技能中選擇兩項，選定後不可更改，若選定的技能至少有1級，則你立刻獲得該技能的所有專業，你必須在購買本血統時選定技能，若選定後該技能未達到1級，則無法再獲得本特性帶來的好處。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="多項全能"></div>
 
 </div>
-<div class="tb" data-trait="帝國子民" data-level="D">
+<div class="tb" id="f-1-2" data-trait="帝國子民" data-level="D">
 <div class="tb-name">帝國子民<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每場景一次，你可以花費一個標準動作支付1點意志力，隨後在所有檢定上獲得等同於本血統等級的內在加值，持續一個場景。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="帝國子民"></div>
@@ -167,19 +183,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">科技路線</div>
 <div class="marks"><span class="mark attr">屬性：智力+3，沉着+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="沉睡者" data-level="C">
+<div class="tb" id="f-1-3" data-trait="沉睡者" data-level="C">
 <div class="tb-name">沉睡者</div>
 <div class="tb-text"><p>你在意志檢定上獲得3DP內在加值與1個附加成功。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="沉睡者"></div>
 
 </div>
-<div class="tb" data-trait="科技適應" data-level="C">
+<div class="tb" id="f-1-4" data-trait="科技適應" data-level="C">
 <div class="tb-name">科技適應</div>
 <div class="tb-text"><p>你在科學技能相關檢定上獲得5DP內在加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="科技適應"></div>
 
 </div>
-<div class="tb" data-trait="手藝大師" data-level="C">
+<div class="tb" id="f-1-5" data-trait="手藝大師" data-level="C">
 <div class="tb-name">手藝大師</div>
 <div class="tb-text"><p>你現在可以製造魔幻本質物品，並能夠如同學習科技本質的手藝一般學習魔幻本質手藝。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="手藝大師"></div>
@@ -196,19 +212,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">科技路線</div>
 <div class="marks"><span class="mark attr">屬性：智力+4，沉着+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-沉睡者" data-level="B">
+<div class="tb" id="f-1-6" data-trait="提升-沉睡者" data-level="B">
 <div class="tb-name">提升-沉睡者</div>
 <div class="tb-text"><p>你在意志檢定上再獲得6DP內在加值與2個附加成功。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-沉睡者"></div>
 
 </div>
-<div class="tb" data-trait="提升-科技適應" data-level="B">
+<div class="tb" id="f-1-7" data-trait="提升-科技適應" data-level="B">
 <div class="tb-name">提升-科技適應</div>
 <div class="tb-text"><p>你在科學技能相關檢定上再獲得10DP內在加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-科技適應"></div>
 
 </div>
-<div class="tb" data-trait="上古長者" data-level="B">
+<div class="tb" id="f-1-8" data-trait="上古長者" data-level="B">
 <div class="tb-name">上古長者<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的自然壽命變爲無限，並免疫B級以下的疾病與毒素效果。此外，只要你位於盟友的敏感範圍內，該盟友便能夠在所有檢定上獲得1個附加成功。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="上古長者"></div>
@@ -225,13 +241,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">科技路線</div>
 <div class="marks"><span class="mark attr">屬性：智力+6，沉着+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-科技適應" data-level="A">
+<div class="tb" id="f-1-9" data-trait="提升-科技適應" data-level="A">
 <div class="tb-name">提升-科技適應<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你在所有手藝子技能相關檢定上獲得等同於你科學技能等級的內在加值，由你製作的物品若擁有屬性上的需求，則該需求全部降低等同於你科學技能等級/2點。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-科技適應"></div>
 
 </div>
-<div class="tb" data-trait="科學家" data-level="A">
+<div class="tb" id="f-1-10" data-trait="科學家" data-level="A">
 <div class="tb-name">科學家<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的科學技能提升1級，最高提升至9級，同時你的科學技能相關檢定獲得【8加骰】，若已爲【8加骰】，則改爲在科學技能相關檢定中獲得3個附加成功。當位於你敏感範圍內的友方單位需要進行科學相關檢定時，你可以代替其進行該檢定。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="科學家"></div>
@@ -248,19 +264,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">士兵路線</div>
 <div class="marks"><span class="mark attr">屬性：力量+2，敏捷+2，耐力+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="Oasis植入" data-level="C">
+<div class="tb" id="f-1-11" data-trait="Oasis植入" data-level="C">
 <div class="tb-name">Oasis植入</div>
 <div class="tb-text"><p>你現在無需睡眠，但這不代表你能夠免疫睡眠效果，同時你只需要進行4小時的休息便可以視爲進行了一次長休息。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="Oasis植入"></div>
 
 </div>
-<div class="tb" data-trait="戰術訓練" data-level="C">
+<div class="tb" id="f-1-12" data-trait="戰術訓練" data-level="C">
 <div class="tb-name">戰術訓練</div>
 <div class="tb-text"><p>你獲得等同於你傳奇敏捷*1點閃避防禦，並且能夠忽略5點【高速優勢】。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="戰術訓練"></div>
 
 </div>
-<div class="tb" data-trait="武器精通" data-level="C">
+<div class="tb" id="f-1-13" data-trait="武器精通" data-level="C">
 <div class="tb-name">武器精通</div>
 <div class="tb-text"><p>在白刃和槍械技能中選擇一項，選定後不可更改，隨後你選定的技能提升1級，最高提升至7級。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="武器精通"></div>
@@ -277,13 +293,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">士兵路線</div>
 <div class="marks"><span class="mark attr">屬性：力量+4，敏捷+3，耐力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="衝鋒！" data-level="B">
+<div class="tb" id="f-1-14" data-trait="衝鋒！" data-level="B">
 <div class="tb-name">衝鋒！<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你持用槍械時，你可以花費整輪動作進行一次衝鋒攻擊，該次衝鋒攻擊改爲在你移動後使用你當前持用的槍械進行一次遠程槍械攻擊，你該次攻擊如常獲得衝鋒攻擊帶來的好處，並且可以選擇將你透過該次衝鋒攻擊獲得的增強加值以2：1的比例轉化爲【破甲】。</p><p>此外，當你進行衝鋒攻擊時，你不會因衝鋒攻擊而失去基礎防禦，但你透過沖鋒攻擊獲得的增強加值上限仍不得超過你的力量值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="衝鋒！"></div>
 
 </div>
-<div class="tb" data-trait="保護者" data-level="B">
+<div class="tb" id="f-1-15" data-trait="保護者" data-level="B">
 <div class="tb-name">保護者</div>
 <div class="tb-text"><p>你獲得2點傷害忽略能力。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="保護者"></div>
@@ -300,7 +316,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">士兵路線</div>
 <div class="marks"><span class="mark attr">屬性：力量+6，敏捷+4，耐力+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="守護者" data-level="A">
+<div class="tb" id="f-1-16" data-trait="守護者" data-level="A">
 <div class="tb-name">守護者<span class="rank">三特性</span></div>
 <div class="tb-text"><p>每回合傳奇敏捷*1次，當一個在你敏感範圍內並且你對其具備視野線和效果線的盟友受到攻擊時，你可以立刻瞬間移動至與該盟友鄰接的位置並強制將這次攻擊的目標更改爲你，這無需動作，該瞬間移動的方式屬於一個不可避免的空間效果，若這是一個範圍攻擊則不會對該盟友造成傷害，但其他人（包括你在內）都會如常受到傷害，這意味着你會受到兩次傷害；此外，你每回合第一次施展該能力時，感知到你這一行動的盟友能夠在所有檢定上獲得2個附加成功，持續1輪。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="守護者"></div>
@@ -317,13 +333,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">士兵路線</div>
 <div class="marks"><span class="mark attr">屬性：力量+8，敏捷+8，耐力+8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰爭之影" data-level="S">
+<div class="tb" id="f-1-17" data-trait="戰爭之影" data-level="S">
 <div class="tb-name">戰爭之影<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得隱形，這是一個S級魔幻本質反偵測手段，你能夠隨時開啓或關閉該效果，這無需動作。此外，你的白刃，槍械，肉搏與運動技能提升1級，最高提升至9級。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="戰爭之影"></div>
 
 </div>
-<div class="tb" data-trait="陰影武裝" data-level="S">
+<div class="tb" id="f-1-18" data-trait="陰影武裝" data-level="S">
 <div class="tb-name">陰影武裝<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你當前持用的所有武器的武器傷害提升16點，同時獲得【幽冥】【魔法】【8加骰】特性，並且受到該武器攻擊的目標視作陷入A級措手不及中。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="陰影武裝"></div>

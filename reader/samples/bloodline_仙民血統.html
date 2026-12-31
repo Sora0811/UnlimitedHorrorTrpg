@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>仙民血統</h1>
@@ -130,32 +146,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>自古便有修真成仙一說，亦有神仙伴侶，仙侶雙修的美談。修真者飛昇之後生活、修道於仙界，偶有仙侶耗損真元誕下兒女，其兒女一出生便鼎父母真靈而生，獲天地靈氣而長，</p><p>得天獨厚，仙肌玉骨，是爲仙民。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：仙童</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 6 點屬性自由分配，最高項不超過 2 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="D">
+<div class="tb" id="f-1-0" data-trait="自由屬性分配" data-level="D">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共 6 點屬性自由分配，最高項不超過 2 。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="強健體魄" data-level="D">
+<div class="tb" id="f-1-1" data-trait="強健體魄" data-level="D">
 <div class="tb-name">強健體魄</div>
 <div class="tb-text"><p>人物身體強健，“死硬”專長提升 1 級，最高不超過 3 。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="強健體魄"></div>
 
 </div>
-<div class="tb" data-trait="丹道仙工" data-level="D">
+<div class="tb" id="f-1-2" data-trait="丹道仙工" data-level="D">
 <div class="tb-name">丹道仙工<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>人物獲得技能：手藝－丹道，人物獲得技能：手藝 - 仙工，並且各提升到 1 級。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="丹道仙工"></div>
 
 </div>
-<div class="tb" data-trait="中華傳承" data-level="D">
+<div class="tb" id="f-1-3" data-trait="中華傳承" data-level="D">
 <div class="tb-name">中華傳承<span class="rank">負特性</span></div>
 <div class="tb-text"><p>人物不可修習東方能量池（內力、劍氣、道力、真元力、佛力、儒家的浩然正氣等）以外的的能量池。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="中華傳承"></div>
@@ -170,19 +186,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 8 點屬性自由分配，最高項不超過 3 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="C">
+<div class="tb" id="f-1-4" data-trait="自由屬性分配" data-level="C">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共 8 點屬性自由分配，最高項不超過 3 。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="天人感應" data-level="C">
+<div class="tb" id="f-1-5" data-trait="天人感應" data-level="C">
 <div class="tb-name">天人感應<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>人物強化了感知周圍環境的能力，反應能力提升，忽略 8 點高速優勢，並免疫低於你血統等級的措手不及。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="天人感應"></div>
 
 </div>
-<div class="tb" data-trait="中華傳承" data-level="C">
+<div class="tb" id="f-1-6" data-trait="中華傳承" data-level="C">
 <div class="tb-name">中華傳承<span class="rank">提升 - 負特性</span></div>
 <div class="tb-text"><p>中華兒女身體髮膚受之父母，以孝爲先，不可接受人機改造，果實改造，蟲族改造等會明顯改變身體結構的強化（由 ST 界定）。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="中華傳承"></div>
@@ -197,25 +213,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 8 點屬性自由分配，最高項不超過 4 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="B">
+<div class="tb" id="f-1-7" data-trait="自由屬性分配" data-level="B">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共 8 點屬性自由分配，最高項不超過 4 。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="明心見性" data-level="B">
+<div class="tb" id="f-1-8" data-trait="明心見性" data-level="B">
 <div class="tb-name">明心見性<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>明心見性，必須明真我，真我即元神，修德積善、陶冶性情、修持煉己、滌去凡心、復見元神真性。前提是明心。明其概念，保持其光潔無塵，潔淨無塵垢，方可見性。見性者，先見其光，洗魂煉魄，繼見真我元神。元神培成，內外用功，性命雙修。仙民天生元神澄淨，明心見性，你免疫低於自身血統等級的心靈影響負面效果。同時當你周圍同於你感知 / 米半徑的圓形區域內存在低於你血統等級的幻覺時，你可以無視該幻覺效果。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="明心見性"></div>
 
 </div>
-<div class="tb" data-trait="心靈手巧" data-level="B">
+<div class="tb" id="f-1-9" data-trait="心靈手巧" data-level="B">
 <div class="tb-name">心靈手巧<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當人物使用冷兵器進行作戰時，可以以敏捷代替力量進行攻擊檢定，並且若如此做，你獲得“心眼 - 僞”，同時加骰提升一級，若已有 8 加骰則該攻擊檢定獲得 3 點附加成功。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="心靈手巧"></div>
 
 </div>
-<div class="tb" data-trait="中華傳承" data-level="B">
+<div class="tb" id="f-1-10" data-trait="中華傳承" data-level="B">
 <div class="tb-name">中華傳承<span class="rank">提升負特性</span></div>
 <div class="tb-text"><p>作爲中華傳承的進一步限制，人物不可獲得非東方系瞳術強化（東方系瞳術有金橙之瞳等，具體由 ST 界定），如已擁有瞳術強化，則立即失去此瞳術。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="中華傳承"></div>
@@ -230,19 +246,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 12 點屬性自由分配，最高項不超過 6 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="A">
+<div class="tb" id="f-1-11" data-trait="自由屬性分配" data-level="A">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共 12 點屬性自由分配，最高項不超過 6 。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="仙肌玉骨" data-level="A">
+<div class="tb" id="f-1-12" data-trait="仙肌玉骨" data-level="A">
 <div class="tb-name">仙肌玉骨<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>人物身體素質獲得優化，獲得 4 點再生和 4DR/- 的傷害減免。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="仙肌玉骨"></div>
 
 </div>
-<div class="tb" data-trait="合身天道" data-level="A">
+<div class="tb" id="f-1-13" data-trait="合身天道" data-level="A">
 <div class="tb-name">合身天道</div>
 <div class="tb-text"><p>人物以身合道，天道即我，我即天道。每場景一次，消耗 5 點意志力以一個全回合動作溝通天地，進入天人合一境界。此時天象劇變，由於靈氣的急劇匯聚，角色所在位置的天空之上會形成向中心逆時針旋轉的氣雲漩渦（此舉可能會因此而被敵人偵知方位），天地靈氣與角色建立玄妙的連接獲得天地靈氣的滋潤。此狀態下人物獲得血統等級的心靈效果免疫與偵測能力，人物使用技能或發動能力時消耗的能量池減少到原本的一半。此狀態下，每輪人物需花費 1 點意志力維持，退出後，人物受到相當於其自身最大生命值的衝擊傷害。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="合身天道"></div>
@@ -257,19 +273,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 29 點屬性自由分配，最高項不超過 8 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="S">
+<div class="tb" id="f-1-14" data-trait="自由屬性分配" data-level="S">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共 29 點屬性自由分配，最高項不超過 8 。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="神嬰凝結" data-level="S">
+<div class="tb" id="f-1-15" data-trait="神嬰凝結" data-level="S">
 <div class="tb-name">神嬰凝結</div>
 <div class="tb-text"><p>人物的元神結爲元嬰，元嬰不滅，人物不死，元神可附着於元嬰上離體行動。元嬰具有與人物相同的屬性和技能，獲得靈體特性，可脫離肉體或藏匿在任何物品中並存活，具有感知周圍環境和人物的能力，並可通過心靈交流與敏感感知範圍內的生物溝通。元嬰死亡則人物死亡，人物肉體死亡時，元嬰可繼續生存。若返回主神空間時，人物爲元嬰狀態，則只有元嬰返回主神空間，此時可以重造肉體。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="神嬰凝結"></div>
 
 </div>
-<div class="tb" data-trait="御風而行" data-level="S">
+<div class="tb" id="f-1-16" data-trait="御風而行" data-level="S">
 <div class="tb-name">御風而行</div>
 <div class="tb-text"><p>人物與天地契合，獲得飛行速度 999 米的完美飛行能力。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="御風而行"></div>

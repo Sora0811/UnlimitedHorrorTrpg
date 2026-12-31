@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>氣魔劍</h1>
@@ -133,39 +149,39 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>青魔<span class="price">D+1000</span></h4>
 <p>需求能量池等級 C 以上青色，看起來由神祕金屬打造而成的劍。鋒銳異常，斬兵破甲無往不利。氣魔劍需要一個標準動作從體內喚出。這是一把傷害 5L ，破甲 5 的長劍；青魔在擊破武器時有 +4dp 的加值。喚出氣魔劍消耗 5 點能量，之後維持消耗爲每輪 5 點。</p>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-1" data-branch="">
 <h4>紅牙<span class="price">C+1000</span></h4>
 <p>需求氣魔劍形態 - 青魔，能量池等級 C 以上龍角形的劍，通體赤紅，彷彿燃燒着火炎一般，具有極高的溫度，但製造者並不會感受到它的高溫。氣魔劍需要一個移動動作從體內喚出。這是一把傷害 4L ，附帶 2 點火焰附加成功的短劍；紅牙帶有【幽冥】屬性。喚出氣魔劍消耗 10 點能量，之後維持消耗爲每輪 5 點</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-2" data-branch="">
 <h4>無妄<span class="price">C+2000</span></h4>
 <p>需求氣魔劍形態 - 紅牙，能量池等級 C 以上外表看去，只能看到如水晶般晶瑩剔透的劍柄。實際上劍刃是由寒氣構成，肉眼不可見。被此劍殺死之人會碎裂成片片寒冰。氣魔劍現在只需要一個迅捷動作就可從體內喚出。這是一把傷害 4L ，附帶 2 點寒冷附加成功的長劍；無妄帶有【魔法】屬性。與此同時，由於氣魔劍是從你體內直接顯形，在喚出氣魔劍的回合攻擊敵人時，敵人視爲措手不及。最後，每次擊中敵人，無妄還會使敵人的敏捷受到 1 點的臨時減值，最多疊加 5 次，除非敵人使用與你等級相同的炎屬性能量以抵消，每 3 點能量抵消 1 點減值。喚出氣魔劍消耗 10 點能量，之後維持消耗爲每輪 10 點</p>
 </article>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-3" data-branch="">
 <h4>黑殺<span class="price">B+4000</span></h4>
 <p>需求氣魔劍形態 - 無妄，能量池等級 B 以上氣魔劍返回到類似於青魔的形態，但是顏色變身，如黑洞般噬人血肉。氣魔劍現在可以用直覺動作從體內喚出。這是一把傷害 6L ， 9 加骰， 5 破甲，附帶 1A 吞噬傷害的長劍；黑殺帶有【黑暗】屬性。當黑殺擊中敵人，如果對方有能量池，那麼你可以選擇將 1A 的吞噬傷害轉化爲敵人的 10 點能量流失，同時你回覆 10 點能量。若敵人有多個能量槽，則使用者指定一個能量池吸收。喚出氣魔劍消耗 20 點能量，之後維持消耗爲每輪 15 點</p>
 </article>
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-4" data-branch="">
 <h4>金魂<span class="price">A+8000</span></h4>
 <p>需求氣魔劍形態 - 黑殺，能量池等級 A 以上金魂的外型比較像日本刀，劍身爲金色呈弧形，劍長兩米。現在喚出氣魔劍只要一個自由動作。這是一把傷害 7L ， 9 加骰， 5 破甲， 5 破魔的長劍。金魂帶有【光明】屬性。使用金魂擊殺敵人後，敵人的屍體會在瞬間爆炸，並對敵人所在位置造成半徑爲用戶感知值 / 米，傷害爲使用者決心值，反射減傷 DC 爲使用者白刃數值的嚴重傷害。喚出氣魔劍消耗 30 點能量，之後維持消耗爲每輪 20 點</p>
 </article>
 </div>
 <div class="skill-lv">S</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-5" data-branch="">
 <h4>彩虹<span class="price">S+16000</span></h4>
 <p>需求氣魔劍形態 - 黑殺，能量池等級 S 以上如彩虹般的七彩巨劍，包含着毀天滅地的力量彩虹的傷害爲你的生理屬性最高值，破甲值爲你的心智屬性最高值，破魔值爲你的互動屬性最高值。彩虹具有【魔法】【幽冥】【光明】【黑暗】屬性，並且無視敵方不高於彩虹破魔 / 破甲中較高者的 DR 。當你支付意志以增加 DP 時，彩虹會變爲 8 加骰。你可以額外支付 1 意志，使得彩虹額外具有相當於你全屬性最低者的額外成功。喚出氣魔劍消耗 30 點能量，之後維持消耗爲每輪 30 點</p>
 </article>

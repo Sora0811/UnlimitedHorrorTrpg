@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>跳彈射擊法</h1>
@@ -133,7 +149,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>跳彈射擊法<span class="price">D+2000</span></h4>
 <p>經過嚴密的計算 , 你利用周圍環境反彈子彈射中敵人 . 命中關鍵屬性額外增加智力上的附加成功數，並且可以無視敵人基於掩蔽的防禦加值，最多不超過智力值。只要知道敵人位置 , 無視遮避 . 跳彈攻擊出乎他人意料 , 難以閃避 , 對感知 4 以下的敵人 , 無視其基於閃避的防禦，對感知 4 以上的敵人 , 其基於閃避的防禦 -2. 對感知 6 以上的敵人 , 不減任何防禦 .</p><p>特殊 : 智力 4 以下使用這種射擊法需先用一個標準動作計算彈道 , 如果周圍環境有任何東西移動過 , 需要重新計算 . 智力 4-6, 計算彈道是一個移動動作 . 智力 6 以上 , 計算彈道是一個迅捷動作 .</p><p>備註 : 在空曠無障礙物的環境無法使用 . 周圍障礙物硬度大概等於石頭時可以反彈 2L 以下威力的子彈 , 金屬可以反彈 4L 以下威力的子彈 , 比石頭軟的障礙物無法反彈 . 比金屬硬的障礙物由 ST 自行判斷可以反彈的子彈威力 .</p>
 </article>

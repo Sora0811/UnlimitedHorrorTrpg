@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>漢族</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">背景</a> <a href="#s3">可選規則</a> <a href="#extra-features">其他特性</a></nav>
 <div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="青龍" onclick="setBranch(this.dataset.b)">青龍</button><button type="button" class="bb-btn" data-b="白虎" onclick="setBranch(this.dataset.b)">白虎</button><button type="button" class="bb-btn" data-b="朱雀" onclick="setBranch(this.dataset.b)">朱雀</button><button type="button" class="bb-btn" data-b="玄武" onclick="setBranch(this.dataset.b)">玄武</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 炎黃世胄</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +1 ，敏捷 +1 ，耐力 +1 ，智力 +1 ，感知 +1 ，決心+1，風度 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="皆爲漢土" data-level="D">
+<div class="tb" id="f-1-0" data-trait="皆爲漢土" data-level="D">
 <div class="tb-name">皆爲漢土</div>
 <div class="tb-text"><p>凡日月所照，江河所至，皆爲漢土！領土爭端並不存在，因爲這天下，就是大漢的天下！攻擊非漢族同胞時獲得 3DP 內在加值 ( 不忠於自己的民族的漢人，不算是漢族同胞 ) 。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="皆爲漢土"></div>
 
 </div>
-<div class="tb" data-trait="學習天賦" data-level="D">
+<div class="tb" id="f-1-1" data-trait="學習天賦" data-level="D">
 <div class="tb-name">學習天賦</div>
 <div class="tb-text"><p>大漢民族善於學習，每次影片結束時，獲得 2 點經驗值作爲紅利。任何情況下，紅利無法產生紅利。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="學習天賦"></div>
 
 </div>
-<div class="tb" data-trait="忠於炎黃" data-level="D">
+<div class="tb" id="f-1-2" data-trait="忠於炎黃" data-level="D">
 <div class="tb-name">忠於炎黃<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>任何漢族人，都不得背叛自己的民族，背叛漢族就是漢奸，將永遠失去該血統，背叛包括信仰非漢族相關的信仰（如基督，伊斯蘭等），加入敵對勢力（如侵華日軍等）等。在清、明、元、宋、五胡亂華等特別的歷史影片，你對敵對民族的攻擊再獲得 1DP 內在加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="忠於炎黃"></div>
@@ -165,25 +181,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">青龍</div>
 <div class="marks"><span class="mark attr">屬性：風度 +3 ，沉着 +2 ，耐力 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="崖山氣節" data-level="C">
+<div class="tb" id="f-1-3" data-trait="崖山氣節" data-level="C">
 <div class="tb-name">崖山氣節</div>
 <div class="tb-text"><p>揚大漢骨氣，現崖山氣節，意志檢定獲得 6DP 內在加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="崖山氣節"></div>
 
 </div>
-<div class="tb" data-trait="生存體質" data-level="C">
+<div class="tb" id="f-1-4" data-trait="生存體質" data-level="C">
 <div class="tb-name">生存體質<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的民族擁有世界上最強大的生存體質，你免疫不超過 C 級的毒素與疾病。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="生存體質"></div>
 
 </div>
-<div class="tb" data-trait="四神附體" data-level="C">
+<div class="tb" id="f-1-5" data-trait="四神附體" data-level="C">
 <div class="tb-name">四神附體</div>
 <div class="tb-text"><p>獲得相當於血統等級的全能量抗力。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="四神附體"></div>
 
 </div>
-<div class="tb" data-trait="中華傳承" data-level="C">
+<div class="tb" id="f-1-6" data-trait="中華傳承" data-level="C">
 <div class="tb-name">中華傳承<span class="rank">負特性</span></div>
 <div class="tb-text"><p>中華兒女身體髮膚受之父母，以孝爲先，不可接受人機改造，果實改造，蟲族改造等會明顯改變身體結構的強化（由 ST 界定）。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="中華傳承"></div>
@@ -199,25 +215,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">白虎</div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +3 ，決心 +2 ，感知 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="崖山氣節" data-level="C">
+<div class="tb" id="f-1-7" data-trait="崖山氣節" data-level="C">
 <div class="tb-name">崖山氣節</div>
 <div class="tb-text"><p>揚大漢骨氣，現崖山氣節，意志檢定獲得 6DP 內在加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="崖山氣節"></div>
 
 </div>
-<div class="tb" data-trait="生存體質" data-level="C">
+<div class="tb" id="f-1-8" data-trait="生存體質" data-level="C">
 <div class="tb-name">生存體質<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的民族擁有世界上最強大的生存體質，你免疫不超過 C 級的毒素與疾病。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="生存體質"></div>
 
 </div>
-<div class="tb" data-trait="四神附體" data-level="C">
+<div class="tb" id="f-1-9" data-trait="四神附體" data-level="C">
 <div class="tb-name">四神附體</div>
 <div class="tb-text"><p>獲得相當於血統等級的全能量抗力。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="四神附體"></div>
 
 </div>
-<div class="tb" data-trait="中華傳承" data-level="C">
+<div class="tb" id="f-1-10" data-trait="中華傳承" data-level="C">
 <div class="tb-name">中華傳承<span class="rank">負特性</span></div>
 <div class="tb-text"><p>中華兒女身體髮膚受之父母，以孝爲先，不可接受人機改造，果實改造，蟲族改造等會明顯改變身體結構的強化（由 ST 界定）。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="中華傳承"></div>
@@ -233,25 +249,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">朱雀</div>
 <div class="marks"><span class="mark attr">屬性：智力 +3 ，感知 +2 ，敏捷 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="崖山氣節" data-level="C">
+<div class="tb" id="f-1-11" data-trait="崖山氣節" data-level="C">
 <div class="tb-name">崖山氣節</div>
 <div class="tb-text"><p>揚大漢骨氣，現崖山氣節，意志檢定獲得 6DP 內在加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="崖山氣節"></div>
 
 </div>
-<div class="tb" data-trait="生存體質" data-level="C">
+<div class="tb" id="f-1-12" data-trait="生存體質" data-level="C">
 <div class="tb-name">生存體質<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的民族擁有世界上最強大的生存體質，你免疫不超過 C 級的毒素與疾病。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="生存體質"></div>
 
 </div>
-<div class="tb" data-trait="四神附體" data-level="C">
+<div class="tb" id="f-1-13" data-trait="四神附體" data-level="C">
 <div class="tb-name">四神附體</div>
 <div class="tb-text"><p>獲得相當於血統等級的全能量抗力。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="四神附體"></div>
 
 </div>
-<div class="tb" data-trait="中華傳承" data-level="C">
+<div class="tb" id="f-1-14" data-trait="中華傳承" data-level="C">
 <div class="tb-name">中華傳承<span class="rank">負特性</span></div>
 <div class="tb-text"><p>中華兒女身體髮膚受之父母，以孝爲先，不可接受人機改造，果實改造，蟲族改造等會明顯改變身體結構的強化（由 ST 界定）。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="中華傳承"></div>
@@ -267,25 +283,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">玄武</div>
 <div class="marks"><span class="mark attr">屬性：耐力 +3 ，力量 +2 ，沉着 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="崖山氣節" data-level="C">
+<div class="tb" id="f-1-15" data-trait="崖山氣節" data-level="C">
 <div class="tb-name">崖山氣節</div>
 <div class="tb-text"><p>揚大漢骨氣，現崖山氣節，意志檢定獲得 6DP 內在加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="崖山氣節"></div>
 
 </div>
-<div class="tb" data-trait="生存體質" data-level="C">
+<div class="tb" id="f-1-16" data-trait="生存體質" data-level="C">
 <div class="tb-name">生存體質<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的民族擁有世界上最強大的生存體質，你免疫不超過 C 級的毒素與疾病。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="生存體質"></div>
 
 </div>
-<div class="tb" data-trait="四神附體" data-level="C">
+<div class="tb" id="f-1-17" data-trait="四神附體" data-level="C">
 <div class="tb-name">四神附體</div>
 <div class="tb-text"><p>獲得相當於血統等級的全能量抗力。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="四神附體"></div>
 
 </div>
-<div class="tb" data-trait="中華傳承" data-level="C">
+<div class="tb" id="f-1-18" data-trait="中華傳承" data-level="C">
 <div class="tb-name">中華傳承<span class="rank">負特性</span></div>
 <div class="tb-text"><p>中華兒女身體髮膚受之父母，以孝爲先，不可接受人機改造，果實改造，蟲族改造等會明顯改變身體結構的強化（由 ST 界定）。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="中華傳承"></div>
@@ -301,7 +317,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">青龍</div>
 <div class="marks"><span class="mark attr">屬性：風度 +4 ，沉着 +2 ，耐力 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="青龍降臨" data-level="B">
+<div class="tb" id="f-1-19" data-trait="青龍降臨" data-level="B">
 <div class="tb-name">青龍降臨<span class="rank">提升四特性</span></div>
 <div class="tb-text"><p>青龍降臨士氣高。你進行一次風度檢定，敏感範圍內的所有友方單位的攻擊和防禦獲得相當於成功數的士氣加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="青龍降臨"></div>
@@ -317,7 +333,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">白虎</div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +4 ，決心 +2 ，感知 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="白虎殺伐" data-level="B">
+<div class="tb" id="f-1-20" data-trait="白虎殺伐" data-level="B">
 <div class="tb-name">白虎殺伐<span class="rank">提升四特性</span></div>
 <div class="tb-text"><p>白虎殺伐是英豪 。你的基礎移動速度增加 10 米 * 血統等級。你選擇弓箭，白刃，肉搏或者運動中的一個提升 1 級，最高 9 級。同時，你的先攻提升 8 點，你在攻擊時，可以每消耗 1 點意志力，使你的傷害上限增加 8 點。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="白虎殺伐"></div>
@@ -333,7 +349,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">朱雀</div>
 <div class="marks"><span class="mark attr">屬性：智力 +4 ，感知 +2 ，敏捷 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="朱雀一怒" data-level="B">
+<div class="tb" id="f-1-21" data-trait="朱雀一怒" data-level="B">
 <div class="tb-name">朱雀一怒<span class="rank">提升四特性</span></div>
 <div class="tb-text"><p>朱雀一怒焚天地 。你獲得 2 點再生。並且當你被近戰攻擊命中時，目標受到 4 點火焰嚴重傷害，同時若你的攻擊成功命中目標，則對目標額外造成 4 點火焰嚴重傷害。同時，每當你造成火焰傷害時，額外對目標造成等於其受到火焰傷害的燃燒點數。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="朱雀一怒"></div>
@@ -349,7 +365,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">玄武</div>
 <div class="marks"><span class="mark attr">屬性：耐力 +4 ，力量 +2 ，沉着 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="玄武當關" data-level="B">
+<div class="tb" id="f-1-22" data-trait="玄武當關" data-level="B">
 <div class="tb-name">玄武當關<span class="rank">提升四特性</span></div>
 <div class="tb-text"><p>玄武當關千軍逃。你獲得 12 點天生防禦，並且你的肉體獲得【防彈】【防能量武器】特性，以及 2 點全傷害吸收，你可以以一個迅捷動作消耗 1 點意志力，本輪額外獲得 2 點全傷害吸收，消耗的上限爲你的血統等級。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="玄武當關"></div>
@@ -364,13 +380,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 16 點屬性自由分配，最高項不超過 6 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="A">
+<div class="tb" id="f-1-23" data-trait="屬性自由分配" data-level="A">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>共 16 點屬性自由分配，最高項不超過 6 。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="天漢" data-level="A">
+<div class="tb" id="f-1-24" data-trait="天漢" data-level="A">
 <div class="tb-name">天漢<span class="rank">三正一負特性</span></div>
 <div class="tb-text"><p>天有銀河，名之曰漢。你認識到了，大漢的特性從來不是侵略，而是包容，你發現從來不需要天佑中華，因爲大漢就是天！所以你獲得所有的美德。你對漢有了更清醒的認識，當你進行意志豁免檢定時，目標的檢定成功數減半（這不會影響目標對其他目標的成功數）。你的意志上限增加 5 點。你擁有世界上最優秀的基因，當你進行解開基因鎖檢定時，你可以進行兩次，取較好的結果，同時你在解鎖檢定上獲得 4 點加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="天漢"></div>
@@ -383,7 +399,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <section id="s2" class="block"><h2>背景</h2><div class="prose"><p>上古時期黃帝和炎帝部落的後裔，炎黃子孫。“漢”原指天河、宇宙銀河，《詩經》雲：“維天有漢，監亦有光。”漢族舊稱漢人是因中國的漢王朝而得名，漢朝以前稱“華夏”或“諸夏”。</p><p>四神原本是漢民族崇拜的威武而有靈性的動物神，其起源與原始星辰崇拜有直接關係。上古人們仰望天空將羣星劃分爲若干組團，並賦以人、物或神話的形象，這是中外天文史上普遍存在的現象。中國處於四時分明的自然條件，所以很早就把春天黃昏時南方的若干星星想象成一隻鳥形，謂之朱雀；東方的若干星星想象爲一條龍，謂之青龍；西方的若干星星想象爲一隻虎，謂之白虎；北方的若干星星想象爲龜蛇形象，謂之玄武。</p><p>這四組動物，也是古代漢族神話中的四方之神靈。在漢族民俗文化中，四神有祛邪、避災、祈福的作用。春秋戰國時期，由於五行學說盛行，所以四象也被配色成爲青龍，白虎，朱雀，玄武。兩漢時期，四象演化成爲道教所信奉的神靈，故而四象也隨即被稱爲四靈。四神在古代中國中另一個主要表現就在於軍事上，在戰國時期，行軍佈陣就有“前朱雀後玄武，左青龍右白虎”的說法，簡單的說就是一個佈陣的方位圖而已。</p></div></section>
 <section id="s3" class="block"><h2>可選規則</h2><div class="prose"><p>四靈合擊：</p><p>只有分別強化青龍、白虎、朱雀、玄武四個人齊聚才能發動。</p><p>釋放此能力時，必須要求這 4 個人同處於 10 米內。按照先攻，由第一個開始，消耗一個整輪動作，以及 5 點意志力，直至最後一個消耗一個整輪動作和 5 點意志力後成功發動。若中途被打斷，或者之間的位置產生變動，則本技能發動強制結束。</p><p>成功發動後，本技能的射程爲（青龍的風度值 + 白虎的敏捷值 + 朱雀的智力值 + 玄武的耐力值） *1000 米。</p><p>可以造成範圍傷害或者單體傷害。</p><p>若造成範圍傷害，則範圍傷害爲直徑 20 米的圓，擁有【超級貫穿】特性，造成相當於（青龍傳奇風度 + 白虎傳奇敏捷 + 朱雀傳奇智力 + 玄武傳奇耐力） *2 的純能量惡性傷害，無視傷害忽略，無視傷害吸收，無視能量抗力，無視傷害減免。</p><p>若造成單體傷害，則選擇其中一個角色作爲主攻手，使用其任意攻擊方式的攻擊檢定作爲攻擊 DP ，然後將其餘三人的主屬性作爲完美加值加入本次攻擊中（青龍主屬性風度，白虎主屬性敏捷，朱雀主屬性智力，玄武主屬性耐力），本次攻擊無視傷害上限，造成惡性傷害，無視傷害忽略，無視傷害吸收，無視能量抗力，無視傷害減免。</p></div></section>
 <section id="extra-features" class="block"><h2>其他特性</h2><div class="features">
-<article class="feature">
+<article class="feature" id="f-1-25">
 <h3><span class="lv-mini">A</span>血薦・軒轅</h3>
 <div class="ftext"><p>寄意寒星荃不察，我以我血薦軒轅。一部恐怖片一次，人物獲得一次超常表現的機會（最終結果由 ST 檢定），使用後受到相當於生命上限的不可避免的嚴重傷害。</p></div>
 

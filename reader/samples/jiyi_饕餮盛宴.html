@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>饕餮盛宴</h1>
@@ -135,12 +151,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>漢堡<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>1分鐘</span><span><b>消耗</b>任意1點生理系能量</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>“它的價值遠超垃圾。”</p><div class="effect"><p>你可以購買價值20分的食材進行加工，或運用能量將任何體積小於1，屬於你或無主的肉類（包括但不限於生物屍體、斷肢、普通的食材等）消毒、煮熟，這會祛除該肉類蘊含的細菌以及D級或以下的自然與超自然毒素。之後你能夠對該肉類進行快速加工，投擲 智力+手藝-廚藝（烹飪），若至少有一個成功數，則你可以將該肉類烹調爲一份漢堡扒，若有7個以上的成功數，則可以將該肉類烹調爲三份漢堡扒。</p><p>每十份漢堡扒視爲1體積，食用漢堡扒是一個標準動作，食用後每3輪可以恢復1點嚴重傷害或2點衝擊傷害，持續15輪。（食用漢堡的當回合不恢復生命值）</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>新鮮蔬菜色拉<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>1分鐘</span><span><b>消耗</b>任意1點生理系能量</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>“蔬菜英文怎麼說？”</p><div class="effect"><p>你可以購買價值20分的食材進行加工，或運用能量將任何體積小於1，屬於你或無主的蔬菜（包括但不限於花朵、植物根莖、農作物、果實）消毒、煮熟，這會祛除該蔬菜蘊含的細菌以及D級或以下的自然與超自然毒素。之後你能夠對該肉類進行快速加工，投擲 智力+手藝-廚藝（烹飪），若至少有一個成功數，則你可以將該蔬菜烹調爲一份色拉，若有7個以上的成功數，則可以將該蔬菜烹調爲三份色拉。</p><p>每十份色拉視爲1體積，食用色拉是一個標準動作，食用後每3輪可以恢復1點心智系能量，持續15輪。每人每天只能食用最多不超過自己耐力上附加成功數+1份色拉。（食用色拉的當回合不恢復生命值）</p></div>
@@ -148,12 +164,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>麻婆豆腐<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>10分鐘</span><span><b>消耗</b>任意3點生理系能量</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>“一點都不辣啊，你嚐嚐就知道了。”</p><div class="effect"><p>你需要先在主神空間花費至少100分購買食材，之後投擲 智力+手藝-廚藝（烹飪），若至少有一個成功數，則你可以將該食材烹調爲一份麻婆豆腐，若有12個以上的成功數，則可以將該食材烹調爲三份麻婆豆腐。</p><p>麻婆豆腐需要容器（包括但不限於揹包，盤子）裝載，每三份麻婆豆腐視爲1體積，食用一份麻婆豆腐是一個整輪動作，在食用一整份麻婆豆腐後食用者在施法檢定上會獲得等同於製作者智力上的附加成功+2的士氣加值，持續時間爲烹調時的成功數*1小時。</p><p>可選規則：若影片世界背景合適，ST可以允許PC使用從影片世界中得來的相應食材製造該料理。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>蛋包飯<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>10分鐘</span><span><b>消耗</b>任意3點生理系能量</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>“基本功。”</p><div class="effect"><p>你需要先在主神空間花費至少100分購買食材，之後投擲 智力+手藝-廚藝（烹飪），若至少有一個成功數，則你可以將該食材烹調爲一份蛋包飯，若有12個以上的成功數，則可以將該食材烹調爲三份蛋包飯。</p><p>蛋包飯需要容器（包括但不限於揹包，盤子）裝載，每三份蛋包飯視爲1體積，食用一份蛋包飯是一個整輪動作，在食用一整份蛋包飯後食用者在對抗性檢定上會獲得等同於製作者智力上的附加成功+2的士氣加值，持續時間爲烹調時的成功數*1小時。</p><p>可選規則：若影片世界背景合適，ST可以允許PC使用從影片世界中得來的相應食材製造該料理。</p></div>
@@ -161,7 +177,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>香烤漢堡肉排<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>1分鐘</span><span><b>消耗</b>任意5點生理系能量</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>“升級版，更貴的價格，更奢侈的享受。”</p><div class="effect"><p>你可以購買價值200分的食材進行加工，或運用能量將任何體積小於1，屬於你或無主的肉類（包括但不限於生物屍體、斷肢、普通的食材等）消毒、煮熟，這會祛除該肉類蘊含的細菌以及B級或以下的自然與超自然毒素。之後你能夠對該肉類進行快速加工，投擲 智力+手藝-廚藝（烹飪），若至少有一個成功數，則你可以將該肉類烹調爲一份漢堡扒，若有18個以上的成功數，則可以將該肉類烹調爲三份漢堡扒。</p><p>每十份漢堡扒視爲1體積，食用漢堡扒是一個標準動作，食用後可以令食用者增加6點天生防禦，並獲得4點全能量抗力。</p></div>
@@ -169,7 +185,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>式吉士飯<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>10分鐘</span><span><b>消耗</b>任意5點生理系能量</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>“普通的芝士飯？”</p><div class="effect"><p>你需要先在主神空間花費至少500分購買食材，之後投擲 智力+手藝-廚藝（烹飪），若至少有一個成功數，則你可以將該食材烹調爲一份式吉士飯，若有24個以上的成功數，則可以將該食材烹調爲三份式吉士飯。</p><p>式吉士飯需要容器（包括但不限於揹包，盤子）裝載，每三份式吉士飯視爲1體積，食用一份式吉士飯是一個整輪動作，在食用一整份式吉士飯後食用者可以獲得2點快速醫療，或使已有的快速醫療效果提升1點，並且免疫A級或以下的負面心靈效果，持續一個場景。</p><p>可選規則：若影片世界背景合適，ST可以允許PC使用從影片世界中得來的相應食材製造該料理。</p></div>
@@ -178,12 +194,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 </section>
 <section id="extra-features" class="block"><h2>其他特性</h2><div class="features">
-<article class="feature">
+<article class="feature" id="f-1-0">
 <h3>烹飪大師</h3>
 <div class="ftext"><p>你獲得手藝-烹飪專業，並且在該子項分類中的技能等級提升1級，最高5級。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-1">
 <h3>嘗百草</h3>
 <div class="ftext"><p>由於你熟知各種食材，所以當你以一個標準動作觀察包含毒素的食物（食材）時，可以立即無需通過任何檢定而發現。</p></div>
 

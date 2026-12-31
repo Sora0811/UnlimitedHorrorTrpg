@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>仙劍術</h1>
@@ -134,7 +150,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>傷敵十步・馭劍百步<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>見下</span></div>
 <p>入竅的修爲，便能在劍刃上附着一層劍氣，十步傷敵。</p><div class="effect"><p>被動-你在使用分類爲“劍”的武器進行近戰白刃攻擊時，你的觸及範圍增加你的感知或決心上的附加成功數取高*5米（最低爲5）。</p><p>同時，你在使用分類爲“劍”的武器進行近戰白刃攻擊時，你可以以一個迅捷動作支付真氣額外增加你的觸及範圍，每爲此支付1點真氣，你的觸及範圍便提升5米，持續時間等同於你投入的真氣值*1輪，你總共可在此法上投入的真氣值上限爲你已掌握的“仙劍術”技藝數量+1點。</p></div>
@@ -142,7 +158,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-1" data-branch="">
 <h4>劍氣生煞・劍光化虹<span class="price">C+2000</span></h4>
 <div class="smeta"><span><b>動作</b>見下</span></div>
 <p>到了凝練煞氣的境界，便能在飛劍上附着一層煞氣，等閒的旁門衆人煉就的污穢法物，就再也不能損了道門正宗的飛劍，再也不畏邪污。到了煉氣成罡的境界一口飛劍便能虹化，使你可以御劍飛行，當你以此法飛行時腳下會出現你手中長劍的虛影。</p><div class="effect"><p>你在使用分類爲“劍”的武器進行近戰白刃攻擊時，你可以以一個迅捷動作支付真氣強化該武器，你每爲此支付1點真氣，便能使該武器額外獲得3點破甲或3點破魔，持續時間等同於你投入的真氣值*1輪，你總共可在此法上投入的真氣值上限爲你已掌握的“仙劍術”技藝數量+1點。</p><p>被動-你獲得等同於你基礎移動速度的飛行速度，機動性爲完美。</p></div>
@@ -150,7 +166,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-2" data-branch="">
 <h4>煉劍成絲・劍氣雷音<span class="price">B+4000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>金丹大成之後，劍光反而凝聚，以一劍破萬法,能把飛劍練成遊絲，出劍的方位神妙莫測。你的劍的速度甚至超過了聲速，導致突破音障發出的聲音也成爲你的攻擊的一部分。</p><div class="effect"><p>你在使用分類爲“劍”的武器進行近戰白刃攻擊時，第一次受到你攻擊的敵人會陷入措手不及，這是一個B級措手不及效果。</p><p>此外，你在使用分類爲“劍”的武器進行近戰白刃攻擊時，你可以忽視對方6點任意加值的防禦，在攻擊前自行選擇一種防禦類型，你還可以將傷害類型轉換爲音波傷害，若你如此做，你該次攻擊增加4點【高速優勢】，並能夠對目標造成等同於該次檢定成功數的暈眩點數，目標以強韌豁免。</p></div>
@@ -158,7 +174,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-3" data-branch="">
 <h4>瞬劍術・劍光分化<span class="price">A+8000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>在數尺間挪移,瞬劍術和劍光分化並列，同被視爲劍術中至高絕傳。再進一步金丹破碎，鑄就道基，這才能夠把劍光分化，一口飛劍化成數十百口光華,以劍氣和劍光模擬百般武技與武器形態，號稱一劍生萬法。</p><div class="effect"><p>當你在白刃上擁有對應專業時，你可以用分類爲“劍”的武器演化爲該武器分類，使你可以施展相應分類的技藝，並將你握持的劍視爲該專業的武器（一般而言，在施展其他武器分類的技藝時，視覺效果上視作你手持長劍並激蕩真氣幻化出該武器的形態進行攻擊，但具體是否可行仍需由ST裁定，例如你想使用光劍施展拔刀術時，你可能需要爲其找一個劍鞘。），你可以演化的武器分類有：棍、錘、刀、斧、矛、鞭、鐮刀。</p><p>此外，你在使用分類爲“劍”的武器進行近戰攻擊時，你可以獲得等同於你感知或決心值取高的表現加值。</p><p>你在使用分類爲“劍”的武器進行近戰白刃攻擊時，你可以以一個自由動作在該次攻擊中附帶“順勢斬”專長的效果，即便你不具備該專長，這次順勢斬不會因攻擊多個目標而承受減值，且不會佔用你的動作，你也可以照常在這次攻擊中附帶招式。</p></div>

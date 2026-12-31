@@ -123,19 +123,35 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>神奇導演</h1>
 <div class="summary"><p>你撰寫劇本並拍攝影片，剪輯膠捲並播放片段，與其他類型的能力不同，本稱號帶來的並非是強橫的戰鬥力，也不是看破一切的智慧，而是將所有情節片段刪減修改，演繹出你想要呈現的故事的古怪能力。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="鏡頭敘事" data-level="D">
+<div class="tb" id="f-1-0" data-trait="鏡頭敘事" data-level="D">
 <div class="tb-name">鏡頭敘事<span class="rank">四特性</span></div>
 <div class="tb-text"><p>讓觀衆注意你想讓他們注意的畫面，忽視你想讓他們忽視的畫面，這是一個導演的基本功。</p><p>效果：你可以讓所有觀察得到你的人潛意識地忽視或注意到你的存在，這種切換只需要一個自由動作。 當你選擇讓人們忽視你的時候，你只要不對他們進行干預就不會被注意到，不論是攻擊，治療，輔助，社交，只要你在當前場景沒有和他們進行過互動（包括但不限於言語，眼神交流等），你都會是他們的最後一個選項。當你選擇讓人們注意你的時候，你的任何行動均會引起他們的高度對待，不論是攻擊，治療，輔助，社交，你都會是他們的第一選項。當然，注意你不代表你無法以潛行或隱身等能力脫離他們的視線。本特性是基於影響心靈來源的 C 級效果，由於它 並非是一個帶有明確意圖（無論好意或是惡意）的行動，因此不會影響到他人對你的好感度。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="鏡頭敘事"></div>
@@ -149,7 +165,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="電影構圖" data-level="C">
+<div class="tb" id="f-1-1" data-trait="電影構圖" data-level="C">
 <div class="tb-name">電影構圖<span class="rank">三特性</span></div>
 <div class="tb-text"><p>切換場景時，你自動獲得該場景的地形，物品擺設情報等種種情報，自動獲得的情報中不包括場景內的敵人分佈，密門，密室，迷宮，密道等隱祕信息，但卻可以讓你對場景內支線等級不高於 C 的事物瞭若指掌，包括但不限於它們具體起到的作用以及材質等信息。</p><p>同時，你獲得了基於視覺的 C 級偵測能力，此特性帶來的偵測能力本質爲特異。 如同無數個攝像頭在你敏感範圍內存在一般，不論是你背後抑或是某個無光的房間，甚至是一個封得死死的盒子，只要是在你的敏感範圍之內，你都能以視覺的形式看到並記錄，若你擁有將其播放出來的能力，你可以在任何時候調用該記錄並播放，此能力基於本特性帶給你的視覺偵測能力，會被高等級的反偵測能力及物品阻攔。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="電影構圖"></div>
@@ -163,7 +179,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">B+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="NG 重來" data-level="B">
+<div class="tb" id="f-1-2" data-trait="NG 重來" data-level="B">
 <div class="tb-name">NG 重來<span class="rank">三特性</span></div>
 <div class="tb-text"><p>每輪一次，你以自由動作指定場景內一個角色，令對方當輪的某次檢定獲得一次重骰的權利，同時檢定結果由你決定取高或低。 無論如何，本特性帶來的重骰權不會和其他重骰能力疊加導致多次重骰。你可以用反射動作在對方行動前臨時進行宣言。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="NG 重來"></div>
@@ -177,7 +193,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">A+8000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="場景特效" data-level="A">
+<div class="tb" id="f-1-3" data-trait="場景特效" data-level="A">
 <div class="tb-name">場景特效<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你自動獲得地形情報的能力現在對 A 級及其以下的事物有效，同時，以一個整輪動作，你可以宣言並改變場景的地形，物品及人物位置，暗門或暗格，甚至是場景的環境以及場景內角色的行動表現，可被你改變的範圍上限爲以你爲圓心半徑 500M 的球體空間，這是一個空間及幻覺來源的 A 級效果，但生效範圍分爲“重整”及“成像”，因此需要分別免疫。</p><p>“重整”，意即僅改變場景中原有的事物，類屬於空間效果，由於事實存在因此不會被看穿，場景結束後也無法回覆，但你無法在改變的同時對活物造成直接傷害（如你並不能把石頭直接塞進對方的體內，但間接地將石頭放在他頭頂高空墜落，或者挪移空氣後將其封入石頭內導致窒息是可行的）；</p><p>“成像”，意即僅改變場景中事物的外在表現，屬於幻覺效果，因此可以被看穿，同時也可以在場景結束後恢復原狀。</p><p>活物的存在本身會影響成像能力的發揮，所以他們只能如被強迫變裝般修改五感上的表現（外貌，衣着，嗓音，觸感，體味，攻擊形式等），而不能直接被幻覺掩蓋存在。死物的存在可以任你修改，你可以製作出任意形式的災害及特殊環境，改變物體的材質表現令它們看上去無堅不摧或鬆軟如泥，生造出以假亂真的召喚物。你可以一次性將你所要改變的情況全部改變，也可以決定時間讓它們慢慢被體現，但你宣言改變後，最快也要在下次輪到你的行動時方可體現出變化。無論如何，你以幻覺改變的始終只是表面現象，不會因此有任何其他能力相關延伸和改變，比如滿足某個能力的發動條件或是令被轉化爲能量傷害的物理傷害突破 DR 之類的效果。過於真實的幻覺會對具有知性的生命造成真實的影響，即使沒有額外效果，賽亞人也會覺得自己在滿月下變身並在表現上有着真實而正確的反饋，勇者也會發現自己在水中獲得了快速回復，敵人會被不存在的攻擊擊中甚至正常地流血受傷，然而這一切只是假象，無法帶來真實的效果。唯一例外的，是被幻覺攻擊而留下的傷痕或死因，不會因場景結束而恢復原狀，甚至如果是被修改過傷害類型的真實傷口也需要用對應幻覺攻擊的方法醫治（例如切割傷害被修改成了火焰傷害，在治療時是以治療火焰傷害的形式進行治療）特技特性並不限制你在一個場景中的使用次數，但同一個場景中每多使用一次，會令特技特性的支線等級下降半級（第一次使用， A 級效果，第二次使用， BB 級效果，第三次使用， B 級效果，以此類推） 獲得本特性後，你隨時隨地均可播放被自己記錄下來的畫面及聲音。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="場景特效"></div>
@@ -191,7 +207,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">S+16000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="劇情剪輯" data-level="S">
+<div class="tb" id="f-1-4" data-trait="劇情剪輯" data-level="S">
 <div class="tb-name">劇情剪輯<span class="rank">三特性</span></div>
 <div class="tb-text"><p>每場景一次，你可以將某輪內所有人的行動順序及對象修改，這不僅可以修改先攻順序，同時也可以修改能力生效的對象及時間，例如，若有三人同時圍攻你，即使你的先攻順序低於對方，也可以先將他們的攻擊對象改爲三人其中之一，造成你和其他兩人圍攻一人的效果。你必須提前宣言使用本能力，在宣言過後，本輪的所有檢定及結果均被你保存下來，等待你修改過後結算，因此只要你有進行宣言，即使你在結算前被殺死也不會對此能力的發動有任何影響，反而可以通過修改對象達到生還甚至無傷的結果。這是一個 S 級的時間來源能力。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="劇情剪輯"></div>

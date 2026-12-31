@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>塵埃劍典</h1>
@@ -131,7 +147,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">技能</a> <a href="#extra-features">其他特性</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>本劍典爲落於塵埃中人的絕戾之劍與劍修不可共存</p><p>價格：C+1000</p><p>能量池：無</p><p>技能樹：開啓塵埃劍典技能樹</p><p>特性：平生榮顯落塵埃， 秋蟬先覺（雙特性），破敵</p><p>無</p><p>擁有【認主】特性的武器不受本效果影響。</p><p>擁有【神兵】特性的武器不受本效果影響。</p><p>擁有器魂或者類似能力的武器不受本效果影響。</p><p>若該武器擁有主人，則你對目標進行意志對抗，若你失敗，則該武器不受本效果影響。</p><p>###### 劍意流暢</p><p>由於本能力計算起來特別麻煩，所以ST有權禁止PC使用和兌換本能力。若禁止使用或者兌換，則“塵埃大破滅”的前提中，不包括本技能。</p><p>###### 未來星宿劫</p></div></section>
-<section id="s1" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+1000</span>
@@ -160,17 +176,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>困龍淺談私恨生<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>塵劍如龍，淺灘私恨，魚蝦撕咬，榮辱兩難</p><div class="effect"><p>使用「平生榮顯落塵埃」時能耗變爲3點；造成至少1點傷害時在敵體內埋下1分「怨毒」，回合結束時爆發使敵人受到等同白刃等級附加成功/點褻瀆傷害；增幅：每額外支付1點能量可使攻擊+2高速／+2破甲／+2破魔（三選一），上限白刃等級附加成功+1</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-3" data-branch="">
 <h4>龍游淺水遭蝦戲<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點生理系能量</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>所有敵人</span><span><b>持續</b>立即</span></div>
 <p>你將塵劍插入地下，以塵埃化形無數魚蝦魚蝦撕咬敵人。</p><div class="effect"><p>進行一次白刃攻擊檢定，對攻擊關鍵屬性*10米內一點、半徑成功數/米內所有敵人造成白刃等級附加成功*2點物理嚴重傷害</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-4" data-branch="">
 <h4>歸宗<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點生理系能量</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>1個場景</span></div>
 <div class="effect"><p>對敏感範圍內所有符合「塵埃劍典」前提的武器使用本能力；受影響武器期間改由你操控，使用時以該武器位置爲射程起點；【認主】【神兵】或具器魂類似能力、有主人且你意志對抗失敗的武器不受影響</p></div>
@@ -178,17 +194,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>逆行剝鱗斷撕血<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>斷血剝鱗生新肌，白骨覆肉入人間</p><div class="effect"><p>使用「平生榮顯落塵埃」時能耗變爲5點；造成至少1點傷害時獲得1點血肉精華（每場景上限白刃等級附加成功*2）；精華用法：無需動作消耗1點轉1點傷害爲完好；或用於增幅，每1點獲得2點生理能量池增幅效果（佔1點增幅上限）</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-5" data-branch="">
 <h4>劍意流暢<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>使用塵埃劍典時增幅上限再增加攻擊關鍵屬性的傳奇屬性/點；每消耗1點能量增幅，本次攻擊檢定獲得1點招式加值</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-6" data-branch="">
 <h4>天心<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>3點生理系能量</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>塵埃劍典射程範圍內若有目標對你進行惡意檢定或惡意效果，可立即對其進行一次「平生榮顯落塵埃」；雙方效果視爲同時發生，施展後分別結束對方施展的結果</p></div>
@@ -196,32 +212,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-2" data-branch="">
 <h4>黃泉路上挑君行<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>黃泉路上明月夜，攜君同歸望鄉臺，曾落塵埃拜君手，還君五衰墜三花。</p><div class="effect"><p>使用「平生榮顯落塵埃」時能耗變爲7點；可選擇對自己造成不可避免嚴重傷害使本次攻擊+3DP表現加值（上限白刃等級）；超出上限每2點+3DP，超出2倍每3點+3DP；超過白刃等級則目標陷入A級措手不及；超過2倍則可額外進行一次白刃攻擊</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-7" data-branch="">
 <h4>一羽不能加<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>只要你本輪使用過「平生榮顯落塵埃」並且增幅，獲得相當於增幅消耗能量/點傷害抵消，持續1輪</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-8" data-branch="">
 <h4>劍祖之魂<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>使用塵埃劍典時每消耗1點能量增幅，武器傷害視爲提升1L；塵埃劍典所有技能射程改爲攻擊關鍵屬性*40米</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-9" data-branch="">
 <h4>高維移動<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>5點生理系能量</span><span><b>射程</b>你 攻擊關鍵屬性*10米</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>被動：使用「平生榮顯落塵埃」並對自己造成嚴重傷害時，可進行一次瞬間移動，直接出現在射程內的敵人面前進行攻擊；效果：你進行一次瞬間移動</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-10" data-branch="">
 <h4>過去莊嚴劫<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span><span><b>消耗</b>5點生理系能量</span></div>
 <div class="effect"><p>使用「平生榮顯落塵埃」時可攻擊敵人過去身（最多前X輪，X＝白刃等級附加成功數）；過去身維持其當時防禦，可用反射動作，所受傷害與消耗1：1映射到現在；ST有權禁止使用與兌換，禁止時塵埃大破滅前提不含本技能</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-11" data-branch="">
 <h4>未來星宿劫<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>見下</span><span><b>消耗</b>5點生理系能量</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>立即</span></div>
 <p>你可以召喚你的未來身來幫助你作戰。</p><div class="effect"><p>可讓未來身用未學會的能力，先用獎勵點／支線爲其兌換，回主神空間改爲未來身數據；每消耗一整輪未來身可用一個標準動作，每消耗標準動作可用移動動作，類推；可令本體無助使未來身每輪獲完整行動；未來身行動結束即消失</p></div>
@@ -229,7 +245,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-12" data-branch="">
 <h4>塵埃大破滅<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7點生理系能量</span><span><b>射程</b>見下</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>一劍破開生死門，雙眸洞徹三生路，天上劍仙八百萬，見我也需低眉頭</p><div class="effect"><p>本次攻擊射程爲任何你可精確感知的目標（不視爲塵埃劍射程）；破甲、破魔、高速破除防禦後每剩餘1點轉化爲1點附加成功；每造成1點傷害獲得1點臨時生命，持續一場景</p></div>
@@ -238,17 +254,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 </section>
 <section id="extra-features" class="block"><h2>其他特性</h2><div class="features">
-<article class="feature">
+<article class="feature" id="f-2-0">
 <h3>平生榮顯落塵埃<span class="ref">p9、p12</span></h3>
 <div class="ftext"><p>你使用1點生理系能量，花費1個標準動作，對你本次攻擊關鍵屬性*10米的一個目標進行一次白刃攻擊。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-2-1">
 <h3>秋蟬先覺 <span class="rank">雙特性</span><span class="ref">p9、p13</span></h3>
 <div class="ftext"><p>當你持握對應的武器時，你獲得C級魔幻本質的偵查能力，並且你可以用塵埃劍典的攻擊檢定代替偵查檢定。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-2-2">
 <h3>破敵<span class="ref">p9、p14</span></h3>
 <div class="ftext"><p>當你以塵埃劍典進行攻擊檢定後，你可以選擇每消耗兩點成功數，忽略一點敵人的減傷能力（傷害吸收、傷害減免、傷害抵消、傷害忽略）。</p></div>
 

@@ -123,32 +123,48 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>冥靈</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能樹</a> <a href="#s3">背景</a> <a href="#s4">熵池</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：魂之序幕</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：熵池</span><span class="mark tree">技能樹：開啓 D 級存在法</span><span class="mark attr">屬性：感知 +1 決心 +1 風度 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="靈言" data-level="D">
+<div class="tb" id="f-1-0" data-trait="靈言" data-level="D">
 <div class="tb-name">靈言<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你現在可以自由地看到靈體並與靈體溝通，你獲得靈感視覺。你可以如常影響靈體，並且你的語言，動作，會自動轉化爲目標靈體可以理解的方式。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="靈言"></div>
 
 </div>
-<div class="tb" data-trait="初級熵力守護" data-level="D">
+<div class="tb" id="f-1-1" data-trait="初級熵力守護" data-level="D">
 <div class="tb-name">初級熵力守護</div>
 <div class="tb-text"><p>靈魂遁入熵之源的結果是，虛無的存在在冥冥中保護着冥靈。熵力守衛護盾的數值相當於你的傳奇風度與傳奇決心之和，在計算護盾作用效果時，其相當於你的臨時生命。但是若你受到傷害，你必須通過一個反射動作，纔可以使其生效。你可以花費一分鐘的冥思，以溝通熵之源，恢復你所有的守衛力量。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="初級熵力守護"></div>
 
 </div>
-<div class="tb" data-trait="畏懼光能" data-level="D">
+<div class="tb" id="f-1-2" data-trait="畏懼光能" data-level="D">
 <div class="tb-name">畏懼光能<span class="rank">負特性</span></div>
 <div class="tb-text"><p>當你受到的光能傷害時，該傷害提升一級。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="畏懼光能"></div>
@@ -162,7 +178,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 C 級存在法</span><span class="mark attr">屬性：感知 +1 決心 +2 風度 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="中級熵力守護" data-level="C">
+<div class="tb" id="f-1-3" data-trait="中級熵力守護" data-level="C">
 <div class="tb-name">中級熵力守護<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>熵力守衛護盾現在變爲你風度值與決心值取高，並且你現在不再需要反射動作即可使用。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="中級熵力守護"></div>
@@ -176,19 +192,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 B 級存在法</span><span class="mark attr">屬性：感知 +2 決心 +2 風度 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="虛體" data-level="B">
+<div class="tb" id="f-1-4" data-trait="虛體" data-level="B">
 <div class="tb-name">虛體</div>
 <div class="tb-text"><p>你獲得虛體生物特性。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="虛體"></div>
 
 </div>
-<div class="tb" data-trait="高級熵力守護" data-level="B">
+<div class="tb" id="f-1-5" data-trait="高級熵力守護" data-level="B">
 <div class="tb-name">高級熵力守護<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>熵力守衛護盾現在變成你風度值與決心值之和。同時，你可以消耗一個整輪動作，花費體內的全部熵，回覆消耗數 X3 的護盾。（不可超過上限）</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="高級熵力守護"></div>
 
 </div>
-<div class="tb" data-trait="魂熵共生" data-level="B">
+<div class="tb" id="f-1-6" data-trait="魂熵共生" data-level="B">
 <div class="tb-name">魂熵共生<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>你的生命幾乎被熵力替代。你的生命值不再使用耐力與體積來計算，改爲風度 + 決心，你失去傳奇耐力提供的生命值，但是你的傳奇風度和傳奇決心如同傳奇耐力一般爲你提供額外的生命值。</p><p>同時，你無法使用普通休息來回復生命值，藥水，快速醫療，再生，回覆生命值的能力都無法生效，只能通過連續八個小時的冥思後，你將會立刻恢復全部生命值。</p><p>你無法獲得任何增加生命值上限的強化，如死硬，生命值強化等方法也無法強化你的生命池（但是其其他部分如常生效）。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="魂熵共生"></div>
@@ -201,12 +217,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>靈壓<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>1 點熵</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>敏感範圍</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>你使範圍內的靈體和虛體在你風度值 / 輪以內全部失去隱形能力，並且其可以正常被影響。同時，這些所有靈體和虛體都可以立即精確定位你的位置。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>陰影天幕<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>1 點熵</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>風度 *100 米</span><span><b>目標</b>無</span><span><b>持續</b>決心值 / 輪</span></div>
 <div class="effect"><p>本區域內變爲黑暗環境，這是超自然造成的黑暗效果，並且跟隨你移動。</p></div>
@@ -214,17 +230,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>死亡喪鐘<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>3 點熵</span><span><b>射程</b>風度值 / 米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你製造出低沉的次聲。次聲瀰漫開來。</p><div class="effect"><p>本效果只能影響範圍內擁有嚴重傷害的生物。該生物以意志或者強韌來進行豁免， DC 爲你的風度，若其失敗，則該生物身上的嚴重傷害立即轉化爲惡性傷害。若這讓其死亡，則該生物立剩餘的意志力立刻轉化爲你的熵。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>縛靈<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>3 點熵</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>傳奇風度 / 輪</span></div>
 <div class="effect"><p>你選擇一個虛體或者靈體。在持續時間，其失去靈體和虛體帶來的特性。除了生命值調整部分以及失去基因鎖部分。並且【幽冥】依然可以對其造成惡性傷害。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>浮靈<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span><span><b>消耗</b>見下</span></div>
 <p>你猛然摧毀一個實體物體。</p><div class="effect"><p>當你造成傷害時，若目標有任何降低傷害的能力（包括不限於傷害減免，傷害吸收，傷害忽略，傷害抵消，能量抗力，硬度等），你每消耗 1 點熵，則目標降低 1 點你選擇的對應能力。（這可以讓你突破使徒的 AT 力場）。</p></div>
@@ -232,27 +248,27 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>駭人外貌<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5 點熵</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>傳奇風度 / 輪</span></div>
 <p>只要你願意，可怕的恐懼力量頓時從熵之源當中流出。</p><div class="effect"><p>持續時間內任何感知到你的敵對生物，其靈魂會立即感受到恐怖，其獲得相當於你風度值的恐懼點數，意志豁免。每個角色每場景只會受到一次本能力的影響。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>噩夢尖叫<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5 點熵</span><span><b>射程</b>以自身爲中心</span><span><b>範圍</b>風度 *10 米</span><span><b>目標</b>自身</span><span><b>持續</b>最大持續傳奇風度 / 輪</span></div>
 <p>可怕的、讓人絕望的音波開始傳播開來</p><div class="effect"><p>持續時間內，範圍內的所有生物無法使用意志力（包括使用意志力啓動的技能以及基礎用法）。</p><p>你每有 1 點傳奇決心，則可以選擇一個目標不受本能力影響。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-7" data-branch="">
 <h4>浮文咒刻<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span><span><b>射程</b>以自身爲中心</span><span><b>範圍</b>風度值 *10 米</span><span><b>目標</b>全部目標</span></div>
 <p>你的身影變得虛無飄逸，無數充滿不知名意義的文字緩慢地懸浮在你的周圍。超自然的魔法力量開始干擾周圍的生物的意志。</p><div class="effect"><p>範圍內的所有生物，使用能量以及意志力時，消耗增加一倍。</p><p>這是一個被動光環效果。</p><p>特殊：本效果不會增加增幅或者類似的能力額外增幅上限，先計算上限然後計算翻倍，若翻倍的能耗不足，則無法使用該能力，若因此導致目標使用的能力其能耗不足，則其施展該能力失敗，動作返還。</p><p>如：額外消耗2點魔力，獲得4DP，此時使用者可以選擇消耗2點魔力，獲得4DP，然後再消耗2點。</p><p>特殊：針對非固定點數消耗的能力，如全部意志力，則無視本能力。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-8" data-branch="">
 <h4>魂之附體<span class="price">B +2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5點熵</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>決心值 / 輪</span></div>
 <div class="effect"><p>你強行移動進入一個活物目標的體內。</p><p>雙方進行意志對抗，若你成功，則你控制該軀體，你的所有檢定受到其意志檢定成功數的完美減值。在佔據期間，其所有心智系和互動系屬性使用你自身的，技能也使用你自身的。其他全部使用該目標的，你失去所有超自然能力，直至退出。</p><p>持續時間內，若目標死亡，則你強制退出，並昏迷 8 小時。</p><p>每輪其可以發起一次意志對抗將你逼出體內，其每次失敗後，下一次的檢定獲得12DP的完美加值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-9" data-branch="">
 <h4>附體之魂<span class="price">B +2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5點熵</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>傳奇決心 / 輪</span></div>
 <div class="effect"><p>你將一個已經死去的親近人的靈魂（一般視爲同隊的輪迴隊員）進入你的體內。</p><p>你獲得該靈魂的幫助，你的所有技能等級與目標靈魂等級取高。並且獲得其所有專業。同時你可以使用目標所有習得的招式和技能（若你現在自身無法滿足前提條件則無法使用，如能量池要求）。</p></div>

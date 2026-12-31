@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>醉拳大師</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>我顛顛又倒倒好似浪濤，有萬種的委屈付之一笑，我一下低我一下高，搖搖晃晃不肯倒，酒裏乾坤我最知道。</p><p>壺裏乾坤大，杯中日月長，人類燦爛的釀酒史讓這種神奇的液體充分融入了人類文化的各個角落，真的，各個角落。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：內力</span><span class="mark tree">技能樹：開啓D級醉拳大師技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="醉飲" data-level="D">
+<div class="tb" id="f-1-0" data-trait="醉飲" data-level="D">
 <div class="tb-name">醉飲</div>
 <div class="tb-text"><p>你獲得了一個特殊的刻度槽“醉意”，醉意刻度槽的上限爲你的耐力值，醉拳大師下的所有能力都必須在你有“醉意”的情況下纔可以使用。每分鐘你的“醉意”自動下降1點。</p><p>你可以通過飲用起碼100毫升的酒類來獲得1點醉意。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="醉飲"></div>
 
 </div>
-<div class="tb" data-trait="豪飲" data-level="D">
+<div class="tb" id="f-1-1" data-trait="豪飲" data-level="D">
 <div class="tb-name">豪飲</div>
 <div class="tb-text"><p>你已是酒中老餮，杯裏仙人，鯨吞酒液對你來說是再輕鬆不過的事情了，你只需要一個迅捷動作便可飲下一劑（500ml）酒類，一個移動動作可額外飲下等同於你傳奇耐力*500ml的酒類，一個標準動作可以讓開懷暢飲，將醉意槽填滿（但你仍需要足夠的酒類和足夠的胃容量）。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="豪飲"></div>
 
 </div>
-<div class="tb" data-trait="端杯拳" data-level="D">
+<div class="tb" id="f-1-2" data-trait="端杯拳" data-level="D">
 <div class="tb-name">端杯拳<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>雙手食指與拇指相對，其餘三指握緊，如端空杯，爲醉拳的基礎拳式，你的天生武器變爲2L，且視爲適合擒抱和卸除武器的天生武器，攻擊檢定獲得等同於醉拳大師等級的DP修行加值，在攻擊類型上視爲鈍擊或穿刺（可同時享有指法和拳法的好處）。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="端杯拳"></div>
@@ -164,19 +180,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓C級醉拳大師技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="惡飲" data-level="C">
+<div class="tb" id="f-1-3" data-trait="惡飲" data-level="C">
 <div class="tb-name">惡飲</div>
 <div class="tb-text"><p>你的血管中流淌的不是血，而是濃郁的酒精，你以一個自由動作可以消耗最多等同於你傳奇耐力/點醉意，可以將等額的衝擊傷害轉爲完好，一半的嚴重傷害轉爲衝擊傷害。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="惡飲"></div>
 
 </div>
-<div class="tb" data-trait="回魂酒" data-level="C">
+<div class="tb" id="f-1-4" data-trait="回魂酒" data-level="C">
 <div class="tb-name">回魂酒</div>
 <div class="tb-text"><p>你每飲下一劑（500ml）酒類，便獲得1點臨時生命，上限爲你傳奇耐力，可以反覆獲得，但是無法疊加。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="回魂酒"></div>
 
 </div>
-<div class="tb" data-trait="倒地" data-level="C">
+<div class="tb" id="f-1-5" data-trait="倒地" data-level="C">
 <div class="tb-name">倒地</div>
 <div class="tb-text"><p>你在倒地時不承受對近戰攻擊防禦的減值，反而獲得對應的加值。同時，你從倒地起身也只需要一個自由動作。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="倒地"></div>
@@ -189,32 +205,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>鯉魚打挺<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>腰馬合一，借地發力</p><div class="effect"><p>倒地時可使用：立即起身，對射程內一個目標進行一次近戰攻擊，本次攻擊獲得4DP招式加值、無視4點格擋防禦並獲得C級措手不及效果</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>怪蟒翻身<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>見下</span></div>
 <p>龍蛇起陸，怪蟒翻身</p><div class="effect"><p>被動：倒地時可正常移動，基礎移動速度減半；效果：倒地時立即起身並立即進行一次肉搏格擋，格擋防禦額外+4</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>烏龍盤打<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>推金山倒玉柱</p><div class="effect"><p>被動：免疫墜落傷害；效果：對目標近戰攻擊，視爲全力攻擊並獲得等同體積值的DP增強加值，攻擊後立即倒地；若具飛行能力且在空中，可立即墜落到地面並獲得飛行速度/100的DP增強加值</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>醉酒雲霧<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>耐力值/米半徑120度錐形範圍</span><span><b>目標</b>所有目標</span><span><b>持續</b>見下</span></div>
 <p>噗~~~~~！！</p><div class="effect"><p>習得後可在體內存儲酒液（每1體積與1傳奇耐力存1劑500ml）；使用時消耗1劑，對對方進行噴吐接觸攻擊（耐力+運動（噴吐），目標反射豁免）；成功則目標獲得差值浸酒、眩暈與目眩點數（強韌豁免）；火焰傷害可觸發浸酒轉燃燒等</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>飛身踢<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>見下</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>飛身踢出，借力而退</p><div class="effect"><p>消耗1點內力及1點醉意，對目標進行一次近戰攻擊，本次攻擊獲得8DP招式加值；成功命中後可向反方向移動成功數/米的距離</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>酒精烈焰<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>耐力值/米半徑120度錐形範圍</span><span><b>目標</b>所有目標</span><span><b>持續</b>見下</span></div>
 <p>噗~~~~~！！</p><div class="effect"><p>消耗1劑酒液，對對方進行噴吐接觸攻擊（耐力+運動（噴吐）），造成火焰嚴重傷害，目標反射豁免</p></div>
@@ -222,12 +238,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>穿花鴛鴦腿<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>見下</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>那武二郎雙腿連環踢出，如穿花蝴蝶，只幾腳便將那蔣門神踢的口吐鮮血。</p><div class="effect"><p>被動效果：踢擊可如順勢斬連射，攻擊近戰觸及內多個敵人且不承受減值；效果：將敵人擊退／擊飛後，消耗3點醉意與3點內力，選一名敵人追加一次近戰攻擊（不在觸及內可衝鋒，擊飛需跳躍檢定）</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-7" data-branch="">
 <h4>醉跌<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>見下</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>見下</span></div>
 <p>顛撲不破，左搖右擺</p><div class="effect"><p>面對攻擊且站立時可啓動：立即躺倒，消耗等同體積/點醉意及3點內力，然後對這次攻擊進行全力防禦</p></div>

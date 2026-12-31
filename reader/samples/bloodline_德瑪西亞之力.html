@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>德瑪西亞之力</h1>
@@ -130,19 +146,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>來自德瑪西亞最勇猛的戰士，被譽爲德瑪西亞之力的蓋倫的強大血統，本強化將使你獲得德瑪西亞之力的全部力量。</p><p>“德萊厄斯，你是個屠夫，不是個將軍。”</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+2，決心+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="剛毅" data-level="D">
+<div class="tb" id="f-1-0" data-trait="剛毅" data-level="D">
 <div class="tb-name">剛毅<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>在非戰鬥場景，你的嚴重傷害可以視爲衝擊傷害進行恢復。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="剛毅"></div>
 
 </div>
-<div class="tb" data-trait="致命打擊" data-level="D">
+<div class="tb" id="f-1-1" data-trait="致命打擊" data-level="D">
 <div class="tb-name">致命打擊<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你消耗1點意志力，進行一次衝鋒攻擊，本次衝鋒不會降低你的基本防禦，同時不獲得增強加值，而是變爲額外獲得相當於你傳奇決心的招式加值，如果此次攻擊命中，則目標在本輪內沉默，這是一個D級沉默效果。本能力使用之後將進入爲期一輪的冷卻。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="致命打擊"></div>
@@ -157,13 +173,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+3，決心+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-剛毅" data-level="C">
+<div class="tb" id="f-1-2" data-trait="提升-剛毅" data-level="C">
 <div class="tb-name">提升-剛毅</div>
 <div class="tb-text"><p>你獲得1點快速醫療，並且自然恢復速度翻倍。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升-剛毅"></div>
 
 </div>
-<div class="tb" data-trait="勇氣" data-level="C">
+<div class="tb" id="f-1-3" data-trait="勇氣" data-level="C">
 <div class="tb-name">勇氣<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你消耗3點意志力，獲得相當於你傳奇耐力/點傷害忽略，持續你傳奇耐力*輪，本能力的持續時間結束後將進入爲期四輪的冷卻期。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="勇氣"></div>
@@ -178,13 +194,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+4，決心+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="剛毅―提升" data-level="B">
+<div class="tb" id="f-1-4" data-trait="剛毅―提升" data-level="B">
 <div class="tb-name">剛毅―提升<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>在戰鬥外，你的惡性傷害可以視爲嚴重傷害進行回覆。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="剛毅―提升"></div>
 
 </div>
-<div class="tb" data-trait="審判" data-level="B">
+<div class="tb" id="f-1-5" data-trait="審判" data-level="B">
 <div class="tb-name">審判<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你以一個標準動作，消耗3點意志力，開啓“審判”，此效果開啓後，將會在你的回合結束時對以你爲中心，武器觸及二倍爲半徑的圓內所有敵人造成等同於你武器傷害+傳奇力量的物理嚴重傷害，反射豁免。“審判”若想每輪生效，需要使用標準動作維持，你可以隨時中斷“審判”效果，至多持續你傳奇耐力*1輪。“審判”結束或被中斷後，將會進入爲期3輪的冷卻期。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="審判"></div>
@@ -200,13 +216,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+6 ，決心+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="剛毅―提升" data-level="A">
+<div class="tb" id="f-1-6" data-trait="剛毅―提升" data-level="A">
 <div class="tb-name">剛毅―提升</div>
 <div class="tb-text"><p>你獲得4點再生。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="剛毅―提升"></div>
 
 </div>
-<div class="tb" data-trait="德瑪西亞正義" data-level="A">
+<div class="tb" id="f-1-7" data-trait="德瑪西亞正義" data-level="A">
 <div class="tb-name">德瑪西亞正義<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>召喚一把從天而降的大寶劍幹翻你的敵人。你消耗5點意志力，以整輪動作對一個目標進行一次近戰攻擊檢定，射程爲你的傳奇決心*5米。命中後對目標造成相當於你決心值+耐力值/點神聖/物理混合嚴重傷害，忽略目標你（傳奇決心+傳奇耐力）*1點傷害減免/吸收/忽略/抵消能力，目標強韌豁免。這次攻擊繼承你武器的所有特性，視爲近戰攻擊。每次使用後，該技能都會進入爲期5輪的冷卻時間。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="德瑪西亞正義"></div>

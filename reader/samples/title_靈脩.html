@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>靈脩</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>通過修習心靈力量，他們近乎我所不能，心靈即是物質，物質即是心靈，心勝於物，因物有盡而心無盡也</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：靈能</span><span class="mark tree">技能樹：開啓D級靈脩技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="靈能熟練者" data-level="D">
+<div class="tb" id="f-1-0" data-trait="靈能熟練者" data-level="D">
 <div class="tb-name">靈能熟練者<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以自由的使用靈能，你現在可以使用和學習相當於稱號等級的靈能通用技能。同時你使用靈能不會遭受靈能反噬，若ST未開啓靈能反噬則改爲意志檢定獲得3DP修行加值</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="靈能熟練者"></div>
 
 </div>
-<div class="tb" data-trait="心勝於物" data-level="D">
+<div class="tb" id="f-1-1" data-trait="心勝於物" data-level="D">
 <div class="tb-name">心勝於物<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>由於你長期鍛鍊心靈能力，是你的身體變得虛弱了許多，你的手臂、和雙腿承受等同於你傳奇決心+傳奇沉着點不可避免可以疊加的肢體妨害，你的意志檢定獲得傳奇決心+傳奇沉着點的修行加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="心勝於物"></div>
 
 </div>
-<div class="tb" data-trait="節慾者" data-level="D">
+<div class="tb" id="f-1-2" data-trait="節慾者" data-level="D">
 <div class="tb-name">節慾者<span class="rank">三正一負特性</span></div>
 <div class="tb-text"><p>你發誓禁絕性慾，若你與任何角色發生實際意義上的性關係則你將失去本稱號所帶來的能力，則你面對本稱號等級及以下的心靈影響能力你可以選擇是否免疫它。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="節慾者"></div>
@@ -163,13 +179,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓C級靈脩技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="心勝於物" data-level="C">
+<div class="tb" id="f-1-3" data-trait="心勝於物" data-level="C">
 <div class="tb-name">心勝於物<span class="rank">三正一負特性</span></div>
 <div class="tb-text"><p>由於你長期鍛鍊心靈能力，是你的身體變得虛弱了許多，你的手臂、和雙腿承受等同於你傳奇決心+傳奇沉着點不可避免可以疊加的肢體妨害，你的意志檢定獲得傳奇決心+傳奇沉着點的修行加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="心勝於物"></div>
 
 </div>
-<div class="tb" data-trait="均衡" data-level="C">
+<div class="tb" id="f-1-4" data-trait="均衡" data-level="C">
 <div class="tb-name">均衡<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>靈脩者的意志必然是平衡而穩定的，若你沉着和決心其中之一高於另一項一倍以上，則你的心靈會失去均衡，每再高出1點屬性則要承受1點全檢定減值，這是一個完美減值，若你的沉着和決心沒有失去均衡，則你的決心相關檢定上獲得傳奇沉着/點附加成功，沉着的相關檢定上獲得傳奇決心/點附加成功。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="均衡"></div>
@@ -183,13 +199,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓B級靈脩技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="血肉苦弱" data-level="B">
+<div class="tb" id="f-1-5" data-trait="血肉苦弱" data-level="B">
 <div class="tb-name">血肉苦弱<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>肉體越是虛弱，你的精神也就越是強大，你的傳奇耐力不再帶來額外的生命，與之相對的你將獲得等同於（沉着+決心）/2的臨時生命，特殊的這個臨時生命可以通過治療或回覆能力恢復，恢復1點臨時生命在難度上視同恢復1點嚴重傷害。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="血肉苦弱"></div>
 
 </div>
-<div class="tb" data-trait="靈能兩極" data-level="B">
+<div class="tb" id="f-1-6" data-trait="靈能兩極" data-level="B">
 <div class="tb-name">靈能兩極<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你使用靈能技能時，如果可以增幅，則你可以額外增幅你的傳奇決心和傳奇沉着取低*1次</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="靈能兩極"></div>
@@ -203,37 +219,37 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>心靈甲冑<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>1點靈能</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>傳奇決心或者傳奇沉着取低/小時</span></div>
 <div class="effect"><p>靈能檢定成功數提供盔甲加值，上限 8 點</p></div>
 <p class="snote">類別：祝福；增幅：每同時有 1 點傳奇決心與沉着，可消耗 1 靈能增幅，甲冑 +2、持續 +2 小時</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>鋒刃厄難<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>1點靈能</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一把白刃武器</span><span><b>持續</b>沉着或決心取低/輪</span></div>
 <div class="effect"><p>靈能檢定成功數超過武器體積×3，則使用此武器可造成褻瀆傷害</p></div>
 <p class="snote">類別：詛咒；增幅：同時有 1 點傳奇決心與沉着，可消耗 3 靈能增幅；傷害上限視武器傷害 +3L</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>心靈之羽<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>移動</span><span><b>消耗</b>1點靈能</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>沉着或決心取低/分鐘</span></div>
 <div class="effect"><p>已有一種飛行能力時，其機動性 +1 級、飛行速度 +（沉着＋決心）米</p></div>
 <p class="snote">類別：祝福；增幅：同時有 1 點傳奇決心與沉着，可消耗 3 靈能；飛行速度再 +（沉着＋決心）米</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>靈能汲取<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>1點靈能</span><span><b>射程</b>沉着或決心取低*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>以靈能檢定進行遠程攻擊，造成成功數點的純能量傷害</p></div>
 <p class="snote">類別：巫火；增幅：同時有 1 點傳奇決心與沉着，可消耗 3 靈能；每增幅一次追加一個目標</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>直感<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>1點靈能</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>沉着或決心取低/小時</span></div>
 <div class="effect"><p>攻擊與防禦獲 4DP 洞察加值，戰鬥中免疫 D 級措手不及</p></div>
 <p class="snote">類別：預言；增幅：每同時有 1 決心＋1 沉着，耗 1 靈能，攻防洞察各 +1DP；每有 2 決心＋2 沉着，耗 3 靈能，免疫措手不及等級 +1</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>靈言<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>1點靈能</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>沉着或決心取低/小時</span></div>
 <div class="effect"><p>選擇一種語言，持續內視為該語言 4 級；同一時間只能選一種</p></div>
@@ -242,19 +258,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>心靈助力<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>反射</span><span><b>消耗</b>3點靈能</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>強韌或反射豁免時進行靈能檢定，獲得成功數增強加值，上限為沉着與決心取低</p></div>
 <p class="snote">類別：祝福</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-7" data-branch="">
 <h4>靈能榨取<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>包含在一次靈能汲取中</span><span><b>消耗</b>3點靈能</span></div>
 <div class="effect"><p>發動靈能汲取時啟用；依決心或沉着取低所得點數，1:1 換取破魔、破甲、高速（不疊加）</p></div>
 <p class="snote">類別：巫火；增幅：每有 1 決心＋1 沉着耗 3 靈能；每增幅一次忽略傳奇沉着與決心取低的減傷能力</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-8" data-branch="">
 <h4>斬魂<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>1點靈能</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>白刃攻擊並靈能檢定；每 2 點靈能成功數可降低 2DP 換 1 附加成功；傷害上限 +決心或沉着取低</p></div>
@@ -263,37 +279,37 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-9" data-branch="">
 <h4>斬心<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>5點靈能</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>白刃攻擊並靈能檢定，攻擊檢定獲成功數的 DP 招式加值；傷害上限 +決心或沉着取低</p></div>
 <p class="snote">類別：巫火；增幅：每有 1 決心＋1 沉着耗 3 靈能；每增幅一次可多選一個目標</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-10" data-branch="">
 <h4>忘心<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>反射</span><span><b>消耗</b>5點靈能</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>沉着和決心取低/輪</span></div>
 <div class="effect"><p>獲傳奇沉着＋傳奇決心點傷害抵消；首次受傷時可令本能力立即結束並再耗 5 靈能，使抵消翻倍</p></div>
 <p class="snote">類別：預言；增幅：每有 1 決心＋1 沉着耗 3 靈能；每增幅一次傷害抵消 +1</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-11" data-branch="">
 <h4>天命<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點靈能</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>沉着和決心取低/小時</span></div>
 <p>以意志扭曲現實，把握天命。</p><div class="effect"><p>靈能檢定後分配成功數：2 點反射／強韌／防禦各 +1 幸運、5 點快速醫療 1、6 點不需呼吸、10 點免疫真空傷害</p></div>
 <p class="snote">類別：祝福</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-12" data-branch="">
 <h4>天諭<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>全回合動作</span><span><b>消耗</b>5點靈能</span><span><b>射程</b>全位面</span><span><b>範圍</b>見下</span><span><b>目標</b>一個目標或一個地點</span><span><b>持續</b>專注，最多持續沉着或決心取低/分鐘</span></div>
 <div class="effect"><p>靈能檢定對抗反偵查，勝出則以目標為中心獲得成功數米感知；無法精確定位，不能獲得偵查能力</p></div>
 <p class="snote">類別：預言</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-13" data-branch="">
 <h4>度厄<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>1小時</span><span><b>消耗</b>5點靈能</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>傳奇決心＋傳奇沉着/小時</span></div>
 <p>以意志窺視未來，度過苦厄。</p><div class="effect"><p>靈能檢定後分配成功數：1 點豁免 +1DP 增強、5 點重投一次（基因鎖無效）、30 點免疫一次致死傷害</p></div>
 <p class="snote">類別：祝福</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-14" data-branch="">
 <h4>鬼神夜哭<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>5點靈能</span><span><b>射程</b>以你爲中心</span><span><b>範圍</b>（沉着＋決心）*100米半徑</span><span><b>目標</b>所有最高屬性不高於你傳奇決心＋傳奇沉着的生物</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>靈能檢定，受影響目標意志豁免；失敗被亞空間吞噬，承受豁免差值褻瀆傷害；每殺一生物回復 1 靈能</p></div>

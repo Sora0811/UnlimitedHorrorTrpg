@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>戈隆血統</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>在泰坦離開德拉諾之後，大部分守護巨人受到血肉詛咒影響，蛻化成半岩石半有機身軀的獨眼巨人，他們的後代就是戈隆。雖然不及岩石守護巨人那樣強大，戈隆仍然繼承了他們先祖的一部分力量，與德拉諾的大地元素有着緊密聯繫，因此最強大的戈隆具有改變地貌的威能，破碎的德拉諾世界後來被稱之爲刀鋒山的地區，遍佈的那些岩石尖刺就是戈隆之父屠龍者格魯爾在同黑龍軍團作戰時創造的產物。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D級：奧戈隆</span>
@@ -138,13 +154,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+2，耐力+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="岩石的子嗣" data-level="D">
+<div class="tb" id="f-1-0" data-trait="岩石的子嗣" data-level="D">
 <div class="tb-name">岩石的子嗣<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>奧戈隆還不像戈隆那般體型巨大，但是源自戈隆德的血裔傳承卻依舊凸顯。你的體積增加1點；在計算負重時，你的力量視爲比真實力量高4點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="岩石的子嗣"></div>
 
 </div>
-<div class="tb" data-trait="獨眼的巨獸" data-level="D">
+<div class="tb" id="f-1-1" data-trait="獨眼的巨獸" data-level="D">
 <div class="tb-name">獨眼的巨獸<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的力量相關檢定獲得傳奇耐力/點內在加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="獨眼的巨獸"></div>
@@ -161,13 +177,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+3，耐力+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升――岩石的子嗣" data-level="C">
+<div class="tb" id="f-1-2" data-trait="提升――岩石的子嗣" data-level="C">
 <div class="tb-name">提升――岩石的子嗣</div>
 <div class="tb-text"><p>瑪戈隆的行走時如同搖動的山巒，你的體積再增加2點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升――岩石的子嗣"></div>
 
 </div>
-<div class="tb" data-trait="提升雙特性――獨眼的巨獸" data-level="C">
+<div class="tb" id="f-1-3" data-trait="提升雙特性――獨眼的巨獸" data-level="C">
 <div class="tb-name">提升雙特性――獨眼的巨獸<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>戈隆是德拉諾的夢魘，是任何來到德拉諾的人所不願意遇到的怪物，那龐大的身軀和健碩的肌肉，也代表着無窮的力量。你的力量強大無比，你每有3點體積，你的力量檢定增加1DP內在加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升雙特性――獨眼的巨獸"></div>
@@ -184,7 +200,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+4，耐力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升四特性――岩石的子嗣" data-level="B">
+<div class="tb" id="f-1-4" data-trait="提升四特性――岩石的子嗣" data-level="B">
 <div class="tb-name">提升四特性――岩石的子嗣<span class="rank">四特性</span></div>
 <div class="tb-text"><p>瑪戈隆的身形龐大，遠遠看上去就好似一座山嶺一般，你的體積再增加4點；並且你每有1點傳奇耐力，你就再增加1點體積。同時你每有5點體積，就獲得1點DR/-和全能量抗力。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升四特性――岩石的子嗣"></div>
@@ -201,19 +217,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+6，耐力+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="泰坦的造物" data-level="A">
+<div class="tb" id="f-1-5" data-trait="泰坦的造物" data-level="A">
 <div class="tb-name">泰坦的造物<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>阿格拉瑪鑄造的符文融和在了你崎嶇的外表上就像盤狀的護甲一樣，這些圓盤釋放出遠古的能量淹沒了你並增強了你的力量和適應性，你的身軀現在已經化爲了巖塊，就彷彿是有知覺的原石一般。你的身體獲得等同自身體積1/3（向下取整）的硬度。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="泰坦的造物"></div>
 
 </div>
-<div class="tb" data-trait="獨眼的巨獸" data-level="A">
+<div class="tb" id="f-1-6" data-trait="獨眼的巨獸" data-level="A">
 <div class="tb-name">獨眼的巨獸</div>
 <div class="tb-text"><p>當你行走於地面上上，你的力量相關檢定獲得自身耐力值的內在加值（這可以和血統本身帶來的同類別加值疊加）。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="獨眼的巨獸"></div>
 
 </div>
-<div class="tb" data-trait="戈爾隆德的血裔" data-level="A">
+<div class="tb" id="f-1-7" data-trait="戈爾隆德的血裔" data-level="A">
 <div class="tb-name">戈爾隆德的血裔</div>
 <div class="tb-text"><p>你的體積再增加4點，並且不會因爲體積的變化而降低基本防禦和閃避防禦。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="戈爾隆德的血裔"></div>
@@ -230,19 +246,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+16，耐力+8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="單屬性上限突破" data-level="S">
+<div class="tb" id="f-1-8" data-trait="單屬性上限突破" data-level="S">
 <div class="tb-name">單屬性上限突破</div>
 <div class="tb-text"><p>單屬性上限突破</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="單屬性上限突破"></div>
 
 </div>
-<div class="tb" data-trait="提升雙特性――泰坦的造物" data-level="S">
+<div class="tb" id="f-1-9" data-trait="提升雙特性――泰坦的造物" data-level="S">
 <div class="tb-name">提升雙特性――泰坦的造物<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的體積再增加16點，並且你從體積中獲得的生命值翻倍計算；你受到的所有傷害降低1級。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="提升雙特性――泰坦的造物"></div>
 
 </div>
-<div class="tb" data-trait="大地的主人" data-level="S">
+<div class="tb" id="f-1-10" data-trait="大地的主人" data-level="S">
 <div class="tb-name">大地的主人</div>
 <div class="tb-text"><p>當你立足於大地的時候，你獲得相當於你傳奇耐力*2的傷害忽略。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="大地的主人"></div>

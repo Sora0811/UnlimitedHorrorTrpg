@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>雷電神腿</h1>
@@ -135,7 +151,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-0" data-branch="">
 <h4>雷電神腿<span class="price">Ｃ＋３０００</span></h4>
 <div class="effect"><p>移動動作，支付３點陽性內力開啓，每次持續 5 輪，持續時間結束後可以花費自由動作支持 3 點陽性內力以維持。</p><p>在此狀態下，使用雷電神腿招式或以蹴踢進行肉搏攻擊時＋３ＤＰ速度加值，陸上基礎移動速度增加一倍。</p><p>如果攻擊對象在５米 / 肉搏等級的距離內，那麼人物的肉搏攻擊還會追加【高速優勢３】，內力修爲同樣達至Ｂ級時提升至【高速優勢５】。</p><p>增幅：人物內力等級每比Ｃ要高一等級即能夠增幅一次，每次額外消耗 1 點內力獲得＋２ＤＰ速度加值。</p></div>
 </article>
@@ -147,12 +163,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>電光初現（招式）<span class="price">Ｄ＋１０００</span></h4>
 <div class="smeta"><span><b>消耗</b>１點內力。</span></div>
 <div class="effect"><p>標準動作進行一次肉搏攻擊，出招時所得到的【高速優勢】翻倍。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>雷電橫空（招式）<span class="price">Ｄ＋１０００</span></h4>
 <div class="smeta"><span><b>消耗</b>３點內力。</span></div>
 <p>人腿猶如橫空噼下的一道迅雷，急迅而至――</p><div class="effect"><p>標準動作，這是一個衝鋒攻擊，衝鋒的距離爲你肉搏技能ｘ３米的距離，這段距離不需要立足點，可觸發雷電神腿的高速效果。</p><p>連招 : 可以在蛇行電步後使出，令該段衝鋒也無需直線。</p></div>
@@ -160,7 +176,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">DD</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-2" data-branch="">
 <h4>雷動九天（招式）<span class="price">ＤＤ＋１５００</span></h4>
 <div class="smeta"><span><b>消耗</b>支付 2 點內力。</span></div>
 <div class="effect"><p>標準動作使用，需要立足在平面上發招，發招同時進行一次跳躍檢定，若跳躍後目標在你的攻擊範圍內，則你可以進行一次踢擊，並且該次攻擊＋ 1 附加成功招式加值，攻擊上方（飛行）的敵人再額外＋ 1 附加成功招式加值。</p></div>
@@ -168,19 +184,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-3" data-branch="">
 <h4>蛇行電步<span class="price">Ｃ＋２０００</span></h4>
 <div class="smeta"><span><b>消耗</b>支付２點內力。</span></div>
 <div class="effect"><p>移動或反射使出。立即退開自身體積距離，如果當前一輪移動沒有超出雷電神腿增幅過後的距離，那麼這些未用距離可以在使出蛇行電步時計入退避距離。</p><p>使用後反射檢定和基礎防禦＋ 2 附加成功。</p><p>蛇行電步需要進行過移動才能得到加值。</p><p>沒有相關腿法使出的話，其消耗爲原來數值的兩倍。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-5" data-branch="">
 <h4>春雷乍響（招式）<span class="price">Ｃ＋２０００</span></h4>
 <div class="smeta"><span><b>消耗</b>３點內力。</span></div>
 <p>腿勁瞬間爆發，產生亟震，令人難以抵卸。</p><div class="effect"><p>進行一次肉搏踢擊，命中後額外造成 2 點傷害，這 2 點傷害無視傷害吸收和傷害減免效果。傷害抵消能力只能將該傷害下降 1 級。</p><p>本招式具有【爆破武學】特性。</p><p>若成功造成傷害，則能夠進行衝撞判定，造成的每點傷害可以減去對方 1 點 DP 。</p><p>增幅：人物內力等級每比Ｃ要高一等級即能夠增幅一次，每次額外消耗 1 點內力額外造成 2 點傷害。</p></div>
 </article>
 </div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-4" data-branch="">
 <h4>雷電分飛（招式）<span class="price">２１ＸＰ進化</span></h4>
 <div class="smeta"><span><b>消耗</b>３點內力。</span></div>
 <p>人物身法瞬間提升至一個極快的地步，一分爲二產生出兩道身影。</p><div class="effect"><p>上述加值再＋２附加成功。使用蛇行電步時反射使出，進行一次虛招判定，成功會讓受到攻擊有５０％失手。</p><p>――或者主動此招掠陣，迅捷動作虛招對手，對方格擋還會得到你判定成功骰的減值。</p><p>擁有氣機感應、武學推演或真氣探知等能力者可以通過一個感知＋相關技能對抗你的敏捷 + 肉搏，勝出會無視這個技能影響。</p></div>
@@ -188,7 +204,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-6" data-branch="">
 <h4>雷霆萬鈞（招式）<span class="price">Ｂ＋３０００</span></h4>
 <div class="smeta"><span><b>消耗</b>５點內力。</span></div>
 <p>一力化作萬千勁，腿招如雷霆風暴壓制對方。</p><div class="effect"><p>使用時肉搏＋６ＤＰ招式加值，得到【連射】特性。</p><p>命中後，給目標身體內加入埋勁，上限最多等於雷霆萬鈞的招式加值。直至你的下一輪開始目標在力量和敏捷相關判定－１ＤＰ，基礎防禦也會因而減少１點。這些餘勁自然恢復視同衝擊傷害，但是以快速醫療治癒，其效果減半（快速醫療 1 不會恢復這種傷害）。</p><p>對象可以支付內力消除，每點內力消除 1 點埋勁。</p><p>增幅：人物內力等級每比Ｃ要高一等級即能夠增幅一次，每次額外消耗 1 點內力額外增加 2 點招式加值。</p><p>連招：若下一回合再度使用本招數則消耗減半。</p></div>
@@ -196,7 +212,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-7" data-branch="">
 <h4>電光毒龍鑽（招式）<span class="price">Ａ＋４０００</span></h4>
 <div class="smeta"><span><b>消耗</b>１０點內力。</span></div>
 <p>集腿勁真氣於一點旋轉踢出，一擊貫入對方體內攪碎。</p><div class="effect"><p>以一個整輪動作使用，人物進行一次＋８附加成功的肉搏攻擊，本次攻擊破甲提升 8 點，命中後以成功骰作爲 DP 再進行檢定，然後再把二次判定中的成功骰作爲ＤＰ進行判定，直至沒有成功爲止。</p><p>第二擊會追加１個附加成功，第三擊是２個，第四擊是３個，如此類推。</p><p>該武學無法與任何降低附加成功增加 DP 的技能和必中類技能一同使用。</p></div>

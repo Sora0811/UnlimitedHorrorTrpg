@@ -123,32 +123,48 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>鬼泣</h1>
 <div class="meta"><span><b>本質</b>特異本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">C 級鬼泣技能樹</a> <a href="#s3">B 級鬼泣技能樹</a> <a href="#s4">A 級鬼泣技能樹</a> <a href="#s5">S 級鬼泣技能樹</a> <a href="#s6">升級道路</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級：鬼泣</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 C 級鬼泣技能樹</span><span class="mark attr">屬性：智力 +3 ，耐力 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="魔力親和" data-level="C">
+<div class="tb" id="f-1-0" data-trait="魔力親和" data-level="C">
 <div class="tb-name">魔力親和</div>
 <div class="tb-text"><p>你開啓魔力池，你獲得相當於本血統等級的施法者等級，但是本血統的施法者等級只對本血統下的法術有效，並且不能籍此學習和使用通用法術。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="魔力親和"></div>
 
 </div>
-<div class="tb" data-trait="智戰" data-level="C">
+<div class="tb" id="f-1-1" data-trait="智戰" data-level="C">
 <div class="tb-name">智戰<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以使用智力代替力量進行近戰白刃攻擊檢定。當你沒有穿戴任何盔甲時，你在防禦上獲得等同於你智力值的閃避加值，但以此獲得的閃避加值上限爲你的白刃等級。你在白刃技能上每有 1 個附加成功，該上限便增加 1 點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="智戰"></div>
 
 </div>
-<div class="tb" data-trait="黑暗生物" data-level="C">
+<div class="tb" id="f-1-2" data-trait="黑暗生物" data-level="C">
 <div class="tb-name">黑暗生物<span class="rank">負特性</span></div>
 <div class="tb-text"><p>黑暗生物</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="黑暗生物"></div>
@@ -162,13 +178,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 B 級鬼泣技能樹</span><span class="mark attr">屬性：智力 +4 ，耐力 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="入邪之人" data-level="B">
+<div class="tb" id="f-1-3" data-trait="入邪之人" data-level="B">
 <div class="tb-name">入邪之人<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的所有攻擊均具備【褻瀆】特性。你獲得傳奇智力 *1 點的褻瀆能量抗力和 DR/ 光明。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="入邪之人"></div>
 
 </div>
-<div class="tb" data-trait="智戰" data-level="B">
+<div class="tb" id="f-1-4" data-trait="智戰" data-level="B">
 <div class="tb-name">智戰</div>
 <div class="tb-text"><p>當你以智力代替力量進行近戰白刃攻擊檢定時，你可以以智力代替力量計算你近戰白刃攻擊的傷害上限。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="智戰"></div>
@@ -181,13 +197,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 A 級鬼泣技能樹</span><span class="mark attr">屬性：智力 +6 ，耐力 +6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="鬼神之力" data-level="A">
+<div class="tb" id="f-1-5" data-trait="鬼神之力" data-level="A">
 <div class="tb-name">鬼神之力</div>
 <div class="tb-text"><p>在使用本血統技能數下的能力時，其威力值提升等同於血統等級 *1 點。你可以選擇一項本血統技能樹下你已掌握的，目標爲“自身”的能力並將其改爲被動技能，一旦選定不可更改。你每天都會自動恢復等同於你當前魔力池上限的魔力，平攤至每 1 小時。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="鬼神之力"></div>
 
 </div>
-<div class="tb" data-trait="冰魂" data-level="A">
+<div class="tb" id="f-1-6" data-trait="冰魂" data-level="A">
 <div class="tb-name">冰魂<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>現在位於你敏感範圍內的單位基礎移動速度降低一半，並且其褻瀆能量抗力與傷害減免能力降低等同於你傳奇智力 *1 點。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="冰魂"></div>
@@ -201,7 +217,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：S 級鬼泣技能樹</span><span class="mark attr">屬性：智力 +8 ，感知 +8 ，耐力 +8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="弒魂" data-level="S">
+<div class="tb" id="f-1-7" data-trait="弒魂" data-level="S">
 <div class="tb-name">弒魂<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你造成的所有傷害均爲精神傷害（但這不會改變傷害帶來的效果，如冰霜之薩亞帶來的凍結點數），並且可以無視全傷害吸收與傷害抵消能力。你免疫褻瀆能量傷害。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="弒魂"></div>
@@ -215,17 +231,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">C 級鬼泣技能樹</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="C 級鬼泣技能樹">
+<article class="skill" id="k-2-0" data-branch="C 級鬼泣技能樹">
 <h4>侵蝕之普戾蒙<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>3 點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>以普戾蒙爲中心半徑等同於你耐力值 *10 米的範圍</span><span><b>目標</b>多個目標</span><span><b>持續</b>一場景</span></div>
 <p>威力值： 4</p><p>召喚出普戾蒙，使召喚領域內的敵人減少異常狀態抗性和魔防。</p><div class="effect"><p>你召喚出普戾蒙，之後範圍內的所有敵人在豁免任何不良狀態點數的相關檢定中失去等同於本法術威力值的成功數，所有能量抗力減少等同於本法術威力值的一半。普戾蒙會出現在你當前的位置，本身也沒有實體，只是一道虛影，也不會跟隨你移動，只能夠固定在原地。</p><p>這是一個法術。</p></div>
 </article>
-<article class="skill" data-branch="C 級鬼泣技能樹">
+<article class="skill" id="k-2-1" data-branch="C 級鬼泣技能樹">
 <h4>噬靈鬼斬<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>3 點魔力</span><span><b>射程</b>接觸</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>威力值： 4</p><p>通過蓄氣使鬼斬效果大幅增加，釋放時可以向前推進斬擊敵人並噴射出鬼神衝波。</p><div class="effect"><p>你進行一次近戰白刃攻擊，該次攻擊獲得等同於本法術威力值 *2 的能量加值，之後對位於你正前方等同於武器體積 * 米的 120 度錐形範圍內的敵人造成等同於該次檢定成功數的褻瀆嚴重傷害，反射豁免。</p><p>如果你在施展噬靈鬼斬前使用過刀魂之卡贊、侵蝕之普戾蒙或冰霜之薩亞，則你該次噬靈鬼斬根據你最後施展的一項獲得對應效果；如果沒有使用過上述任何能力，則默認附帶刀魂之卡讚的效果。</p><p>刀魂之卡贊：你在基於力量和智力的檢定上獲得等同於本法術威力值的士氣加值，持續智力 / 輪；</p><p>侵蝕之普戾蒙：你對目標造成等同該次攻擊成功數的欲眠點數，強韌豁免。</p><p>冰霜之薩亞：你對目標造成等同該次攻擊成功數的凍結點數，強韌豁免。</p><p>這是一個法術。</p></div>
 </article>
-<article class="skill" data-branch="C 級鬼泣技能樹">
+<article class="skill" id="k-2-2" data-branch="C 級鬼泣技能樹">
 <h4>殘影之凱賈<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>3 點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>智力值 *1 輪</span></div>
 <p>威力值： 4</p><p>借鬼神之力增加自身的移動速度，並提供少量防禦。</p><div class="effect"><p>釋放殘影之凱賈后，你的陸行速度提升等同於血統等級的倍數，同時在防禦上獲得相當於本法術威力值的閃避加值。</p><p>這是一個法術。</p></div>
@@ -238,17 +254,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">B 級鬼泣技能樹</h3>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="B 級鬼泣技能樹">
+<article class="skill" id="k-3-0" data-branch="B 級鬼泣技能樹">
 <h4>冰霜之薩亞<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>以薩亞爲中心半徑等同於你耐力值 *10 米的範圍</span><span><b>目標</b>所有敵人</span><span><b>持續</b>一個場景</span></div>
 <p>威力值： 6</p><p>召喚出薩亞，使召喚領域內的敵人持續受到寒冷傷害的打擊。</p><div class="effect"><p>你召喚出羅剎，進行一次白刃攻擊檢定，範圍內所有敵人在每輪行動開始時都會受到等同於本法術威力值的寒冰嚴重傷害與凍結點數，目標分別以強韌豁免，該凍結點數可疊加，目標在針對該凍結點數進行強韌檢定時成功數失去等同於你該次近戰白刃攻擊檢定的成功數。薩亞會出現在你當前的位置，本身也沒有實體，只是一道虛影，也不會跟隨你移動，只能夠固定在原地。</p><p>這是一個法術。</p></div>
 </article>
-<article class="skill" data-branch="B 級鬼泣技能樹">
+<article class="skill" id="k-3-1" data-branch="B 級鬼泣技能樹">
 <h4>死亡墓碑<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5 點魔力</span><span><b>射程</b>以你爲中心</span><span><b>範圍</b>半徑 5 米的範圍</span><span><b>目標</b>所有敵人</span><span><b>持續</b>見下</span></div>
 <p>威力值： 6</p><p>在自身周圍區域內落下墓碑攻擊敵人。</p><div class="effect"><p>開啓死亡墓碑，之後效果持續期間，你每輪行動開始時都需要投擲 1 個 D12 骰子，對範圍內的敵人造成等同於該次投擲結果 * 本法術威力值的褻瀆嚴重傷害，該傷害只有褻瀆能量抗力與全能量抗力纔可以減免，本能力最多可持續等同於你神祕學技能 *1 輪，你需要每輪花費整輪動作專注維持，否則會立刻終止。在效果持續期間你免疫擒抱、摔絆、糾纏等會打斷你維持和施展本法術的效果，但你正常受到傷害。</p><p>這是一個法術。</p></div>
 </article>
-<article class="skill" data-branch="B 級鬼泣技能樹">
+<article class="skill" id="k-3-2" data-branch="B 級鬼泣技能樹">
 <h4>鬼影閃<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5 點魔力</span><span><b>射程</b>以你爲中心</span><span><b>範圍</b>半徑等同於你的敏感範圍</span><span><b>目標</b>所有敵人</span><span><b>持續</b>立即</span></div>
 <p>使用鬼神之力發動的一閃，威力巨大。</p><div class="effect"><p>你只有處於殘影之凱賈的狀態下才可使用本能力。你發動一次衝鋒攻擊，本次衝鋒攻擊可以自由轉向，無須沿直線移動。並且對沖鋒路徑上的所有敵人各進行一次攻擊，每次攻擊都能獲得衝鋒攻擊帶來的全部增強加值。並且在攻擊結束後可以選擇出現在任意一名敵人身後或是回到原位。</p></div>
@@ -261,12 +277,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">A 級鬼泣技能樹</h3>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="A 級鬼泣技能樹">
+<article class="skill" id="k-4-0" data-branch="A 級鬼泣技能樹">
 <h4>瘟疫之羅剎<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7 點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>以羅剎爲中心半徑等同於你耐力值 *10 米的範圍</span><span><b>目標</b>所有敵人</span><span><b>持續</b>一個場景</span></div>
 <p>威力值： 10</p><p>召喚出羅剎，使召喚領域內的敵人持續受到異常狀態的打擊。</p><div class="effect"><p>你召喚出羅剎，進行一次白刃攻擊檢定，之後範圍內的所有敵人每輪行動開始時都會受到相當於本法術威力值的毒素嚴重傷害、目眩點數與流血點數，該不良狀態點數可疊加計算，目標強韌豁免，將成功數分配在豁免目眩點數或者流血點數上，同時目標的強韌檢定中皆會失去等同於你該次近戰白刃檢定的成功數。羅剎會出現在你當前的位置，且召喚出之後位置不會改變，範圍固定。羅剎會出現在你當前的位置，本身也沒有實體，只是一道虛影，也不會跟隨你移動，只能夠固定在原地。</p><p>這是一個法術。</p></div>
 </article>
-<article class="skill" data-branch="A 級鬼泣技能樹">
+<article class="skill" id="k-4-1" data-branch="A 級鬼泣技能樹">
 <h4>冥炎之卡洛<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>7 點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>威力值： 10</p><p>來自地獄的鬼神，激發暗之力量，給予你釋放黑炎的能力。</p><div class="effect"><p>將卡洛的力量附在你身上，效果持續期間，你的近戰白刃攻擊改爲造成褻瀆惡性傷害，並且每次攻擊都會對目標額外造成等同於本法術威力值的褻瀆嚴重傷害（即使未命中目標也可造成該傷害）。</p><p>此外你可以花費一個標準動作對敏感範圍的敵人造成等同於本法術威力值的褻瀆惡性傷害，這在視覺效果上表現爲你通過空揮甩出冥炎攻擊對手。</p><p>這是一個法術。</p></div>
@@ -279,7 +295,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">S 級鬼泣技能樹</h3>
 <div class="skill-lv">S</div>
 <div class="skills">
-<article class="skill" data-branch="S 級鬼泣技能樹">
+<article class="skill" id="k-5-0" data-branch="S 級鬼泣技能樹">
 <h4>第七鬼神・邪神怖拉修<span class="price">S+10000</span></h4>
 <div class="smeta"><span><b>動作</b>全回合動作</span><span><b>消耗</b>9 點魔力</span><span><b>射程</b>你的敏感範圍</span><span><b>範圍</b>無</span><span><b>目標</b>所有敵人</span><span><b>持續</b>立即</span></div>
 <p>威力值： 16</p><p>鬼泣覺醒後變爲操縱鬼神的力量達到極致的弒魂，弒魂可操縱鬼神中最難使喚的邪神之怖拉修，怖拉修爲極其狂暴並貪婪的鬼神，會吞噬生物的靈魂。</p><div class="effect"><p>你召喚邪神怖拉修之對你的敏感範圍內的所有敵人造成等同於你智力值三倍的褻瀆惡性傷害，反射豁免，你進行一次白刃近戰攻擊檢定，每有 1 點成功數，則目標的反射豁免失去 1DP 。同時接下來目標在所有檢定和防禦上承受等同於該次攻擊傷害值的褻瀆減值，不可疊加，持續一場景。</p><p>這是一個法術。</p></div>

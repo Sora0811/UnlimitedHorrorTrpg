@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>華山氣宗</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>華山派是武林中聲名顯赫的名門正派，而華山派的武功尤其是劍術經過百多年的發展，已經形成一整套完善的劍術體系，後又經華山派歷代的高手的千錘百煉，華山派劍術越發精妙，聲震武林，因此華山派又被稱爲華山劍派。</p><p>本能力並非金庸小說《笑傲江湖》中的氣宗，與“華山劍派”毫無關係。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：內力</span><span class="mark tree">技能樹：開啓華山氣宗技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="清鋒" data-level="D">
+<div class="tb" id="f-1-0" data-trait="清鋒" data-level="D">
 <div class="tb-name">清鋒</div>
 <div class="tb-text"><p>你免疫D級以下的措手不及效果。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="清鋒"></div>
 
 </div>
-<div class="tb" data-trait="狂歌" data-level="D">
+<div class="tb" id="f-1-1" data-trait="狂歌" data-level="D">
 <div class="tb-name">狂歌</div>
 <div class="tb-text"><p>你免疫D級以下影響心靈的效果。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="狂歌"></div>
 
 </div>
-<div class="tb" data-trait="絕學" data-level="D">
+<div class="tb" id="f-1-2" data-trait="絕學" data-level="D">
 <div class="tb-name">絕學<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的白刃技能等級提升1級（最高提升至4級）並獲得專業“長劍”，同時你白刃技能上的“長劍”專業提供的專業加值改爲3點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="絕學"></div>
@@ -163,18 +179,18 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>藏風流雲<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點內力</span><span><b>射程</b>白刃技能等級*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>日暮蒼山遠，風雪夜歸人</p><div class="effect"><p>近戰白刃攻擊，本次+4【破甲】與【破魔】；命中額外造成2點純能量嚴重傷害。</p></div>
 <p class="snote">增幅：額外支付X*4內力，命中再+2點純能量；X=傳奇感知與傳奇耐力取低</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>千山吹雪<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點內力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>亂雲低薄暮，急雪舞迴風。</p><div class="effect"><p>對目標作兩次近戰白刃攻擊，視為同一攻擊；成功造成傷害，目標強韌DC=兩次傷害之和，失敗垂直擊退差值米；無飛行／懸浮則浮空1輪。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>流星逐月<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>1點內力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>危樓高百尺，手可摘星辰。</p><div class="effect"><p>先移動再對武器觸及內一名單位近戰白刃攻擊，目標D級措手不及；移動中基礎速度+20米並視作有完美機動飛行；結束後無其他飛行則墜落。</p></div>
@@ -182,34 +198,34 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>萬徑千山<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點內力</span><span><b>射程</b>白刃技能等級*10米</span><span><b>範圍</b>見下</span><span><b>目標</b>所有敵方目標</span><span><b>持續</b>立即</span></div>
 <p>千山鳥飛絕，萬徑人蹤滅。</p><div class="effect"><p>選一方向進行近戰白刃攻擊，本次+8【破甲】；以自身為源點，對該方向寬2高2長=射程範圍內所有敵方造成等同檢定成功數的物理嚴重傷害，反射豁免。每殺死一名單位，攻擊檢定獲4DP無名加值，上限白刃技能等級*1點，持續2輪。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>驚鴻照影<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點內力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>請君試問東流水，別意與之短流長？</p><div class="effect"><p>先移動，對移動中第一、第二、第三個進入武器觸及的單位各進行一次近戰白刃攻擊；不視為同一次攻擊，但同一單位只能一次。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>華嶽三鋒<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點內力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>卓絕三鋒出，高奇五嶽無。</p><div class="effect"><p>對目標作三次近戰白刃攻擊，視為同一攻擊；目標在空中則三次各+2附加成功；成功造成傷害，目標強韌DC=兩次傷害之和，失敗垂直擊退差值米，無飛行／懸浮則浮空1輪。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>五嶽爲傾<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點內力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>十步殺一人，千里不留行。連續揮舞劍將對方挑飛。</p><div class="effect"><p>對目標作一次近戰白刃攻擊，如常結算但不造成傷害也不攀附效果；再作第二次近戰白刃攻擊，第二次獲得第一次傷害值的招式加值。</p></div>
 <p class="snote">研發：54XP 破甲；12XP 擊飛</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-7" data-branch="">
 <h4>彈劍嘯歌<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>3點內力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>2輪</span></div>
 <p>唯願當歌對酒時，月光長照金樽裏。</p><div class="effect"><p>施展後選自身一項非情緒異常點數的不良點數，降低傳奇耐力*1點；持續期間獲得傳奇耐力*1點臨時生命，不可疊加，同場景可重複獲得。</p></div>
 <p class="snote">研發：20XP 外傷；31XP 力強；59XP 風凍</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-8" data-branch="">
 <h4>快雪時晴<span class="price">C+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點內力</span><span><b>射程</b>以自身為中心</span><span><b>範圍</b>半徑等同自身白刃技能等級*5米</span><span><b>目標</b>所有敵方目標</span><span><b>持續</b>立即</span></div>
 <p>天門中斷楚江開，碧水東流自此回。對前方敵人以劍氣風暴發動攻擊。</p><div class="effect"><p>進行一次近戰白刃攻擊，對範圍內目標造成等同該次檢定成功數的力場嚴重傷害與糾纏點數，分別以反射檢定豁免。</p></div>

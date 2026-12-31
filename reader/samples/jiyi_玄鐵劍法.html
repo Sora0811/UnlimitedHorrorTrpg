@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>玄鐵劍法</h1>
@@ -135,28 +151,28 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">玄鐵劍法</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="玄鐵劍法">
+<article class="skill" id="k-1-0" data-branch="玄鐵劍法">
 <h4>初識重劍<span class="price">D+600</span></h4>
 <p>當你們看着「重劍無鋒，大巧不工」八字時，心中似有所悟，但想世間劍術，不論那一門那一派的變化如何不同，總以輕靈迅疾爲尚，古墓派玉女劍法尤重輕巧，這個劍法卻與常理相反，想懷昔賢，不禁神馳久之。</p><p>你學會了最簡單的玄鐵劍法套路，在白刃上提升一個等級（最高到 5 ），並獲得專業（重劍）</p><p>使用重劍戰鬥時，你的攻擊和白刃格擋上都獲得 +2 招式加值。</p><p>全力攻擊時防禦減值爲 -1</p>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="玄鐵劍法">
+<article class="skill" id="k-1-1" data-branch="玄鐵劍法">
 <h4>漸入佳境<span class="price">C+2000</span></h4>
 <p>孤求敗在青石上所留「重劍無鋒，大巧不工」八字，其中境界，實遠勝世上諸般最巧妙的劍招。凝思劍招的去勢迴路，但覺越是平平無奇的劍招，對方越難抗禦。比如挺劍直刺，只要勁力強猛，威力遠勝玉女劍法等變幻奇妙的劍招。</p><p>你的白刃技能提升一個等級。</p><p>普通的招數，也總是讓人難以避開！你的白刃判定提升到九加骰，如果你的白刃判定已經是九加骰，那麼在白刃上獲得一個自動成功！</p><p>標準動作啓動， 1 點內力 / 分鐘，最低 5 點</p><p>啓動時：</p><p>使用重劍戰鬥時，你的攻擊和白刃格擋都獲得 +4 招式加值，覆蓋 D 級。</p><p>玄鐵劍法在使用的時候，你的劍上總是能帶上一股暗勁，在攻擊的時候，只要扣除 3DP ，在擊中敵人後，就追加敵人兩點嚴重！（最高 2 ）</p>
 </article>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="玄鐵劍法">
+<article class="skill" id="k-1-2" data-branch="玄鐵劍法">
 <h4>心神合一<span class="price">B+3000</span></h4>
 <p>修煉玄鐵劍法的時候能在水中悟得了許多順刺、逆擊、橫削、倒劈的劍理。不過到這時方始大悟，以此使劍，真是無堅不摧，劍上何必有鋒？但若非這一柄比平常長劍重了數十倍的重劍，這門劍法也施展不出，尋常利劍只須拿在手裏輕輕一抖，勁力未發，劍刃便早斷了。</p><p>你的白刃技能提升兩個等級。</p><p>如果你的武器最少要有承受 C 級招式的的硬度，否則在使用玄鐵劍法的時候將會斷開！</p><p>當你力量上每有一個自動成功，那麼在攻擊和格擋上就獲得 1DP 的加值！</p><p>標準動作啓動， 1 點內力 / 分鐘 , 最低 7 點</p><p>啓動時：</p><p>使用重劍戰鬥時，你的攻擊和白刃格擋都獲得 +7 招式加值，覆蓋 C 級。</p><p>你使用重劍的攻擊的技巧已經達到一種極致，所以很多需要使用內力的地方，你可以靠着技巧少用一點內力，所以你在使用技能的時候，視爲已經使用了一點內力。</p>
 </article>
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="玄鐵劍法">
+<article class="skill" id="k-1-3" data-branch="玄鐵劍法">
 <h4>心返歸真<span class="price">A+6500</span></h4>
 <p>劍？我已經不用劍好多年了，已經沒有人能讓我出劍，知道我爲什麼總是看天麼？因爲天空太低，不夠我展翅高飛，天下，已然無一敵手，實力的頂峯，是如此的寒冷，可是還是要站在這裏，我！但求一敗！藐視天下的一切吧！</p><p>如果你的武器最少要有承受 B 級招式的的硬度，否則在使用玄鐵劍法的時候將會斷開！</p><p>你，是擋不住我的攻擊的了，你的白刃判定提升到八加骰，如果你的白刃判定已經是八加骰，那麼在白刃上獲得兩個自動成功！</p><p>你的白刃技能提升兩個等級</p><p>此時你只需要一個自由動作啓動， 1 點內力 / 分鐘，最低 9 點</p><p>啓動時：</p><p>使用重劍戰鬥時，你的攻擊和白刃格擋都獲得 +9 招式加值，覆蓋 B 級。</p>
 </article>
@@ -169,52 +185,52 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">玄鐵劍法技能樹</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="玄鐵劍法技能樹">
+<article class="skill" id="k-3-0" data-branch="玄鐵劍法技能樹">
 <h4>勁力<span class="price">D+500</span></h4>
 <p>重劍的真正用法，不是蠻力劈砍，而是巧妙的使用勁力讓重劍去擊敗敵人。</p><p>使用重劍攻擊時可使用內力轉化爲勁力攻擊敵人，你的玄鐵劍法 D 級時可以轉化 1 點內力爲 2DP 攻擊， D 級最高轉化 2DP 。</p><p>內力 1 點 \2DP （ D 級上限：轉化 2DP ， C 級上限：轉化 4DP ， B 級上限：轉化 6DP ， A 級上限：轉化 8DP ）</p>
 </article>
-<article class="skill" data-branch="玄鐵劍法技能樹">
+<article class="skill" id="k-3-1" data-branch="玄鐵劍法技能樹">
 <h4>撕裂斬<span class="price">D+500</span></h4>
 <p>哼！以爲一羣人就能拖死我麼？哈哈！你太天真了！</p><p>花費一個標準動作！進行一次攻擊！當你砍中一個敵人，而且給予傷害的時候，可以讓重劍順着力道砍下去！將在自己附近的人全部撕裂！讓他們全部受到攻擊！</p>
 </article>
-<article class="skill" data-branch="玄鐵劍法技能樹">
+<article class="skill" id="k-3-2" data-branch="玄鐵劍法技能樹">
 <h4>無鋒破甲<span class="price">D+600</span></h4>
 <p>將內力輸入劍中，讓無鋒的重劍上形成一股能破開一切的劍鋒。</p><p>消耗一點內力讓在使用重劍時的一次攻擊破甲 +4.</p>
 </article>
-<article class="skill" data-branch="玄鐵劍法技能樹">
+<article class="skill" id="k-3-3" data-branch="玄鐵劍法技能樹">
 <h4>無鋒斬<span class="price">D+600</span></h4>
 <p>將內力輸入劍中，讓無鋒的重劍上形成一股無堅不摧的劍鋒。</p><p>當你在攻擊時消耗一點內力讓在使用重劍時的一次攻擊 DP+3 ！</p>
 </article>
-<article class="skill" data-branch="玄鐵劍法技能樹">
+<article class="skill" id="k-3-4" data-branch="玄鐵劍法技能樹">
 <h4>無鋒禦敵<span class="price">D+600</span></h4>
 <p>將內力輸入劍中，讓無鋒的重劍劍身上形成一股分散敵方攻擊的能量。</p><p>當你在格擋時消耗一點內力讓在使用重劍時的一次白刃格擋 +3 點防禦。</p>
 </article>
-<article class="skill" data-branch="玄鐵劍法技能樹">
+<article class="skill" id="k-3-5" data-branch="玄鐵劍法技能樹">
 <h4>強力斬<span class="price">D+800</span></h4>
 <p>以萬夫不敵的氣勢狠狠向敵人砍去！將敵人斬開兩半！</p><p>全力或者衝鋒攻擊時，花費 1 點內力，增加 3DP 士氣加值！（最高使用一點內力。）</p><p>（劍法 B 級的時候，可以花費多一點內力進行振幅，就可以獲得 5DP 的士氣加值。）</p>
 </article>
-<article class="skill" data-branch="玄鐵劍法技能樹">
+<article class="skill" id="k-3-6" data-branch="玄鐵劍法技能樹">
 <h4>無鋒斬靈<span class="price">D+1000</span></h4>
 <p>將一股內力輸入重劍中讓無鋒的重劍上形成一股強勁的劍鋒，可以斬殺一切超自然的生物。</p><p>當你在攻擊時可以消耗一點內力，讓在使用重劍時的一次攻擊附加上“幽冥”特性，如果已經有“幽冥”特性，那麼在攻擊靈體或者超自然生物的時候，武器傷害上升 3L 。</p>
 </article>
 </div>
 <div class="skills">
-<article class="skill" data-branch="玄鐵劍法技能樹">
+<article class="skill" id="k-3-7" data-branch="玄鐵劍法技能樹">
 <h4>衝鋒斬<span class="price">DD+1500</span></h4>
 <p>我們！衝鋒在戰場上！無人可擋！來吧，將擋在自己眼前的敵人全部撕裂。</p><p>這是一個移動動作和一個標準動作，需要花費一點內力！</p><p>你先用移動動作移動到敵人面前，然後進行一次近戰攻擊。計算你移動到敵人身邊之前直線移動的距離：每 2 米會爲你在攻擊判定上＋ 2DP ，並使你的防禦－ 1 。這一行動不可使你獲得超過你力量值的加值，亦不可使你的防禦減低到 0 以下。</p><p>（其他規則和衝鋒攻擊一樣）</p>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="玄鐵劍法技能樹">
+<article class="skill" id="k-3-8" data-branch="玄鐵劍法技能樹">
 <h4>威勢<span class="price">C+2000</span></h4>
 <p>當玄鐵劍法練到一定的境界自身會出現一種若有若無的威勢，可鎮壓敵人。</p><p>當你使用重劍攻擊的時候，敵人受到威勢所迫，防禦 -3DP （不疊加），敵人攻擊自身時，也可以使用威勢鎮壓敵人，攻擊 -5DP （不疊加）</p><p>內力 1 點 \3 輪（ C 級上限：鎮壓三人， B 級上限：鎮壓四人， A 級上限：鎮壓五人）</p><p>（花費一個自由動作即可使用）</p>
 </article>
-<article class="skill" data-branch="玄鐵劍法技能樹">
+<article class="skill" id="k-3-9" data-branch="玄鐵劍法技能樹">
 <h4>勁力入體<span class="price">C+2500</span></h4>
 <p>如果你使用重劍攻擊時如果使用了勁力，擊中敵人，並且造成了傷害，你可以再支付一點內力，讓對方再次受到三點嚴重！上限是勁力轉化的 DP 值！</p><p>（劍法 A 級的時候，可以額外花費一點內力振幅，轉化上限將會加四，最高振幅一點內力。）</p>
 </article>
-<article class="skill" data-branch="玄鐵劍法技能樹">
+<article class="skill" id="k-3-10" data-branch="玄鐵劍法技能樹">
 <h4>斬擊<span class="price">C+1000</span></h4>
 <p>沒有華麗的技能！只有普通的攻擊！足以打敗一切！</p><p>消耗一點內力，當你花費了至少一個標準動作來攻擊，那麼只要對敵人造成至少一點傷害，就可以用同樣的攻擊方法，再攻擊一次！</p>
 </article>

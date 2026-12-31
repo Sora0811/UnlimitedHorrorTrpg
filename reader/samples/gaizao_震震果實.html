@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>震震果實</h1>
@@ -130,32 +146,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>“ONE PIECE！是真實存在的！”</p><p>世界最強的男人，白鬍子所使用的果實.可以隨意引發震動，全力發動時足以讓大地，海洋，甚至天空碎裂的強大果實.</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">說明</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">A</span>
 <span class="lv-label">超人系 -超能力</span>
 <span class="price">A+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="震！" data-level="A">
+<div class="tb" id="f-1-0" data-trait="震！" data-level="A">
 <div class="tb-name">震！<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你現在獲得一種新的能力，可以引發物體的震動，造成毀天滅地的效果，你可以使用以下方法使用本能力：</p><p>你可以將本能力凝聚在自己的實體武器攻擊中，若如此做，你的本次攻擊的傷害類型變爲力場傷害，武器傷害提升 X點， 並且可以造成遠程攻擊，最大射程爲 X*100米， 破甲增加 X點 ，並且相當於 X點 的傷害提升爲惡性傷害。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="震！"></div>
 
 </div>
-<div class="tb" data-trait="環境鉅變" data-level="A">
+<div class="tb" id="f-1-1" data-trait="環境鉅變" data-level="A">
 <div class="tb-name">環境鉅變<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以使用本能力造成巨大的環境影響，製造地震，海嘯，分裂大地和海面，引發火山爆發這些環境效果，可改變的最大射程爲X*100米，範圍爲X*50米的半徑。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="環境鉅變"></div>
 
 </div>
-<div class="tb" data-trait="空碎" data-level="A">
+<div class="tb" id="f-1-2" data-trait="空碎" data-level="A">
 <div class="tb-name">空碎<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以以一個標準動作，以力量/敏捷取高+肉搏作爲遠程接觸攻擊檢定，射程爲耐力*10米，若成功命中目標，則對目標造成相當於X*2的力場惡性傷害。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="空碎"></div>
 
 </div>
-<div class="tb" data-trait="震開" data-level="A">
+<div class="tb" id="f-1-3" data-trait="震開" data-level="A">
 <div class="tb-name">震開</div>
 <div class="tb-text"><p>當你受到物理傷害時，你可以以震動來化解本次傷害，你可以抵消相當於X點物理傷害。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="震開"></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>蠻子也學得會的初級法術</h1>
@@ -135,21 +151,21 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-0" data-branch="">
 <h4>飛翔術<span class="price">D+500</span></h4>
 <p>“飛！行！術！” 大師猛地揮動手，就這麼離開了地面，飄到了空中。</p><div class="effect"><p>飛翔術，拼命的揮動手臂，大氣元素就會讓你飛起來。消耗一個標準動作，你獲得了等同於你基礎速度的飛行能力，機動性完美，這個狀態每輪需要消耗 1 點氣並且標準動作維持。</p></div>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-1" data-branch="">
 <h4>風刃術<span class="price">C+1000</span></h4>
 <p>“風！刃！術！” 一聲大喝，大師猛地揮手，無形的力量化作刀刃，遠處的標靶四分五裂，死的不能再慘。</p><div class="effect"><p>風刃術，使勁的揮動手刀，大氣元素就會切割你的目標。消耗一個標準動作和 3 點氣，對 1 米 / 力量值內的一個目標進行一次遠程肉搏攻擊，造成揮砍物理傷害，這次攻擊附帶破甲 5 和高速 5 的特性。</p></div>
 </article>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-2" data-branch="">
 <h4>粉碎術<span class="price">B+2000</span></h4>
 <p>“粉碎術，我的魔力之道還不夠深厚，現在只能封鎖普通的礦石，精金祕銀之類的還沒有辦法，但總有一天，我會將其升級爲粉碎萬物。可惜，我不是一個出色的大法師，現在只會三種法術。”</p><div class="effect"><p>消耗一個標準動作和 5 點氣，以肉搏的形式狠狠地砸向敵人。以你的氣能量的關鍵屬性進行一次檢定， DC 爲敵人的天生防禦 + 盔甲防禦，若是通過 DC ，則這次攻擊將無視敵人的天生防禦和盔甲防禦，盾牌防禦，同時這次攻擊附帶威猛 10 和破魔 10 ，【暈眩】特性。若是敵人因此死亡，則他的身體會被拍成肉泥，身上的盔甲和格擋物也會因此粉碎掉。</p><p>額外效果：若是你在施法者面前展現了粉碎術，可以立即進行一次力量 + 威嚇（威嚇）的判定，對方以意志或者智力 + 察言觀色對抗，若你勝出，他將承認你擁有 D 級施法者職能。</p><p>扮演效果：當你用出這招之後，若是你的施法者敵人將被你殺死，他可以選擇承認你擁有 D 級施法者職能，你可以因此按照留手規則放過他一馬。</p></div>
 </article>

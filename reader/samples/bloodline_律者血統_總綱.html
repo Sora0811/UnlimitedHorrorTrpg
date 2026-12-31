@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>律者血統（總綱）</h1>
@@ -130,32 +146,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>在這個星球上崩壞伴隨着文明而生，人類的文明越是發展崩壞的抑制也越是強大。每次崩壞必然伴隨着大量生物的滅亡，且每次的大型崩壞都會伴隨着一名律者的產生，每個律者的能力也不同。</p><p>崩壞，相當於這個世界的神，律者，類似於神的使者。自身擁有強大的崩壞能，造成的破壞力極爲可怕。每擊敗一位律者，人類都要付出慘重的代價。</p><p>上個文明的律者一共有十四位，而第十四位律者的力量遠超其他律者。</p><p>在『最後的律者』面前，人類的結局只有滅亡……</p><p>並非所有生命體都能成爲律者，沒有資質的人類只會在崩壞中變爲死士，沒有資質的動物則會成爲崩壞獸，只有天生對崩壞具有抗性（親和力）的生命才能在崩壞中覺醒律者的力量。當然，如果是從上個世代而來的“前律者”，再次取回自己的力量也不會有什麼困難吧……</p><p>爲了能覺醒律者的力量，本血統會先行提升肉體對崩壞的抗性，隨後在一場主神控制下僅爲你自身範圍的崩壞中，自行覺醒爲律者。</p><p>每一位律者都是獨一無二的，每個律者在主神空間中只有一個。</p><p>在覺醒成爲律者之時，本血統並不會改變你原有的生物分類。但是當你覺醒爲律者形態後，你在計算時，變爲非人類。律者在覺醒後會形成獨特的瞳型（瓦爾特、芽衣的豎瞳，西琳的X型瞳），因此本血統無法兌換瞳術，其他方法獲得的瞳術也會在覺醒後失去。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">崩壞能</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D級：律者候選</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：崩壞能</span><span class="mark attr">屬性：共4點屬性，自由分配，最高不超過2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="D">
+<div class="tb" id="f-1-0" data-trait="自由屬性分配" data-level="D">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共4點屬性，自由分配，最高不超過2</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="崩壞親和" data-level="D">
+<div class="tb" id="f-1-1" data-trait="崩壞親和" data-level="D">
 <div class="tb-name">崩壞親和<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你獲得死硬1級，2級，3級。並且你的傷勢、意志力的自然恢復速度提升一倍。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="崩壞親和"></div>
 
 </div>
-<div class="tb" data-trait="失去基因鎖" data-level="D">
+<div class="tb" id="f-1-2" data-trait="失去基因鎖" data-level="D">
 <div class="tb-name">失去基因鎖<span class="rank">負特性</span></div>
 <div class="tb-text"><p>失去基因鎖</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="失去基因鎖"></div>
 
 </div>
-<div class="tb" data-trait="失去瞳術" data-level="D">
+<div class="tb" id="f-1-3" data-trait="失去瞳術" data-level="D">
 <div class="tb-name">失去瞳術<span class="rank">負特性</span></div>
 <div class="tb-text"><p>失去瞳術</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="失去瞳術"></div>
@@ -170,25 +186,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共6點屬性，自由分配，最高不超過3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="C">
+<div class="tb" id="f-1-4" data-trait="自由屬性分配" data-level="C">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>共6點屬性，自由分配，最高不超過3</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="律者形態" data-level="C">
+<div class="tb" id="f-1-5" data-trait="律者形態" data-level="C">
 <div class="tb-name">律者形態<span class="rank">四特性</span></div>
 <div class="tb-text"><p>如同一階基因鎖解鎖條件，投擲一個機運骰，結果爲10或以上時，你將進入律者形態。選擇B級的律者形態之一，你獲得之，一旦選擇不可更改。</p><p>然後你立即獲得該形態的能量池以及特性。</p><p>第一次進入律者形態將獲得一個超常表現（同基因鎖規則），律者形態持續時間爲你的耐力和風度取低*1輪，你可以以自由動作解除律者形態，結束時你將不可避免的陷入昏迷，昏迷時間爲開啓時間/分鐘。</p><p>特殊：若你選擇了“擬似第四律者，毒之律者”，則你無法強化本血統至A級，最大到B級。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="律者形態"></div>
 
 </div>
-<div class="tb" data-trait="失去基因鎖" data-level="C">
+<div class="tb" id="f-1-6" data-trait="失去基因鎖" data-level="C">
 <div class="tb-name">失去基因鎖<span class="rank">負特性</span></div>
 <div class="tb-text"><p>失去基因鎖</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="失去基因鎖"></div>
 
 </div>
-<div class="tb" data-trait="失去瞳術" data-level="C">
+<div class="tb" id="f-1-7" data-trait="失去瞳術" data-level="C">
 <div class="tb-name">失去瞳術<span class="rank">負特性</span></div>
 <div class="tb-text"><p>失去瞳術</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="失去瞳術"></div>
@@ -203,31 +219,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：特殊</span><span class="mark attr">屬性：特殊</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="律者" data-level="B">
+<div class="tb" id="f-1-8" data-trait="律者" data-level="B">
 <div class="tb-name">律者<span class="rank">六特性</span></div>
 <div class="tb-text"><p>你覺醒成爲了這個世代的一位律者，好好感受下這份力量吧。</p><p>此時你可以以一個移動動作消耗1點意志力主動進入C級選擇的律者形態。你可以以自由動作解除律者形態，此時結束後你不會昏迷，而是改爲獲得相當於風度值的疲乏點數，耐力豁免，可疊加。</p><p>你獲得對應律者帶來的屬性，技能樹以及特性。</p><p>（對應律者帶來的屬性將如同正常的血統一般加上角色的屬性上）</p><p>（角色在非對應律者形態下，無法使用對應律者的技能樹以及特性）</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="律者"></div>
 
 </div>
-<div class="tb" data-trait="人類之敵" data-level="B">
+<div class="tb" id="f-1-9" data-trait="人類之敵" data-level="B">
 <div class="tb-name">人類之敵<span class="rank">負特性</span></div>
 <div class="tb-text"><p>你在面對人類中的救世主（ST判定，大部分災難影片中都很好辨認，但有些影片沒有救世主）時，全檢定以及防禦承受相當於其風度值的表現減值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="人類之敵"></div>
 
 </div>
-<div class="tb" data-trait="天道適應" data-level="B">
+<div class="tb" id="f-1-10" data-trait="天道適應" data-level="B">
 <div class="tb-name">天道適應<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>你在完全不存在人類（或者不存在世界意識的世界比如主神空間或半位面、虛擬世界等）或者人類與世界和諧相處的世界（或者人類在爲了世界而與異世界敵人作戰的世界）中全檢定獲得12DP內在減值。</p><p>你在任何具有人類的世界（需有世界意識，大部分地球場景都視爲具有世界意識，某些小場景影片也視爲具有世界意識，例如僅有一個森林但是森林裏的怪物在攻擊人類之類的影片也視爲這片森林就是世界意識）或者世界正在執行消滅人類的世界（《飛躍巔峯》，鋼之大地之類的世界），你獲得1點再生。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="天道適應"></div>
 
 </div>
-<div class="tb" data-trait="失去基因鎖" data-level="B">
+<div class="tb" id="f-1-11" data-trait="失去基因鎖" data-level="B">
 <div class="tb-name">失去基因鎖<span class="rank">負特性</span></div>
 <div class="tb-text"><p>失去基因鎖</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="失去基因鎖"></div>
 
 </div>
-<div class="tb" data-trait="失去瞳術" data-level="B">
+<div class="tb" id="f-1-12" data-trait="失去瞳術" data-level="B">
 <div class="tb-name">失去瞳術<span class="rank">負特性</span></div>
 <div class="tb-text"><p>失去瞳術</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="失去瞳術"></div>
@@ -241,37 +257,37 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：特殊</span><span class="mark attr">屬性：特殊</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="律者" data-level="A">
+<div class="tb" id="f-1-13" data-trait="律者" data-level="A">
 <div class="tb-name">律者<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你可以以一個迅捷動作消耗1點意志力主動嘗試進入C級選擇的律者形態。律者形態持續時間爲你的耐力和風度取高*1輪，你可以以自由動作解除律者形態，持續時間結束時你將獲得相當於風度值的疲乏點數，強韌豁免，可疊加。</p><p>你獲得對應律者帶來的屬性，技能樹以及特性。</p><p>（對應律者帶來的屬性將如同正常的血統一般加上角色的屬性上）</p><p>（角色在非對應律者形態下，無法使用對應律者的技能樹以及特性）</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="律者"></div>
 
 </div>
-<div class="tb" data-trait="律者人格" data-level="A">
+<div class="tb" id="f-1-14" data-trait="律者人格" data-level="A">
 <div class="tb-name">律者人格<span class="rank">負特性</span></div>
 <div class="tb-text"><p>只有撕裂人類的心，才能成爲真正的律者。作爲崩壞意志的使徒，律者的心靈中會誕生出一個憎恨人類、渴望毀滅人類的人格，在現在的階段，這個人格開始奪取你的意志了。每當你進入律者形態時，投擲一個1D10（這不是一次檢定），若結果小於10則無事發生，但下一次的骰數+1，累計疊加該加值。</p><p>若結果爲10或以上，則你的意識立即被律者人格所取代，你失去角色控制權，由ST代爲控制該角色。</p><p>此時你需要度過心魔（詳情看4階基因鎖），若你度過心魔失敗，則你永久失去本角色。若你度過心魔成功，則你永久失去本特性。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="律者人格"></div>
 
 </div>
-<div class="tb" data-trait="天道適應" data-level="A">
+<div class="tb" id="f-1-15" data-trait="天道適應" data-level="A">
 <div class="tb-name">天道適應<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>你在完全不存在人類（或者不存在世界意識的世界比如主神空間或半位面、虛擬世界等）或者人類與世界和諧相處的世界（或者人類在爲了世界而與異世界敵人作戰的世界）中全檢定獲得24DP內在減值。</p><p>你在任何具有人類的世界（需有世界意識，大部分地球場景都視爲具有世界意識，某些小場景影片也視爲具有世界意識，例如僅有一個森林但是森林裏的怪物在攻擊人類之類的影片也視爲這片森林就是世界意識）或者世界正在執行消滅人類的世界（《飛躍巔峯》，鋼之大地之類的世界），你獲得1點再生，並且你在死亡時不會死亡，而是將崩壞能池作爲第二條生命槽，這條生命槽只有嚴重傷勢，你每受到1點傷害就會減少3點崩壞能，當崩壞能歸0時，你將死亡。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="天道適應"></div>
 
 </div>
-<div class="tb" data-trait="失去基因鎖" data-level="A">
+<div class="tb" id="f-1-16" data-trait="失去基因鎖" data-level="A">
 <div class="tb-name">失去基因鎖<span class="rank">負特性</span></div>
 <div class="tb-text"><p>失去基因鎖</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="失去基因鎖"></div>
 
 </div>
-<div class="tb" data-trait="失去瞳術" data-level="A">
+<div class="tb" id="f-1-17" data-trait="失去瞳術" data-level="A">
 <div class="tb-name">失去瞳術<span class="rank">負特性</span></div>
 <div class="tb-text"><p>失去瞳術</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="失去瞳術"></div>
 
 </div>
-<div class="tb" data-trait="反救世主" data-level="A">
+<div class="tb" id="f-1-18" data-trait="反救世主" data-level="A">
 <div class="tb-name">反救世主<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你不再是被人類打倒的存在，你是……毀滅人類的最後的律者啊！所有人類敵人在針對你的攻擊、防禦、對抗性檢定上受到相當於你風度值的表現減值。這包括會影響到你的範圍攻擊檢定，如打你腳下的地面等。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="反救世主"></div>

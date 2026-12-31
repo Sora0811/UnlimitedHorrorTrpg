@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">瞳術</div>
 <h1>洞察之眼</h1>
@@ -131,13 +147,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全書規則／說明</a> <a href="#s1">稱號等級</a></nav>
 <section id="s0" class="block"><h2>全書規則／說明</h2><div class="prose"><p>特殊：購買本瞳術時，你必須在魔力，生命之力，靈力，精神力，罪或血量中選擇一個進行綁定，選定後不可更改，之後本瞳術所消耗的能量皆爲你綁定的能量池或刻度，若選擇靈力，則會直接積累與能耗等額的靈感疲勞。</p></div></section>
-<section id="s1" id="sec-3256780172167902029" class="block"><h2>稱號等級</h2><div class="levels">
+<section id="s1" id="sec-2099227901780686046" class="block"><h2>稱號等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">魔法探知（D級）</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="魔法探知" data-level="D">
+<div class="tb" id="f-2-0" data-trait="魔法探知" data-level="D">
 <div class="tb-name">魔法探知<span class="rank">六特性</span></div>
 <div class="tb-text"><p>你可以花費標準動作支付1點能量開啓本瞳術，之後你每過5輪便需要在當前輪行動開始時支付1點能量以維持本瞳術（這無需動作），否則本瞳術會立刻關閉。主動關閉本瞳術是一個自由動作。</p><p>本瞳術開啓期間，針對魔幻本質的物品或擁有關鍵屬性包含心智系屬性能量池的單位，你視作擁有B級魔幻本質的偵測能力，範圍等同於你的敏感範圍。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="魔法探知"></div>
@@ -152,13 +168,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="lv-label">奧術視覺（C級）</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="奧術視覺" data-level="C">
+<div class="tb" id="f-2-1" data-trait="奧術視覺" data-level="C">
 <div class="tb-name">奧術視覺<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>本瞳術開啓時，你可以額外最多支付最多瞳術等級*2點能量，每點能量可以讓你的心智系屬性獲得1點內在加值，單屬性最大分配爲你的最大瞳術等級.</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="奧術視覺"></div>
 
 </div>
-<div class="tb" data-trait="洞悉未來" data-level="C">
+<div class="tb" id="f-2-2" data-trait="洞悉未來" data-level="C">
 <div class="tb-name">洞悉未來<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你在防禦和所有檢定上獲得等同於你傳奇感知的洞察加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="洞悉未來"></div>
@@ -173,25 +189,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="lv-label">高等奧術視覺（B級）</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="高等奧術視覺" data-level="B">
+<div class="tb" id="f-2-3" data-trait="高等奧術視覺" data-level="B">
 <div class="tb-name">高等奧術視覺<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>現在本瞳術D級提供的偵測能力提升至A級，此外，你可以針對每種被你感應到的持續性效果分別進行一次感知+神祕學檢定來辨識他的效果，與其施展者的意志檢定進行一次對抗，若你勝出則可以立刻得知該持續性能力的具體效果，若你失敗則本場景內無法再對該持續性效果進行辨識。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="高等奧術視覺"></div>
 
 </div>
-<div class="tb" data-trait="廣域能量池探知" data-level="B">
+<div class="tb" id="f-2-4" data-trait="廣域能量池探知" data-level="B">
 <div class="tb-name">廣域能量池探知</div>
 <div class="tb-text"><p>本瞳術開啓期間，你每輪可以以一個自由動作選定你敏感範圍內一名單位，你進行一次感知+神祕學檢定，之後對方以意志豁免，若你勝出，則你可以立刻得知目標當前所擁有的所有能量池，以及這些能量池當前的上限、剩餘能量數值與其基礎用法，並且針對目標擁有的每一個能量池，你可以分別得知目標當前所擁有的，能夠以該能量池驅動的能力數量以及這些能力各自的支線等級。若你失敗，則你得到的信息並非“失敗”，而是“對方沒有相關能量池”。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="廣域能量池探知"></div>
 
 </div>
-<div class="tb" data-trait="高等洞悉未來" data-level="B">
+<div class="tb" id="f-2-5" data-trait="高等洞悉未來" data-level="B">
 <div class="tb-name">高等洞悉未來</div>
 <div class="tb-text"><p>每回合一次，你可以無需動作隨時支付3點能量，使“洞悉未來”的效果改爲使你在防禦和所有檢定上獲得等同於你傳奇感知的附加成功，持續1輪。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="高等洞悉未來"></div>
 
 </div>
-<div class="tb" data-trait="看透表象" data-level="B">
+<div class="tb" id="f-2-6" data-trait="看透表象" data-level="B">
 <div class="tb-name">看透表象</div>
 <div class="tb-text"><p>你免疫B級以下的幻覺效果。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="看透表象"></div>
@@ -206,19 +222,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="lv-label">真實之眼（A級）</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="真實之眼" data-level="A">
+<div class="tb" id="f-2-7" data-trait="真實之眼" data-level="A">
 <div class="tb-name">真實之眼</div>
 <div class="tb-text"><p>現在開啓本瞳術無須動作，並且你可以直接看穿所有易容、僞裝以及A級以下的變形效果帶來的外形變化。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="真實之眼"></div>
 
 </div>
-<div class="tb" data-trait="提升-看透表象" data-level="A">
+<div class="tb" id="f-2-8" data-trait="提升-看透表象" data-level="A">
 <div class="tb-name">提升-看透表象</div>
 <div class="tb-text"><p>針對魔幻本質的物品或擁有關鍵屬性包含心智系屬性能量池的單位，你獲得真實視覺。此外，你的偵測能力完全不會受到目盲的負面影響（你依然會陷入目盲），這在畫面上表現爲你的瞳術使你能夠在目盲的情況下看到的一切魔法效果、超自然靈光，並可以保持朦朧的視覺，可以大致分辨瞳術範圍內的物體輪廓。本特性取代B級“看透表象”特性。從此你不會因爲失去眼珠或者目盲等效果失去你由於瞳術帶來的一切效果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-看透表象"></div>
 
 </div>
-<div class="tb" data-trait="提升-洞悉未來" data-level="A">
+<div class="tb" id="f-2-9" data-trait="提升-洞悉未來" data-level="A">
 <div class="tb-name">提升-洞悉未來<span class="rank">三特性</span></div>
 <div class="tb-text"><p>本瞳術開啓期間，每輪開始時你都會獲得等同於你傳奇感知*3的“洞悉”點數，“洞悉”點數會當輪結束時清零，你在進行任意檢定時可以無須動作直接消耗任意點“洞悉”點數，使該次檢定等額的骰子自動取10，但這不會帶來加骰。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-洞悉未來"></div>

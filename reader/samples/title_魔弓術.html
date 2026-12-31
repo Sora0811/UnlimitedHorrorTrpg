@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>魔弓術</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>魔弓術是荒野之民與信仰古神的少數族裔爲了對抗一神教的大軍而發明的巫術戰鬥法。魔弓術分爲射藝，儀式，輔助三類，分別賦與使用者不同的力量。</p><p>### 魔弓訓練</p><p>你開啓魔力池，並且你通過本流派下能力製作的箭矢獲得【魔法】特性；你的弓箭技能提升2級，最高提升至7級。</p><p>### 魔弓射藝專精</p><p>當你施展本流派技能樹下的招式時，你可以將弓箭手專長的效果結合在招式中使用，這意味着弓箭手專長下的需要消耗“標準動作”的能力改爲“包含在其他的弓箭攻擊動作中”。</p><p>### 魔弓術技能樹</p><p>#### 紅雀珊瑚之箭</p><p>價格：D+500</p><p>動作：10分鐘</p><p>能耗：無</p><p>射程：觸及</p><p>目標：一根箭矢</p><p>範圍：無</p><p>持續：永久</p><p>你創造出一支乳白色的毒箭。</p><p>效果：你可以花費10分鐘使一根你持有的箭矢附加“紅雀珊瑚之箭”效果，當你使用該箭矢造成傷害時，會額外對目標造成2點毒素嚴重傷害。</p><p>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“紅雀珊瑚之箭”。</p><p>這在畫面上表現爲你花費10分鐘進行一次儀式，將紅雀珊瑚乳液與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的紅雀珊瑚乳液）。</p><p>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“紅雀珊瑚之箭”，否則“紅雀珊瑚之箭”的效果無法生效。</p><p>#### 魚鷹之眼</p><p>價格：D+500</p><p>動作：標準動作</p><p>能耗：1點魔力</p><p>射程：等同於弓箭的射程</p><p>目標：一個目標</p><p>範圍：無</p><p>持續：立即</p><p>你獲得如魚鷹一般的敏銳，能夠找到最佳的攻擊時機。</p><p>效果：你進行一次遠程弓箭攻擊，該次攻擊已經瞄準了1輪，並獲得【9加骰】與4DP招式加值。</p><p>#### 乘風之箭</p><p>價格：D+500</p><p>動作：結合在一次遠程弓箭攻擊中</p><p>能耗：1點魔力</p><p>射程：等同於弓箭的射程</p><p>目標：無</p><p>範圍：無</p><p>持續：立即</p><p>你的箭有如獲得風勢。</p><p>效果：你該次攻擊的基礎射程翻倍，並獲得4DP能量加值。</p><p>#### 梟的月下鳴啼</p><p>價格：D+1000</p><p>動作：標準動作</p><p>能耗：1點魔力</p><p>射程：無</p><p>目標：自身</p><p>範圍：無</p><p>持續：弓箭技能等級*1小時</p><p>你的眼睛變得敏銳，不放過任何比新月更亮的光芒。</p><p>效果：效果持續期間，你獲得黑暗視覺，且視距翻倍；此外，你的遠程弓箭攻擊能夠無視目標最多4點防禦上的掩蔽加值。</p><p>#### 犬薔薇之箭</p><p>價格：C+1000</p><p>動作：30分鐘</p><p>能耗：無</p><p>射程：觸及</p><p>目標：一根箭矢</p><p>範圍：無</p><p>持續：永久</p><p>你創造出一支淡紅色的魔法箭。</p><p>效果：你可以花費30分鐘使一根你持有的箭矢附加“犬薔薇之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，你這次攻擊增加6點【破魔】，並且可以忽略任意2點傷害降低類能力（傷害抵消，傷害忽略，傷害減免，傷害吸收），具體忽略哪一項由你決定。</p><p>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“犬薔薇之箭”。</p><p>這在畫面上表現爲你花費30分鐘進行一次儀式，將犬薔薇的花瓣與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的犬薔薇花瓣）。</p><p>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“犬薔薇之箭”，否則“犬薔薇之箭”的效果無法生效。</p><p>#### 石榴之箭</p><p>價格：C+1000</p><p>動作：1個小時</p><p>能耗：無</p><p>射程：觸及</p><p>目標：一根箭矢</p><p>範圍：無</p><p>持續：永久</p><p>你創造出一支深紅色的魔法箭。</p><p>效果：你可以花費1個小時使一根你持有的箭矢附加“石榴之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，你該次攻擊造成的傷害無法以任何方式恢復，這是一個B級詛咒效果，其他單位可以通過DC爲你該次攻擊傷害值2倍，週期爲2小時的智力+醫學（手術）延長檢定來解除該效果。</p><p>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“石榴之箭”。</p><p>這在畫面上表現爲你花費1個小時進行一次儀式，將石榴的花瓣與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的石榴花瓣）。</p><p>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“石榴之箭”，否則“石榴之箭”的效果無法生效。</p><p>#### 金穗花之箭</p><p>價格：C+1000</p><p>動作：2個小時</p><p>能耗：無</p><p>射程：觸及</p><p>目標：一根箭矢</p><p>範圍：無</p><p>持續：永久</p><p>你創造出一支淡金色的魔法箭。</p><p>效果：你可以花費1個小時使一根你持有的箭矢附加“金穗花之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，該次攻擊獲得【幽冥】特性，並且目標需要通過1個DC爲你該次攻擊傷害值的強韌檢定，若其檢定未通過則該次攻擊中等同於差值*1點傷害提升1級。</p><p>本箭矢效果無法對構裝體與不死生物起效。</p><p>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“金穗花之箭”。</p><p>這在畫面上表現爲你花費1個小時進行一次儀式，將1株金穗花與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的金穗花）。</p><p>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“金穗花之箭”，否則“金穗花之箭”的效果無法生效。</p><p>#### 穿透之箭</p><p>價格：C+1000</p><p>動作：結合在一次遠程弓箭攻擊中</p><p>能耗：3點魔力</p><p>射程：等同於弓箭的射程</p><p>目標：無</p><p>範圍：無</p><p>持續：立即</p><p>你的箭變得銳利強勁，有如啄木鳥的鐵喙。</p><p>效果：你該次攻擊獲得【貫穿】特性，並增加6點【破甲】與【破魔】。</p><p>#### 疾風勁草</p><p>價格：C+1000</p><p>動作：結合在一次遠程弓箭攻擊中</p><p>能耗：3點魔力</p><p>射程：等同於弓箭的射程</p><p>目標：無</p><p>範圍：無</p><p>持續：立即</p><p>你的箭擊有如風暴一般。</p><p>效果：你該次攻擊可以額外消耗不超過自身感知值+弓箭技能等級*1支箭矢，隨後在這次攻擊中獲得等同於以此法額外消耗的箭矢數量/2點無名加值，並獲得【連射】特性。</p><p>這個招式時消耗的箭必須相同。若不同，則按其中效果最差的一支箭計算。</p><p>#### 夜朧的迷紗</p><p>價格：C+2000</p><p>動作：移動動作</p><p>能耗：3點魔力</p><p>射程：感知*5米</p><p>目標：所有目標</p><p>範圍：半徑10米</p><p>持續：感知值*1輪</p><p>範圍內所有存在都映出乳白色的光輝，如同被滿月照亮。這光輝穿透所有煙和迷霧。</p><p>效果：你施展本能力，範圍內所有受影響的單位受到10點目眩點數，強韌豁免，隨後還會獲得“滿月”狀態，受該狀態影響的單位即使位於隱身狀態下也能夠被其他單位直接模糊定位，持續感知值*1輪。</p><p>研發：支付12XP進行研發，隨後受“滿月”狀態影響的單位還會在躲藏技能相關檢定上失去4個成功數。</p><p>#### 雄鷹擊</p><p>價格：B+2000</p><p>動作：結合在一次遠程弓箭攻擊中</p><p>能耗：5點魔力</p><p>射程：等同於弓箭的射程</p><p>目標：一個目標</p><p>範圍：無</p><p>持續：立即</p><p>魔力貫入弓臂，使你這一擊強如雄鷹猛撲，抓碎兔子的脊骨。</p><p>效果：你進行一次遠程弓箭攻擊，該次攻擊獲得B級接觸攻擊效果與6個附加成功，並且能夠忽略目標10點硬度。</p><p>#### 風勢不歇</p><p>價格：B+2000</p><p>動作：迅捷動作</p><p>能耗：5點魔力</p><p>射程：等同於弓箭的射程</p><p>目標：一個目標</p><p>範圍：無</p><p>持續：立即</p><p>你以無法目視的速度發出二次射擊。</p><p>效果：每回合1次，當你進行過遠程弓箭攻擊後，你可以立刻花費迅捷動作再對射程內一個目標進行一次遠程弓箭攻擊，該次攻擊獲得等同於你上一次遠程弓箭攻擊造成的最終傷害值一半的速度加值。</p><p>#### 蜂鳥的幻夢</p><p>價格：B+2000</p><p>動作：標準動作</p><p>能耗：5點魔力</p><p>射程：等同於弓箭的射程</p><p>目標：一個目標</p><p>範圍：無</p><p>持續：立即</p><p>你的箭如夢幻中撲動的蜂鳥之翼，似幻似真，不可捉摸。</p><p>效果：你進行一次遠程弓箭攻擊，該次攻擊無視目標的基礎防禦、閃避防禦、格擋防禦和洞察防禦與6點傷害吸收能力。</p><p>#### 冰原的颶風</p><p>價格：B+2000</p><p>動作：整輪動作</p><p>能耗：5點魔力</p><p>射程：等同於弓箭的射程</p><p>目標：一個目標</p><p>範圍：無</p><p>持續：立即</p><p>你在凝固的時間中拔箭，你的箭因此挾帶着苛烈的颶風。</p><p>效果：你對目標進行3次遠程攻擊攻擊，這3次攻擊無視射程減值，並且這是三次攻擊。</p><p>#### 獵神的寶衣</p><p>價格：B+2000</p><p>動作：標準動作</p><p>能耗：5點魔力</p><p>射程：無</p><p>目標：自身</p><p>範圍：無</p><p>持續：弓箭技能等級*1小時</p><p>你就如身披阿爾忒彌斯的紗罩，並讓直視你的人發狂。</p><p>效果：效果持續期間，你在防禦上獲得12點偏斜加值，並且當前場景所有第一次看見你的敵方目標都會承受20點亢奮點數，受影響單位以決心檢定豁免。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">附屬</a> <a href="#s3">技能</a> <a href="#extra-features">其他特性</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+2000</span>
@@ -151,31 +167,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s2" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>紅雀珊瑚之箭（箭矢）<span class="rank">生成</span><span class="ref">p12–p24</span></h3><div class="ftext"><p>紅雀珊瑚之箭</p><p>價格：D+500</p><p>動作：10分鐘</p><p>能耗：無</p><p>射程：觸及</p><p>目標：一根箭矢</p><p>範圍：無</p><p>持續：永久</p><p>描述：你創造出一支乳白色的毒箭。</p><p>效果：你可以花費10分鐘使一根你持有的箭矢附加“紅雀珊瑚之箭”效果，當你使用該箭矢造成傷害時，會額外對目標造成2點毒素嚴重傷害。</p><p>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“紅雀珊瑚之箭”。</p><p>這在畫面上表現爲你花費10分鐘進行一次儀式，將紅雀珊瑚乳液與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的紅雀珊瑚乳液）。</p><p>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“紅雀珊瑚之箭”，否則“紅雀珊瑚之箭”的效果無法生效。</p></div></article>
-<article class="feature"><h3>犬薔薇之箭（箭矢）<span class="rank">生成</span><span class="ref">p55–p67</span></h3><div class="ftext"><p>犬薔薇之箭</p><p>價格：C+1000</p><p>動作：30分鐘</p><p>能耗：無</p><p>射程：觸及</p><p>目標：一根箭矢</p><p>範圍：無</p><p>持續：永久</p><p>描述：你創造出一支淡紅色的魔法箭。</p><p>效果：你可以花費30分鐘使一根你持有的箭矢附加“犬薔薇之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，你這次攻擊增加6點【破魔】，並且可以忽略任意2點傷害降低類能力（傷害抵消，傷害忽略，傷害減免，傷害吸收），具體忽略哪一項由你決定。</p><p>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“犬薔薇之箭”。</p><p>這在畫面上表現爲你花費30分鐘進行一次儀式，將犬薔薇的花瓣與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的犬薔薇花瓣）。</p><p>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“犬薔薇之箭”，否則“犬薔薇之箭”的效果無法生效。</p></div></article>
-<article class="feature"><h3>石榴之箭（箭矢）<span class="rank">生成</span><span class="ref">p68–p80</span></h3><div class="ftext"><p>石榴之箭</p><p>價格：C+1000</p><p>動作：1個小時</p><p>能耗：無</p><p>射程：觸及</p><p>目標：一根箭矢</p><p>範圍：無</p><p>持續：永久</p><p>描述：你創造出一支深紅色的魔法箭。</p><p>效果：你可以花費1個小時使一根你持有的箭矢附加“石榴之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，你該次攻擊造成的傷害無法以任何方式恢復，這是一個B級詛咒效果，其他單位可以通過DC爲你該次攻擊傷害值2倍，週期爲2小時的智力+醫學（手術）延長檢定來解除該效果。</p><p>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“石榴之箭”。</p><p>這在畫面上表現爲你花費1個小時進行一次儀式，將石榴的花瓣與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的石榴花瓣）。</p><p>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“石榴之箭”，否則“石榴之箭”的效果無法生效。</p></div></article>
-<article class="feature"><h3>金穗花之箭（箭矢）<span class="rank">生成</span><span class="ref">p81–p94</span></h3><div class="ftext"><p>金穗花之箭</p><p>價格：C+1000</p><p>動作：2個小時</p><p>能耗：無</p><p>射程：觸及</p><p>目標：一根箭矢</p><p>範圍：無</p><p>持續：永久</p><p>描述：你創造出一支淡金色的魔法箭。</p><p>效果：你可以花費1個小時使一根你持有的箭矢附加“金穗花之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，該次攻擊獲得【幽冥】特性，並且目標需要通過1個DC爲你該次攻擊傷害值的強韌檢定，若其檢定未通過則該次攻擊中等同於差值*1點傷害提升1級。</p><p>本箭矢效果無法對構裝體與不死生物起效。</p><p>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“金穗花之箭”。</p><p>這在畫面上表現爲你花費1個小時進行一次儀式，將1株金穗花與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的金穗花）。</p><p>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“金穗花之箭”，否則“金穗花之箭”的效果無法生效。</p></div></article>
+<article class="feature" id="a-2-0"><h3>紅雀珊瑚之箭（箭矢）<span class="rank">生成</span><span class="ref">p12–p24</span></h3><div class="ftext"><p>紅雀珊瑚之箭</p><p>價格：D+500</p><p>動作：10分鐘</p><p>能耗：無</p><p>射程：觸及</p><p>目標：一根箭矢</p><p>範圍：無</p><p>持續：永久</p><p>描述：你創造出一支乳白色的毒箭。</p><p>效果：你可以花費10分鐘使一根你持有的箭矢附加“紅雀珊瑚之箭”效果，當你使用該箭矢造成傷害時，會額外對目標造成2點毒素嚴重傷害。</p><p>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“紅雀珊瑚之箭”。</p><p>這在畫面上表現爲你花費10分鐘進行一次儀式，將紅雀珊瑚乳液與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的紅雀珊瑚乳液）。</p><p>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“紅雀珊瑚之箭”，否則“紅雀珊瑚之箭”的效果無法生效。</p></div></article>
+<article class="feature" id="a-2-1"><h3>犬薔薇之箭（箭矢）<span class="rank">生成</span><span class="ref">p55–p67</span></h3><div class="ftext"><p>犬薔薇之箭</p><p>價格：C+1000</p><p>動作：30分鐘</p><p>能耗：無</p><p>射程：觸及</p><p>目標：一根箭矢</p><p>範圍：無</p><p>持續：永久</p><p>描述：你創造出一支淡紅色的魔法箭。</p><p>效果：你可以花費30分鐘使一根你持有的箭矢附加“犬薔薇之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，你這次攻擊增加6點【破魔】，並且可以忽略任意2點傷害降低類能力（傷害抵消，傷害忽略，傷害減免，傷害吸收），具體忽略哪一項由你決定。</p><p>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“犬薔薇之箭”。</p><p>這在畫面上表現爲你花費30分鐘進行一次儀式，將犬薔薇的花瓣與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的犬薔薇花瓣）。</p><p>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“犬薔薇之箭”，否則“犬薔薇之箭”的效果無法生效。</p></div></article>
+<article class="feature" id="a-2-2"><h3>石榴之箭（箭矢）<span class="rank">生成</span><span class="ref">p68–p80</span></h3><div class="ftext"><p>石榴之箭</p><p>價格：C+1000</p><p>動作：1個小時</p><p>能耗：無</p><p>射程：觸及</p><p>目標：一根箭矢</p><p>範圍：無</p><p>持續：永久</p><p>描述：你創造出一支深紅色的魔法箭。</p><p>效果：你可以花費1個小時使一根你持有的箭矢附加“石榴之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，你該次攻擊造成的傷害無法以任何方式恢復，這是一個B級詛咒效果，其他單位可以通過DC爲你該次攻擊傷害值2倍，週期爲2小時的智力+醫學（手術）延長檢定來解除該效果。</p><p>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“石榴之箭”。</p><p>這在畫面上表現爲你花費1個小時進行一次儀式，將石榴的花瓣與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的石榴花瓣）。</p><p>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“石榴之箭”，否則“石榴之箭”的效果無法生效。</p></div></article>
+<article class="feature" id="a-2-3"><h3>金穗花之箭（箭矢）<span class="rank">生成</span><span class="ref">p81–p94</span></h3><div class="ftext"><p>金穗花之箭</p><p>價格：C+1000</p><p>動作：2個小時</p><p>能耗：無</p><p>射程：觸及</p><p>目標：一根箭矢</p><p>範圍：無</p><p>持續：永久</p><p>描述：你創造出一支淡金色的魔法箭。</p><p>效果：你可以花費1個小時使一根你持有的箭矢附加“金穗花之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，該次攻擊獲得【幽冥】特性，並且目標需要通過1個DC爲你該次攻擊傷害值的強韌檢定，若其檢定未通過則該次攻擊中等同於差值*1點傷害提升1級。</p><p>本箭矢效果無法對構裝體與不死生物起效。</p><p>只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“金穗花之箭”。</p><p>這在畫面上表現爲你花費1個小時進行一次儀式，將1株金穗花與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的金穗花）。</p><p>需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“金穗花之箭”，否則“金穗花之箭”的效果無法生效。</p></div></article>
 </div></section>
 <section id="s3" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>紅雀珊瑚之箭<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>10分鐘</span><span><b>消耗</b>無</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一根箭矢</span><span><b>持續</b>永久</span></div>
 <p>你創造出一支乳白色的毒箭。</p><div class="effect"><p>你可以花費10分鐘使一根你持有的箭矢附加“紅雀珊瑚之箭”效果，當你使用該箭矢造成傷害時，會額外對目標造成2點毒素嚴重傷害。 只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“紅雀珊瑚之箭”。 這在畫面上表現爲你花費10分鐘進行一次儀式，將紅雀珊瑚乳液與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的紅雀珊瑚乳液）。 需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“紅雀珊瑚之箭”，否則“紅雀珊瑚之箭”的效果無法生效。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>魚鷹之眼<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點魔力</span><span><b>射程</b>等同於弓箭的射程</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你獲得如魚鷹一般的敏銳，能夠找到最佳的攻擊時機。</p><div class="effect"><p>你進行一次遠程弓箭攻擊，該次攻擊已經瞄準了1輪，並獲得【9加骰】與4DP招式加值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-2" data-branch="">
 <h4>乘風之箭<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>結合在一次遠程弓箭攻擊中</span><span><b>消耗</b>1點魔力</span><span><b>射程</b>等同於弓箭的射程</span><span><b>範圍</b>無</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>你的箭有如獲得風勢。</p><div class="effect"><p>你該次攻擊的基礎射程翻倍，並獲得4DP能量加值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-3" data-branch="">
 <h4>梟的月下鳴啼<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>弓箭技能等級*1小時</span></div>
 <p>你的眼睛變得敏銳，不放過任何比新月更亮的光芒。</p><div class="effect"><p>效果持續期間，你獲得黑暗視覺，且視距翻倍；此外，你的遠程弓箭攻擊能夠無視目標最多4點防禦上的掩蔽加值。</p></div>
@@ -183,32 +199,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-4" data-branch="">
 <h4>犬薔薇之箭<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>30分鐘</span><span><b>消耗</b>無</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一根箭矢</span><span><b>持續</b>永久</span></div>
 <p>你創造出一支淡紅色的魔法箭。</p><div class="effect"><p>你可以花費30分鐘使一根你持有的箭矢附加“犬薔薇之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，你這次攻擊增加6點【破魔】，並且可以忽略任意2點傷害降低類能力（傷害抵消，傷害忽略，傷害減免，傷害吸收），具體忽略哪一項由你決定。 只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“犬薔薇之箭”。 這在畫面上表現爲你花費30分鐘進行一次儀式，將犬薔薇的花瓣與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的犬薔薇花瓣）。 需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“犬薔薇之箭”，否則“犬薔薇之箭”的效果無法生效。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-5" data-branch="">
 <h4>石榴之箭<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>1個小時</span><span><b>消耗</b>無</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一根箭矢</span><span><b>持續</b>永久</span></div>
 <p>你創造出一支深紅色的魔法箭。</p><div class="effect"><p>你可以花費1個小時使一根你持有的箭矢附加“石榴之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，你該次攻擊造成的傷害無法以任何方式恢復，這是一個B級詛咒效果，其他單位可以通過DC爲你該次攻擊傷害值2倍，週期爲2小時的智力+醫學（手術）延長檢定來解除該效果。 只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“石榴之箭”。 這在畫面上表現爲你花費1個小時進行一次儀式，將石榴的花瓣與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的石榴花瓣）。 需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“石榴之箭”，否則“石榴之箭”的效果無法生效。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-6" data-branch="">
 <h4>金穗花之箭<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>2個小時</span><span><b>消耗</b>無</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一根箭矢</span><span><b>持續</b>永久</span></div>
 <p>你創造出一支淡金色的魔法箭。</p><div class="effect"><p>你可以花費1個小時使一根你持有的箭矢附加“金穗花之箭”效果，當你使用該箭矢進行遠程弓箭攻擊時，該次攻擊獲得【幽冥】特性，並且目標需要通過1個DC爲你該次攻擊傷害值的強韌檢定，若其檢定未通過則該次攻擊中等同於差值*1點傷害提升1級。 本箭矢效果無法對構裝體與不死生物起效。 只有你才能夠如常使用你以此法制造的箭矢，其他人使用時該箭矢會失去本效果。你同一時間只能擁有不超過自身感知值*2支“金穗花之箭”。 這在畫面上表現爲你花費1個小時進行一次儀式，將1株金穗花與箭矢結合（在購買本稱號時你視爲已經獲得了足夠多的金穗花）。 需要注意的是，若你使用弓箭進行短點射，連射等類似能力時，則該次發射的箭矢必須全部爲“金穗花之箭”，否則“金穗花之箭”的效果無法生效。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-7" data-branch="">
 <h4>穿透之箭<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>結合在一次遠程弓箭攻擊中</span><span><b>消耗</b>3點魔力</span><span><b>射程</b>等同於弓箭的射程</span><span><b>範圍</b>無</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>你的箭變得銳利強勁，有如啄木鳥的鐵喙。</p><div class="effect"><p>你該次攻擊獲得【貫穿】特性，並增加6點【破甲】與【破魔】。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-8" data-branch="">
 <h4>疾風勁草<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>結合在一次遠程弓箭攻擊中</span><span><b>消耗</b>3點魔力</span><span><b>射程</b>等同於弓箭的射程</span><span><b>範圍</b>無</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>你的箭擊有如風暴一般。</p><div class="effect"><p>你該次攻擊可以額外消耗不超過自身感知值+弓箭技能等級*1支箭矢，隨後在這次攻擊中獲得等同於以此法額外消耗的箭矢數量/2點無名加值，並獲得【連射】特性。 這個招式時消耗的箭必須相同。若不同，則按其中效果最差的一支箭計算。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-9" data-branch="">
 <h4>夜朧的迷紗<span class="price">C+2000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>3點魔力</span><span><b>射程</b>感知*5米</span><span><b>範圍</b>半徑10米</span><span><b>目標</b>所有目標</span><span><b>持續</b>感知值*1輪</span></div>
 <p>範圍內所有存在都映出乳白色的光輝，如同被滿月照亮。這光輝穿透所有煙和迷霧。</p><div class="effect"><p>你施展本能力，範圍內所有受影響的單位受到10點目眩點數，強韌豁免，隨後還會獲得“滿月”狀態，受該狀態影響的單位即使位於隱身狀態下也能夠被其他單位直接模糊定位，持續感知值*1輪。</p></div>
@@ -217,27 +233,27 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-10" data-branch="">
 <h4>雄鷹擊<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>結合在一次遠程弓箭攻擊中</span><span><b>消耗</b>5點魔力</span><span><b>射程</b>等同於弓箭的射程</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>魔力貫入弓臂，使你這一擊強如雄鷹猛撲，抓碎兔子的脊骨。</p><div class="effect"><p>你進行一次遠程弓箭攻擊，該次攻擊獲得B級接觸攻擊效果與6個附加成功，並且能夠忽略目標10點硬度。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-11" data-branch="">
 <h4>風勢不歇<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>5點魔力</span><span><b>射程</b>等同於弓箭的射程</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你以無法目視的速度發出二次射擊。</p><div class="effect"><p>每回合1次，當你進行過遠程弓箭攻擊後，你可以立刻花費迅捷動作再對射程內一個目標進行一次遠程弓箭攻擊，該次攻擊獲得等同於你上一次遠程弓箭攻擊造成的最終傷害值一半的速度加值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-12" data-branch="">
 <h4>蜂鳥的幻夢<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點魔力</span><span><b>射程</b>等同於弓箭的射程</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你的箭如夢幻中撲動的蜂鳥之翼，似幻似真，不可捉摸。</p><div class="effect"><p>你進行一次遠程弓箭攻擊，該次攻擊無視目標的基礎防禦、閃避防禦、格擋防禦和洞察防禦與6點傷害吸收能力。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-13" data-branch="">
 <h4>冰原的颶風<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5點魔力</span><span><b>射程</b>等同於弓箭的射程</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你在凝固的時間中拔箭，你的箭因此挾帶着苛烈的颶風。</p><div class="effect"><p>你對目標進行3次遠程攻擊攻擊，這3次攻擊無視射程減值，並且這是三次攻擊。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-14" data-branch="">
 <h4>獵神的寶衣<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>弓箭技能等級*1小時</span></div>
 <p>你就如身披阿爾忒彌斯的紗罩，並讓直視你的人發狂。</p><div class="effect"><p>效果持續期間，你在防禦上獲得12點偏斜加值，並且當前場景所有第一次看見你的敵方目標都會承受20點亢奮點數，受影響單位以決心檢定豁免。</p></div>
@@ -246,12 +262,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 </section>
 <section id="extra-features" class="block"><h2>其他特性</h2><div class="features">
-<article class="feature">
+<article class="feature" id="f-1-0">
 <h3>魔弓訓練 <span class="rank">三特性</span><span class="ref">p6、p9</span></h3>
 <div class="ftext"><p>你開啓魔力池，並且你通過本流派下能力製作的箭矢獲得【魔法】特性；你的弓箭技能提升2級，最高提升至7級。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-1">
 <h3>魔弓射藝專精<span class="ref">p6、p10</span></h3>
 <div class="ftext"><p>當你施展本流派技能樹下的招式時，你可以將弓箭手專長的效果結合在招式中使用，這意味着弓箭手專長下的需要消耗“標準動作”的能力改爲“包含在其他的弓箭攻擊動作中”。</p></div>
 

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>人民英雄</h1>
@@ -131,26 +147,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">附屬</a> <a href="#s4">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>需要注意的是，人民英雄可以通過觸發美德多次獲得屬性，這些屬性不能分配在同一個屬性上，但是可以分配在不同的屬性上。</p></div></section>
-<section id="s1" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 D 級人民英雄技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="四有新人" data-level="D">
+<div class="tb" id="f-2-0" data-trait="四有新人" data-level="D">
 <div class="tb-name">四有新人<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你從小便以高要求來陶冶自己的情操，努力讓自己成爲四有新人。你從美德中再選擇一個美德作爲你第二個美德。你在影片中每個美德都能觸發一次。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="四有新人"></div>
 
 </div>
-<div class="tb" data-trait="以言警世" data-level="D">
+<div class="tb" id="f-2-1" data-trait="以言警世" data-level="D">
 <div class="tb-name">以言警世<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你不止步於陶冶自身，你還積極地引導，鼓勵他人。無論你是否達到要求，你直接獲得 1-3 級的社交系專長鼓舞士氣。你可以在戰鬥中使用這個專長，但是因爲在戰鬥中，只能進行短期的動員。此時常時的 1 小時等於戰鬥中的 5 輪，常時的 12 分鐘等於戰鬥中的一個移動動作（但只能進行 1 次檢定而非 12 次）。如果你已有這個專長，則相關檢定可以獲得 2DP 士氣加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="以言警世"></div>
 
 </div>
-<div class="tb" data-trait="信仰導向" data-level="D">
+<div class="tb" id="f-2-2" data-trait="信仰導向" data-level="D">
 <div class="tb-name">信仰導向<span class="rank">負特性</span></div>
 <div class="tb-text"><p>你必須信仰共產主義，此生絕不動搖。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="信仰導向"></div>
@@ -166,19 +182,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 C 級人民英雄技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="五講四美" data-level="C">
+<div class="tb" id="f-2-3" data-trait="五講四美" data-level="C">
 <div class="tb-name">五講四美<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你成爲一個講（中略）心靈美的人，並會貫徹地做到這一點。你再從美德中選擇兩個美德來作爲你第三，第四個美德。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="五講四美"></div>
 
 </div>
-<div class="tb" data-trait="以身作則" data-level="C">
+<div class="tb" id="f-2-4" data-trait="以身作則" data-level="C">
 <div class="tb-name">以身作則</div>
 <div class="tb-text"><p>以身作則：當你以自身的行動來實現你所承諾的目標時，你便能感受到無窮的力量。當你觸發美德時，你的選擇一項任意屬性獲得 3 點士氣加值，不疊加，這個效果持續 1 天，並且在持續時間內你的防禦獲得相當於你傳奇決心的內在加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="以身作則"></div>
 
 </div>
-<div class="tb" data-trait="永垂不朽" data-level="C">
+<div class="tb" id="f-2-5" data-trait="永垂不朽" data-level="C">
 <div class="tb-name">永垂不朽</div>
 <div class="tb-text"><p>你隨時做好了犧牲的準備， 當你死亡時且無法直接復活時， 你的所有輪迴小隊隊友 在全檢定和防禦上額外得到 2 點完美加值，持續一場恐怖片。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="永垂不朽"></div>
@@ -193,13 +209,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 B 級人民英雄技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="八榮八恥" data-level="B">
+<div class="tb" id="f-2-6" data-trait="八榮八恥" data-level="B">
 <div class="tb-name">八榮八恥<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你時刻記着主席所講的八榮八恥，並以自身的行動來實踐它。你獲得所有的美德。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="八榮八恥"></div>
 
 </div>
-<div class="tb" data-trait="以辨證觀辨證惡" data-level="B">
+<div class="tb" id="f-2-7" data-trait="以辨證觀辨證惡" data-level="B">
 <div class="tb-name">以辨證觀辨證惡<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>真正的英雄不是毫無缺點，而是敢於直面他的缺點。你通過辨證主義觀，清晰地瞭解到所謂的“惡”並不全是惡，而擁有好的一面：驕傲讓人增強信心，嫉妒使人愈發奮進，憤怒令人突破極限，貪慾讓人敢於追逐美好的事物，懶惰讓人知難而退，色慾令人發現他人的美，而適當縱慾可以令自己保持舒暢的心態。你從惡德中選擇三個惡德作爲你第二，第三，第四個惡德，你觸發惡德視爲觸發美德，並且一樣可以恢復全部意志力，但是觸發惡德也與觸發美德一樣變爲每影片一次。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="以辨證觀辨證惡"></div>
@@ -214,19 +230,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 A 級人民英雄技能樹（p29 另作「無」</span><span class="mark tree">技能樹：§7 #2）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升――以身作則" data-level="A">
+<div class="tb" id="f-2-8" data-trait="提升――以身作則" data-level="A">
 <div class="tb-name">提升――以身作則<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>以身作則：當你以自身的行動來實現你所承諾的目標時，你便能感受到無窮的力量。當你觸發美德時，你的選擇一項任意屬性獲得 3 點士氣加值，不疊加，這個效果持續 1 天，並且在持續時間內你的防禦獲得相當於你傳奇決心的內在加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升――以身作則"></div>
 
 </div>
-<div class="tb" data-trait="全善全美" data-level="A">
+<div class="tb" id="f-2-9" data-trait="全善全美" data-level="A">
 <div class="tb-name">全善全美</div>
 <div class="tb-text"><p>你成爲無可挑剔的人才，人們以你爲榮。而你，也用言語激勵着他人與自己。你獲得所有惡德與美德。每影片不超過你傳奇決心 *1 次，你使用專長鼓舞士氣並達到 30 成功時，你自己和你的目標全部觸發一個美德（或觸發你的惡德）。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="全善全美"></div>
 
 </div>
-<div class="tb" data-trait="提升――永垂不朽" data-level="A">
+<div class="tb" id="f-2-10" data-trait="提升――永垂不朽" data-level="A">
 <div class="tb-name">提升――永垂不朽</div>
 <div class="tb-text"><p>你隨時做好了犧牲的準備， 當你死亡時且無法直接復活時， 你的所有輪迴小隊隊友 在全檢定和防禦上額外得到 2 點完美加值，持續一場恐怖片。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升――永垂不朽"></div>
@@ -237,18 +253,18 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s3" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>紅旗<span class="rank">生成</span><span class="ref">p90–p101</span></h3><div class="ftext"><p>本質：特異本質</p><p>價格： A+8000</p><p>分類：長棍</p><p>體積： 6</p><p>描述：你獲得一片破舊的紅旗和一個兩米長的杆子用來綁紅旗，這個旗幟和杆子可以用來組合成一個武器――紅旗 .</p><p>武器基本屬性：武器傷害 16L ，【 9 加骰】</p><p>武器特殊屬性：【魔法】【格擋】【長柄武器】【認主】【神兵】</p><p>破甲：破甲等於你的傳奇決心。</p><p>破魔：破魔等於你的傳奇決心。</p><p>火紅意志：以一個迅捷動作，消耗 1 點意志力，你可以讓紅旗燃起火光，武器傷害提升相當於你傳奇決心 / 點，持續意志 / 輪 .</p><p>向着勝利！：只要你手握紅旗且沒有倒下，所有在你模糊範圍內的友方輪迴小隊成員可以 A 級以下的無視心靈負面效果。</p><p>唯物主義：紅旗在攻擊時可以無視一切 A 級以下超自然本質的防護效果，包括不限於魔幻本質和特異本質的盾牌，盔甲，法術，特性等。</p></div></article>
+<article class="feature" id="a-3-0"><h3>紅旗<span class="rank">生成</span><span class="ref">p90–p101</span></h3><div class="ftext"><p>本質：特異本質</p><p>價格： A+8000</p><p>分類：長棍</p><p>體積： 6</p><p>描述：你獲得一片破舊的紅旗和一個兩米長的杆子用來綁紅旗，這個旗幟和杆子可以用來組合成一個武器――紅旗 .</p><p>武器基本屬性：武器傷害 16L ，【 9 加骰】</p><p>武器特殊屬性：【魔法】【格擋】【長柄武器】【認主】【神兵】</p><p>破甲：破甲等於你的傳奇決心。</p><p>破魔：破魔等於你的傳奇決心。</p><p>火紅意志：以一個迅捷動作，消耗 1 點意志力，你可以讓紅旗燃起火光，武器傷害提升相當於你傳奇決心 / 點，持續意志 / 輪 .</p><p>向着勝利！：只要你手握紅旗且沒有倒下，所有在你模糊範圍內的友方輪迴小隊成員可以 A 級以下的無視心靈負面效果。</p><p>唯物主義：紅旗在攻擊時可以無視一切 A 級以下超自然本質的防護效果，包括不限於魔幻本質和特異本質的盾牌，盔甲，法術，特性等。</p></div></article>
 </div></section>
 <section id="s4" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-0" data-branch="">
 <h4>唯物主義者<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>每一個馬克思主義者，都是一個唯物主義者……</p><div class="effect"><p>在唯物主義者眼中，魔幻，特異本質都是科技本質……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-1" data-branch="">
 <h4>堅毅<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>模糊範圍</span><span><b>目標</b>友方輪迴小隊成員</span><span><b>持續</b>一場景</span></div>
 <div class="effect"><p>啓動後，所有目標不會因爲傷勢而昏迷，並且其攻擊檢定獲得 3DP 士氣加值。</p></div>
@@ -256,17 +272,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-2" data-branch="">
 <h4>霸王<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>模糊範圍</span><span><b>目標</b>友方輪迴小隊成員</span><span><b>持續</b>一場景</span></div>
 <p>力拔山兮氣蓋世，時不利兮騅不逝。</p><div class="effect"><p>啓動後，所有目標每當造成傷害時，額外造成 3 點嚴重傷害，傷害類型與其原本的傷害相同。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-3" data-branch="">
 <h4>革命不是請客喫飯<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>現在你的“永垂不朽”效果作用於所有友方輪迴小隊成員……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-4" data-branch="">
 <h4>馬克思實踐者<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>馬克思主義的信仰者總是善於總結失誤與成功背後的原因。</p><div class="effect"><p>每次影片結束時結算經驗，其在本場恐怖片每觸發過一次美德，則額外獲得 1 點 XP 。</p></div>
@@ -274,7 +290,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-5" data-branch="">
 <h4>只要仍有一絲火光<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>我追尋的，是名爲理想的彼方，在此之前，我不能倒下</p><div class="effect"><p>你的雙目中燃燒着火，你無視傳奇決心的負面心靈效果點數。……</p></div>
@@ -282,7 +298,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-6" data-branch="">
 <h4>五星戰世決<span class="price">A+8000</span></h4>
 <p>你獲得一片破舊的紅旗和一個兩米長的杆子用來綁紅旗……</p><div class="effect"><p>武器基本屬性：武器傷害 16L ，【 9 加骰】；武器特殊屬性：【魔法】【格擋】【長柄武器】【認主】【神兵】；另有破甲、破魔、火紅意志、向着勝利！、唯物主義</p></div>
 <p class="snote">本質：特異本質；分類：長棍；體積：6</p>

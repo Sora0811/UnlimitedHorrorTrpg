@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>不死人</h1>
 <div class="meta"><span><b>本質</b>特異本質</span><span><b>取得價格</b>B+2000</span></div>
 </header>
 <nav class="toc"><a href="#s0">一次性</a></nav>
-<section id="s0" id="sec-3179637679265827564" class="block"><h2>一次性</h2><div class="levels">
+<section id="s0" id="sec-5773838565387313804" class="block"><h2>一次性</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性改造</span>
@@ -137,13 +153,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：11點屬性，自由分配，最高不得超過 4 點</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="自由屬性分配" data-level="一次性">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>11點屬性，自由分配，最高不得超過 4 點</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="不死人的詛咒" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="不死人的詛咒" data-level="一次性">
 <div class="tb-name">不死人的詛咒<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你獲得構裝體特性，但不受到生命值調整影響。你獲得不死生物特性，但不受生命值調整影響。</p><p>你不再視爲活着，所有針對“活物”的效果對你無法產生影響。所有“死亡時生效”的能力你都無法使用，之前兌換的會在你兌換不死人改造時直接觸發。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="不死人的詛咒"></div>

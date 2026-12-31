@@ -123,44 +123,60 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>仙靈（總綱）</h1>
 <div class="summary"><p>妖精的傳說伴隨着我們長大。我們曾經天真地因爲那些故事而喜悅：好的妖精總是幫助英雄們，這樣他們才能完成他們懲奸除惡的使命；那些壞妖精雖然會詛咒人們，但最後總是被破解，每個人都獲得幸福快樂。</p><p>但是，當我們去追尋古老傳說的起源，真相總是出人意料。血腥與情色蛻變成睡前故事，那些講給孩子們的故事在被改編之前並不會讓人產生睡意，它們被用來警告孩子們不要遠離家門以免走失；不要進入小黑屋，不要在晚上外出。乖乖呆在家裏，就會平安無事，不然就會遇上難以想象的麻煩。</p><p>妖精會在夜裏偷走還在熟睡中的人類，把他們帶入妖精的世界，並當作自己的財產持有。這些被誘拐的人類在妖精世界呆的時間越來越長，他們會變得越來越靠近一個真正的妖精，失去他們人類的本性沉浸在另一種生活方式。極少數的的人會記得自己還是個人類，並嘗試逃回自己的家鄉和人類世界。他們改變自己的容貌，用以擺脫奴役，但有的人卻永遠無法變回自己的本來面貌。</p><p>這些人，被稱爲迷途者。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">分支</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：換生靈</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：魔力</span><span class="mark tree">技能樹：1 級契約技能樹開啓</span><span class="mark attr">屬性：敏捷 +1 耐力 +1 感知 +1 風度 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="增強僞裝" data-level="D">
+<div class="tb" id="f-1-0" data-trait="增強僞裝" data-level="D">
 <div class="tb-name">增強僞裝</div>
 <div class="tb-text"><p>換生靈擅長用魔力來僞裝自己，以對其他妖精或凡人隱瞞自己的身份。你的掩飾相關技能獲得相當於血統等級 / 點 DP 內在加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="增強僞裝"></div>
 
 </div>
-<div class="tb" data-trait="施法天賦" data-level="D">
+<div class="tb" id="f-1-1" data-trait="施法天賦" data-level="D">
 <div class="tb-name">施法天賦</div>
 <div class="tb-text"><p>你獲得相當於你血統等級的施法等級，可以用來學習和使用通用魔法。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="施法天賦"></div>
 
 </div>
-<div class="tb" data-trait="魔力汲取" data-level="D">
+<div class="tb" id="f-1-2" data-trait="魔力汲取" data-level="D">
 <div class="tb-name">魔力汲取<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>你失去常規的魔力回覆方法，還可以通過以下三種方法恢復魔力：</p><p>進入人類的夢境，汲取噩夢中的恐怖，一次可以回覆 1 點。這需要人物至少具有 1 級的夢境契約。汲取恐怖至少需要 1 個小時時間。或者，人物可以選擇連續汲取 6 小時，恢復感知 + 生存 + 血統等級的檢定成功數點魔力。</p><p>觸摸他人，汲取其情緒中的力量，每次可以回覆血統等級點。這需要成功接觸到對方。只有強烈的感情才能讓你回覆魔力，人物一天內只能吸取同一個人 1 次情緒。如果情緒足夠強烈，人物也許可以不依靠接觸，在一定距離外直接吸取。</p><p>在仙境採集哥布爾果實，這需要先找到仙境的荊棘林，並且還需要了解哥布爾果實所在的地方。你需要在仙境中採集至少 6 個小時纔可能有收穫，且在每個夢境中只能進行 1 次採集。這視爲一個智力 / 感知（取低值） + 血統等級的檢定。之後，每個成功代表你通過找到的哥布爾果實恢復了每血統等級 1 點魔力。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="魔力汲取"></div>
 
 </div>
-<div class="tb" data-trait="幻象生靈" data-level="D">
+<div class="tb" id="f-1-3" data-trait="幻象生靈" data-level="D">
 <div class="tb-name">幻象生靈</div>
 <div class="tb-text"><p>仙靈是仙境的生物，仙境的魔法本質可以使她擁有永恆的青春，看到很多凡人無法看到的事物。仙靈不再會因爲自然衰老而改變相貌或承受屬性減值，同時壽命上限提高爲原來的 3 倍。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="幻象生靈"></div>
 
 </div>
-<div class="tb" data-trait="黑暗生物" data-level="D">
+<div class="tb" id="f-1-4" data-trait="黑暗生物" data-level="D">
 <div class="tb-name">黑暗生物<span class="rank">負特性</span></div>
 <div class="tb-text"><p>黑暗生物</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="黑暗生物"></div>

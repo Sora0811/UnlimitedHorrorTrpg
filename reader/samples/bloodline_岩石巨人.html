@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>岩石巨人</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>有人說泰坦是山嶺的祖先，也有人說巨人是山脈的化身，但是見過岩石巨人的人都會閉口不言，因爲只有真正的見過岩石巨人才會知道，什麼叫做行走的大地。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性血統</span>
@@ -138,19 +154,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +6 ，耐力 +6 ，決心 +2 ，沉着 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="岩石化身" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="岩石化身" data-level="一次性">
 <div class="tb-name">岩石化身<span class="rank">4 特性</span></div>
 <div class="tb-text"><p>人物的體積增加 8 點，人物獲得 6 點天生防禦，肉體獲得【防彈】【防能量武器】特性，並且獲得 DR4/ 神兵的傷害減免。免疫石化和晶化點數。當受到攻擊時，角色每消耗 1 點意志力，則可以降低目標攻擊檢定的 3 點成功數，或者抵消造成的 4 點傷害。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="岩石化身"></div>
 
 </div>
-<div class="tb" data-trait="岩石外表" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="岩石外表" data-level="一次性">
 <div class="tb-name">岩石外表<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>兌換此血統後你的皮膚變爲岩石，崎嶇而堅硬，這個外表無法被任何的變形或者變身能力影響，你可以直接進食硬度 6 以下的無支線金屬或者岩石。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="岩石外表"></div>
 
 </div>
-<div class="tb" data-trait="行走的大地" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="行走的大地" data-level="一次性">
 <div class="tb-name">行走的大地</div>
 <div class="tb-text"><p>作爲行走着的大地，你有着各種特權。你只要站立在大地之上，你的力量就獲得 4 點環境加值，並且不承受任何的環境減值，你現在無需呼吸和進食。消耗 3 點意志和一個反射 / 迅捷動作，你融入大地，然後最遠在自己基礎移動速度 6 倍的任意一個地點出現，但是這個地點必須和大地有着接觸，這是一個空間傳送的能力。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="行走的大地"></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">瞳術</div>
 <h1>殲滅眼</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>描述：殲滅眼是動漫《傳說中的勇者傳說》中的五大魔眼之一，和複寫眼一樣發動時眼睛呈現紅色不過魔法陣是十字型而不是五芒星特點爲吞食由精靈力構成的魔法以及食人（將人轉化爲精靈力吸收），並且能夠無視所有的精靈力驅動的魔法，該能力發動後，雙眼會變成血紅色的十字。</p><p>其持有者被認爲是五種魔眼持有者中最難對付(曾單人滅掉整支軍隊)，同時也是最不符合正常人類定義的。其存在常被冠以&quot;惡魔&quot;之名。他們可以通過吸收接觸到的魔法或者啃食其他生物(本質爲吸收其中的&quot;精靈&quot;)來大幅提高自己的身體能力和快速治療傷勢(即使接近致命傷)，某些情況下移動速度甚至快到近似瞬間移動。但殲滅眼保持者本身也無法使用魔法，所以在面對不使用魔法的忘卻碎片持有者時會處在劣勢。</p></div>
 </header>
 <nav class="toc"><a href="#s0">稱號等級</a></nav>
-<section id="s0" id="sec-3256780172167902029" class="block"><h2>稱號等級</h2><div class="levels">
+<section id="s0" id="sec-2099227901780686046" class="block"><h2>稱號等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">B級（一次性）</span>
@@ -138,25 +154,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+4，決心+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="吞噬者" data-level="B">
+<div class="tb" id="f-1-0" data-trait="吞噬者" data-level="B">
 <div class="tb-name">吞噬者<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>你變爲黑暗生物，並開啓一個名爲“精靈力”的刻度，該刻度一開始爲空，並只能透過以下方式增加。</p><p>精靈力上限等同於你的決心值+耐力值，你每隔1小時便能夠自動獲得1點精靈力。</p><p>當你被選爲一個法術的目標時，無論該法術有沒有對你造成影響，你都可以獲得等同於該法術等級（D1C2B3A4S5，雙支線視作單支線計算）*2點精靈力；此外，你也可以花費一個整輪動作吞噬一具體積不超過你決心值與耐力值取低的屍體並獲得等同於其體積的精靈力，以此法吞噬的屍體會徹底消失，在畫面效果上表現爲該屍體化作金色粒子飛入你的雙眼中。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="吞噬者"></div>
 
 </div>
-<div class="tb" data-trait="加值轉換" data-level="B">
+<div class="tb" id="f-1-1" data-trait="加值轉換" data-level="B">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本瞳術提供的屬性加值爲增強加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="精靈吸收" data-level="B">
+<div class="tb" id="f-1-2" data-trait="精靈吸收" data-level="B">
 <div class="tb-name">精靈吸收<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>你無法施展任何法術（包括但不限於法術、道術、忍術等），並且無法開啓魔力池，若你已開啓魔力池，則會立刻失去已擁有的魔力池。</p><p>但是，無論你是否願意，任何B級或以下以心智屬性爲關鍵屬性的能量或者類能量對你造成的效果都會自動無效化，你無法選擇那個效果是否生效，能量包括但不限於魔力和原力，類能量如良知等由ST自行判斷。此能力只使你免疫影響到你的效果，而不限制對手對自身或環境運用這種能量，舉例而言，魔法飛彈對你無效，你與幻像發生互動時立刻能識破，你無視護盾及類似法術帶來的防禦或掩蔽防禦，對對手由於該能量獲得的攻擊加值有效，對手用心智系能量製造出來的物品（投影魔術）也無法對你起效。但你的攻擊不會導致對手對自己施展的飛行術失效，也不會對對手由該能力而改變的體積，屬性，速度等生效。也不能擋下爆裂火球對你的隊友造成的傷害。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="精靈吸收"></div>
 
 </div>
-<div class="tb" data-trait="精靈力" data-level="B">
+<div class="tb" id="f-1-3" data-trait="精靈力" data-level="B">
 <div class="tb-name">精靈力<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你可以花費一個迅捷動作支付1點精靈力來主動開啓本瞳術，之後你每過5輪便需要在當前輪行動開始時支付1點精靈力以維持本瞳術（這無需動作），否則本瞳術會立刻關閉。主動關閉本瞳術是一個自由動作。</p><p>本瞳術開啓期間，你可以支付精靈力強化自身，精靈力擁有以下幾種使用方法：</p><p>1.以移動動作支付最多不超過自身耐力值*1點精靈力，每支付3點，則可以立即使自身1點生命值恢復至完好。</p><p>2.以迅捷動作支付最多不超過自身決心值*1點精靈力，每以此法支付2點精靈力，便能使自身在生理系相關檢定和防禦上獲得1DP能量加值，持續時間爲本次瞳術關閉之前，你最多在持續時間內通過本方法支付的精靈力不可超過自身決心值。</p><p>3.以自由動作支付最多不超過自身傳奇耐力與傳奇決心之和/點精靈力，每以此法支付1點精靈力，便能使自身基礎移動速度提升10米，並使先攻提升1點，爲本次瞳術關閉之前，你最多在持續時間內通過本方法支付的精靈力不可超過自身傳奇耐力與傳奇決心之和。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="精靈力"></div>

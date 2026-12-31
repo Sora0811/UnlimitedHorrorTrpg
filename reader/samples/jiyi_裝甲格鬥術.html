@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>裝甲格鬥術</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">身法</a> <a href="#s1">主體等級</a> <a href="#s2">強化</a> <a href="#s3">等級與強化</a> <a href="#s4">變體</a></nav>
 <section id="s0" class="block"><h2>身法</h2><div class="prose"><p>身法</p></div></section>
-<section id="s1" id="sec-2335514687248284694" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7301900002882504022" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+500</span>
@@ -167,35 +183,35 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">強化</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="強化">
+<article class="skill" id="k-2-0" data-branch="強化">
 <h4>橡樹堅韌<span class="price">5XP</span></h4>
 <div class="effect"><p>當消耗意志力以換取防禦加值時，額外獲得等同於你裝甲格鬥術等級的附加成功加值。</p></div>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="強化">
+<article class="skill" id="k-2-1" data-branch="強化">
 <h4>靈貓優雅<span class="price">5XP</span></h4>
 <div class="effect"><p>若任一對手以白刃或肉搏技能攻擊你時，只要其並未因成功數而造成傷害，你就可以以自由動作移動，且移動距離增加至多不超過你裝甲格鬥術等級的米數。</p></div>
 </article>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="強化">
+<article class="skill" id="k-2-2" data-branch="強化">
 <h4>牡鹿闊步<span class="price">10XP</span></h4>
 <div class="effect"><p>當你以移動動作進行格擋並移動時，你可以額外移動等同於你力量值米數的距離。</p></div>
 </article>
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="強化">
+<article class="skill" id="k-2-3" data-branch="強化">
 <h4>野牛反抵<span class="price">10XP</span></h4>
 <div class="effect"><p>若任一對手以白刃或肉搏技能攻擊你且並未獲得任何成功，則你在下一次對其進行的白刃攻擊中獲得等同於你裝甲格鬥術等級的破甲值加值與附加成功加值，並且所獲得的洞察 DP 再提升等同於裝甲格鬥術等級的數值。你必須在你的下一回合結束前做出此攻擊，否則此加值失效。</p></div>
 </article>
 </div>
 <div class="skill-lv">AA</div>
 <div class="skills">
-<article class="skill" data-branch="強化">
+<article class="skill" id="k-2-4" data-branch="強化">
 <h4>雄獅掃蕩<span class="price">15XP</span></h4>
 <div class="effect"><p>若任一對手以白刃或肉搏技能攻擊你且並未獲得任何成功，且你並未以反射動作對其進行攻擊，則你可以立即支付 1 點意志力，以一個自由動作對其進行一次基礎近戰攻擊。</p></div>
 </article>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>精血養劍術</h1>
@@ -131,26 +147,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">附屬</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>分數翻倍再翻倍，額外獲得 2 個特性</p><p>## 御使飛劍</p><p>每回合一次，你可以花費一個移動動作，之後你在本輪內的第一次進行遠程投擲攻擊時，令你當前持握的任意把二十四節氣飛劍參與該次攻擊，這會使該次攻擊獲得下列效果：</p><p>你可以將參與這次攻擊的二十四節氣飛劍武器傷害相加再減半，加在該次攻擊的武器傷害上；之後，除武器傷害之外所有參與該次攻擊的二十四節氣飛劍的基本屬性、特殊屬性與特效全部疊加計入該次攻擊中。特殊的，二十四節氣飛劍造成的燃燒與凍結點數不會互相抵消。</p><p>你也可以以標準動作同時使用任意把你持握的二十四節氣飛劍進行一次白刃格擋，在這次格擋中你改爲獲得等同於你運動技能的格擋加值並額外獲得等同於參與這次格擋的二十四節氣飛劍數量 *1 點格擋加值。</p><p>### 精血養劍</p><p>每購買一柄二十四氣節飛劍，你就會失去 2 點生命值上限，這視爲你以三寸心頭血澆灌餵養過飛劍，這會使你所有二十四節氣飛劍獲得【認主】【回力】【投擲武器】特性，同時其基本射程與極限射程皆等同於你的感知值 *10 米，並且可以透過一個標準動作將一柄二十四節氣飛劍收入體內或取出。</p><p>### 劍心通明</p><p>你可以選擇讓任意把二十四節氣飛劍自動懸停在你身側 1 米的位置，僅當你進行遠程投擲攻擊或以“御使飛劍”特性進行格擋時，可以視作你正在持握所有懸停於身側的二十四節氣飛劍。</p><p>### 二十四節氣飛劍</p><p>二十四節氣飛劍皆爲魔幻本質，每柄飛劍除非被摧毀，否則僅能購買一次，且無法透過造物規則製造。</p><p>每柄飛劍的使用前提爲精血養劍術。</p><p>#### 立春</p><p>價格：D+500</p><p>分類：長劍</p><p>體積：2</p></div></section>
-<section id="s1" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓二十四節氣飛劍購買權</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="御使飛劍" data-level="C">
+<div class="tb" id="f-2-0" data-trait="御使飛劍" data-level="C">
 <div class="tb-name">御使飛劍<span class="rank">三特性</span></div>
 <div class="tb-text"><p>每回合一次，你可以花費一個移動動作，之後你在本輪內的第一次進行遠程投擲攻擊時，令你當前持握的任意把二十四節氣飛劍參與該次攻擊，這會使該次攻擊獲得下列效果：</p><p>你可以將參與這次攻擊的二十四節氣飛劍武器傷害相加再減半，加在該次攻擊的武器傷害上；之後，除武器傷害之外所有參與該次攻擊的二十四節氣飛劍的基本屬性、特殊屬性與特效全部疊加計入該次攻擊中。特殊的，二十四節氣飛劍造成的燃燒與凍結點數不會互相抵消。</p><p>你也可以以標準動作同時使用任意把你持握的二十四節氣飛劍進行一次白刃格擋，在這次格擋中你改爲獲得等同於你運動技能的格擋加值並額外獲得等同於參與這次格擋的二十四節氣飛劍數量 *1 點格擋加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="御使飛劍"></div>
 
 </div>
-<div class="tb" data-trait="精血養劍" data-level="C">
+<div class="tb" id="f-2-1" data-trait="精血養劍" data-level="C">
 <div class="tb-name">精血養劍<span class="rank">雙正特性一負特性</span></div>
 <div class="tb-text"><p>每購買一柄二十四氣節飛劍，你就會失去 2 點生命值上限，這視爲你以三寸心頭血澆灌餵養過飛劍，這會使你所有二十四節氣飛劍獲得【認主】【回力】【投擲武器】特性，同時其基本射程與極限射程皆等同於你的感知值 *10 米，並且可以透過一個標準動作將一柄二十四節氣飛劍收入體內或取出。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="精血養劍"></div>
 
 </div>
-<div class="tb" data-trait="劍心通明" data-level="C">
+<div class="tb" id="f-2-2" data-trait="劍心通明" data-level="C">
 <div class="tb-name">劍心通明</div>
 <div class="tb-text"><p>你可以選擇讓任意把二十四節氣飛劍自動懸停在你身側 1 米的位置，僅當你進行遠程投擲攻擊或以“御使飛劍”特性進行格擋時，可以視作你正在持握所有懸停於身側的二十四節氣飛劍。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="劍心通明"></div>
@@ -161,30 +177,30 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s3" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>立春<span class="rank">裝備</span><span class="ref">p17–p23</span></h3><div class="ftext"><p>立春</p><p>價格： D+500</p><p>分類：長劍</p><p>體積： 2</p><p>描述：立春之日東風解凍，又五日蟄蟲始振，又五日魚上冰（魚陟負冰）。</p><p>武器基本屬性：武器傷害 3L ，破甲 4</p><p>武器特殊屬性：【貫穿】</p></div></article>
-<article class="feature"><h3>雨水<span class="rank">裝備</span><span class="ref">p24–p30</span></h3><div class="ftext"><p>雨水</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：雨水之日獺祭魚，又五日鴻雁來（候雁北），又五日草木萌動。</p><p>武器基本屬性：武器傷害 3L ，破魔 4</p><p>春雨：每次使用本武器對目標造成傷害時，可將該次傷害中的 2 點傷害提升 1 級。</p></div></article>
-<article class="feature"><h3>驚蟄<span class="rank">裝備</span><span class="ref">p31–p36</span></h3><div class="ftext"><p>驚蟄</p><p>價格： D+500</p><p>分類：長劍</p><p>體積： 2</p><p>描述：驚蟄之日桃始華，又五日倉庚鳴，又五日鷹化爲鳩。</p><p>武器基本屬性：武器傷害 6L</p></div></article>
-<article class="feature"><h3>春分<span class="rank">裝備</span><span class="ref">p37–p43</span></h3><div class="ftext"><p>春分</p><p>價格： D+500</p><p>分類：重劍</p><p>體積： 3</p><p>描述：春分之日玄鳥至，又五日 雷乃發聲，又五日使電。</p><p>武器基本屬性：武器傷害 4L ，破甲 4</p><p>武器特殊屬性：【威猛】</p></div></article>
-<article class="feature"><h3>清明<span class="rank">裝備</span><span class="ref">p44–p49</span></h3><div class="ftext"><p>清明</p><p>價格： D+500</p><p>分類：重劍</p><p>體積： 3</p><p>描述：清明之日桐始華，又五日田鼠化爲鴽，又五日虹始見。</p><p>武器基本屬性：武器傷害 4L ，破甲 2 ，破魔 2 ，高速 5</p></div></article>
-<article class="feature"><h3>穀雨<span class="rank">裝備</span><span class="ref">p50–p56</span></h3><div class="ftext"><p>穀雨</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：榖雨之日萍始生，又五日鳴鳩拂奇羽，又五日戴勝降於桑。</p><p>武器基本屬性：武器傷害 2L</p><p>化雨：使用本武器進行攻擊時可以忽略目標防禦上 2 點附加成功與 3 點基礎防禦。</p></div></article>
-<article class="feature"><h3>立夏<span class="rank">裝備</span><span class="ref">p57–p63</span></h3><div class="ftext"><p>立夏</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：立夏之日螻蟈鳴，又五日蚯蚓出，又五日王瓜生。</p><p>武器基本屬性：武器傷害 5L</p><p>武器特殊屬性：【貫穿】</p></div></article>
-<article class="feature"><h3>小滿<span class="rank">裝備</span><span class="ref">p64–p70</span></h3><div class="ftext"><p>小滿</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：小滿之日苦菜秀，又五日靡草死，又五日小暑至（麥秋生）。</p><p>武器基本屬性：武器傷害 2L</p><p>夏熟：當本武器透過“御使飛劍”特性參與格擋或你以本武器進行白刃格擋時，你在防禦上額外獲得 6 點格擋加值。</p></div></article>
-<article class="feature"><h3>芒種<span class="rank">裝備</span><span class="ref">p71–p77</span></h3><div class="ftext"><p>芒種</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：芒種之日螳螂生，又五日鵙始鳴，又五日反舌無聲。</p><p>武器基本屬性：武器傷害 2L</p><p>充盈：當你持有本武器時，你在防禦上獲得 6 點力場加值。</p></div></article>
-<article class="feature"><h3>夏至<span class="rank">裝備</span><span class="ref">p78–p84</span></h3><div class="ftext"><p>夏至</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：夏至之日鹿角解，又五日蜩始鳴，又五日半夏生。</p><p>武器基本屬性：武器傷害 3L</p><p>日照：每次使用本武器對目標造成傷害時，還會額外造成 2 點火焰嚴重傷害。</p></div></article>
-<article class="feature"><h3>小暑<span class="rank">裝備</span><span class="ref">p85–p91</span></h3><div class="ftext"><p>小暑</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：小暑之日溫風至，又五日蟋蟀居闢，又五日鷹乃學習（鷹始摯）。</p><p>武器基本屬性：武器傷害 2L</p><p>灼燒：每次使用本武器對目標造成傷害時，還會額外造成等同於該次傷害值一半的燃燒點數，目標以反射豁免。</p></div></article>
-<article class="feature"><h3>大暑<span class="rank">裝備</span><span class="ref">p92–p98</span></h3><div class="ftext"><p>大暑</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：大暑之日腐草爲蠲，又五日土潤溽暑，又五日大雨時行。</p><p>武器基本屬性：武器傷害 3L</p><p>盛夏：使用本武器進行攻擊時，傷害類型轉換爲火焰傷害。</p></div></article>
-<article class="feature"><h3>立秋<span class="rank">裝備</span><span class="ref">p99–p105</span></h3><div class="ftext"><p>立秋</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：立秋之日涼風至，又五日白露降，又五日寒蟬鳴。</p><p>武器基本屬性：武器傷害 3L</p><p>蟬鳴：每次切換場景時，你獲得 5 點臨時生命，該臨時生命不可疊加，取高計算。</p></div></article>
-<article class="feature"><h3>處暑<span class="rank">裝備</span><span class="ref">p106–p112</span></h3><div class="ftext"><p>處暑</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：處暑之日鷹乃祭鳥，又五日天地始肅，又五日禾乃登。</p><p>武器基本屬性：武器傷害 3L</p><p>寧神：當你持有本武器時，你在意志檢定上獲得 6DP 器械加值。</p></div></article>
-<article class="feature"><h3>白露<span class="rank">裝備</span><span class="ref">p113–p119</span></h3><div class="ftext"><p>白露</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：白露之日鴻雁來，又五日玄鳥歸，又五日羣鳥養羞。</p><p>武器基本屬性：武器傷害 3L</p><p>歸巢：當你持有本武器時，你在強韌檢定上獲得 6DP 器械加值。</p></div></article>
-<article class="feature"><h3>秋分<span class="rank">裝備</span><span class="ref">p120–p126</span></h3><div class="ftext"><p>秋分</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：秋分之日雷始收聲，又五日蟄蟲培戶，又五日水始涸。</p><p>武器基本屬性：武器傷害 3L</p><p>秋雷：當你持有本武器時，你在反射檢定上獲得 6DP 器械加值。</p></div></article>
-<article class="feature"><h3>寒露<span class="rank">裝備</span><span class="ref">p127–p133</span></h3><div class="ftext"><p>寒露</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：寒露之日鴻雁來賓，又五日雀入大水爲蛤，又五日菊有黃華。</p><p>武器基本屬性：武器傷害 3L</p><p>秋意：每次使用本武器對目標造成傷害時，還會額外造成 2 點寒冰嚴重傷害。</p></div></article>
-<article class="feature"><h3>霜降<span class="rank">裝備</span><span class="ref">p134–p140</span></h3><div class="ftext"><p>霜降</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：霜降之日豺乃祭獸，又五日草木黃落，又五日蟄蟲鹹俯。</p><p>武器基本屬性：武器傷害 3L</p><p>秋霜：當本武器透過“御使飛劍”特性參與攻擊時，若“寒露”也參與了這次攻擊，則你該次攻擊會對目標額外造成 3 點寒冰嚴重傷害。</p></div></article>
-<article class="feature"><h3>立冬<span class="rank">裝備</span><span class="ref">p141–p147</span></h3><div class="ftext"><p>立冬</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：立冬之日水始冰，又五日地始凍，又五日雉入大水爲蜃。</p><p>武器基本屬性：武器傷害 4L</p><p>冬臨：當本武器透過“御使飛劍”特性參與攻擊時，若“寒露”與“霜降”皆參與了這次攻擊，則你該次攻擊會對目標額外造成 3 點寒冰嚴重傷害。</p></div></article>
-<article class="feature"><h3>小雪<span class="rank">裝備</span><span class="ref">p148–p154</span></h3><div class="ftext"><p>小雪</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：小雪之日虹藏不見，又五日天氣上騰地氣下降，又五日閉塞而成冬。</p><p>武器基本屬性：武器傷害 5L</p><p>落雪：當本武器透過“御使飛劍”特性參與攻擊時，若“寒露”、“霜降”與“立冬”皆參與了這次攻擊，則你該次攻擊會對目標額外造成 3 點寒冰嚴重傷害。</p></div></article>
-<article class="feature"><h3>大雪<span class="rank">裝備</span><span class="ref">p155–p161</span></h3><div class="ftext"><p>大雪</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：大雪之日鶡旦不鳴，又五日虎始交，又五日荔挺生。</p><p>武器基本屬性：武器傷害 6L</p><p>積雪：當本武器透過“御使飛劍”特性參與攻擊時，若“寒露”、“霜降”、“立冬”和“小雪”皆參與了這次攻擊，則你該次攻擊會對目標額外造成 3 點寒冰嚴重傷害。</p></div></article>
-<article class="feature"><h3>冬至<span class="rank">裝備</span><span class="ref">p162–p168</span></h3><div class="ftext"><p>冬至</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：冬至之日蚯蚓結，又五日麋角解，又五日水泉動。</p><p>武器基本屬性：武器傷害 7L</p><p>冰封：當本武器透過“御使飛劍”特性參與攻擊時，若“寒露”、“霜降”、“立冬”、“小雪”與“大雪”皆參與了這次攻擊，則你可以選擇不觸發這五把飛劍的特效（即不會對目標額外造成寒冰嚴重傷害），改爲對目標造成等同於該次攻擊傷害值的凍結點數。</p></div></article>
-<article class="feature"><h3>小寒<span class="rank">裝備</span><span class="ref">p169–p175</span></h3><div class="ftext"><p>小寒</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：小寒之日雁北鄉，又五日鵲始巢，又五日雉始鴝。</p><p>武器基本屬性：武器傷害 5L</p><p>北望：每次使用本武器對目標造成傷害後，目標都會受到 1 點不可豁免的凍結點數。</p></div></article>
-<article class="feature"><h3>大寒<span class="rank">裝備</span><span class="ref">p176–p182</span></h3><div class="ftext"><p>大寒</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：大寒之日雞使乳，又五日鷲鳥厲疾，又五日水澤腹堅。</p><p>武器基本屬性：武器傷害 5L</p><p>寒潮：使用本武器對目標成功造成傷害後，若目標有凍結點數，則可以將其凍結點數增加 2 點。</p></div></article>
+<article class="feature" id="a-3-0"><h3>立春<span class="rank">裝備</span><span class="ref">p17–p23</span></h3><div class="ftext"><p>立春</p><p>價格： D+500</p><p>分類：長劍</p><p>體積： 2</p><p>描述：立春之日東風解凍，又五日蟄蟲始振，又五日魚上冰（魚陟負冰）。</p><p>武器基本屬性：武器傷害 3L ，破甲 4</p><p>武器特殊屬性：【貫穿】</p></div></article>
+<article class="feature" id="a-3-1"><h3>雨水<span class="rank">裝備</span><span class="ref">p24–p30</span></h3><div class="ftext"><p>雨水</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：雨水之日獺祭魚，又五日鴻雁來（候雁北），又五日草木萌動。</p><p>武器基本屬性：武器傷害 3L ，破魔 4</p><p>春雨：每次使用本武器對目標造成傷害時，可將該次傷害中的 2 點傷害提升 1 級。</p></div></article>
+<article class="feature" id="a-3-2"><h3>驚蟄<span class="rank">裝備</span><span class="ref">p31–p36</span></h3><div class="ftext"><p>驚蟄</p><p>價格： D+500</p><p>分類：長劍</p><p>體積： 2</p><p>描述：驚蟄之日桃始華，又五日倉庚鳴，又五日鷹化爲鳩。</p><p>武器基本屬性：武器傷害 6L</p></div></article>
+<article class="feature" id="a-3-3"><h3>春分<span class="rank">裝備</span><span class="ref">p37–p43</span></h3><div class="ftext"><p>春分</p><p>價格： D+500</p><p>分類：重劍</p><p>體積： 3</p><p>描述：春分之日玄鳥至，又五日 雷乃發聲，又五日使電。</p><p>武器基本屬性：武器傷害 4L ，破甲 4</p><p>武器特殊屬性：【威猛】</p></div></article>
+<article class="feature" id="a-3-4"><h3>清明<span class="rank">裝備</span><span class="ref">p44–p49</span></h3><div class="ftext"><p>清明</p><p>價格： D+500</p><p>分類：重劍</p><p>體積： 3</p><p>描述：清明之日桐始華，又五日田鼠化爲鴽，又五日虹始見。</p><p>武器基本屬性：武器傷害 4L ，破甲 2 ，破魔 2 ，高速 5</p></div></article>
+<article class="feature" id="a-3-5"><h3>穀雨<span class="rank">裝備</span><span class="ref">p50–p56</span></h3><div class="ftext"><p>穀雨</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：榖雨之日萍始生，又五日鳴鳩拂奇羽，又五日戴勝降於桑。</p><p>武器基本屬性：武器傷害 2L</p><p>化雨：使用本武器進行攻擊時可以忽略目標防禦上 2 點附加成功與 3 點基礎防禦。</p></div></article>
+<article class="feature" id="a-3-6"><h3>立夏<span class="rank">裝備</span><span class="ref">p57–p63</span></h3><div class="ftext"><p>立夏</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：立夏之日螻蟈鳴，又五日蚯蚓出，又五日王瓜生。</p><p>武器基本屬性：武器傷害 5L</p><p>武器特殊屬性：【貫穿】</p></div></article>
+<article class="feature" id="a-3-7"><h3>小滿<span class="rank">裝備</span><span class="ref">p64–p70</span></h3><div class="ftext"><p>小滿</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：小滿之日苦菜秀，又五日靡草死，又五日小暑至（麥秋生）。</p><p>武器基本屬性：武器傷害 2L</p><p>夏熟：當本武器透過“御使飛劍”特性參與格擋或你以本武器進行白刃格擋時，你在防禦上額外獲得 6 點格擋加值。</p></div></article>
+<article class="feature" id="a-3-8"><h3>芒種<span class="rank">裝備</span><span class="ref">p71–p77</span></h3><div class="ftext"><p>芒種</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：芒種之日螳螂生，又五日鵙始鳴，又五日反舌無聲。</p><p>武器基本屬性：武器傷害 2L</p><p>充盈：當你持有本武器時，你在防禦上獲得 6 點力場加值。</p></div></article>
+<article class="feature" id="a-3-9"><h3>夏至<span class="rank">裝備</span><span class="ref">p78–p84</span></h3><div class="ftext"><p>夏至</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：夏至之日鹿角解，又五日蜩始鳴，又五日半夏生。</p><p>武器基本屬性：武器傷害 3L</p><p>日照：每次使用本武器對目標造成傷害時，還會額外造成 2 點火焰嚴重傷害。</p></div></article>
+<article class="feature" id="a-3-10"><h3>小暑<span class="rank">裝備</span><span class="ref">p85–p91</span></h3><div class="ftext"><p>小暑</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：小暑之日溫風至，又五日蟋蟀居闢，又五日鷹乃學習（鷹始摯）。</p><p>武器基本屬性：武器傷害 2L</p><p>灼燒：每次使用本武器對目標造成傷害時，還會額外造成等同於該次傷害值一半的燃燒點數，目標以反射豁免。</p></div></article>
+<article class="feature" id="a-3-11"><h3>大暑<span class="rank">裝備</span><span class="ref">p92–p98</span></h3><div class="ftext"><p>大暑</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：大暑之日腐草爲蠲，又五日土潤溽暑，又五日大雨時行。</p><p>武器基本屬性：武器傷害 3L</p><p>盛夏：使用本武器進行攻擊時，傷害類型轉換爲火焰傷害。</p></div></article>
+<article class="feature" id="a-3-12"><h3>立秋<span class="rank">裝備</span><span class="ref">p99–p105</span></h3><div class="ftext"><p>立秋</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：立秋之日涼風至，又五日白露降，又五日寒蟬鳴。</p><p>武器基本屬性：武器傷害 3L</p><p>蟬鳴：每次切換場景時，你獲得 5 點臨時生命，該臨時生命不可疊加，取高計算。</p></div></article>
+<article class="feature" id="a-3-13"><h3>處暑<span class="rank">裝備</span><span class="ref">p106–p112</span></h3><div class="ftext"><p>處暑</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：處暑之日鷹乃祭鳥，又五日天地始肅，又五日禾乃登。</p><p>武器基本屬性：武器傷害 3L</p><p>寧神：當你持有本武器時，你在意志檢定上獲得 6DP 器械加值。</p></div></article>
+<article class="feature" id="a-3-14"><h3>白露<span class="rank">裝備</span><span class="ref">p113–p119</span></h3><div class="ftext"><p>白露</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：白露之日鴻雁來，又五日玄鳥歸，又五日羣鳥養羞。</p><p>武器基本屬性：武器傷害 3L</p><p>歸巢：當你持有本武器時，你在強韌檢定上獲得 6DP 器械加值。</p></div></article>
+<article class="feature" id="a-3-15"><h3>秋分<span class="rank">裝備</span><span class="ref">p120–p126</span></h3><div class="ftext"><p>秋分</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：秋分之日雷始收聲，又五日蟄蟲培戶，又五日水始涸。</p><p>武器基本屬性：武器傷害 3L</p><p>秋雷：當你持有本武器時，你在反射檢定上獲得 6DP 器械加值。</p></div></article>
+<article class="feature" id="a-3-16"><h3>寒露<span class="rank">裝備</span><span class="ref">p127–p133</span></h3><div class="ftext"><p>寒露</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：寒露之日鴻雁來賓，又五日雀入大水爲蛤，又五日菊有黃華。</p><p>武器基本屬性：武器傷害 3L</p><p>秋意：每次使用本武器對目標造成傷害時，還會額外造成 2 點寒冰嚴重傷害。</p></div></article>
+<article class="feature" id="a-3-17"><h3>霜降<span class="rank">裝備</span><span class="ref">p134–p140</span></h3><div class="ftext"><p>霜降</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：霜降之日豺乃祭獸，又五日草木黃落，又五日蟄蟲鹹俯。</p><p>武器基本屬性：武器傷害 3L</p><p>秋霜：當本武器透過“御使飛劍”特性參與攻擊時，若“寒露”也參與了這次攻擊，則你該次攻擊會對目標額外造成 3 點寒冰嚴重傷害。</p></div></article>
+<article class="feature" id="a-3-18"><h3>立冬<span class="rank">裝備</span><span class="ref">p141–p147</span></h3><div class="ftext"><p>立冬</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：立冬之日水始冰，又五日地始凍，又五日雉入大水爲蜃。</p><p>武器基本屬性：武器傷害 4L</p><p>冬臨：當本武器透過“御使飛劍”特性參與攻擊時，若“寒露”與“霜降”皆參與了這次攻擊，則你該次攻擊會對目標額外造成 3 點寒冰嚴重傷害。</p></div></article>
+<article class="feature" id="a-3-19"><h3>小雪<span class="rank">裝備</span><span class="ref">p148–p154</span></h3><div class="ftext"><p>小雪</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：小雪之日虹藏不見，又五日天氣上騰地氣下降，又五日閉塞而成冬。</p><p>武器基本屬性：武器傷害 5L</p><p>落雪：當本武器透過“御使飛劍”特性參與攻擊時，若“寒露”、“霜降”與“立冬”皆參與了這次攻擊，則你該次攻擊會對目標額外造成 3 點寒冰嚴重傷害。</p></div></article>
+<article class="feature" id="a-3-20"><h3>大雪<span class="rank">裝備</span><span class="ref">p155–p161</span></h3><div class="ftext"><p>大雪</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：大雪之日鶡旦不鳴，又五日虎始交，又五日荔挺生。</p><p>武器基本屬性：武器傷害 6L</p><p>積雪：當本武器透過“御使飛劍”特性參與攻擊時，若“寒露”、“霜降”、“立冬”和“小雪”皆參與了這次攻擊，則你該次攻擊會對目標額外造成 3 點寒冰嚴重傷害。</p></div></article>
+<article class="feature" id="a-3-21"><h3>冬至<span class="rank">裝備</span><span class="ref">p162–p168</span></h3><div class="ftext"><p>冬至</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：冬至之日蚯蚓結，又五日麋角解，又五日水泉動。</p><p>武器基本屬性：武器傷害 7L</p><p>冰封：當本武器透過“御使飛劍”特性參與攻擊時，若“寒露”、“霜降”、“立冬”、“小雪”與“大雪”皆參與了這次攻擊，則你可以選擇不觸發這五把飛劍的特效（即不會對目標額外造成寒冰嚴重傷害），改爲對目標造成等同於該次攻擊傷害值的凍結點數。</p></div></article>
+<article class="feature" id="a-3-22"><h3>小寒<span class="rank">裝備</span><span class="ref">p169–p175</span></h3><div class="ftext"><p>小寒</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：小寒之日雁北鄉，又五日鵲始巢，又五日雉始鴝。</p><p>武器基本屬性：武器傷害 5L</p><p>北望：每次使用本武器對目標造成傷害後，目標都會受到 1 點不可豁免的凍結點數。</p></div></article>
+<article class="feature" id="a-3-23"><h3>大寒<span class="rank">裝備</span><span class="ref">p176–p182</span></h3><div class="ftext"><p>大寒</p><p>價格： D+500</p><p>分類：短劍</p><p>體積： 2</p><p>描述：大寒之日雞使乳，又五日鷲鳥厲疾，又五日水澤腹堅。</p><p>武器基本屬性：武器傷害 5L</p><p>寒潮：使用本武器對目標成功造成傷害後，若目標有凍結點數，則可以將其凍結點數增加 2 點。</p></div></article>
 </div></section>
 <footer><span>來源：資源/稱號/流派/白刃流派/精血養劍術</span><span>UHTRPG 資源資料 v1</span></footer>
 </main><div id="toast" class="toast"></div>

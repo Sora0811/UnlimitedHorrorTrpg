@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>希望育成計劃</h1>
@@ -132,7 +148,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <nav class="toc"><a href="#s0">特殊</a> <a href="#s1">主體等級</a></nav>
 <section id="s0" class="block"><h2>特殊</h2><div class="prose"><p>儘管才能可以通過人工培育的方式植入腦中，但不同個體之間在精神的強度、心智的活力、邏輯思維的能力、計算能力、分析能力和記憶力上卻往往存在質的差別，在接受本改造下的任意一項改造後，你會獲得名爲“才能上限”的限制。</p><p>如無特殊說明，“才能上限”的數值等同於你傳奇智力、傳奇決心與傳奇沉着之和，同時本改造等級（D1C2B3A4S5）之和不得超過你的“才能上限”。</p><p>同時，僅限於你的智力、決心與沉着屬性，當其中最高的一項屬性與最低的一項屬性的差值高於5點時，直到該差值降至5點以下之前，你將無法繼續兌換本改造下的能力。</p><p>此外，本改造必須按照支線等級，以從低至高的順序進行購買，你必須至少進行了一項D級才能的改造後纔可以購買C級才能，以此類推，在涉及到改造等級的數據時，你的改造等級等同於你當前已強化的、等級最高的一項才能改造（D1C2B3A4S5）。</p><p>若你強化了任何改變你人類外貌或本質的能力（如畸人，非人類血統，黑暗生物血統等，具體由ST裁定），則你會失去本改造提供的所有能力，但本改造仍會佔據你的改造位，若你在強化本改造前便擁有此類能力，你將無法強化本改造。</p><p>最後，在計算本改造提供的屬性時，同級改造提供的屬性在取高計算後與其他級別的改造所提供的屬性疊加計算。</p><p>例子：玩家李小曼先購買了兩項D級才能，隨後又購買了一項C級才能和B級才能，那麼這一共會佔據她1+1+2+3=7點才能上限。</p><p>在計算屬性時，假設兩項D級才能提供的屬性分別爲“力量+2，敏捷+1，耐力+1”和“力量+1，敏捷+2，耐力+1”，而C級才能和B級才能提供的屬性分別爲“力量+3，敏捷+3”和“力量+4，敏捷+2，耐力+2”，那麼本改造合計會爲她在力量上提供2+3+4=9點內在加值，在敏捷上提供2+3+2=7點內在加值，在耐力上提供1+2=3點內在加值。</p></div></section>
 <div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="超高校級的文學少女/少年" onclick="setBranch(this.dataset.b)">超高校級的文學少女/少年</button><button type="button" class="bb-btn" data-b="超高校級的游泳選手" onclick="setBranch(this.dataset.b)">超高校級的游泳選手</button><button type="button" class="bb-btn" data-b="超高校級的同人作家" onclick="setBranch(this.dataset.b)">超高校級的同人作家</button><button type="button" class="bb-btn" data-b="超高校級的平面模特" onclick="setBranch(this.dataset.b)">超高校級的平面模特</button><button type="button" class="bb-btn" data-b="超高校級的風紀委員" onclick="setBranch(this.dataset.b)">超高校級的風紀委員</button><button type="button" class="bb-btn" data-b="超高校級的遊戲玩家" onclick="setBranch(this.dataset.b)">超高校級的遊戲玩家</button><button type="button" class="bb-btn" data-b="超高校級的飼育委員" onclick="setBranch(this.dataset.b)">超高校級的飼育委員</button><button type="button" class="bb-btn" data-b="超高校級的民俗學者" onclick="setBranch(this.dataset.b)">超高校級的民俗學者</button><button type="button" class="bb-btn" data-b="超高校級的美術家" onclick="setBranch(this.dataset.b)">超高校級的美術家</button><button type="button" class="bb-btn" data-b="超高校級的宇宙飛行員" onclick="setBranch(this.dataset.b)">超高校級的宇宙飛行員</button><button type="button" class="bb-btn" data-b="超高校級的暴走族" onclick="setBranch(this.dataset.b)">超高校級的暴走族</button><button type="button" class="bb-btn" data-b="超高校級的藥劑師" onclick="setBranch(this.dataset.b)">超高校級的藥劑師</button><button type="button" class="bb-btn" data-b="超高校級的昆蟲博士" onclick="setBranch(this.dataset.b)">超高校級的昆蟲博士</button><button type="button" class="bb-btn" data-b="超高校級的偶像" onclick="setBranch(this.dataset.b)">超高校級的偶像</button><button type="button" class="bb-btn" data-b="超高校級的日本舞蹈家" onclick="setBranch(this.dataset.b)">超高校級的日本舞蹈家</button><button type="button" class="bb-btn" data-b="超高校級的經理人" onclick="setBranch(this.dataset.b)">超高校級的經理人</button><button type="button" class="bb-btn" data-b="超高校級的輕音部" onclick="setBranch(this.dataset.b)">超高校級的輕音部</button><button type="button" class="bb-btn" data-b="超高校級的廚師" onclick="setBranch(this.dataset.b)">超高校級的廚師</button><button type="button" class="bb-btn" data-b="超高校級的鋼琴家" onclick="setBranch(this.dataset.b)">超高校級的鋼琴家</button><button type="button" class="bb-btn" data-b="超高校級的Cosplayer" onclick="setBranch(this.dataset.b)">超高校級的Cosplayer</button><button type="button" class="bb-btn" data-b="超高校級的程序員" onclick="setBranch(this.dataset.b)">超高校級的程序員</button><button type="button" class="bb-btn" data-b="超高校級的公主/王子" onclick="setBranch(this.dataset.b)">超高校級的公主/王子</button><button type="button" class="bb-btn" data-b="超高校級的黑道" onclick="setBranch(this.dataset.b)">超高校級的黑道</button><button type="button" class="bb-btn" data-b="超高校級的欺詐師" onclick="setBranch(this.dataset.b)">超高校級的欺詐師</button><button type="button" class="bb-btn" data-b="超高校級的棒球選手" onclick="setBranch(this.dataset.b)">超高校級的棒球選手</button><button type="button" class="bb-btn" data-b="超高校級的機械師" onclick="setBranch(this.dataset.b)">超高校級的機械師</button><button type="button" class="bb-btn" data-b="超高校級的魔術師" onclick="setBranch(this.dataset.b)">超高校級的魔術師</button><button type="button" class="bb-btn" data-b="超高校級的摔跤運動員" onclick="setBranch(this.dataset.b)">超高校級的摔跤運動員</button><button type="button" class="bb-btn" data-b="超高校級的總統" onclick="setBranch(this.dataset.b)">超高校級的總統</button><button type="button" class="bb-btn" data-b="超高校級的劍道家" onclick="setBranch(this.dataset.b)">超高校級的劍道家</button><button type="button" class="bb-btn" data-b="超高校級的偵探" onclick="setBranch(this.dataset.b)">超高校級的偵探</button><button type="button" class="bb-btn" data-b="超高校級的賭徒" onclick="setBranch(this.dataset.b)">超高校級的賭徒</button><button type="button" class="bb-btn" data-b="超高校級的占卜師" onclick="setBranch(this.dataset.b)">超高校級的占卜師</button><button type="button" class="bb-btn" data-b="超高校級的體操選手" onclick="setBranch(this.dataset.b)">超高校級的體操選手</button><button type="button" class="bb-btn" data-b="超高校級的保育委員" onclick="setBranch(this.dataset.b)">超高校級的保育委員</button><button type="button" class="bb-btn" data-b="超高校級的探險家" onclick="setBranch(this.dataset.b)">超高校級的探險家</button><button type="button" class="bb-btn" data-b="超高校級的合氣道家" onclick="setBranch(this.dataset.b)">超高校級的合氣道家</button><button type="button" class="bb-btn" data-b="超高校級的女僕/執事" onclick="setBranch(this.dataset.b)">超高校級的女僕/執事</button><button type="button" class="bb-btn" data-b="超高校級的超分析力" onclick="setBranch(this.dataset.b)">超高校級的超分析力</button><button type="button" class="bb-btn" data-b="超高校級的殺人鬼" onclick="setBranch(this.dataset.b)">超高校級的殺人鬼</button><button type="button" class="bb-btn" data-b="超高校級的暗殺者" onclick="setBranch(this.dataset.b)">超高校級的暗殺者</button><button type="button" class="bb-btn" data-b="超高校級的軍人" onclick="setBranch(this.dataset.b)">超高校級的軍人</button><button type="button" class="bb-btn" data-b="超高校級的格鬥家" onclick="setBranch(this.dataset.b)">超高校級的格鬥家</button><button type="button" class="bb-btn" data-b="超高校級的幸運" onclick="setBranch(this.dataset.b)">超高校級的幸運</button><button type="button" class="bb-btn" data-b="超高校級的希望" onclick="setBranch(this.dataset.b)">超高校級的希望</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
-<section id="s1" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="超高校級的文學少女/少年">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D級才能</span>
@@ -141,7 +157,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的文學少女/少年</div>
 <div class="marks"><span class="mark attr">屬性：智力+2，風度+2，沉着+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="詞彙統集" data-level="D">
+<div class="tb" id="f-2-0" data-trait="詞彙統集" data-level="D">
 <div class="tb-name">詞彙統集<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你的學識技能提升1級，最高提升至5級，此外你獲得學識技能上的所有專業，並且由學識專業提供的專業加值增加3點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="詞彙統集"></div>
@@ -159,13 +175,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的游泳選手</div>
 <div class="marks"><span class="mark attr">屬性：力量+2，耐力+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="水下呼吸" data-level="D">
+<div class="tb" id="f-2-1" data-trait="水下呼吸" data-level="D">
 <div class="tb-name">水下呼吸<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你作爲超高校級的游泳選手，擁有水下呼吸能力。同時獲得等同於基礎移動速度的游泳速度，這在水下視爲機動性完美的飛行能力，並且你免疫水壓影響。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="水下呼吸"></div>
 
 </div>
-<div class="tb" data-trait="運動健將" data-level="D">
+<div class="tb" id="f-2-2" data-trait="運動健將" data-level="D">
 <div class="tb-name">運動健將</div>
 <div class="tb-text"><p>你的基礎移動速度增加改造等級*5米</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="運動健將"></div>
@@ -183,13 +199,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的同人作家</div>
 <div class="marks"><span class="mark attr">屬性：智力+2，沉着+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="宅之技藝" data-level="D">
+<div class="tb" id="f-2-3" data-trait="宅之技藝" data-level="D">
 <div class="tb-name">宅之技藝<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你在進行與閱讀和創作行爲相關的行動時（包括但不限於解讀圖紙，進行文件解讀等，具體由ST裁定），所需的時間降低一半。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="宅之技藝"></div>
 
 </div>
-<div class="tb" data-trait="妄想" data-level="D">
+<div class="tb" id="f-2-4" data-trait="妄想" data-level="D">
 <div class="tb-name">妄想</div>
 <div class="tb-text"><p>你在施展專業包含創造在內的法術時，你在相關檢定上獲得4DP內在加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="妄想"></div>
@@ -207,7 +223,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的平面模特</div>
 <div class="marks"><span class="mark attr">屬性：感知+2，風度+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="超凡魅力" data-level="D">
+<div class="tb" id="f-2-5" data-trait="超凡魅力" data-level="D">
 <div class="tb-name">超凡魅力<span class="rank">四特性</span></div>
 <div class="tb-text"><p>對你初始態度爲“冷淡”以上的單位會對你產生本能的好感，這表現爲其對你的初始態度上升1級，最高提升至“親切”（關於態度，詳見“交際”技能說明），這是一個D級影響心靈的效果，但是你依舊可能因爲交涉不當導致你們成爲敵對狀態。同時你可以在感受、交際和掩飾技能之中選定一項，一旦選定不可更改，之後你在該技能相關檢定上獲得【9加骰】。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="超凡魅力"></div>
@@ -225,13 +241,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的風紀委員</div>
 <div class="marks"><span class="mark attr">屬性：耐力+2，沉着+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="鋼之耐力" data-level="D">
+<div class="tb" id="f-2-6" data-trait="鋼之耐力" data-level="D">
 <div class="tb-name">鋼之耐力<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的意志力上限增加3點，同時在意志檢定上獲得等同於本改造等級*1DP內在加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="鋼之耐力"></div>
 
 </div>
-<div class="tb" data-trait="引人注目的發言力" data-level="D">
+<div class="tb" id="f-2-7" data-trait="引人注目的發言力" data-level="D">
 <div class="tb-name">引人注目的發言力<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你在互動系技能相關檢定上獲得等同於本改造等級*1DP表現加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="引人注目的發言力"></div>
@@ -249,13 +265,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的遊戲玩家</div>
 <div class="marks"><span class="mark attr">屬性：智力+2，操控+2，沉着+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="電腦使用" data-level="D">
+<div class="tb" id="f-2-8" data-trait="電腦使用" data-level="D">
 <div class="tb-name">電腦使用<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的電腦技能提升1級，最高提升至5級；同時你獲得一個電腦技能上的專業，使用該專業時，其專業加值提升至3點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="電腦使用"></div>
 
 </div>
-<div class="tb" data-trait="作弊代碼" data-level="D">
+<div class="tb" id="f-2-9" data-trait="作弊代碼" data-level="D">
 <div class="tb-name">作弊代碼</div>
 <div class="tb-text"><p>你可以如同在遊戲裏看角色數據一樣，在現實裏查看一個目標的信息。</p><p>以一個移動動作選擇你敏感範圍的一個目標，通過一個智力+電腦（電子遊戲）檢定與對方的操控+掩飾（僞裝）檢定進行對抗，若你勝出則可以選擇並得知以下一項信息：</p><p>1.獲知目標某一項指定技能數值，包括該技能上的專業。</p><p>2.獲知目標當前生命值狀況，包括上限和已受到傷害。</p><p>3.獲知目標當前意志值狀況，包括上限和此刻剩餘的意志力。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="作弊代碼"></div>
@@ -273,13 +289,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的飼育委員</div>
 <div class="marks"><span class="mark attr">屬性：決心+2，操控+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="破壞神暗黑四天王" data-level="D">
+<div class="tb" id="f-2-10" data-trait="破壞神暗黑四天王" data-level="D">
 <div class="tb-name">破壞神暗黑四天王<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你現在無法使用造人規則製造人造人，但你可製造的動物夥伴上限提升至4個。同時，你的動物夥伴可以不與你一起進入影片，並且你在動物溝通技能上每有1個附加成功，你所有動物夥伴便能獲得1個專長點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="破壞神暗黑四天王"></div>
 
 </div>
-<div class="tb" data-trait="I·U·F" data-level="D">
+<div class="tb" id="f-2-11" data-trait="I·U·F" data-level="D">
 <div class="tb-name">I·U·F</div>
 <div class="tb-text"><p>你能夠與你的動物夥伴進行心靈溝通，並且可以如同語言相通般進行交流，但這不意味着它們能聽懂人話，也不代表你可以聽懂其同類的語言。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="I·U·F"></div>
@@ -297,7 +313,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的民俗學者</div>
 <div class="marks"><span class="mark attr">屬性：智力+2，感知+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="民俗解析" data-level="D">
+<div class="tb" id="f-2-12" data-trait="民俗解析" data-level="D">
 <div class="tb-name">民俗解析<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你的神祕學技能提升1級，最高提升至5級，此外你獲得神祕學技能上的所有專業，並且獲得廣博知識專長；最後，你免疫D級以下影響心靈的負面效果。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="民俗解析"></div>
@@ -315,13 +331,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的美術家</div>
 <div class="marks"><span class="mark attr">屬性：感知+2，風度+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="神之直覺" data-level="D">
+<div class="tb" id="f-2-13" data-trait="神之直覺" data-level="D">
 <div class="tb-name">神之直覺<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你在感知和風度檢定上獲得等同於本改造等級*1點內在加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="神之直覺"></div>
 
 </div>
-<div class="tb" data-trait="莫名其妙的繪畫" data-level="D">
+<div class="tb" id="f-2-14" data-trait="莫名其妙的繪畫" data-level="D">
 <div class="tb-name">莫名其妙的繪畫<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你必須使用最少一支筆和一張紙才能夠施展本能力，作畫用的紙張可以用1分1000張的價錢從主神空間購買，每1000張紙算作1體積。</p><p>你能夠消耗一張紙來繪製畫作，這需要你花費一個小時進行一次風度+表達-繪畫檢定，你在該次檢定中最多隻能獲得不超過你風度+表達-繪畫技能等級的成功數，隨後你記錄該成功數作爲DC，當你持用該畫作時，若你位於一個目標的敏感範圍內，同時該目標對你擁有視野線，則你可以花費一個整輪動作朝該目標展示本畫作，隨後該目標需要進行一次意志檢定，若該次檢定成功數低於本畫作記錄的DC，則其會受到差值的暈眩點數，該暈眩點數在其每輪行動開始時自動降低2點，這是一個D級影響心靈的效果。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="莫名其妙的繪畫"></div>
@@ -339,13 +355,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的宇宙飛行員</div>
 <div class="marks"><span class="mark attr">屬性：敏捷+2，耐力+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="T1型宇航服" data-level="D">
+<div class="tb" id="f-2-15" data-trait="T1型宇航服" data-level="D">
 <div class="tb-name">T1型宇航服<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得“T1型宇航服”。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="T1型宇航服"></div>
 
 </div>
-<div class="tb" data-trait="航天訓練" data-level="D">
+<div class="tb" id="f-2-16" data-trait="航天訓練" data-level="D">
 <div class="tb-name">航天訓練<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>因爲進行刻苦的航天員訓練的原因，導致你身體各方面都超出常人。這在效果上體現爲你免疫D級以下的暈眩點數和困難環境帶來的影響。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="航天訓練"></div>
@@ -363,7 +379,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的暴走族</div>
 <div class="marks"><span class="mark attr">屬性：敏捷+2，感知+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="男子漢就需要這樣飆車！" data-level="D">
+<div class="tb" id="f-2-17" data-trait="男子漢就需要這樣飆車！" data-level="D">
 <div class="tb-name">男子漢就需要這樣飆車！<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你的駕駛技能提高1級，最高提升至5級。你獲得賽車手專長1~2級，並在駕駛技能上獲得所有專業。最後，在駕駛機械類載具攻擊時，你可以直接用駕駛技能作檢定，並非攻擊技能和駕駛技能取低。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="男子漢就需要這樣飆車！"></div>
@@ -381,13 +397,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的藥劑師</div>
 <div class="marks"><span class="mark attr">屬性：智力+2，沉着+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="單屬性上限突破" data-level="D">
+<div class="tb" id="f-2-18" data-trait="單屬性上限突破" data-level="D">
 <div class="tb-name">單屬性上限突破</div>
 <div class="tb-text"><p>智力+2，沉着+2</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="單屬性上限突破"></div>
 
 </div>
-<div class="tb" data-trait="製藥專家" data-level="D">
+<div class="tb" id="f-2-19" data-trait="製藥專家" data-level="D">
 <div class="tb-name">製藥專家<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你的手藝-製作科技本質藥品與手藝-鍊金術技能提升至1級；同時，你的醫學技能提升1級，最高提升至3級。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="製藥專家"></div>
@@ -405,13 +421,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的昆蟲博士</div>
 <div class="marks"><span class="mark pool">能量池：氣</span><span class="mark attr">屬性：力量+2，感知+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="野性的覺醒" data-level="D">
+<div class="tb" id="f-2-20" data-trait="野性的覺醒" data-level="D">
 <div class="tb-name">野性的覺醒<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你能與所有自然本質的動物和昆蟲對話，同時你的天生武器傷害提升1L。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="野性的覺醒"></div>
 
 </div>
-<div class="tb" data-trait="昆蟲使役" data-level="D">
+<div class="tb" id="f-2-21" data-trait="昆蟲使役" data-level="D">
 <div class="tb-name">昆蟲使役<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每場景一次，你可以透過一個標準動作支付1點意志力來獲得所有位於你敏感範圍內的所有自然本質且智力不超過2的昆蟲的控制權，這是一個等同於本改造等級的影響心靈效果，持續1個場景或該昆蟲離開你敏感範圍爲止（取低計算）。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="昆蟲使役"></div>
@@ -429,13 +445,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的偶像</div>
 <div class="marks"><span class="mark attr">屬性：感知+3，風度+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="美聲" data-level="C">
+<div class="tb" id="f-2-22" data-trait="美聲" data-level="C">
 <div class="tb-name">美聲<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的表達-演奏技能提升1級，最高提升至7級。你的歌唱將不需要介質，這意味着你哪怕是在真空等無法傳遞聲音的地方可以如常施展包含語言成份的能力，但若你受沉默效果影響，則仍然會無法施展包含語言成份的能力。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="美聲"></div>
 
 </div>
-<div class="tb" data-trait="鼓舞" data-level="C">
+<div class="tb" id="f-2-23" data-trait="鼓舞" data-level="C">
 <div class="tb-name">鼓舞</div>
 <div class="tb-text"><p>當你使其他單位（包括你自己在內）在單一一項檢定上（即意志檢定，攻擊檢定等，但不包括全檢定、對抗性檢定等，具體可由ST裁定）獲得士氣加值時，該士氣加值額外提升1點，並且即使該單位能夠免疫影響心靈的效果，對方也可以選擇獲得由你提供的士氣加值影響。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="鼓舞"></div>
@@ -453,7 +469,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的日本舞蹈家</div>
 <div class="marks"><span class="mark attr">屬性：感知+3，風度+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="神樂" data-level="C">
+<div class="tb" id="f-2-24" data-trait="神樂" data-level="C">
 <div class="tb-name">神樂<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你的基礎移動速度增加改造等級*5米，獲得改造等級*3點閃避防禦。你的表達-舞蹈技能提升1級，最高提升至7級。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="神樂"></div>
@@ -471,13 +487,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的經理人</div>
 <div class="marks"><span class="mark attr">屬性：力量+3，耐力+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="指壓按摩" data-level="C">
+<div class="tb" id="f-2-25" data-trait="指壓按摩" data-level="C">
 <div class="tb-name">指壓按摩</div>
 <div class="tb-text"><p>你可以用一個移動動作選定你觸及範圍內的一名友方目標，並選擇其當前承受的一項不良狀態點數，隨後使該不良狀態點數降低等同於本改造等級*2點，這在畫面效果上表現爲你對其進行了一次快速地指壓按摩。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="指壓按摩"></div>
 
 </div>
-<div class="tb" data-trait="活殺自在" data-level="C">
+<div class="tb" id="f-2-26" data-trait="活殺自在" data-level="C">
 <div class="tb-name">活殺自在<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每場景一次，你可以花費一個自由動作將你當前承受的，合計最多不超過本改造等級*4點關鍵抵抗屬性包含生理系屬性在內的不良狀態點數消除，具體消除哪些點數由你決定，並在本場景內的下一次攻擊檢定中獲得等額的增強加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="活殺自在"></div>
@@ -495,13 +511,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的輕音部</div>
 <div class="marks"><span class="mark attr">屬性：決心+3，風度+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="不可思議的噪音" data-level="C">
+<div class="tb" id="f-2-27" data-trait="不可思議的噪音" data-level="C">
 <div class="tb-name">不可思議的噪音<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你施展任何基於語言和聲音的能力時，若該能力需要檢定，你可以選擇承受最多不超過本改造等級*8DP無名減值，每因此承受4DP無名減值，你便能在該次檢定上獲得1個附加成功，同時每以此法獲得1個附加成功，你該次能力便會對受影響單位造成1點精神衝擊傷害。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="不可思議的噪音"></div>
 
 </div>
-<div class="tb" data-trait="喪心病狂的音波" data-level="C">
+<div class="tb" id="f-2-28" data-trait="喪心病狂的音波" data-level="C">
 <div class="tb-name">喪心病狂的音波</div>
 <div class="tb-text"><p>你可以花費一個標準動作並支付2點意志力，隨後使以你爲中心半徑等同於你風度*1米的範圍變爲沉默區域，這是一個C級沉默效果，但你本人不受該效果影響。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="喪心病狂的音波"></div>
@@ -519,7 +535,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的廚師</div>
 <div class="marks"><span class="mark attr">屬性：智力+3，風度+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="嗶藥廚師" data-level="C">
+<div class="tb" id="f-2-29" data-trait="嗶藥廚師" data-level="C">
 <div class="tb-name">嗶藥廚師<span class="rank">三特性</span></div>
 <div class="tb-text"><p>當你製作食物時，你可以同時額外進行一次智力+手藝-廚藝檢定並記錄該次檢定的結果作爲DC。</p><p>隨後，若你將以此法制作的食物保存在肉眼無法看見的位置（如揹包，手錶空間，或是用封閉的容器將其裝在裏面），那麼你可以花費一個標準動作拿出該食物，隨後當前所有能感知到該食物的單位需要進行一次意志檢定，若該次檢定結果低於DC，則其會受到差值可疊加的亢奮點數，這在畫面效果上表現爲你掏出食物時有一道金光自食物上迸射而出，同時根據食物的種類，受影響的目標還會看見龍翔九天，鳳凰振翅等幻象，本能力是一個等同於本改造等級的影響心靈效果。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="嗶藥廚師"></div>
@@ -537,7 +553,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的鋼琴家</div>
 <div class="marks"><span class="mark attr">屬性：風度+3，沉着+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="月光" data-level="C">
+<div class="tb" id="f-2-30" data-trait="月光" data-level="C">
 <div class="tb-name">月光<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你可以花費一個移動動作支付1點意志力啓動本能力，隨後每輪行動開始時都需要以一個移動動作專注維持，否則本能力會立刻結束。本能力持續期間，以你爲中心半徑等同於你風度*10米內的友方目標皆會獲得1點快速醫療，並且在其每輪行動開始時都可以由你選擇其身上一種不良狀態點數並使該點數降低本改造等級*3點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="月光"></div>
@@ -555,7 +571,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的Cosplayer</div>
 <div class="marks"><span class="mark attr">屬性：智力+3，操控+3，沉着+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="萬能COS" data-level="C">
+<div class="tb" id="f-2-31" data-trait="萬能COS" data-level="C">
 <div class="tb-name">萬能COS<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以花費一個標準動作變成你認知範圍內的任何人類的樣子（但不包括衣着、指紋、虹膜等在內），並且只要你曾經聽過對方的聲音，你便能夠如同已擁有微型變聲器一般模仿其聲音，但其體積最大爲你的基礎體積+2點，最小也只能爲你的基礎體積-2點，體積的改變不會帶來任何補正，也不能使你的體積降到1以下。這屬於自然本質的僞裝而非幻象或變形效果，因此看穿幻象類的能力無法看破本能力，本效果持續時間爲永久，變回本來的樣子是一個標準動作。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="萬能COS"></div>
@@ -573,19 +589,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的程序員</div>
 <div class="marks"><span class="mark attr">屬性：智力+3，感知+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="高速演算" data-level="C">
+<div class="tb" id="f-2-32" data-trait="高速演算" data-level="C">
 <div class="tb-name">高速演算<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你在電腦技能相關檢定上獲得【9加骰】，此外當你進行一次“黑客入侵”時，你可以同時進行一次智力+電腦（防火牆）檢定，之後若有任何單位試圖透過你這次“黑客入侵”進行反入侵，則其需要先通過一個DC等同於你該次檢定成功數的智力+電腦（黑客）檢定，若其檢定未通過，則對方無法就你該次“黑客入侵”來對你展開反入侵。你可以立刻知道對方正在對你進行反入侵併以一個整輪動作對其用來反入侵的設備進行一次“黑客入侵”；若對方檢定通過，則可以就你該次“黑客入侵”來對你展開反入侵。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="高速演算"></div>
 
 </div>
-<div class="tb" data-trait="虛擬大腦" data-level="C">
+<div class="tb" id="f-2-33" data-trait="虛擬大腦" data-level="C">
 <div class="tb-name">虛擬大腦</div>
 <div class="tb-text"><p>你的電腦技能提升1級，最高提升至5級。你獲得一臺無形的虛擬計算機，可投射出全息界面進行操作而不用再攜帶常規計算機。此虛擬機實際上就是你的大腦，因此硬件能力取決於你的大腦開發程序。此虛擬機時刻與主神保持無線網絡連接，並可通過特異本質的電磁波與其他科技裝置進行有線或無線連接（可能需要投射出接口界面）。雖然它投射出的窗口及虛擬鍵盤等是無形的，但卻匪夷所思的可被所有者觸碰、點擊或拖動。虛擬機默認只接受你一人的操作。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="虛擬大腦"></div>
 
 </div>
-<div class="tb" data-trait="萬能掃描" data-level="C">
+<div class="tb" id="f-2-34" data-trait="萬能掃描" data-level="C">
 <div class="tb-name">萬能掃描</div>
 <div class="tb-text"><p>你獲得範圍等同於你敏感範圍的盲感。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="萬能掃描"></div>
@@ -603,19 +619,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的公主/王子</div>
 <div class="marks"><span class="mark attr">屬性：智力+3，操控+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="王家氣質" data-level="C">
+<div class="tb" id="f-2-35" data-trait="王家氣質" data-level="C">
 <div class="tb-name">王家氣質</div>
 <div class="tb-text"><p>你在操控相關檢定上獲得1個附加成功。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="王家氣質"></div>
 
 </div>
-<div class="tb" data-trait="王家的斥責" data-level="C">
+<div class="tb" id="f-2-36" data-trait="王家的斥責" data-level="C">
 <div class="tb-name">王家的斥責<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每場景一次，你可以花費一個標準動作針對位於你敏感範圍內的任意名目標進行一次操控+交際（交涉）檢定，受影響的目標以感知+感受（堅定立場）進行對抗，若你勝出，則目標在對你進行互動系技能相關檢定時需要承受該次檢定差值的士氣減值，持續一個場景，這是一個C級影響心靈的效果。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="王家的斥責"></div>
 
 </div>
-<div class="tb" data-trait="王家的演說" data-level="C">
+<div class="tb" id="f-2-37" data-trait="王家的演說" data-level="C">
 <div class="tb-name">王家的演說</div>
 <div class="tb-text"><p>你視作在所有21世紀的地球仍存在並且爲人類所使用的語言專長上擁有3級</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="王家的演說"></div>
@@ -633,13 +649,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的黑道</div>
 <div class="marks"><span class="mark attr">屬性：力量+4，風度+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="暴力的美學" data-level="B">
+<div class="tb" id="f-2-38" data-trait="暴力的美學" data-level="B">
 <div class="tb-name">暴力的美學</div>
 <div class="tb-text"><p>當你投擲先攻時，你可以花費一個反射動作擺出一個你自定的專屬姿勢（比如JOJO立，但這一行爲本身不會帶來任何實際效果），之後你在所有檢定上獲得1個附加成功，持續一個場景。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="暴力的美學"></div>
 
 </div>
-<div class="tb" data-trait="七光" data-level="B">
+<div class="tb" id="f-2-39" data-trait="七光" data-level="B">
 <div class="tb-name">七光<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你在意志檢定上獲得本改造等級*3DP內在加值。若你的近戰攻擊對目標造成傷害，則你可以花費迅捷動作進行一次風度+脅迫（威嚇）檢定，隨後對目標造成等同於該次檢定成功數可疊加的恐懼點數，對方以意志豁免，在畫面效果上，這是你以任意方式（如眼神）對敵人的震懾。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="七光"></div>
@@ -657,13 +673,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的欺詐師</div>
 <div class="marks"><span class="mark attr">屬性：智力+4，操控+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="騙術" data-level="B">
+<div class="tb" id="f-2-40" data-trait="騙術" data-level="B">
 <div class="tb-name">騙術<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你進行唬騙檢定時，只要該次唬騙的難度調整（詳見互動系技能中關於唬騙難易程度的表格）不高於5，同時對方有任意一項屬性低於你的傳奇操控+1點，那麼你該次唬騙檢定直接取滿。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="騙術"></div>
 
 </div>
-<div class="tb" data-trait="無法定義者" data-level="B">
+<div class="tb" id="f-2-41" data-trait="無法定義者" data-level="B">
 <div class="tb-name">無法定義者</div>
 <div class="tb-text"><p>你可以花費一個標準動作隨意改變自己的性別（只是改變外部性徵，不會改變本質），外貌，體態，以及不超過本改造等級一半的體積變化，小數點後省略，這並不會改變角色的屬性。這會讓你完全的變成另外一個目標，從而可以通過DNA，虹膜，指紋等檢測，這是一個B級變形效果，變回原形是一個迅捷動作。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="無法定義者"></div>
@@ -681,19 +697,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的棒球選手</div>
 <div class="marks"><span class="mark attr">屬性：力量+4，感知+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="鋼腕" data-level="B">
+<div class="tb" id="f-2-42" data-trait="鋼腕" data-level="B">
 <div class="tb-name">鋼腕</div>
 <div class="tb-text"><p>你在力量相關檢定上獲得等同於本改造等級*3點內在加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="鋼腕"></div>
 
 </div>
-<div class="tb" data-trait="動態視力" data-level="B">
+<div class="tb" id="f-2-43" data-trait="動態視力" data-level="B">
 <div class="tb-name">動態視力</div>
 <div class="tb-text"><p>你的視距提升一倍，並且能夠忽略8點高速優勢。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="動態視力"></div>
 
 </div>
-<div class="tb" data-trait="彈反" data-level="B">
+<div class="tb" id="f-2-44" data-trait="彈反" data-level="B">
 <div class="tb-name">彈反</div>
 <div class="tb-text"><p>你能夠以力量代替敏捷來決定你的基礎防禦，這意味着如果你沒有其他特殊能力，則你的基礎防禦改爲你的力量與感知取低者。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="彈反"></div>
@@ -711,7 +727,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的機械師</div>
 <div class="marks"><span class="mark attr">屬性：智力+4，感知+2，操控+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="職人的技藝" data-level="B">
+<div class="tb" id="f-2-45" data-trait="職人的技藝" data-level="B">
 <div class="tb-name">職人的技藝<span class="rank">三特性</span></div>
 <div class="tb-text"><p>除製作科技本質藥品與廚藝以外，你手藝技能下所有制作科技系列物品相關子項提升至1級，並在科學技能上獲得所有專業。在研讀圖紙時你的科學視作在原有的數值上額外+3（調整後不超過15），這不會帶來新的附加成功，但是可以滿足研讀的前提。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="職人的技藝"></div>
@@ -729,7 +745,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的魔術師</div>
 <div class="marks"><span class="mark attr">屬性：智力+4，感知+4，沉着+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="魔術咒語" data-level="B">
+<div class="tb" id="f-2-46" data-trait="魔術咒語" data-level="B">
 <div class="tb-name">魔術咒語<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得魔力池，並且你當前持用的物品和擁有的能力皆視爲魔幻本質，同時魔力池上限增加10點，並在神祕學技能相關檢定上獲得12DP內在加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="魔術咒語"></div>
@@ -747,7 +763,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的摔跤運動員</div>
 <div class="marks"><span class="mark attr">屬性：力量+4，耐力+4，決心+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="摔跤能手" data-level="B">
+<div class="tb" id="f-2-47" data-trait="摔跤能手" data-level="B">
 <div class="tb-name">摔跤能手<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每輪一次，當你在擒抱、摔絆或壓制對抗中勝出時（無論是被動的還是主動的），你都會立刻獲得一個標準動作，並且優先執行你這個標準動作的行動。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="摔跤能手"></div>
@@ -765,19 +781,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的總統</div>
 <div class="marks"><span class="mark attr">屬性：智力+4，操控+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="善意的謊言" data-level="B">
+<div class="tb" id="f-2-48" data-trait="善意的謊言" data-level="B">
 <div class="tb-name">善意的謊言</div>
 <div class="tb-text"><p>當你進行互動系技能檢定時，受影響單位對你的態度視作比原本要高2級，這會影響你該次檢定的DC。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="善意的謊言"></div>
 
 </div>
-<div class="tb" data-trait="虛晃一招" data-level="B">
+<div class="tb" id="f-2-49" data-trait="虛晃一招" data-level="B">
 <div class="tb-name">虛晃一招</div>
 <div class="tb-text"><p>當你進行一次攻擊時，你可以花費一個移動動作進行一次唬騙檢定，受到攻擊的目標需要以察言觀色檢定進行對抗，若你勝出，則你該次攻擊會使目標陷入等同於本改造等級的措手不及效果中。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="虛晃一招"></div>
 
 </div>
-<div class="tb" data-trait="蠱惑鬼才" data-level="B">
+<div class="tb" id="f-2-50" data-trait="蠱惑鬼才" data-level="B">
 <div class="tb-name">蠱惑鬼才</div>
 <div class="tb-text"><p>你可以花費一個標準動作選擇一名位於你敏感範圍內的單位，隨後你進行一次操控+掩飾（唬騙）檢定，對方以意志檢定對抗，若你勝出則對該目標造成差值可疊加的魅惑點數，並且使對方對你的態度提升1級。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="蠱惑鬼才"></div>
@@ -795,13 +811,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的劍道家</div>
 <div class="marks"><span class="mark attr">屬性：敏捷+4，感知+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="劍心通明" data-level="B">
+<div class="tb" id="f-2-51" data-trait="劍心通明" data-level="B">
 <div class="tb-name">劍心通明</div>
 <div class="tb-text"><p>你免疫等同於本改造等級-1級的措手不及效果。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="劍心通明"></div>
 
 </div>
-<div class="tb" data-trait="紫電一閃" data-level="B">
+<div class="tb" id="f-2-52" data-trait="紫電一閃" data-level="B">
 <div class="tb-name">紫電一閃<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以花費移動動作進行一次瞬間移動，但距離最多等同於你的基礎移動速度。你能夠以敏捷代替力量作爲關鍵屬性進行近戰白刃攻擊檢定和計算傷害上限。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="紫電一閃"></div>
@@ -819,13 +835,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的偵探</div>
 <div class="marks"><span class="mark attr">屬性：智力+4，沉着+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="死神的腳步聲" data-level="B">
+<div class="tb" id="f-2-53" data-trait="死神的腳步聲" data-level="B">
 <div class="tb-name">死神的腳步聲<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你免疫多次攻擊減值和相當於你改造等級的措手不及效果；此外你獲得盲感，範圍等同你的敏感範圍。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="死神的腳步聲"></div>
 
 </div>
-<div class="tb" data-trait="霧切流防身術" data-level="B">
+<div class="tb" id="f-2-54" data-trait="霧切流防身術" data-level="B">
 <div class="tb-name">霧切流防身術</div>
 <div class="tb-text"><p>當你需要進行關鍵屬性爲力量的對抗性檢定時，你能夠以智力代替力量進行該次檢定。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="霧切流防身術"></div>
@@ -843,13 +859,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的賭徒</div>
 <div class="marks"><span class="mark attr">屬性：敏捷+4，智力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="賭場精英" data-level="B">
+<div class="tb" id="f-2-55" data-trait="賭場精英" data-level="B">
 <div class="tb-name">賭場精英<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你在劇情中進行賭博時，只要該次賭博沒有受到高於本改造等級的能力影響，那麼你必然會以合理的方式勝出。當你使用體積2以下且分類爲【紙牌】或【骰子】的物品進行投擲攻擊時，該物品的武器傷害在8L與其原本的武器傷害之間取高計算，並且你能夠以敏捷代替力量計算該次攻擊的傷害上限。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="賭場精英"></div>
 
 </div>
-<div class="tb" data-trait="恐怖的集中力" data-level="B">
+<div class="tb" id="f-2-56" data-trait="恐怖的集中力" data-level="B">
 <div class="tb-name">恐怖的集中力</div>
 <div class="tb-text"><p>你獲得範圍等同於你敏感範圍的B級特異本質偵測能力。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="恐怖的集中力"></div>
@@ -867,13 +883,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的占卜師</div>
 <div class="marks"><span class="mark attr">屬性：感知+4，操控+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="水晶球占卜" data-level="B">
+<div class="tb" id="f-2-57" data-trait="水晶球占卜" data-level="B">
 <div class="tb-name">水晶球占卜</div>
 <div class="tb-text"><p>你可以花費一個標準動作使以你爲中心半徑等同於你操控*10米範圍內的友方目標免疫B級以下的措手不及效果影響，持續時間爲你的感知值*1輪，這在畫面效果上表現爲你進行了一次快速的水晶球占卜預示未來。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="水晶球占卜"></div>
 
 </div>
-<div class="tb" data-trait="神機妙算" data-level="B">
+<div class="tb" id="f-2-58" data-trait="神機妙算" data-level="B">
 <div class="tb-name">神機妙算<span class="rank">三特性</span></div>
 <div class="tb-text"><p>每天傳奇操控*1次，當你敏感範圍內任意一名單位進行任意檢定時，你可以花費一個反射動作，然後投擲一個D10骰子，若結果爲3以下，則你可以使其該次檢定中不超過你操控值一半的骰子從失敗轉化爲成功，又或者將其從成功轉化爲失敗，這是一個A級因果律效果，在畫面效果上表現爲你在對方進行該次行動之前便占卜出了結果。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="神機妙算"></div>
@@ -891,7 +907,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的體操選手</div>
 <div class="marks"><span class="mark attr">屬性：力量+4，敏捷+4，耐力+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="強健體質" data-level="B">
+<div class="tb" id="f-2-59" data-trait="強健體質" data-level="B">
 <div class="tb-name">強健體質<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你可以選擇自己已擁有的一項快速醫療或再生能力並使其增加1點，一旦選定不可更改；同時，你免疫不超過本改造等級的毒素和疾病效果。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="強健體質"></div>
@@ -909,13 +925,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的保育委員</div>
 <div class="marks"><span class="mark attr">屬性：智力+4，決心+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="職業醫生" data-level="B">
+<div class="tb" id="f-2-60" data-trait="職業醫生" data-level="B">
 <div class="tb-name">職業醫生</div>
 <div class="tb-text"><p>你的醫學檢定現在可以對非正常生物進行治療，並且你需要在近戰肉搏攻擊與近戰白刃攻擊中選定一項，選定後不可更改，之後當你進行選定近戰攻擊方式時，可以將醫學技能直接加入該次檢定中計算DP，並且增加等同於醫學技能等級的傷害上限。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="職業醫生"></div>
 
 </div>
-<div class="tb" data-trait="靜感按摩" data-level="B">
+<div class="tb" id="f-2-61" data-trait="靜感按摩" data-level="B">
 <div class="tb-name">靜感按摩<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以花費一個迅捷動作選定一名位於你觸及範圍內的單位，之後你進行一次智力+醫學（治療）檢定，你在該次檢定中1點成功數可以治療該單位1點衝擊傷害，每3點成功數可以治療1點嚴重傷害，每9點成功數可以治療1點惡性傷害或消除目標任意4點不良狀態點數。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="靜感按摩"></div>
@@ -933,7 +949,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的探險家</div>
 <div class="marks"><span class="mark attr">屬性：耐力+4，感知+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="生存力" data-level="B">
+<div class="tb" id="f-2-62" data-trait="生存力" data-level="B">
 <div class="tb-name">生存力<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你免疫環境對你造成的負面影響，並且你獲得顫動感知能力，當你接觸某個平面時可以直接發現位於自己敏感範圍內且與該平面相連的由非超自然能力構成的密室、暗門、夾層或類似的存在。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="生存力"></div>
@@ -951,13 +967,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的合氣道家</div>
 <div class="marks"><span class="mark attr">屬性：敏捷+4，耐力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="合氣柔術" data-level="B">
+<div class="tb" id="f-2-63" data-trait="合氣柔術" data-level="B">
 <div class="tb-name">合氣柔術<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以使用敏捷代替力量作爲關鍵屬性進行近戰肉搏攻擊檢定和計算傷害上限，同時天生武器傷害提升4點，並且可以造成嚴重傷害。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="合氣柔術"></div>
 
 </div>
-<div class="tb" data-trait="圓轉之理" data-level="B">
+<div class="tb" id="f-2-64" data-trait="圓轉之理" data-level="B">
 <div class="tb-name">圓轉之理</div>
 <div class="tb-text"><p>你可以花費一個全回合動作啓動本能力，之後你每輪行動開始時都需要花費一個全回合動作來專注維持本能力，否則本能力會立刻結束。</p><p>本能力持續期間，每輪傳奇敏捷*1次，你可以對在本輪進入你觸及範圍的單位進行一次近戰肉搏攻擊，該次攻擊無法攀附任何能力，若該次攻擊成功造成傷害，則還可以額外將對方朝任意方向（具體哪個方向由你選擇）擊退等同於傷害值的米數，這無需動作。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="圓轉之理"></div>
@@ -975,7 +991,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的女僕/執事</div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="完美瀟灑的女僕/執事" data-level="B">
+<div class="tb" id="f-2-65" data-trait="完美瀟灑的女僕/執事" data-level="B">
 <div class="tb-name">完美瀟灑的女僕/執事<span class="rank">五特性</span></div>
 <div class="tb-text"><p>你獲得所有技能的全部專業。</p><p>另外，你獲得一件女僕裝/執事服（具體是哪件由你自己選擇），這是一件概念武裝，在判定時同時視爲輕甲和重甲，視何者對穿着者更有利，只要穿着這件概念武裝，不管你遭遇任何情況都能保持外表乾淨清爽整齊，該武裝擁有等同於本改造等級*6點盔甲防禦和【防彈】【防能量武器】【神兵】【認主】特性，同時還會爲你提供等同於你傳奇風度*1點傷害忽略能力。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="完美瀟灑的女僕/執事"></div>
@@ -993,7 +1009,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的超分析力</div>
 <div class="marks"><span class="mark attr">屬性：智力+6，決心+6，沉着+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="萬能分析" data-level="A">
+<div class="tb" id="f-2-66" data-trait="萬能分析" data-level="A">
 <div class="tb-name">萬能分析<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以自動得知位於你敏感範圍內，同時你能夠對其精確定位的物體的所有信息，這意味着你可以看見生物的人物卡，也可以得知對應物品的所有作用與使用方式。你可以隨時遵循自學能力規則學習通過本能力得知的技藝，你可以直接自創該技藝最低等級的能力，該技藝必須是能在主神空間進行兌換的能力，若其處於稱號，血統，改造或者類似的體系下，則你依然需要遵循該體系的前提。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="萬能分析"></div>
@@ -1011,13 +1027,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的殺人鬼</div>
 <div class="marks"><span class="mark attr">屬性：力量+12</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="單屬性上限突破" data-level="A">
+<div class="tb" id="f-2-67" data-trait="單屬性上限突破" data-level="A">
 <div class="tb-name">單屬性上限突破</div>
 <div class="tb-text"><p>力量+12</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="單屬性上限突破"></div>
 
 </div>
-<div class="tb" data-trait="獄血狂鬼" data-level="A">
+<div class="tb" id="f-2-68" data-trait="獄血狂鬼" data-level="A">
 <div class="tb-name">獄血狂鬼<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你免疫A級等級以下的疲乏點數。此外，你能夠花費10分鐘來將你擁有的一把白刃武器改造爲“殺人剪”，“殺人剪”擁有獲得【輕投擲武器】和【回力】特性，若該武器的體積高於1點，則會使武器的體積降低至1點，武器的體積每因此降低1點，其武器傷害便會降低1點，你同一時間只能擁有10把“殺人剪”。</p><p>當你使用“殺人剪”進行攻擊時，若目標正處於被壓制的狀態，則你該次攻擊視爲致命一擊。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="獄血狂鬼"></div>
@@ -1035,13 +1051,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的暗殺者</div>
 <div class="marks"><span class="mark attr">屬性：敏捷+6，感知+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="殺人訓練" data-level="A">
+<div class="tb" id="f-2-69" data-trait="殺人訓練" data-level="A">
 <div class="tb-name">殺人訓練</div>
 <div class="tb-text"><p>你免疫A級以下影響心靈的效果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="殺人訓練"></div>
 
 </div>
-<div class="tb" data-trait="極致一擊" data-level="A">
+<div class="tb" id="f-2-70" data-trait="極致一擊" data-level="A">
 <div class="tb-name">極致一擊<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每場景一次，當你進行近戰攻擊時，若成功造成傷害，且目標無法定位你，則目標需要通過一個DC爲你該次攻擊造成傷害的強韌檢定，若其檢定未通過則立刻死亡，這是一個A級即死效果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="極致一擊"></div>
@@ -1059,19 +1075,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的軍人</div>
 <div class="marks"><span class="mark attr">屬性：力量+6，敏捷+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="武器專家" data-level="A">
+<div class="tb" id="f-2-71" data-trait="武器專家" data-level="A">
 <div class="tb-name">武器專家</div>
 <div class="tb-text"><p>你在白刃、肉搏、槍械與弓箭技能相關檢定中，可以任意使用這四項技能互相代替對方進行檢定，並且所有關鍵詞都會一併取締（包括但不限於射程，持續時間，傷害上限等），你可以無視技能與專業的前提要求來兌換並使用基於這四項技能之一所使用的技藝，但是若該技藝處於稱號，血統，改造或者類似的體系下，則依然需要遵循該體系的前提。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="武器專家"></div>
 
 </div>
-<div class="tb" data-trait="超凡肉體" data-level="A">
+<div class="tb" id="f-2-72" data-trait="超凡肉體" data-level="A">
 <div class="tb-name">超凡肉體<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你肉體獲得3點傷害抵消能力和【防彈】【防能量武器】特性，同時你免疫墜落傷害和特定部位攻擊。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="超凡肉體"></div>
 
 </div>
-<div class="tb" data-trait="限制解放" data-level="A">
+<div class="tb" id="f-2-73" data-trait="限制解放" data-level="A">
 <div class="tb-name">限制解放</div>
 <div class="tb-text"><p>每場景一次，你可以花費一個移動動作，隨後將本改造（包括D-S級的改造在內）提供的敏捷或力量屬性減少任意點，若你減少的是敏捷值，則你的力量增加等額的數值；若減少的是力量值，則你的敏捷值增加等額的數值，以此法增加的加值皆爲內在加值，該效果持續一個場景，主動結束本效果是一個反射動作。</p><p>在本效果結束後，你在所有生理系屬性相關檢定上失去X*2個成功數，持續24小時，該負面效果可無限疊加。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="限制解放"></div>
@@ -1089,13 +1105,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的格鬥家</div>
 <div class="marks"><span class="mark attr">屬性：力量+16，敏捷+5，耐力+8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="單屬性上限突破" data-level="S">
+<div class="tb" id="f-2-74" data-trait="單屬性上限突破" data-level="S">
 <div class="tb-name">單屬性上限突破</div>
 <div class="tb-text"><p>力量+16，敏捷+5，耐力+8</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="單屬性上限突破"></div>
 
 </div>
-<div class="tb" data-trait="明鏡止水" data-level="S">
+<div class="tb" id="f-2-75" data-trait="明鏡止水" data-level="S">
 <div class="tb-name">明鏡止水</div>
 <div class="tb-text"><p>你免疫突襲，並且可以無視任何單位的規避動作帶來的效果（如以反射動作移出你的攻擊範圍），這在畫面上表現爲你早已預料到對方的行動並提前作出變招。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="明鏡止水"></div>
@@ -1113,13 +1129,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的幸運</div>
 <div class="marks"><span class="mark attr">屬性：風度+16，沉着+8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="單屬性上限突破" data-level="S">
+<div class="tb" id="f-2-76" data-trait="單屬性上限突破" data-level="S">
 <div class="tb-name">單屬性上限突破</div>
 <div class="tb-text"><p>風度+16，沉着+8</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="單屬性上限突破"></div>
 
 </div>
-<div class="tb" data-trait="幸運化身" data-level="S">
+<div class="tb" id="f-2-77" data-trait="幸運化身" data-level="S">
 <div class="tb-name">幸運化身<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>位於以你爲中心半徑等同於你風度值*10米範圍內的友方目標在所有檢定和防禦上獲得等同於你風度值一半的幸運加值。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="幸運化身"></div>
@@ -1137,7 +1153,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超高校級的希望</div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="世界之子" data-level="SS">
+<div class="tb" id="f-2-78" data-trait="世界之子" data-level="SS">
 <div class="tb-name">世界之子<span class="rank">八特性</span></div>
 <div class="tb-text"><p>你獲得規則書內所有能力，並且不會因光暗衝突、能量池衝突或類似的原因爆體身亡。</p></div>
 <div class="tb-choice" data-choice-level="SS" data-trait="世界之子"></div>

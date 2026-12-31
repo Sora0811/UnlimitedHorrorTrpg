@@ -123,32 +123,48 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>亞馬遜</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：魔力</span><span class="mark tree">技能樹：開啓亞馬遜D級技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="內視" data-level="D">
+<div class="tb" id="f-1-0" data-trait="內視" data-level="D">
 <div class="tb-name">內視<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得黑暗視覺，並且當你進行攻擊時，你可以無視目標3點基礎防禦。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="內視"></div>
 
 </div>
-<div class="tb" data-trait="逃避" data-level="D">
+<div class="tb" id="f-1-1" data-trait="逃避" data-level="D">
 <div class="tb-name">逃避</div>
 <div class="tb-text"><p>若你本輪移動了相當於你基礎移動速度一半的距離，則你的基礎防禦提升4點，持續1輪。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="逃避"></div>
 
 </div>
-<div class="tb" data-trait="刺入" data-level="D">
+<div class="tb" id="f-1-2" data-trait="刺入" data-level="D">
 <div class="tb-name">刺入</div>
 <div class="tb-text"><p>當你進行攻擊時，目標相當於你稱號等級/點防禦附加成功無法使用，但是這並不代表該目標消耗這些防禦附加成功。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="刺入"></div>
@@ -162,13 +178,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓亞馬遜C級技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="穿透" data-level="C">
+<div class="tb" id="f-1-3" data-trait="穿透" data-level="C">
 <div class="tb-name">穿透<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>：當你使用弓箭或弩進行遠程攻擊，或使用具備【長柄武器】特性的武器進行攻擊時，該次攻擊獲得【貫穿】特性，若已具備【貫穿】特性，則改爲獲得2個附加成功。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="穿透"></div>
 
 </div>
-<div class="tb" data-trait="致命打擊" data-level="C">
+<div class="tb" id="f-1-4" data-trait="致命打擊" data-level="C">
 <div class="tb-name">致命打擊<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你使用弓箭或弩進行遠程攻擊，或使用具備【長柄武器】特性的武器進行攻擊時，若該次攻擊成功造成傷害，則你可以進行一次1D10檢定，若結果爲10，則本次傷害在計算目標的傷害減免等能力後，傷害翻倍，這個檢定不是機運檢定，也無法被重投或任何其他能力影響。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="致命打擊"></div>
@@ -181,58 +197,58 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>魔法箭<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點魔力</span><span><b>射程</b>射擊射程</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>射出一束魔力束，對目標造成額外傷害，不會消耗箭矢。</p><div class="effect"><p>進行遠程攻擊檢定；不消耗箭矢或弩矢，仍須使用弓箭或弩；本次+4DP招式、+2附加成功；命中後額外造成稱號等級*2點純能量嚴重傷害。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>火焰箭<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點魔力</span><span><b>射程</b>射擊射程</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>在箭矢或者弩矢上附加了魔法火焰，打擊時增加了火焰的傷害。</p><div class="effect"><p>以弓箭或弩進行遠程攻擊，可將傷害轉為火焰；命中後額外造成稱號等級*2點火焰嚴重傷害。</p></div>
 <p class="snote">研發：11XP 爆裂箭；12XP 祭奠箭</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>寒冰箭<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點魔力</span><span><b>射程</b>射擊射程</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>傳奇決心與傳奇沉着之和/輪</span></div>
 <p>在箭矢或者弩矢上附加了冰凍傷害和減速效果。</p><div class="effect"><p>以弓箭或弩進行遠程攻擊，可將傷害轉為寒冰；成功造成傷害則造成傷害值一半的凍結點數，不可疊加，強韌豁免。</p></div>
 <p class="snote">研發：12XP 極凍箭；12XP 凍結箭</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>內導箭<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>射擊射程</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>自動追蹤目標，一定命中。</p><div class="effect"><p>使用弓箭或弩進行遠程射擊攻擊，本次獲得【自動制導】與【追蹤】特性。</p></div>
 <p class="snote">增幅：花費1點意志力可無需動作，包含在其他弓箭攻擊中</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>多重箭<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>X點魔力</span><span><b>射程</b>射擊射程</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>一支分成多支射出的魔法般的箭矢或者弩矢。</p><div class="effect"><p>使用弓箭或弩進行遠程射擊，可同時攻擊相當於弓箭技能等級/個目標，不可對同一目標多次攻擊，也不可被範圍傷害多次波及。</p></div>
 <p class="snote">X為目標數；增幅：1意志可無需動作</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>戮刺<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點魔力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>用標槍和長矛類武器多次連續攻擊敵人。</p><div class="effect"><p>須用【長柄武器】；進行近戰攻擊，最多降低X點傷害上限，每降低1點獲得3DP增強；X=(傳奇力量+傳奇敏捷+稱號等級)*2。</p></div>
 <p class="snote">研發：9XP 刺爆</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>擊退<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>同時攻擊所有的附近目標。</p><div class="effect"><p>須用【長柄武器】；對觸及範圍內所有選擇的目標分別發動一次近戰攻擊。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-7" data-branch="">
 <h4>威力一擊<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點魔力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>使用標槍或者長矛武器時附加雷電傷害。</p><div class="effect"><p>須用【長柄武器】；近戰攻擊可將傷害轉為雷電；命中後額外造成稱號等級*2點雷電嚴重傷害。</p></div>
 <p class="snote">研發：11XP 充能一擊；11XP 閃電攻擊</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-8" data-branch="">
 <h4>閃電球<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點魔力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>擲出的標槍變爲閃電球。</p><div class="effect"><p>被動：持有【長柄武器】武器獲得【重投擲武器】。主動：須用【長柄武器】；投擲攻擊可將傷害轉為雷電，命中後額外造成稱號等級/點雷電嚴重傷害。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-9" data-branch="">
 <h4>毒槍<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點魔力</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>神祕學等級/輪</span></div>
 <p>標槍會魔法般地留下毒氣雲霧。</p><div class="effect"><p>須用【長柄武器】；近戰攻擊後，以目標為中心半徑20米毒雲，自己不受影響；雲內目標每輪開始受稱號等級*3點嚴重傷害（D級毒素）。</p></div>
@@ -241,12 +257,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-10" data-branch="">
 <h4>誘餌<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>傳奇決心與傳奇沉着之和/輪</span></div>
 <div class="effect"><p>召喚分身：分身擁有本體能力，由你控制，召喚時狀態同本體（只算惡性部分）；消耗共用本體能量池與次數，分身無法使用消耗品、主動消耗動作技能、主神手錶；分身只有一條惡性槽，造成/承受皆按惡性，傷害不造成實質影響；分身消失時其持續能力結束。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-11" data-branch="">
 <h4>慢速箭<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點魔力</span><span><b>射程</b>射擊射程</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>傳奇決心與傳奇沉着之和/輪</span></div>
 <p>使附近對手高亮，並降低他們射擊攻擊速度。</p><div class="effect"><p>以弓箭或弩遠程射擊，命中後不造成傷害；目標持續高亮、隱形也可被模糊定位；其遠程攻擊所需動作提升1級（迅捷→移動→標準→整輪），整輪動作不受影響。</p></div>

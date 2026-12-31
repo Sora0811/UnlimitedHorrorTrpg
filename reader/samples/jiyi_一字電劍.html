@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>一字電劍</h1>
@@ -134,7 +150,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>一字電劍<span class="price">D+500</span></h4>
 <p>習得此劍招後，你能以敏捷代替力量進行白刃檢定。</p><p>你能在使用虛招的同時對敵人造成目眩和恐懼點數，每勝出 2 點成功數可以造成 1 點目眩和恐懼。</p><p>但在下一次的攻擊上你將承受 2dp 的減值。</p><div class="effect"><p>特殊：由一字電劍造成的異常狀態屬於幻象類別，且不僅僅是目眩，就連虛招造成的恐懼也對瞎子無用。</p><p>特殊：白刃等級在 5 以下的低手對於此劍法會高看一眼，由此見過此劍法後，使用者可以在對其交涉、脅迫上獲得 1dp 表現加值。</p><p>而白刃等級在 5 以上的高手會對這華而不實的劍法感到鄙夷，使用者在對其交涉、脅迫上受到 1dp 表現減值。</p><p>白刃等級正好爲 5 則不會受加值、減值影響。此外若在學識上擁有專業―武學知識，可以在這個判定中將學識視爲白刃。</p><p>若目標的白刃技能低於你，對抗你的虛招檢定時受到差值的減值。</p></div>
 </article>

@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>斯巴達</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">斯巴達戰士</span>
@@ -137,13 +153,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +2 ，耐力 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="天然完美" data-level="D">
+<div class="tb" id="f-1-0" data-trait="天然完美" data-level="D">
 <div class="tb-name">天然完美<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>不夠健康或強壯的斯巴達人連母親的面都見不到就會被送往棄嬰場，能夠活下來的斯巴達人都具備了最優秀的戰士所需要的素質。如果你在購買血統前力量和耐力還不足 5 ，那麼先提升 1 點再計算血統的加值，如果已經達到 5 ，則在該屬性相關檢定時獲得 2DP 內在加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="天然完美"></div>
 
 </div>
-<div class="tb" data-trait="斯巴達式訓練" data-level="D">
+<div class="tb" id="f-1-1" data-trait="斯巴達式訓練" data-level="D">
 <div class="tb-name">斯巴達式訓練<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>斯巴達人無論男女，從 7 歲起開始接受紀律嚴明而殘酷的軍事訓練。爲了磨練意志和體質，他們在每個節日都要被鞭打一次，不許求饒，不許喊叫。僅僅是接受 12 歲程度的斯巴達式訓練便足以獲得質的飛躍。你在肉搏，白刃，求生，運動技能上選擇一項提升 1 級（上限是 4 ），你的肉身獲得 3 點天生防禦。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="斯巴達式訓練"></div>
@@ -159,7 +175,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +3 ，耐力 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="斯巴達式訓練" data-level="C">
+<div class="tb" id="f-1-2" data-trait="斯巴達式訓練" data-level="C">
 <div class="tb-name">斯巴達式訓練<span class="rank">提升三特性</span></div>
 <div class="tb-text"><p>從 12 歲開始，他們不許穿鞋，無論冬夏只穿一件外衣，他們只睡草編的席子，不許用刀，手拔長草親自編成，他們沒有食物，只能在野外求生，面對生死難料的殘忍戰爭，他們高舉手中的盾牌。“要麼拿着回來，要麼躺上回來。”這句誓言正是他們藐視死亡，無所畏懼的真實寫照。</p><p>你在肉搏，白刃，運動，求生四項技能上選擇一項提升 1 級（上限是 7 ）。當你沒有任何來源的盔甲加值且未使用盔甲位時，你獲得相當於你耐力值的天生防禦，但最多不超過你的求生技能等級，並獲得相當於傳奇耐力的防禦附加成功，最多不超過在求生技能上擁有的附加成功數。這個效果和 D 級效果疊加，並且你的肉身得到【防彈】特性，當血統等級達到 A 時再獲得【防能量武器】特性。除此之外，你的“死硬”與“鋼鐵意志”專長各提升一級。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="斯巴達式訓練"></div>
@@ -175,13 +191,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +4 ，耐力 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="奎託斯的戰爭祝福" data-level="B">
+<div class="tb" id="f-1-3" data-trait="奎託斯的戰爭祝福" data-level="B">
 <div class="tb-name">奎託斯的戰爭祝福<span class="rank">三特性</span></div>
 <div class="tb-text"><p>戰神奎託斯偏愛和庇護斯巴達人，並不是因爲他出身於斯巴達，而是因爲斯巴達人屬於戰神！也只有立於斯巴達人頂點的雙王纔有資格接受屬於奎託斯的神力祝福。從此以後，無論你手中所握的武器爲何，只要使用它是基於力量的攻擊檢定，那麼你在使用它時進行攻擊時的攻擊檢定獲得相當於求生技能附加成功數的附加成功，並根據武器類型獲得以下增益（若滿足多個條件，則在對應用法上都可以獲得加成）：</p><p>近戰武器：你持握的武器體積視爲提升相當於你傳奇力量的數值，並且獲得【威猛】【眩暈】【擊飛】。</p><p>投擲武器：在進行投擲攻擊時，本次攻擊獲得【貫穿】以及【高速 5 】，並且基礎投擲距離額外提升相當於你力量值的數值。</p><p>盾牌：無須你的意志就會自動爲你進行格擋，無須動作，也無論你是否意識到攻擊，盾牌的體積在計算其格擋加值的時候獲得提升，相當於你的傳奇力量。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="奎託斯的戰爭祝福"></div>
 
 </div>
-<div class="tb" data-trait="奎託斯的死亡復仇" data-level="B">
+<div class="tb" id="f-1-4" data-trait="奎託斯的死亡復仇" data-level="B">
 <div class="tb-name">奎託斯的死亡復仇</div>
 <div class="tb-text"><p>很多人以爲神沒有感情，但奎託斯正是爲了復仇而成爲神，他要向那些奪走他所愛的人和他想保護的人的神復仇。只要你還有想保護的人，只要你還有所愛的人，你就可以用你的靈魂呼喚奎託斯爲你復仇。當你死亡時，你可以選擇放棄以任何手段復活，將自己的靈魂獻給奎託斯爲代價，召喚奎託斯的神力憤怒，在你死亡的位置放出拂曉之光，如同一個升起的太陽。這是一個半徑三公里的如同核爆般的效果，它造成 40 點範圍純能量嚴重傷害，離開爆炸中心每 100 米範圍傷害減少 1 點，無豁免，與一般的範圍傷害不同，這個範圍傷害是你靈魂感知的延伸，你可以選擇對哪些生物和物體造成傷害。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="奎託斯的死亡復仇"></div>
@@ -197,13 +213,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +6 ，耐力 +6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="奎託斯的戰爭祝福" data-level="A">
+<div class="tb" id="f-1-5" data-trait="奎託斯的戰爭祝福" data-level="A">
 <div class="tb-name">奎託斯的戰爭祝福<span class="rank">三特性</span></div>
 <div class="tb-text"><p>奎託斯可以從戰爭與殺戮中獲取力量，你也同樣可以。</p><p>每當你親手殺死一個當前力量比你更高的生物時，你的力量就會永久獲得1點內在加值，並且所有你手持的武器的【破甲】與【破魔】永久提升 1 點。</p><p>每當你親手殺死一個當前耐力比你更高的生物時，你的耐力就會永久獲得 1 點內在加值，並且將相當於你傳奇耐力的生命直接恢復爲完好。</p><p>每當你親手殺死一個當前意志總值比你更高的生物時，你的意志總值就會永久成長 1 點，併爲你恢復相當於你傳奇力量與傳奇耐力之和的意志力。</p><p>這些效果可以疊加，每場恐怖片結束時失去這些加成，若該目標符合多個條件，你可以同時獲得提升。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="奎託斯的戰爭祝福"></div>
 
 </div>
-<div class="tb" data-trait="這就是斯巴達！" data-level="A">
+<div class="tb" id="f-1-6" data-trait="這就是斯巴達！" data-level="A">
 <div class="tb-name">這就是斯巴達！</div>
 <div class="tb-text"><p>身爲斯巴達之王，你代表了整個斯巴達的意志，你代表了整個斯巴達實力的顛峯。身爲王，你決不後退。身爲王，你永不投降！</p><p>你在進行對抗範圍傷害和影響心靈的豁免檢定時，獲得相當於你耐力值一半的內在加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="這就是斯巴達！"></div>
@@ -219,13 +235,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +12 ，耐力 +12</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="雙屬性上限突破" data-level="S">
+<div class="tb" id="f-1-7" data-trait="雙屬性上限突破" data-level="S">
 <div class="tb-name">雙屬性上限突破<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>雙屬性上限突破</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="雙屬性上限突破"></div>
 
 </div>
-<div class="tb" data-trait="戰神！" data-level="S">
+<div class="tb" id="f-1-8" data-trait="戰神！" data-level="S">
 <div class="tb-name">戰神！<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>以一個標準動作，大聲喊出一個口號，你可以呼喚奎託斯的力量化身爲戰神，這是一個變身效果，持續一場景。</p><p>你的體積增加 5 點，這會如常改變你的屬性，同時你身上的所有裝備都同步放大並正常生效，並且在此形態下你獲得 6 點力量和 6 點耐力，這是內在加值，和斯巴達血統的內在加值疊加。並且你獲得 5 點全傷害吸收。</p><p>此外，在此狀態下，如果一個效果可以不損害你的生命值直接令你死亡，你不會死去，作爲代替，你的生命槽立刻被惡性傷害填滿。</p><p>此外，即使你的生命值被惡性傷害填滿，你可以將意志值作爲第二條生命值繼續如常戰鬥，如果第二條生命值也被惡性傷害填滿或戰鬥結束時你所受的總傷害數仍然填滿了你的第一條生命值，你會正常死去。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="戰神！"></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">瞳術</div>
 <h1>六道輪迴眼</h1>
@@ -130,25 +146,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>描述：紅色的右眼內宿有從死後世界得來的被稱爲六道輪迴的特殊能力，能力是指擁有了前世的記憶，所以前世的戰鬥能力也在體內保留。在使用相應的能力時右眼中的數字會隨之變幻。</p></div>
 </header>
 <nav class="toc"><a href="#s0">稱號等級</a> <a href="#s2">附屬</a></nav>
-<section id="s0" id="sec-3256780172167902029" class="block"><h2>稱號等級</h2><div class="levels">
+<section id="s0" id="sec-2099227901780686046" class="block"><h2>稱號等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="地獄道" data-level="D">
+<div class="tb" id="f-1-0" data-trait="地獄道" data-level="D">
 <div class="tb-name">地獄道</div>
 <div class="tb-text"><p>兌換本瞳術後，你的右眼眼珠會轉變爲赤紅色，當你施展地獄道的能力時，你右眼中會出現數字一。</p><p>你花費標準動作支付 1 點意志力並以感知+神祕學對一個距離不超過你智力值 *10 米的一個目標進行一次遠程攻擊，你在火焰，寒冰，腐蝕，音波與物理傷害中選擇一項作爲該次攻擊的傷害類型，傷害上限爲你的感知+神祕學。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="地獄道"></div>
 
 </div>
-<div class="tb" data-trait="修羅道" data-level="D">
+<div class="tb" id="f-1-1" data-trait="修羅道" data-level="D">
 <div class="tb-name">修羅道<span class="rank">三特性</span></div>
 <div class="tb-text"><p>當你施展修羅道的能力時，你右眼中會出現數字四。</p><p>你花費移動動作支付 1 點意志力，之後你在近戰攻擊檢定與防禦上分別獲得 6 點洞察加值，持續 1 個場景。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="修羅道"></div>
 
 </div>
-<div class="tb" data-trait="畜生道" data-level="D">
+<div class="tb" id="f-1-2" data-trait="畜生道" data-level="D">
 <div class="tb-name">畜生道<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你施展畜生道的能力時，你右眼中會出現數字三。</p><p>你花費標準動作並支付 1 點意志力，召喚一條巨蟒，巨蟒持續 1 個場景，你最多隻能擁有等同於你傳奇智力 / 條巨蟒，巨蟒在你行動結束後行動，並且同樣擁有迅捷，移動與標準動作，你必須花費動作纔可以控制你能感知到的的巨蟒，否則在輪到其行動時，它會自動跳過它的回合。</p><p>無論控制多少條巨蟒行動只需要花費 1 個移動動作，在該情況下，你能夠如同操控自己的人物一般操控它。其具體屬性如下：</p><p>巨蟒</p><p>體積： 6</p><p>力量 6</p><p>敏捷 4</p><p>耐力 6</p><p>智力 2</p><p>感知 4</p><p>決心 2</p><p>風度 2</p><p>操控 2</p><p>沉着 4</p><p>技能：</p><p>肉搏 5 （牙齒） 求生 5 （自我保護） 運動 5 （自我保護）</p><p>躲藏 3</p><p>調查 3</p><p>脅迫 3</p><p>感受 3</p><p>動物溝通 2</p><p>專長：死硬 1 ，警覺 1</p><p>攻擊：巨蟒擁有武器傷害爲 5L 的天生武器與 6 點天生防禦。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="畜生道"></div>
@@ -163,19 +179,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="地獄道・修護" data-level="C">
+<div class="tb" id="f-1-3" data-trait="地獄道・修護" data-level="C">
 <div class="tb-name">地獄道・修護<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你花費標準動作支付1點意志力 ，之後使所有距離你不超過你智力值 *10 米的友方目標獲得 2 點快速醫療，持續 1 個場景。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="地獄道・修護"></div>
 
 </div>
-<div class="tb" data-trait="提升-修羅道" data-level="C">
+<div class="tb" id="f-1-4" data-trait="提升-修羅道" data-level="C">
 <div class="tb-name">提升-修羅道</div>
 <div class="tb-text"><p>修羅道效果持續期間，你的近戰攻擊視作擁有【幽冥】特性，同時你的基礎移動速度增加 10 米。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升-修羅道"></div>
 
 </div>
-<div class="tb" data-trait="提升-地獄道" data-level="C">
+<div class="tb" id="f-1-5" data-trait="提升-地獄道" data-level="C">
 <div class="tb-name">提升-地獄道</div>
 <div class="tb-text"><p>地獄道的攻擊獲得【 9 加骰】。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升-地獄道"></div>
@@ -190,19 +206,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-地獄道" data-level="B">
+<div class="tb" id="f-1-6" data-trait="提升-地獄道" data-level="B">
 <div class="tb-name">提升-地獄道<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>地獄道的攻擊獲得【 8 加骰】，同時獲得 12 點表現加值與【幽冥】特性。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-地獄道"></div>
 
 </div>
-<div class="tb" data-trait="提升-修羅道" data-level="B">
+<div class="tb" id="f-1-7" data-trait="提升-修羅道" data-level="B">
 <div class="tb-name">提升-修羅道<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>修羅道效果持續期間，你在近戰攻擊檢定與防禦上再獲得 12 點洞察加值，若你開啓修羅道時額外支付3 點意志力，則在效果持續期間你的近戰攻擊還將獲得【 8 加骰】。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-修羅道"></div>
 
 </div>
-<div class="tb" data-trait="實體轉換" data-level="B">
+<div class="tb" id="f-1-8" data-trait="實體轉換" data-level="B">
 <div class="tb-name">實體轉換</div>
 <div class="tb-text"><p>你可以花費 1 個自由動作或反射動作支付3點意志力 將自己轉換爲靈體或虛體，持續 1 個場景。解除該狀態需要 1 個自由動作或反射動作。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="實體轉換"></div>
@@ -217,19 +233,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="人間道" data-level="A">
+<div class="tb" id="f-1-9" data-trait="人間道" data-level="A">
 <div class="tb-name">人間道</div>
 <div class="tb-text"><p>自體內散發出黑色的鬥氣，無論是速度或威力都有顯着的提升，威力與修羅道相比更爲強大，但也是最危險的一道。施展人間道時，你的右眼會出現數字五。</p><p>你花費標準動作支付 5 點意志力，之後在效果持續期間，你的基礎移動速度翻倍，並在近戰攻擊檢定與防禦上獲得 12DP 表現加值，持續 1 個場景。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="人間道"></div>
 
 </div>
-<div class="tb" data-trait="天神道" data-level="A">
+<div class="tb" id="f-1-10" data-trait="天神道" data-level="A">
 <div class="tb-name">天神道<span class="rank">三特性</span></div>
 <div class="tb-text"><p>官方沒有給出具體說明，公認爲是操控對手意識，常以此操控敵人的親友，藉此打擊對方。施展天神道時，你的右眼會出現數字六。</p><p>你花費整輪動作支付5 點意志力進行一次施法檢定，之後選定一名距離你不超過你智力值 *100 米的目標，目標意志豁免，若你勝出，則可以控制對方等同於你勝出數 *1 輪，視爲奴役術效果，這是一個 A 級影響心靈的效果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="天神道"></div>
 
 </div>
-<div class="tb" data-trait="提升-地獄道" data-level="A">
+<div class="tb" id="f-1-11" data-trait="提升-地獄道" data-level="A">
 <div class="tb-name">提升-地獄道</div>
 <div class="tb-text"><p>特性：人間道，天神道（三特性），提升 - 地獄道</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-地獄道"></div>
@@ -241,7 +257,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s2" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>巨蟒<span class="rank">生成</span><span class="ref">p16–p28</span></h3><div class="ftext"><p>巨蟒</p><p>體積： 6</p><p>力量 6</p><p>敏捷 4</p><p>耐力 6</p><p>智力 2</p><p>感知 4</p><p>決心 2</p><p>風度 2</p><p>操控 2</p><p>沉着 4</p><p>技能：</p><p>肉搏 5 （牙齒） 求生 5 （自我保護） 運動 5 （自我保護）</p><p>躲藏 3</p><p>調查 3</p><p>脅迫 3</p><p>感受 3</p><p>動物溝通 2</p><p>專長：死硬 1 ，警覺 1</p><p>攻擊：巨蟒擁有武器傷害爲 5L 的天生武器與 6 點天生防禦。</p></div></article>
+<article class="feature" id="a-2-0"><h3>巨蟒<span class="rank">生成</span><span class="ref">p16–p28</span></h3><div class="ftext"><p>巨蟒</p><p>體積： 6</p><p>力量 6</p><p>敏捷 4</p><p>耐力 6</p><p>智力 2</p><p>感知 4</p><p>決心 2</p><p>風度 2</p><p>操控 2</p><p>沉着 4</p><p>技能：</p><p>肉搏 5 （牙齒） 求生 5 （自我保護） 運動 5 （自我保護）</p><p>躲藏 3</p><p>調查 3</p><p>脅迫 3</p><p>感受 3</p><p>動物溝通 2</p><p>專長：死硬 1 ，警覺 1</p><p>攻擊：巨蟒擁有武器傷害爲 5L 的天生武器與 6 點天生防禦。</p></div></article>
 </div></section>
 <footer><span>來源：資源/瞳術/六道輪迴眼</span><span>UHTRPG 資源資料 v1</span></footer>
 </main><div id="toast" class="toast"></div>

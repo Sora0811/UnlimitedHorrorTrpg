@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>死靈牧者</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>「你若發現自己在遺忘邊界搖搖欲墜，我的雙手很樂意推上最後一把。」</p><p>死靈牧者狡猾而充滿野心，是多重宇宙中極容易招惹危險的人。擅使黑暗魔法之最：死靈術，能夠操弄亡者，腐化生靈。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">附屬</a> <a href="#s3">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">火花衰亡</span>
@@ -138,13 +154,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：魔力</span><span class="mark tree">技能樹：開啓D級死靈法術技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="焚燒" data-level="D">
+<div class="tb" id="f-1-0" data-trait="焚燒" data-level="D">
 <div class="tb-name">焚燒</div>
 <div class="tb-text"><p>被你施展施展專業爲“死靈”的法術殺死的單位無法透過任何低於你稱號等級+1級的復活能力復活。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="焚燒"></div>
 
 </div>
-<div class="tb" data-trait="亡靈法師" data-level="D">
+<div class="tb" id="f-1-1" data-trait="亡靈法師" data-level="D">
 <div class="tb-name">亡靈法師</div>
 <div class="tb-text"><p>你獲得本稱號等級的施法者等級。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="亡靈法師"></div>
@@ -160,7 +176,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓C級死靈法術技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="暗法小試" data-level="C">
+<div class="tb" id="f-1-2" data-trait="暗法小試" data-level="C">
 <div class="tb-name">暗法小試<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你在施展專業爲“死靈”的法術時，在施法檢定上獲得2個附加成功，若該法術能夠造成傷害，則再使其獲得【幽冥】特性。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="暗法小試"></div>
@@ -176,13 +192,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓B級死靈法術技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="邪氣飢渴" data-level="B">
+<div class="tb" id="f-1-3" data-trait="邪氣飢渴" data-level="B">
 <div class="tb-name">邪氣飢渴</div>
 <div class="tb-text"><p>你在施展專業爲“死靈”的法術時，若該法術造成了傷害（注：由一個法術造成的持續傷害算作一次傷害）或負面效果（包括但不限於造成不良狀態點數，精神控制等）時，你可以立刻將生命槽中2點嚴重傷害或1點惡性傷害恢復至完好，並且再恢復2點魔力。以此法恢復的魔力計入你魔力值的每日恢復上限。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="邪氣飢渴"></div>
 
 </div>
-<div class="tb" data-trait="殘酷得勝" data-level="B">
+<div class="tb" id="f-1-4" data-trait="殘酷得勝" data-level="B">
 <div class="tb-name">殘酷得勝</div>
 <div class="tb-text"><p>所有受到你所施展的專業爲“死靈”的法術負面影響（包括但不限於受到傷害、承受由法術帶來的不良點數等）的單位，會在強韌、意志與攻擊檢定上承受等同於你智力附加成功數的褻瀆減值，該減值不可豁免，不可疊加，持續至法術造成的負面影響消失。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="殘酷得勝"></div>
@@ -198,13 +214,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓A級死靈法術技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="殺生浪潮" data-level="A">
+<div class="tb" id="f-1-5" data-trait="殺生浪潮" data-level="A">
 <div class="tb-name">殺生浪潮</div>
 <div class="tb-text"><p>你在施展專業爲“死靈”且目標僅爲一個目標的法術時，你能夠使以該目標爲中心半徑80米的球形範圍內的所有單位一同受到該法術效果影響，你可以選擇最多不超過你智力附加成功數的單位，使其免受影響。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="殺生浪潮"></div>
 
 </div>
-<div class="tb" data-trait="闇境崛起" data-level="A">
+<div class="tb" id="f-1-6" data-trait="闇境崛起" data-level="A">
 <div class="tb-name">闇境崛起</div>
 <div class="tb-text"><p>你在施展專業爲“死靈”的法術時，在施法檢定上獲得【8加骰】。針對你的召喚生物，若其生物分類爲不死生物，則你可以使用你的施法檢定代替其原本的攻擊檢定進行檢定並使其在防禦上獲得等同於你智力值的褻瀆加值，但這不會改變其傷害上限。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="闇境崛起"></div>
@@ -219,7 +235,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">S+16000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="火花昇華" data-level="S">
+<div class="tb" id="f-1-7" data-trait="火花昇華" data-level="S">
 <div class="tb-name">火花昇華<span class="rank">三特性</span></div>
 <div class="tb-text"><p>針對你的召喚生物，若其生物分類爲不死生物，當任一攻擊或即死效果將會把你的生命值嚴重打滿時，或者直接殺死你時，你可以無需動作立刻選擇一頭召喚生物代替你承受這次攻擊或致死效果，你每場景發動該能力的次數上限爲你的智力附加成功數*1次。</p><p>當你受到不良狀態點數時，則可以由召喚生物承受。</p><p>此外，你的自然壽命變爲無限，你免疫時間和因果律來源的效果。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="火花昇華"></div>
@@ -230,21 +246,21 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s2" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>被喚醒的屍體<span class="rank">生成</span><span class="ref">p67–p81</span></h3><div class="ftext"><p>被喚醒的屍體</p><p>體積：5</p><p>力量4耐力4 敏捷4</p><p>感知- 智力- 決心-</p><p>風度- 操控- 沉着1</p><p>運動：3（自我保護）</p><p>肉搏：5（天生武器-爪）</p><p>求生：3</p><p>專長：輕靈戰士2</p><p>攻擊：屍體具有武器傷害2L，【破甲】2的天生武器（爪），以及3點天生防禦和DR1/揮砍。</p><p>控屍：你與被喚醒的屍體共享視野並具有“心靈鏈接”，喚醒的屍體再次死亡後會化作飛灰，無法再被本法術喚醒，且無法透過D級以下的復活能力復活，在同一時間內你所能喚醒的屍體數量爲你的操控上的附加成功+1具，被喚醒的屍體持續時間爲永久。</p><p>屍體與你本體的最大距離爲你的操控值*1米，若超出該具體，屍體會立刻化作飛灰並死亡，你能夠以一個自由動作消解屍體，使其死亡。</p><p>黑暗生物：被喚醒的屍體爲不死生物。</p><p>屬性缺失：由於沒有心智屬性，所以屍體免疫心智系效果，以及心靈類效果，以及針對意志的效果，同時，屍體雖然擁有感知，但是沒有基礎防禦，閃避防禦和洞察防禦。</p></div></article>
-<article class="feature"><h3>僕幽靈<span class="rank">生成</span><span class="ref">p217–p235</span></h3><div class="ftext"><p>僕幽靈</p><p>體積：5</p><p>力量：- 耐力：- 敏捷：6</p><p>感知：6智力：- 操控：1</p><p>決心：21 沉着：16 風度：1</p><p>運動：10（自我保護）</p><p>白刃：15（騎槍）</p><p>求生：10（自我保護）</p><p>調查：8</p><p>感受：3</p><p>生命：21</p><p>幽靈：僕幽靈可以自由在實體和靈體之間進行轉化，即使處於實體狀態它依舊被黑霧籠罩，模糊不清。它使用決心代替力量，沉着代替耐力進行各種檢定，並且使用沉着代替耐力計算生命，使用決心代替力量計算傷害上限。</p><p>急襲：僕幽靈的飛行速度等同基礎速度翻倍，而非普通靈體的一半。</p><p>幽靈騎槍：這是一柄傷害18L，具有破魔10、【9加骰】【長柄武器】【魔法】【幽冥】【黑暗】【神兵】、體積4的騎槍。</p><p>亡者：僕幽靈在攻擊，防禦以及三豁免檢定上獲得16點褻瀆加值。</p><p>立即行動：僕幽靈在召喚的當回合可以立即行動。之後僕幽靈與你共享先攻。</p><p>唯一：你同一時間只能維持不超過你智力附加成功數/只僕幽靈的存在，當你召喚出的數量超過的時候第一隻就會消失。</p><p>心靈共享：你與僕幽靈視爲擁有心靈鏈接。</p></div></article>
-<article class="feature"><h3>幽靈騎槍<span class="rank">裝備</span><span class="ref">p231</span></h3><div class="ftext"><p>幽靈騎槍：這是一柄傷害18L，具有破魔10、【9加骰】【長柄武器】【魔法】【幽冥】【黑暗】【神兵】、體積4的騎槍。</p></div></article>
+<article class="feature" id="a-2-0"><h3>被喚醒的屍體<span class="rank">生成</span><span class="ref">p67–p81</span></h3><div class="ftext"><p>被喚醒的屍體</p><p>體積：5</p><p>力量4耐力4 敏捷4</p><p>感知- 智力- 決心-</p><p>風度- 操控- 沉着1</p><p>運動：3（自我保護）</p><p>肉搏：5（天生武器-爪）</p><p>求生：3</p><p>專長：輕靈戰士2</p><p>攻擊：屍體具有武器傷害2L，【破甲】2的天生武器（爪），以及3點天生防禦和DR1/揮砍。</p><p>控屍：你與被喚醒的屍體共享視野並具有“心靈鏈接”，喚醒的屍體再次死亡後會化作飛灰，無法再被本法術喚醒，且無法透過D級以下的復活能力復活，在同一時間內你所能喚醒的屍體數量爲你的操控上的附加成功+1具，被喚醒的屍體持續時間爲永久。</p><p>屍體與你本體的最大距離爲你的操控值*1米，若超出該具體，屍體會立刻化作飛灰並死亡，你能夠以一個自由動作消解屍體，使其死亡。</p><p>黑暗生物：被喚醒的屍體爲不死生物。</p><p>屬性缺失：由於沒有心智屬性，所以屍體免疫心智系效果，以及心靈類效果，以及針對意志的效果，同時，屍體雖然擁有感知，但是沒有基礎防禦，閃避防禦和洞察防禦。</p></div></article>
+<article class="feature" id="a-2-1"><h3>僕幽靈<span class="rank">生成</span><span class="ref">p217–p235</span></h3><div class="ftext"><p>僕幽靈</p><p>體積：5</p><p>力量：- 耐力：- 敏捷：6</p><p>感知：6智力：- 操控：1</p><p>決心：21 沉着：16 風度：1</p><p>運動：10（自我保護）</p><p>白刃：15（騎槍）</p><p>求生：10（自我保護）</p><p>調查：8</p><p>感受：3</p><p>生命：21</p><p>幽靈：僕幽靈可以自由在實體和靈體之間進行轉化，即使處於實體狀態它依舊被黑霧籠罩，模糊不清。它使用決心代替力量，沉着代替耐力進行各種檢定，並且使用沉着代替耐力計算生命，使用決心代替力量計算傷害上限。</p><p>急襲：僕幽靈的飛行速度等同基礎速度翻倍，而非普通靈體的一半。</p><p>幽靈騎槍：這是一柄傷害18L，具有破魔10、【9加骰】【長柄武器】【魔法】【幽冥】【黑暗】【神兵】、體積4的騎槍。</p><p>亡者：僕幽靈在攻擊，防禦以及三豁免檢定上獲得16點褻瀆加值。</p><p>立即行動：僕幽靈在召喚的當回合可以立即行動。之後僕幽靈與你共享先攻。</p><p>唯一：你同一時間只能維持不超過你智力附加成功數/只僕幽靈的存在，當你召喚出的數量超過的時候第一隻就會消失。</p><p>心靈共享：你與僕幽靈視爲擁有心靈鏈接。</p></div></article>
+<article class="feature" id="a-2-2"><h3>幽靈騎槍<span class="rank">裝備</span><span class="ref">p231</span></h3><div class="ftext"><p>幽靈騎槍：這是一柄傷害18L，具有破魔10、【9加骰】【長柄武器】【魔法】【幽冥】【黑暗】【神兵】、體積4的騎槍。</p></div></article>
 </div></section>
 <section id="s3" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>裂魂術<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點魔力</span><span><b>射程</b>智力*1米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>「在我親眼看到之前，我無法確信你是否有靈魂。」召喚出靈體的魔爪對目標的靈魂直接進行破壞。</p><div class="effect"><p>施法檢定與目標意志對抗，本次+4DP褻瀆；目標失敗則承受差值的精神衝擊傷害。</p></div>
 <p class="snote">專業：死靈；威力值：2；成分：姿勢</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>不死僕從<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>1點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>以自身爲中心半徑10米</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>「起來，你們的工作還沒完。」</p><div class="effect"><p>若範圍內有屍體，修復並喚醒，以「被喚醒的屍體」的數值替換；可共享視野／心靈鏈接，同時存在數=操控附加+1，永久；超出操控值*1米化灰；可用自由動作消解。</p></div>
@@ -253,7 +269,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-2" data-branch="">
 <h4>心之衰<span class="price">C+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點魔力</span><span><b>射程</b>智力*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>一個場景</span></div>
 <p>「真可惜啊，你應該把它寫下來的。」</p><div class="effect"><p>施法檢定對抗目標意志，目標每失敗5點可「遺忘」一個不高於本法術等級的主動技能；最多遺忘智力附加成功*1個主動能力；只令其本場景無法施展，不真正失去。</p></div>
@@ -262,31 +278,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-3" data-branch="">
 <h4>莉蓮娜的威能<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>以自身爲中心半徑100米球型</span><span><b>目標</b>無</span><span><b>持續</b>一個場景</span></div>
 <p>你的真名變爲莉蓮娜維斯（Liliana Vess）。</p><div class="effect"><p>範圍內所有敵方單位在所有檢定上承受威力值+智力附加成功+神祕學附加成功的褻瀆減值，不可豁免、不可疊加。</p></div>
 <p class="snote">專業：死靈；威力值：6；成分：姿勢</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-4" data-branch="">
 <h4>殘肢毀傷<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點魔力</span><span><b>射程</b>智力*10米</span><span><b>範圍</b>半徑100米</span><span><b>目標</b>無</span><span><b>持續</b>一個場景</span></div>
 <p>「如果你夠強得以倖存，那麼這只不過是場苦刑；否則，這將會是赤裸裸的可怕死亡。」</p><div class="effect"><p>範圍地面化為「喫人沼澤」；施法檢定，除你外範圍內單位每回合行動開始前受成功數的腐蝕嚴重傷害與肢體妨害點數，強韌分別豁免。</p></div>
 <p class="snote">專業：死靈；威力值：6；成分：姿勢，語言</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-5" data-branch="">
 <h4>扼殺<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點魔力</span><span><b>射程</b>智力*100米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>神祕學等級/輪</span></div>
 <p>「他們的體型越巨大，就腐敗的越快。」</p><div class="effect"><p>施法檢定對抗目標強韌，失敗則每輪行動開始受威力值+智力附加+神祕學附加+目標體積/點的腐蝕嚴重傷害，強韌豁免（承受成功數褻瀆減值）。</p></div>
 <p class="snote">專業：死靈；威力值：6；成分：姿勢</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-6" data-branch="">
 <h4>殘酷復生<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5點魔力</span><span><b>射程</b>智力*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一具屍體</span><span><b>持續</b>立即</span></div>
 <p>「莉蓮娜在伊妮翠鑽研死靈術，拿無數不死生物來磨鍊她的技藝，有時甚至用上活物。」將死亡的能量注入目標，將其從沉睡中喚醒開啓死亡的新生。</p><div class="effect"><p>復活死亡前最高支線等級≤本法術等級−1的屍體並得其人物卡；保留生理屬性與技能，使用你的決心/沉着/感知/智力，互動與心智0，無操控/風度；失去改造/血統/瞳術外能力；成為不死生物、絕對服從、心靈鏈接；可依自創規則付XP恢復技能；同時只1具。</p></div>
 <p class="snote">專業：死靈；威力值：6；成分：姿勢，語言</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-7" data-branch="">
 <h4>染毒療法<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>5點魔力</span><span><b>射程</b>智力*100米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>「喝下去吧，哥哥。喝完就能休息了。」</p><div class="effect"><p>當範圍內單位因即時效果恢復生命或移除異常時，可反射並付5魔力，施法對抗意志；成功則其不能恢復，轉而承受等額傷害與不良點數，不可豁免且可疊加。只對直接恢復生命／移除異常有效。</p></div>
@@ -295,25 +311,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-8" data-branch="">
 <h4>邪惡不息<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7點魔力</span><span><b>射程</b>智力*100米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>一個場景</span></div>
 <p>「人們犯下的罪惡是否真的會糾纏到死後？且讓我們瞧瞧。」</p><div class="effect"><p>賦予目標「不息」狀態；目標死亡時，在其下一輪行動復活並將生命回覆至完好，其他狀態同死亡當輪；每生物每天最多獲得一次、每部影片最多靠本法術復活1次；輪迴隊成員不花分數但佔次數。</p></div>
 <p class="snote">可額外支付5點意志力以反射動作施展；專業：死靈；威力值：10；成分：姿勢，語言</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-9" data-branch="">
 <h4>莉蓮娜的撫觸<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7點魔力</span><span><b>射程</b>智力*100米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>「如果你別那麼用力掙扎，就不會那麼痛了。但你應該還是會。」</p><div class="effect"><p>施法對抗目標意志，失敗則承受差值魅惑點數（不可豁免、可疊加、可致毀滅性後果），並受等同於其意志檢定成功數的腐蝕嚴重傷害。</p></div>
 <p class="snote">專業：死靈；威力值：10；成分：姿勢，語言</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-10" data-branch="">
 <h4>莉蓮娜僕幽靈<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>無</span><span><b>持續</b>永久</span></div>
 <p>「最優秀的僕從不需要我動口，就知道我要什麼。」你呼喚出你最忠誠的幽靈僕役，這是一個騎着幽靈龍的騎士，從死亡的盡頭歸來爲你服務。</p><div class="effect"><p>召喚一隻僕幽靈（屬性見附屬）；同時最多智力附加成功/隻，超過則第一隻消失；當回合可立即行動，之後共享先攻；心靈共享。</p></div>
 <p class="snote">專業：死靈；威力值：10；成分：姿勢，語言</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-11" data-branch="">
 <h4>肉身化塵<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7點魔力</span><span><b>射程</b>智力*100米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>「又是一天，又來一個天使要復仇，又多一團羽毛得扔掉。」</p><div class="effect"><p>施法對抗目標強韌；失敗立刻死亡（即死）。成功則承受施法檢定成功數的褻瀆惡性傷害，意志豁免。</p></div>

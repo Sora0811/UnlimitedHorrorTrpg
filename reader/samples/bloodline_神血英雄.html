@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>神血英雄</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>你是衆神的血脈，即使綿延了無盡的歲月，但你血脈中的神性依舊熠熠生輝，天上的父在看着你，人間的你必將榮譽，</p><p>必將獲勝，必將不負聖名，以神的名義，征戰吧，征服吧，若是你滿了人間的名譽與力量，我將爲你加冕，賜予你神的榮光</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#extra-features">其他特性</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：血脈反祖</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +2 耐力 +2 智力 +2 感知+1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="神行凌空" data-level="D">
+<div class="tb" id="f-1-0" data-trait="神行凌空" data-level="D">
 <div class="tb-name">神行凌空</div>
 <div class="tb-text"><p>你獲得相當於你基礎移動速度的飛行能力，機動性爲笨拙。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="神行凌空"></div>
 
 </div>
-<div class="tb" data-trait="施法缺陷" data-level="D">
+<div class="tb" id="f-1-1" data-trait="施法缺陷" data-level="D">
 <div class="tb-name">施法缺陷<span class="rank">負特性</span></div>
 <div class="tb-text"><p>雖然你因爲血脈的緣故，具有着天生的法術親和，但你也受到其制約，永遠無法使用任何可以造成傷害的法術。（只要該法術中有造成傷害的部分，則該法術皆在此列）</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="施法缺陷"></div>
 
 </div>
-<div class="tb" data-trait="迅捷如風" data-level="D">
+<div class="tb" id="f-1-2" data-trait="迅捷如風" data-level="D">
 <div class="tb-name">迅捷如風<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>迅捷如風</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="迅捷如風"></div>
@@ -164,13 +180,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +2 耐力 +2 智力 +2 感知+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="神聖之血" data-level="C">
+<div class="tb" id="f-1-4" data-trait="神聖之血" data-level="C">
 <div class="tb-name">神聖之血</div>
 <div class="tb-text"><p>你的血脈中洋溢着神性，你選擇你已經擁有的一個施法者職能，一旦選擇不可更改，之後當你施展該施法者職能下的法術時，威力值增加1點。若你此時沒有施法者職能，則一旦你獲得施法者職能，則不可避免的必須選擇該施法者職能。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="神聖之血"></div>
 
 </div>
-<div class="tb" data-trait="神聖奧祕" data-level="C">
+<div class="tb" id="f-1-5" data-trait="神聖奧祕" data-level="C">
 <div class="tb-name">神聖奧祕</div>
 <div class="tb-text"><p>當你使用C級所選的該施法者職能下的法術時，若該法術可以增幅，則增幅的上限次數額外增加相當於你血統等級 / 次。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="神聖奧祕"></div>
@@ -185,19 +201,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +3 耐力 +3 智力 +3 感知+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升――神性增強" data-level="B">
+<div class="tb" id="f-1-6" data-trait="提升――神性增強" data-level="B">
 <div class="tb-name">提升――神性增強</div>
 <div class="tb-text"><p>當你施展C級所選的施法者職能下的法術時，威力值再增加2點。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升――神性增強"></div>
 
 </div>
-<div class="tb" data-trait="提升―― 神行凌空" data-level="B">
+<div class="tb" id="f-1-7" data-trait="提升―― 神行凌空" data-level="B">
 <div class="tb-name">提升―― 神行凌空</div>
 <div class="tb-text"><p>你現在的飛行機動性變爲完美，並且基礎移動速度增加10米。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升―― 神行凌空"></div>
 
 </div>
-<div class="tb" data-trait="智慧之力" data-level="B">
+<div class="tb" id="f-1-8" data-trait="智慧之力" data-level="B">
 <div class="tb-name">智慧之力</div>
 <div class="tb-text"><p>你的智慧將使力量更加輝煌，這是諸神的祝福，你每擁有 1 點傳奇智力則獲得 1 點力量與1點耐力，這是一個內在加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="智慧之力"></div>
@@ -212,19 +228,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +4 耐力 +4 智力 +4 感知+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升――神性增強" data-level="A">
+<div class="tb" id="f-1-9" data-trait="提升――神性增強" data-level="A">
 <div class="tb-name">提升――神性增強</div>
 <div class="tb-text"><p>當你施展C級所選的施法者職能下的法術時，威力值再增加4點。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升――神性增強"></div>
 
 </div>
-<div class="tb" data-trait="靈肉無別" data-level="A">
+<div class="tb" id="f-1-10" data-trait="靈肉無別" data-level="A">
 <div class="tb-name">靈肉無別</div>
 <div class="tb-text"><p>你的身體與你的意志再無分別，其本質皆爲一團神聖的光焰，沒有人能夠繞過你的肉體打擊你的精神，你可以直接以你的耐力值作爲意志檢定的結果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="靈肉無別"></div>
 
 </div>
-<div class="tb" data-trait="力量法則" data-level="A">
+<div class="tb" id="f-1-11" data-trait="力量法則" data-level="A">
 <div class="tb-name">力量法則</div>
 <div class="tb-text"><p>力量即使法則，遵循力量之道而升神的你，越發明白如何作用力量，每當你受到傷害時，你都可以消耗 5 點意志力，進行一次力量檢定，抵消相當於成功數的傷害。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="力量法則"></div>
@@ -235,7 +251,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="extra-features" class="block"><h2>其他特性</h2><div class="features">
-<article class="feature">
+<article class="feature" id="f-1-3">
 <h3><span class="lv-mini">D</span>英雄體魄</h3>
 <div class="ftext"><p>你是如此的強壯，你不會因爲傷勢原因陷入昏迷。並且你的陸地移動速度增加5 * 血統等級（ D1S5 ）米。</p></div>
 

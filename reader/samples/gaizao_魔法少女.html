@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>魔法少女</h1>
@@ -130,32 +146,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>魔法少女都有其來源，而誕生於無限恐怖的魔法少女自然不會是什麼治癒系魔法少女。它們也許都是利用不可思議之力（物理）來創造奇蹟（物理）以及解決問題（物理）的美少女 ... ？</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">魔法少女的信念</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+500</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：魔力池</span><span class="mark attr">屬性：智力 +2 ，決心 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="魔法少女的信念" data-level="D">
+<div class="tb" id="f-1-0" data-trait="魔法少女的信念" data-level="D">
 <div class="tb-name">魔法少女的信念</div>
 <div class="tb-text"><p>每當你回覆意志力時，你可以回覆等量的魔力。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="魔法少女的信念"></div>
 
 </div>
-<div class="tb" data-trait="魔法少女的祕密" data-level="D">
+<div class="tb" id="f-1-1" data-trait="魔法少女的祕密" data-level="D">
 <div class="tb-name">魔法少女的祕密<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>這是每個魔法少女的困擾，一方面私底下地不斷運用魔法去幫助有需要的人，一方面卻不能暴露自己是魔法少女的存在。因此魔法少女無法在人前變身！所以魔法少女每次戰鬥都必須在一個沒有任何人能夠看到的地方進行變身，變身需要花費一個整輪動作。</p><p>變身後的魔法少女將獲得臨時的傾城之貌 2 級效果，並且在對抗識破真實身份上的相關檢定獲得 2 個附加成功。</p><p>這個效果在恢復回普通人身份後消失。如果你擁有更高的傾城效果，則視爲你改變了容貌，僞裝成了另一個人，另外你可以詳細設定一套自己的變身外裝。</p><p>魔法少女服裝爲你提供改造等級 *2 的盔甲防禦，改造爲 C 級時獲得【防彈】效果，改造爲B級時獲得【防能量武器】效果，視爲輕裝甲，並且可以如常防禦靈體和虛體的攻擊。</p><p>你的裝備也會變成魔法少女畫風。</p><p>現在對你的畫風進行選定，一旦選定不可改變。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="魔法少女的祕密"></div>
 
 </div>
-<div class="tb" data-trait="魔法體質" data-level="D">
+<div class="tb" id="f-1-2" data-trait="魔法體質" data-level="D">
 <div class="tb-name">魔法體質</div>
 <div class="tb-text"><p>你獲得相當於改造等級的施法者等級，可以用來學習和使用通用魔法。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="魔法體質"></div>
 
 </div>
-<div class="tb" data-trait="污穢" data-level="D">
+<div class="tb" id="f-1-3" data-trait="污穢" data-level="D">
 <div class="tb-name">污穢<span class="rank">負特性</span></div>
 <div class="tb-text"><p>每當你使用魔力時，你需要進行一個決心檢定， DC 爲你本次使用時消耗的魔力點數 *2 ，若失敗，則每有 1 點差值獲得 1 點污穢點數，你每次觸發美德時可以選擇不回覆意志力，改爲清除污穢點數，否則污穢點數不會以任何方式消失，而是會一直存在並佔據着你的魔力上限。當污穢點數堆滿魔力時，靈魂寶石視爲受到由內部攻擊而破碎，你直接死亡。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="污穢"></div>
@@ -171,13 +187,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力 +3 ，決心 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="魔化武器" data-level="C">
+<div class="tb" id="f-1-4" data-trait="魔化武器" data-level="C">
 <div class="tb-name">魔化武器<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>選中一把你擁有的武器，花費一天時間使其獲得【認主】，認主後除了獲得【認主】特性之外，你還將成爲這件物品獨一無二的主人，如果魔化武器落到其他人的手上則完全不發揮作用，視爲 0B 武器，失去所有武器基本屬性，武器特殊屬性和特性。所轉化武器的支線等級不能高於魔法少女的改造等級，這視爲一個特殊附魔。被魔化的武器獲得如下改變：</p><p>武器基本屬性：武器傷害提升 3L ，</p><p>武器特殊屬性：獲得【魔法】特性</p><p>對靈體武器：可以正常攻擊靈體，但是這並不視爲其擁有【幽冥】特性。</p><p>特化武器：若你的武器是消耗型武器，如槍支，弓箭，或者需要電力啓動的武器等，則前者擁有【無限彈藥】特性，後者不再需要任何消耗。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="魔化武器"></div>
 
 </div>
-<div class="tb" data-trait="魔法少女的祕密" data-level="C">
+<div class="tb" id="f-1-5" data-trait="魔法少女的祕密" data-level="C">
 <div class="tb-name">魔法少女的祕密<span class="rank">提升特性</span></div>
 <div class="tb-text"><p>你現在無需再找什麼隱蔽的地點了，你可以當着任何人的面變身，但是對方依然不知道你是誰。其餘保留 D 級的特性。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="魔法少女的祕密"></div>
@@ -193,13 +209,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力 +4 ，決心 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="被剝離靈魂的肉體" data-level="B">
+<div class="tb" id="f-1-6" data-trait="被剝離靈魂的肉體" data-level="B">
 <div class="tb-name">被剝離靈魂的肉體</div>
 <div class="tb-text"><p>那已經不再是你的肉體了，而是一個由靈魂寶石遙控的軀殼。</p><p>魔法少女的靈魂和肉體相剝離，身體由靈魂寶石遙控，你免疫 C 級的疾病和毒素，你不再需要食物、飲水、睡眠和呼吸來維持生命，當然你也可以繼續這樣做，只不過這是在欺騙自己告訴自己還是人類罷了。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="被剝離靈魂的肉體"></div>
 
 </div>
-<div class="tb" data-trait="魔力充能" data-level="B">
+<div class="tb" id="f-1-7" data-trait="魔力充能" data-level="B">
 <div class="tb-name">魔力充能<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>魔力充能</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="魔力充能"></div>

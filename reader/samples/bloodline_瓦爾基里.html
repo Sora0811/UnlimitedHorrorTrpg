@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>瓦爾基里</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>Valkyrie 變化</p><p>女武神「瓦爾基里」，這個名字來源於 Wolkenthrut( 風之力 ) 和 Mist( 迷霧 ) 。</p><p>女武神們一般是來自地上國王的女兒，或是奧丁自己的女兒，或是發誓侍奉神而被諸神選中上天的處女戰士。他們被稱爲「奧丁的侍女」</p><p>她們是身披閃亮盔甲，騎着駿馬在天空中飛行的少女戰士。爲瓦爾哈拉殿堂尋找和收集陣亡的勇士。</p><p>瓦爾基里擔負奧丁所賦予的任務直接參加地上所進行的混戰，賜勝於一方，其外貌變化即爲戰爭行將爆發的象徵。</p><p>本血統只有女性角色纔可以選擇。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D+600</span>
@@ -138,19 +154,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +1 ，感知 +1 ，耐力 +1 ，決心 +1 ，風度 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="神賜甲冑" data-level="D">
+<div class="tb" id="f-1-0" data-trait="神賜甲冑" data-level="D">
 <div class="tb-name">神賜甲冑<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>瓦爾基里購買魔幻本質的重甲時，該甲冑自動獲得【認主】特性，並且由她自行設定樣式，該盔甲的盔甲防禦提升女武神的傳奇風度點。並且獲得【封閉 2 】特性，盔甲減值提升 2 點。（如原本盔甲減值爲2，購買後變爲4）</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="神賜甲冑"></div>
 
 </div>
-<div class="tb" data-trait="神恩" data-level="D">
+<div class="tb" id="f-1-1" data-trait="神恩" data-level="D">
 <div class="tb-name">神恩<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>瓦爾基里是神選者，爲諸神所賜福，她們的防禦獲得相當於傳奇風度的內在加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="神恩"></div>
 
 </div>
-<div class="tb" data-trait="光明生物" data-level="D">
+<div class="tb" id="f-1-2" data-trait="光明生物" data-level="D">
 <div class="tb-name">光明生物<span class="rank">負特性</span></div>
 <div class="tb-text"><p>光明生物</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="光明生物"></div>
@@ -166,13 +182,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +1 ，感知 +1 ，耐力 +1 ，決心 +1 ，風度 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="神賜甲冑" data-level="C">
+<div class="tb" id="f-1-3" data-trait="神賜甲冑" data-level="C">
 <div class="tb-name">神賜甲冑<span class="rank">提升雙特性</span></div>
 <div class="tb-text"><p>瓦爾基里擁有連續作戰的能力，其傷勢恢復速度遠快於常人，獲得快速醫療 1 ，當你穿着神賜甲冑時，你可以獲得相當於風度上自動成功數 -1 的全傷害吸收（至少有 1 ）。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="神賜甲冑"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 神恩" data-level="C">
+<div class="tb" id="f-1-4" data-trait="提升 - 神恩" data-level="C">
 <div class="tb-name">提升 - 神恩</div>
 <div class="tb-text"><p>現在你自 D 級神恩中獲得的內在加值在先攻也獲得同一加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升 - 神恩"></div>
@@ -188,13 +204,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +1 ，感知 +1 ，耐力 +1 ，決心 +1 ，風度 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="榮耀的光輝" data-level="B">
+<div class="tb" id="f-1-5" data-trait="榮耀的光輝" data-level="B">
 <div class="tb-name">榮耀的光輝<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>瓦爾基里可以爲自己的神賜甲冑賦予榮譽的光輝這一概念武裝。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="榮耀的光輝"></div>
 
 </div>
-<div class="tb" data-trait="神導" data-level="B">
+<div class="tb" id="f-1-6" data-trait="神導" data-level="B">
 <div class="tb-name">神導<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>作爲戰爭神使，瓦爾基里每日每血統等級一次可以尋求奧丁的指引，將風度值加到白刃判定的 DP 中，並將風度上的自動成功加到白刃判定的自動成功中，這些加值均視爲內在加值。你也可以以自身意志發動這一效果，這視爲一個標準動作，並消耗 3 點意志力，並且本次攻擊使用風度替代力量作爲傷害上限。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="神導"></div>
@@ -210,13 +226,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +2 ，感知 +2 ，耐力 +2 ，決心 +2 ，風度 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰爭神使" data-level="A">
+<div class="tb" id="f-1-7" data-trait="戰爭神使" data-level="A">
 <div class="tb-name">戰爭神使<span class="rank">三特性</span></div>
 <div class="tb-text"><p>瓦爾基里是勝利的象徵，只要她出現己方就可帶來極大的士氣，現在瓦爾基里的快速醫療提升到 4 點，當瓦爾基里進行先攻擲骰時，若其先攻高於所有戰鬥參加者，則可以同時進行一次風度 + 表達檢定，每個成功數能爲你及所有能看到你的友方進行的技能判定以及防禦上提供 1 點士氣加值，若先攻並非最高，則可在第一輪使用一個整輪動作來達到這一效果。持續一個場景或直到你失去意識。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="戰爭神使"></div>
 
 </div>
-<div class="tb" data-trait="神性威儀" data-level="A">
+<div class="tb" id="f-1-8" data-trait="神性威儀" data-level="A">
 <div class="tb-name">神性威儀</div>
 <div class="tb-text"><p>現在瓦爾基里來自神恩中的內在加值延伸至所有檢定和防禦上。並且瓦爾基里在防禦上獲得相當於風度值一半的偏斜加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="神性威儀"></div>

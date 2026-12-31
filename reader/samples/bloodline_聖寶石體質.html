@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>聖寶石體質</h1>
@@ -130,20 +146,20 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>艾斯柯尼加聖寶石是魔力之源，具有強大而神祕的力量。通過逐步將身體與這種變化莫測的礦質融合，人類變得更加高貴而睿智。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：聖寶石接觸</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：魔力</span><span class="mark attr">屬性：智力 +2 ，感知 +1 ，風度 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="聖寶石光輝" data-level="D">
+<div class="tb" id="f-1-0" data-trait="聖寶石光輝" data-level="D">
 <div class="tb-name">聖寶石光輝</div>
 <div class="tb-text"><p>你在意志檢定上獲得 3DP 內在加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="聖寶石光輝"></div>
 
 </div>
-<div class="tb" data-trait="魔力提升" data-level="D">
+<div class="tb" id="f-1-1" data-trait="魔力提升" data-level="D">
 <div class="tb-name">魔力提升<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得等同於血統等級的施法者等級，以及學習和購買通用法術的能力。你的魔力池上限增加5點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="魔力提升"></div>
@@ -159,25 +175,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力 +3 ，風度 +2 ，感知 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="聖寶石顯現" data-level="C">
+<div class="tb" id="f-1-2" data-trait="聖寶石顯現" data-level="C">
 <div class="tb-name">聖寶石顯現</div>
 <div class="tb-text"><p>你能夠發射聖寶石光線，花費一個標準動作，使用智力 + 神祕學（塑能）進行一次遠程攻擊檢定，這次攻擊射程等同於你的風度值 *1 米，擁有【能量武器】特性，造成光能嚴重傷害，傷害上限爲你的智力 + 神祕學技能。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="聖寶石顯現"></div>
 
 </div>
-<div class="tb" data-trait="聖寶石護身" data-level="C">
+<div class="tb" id="f-1-3" data-trait="聖寶石護身" data-level="C">
 <div class="tb-name">聖寶石護身</div>
 <div class="tb-text"><p>你免疫 C 級以下的疾病與毒素效果。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="聖寶石護身"></div>
 
 </div>
-<div class="tb" data-trait="音波敏感" data-level="C">
+<div class="tb" id="f-1-4" data-trait="音波敏感" data-level="C">
 <div class="tb-name">音波敏感<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>你在調查（聆聽）相關檢定中獲得 6DP 內在加值，你爲對你造成耳鳴點數或耳聾效果的能力而進行對抗時失去等同於血統等級 *2 個成功數。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="音波敏感"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 魔力提升" data-level="C">
+<div class="tb" id="f-1-5" data-trait="提升 - 魔力提升" data-level="C">
 <div class="tb-name">提升 - 魔力提升</div>
 <div class="tb-text"><p>你的魔力池上限再增加1 0 點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升 - 魔力提升"></div>
@@ -193,25 +209,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力 +4 ，風度 +3 ，感知 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 聖寶石光輝" data-level="B">
+<div class="tb" id="f-1-6" data-trait="提升 - 聖寶石光輝" data-level="B">
 <div class="tb-name">提升 - 聖寶石光輝</div>
 <div class="tb-text"><p>你在意志檢定上再獲得 12DP 內在加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升 - 聖寶石光輝"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 聖寶石護身" data-level="B">
+<div class="tb" id="f-1-7" data-trait="提升 - 聖寶石護身" data-level="B">
 <div class="tb-name">提升 - 聖寶石護身</div>
 <div class="tb-text"><p>當你受到任何毒素與疾病效果或是試圖侵入你體內的寄生體（如異形幼崽等，具體可由 ST 裁定）影響時，你可以對自己造成等同於該效果的支線等級之和（ D1C3B5A7S9 ） *2 點惡性傷害，之後免受該效果影響，這無需動作。這在視覺效果上表現爲你以將細胞晶化並崩碎的方式來祛除侵入你體內的病毒與寄生物。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升 - 聖寶石護身"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 聖寶石顯現" data-level="B">
+<div class="tb" id="f-1-8" data-trait="提升 - 聖寶石顯現" data-level="B">
 <div class="tb-name">提升 - 聖寶石顯現</div>
 <div class="tb-text"><p>你能夠發射聖寶石光線，花費一個標準動作，使用智力 + 神祕學 + 武器傷害進行一次遠程攻擊檢定，武器傷害等同於本血統等級 *2L ，這次攻擊射程等同於你的風度值 *10 米，擁有【能量武器】特性，造成光能嚴重傷害，傷害上限爲你的智力 + 神祕學 + 武器傷害。你可以額外支付魔力值強化這次攻擊，每額外支付 1 點魔力值，便可以使該次攻擊的武器傷害提升 1 點，你爲此支付的魔力值上限等同於你的血統等級。本特性代替 C 級同名特性。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升 - 聖寶石顯現"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 魔力提升" data-level="B">
+<div class="tb" id="f-1-9" data-trait="提升 - 魔力提升" data-level="B">
 <div class="tb-name">提升 - 魔力提升</div>
 <div class="tb-text"><p>你的魔力池上限再增加2 0 點。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升 - 魔力提升"></div>
@@ -227,25 +243,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力 +6 ，風度 +4 ，感知 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 聖寶石護身" data-level="A">
+<div class="tb" id="f-1-10" data-trait="提升 - 聖寶石護身" data-level="A">
 <div class="tb-name">提升 - 聖寶石護身</div>
 <div class="tb-text"><p>你獲得 8 點硬度。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升 - 聖寶石護身"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 聖寶石顯現" data-level="A">
+<div class="tb" id="f-1-11" data-trait="提升 - 聖寶石顯現" data-level="A">
 <div class="tb-name">提升 - 聖寶石顯現</div>
 <div class="tb-text"><p>你可以以一個自由動作將你的外形變成精美的寶石雕像，這是單純的視覺效果變化，不會帶來任何實際效果。每輪一次，你可以花費一個自由動作支付任意點魔力來回復生命值，每支付 1 點魔力便可以獲得 1 點“修補”點數， 1 點“修補”點數可以恢復 1 點衝擊傷害， 3 點“修補”點數可以恢復 1 點嚴重傷害， 5 點“修補”點數可以恢復 1 點惡性傷害，你可以任意分配“修補”點數，每輪可透過此法恢復的衝擊傷害與嚴重傷害沒有上限，但每輪透過此法恢復的惡性傷害上限爲你的決心值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升 - 聖寶石顯現"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 魔力提升" data-level="A">
+<div class="tb" id="f-1-12" data-trait="提升 - 魔力提升" data-level="A">
 <div class="tb-name">提升 - 魔力提升</div>
 <div class="tb-text"><p>提升 - 魔力提升</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升 - 魔力提升"></div>
 
 </div>
-<div class="tb" data-trait="片刻預知" data-level="A">
+<div class="tb" id="f-1-13" data-trait="片刻預知" data-level="A">
 <div class="tb-name">片刻預知</div>
 <div class="tb-text"><p>你免疫多次攻擊減值，同時獲得 B 級免疫措手不及的能力。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="片刻預知"></div>
@@ -261,25 +277,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：智力 +8 ，風度 +8 ，感知 +4 ，耐力 +2 ，沉着 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 聖寶石光輝" data-level="S">
+<div class="tb" id="f-1-14" data-trait="提升 - 聖寶石光輝" data-level="S">
 <div class="tb-name">提升 - 聖寶石光輝</div>
 <div class="tb-text"><p>你在意志檢定上再獲得 48 點內在加值。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="提升 - 聖寶石光輝"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 聖寶石顯現" data-level="S">
+<div class="tb" id="f-1-15" data-trait="提升 - 聖寶石顯現" data-level="S">
 <div class="tb-name">提升 - 聖寶石顯現</div>
 <div class="tb-text"><p>你的聖寶石光束現在改爲造成光能惡性傷害。你受到的所有能量傷害下降一級。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="提升 - 聖寶石顯現"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 聖寶石護身" data-level="S">
+<div class="tb" id="f-1-16" data-trait="提升 - 聖寶石護身" data-level="S">
 <div class="tb-name">提升 - 聖寶石護身</div>
 <div class="tb-text"><p>你獲得 16 點全傷害吸收。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="提升 - 聖寶石護身"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 片刻預知" data-level="S">
+<div class="tb" id="f-1-17" data-trait="提升 - 片刻預知" data-level="S">
 <div class="tb-name">提升 - 片刻預知</div>
 <div class="tb-text"><p>你在防禦上增加等同於你感知值的洞察加值。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="提升 - 片刻預知"></div>

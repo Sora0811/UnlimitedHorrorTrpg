@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>獵人</h1>
@@ -130,20 +146,20 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>在亞楠，每個獵殺之夜，遊蕩與街頭巷尾，追殺怪獸之人，便是獵人，獵人們遊走在光與影的邊界，人性與獸性的邊緣，你，準備好加入獵殺了嗎？</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能（依等級）</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：獸性</span><span class="mark tree">技能樹：打開 D 級技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="第一夢" data-level="D">
+<div class="tb" id="f-1-0" data-trait="第一夢" data-level="D">
 <div class="tb-name">第一夢</div>
 <div class="tb-text"><p>你在購買第一把武器時可以減免一個D支線或1000分，並能在購買同時獲得其 分類的 專業 ，此時該武器變爲你的“獵人武器” 。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="第一夢"></div>
 
 </div>
-<div class="tb" data-trait="怪獸殺手" data-level="D">
+<div class="tb" id="f-1-1" data-trait="怪獸殺手" data-level="D">
 <div class="tb-name">怪獸殺手</div>
 <div class="tb-text"><p>你精於追蹤和獵殺那些陷入獸性不可自拔的怪物和瘋子，你對超自然生物的攻擊、偵查和追蹤鑑定獲得等同於你稱號等級的DP修行加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="怪獸殺手"></div>
@@ -157,13 +173,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：打開 C 級獵人技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="血腥殺戮" data-level="C">
+<div class="tb" id="f-1-2" data-trait="血腥殺戮" data-level="C">
 <div class="tb-name">血腥殺戮</div>
 <div class="tb-text"><p>你們存在既是血腥殺戮的證明，你的出現就代表着獵殺之夜的開始，任何超自然非人類生物在面對你時立刻獲得等同於你稱號等級的恐懼點數，不可豁免。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="血腥殺戮"></div>
 
 </div>
-<div class="tb" data-trait="訓練有素" data-level="C">
+<div class="tb" id="f-1-3" data-trait="訓練有素" data-level="C">
 <div class="tb-name">訓練有素</div>
 <div class="tb-text"><p>當你獵殺一隻超自然生物並花起碼一小時對其進行分屍，焚燒，掩埋，祈禱後你獲得等同於超自然生物支線等級的額外xp，此xp只能拿來購買獵人專長。每個世界/年(取短)你以此獲得的額外XP不得超過稱號等級×2。</p><p>獸性</p><p>獸性是一個特殊能量池，這不是一個能量槽，只是爲了方便計算。</p><p>獸性槽上限爲決心+智力。</p><p>每點獸性可以令你在對抗除亢奮外的情緒異常和心靈影響時增加1DP完美加值。並且每點獸性可以令你對超自然非人生物的攻擊增加1DP完美加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="訓練有素"></div>
@@ -177,12 +193,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-lv">D</div>
 <div class="skill-branch" data-branch="">
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>佯攻<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>目標</b>一個單位</span><span><b>持續</b>一輪</span></div>
 <div class="effect"><p>進行一次佯 佯攻， 以你的白刃+敏捷對抗對方的理解+智力，若勝出則對方對你失去所有格擋防禦。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>進步斬<span class="price">D+1000</span></h4>
 <div class="effect"><p>你每次進行攻擊動作 後 可以進行一次移動，移動的距離不能超過敏捷附加成功數×10。</p></div>
 </article>
@@ -193,18 +209,18 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-lv">C</div>
 <div class="skill-branch" data-branch="">
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>槍反<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span></div>
 <div class="effect"><p>當你受到單體攻擊時，進行一次槍械攻擊鑑定對抗對方攻擊鑑定。若你勝出則下回合你對此敵人的攻擊增加等於勝出數的附加成功。若你失敗，你對此次攻擊失去所有格擋、閃避、基礎防禦。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>獸？神？<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>結合於攻擊動作</span><span><b>消耗</b>1</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>你的攻擊增加5點附加成功，因此法每增加1點附加成功你獲得1點可疊加的精神束縛。</p></div>
 <p class="snote">增幅：每多消耗1點獸性，攻擊鑑定再增加1點附加成功，增幅上限爲稱號等級×2</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>靈活身手<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>射程</b>無</span><span><b>目標</b>自己</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>當你反射豁免時，可以用一個反射動作立即移動不超過敏捷米的距離。每移動5米，你的反射鑑定獲得1DP 無名 加值。如果你移動到效果範圍之外，則你不受這次範圍效果的影響。</p></div>
@@ -216,7 +232,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-lv">1 級</div>
 <div class="skill-branch" data-branch="">
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>血與刀<span class="price">無</span></h4>
 <div class="effect"><p>你使用獵人武器時，白刃專業帶來的加值增加1dp，並你可以更加瘋狂的揮舞武器以造成更多傷害，你在使用白刃武器時可以進行【長點射】和【連射】來獲得加值，在視覺效果上這視爲你進行多次連續追擊。</p></div>
 </article>
@@ -227,7 +243,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-lv">2 級</div>
 <div class="skill-branch" data-branch="">
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>嗜血屠戮<span class="price">無</span></h4>
 <div class="effect"><p>你以白刃進行長點射和連射時增加1dp。</p></div>
 </article>
@@ -238,7 +254,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-lv">3 級</div>
 <div class="skill-branch" data-branch="">
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-7" data-branch="">
 <h4>老練獵人<span class="price">無</span></h4>
 <div class="effect"><p>你在使用獵人武器時武器傷害提高等同於專長等級的數值</p></div>
 </article>
@@ -249,7 +265,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-lv">4 級</div>
 <div class="skill-branch" data-branch="">
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-8" data-branch="">
 <h4>詭術兵器<span class="price">無</span></h4>
 <div class="effect"><p>以獵人兵器進行的虛招和佯攻可以把武器傷害加入對抗判定 。</p></div>
 </article>
@@ -260,7 +276,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-lv">5 級</div>
 <div class="skill-branch" data-branch="">
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-9" data-branch="">
 <h4>火與血<span class="price">無</span></h4>
 <div class="effect"><p>在你使用投擲武器時，你可以放棄造成傷害，若你如此做，你可以用移動動作進行投擲（僅視爲放棄投擲傷害，手雷等還是會如常爆炸並造成傷害。）</p></div>
 </article>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>人魚</h1>
@@ -130,32 +146,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>出自《瀨戶內花嫁》。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">特殊</a> <a href="#s3">D 級人魚之歌技能樹</a> <a href="#s4">C 級人魚之歌</a> <a href="#s5">B 級人魚之歌技能樹</a> <a href="#s6">A 級人魚之歌技能樹</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：蘿莉期人魚</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 D 級人魚之歌技能樹</span><span class="mark attr">屬性：風度 +2 ，操控 +2 ，感知 +1 ，敏捷 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="海的女兒" data-level="D">
+<div class="tb" id="f-1-0" data-trait="海的女兒" data-level="D">
 <div class="tb-name">海的女兒<span class="rank">三正特性一負特性</span></div>
 <div class="tb-text"><p>你擁有水下呼吸能力。同時獲得等同於基礎陸行速度的游泳速度，這在水下視爲機動性完美的飛行能力，同時你免疫水壓影響。但你下半身接觸到液體後會立刻變成魚尾，這將導致你的陸行速度降低至原本的二分之一（向下取整），魚尾在變幹後（具體由 ST 裁定）會自動恢復成雙腿。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="海的女兒"></div>
 
 </div>
-<div class="tb" data-trait="靈魂歌手" data-level="D">
+<div class="tb" id="f-1-1" data-trait="靈魂歌手" data-level="D">
 <div class="tb-name">靈魂歌手<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的表達 -唱歌 技能提升 1 級（上限爲 5 ），你的防禦獲得相當於你表達 -唱歌 技能上附加成功數的內在加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="靈魂歌手"></div>
 
 </div>
-<div class="tb" data-trait="天敵" data-level="D">
+<div class="tb" id="f-1-2" data-trait="天敵" data-level="D">
 <div class="tb-name">天敵<span class="rank">負特性</span></div>
 <div class="tb-text"><p>當你感知到貓科動物、鳥類生物或是具備其特徵的生物存在時（具體由 ST 裁定），你在所有檢定上承受 1DP 士氣減值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="天敵"></div>
 
 </div>
-<div class="tb" data-trait="光明生物" data-level="D">
+<div class="tb" id="f-1-3" data-trait="光明生物" data-level="D">
 <div class="tb-name">光明生物<span class="rank">負特性</span></div>
 <div class="tb-text"><p>光明生物</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="光明生物"></div>
@@ -171,13 +187,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 C 級人魚之歌技能樹</span><span class="mark attr">屬性：風度 +3 ，操控 +2 ，感知 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 海的女兒" data-level="C">
+<div class="tb" id="f-1-4" data-trait="提升 - 海的女兒" data-level="C">
 <div class="tb-name">提升 - 海的女兒</div>
 <div class="tb-text"><p>當你位於充滿水的環境（包括但不限於沼澤，冰原，海洋中甚至海岸邊，具體由 ST 裁定）中時，你獲得 2DR/- 。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升 - 海的女兒"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 靈魂歌手" data-level="C">
+<div class="tb" id="f-1-5" data-trait="提升 - 靈魂歌手" data-level="C">
 <div class="tb-name">提升 - 靈魂歌手</div>
 <div class="tb-text"><p>你在表達 - 演唱技能的相關檢定上獲得【 9 加骰】。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升 - 靈魂歌手"></div>
@@ -192,19 +208,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 B 級人魚之歌技能樹</span><span class="mark attr">屬性：風度 +4 ，操控 +3 ，感知 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="歌姬之韻" data-level="B">
+<div class="tb" id="f-1-6" data-trait="歌姬之韻" data-level="B">
 <div class="tb-name">歌姬之韻</div>
 <div class="tb-text"><p>你在表達 - 演唱技能的相關檢定上獲得 12DP 內在加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="歌姬之韻"></div>
 
 </div>
-<div class="tb" data-trait="人魚之優雅" data-level="B">
+<div class="tb" id="f-1-7" data-trait="人魚之優雅" data-level="B">
 <div class="tb-name">人魚之優雅</div>
 <div class="tb-text"><p>你獲得 C 級免疫措手不及的能力；此外，你在防禦上獲得等同於你傳奇風度的偏斜加值並且無視 8 點高速優勢。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="人魚之優雅"></div>
 
 </div>
-<div class="tb" data-trait="海洋之心" data-level="B">
+<div class="tb" id="f-1-8" data-trait="海洋之心" data-level="B">
 <div class="tb-name">海洋之心</div>
 <div class="tb-text"><p>你能夠花費一個自由動作並支付 1 點意志力，在以你爲中心半徑等同於你傳奇風度 *100 米的球型範圍製造一片不會流動的海水，這片海水會跟隨着你移動，也不會導致你的下半身變成魚尾，但會使影響範圍被視爲海洋環境，持續一個場景。你可以選擇最多不超過你傳奇操控 *1 個單位，使其免受這片海水影響。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="海洋之心"></div>
@@ -219,13 +235,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 A 級人魚之歌技能樹</span><span class="mark attr">屬性：風度 +6 ，操控 +4 ，感知 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="聖音歌姬" data-level="A">
+<div class="tb" id="f-1-9" data-trait="聖音歌姬" data-level="A">
 <div class="tb-name">聖音歌姬<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得本血統技能樹下的一個 D 級技能，一個 C 級技能和一個 B 級技能，並且所有具備語言成分的能力，你的檢定獲得 2DP 內在加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="聖音歌姬"></div>
 
 </div>
-<div class="tb" data-trait="希望曙光" data-level="A">
+<div class="tb" id="f-1-10" data-trait="希望曙光" data-level="A">
 <div class="tb-name">希望曙光</div>
 <div class="tb-text"><p>你獲得“希望”作爲額外的美德。在以你爲中心，半徑爲你的風度 *100 米範圍內的友方單位在進行意志檢定時獲得 6DP 神聖加值與 2 個附加成功。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="希望曙光"></div>
@@ -240,25 +256,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度 +8 ，操控 +6 ，感知 +4 ，決心 +3 ，沉着 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="皇者尊嚴" data-level="S">
+<div class="tb" id="f-1-11" data-trait="皇者尊嚴" data-level="S">
 <div class="tb-name">皇者尊嚴</div>
 <div class="tb-text"><p>每次主動對你做出攻擊和敵對行爲（包括但不限於威嚇，給你上 DEBUFF ，範圍攻擊將你涵蓋在內等，但是不包括對自己隊友上BUFF等，具體可由 ST 裁定）的敵人，其都必須先通過一個 DC 等於你風度值的意志豁免檢定，若未通過則其該次行動直接失效。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="皇者尊嚴"></div>
 
 </div>
-<div class="tb" data-trait="海神眷屬" data-level="S">
+<div class="tb" id="f-1-12" data-trait="海神眷屬" data-level="S">
 <div class="tb-name">海神眷屬</div>
 <div class="tb-text"><p>當你位于海洋環境中（包括但不限於位于海洋，帶着海水的颱風天等，具體由 ST 裁定），你免疫所有環境影響（這在視覺效果上可能體現爲風暴會避開你，海嘯會分開從你的兩邊流過，漩渦將會停止，直到你離開等等。）。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="海神眷屬"></div>
 
 </div>
-<div class="tb" data-trait="神賜好運" data-level="S">
+<div class="tb" id="f-1-13" data-trait="神賜好運" data-level="S">
 <div class="tb-name">神賜好運</div>
 <div class="tb-text"><p>每場景一次，你可以花費一個標準動作並指定自身視距內的一個單位，使其下一次檢定（包括但不限於於拔刀術檢定，被動進行的對抗檢定等）的骰子全部取 10 ，但不會因此獲得加骰。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="神賜好運"></div>
 
 </div>
-<div class="tb" data-trait="歌之心" data-level="S">
+<div class="tb" id="f-1-14" data-trait="歌之心" data-level="S">
 <div class="tb-name">歌之心</div>
 <div class="tb-text"><p>你免疫S級心靈影響的能力。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="歌之心"></div>
@@ -275,17 +291,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">D 級人魚之歌技能樹</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="D 級人魚之歌技能樹">
+<article class="skill" id="k-3-0" data-branch="D 級人魚之歌技能樹">
 <h4>歡樂之詩<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1 點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>以你爲中心半徑等同於自身風度值 *1 米的球形範圍</span><span><b>目標</b>無</span><span><b>持續</b>傳奇風度 / 輪</span></div>
 <p>歡快的節奏，會讓人不由自主的感到快樂。</p><div class="effect"><p>你使範圍內的友方單位（包括自身）在防禦上獲得等同於你自身表達 - 演唱技能等級的士氣加值。施展本技能需要表演一段歡快的小調，這意味着該技能是一個基於語言和聲音的能力。</p><p>增幅：在施展本技能時，你每額外支付 1 點意志力便能使士氣加值提升 3 點，你總共可投入用於增幅本技能的意志力上限爲你的血統等級 / 點。</p></div>
 </article>
-<article class="skill" data-branch="D 級人魚之歌技能樹">
+<article class="skill" id="k-3-1" data-branch="D 級人魚之歌技能樹">
 <h4>治癒之歌<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1 點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>以你爲中心半徑等同於自身風度值 *1 米的球形範圍</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>歌聲帶來的旋律舒緩柔和，讓人不由得放鬆。</p><div class="effect"><p>使位於範圍內的友方單位（包括自身）身上 1 點惡性傷害轉爲嚴重，或者 3 點嚴重傷害轉換爲完好，或者 5 點衝擊傷害轉換爲完好。施展本技能需要表演一段柔和的旋律，這意味着該技能是一個基於語言和聲音的能力。</p></div>
 </article>
-<article class="skill" data-branch="D 級人魚之歌技能樹">
+<article class="skill" id="k-3-2" data-branch="D 級人魚之歌技能樹">
 <h4>戰爭序曲<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1 點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>以你爲中心半徑等同於自身風度值 *1 米的球形範圍</span><span><b>目標</b>無</span><span><b>持續</b>1 輪</span></div>
 <p>歌聲如火，氣勢如虹，席捲於前線的戰爭。</p><div class="effect"><p>你使範圍內的友方單位（包括自身）在攻擊或者施法檢定上（由受術者選擇）獲得等同於你自身表達 - 演唱技能等級的士氣加值。施展本技能需要表演一段激昂的旋律，這意味着該技能是一個基於語言和聲音的能力。</p><p>增幅：在施展本技能時，你每額外支付 1 點意志力便能使士氣加值提升 2 點，你總共可投入用於增幅本技能的意志力上限爲你的血統等級 / 點。</p></div>
@@ -298,17 +314,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">C 級人魚之歌</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="C 級人魚之歌">
+<article class="skill" id="k-4-0" data-branch="C 級人魚之歌">
 <h4>超聲波攻擊<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1 點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>以你爲中心半徑等同於自身操控值 *10 米的球形範圍</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>人魚使用高分貝超聲波攻擊。</p><div class="effect"><p>你進行一次風度 + 表達 - 演唱檢定，該次檢定獲得 4DP 招式加值，對範圍內所有敵方單位造成等同於該次檢定成功數的音波嚴重傷害，傷害上限爲你的風度 + 表達 - 演唱 + 血統等級 *2 ，意志豁免；此外，該次攻擊還會造成等同於傷害值的暈眩點數，強韌豁免，無法疊加。這是一個基於語言和聲音的能力。</p></div>
 </article>
-<article class="skill" data-branch="C 級人魚之歌">
+<article class="skill" id="k-4-1" data-branch="C 級人魚之歌">
 <h4>激烈之詩<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>1 點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>以你爲中心半徑等同於自身操控值 *1 米的球形範圍</span><span><b>目標</b>無</span><span><b>持續</b>1 輪</span></div>
 <p>一道道略帶混亂的音波迅速發散，詩歌的激烈程度超乎想象，讓人情不自禁地跟隨旋律搖擺。</p><div class="effect"><p>你進行一次風度 + 表達 - 演唱檢定，範圍內的所有單位必須以意志豁免，若對方對抗失敗，則其必須在下一輪行動開始時先投擲一個 D100 骰，之後根據下表決定其所受的影響。你可以選擇最多不超過自身傳奇操控 *1 個單位，使其免受該技能影響，這是一個 D 級影響心靈的效果。施展本技能需要表演一段激烈而混亂的節奏，這意味着該技能是一個基於語言和聲音的能力。</p><p>結果</p><p>影響</p><p>1-20</p><p>除了無條理地胡言亂語之外什麼也不做，這表現爲該輪失去所有動作。</p><p>21-40</p><p>不受影響。</p><p>41-70</p><p>用盡一切辦法攻擊你（若無法攻擊到你，則改爲向你移動，直到能攻擊到你）。</p><p>71-100</p><p>會盡最大的可能，採取自己最有效的移動手段從你身邊逃離，直到感知不到你。</p><p>增幅：在施展本技能時，你每額外支付 1 點意志力，便可以使本技能影響範圍半徑增加一倍，你總共可投入於增幅本技能的意志力上限爲你的血統等級 *2 點。</p></div>
 </article>
-<article class="skill" data-branch="C 級人魚之歌">
+<article class="skill" id="k-4-2" data-branch="C 級人魚之歌">
 <h4>歡快樂手<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>3 點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>以你爲中心半徑等同於自身風度值 *1 米的球形範圍</span><span><b>目標</b>無</span><span><b>持續</b>一個場景</span></div>
 <p>通過哼唱使大家獲得歡快的心情。</p><div class="effect"><p>你進行一次風度 + 表達 - 演唱檢定，使位於範圍內的友方單位（包括自身）在手藝技能和交際技能相關檢定上獲得等同於該次檢定成功數的士氣加值，以此法提供給每個單位的士氣加值最多爲你表達 - 演唱技能等級。施展本技能需要表演一段歡快的小調，這意味着該技能是一個基於語言和聲音的能力。</p></div>
@@ -321,12 +337,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">B 級人魚之歌技能樹</h3>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="B 級人魚之歌技能樹">
+<article class="skill" id="k-5-0" data-branch="B 級人魚之歌技能樹">
 <h4>戰鬥之詩<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>以你爲中心半徑等同於自身風度值 *10 米的球形範圍</span><span><b>目標</b>無</span><span><b>持續</b>1 輪</span></div>
 <p>肅殺的古戰場之音響徹全場。範圍內聽到這首歌的人，會受到強烈的攻擊慾望影響。</p><div class="effect"><p>你進行一次風度 + 表達 - 演唱檢定，使範圍內所有單位（包括敵方）在防禦上承受等同於該次檢定成功數的士氣減值，最大降低爲 0 ，然後在攻擊檢定上獲得降低數等額的士氣加值（若該單位有能力免疫士氣減值，則也不會獲得對應的士氣加值）。受影響的單位可以透過一個意志檢定對抗你該次檢定，每有 1 個成功數，便可以少增加 1 點攻擊上的士氣加值與防禦上的士氣減值。施展本技能需要表演一段激昂的旋律，這意味着該技能是一個基於語言和聲音的能力。</p></div>
 </article>
-<article class="skill" data-branch="B 級人魚之歌技能樹">
+<article class="skill" id="k-5-1" data-branch="B 級人魚之歌技能樹">
 <h4>英雄之詩<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點意志力</span><span><b>射程</b>風度 *100 米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>一個場景</span></div>
 <p>只爲一人唱響的英雄之詩。</p><div class="effect"><p>選定射程範圍內的一個目標，之後你進行一次風度 + 表達 - 演唱檢定，你在該次檢定中每有一個成功數，便使其在攻擊檢定和防禦上獲得 1 點士氣加值，上限分別爲血統等級 *3 點；如果成功數大於 5 ，則再使其獲得 2 點快速醫療；如果成功數大於 8 ，則再使其獲得 2 點全傷害吸收。</p><p>特殊：該技能在同一時間內只能對一個單位起效，並且其所提供的效果皆無法與同名技能疊加計算，若在本技能持續期間對另一個單位施展本技能，則原本享受本技能效果的單位立刻失去所有由該技能帶來的效果。</p></div>
@@ -339,12 +355,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">A 級人魚之歌技能樹</h3>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="A 級人魚之歌技能樹">
+<article class="skill" id="k-6-0" data-branch="A 級人魚之歌技能樹">
 <h4>眠之詩<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>以你爲中心半徑等同於自身風度值 *100 米的球形範圍</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>每當歌聲響起，雙眼忍不住的閉合，夢境無時無刻不在召喚你。</p><div class="effect"><p>你進行一次風度 + 表達 - 演唱檢定，對範圍內所有單位造成等同於成功數的欲眠點數，該欲眠點數不可豁免，可疊加，你可以選擇最多不超過自身傳奇操控值 *1 個單位，使其免受本技能影響，這是一個 A 級影響心靈的效果。施展本技能需要表演一段催眠的循環小調，這意味着該技能是一個基於語言和聲音的能力。</p></div>
 </article>
-<article class="skill" data-branch="A 級人魚之歌技能樹">
+<article class="skill" id="k-6-1" data-branch="A 級人魚之歌技能樹">
 <h4>祭奠之詩<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>以你爲中心半徑等同於自身風度值 *100 米的球形範圍</span><span><b>目標</b>無</span><span><b>持續</b>一個場景</span></div>
 <p>歌聲中蘊含的魔力召喚來神蹟。</p><div class="effect"><p>每場景一次，你使範圍內的友方單位（包括自身）獲得等同於你血統等級的“神蹟”點數，“神蹟”點數持續一個場景。每個受影響的單位在其行動開始時，可以自由分配自己獲得的“神蹟”點數，每 1 點神蹟點數可以爲擁有者提供以下效果之一：</p><p>增加 1 點全傷害吸收。</p><p>在攻擊檢定上增加 8DP 士氣加值。</p><p>在防禦上增加 8 點士氣加值。</p><p>增加 1 點快速醫療，若自身已有快速醫療能力，則由自己選擇增加至哪一項快速醫療上。</p><p>使自身一個通用能量池的能量恢復 3 點。</p><p>每個受影響的單位在其行動開始時都可以重新分配自身的“神蹟”點數。</p><p>該技能是一個基於語言和聲音的能力，所提供的效果皆無法與同名技能疊加計算。</p></div>

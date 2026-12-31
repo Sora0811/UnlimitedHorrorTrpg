@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>欺愚者</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>我的名字是【】，萬千世界一切邪惡、罪孽、反面、虛假、死亡、黑暗、欺騙、疾病、毀滅的源頭。拼死的努力吧，我的玩具~</p><p>## 原典</p><p>騙子的無盡攻略</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">欺詐師</span>
@@ -138,13 +154,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：精神力</span><span class="mark tree">技能樹：開啓D級欺愚者技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="欺詐" data-level="D">
+<div class="tb" id="f-1-0" data-trait="欺詐" data-level="D">
 <div class="tb-name">欺詐<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你現在能夠用交際技能代替掩飾技能進行唬騙檢定；同時，你進行“匆忙的唬騙檢定”只需一個標準動作。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="欺詐"></div>
 
 </div>
-<div class="tb" data-trait="虛僞的強大" data-level="D">
+<div class="tb" id="f-1-1" data-trait="虛僞的強大" data-level="D">
 <div class="tb-name">虛僞的強大<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每場景一次，你可以花費自由動作支付1點精神力選擇自身其中一項屬性，隨後你在該屬性相關檢定上獲得1個附加成功，持續1個場景。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="虛僞的強大"></div>
@@ -160,19 +176,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓C級欺愚者技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="語言的力量" data-level="C">
+<div class="tb" id="f-1-2" data-trait="語言的力量" data-level="C">
 <div class="tb-name">語言的力量<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你正受到具有持續時間的效果影響時，若該效果會爲你提供加值，你能夠選擇該效果提供的其中一項加值並使其提供的加值增加1點，這是一個自由動作 ，選定後在該效果持續時間內不可改變，除非你再次受到該效果的影響 。</p><p>你同一時間 可以影響的效果爲你的傳奇操控 /個。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="語言的力量"></div>
 
 </div>
-<div class="tb" data-trait="虛僞的假象" data-level="C">
+<div class="tb" id="f-1-3" data-trait="虛僞的假象" data-level="C">
 <div class="tb-name">虛僞的假象</div>
 <div class="tb-text"><p>你可以花費標準動作支付3點精神力進行一次操控+交際（說服）檢定，並記錄該次檢定的成功數，隨後只要你不主動做出攻擊和敵對行爲（包括但不限於威嚇，說服，給隊友上BUFF，給目標上DEBUFF，當面安裝炸藥或掏槍指着對方等，具體由ST裁定），你的行爲在其他能夠感知到你的單位眼中都會變爲正常的行爲（例如你在酒席上脫衣裸奔，但在受影響的單位眼中你仍穿着筆挺的西裝漫步於會場之間。），這是一個等同於本稱號等級的影響心靈效果，持續時間等同於你該次檢定成功數*1輪。</p><p>當其他能夠感知到你的單位主動作出偵查檢定時，若其這次檢定成功數高於你記錄的成功數，則其在本場景內不會再受到本特性的效果影響。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="虛僞的假象"></div>
 
 </div>
-<div class="tb" data-trait="舌燦蓮花" data-level="C">
+<div class="tb" id="f-1-4" data-trait="舌燦蓮花" data-level="C">
 <div class="tb-name">舌燦蓮花</div>
 <div class="tb-text"><p>你可以花費標準動作進行一次操控+交際（說服）檢定，隨後造成以下其中一項效果：</p><p>1.選定你敏感範圍內一件體積不超過你該次檢定成功數的無主液態物體，該物體必須爲自然本質，隨後你能夠改變其溫度，最多隻能使其提升或降低100度，持續時間爲你該次檢定成功數*1輪，同一件物體在持續時間內無法多次受到本效果影響。</p><p>2.選定你敏感範圍內一件體積不超過你該次檢定成功數的無主固態物體，該物體必須爲自然本質，隨後你可以將你該次檢定視作一次智力+手藝-雕刻/建築檢定，隨後如同你對該物體進行了一次一般，以此改變該物體的外形（例如將一塊小石頭雕刻爲自由女神像，或是將泥土變爲一張板凳等，具體DC由ST決定）。</p><p>3.使以你爲中心半徑等同於你該次檢定成功數*1米的範圍內的友方目標免疫困難地形造成的影響，持續1個場景。這在畫面效果上表現爲難行的灌木叢會主動爲你分開，原本會阻礙人行動的藤蔓會無力地下垂等。</p><p>特殊的，由於該特性部分效果較爲含糊，因此ST可以選擇將該特性效果更改爲“在交際技能相關檢定上獲得2個附加成功。”</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="舌燦蓮花"></div>
@@ -188,13 +204,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓B級欺愚者技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="真實的欺詐" data-level="B">
+<div class="tb" id="f-1-5" data-trait="真實的欺詐" data-level="B">
 <div class="tb-name">真實的欺詐<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你現在能夠用交際技能代替掩飾技能進行唬騙檢定；同時，你進行“匆忙的唬騙檢定”只需一個標準動作。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="真實的欺詐"></div>
 
 </div>
-<div class="tb" data-trait="欺騙世界" data-level="B">
+<div class="tb" id="f-1-6" data-trait="欺騙世界" data-level="B">
 <div class="tb-name">欺騙世界<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你現在能夠花費一個標準動作支付5點精神力來進行一次操控+掩飾（唬騙）檢定，隨後使你敏感範圍內總體積之和不超過該次檢定成功數的無支線自然本質物體在持續時間內改變外形，例如讓泥土形成能夠供人通過的橋樑，讓湖泊分開形成能夠讓人通過的道路，將鋼筋扭成麻花等，持續時間等同於你該次檢定成功數*1輪，你也可以花費一個迅捷動作立刻結束持續時間。</p><p>這無法改變物體的本質，即你無法讓岩漿或湖泊變成冰，不能讓紙張像鋼鐵一樣堅硬，也無法藉此從泥土中提取礦物質，具體可由ST裁定。</p><p>由於該特性效果較爲含糊，並且對ST計算量要求較大，ST有權不開放本特性，若如此做，則本特性效果更改爲“人物可以花費一個自由動作支付5點精神力，隨後在對抗性檢定上獲得等同於自身操控值一半的修行加值，持續一個場景。”</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="欺騙世界"></div>
@@ -208,22 +224,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>虛假的力量<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>1點精神力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>你欺騙自己，用拆東牆補西牆的方式獲得了更強的力量。</p><div class="effect"><p>啓動後，你選擇自身一項屬性，使其承受1點表現減值</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>強制癒合<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點精神力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個自願目標</span><span><b>持續</b>立即</span></div>
 <p>你欺詐身體的肌肉，強行收攏將傷口閉合</p><div class="effect"><p>你每消耗1個成功數便可以將目標1點衝擊傷害恢復至完好</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>萬物之語<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>你向萬物詢問，而他們給予你回答</p><div class="effect"><p>你現在能夠與任何生物進行交流。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>虛假的身份<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點精神力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>你以欺騙的形式獲得了合理（？）的身份。</p><div class="effect"><p>若該次檢定有5個成功數，則你手中會出現進入該場所需要的一種身份的相關證件和服裝</p></div>
@@ -231,12 +247,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>時間欺騙<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>見下</span><span><b>消耗</b>3點精神力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>傳奇操控*1小時</span></div>
 <p>你欺騙了時間，將能力的開端悄悄藏了起來。</p><div class="effect"><p>你以此法施展的能力不會生效，但在本技能持續時間內</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>絕對欺騙<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點精神力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>成功數*1輪</span></div>
 <p>你的欺詐無法被凡人的意志所阻擋。</p><div class="effect"><p>若你在該次檢定中勝出，則不管你該次唬騙說的話有多麼不可思議</p></div>
@@ -244,7 +260,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>虛假的稱讚<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點精神力</span><span><b>射程</b>操控*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一件物品</span><span><b>持續</b>檢定成功數*1輪</span></div>
 <p>你向世界誇耀這件物品的強大，以至於祂也將信將疑。</p><div class="effect"><p>你進行一次操控+交際（交涉）檢定</p></div>

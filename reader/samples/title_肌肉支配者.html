@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>肌肉支配者</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>可以用妖力強化自己的肌肉，獲得各種樸實無華的效果。</p><p>## 肌肉強化</p><p>你消耗一個自由動作，支付 1 點妖力，你在力量上獲得 3 點增強加值，持續時間爲你的意志值 + 耐力 / 輪。</p><p>### 肌肉增幅</p><p>你現在在使用“肌肉強化”的能力時，你獲得一個增幅能力。每擁有一個肌肉支配者的技能，則其可以增幅 1 次，每額外消耗 1 點妖力，則你在力量上再額外獲得 1 點增強加值。</p><p>### 空氣彈</p><p>你的肌肉擁有無與倫比的小範圍爆發力，甚至可以憑藉彈指的風壓傷人。當你處於“肌肉強化”狀態下時，你可以以一個標準動作進行力量＋運動（輕投擲武器）檢定以進行遠程投擲攻擊，武器傷害（風壓）爲 1L ，基礎射程 10 米。</p><p>### 肌肉支配者技能樹</p><p>#### 貫穿肌肉</p><p>價格：D+500</p><p>動作：被動</p><p>效果：你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你以力量進行攻擊檢定時獲得 1 點破甲。</p><p>#### 霸氣肌肉</p><p>價格：D+500</p><p>動作：被動</p><p>效果：你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你以力量進行攻擊檢定時，若需要以力量計算傷害上限則額外獲得 1 點傷害上限。</p><p>#### 膨脹肌肉</p><p>價格：D+500</p><p>動作：被動</p><p>效果：你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你的體積增加 1 點。</p><p>#### 盔甲肌肉</p><p>價格：D+500</p><p>動作：被動</p><p>好的肌肉猶如盔甲一般在保護着你。</p><p>效果：你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你的天生防禦增加 1 點。</p><p>#### 靈巧肌肉</p><p>價格：D+500</p><p>動作：被動</p><p>你巧妙地操縱肌肉運動，以微妙的變化改變姿態從而避過攻擊。</p><p>效果：你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你增加 1 點閃避防禦。</p><p>#### 暴力肌肉</p><p>價格：C+1000</p><p>動作：被動</p><p>效果：你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你的力量相關檢定獲得 1 點附加成功。</p><p>#### 強橫肌肉</p><p>價格：C+1000</p><p>動作：被動</p><p>效果：你通過“肌肉增幅”增幅消耗的妖力，若增幅 4 次，則你以力量進行的相關檢定獲得【 9 加骰】，若增幅 8 次，則你以力量進行的相關檢定獲得【 8 加骰】。</p><p>#### 強健肌肉</p><p>價格：C+1000</p><p>動作：被動</p><p>好的肌肉不僅有爆發力，而且有耐力。</p><p>效果：你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你的耐力獲得 1 點增強加值。</p><p>#### 柔韌肌肉</p><p>價格：C+1000</p><p>動作：被動</p><p>好的肌肉不僅強壯，而且柔韌靈活。</p><p>效果：你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你的敏捷獲得 1 點增強加值。</p><p>#### 堅硬肌肉</p><p>價格：C+1000</p><p>動作：被動</p><p>好的肌肉堅硬如鐵。</p><p>效果：你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你的肉體獲得 1 點硬度。</p><p>可選：若 ST 認爲玩家表現卓越且合理，可以選擇開放以下能力給玩家。</p><p>#### 十二成力量</p><p>價格：64XP</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a> <a href="#extra-features">其他特性</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+2000</span>
@@ -164,27 +180,27 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>貫穿肌肉<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你以力量進行攻擊檢定時獲得 1 點破甲。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>霸氣肌肉<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你以力量進行攻擊檢定時，若需要以力量計算傷害上限則額外獲得 1 點傷害上限。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>膨脹肌肉<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你的體積增加 1 點。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>盔甲肌肉<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>好的肌肉猶如盔甲一般在保護着你。</p><div class="effect"><p>你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你的天生防禦增加 1 點。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>靈巧肌肉<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>你巧妙地操縱肌肉運動，以微妙的變化改變姿態從而避過攻擊。</p><div class="effect"><p>你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你增加 1 點閃避防禦。</p></div>
@@ -192,34 +208,34 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>暴力肌肉<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你的力量相關檢定獲得 1 點附加成功。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>強橫肌肉<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>你通過“肌肉增幅”增幅消耗的妖力，若增幅 4 次，則你以力量進行的相關檢定獲得【 9 加骰】，若增幅 8 次，則你以力量進行的相關檢定獲得【 8 加骰】。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-7" data-branch="">
 <h4>強健肌肉<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>好的肌肉不僅有爆發力，而且有耐力。</p><div class="effect"><p>你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你的耐力獲得 1 點增強加值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-8" data-branch="">
 <h4>柔韌肌肉<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>好的肌肉不僅強壯，而且柔韌靈活。</p><div class="effect"><p>你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你的敏捷獲得 1 點增強加值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-9" data-branch="">
 <h4>堅硬肌肉<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>好的肌肉堅硬如鐵。</p><div class="effect"><p>你通過“肌肉增幅”增幅消耗的妖力，每增幅 1 次，則你的肉體獲得 1 點硬度。 可選：若 ST 認爲玩家表現卓越且合理，可以選擇開放以下能力給玩家。</p></div>
 </article>
 </div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-10" data-branch="">
 <h4>十二成力量<span class="price">64XP</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>現在你使用“肌肉增幅”能力時投入的妖力可以超過上限。超限投入的妖力正常生效，但有如下作用： 每超出 1 點則會使你的沉着和感知暫時降低 1 點，這是屬性傷害。持續時間結束後，該屬性會自動恢復。 在你身邊半徑爲你的耐力值 *10 米的範圍內，你進行意志檢定，所有生物需要強韌豁免，若你成功，則會在其輪開始時吸取 1 點生命值（受到 1 點不可避免的惡性傷害，你將 1 點生命值轉爲完好）。每通過本能力吸取 5 點生命值，會使你的屬性回覆 1 點，由你選擇回覆哪一項。 你使用此能力時，超限投入的妖氣值不得超過你的感知值或沉着值取低的三分之一。</p></div>
@@ -228,22 +244,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 </section>
 <section id="extra-features" class="block"><h2>其他特性</h2><div class="features">
-<article class="feature">
+<article class="feature" id="f-1-0">
 <h3>肌肉強化<span class="ref">p6、p8</span></h3>
 <div class="ftext"><p>你消耗一個自由動作，支付 1 點妖力，你在力量上獲得 3 點增強加值，持續時間爲你的意志值 + 耐力 / 輪。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-1">
 <h3>肌肉增幅 <span class="rank">雙特性</span><span class="ref">p6、p9</span></h3>
 <div class="ftext"><p>你現在在使用“肌肉強化”的能力時，你獲得一個增幅能力。每擁有一個肌肉支配者的技能，則其可以增幅 1 次，每額外消耗 1 點妖力，則你在力量上再額外獲得 1 點增強加值。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-2">
 <h3>空氣彈<span class="ref">p6、p10</span></h3>
 <div class="ftext"><p>你的肌肉擁有無與倫比的小範圍爆發力，甚至可以憑藉彈指的風壓傷人。當你處於“肌肉強化”狀態下時，你可以以一個標準動作進行力量＋運動（輕投擲武器）檢定以進行遠程投擲攻擊，武器傷害（風壓）爲 1L ，基礎射程 10 米。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-3">
 <h3>黑暗生物 <span class="rank">負特性</span><span class="ref">p6</span></h3>
 <div class="ftext"><p>空氣彈，黑暗生物（負特性）</p></div>
 

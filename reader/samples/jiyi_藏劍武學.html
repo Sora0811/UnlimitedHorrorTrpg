@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>藏劍武學</h1>
 <div class="summary"><p>藏劍山莊精於外門劍法，以鑄藝聞名天下，其武學進境不走正統，不修內功，卻亦有其獨特之處。</p><p>藏劍弟子身負輕重二劍，輕劍行君子之風，翩然游龍，重劍化鍛冶之法，大巧不工。</p><p>藏劍心法以劍意御劍，厚積薄發，可有持劍，心劍，勢劍，天劍等數個進境。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s1">持劍之境</a> <a href="#s2">藏劍武學技能</a></nav>
-<section id="s0" id="sec-6612865030322704640" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7301900002882504022" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">持劍</span>
@@ -165,33 +181,33 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">藏劍武學</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="藏劍武學">
+<article class="skill" id="k-2-0" data-branch="藏劍武學">
 <h4>行舟劍法<span class="price">D+500</span></h4>
 <p>行舟劍法輕靈飄逸，宛若游龍，這是一個身法。</p><p>在問水訣下以輕劍攻擊時，你可以在攻擊前或後以迅捷動作進行一次移動，移動距離上限是你速度的一半。</p><p>此外，你在問水訣下以輕劍攻擊時額外獲得 5 點劍意。</p>
 </article>
-<article class="skill" data-branch="藏劍武學">
+<article class="skill" id="k-2-1" data-branch="藏劍武學">
 <h4>楓晚劍法<span class="price">D+500</span></h4>
 <p>楓晚劍法大巧不工，剛正威猛。</p><p>在山居劍意下以重劍攻擊時，那麼你可以在以下三個選擇中進行一個選擇：</p><p>1. 消耗 10 點劍意，獲得 +1 附加成功</p><p>2. 額外消耗一個移動動作和 20 點劍意，獲得 +3 附加成功</p><p>3. 額外消耗一個移動動作，一個迅捷動作和 40 點劍意，再獲得 +6 附加成功</p>
 </article>
-<article class="skill" data-branch="藏劍武學">
+<article class="skill" id="k-2-2" data-branch="藏劍武學">
 <h4>嘯日<span class="price">D+500</span></h4>
 <p>每場景一次，以一個自由動作收起手中的輕劍 / 重劍的同時拔出身上的重劍 / 輕劍。</p><p>若使用技能時身上帶有劍意，則觸發額外效果：劍意爆發將衝破身上的一切阻滯，你每消耗 20 點劍意則可以降低生理上的 1 點不良狀態。</p>
 </article>
-<article class="skill" data-branch="藏劍武學">
+<article class="skill" id="k-2-6" data-branch="藏劍武學">
 <h4>泉凝月<span class="price">D+500</span></h4>
 <p>以一個直覺動作，你可以將劍意凝爲護盾，在判定上可以理解爲臨時生命，每消耗 15 點劍意，護盾就有 1 點生命值。</p><p>沒有用完的護盾在戰鬥結束後自然消散。</p>
 </article>
 </div>
 <div class="skills">
-<article class="skill" data-branch="藏劍武學">
+<article class="skill" id="k-2-3" data-branch="藏劍武學">
 <h4>玉虹貫日<span class="price">500</span></h4>
 <p>當你在問水訣下以輕劍發動衝鋒時，你額外獲得 20 點劍意。</p>
 </article>
-<article class="skill" data-branch="藏劍武學">
+<article class="skill" id="k-2-4" data-branch="藏劍武學">
 <h4>雪斷橋<span class="price">1000</span></h4>
 <p>每場景一次，以一個自由動作發動，你獲得 50 點劍意。</p>
 </article>
-<article class="skill" data-branch="藏劍武學">
+<article class="skill" id="k-2-5" data-branch="藏劍武學">
 <h4>鶯鳴柳<span class="price">1000</span></h4>
 <p>使你的劍意上限加倍，變爲 200 。</p>
 </article>

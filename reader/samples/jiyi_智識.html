@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>智識</h1>
@@ -134,7 +150,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="技能">
 <h3 class="branch-h">技能</h3>
 <div class="skills">
-<article class="skill" data-branch="技能">
+<article class="skill" id="k-0-0" data-branch="技能">
 <h4>智識</h4>
 <div class="smeta"><span><b>動作</b>迅捷</span><span><b>消耗</b>2 或 DC2</span></div>
 <p>探尋敵人弱點的方法是獲勝的法門。你獲得了以自身的修爲去尋找敵人所畏懼之物的法門。只要你能夠看到敵人，就可以使用這一能力，但每一場景對每一敵人只能使用一次。用【智力＋白刃】的一半作爲 DP ，不同的成功會獲得不同等級的信息。此外，若你明確知道對方的弱點，並針對弱點攻擊，則你可以將智識判定的成功數加在攻擊判定上，這是洞察加值，這一效果持續一個場景。</p><p>特殊：智識的檢定無法使用意志力的基礎用法。</p><p>成功數 效果</p><p>1 人所共知的弱點（人被砍下頭或刺穿心臟就會死）（你不需要知道目標是人類就可判斷出這一弱點</p><p>3 比較著名的弱點（吸血鬼怕陽光、心臟被木樁刺穿會死、狼人怕銀）（你不需要知道目標是吸血鬼或狼人）</p><p>5 一般的弱點（擊破對方 DR 的方法、對方能力抗力所不能抵抗的能量、身上不具備防彈特性的部位等）</p><p>8 較難攻破的個體化的弱點（看出阿基利斯的弱點在跟腱、齊格弗裏德的弱點是後心葉痕、紫龍的弱點是龍紋的右爪）</p>
@@ -145,7 +161,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="進化技">
 <h3 class="branch-h">進化技</h3>
 <div class="skills">
-<article class="skill" data-branch="進化技">
+<article class="skill" id="k-0-1" data-branch="進化技">
 <h4>七曜之氛<span class="price">12XP</span></h4>
 <p>以一個迅捷動作，消耗 3 點能量，你可以使一個 5 米 / 感知值內的隊友與你共享“智識”帶來的好處。</p>
 </article>

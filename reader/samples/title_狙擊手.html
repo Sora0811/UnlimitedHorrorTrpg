@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>狙擊手</h1>
@@ -131,20 +147,20 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>這一強化針對使用槍械的遠程打擊者，如果ST允許，也可以應用於弓箭等其他不太違和的遠程武器。若如此做，則將前提中的“槍械”改爲“弓箭”。並將資源中下述所有的“槍械”改爲“弓箭”，“狙擊槍”改爲“弓箭”。</p><p>## D</p><p>價格：D+1000</p><p>能量池：無</p><p>技能樹：開啓D級狙擊手技能樹</p><p>特性：瞄準大師（三特性）、離奇出手（雙特性）</p><p>由於沒有能量池，額外獲得1個特性。</p><p>無</p><p>無</p><p>無</p><p>One shoot, one kill!：你習慣了用第一發子彈終結戰鬥，開第二槍對你來說就是一種失敗。</p><p>每個敵人一次，當本場戰鬥其第一次受到來源爲你的瞄準射擊時，你的破甲和破魔獲得相當於你傳奇決心+槍械技能等級帶來的附加成功數/點的提升，並且忽略等同於本數值的傷害吸收或者傷害減免，由你選擇。</p><p>### 死亡直覺</p><p>當你的視線完全聚焦在你的狙擊目標上時，你的潛意識也會竭力調動你的感官，這使得你更加謹慎而致命，不放過你周圍一絲機會或是細微的危險徵兆。這使得你獲得等同於敏感視覺範圍的盲感。在你的盲感範圍內，你免疫A級措手不及，也無法被突襲。</p><p>### D級狙擊手技能樹</p><p>#### 超距打擊</p><p>價格：D+500</p><p>動作：被動</p><p>由於本技能是反射動作啓動，所以在本技能的使用時間內，其他任何目標不得使用反射動作。</p><p>增幅：強烈的執念使得你在啓動決死一擊時，可以額外消耗意志力爲決死一擊附加額外的效果：</p><p>**消耗意志力上限30%的意志力**</p><p>決死一擊無視非【神兵】肉體的天生防禦，無視非【神兵】盔甲或者盾牌提供的盔甲防禦與盾牌防禦。</p><p>**白色死神**</p><p>價格：A+ 4 000</p><p>動作：移動動作</p><p>能耗：5點意志力</p><p>射程：以自身爲中心</p><p>目標：所有目標</p><p>範圍：視距範圍</p><p>持續：一個場景/解消</p></div></section>
-<section id="s1" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 D 級狙擊手技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="瞄準大師" data-level="D">
+<div class="tb" id="f-2-0" data-trait="瞄準大師" data-level="D">
 <div class="tb-name">瞄準大師<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你的瞄準上限額外增加2點，你每有1點傳奇沉着則再增加1點。當你攻擊特定部位時，你忽略等同於瞄準輪數的部位減值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="瞄準大師"></div>
 
 </div>
-<div class="tb" data-trait="離奇出手" data-level="D">
+<div class="tb" id="f-2-1" data-trait="離奇出手" data-level="D">
 <div class="tb-name">離奇出手<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>出手的速度往往能夠決定生死，嚴苛的訓練讓你能夠以不可思議的速度取出武器。你可以以迅捷動作取用任何槍械，如果你同時擁有即時備戰專長，那麼你取用觸手可及的槍械只需要一個自由動作。</p><p>同時，你在進行了一次從瞄準中獲益的射擊之後，無視武器原本的裝填需求，可以立即以一個自由動作爲其完成一次裝填。（這並不意味着你可以用單發武器進行掃射）</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="離奇出手"></div>
@@ -159,13 +175,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 C 級狙擊手技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="超級瞄準" data-level="C">
+<div class="tb" id="f-2-2" data-trait="超級瞄準" data-level="C">
 <div class="tb-name">超級瞄準<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>現在你每瞄準一輪，你獲得的DP獎勵變爲稱號等級。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="超級瞄準"></div>
 
 </div>
-<div class="tb" data-trait="隱匿伏擊" data-level="C">
+<div class="tb" id="f-2-3" data-trait="隱匿伏擊" data-level="C">
 <div class="tb-name">隱匿伏擊<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你在伏擊時能深入地和環境融爲一體。你可以在瞄準的同時進行一次隱匿，並在隱藏檢定上獲得和瞄準獎勵等同的環境加值，這個獎勵在你進行瞄準後的第一次攻擊後消失。</p><p>同時，當你攻擊的目標若未意識到你的存在，則目標針對這次攻擊視爲相當於稱號等級的措手不及。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="隱匿伏擊"></div>
@@ -179,13 +195,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 B 級狙擊手技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="死星" data-level="B">
+<div class="tb" id="f-2-4" data-trait="死星" data-level="B">
 <div class="tb-name">死星<span class="rank">三特性</span></div>
 <div class="tb-text"><p>狙擊手的要害打擊更爲精確，也更爲致命。當你造成惡性傷害或你造成的嚴重傷害轉化爲惡性傷害時，每一點都會使目標受到1點額外的嚴重傷害。（死星帶來的額外傷害不能被轉化爲惡性傷害）。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="死星"></div>
 
 </div>
-<div class="tb" data-trait="子彈時間" data-level="B">
+<div class="tb" id="f-2-5" data-trait="子彈時間" data-level="B">
 <div class="tb-name">子彈時間</div>
 <div class="tb-text"><p>即使意識到了也無法躲避，這是屠殺雜技演員的技巧。</p><p>敏捷和感知任意一項低於狙擊手的感知的對象無法忽視狙擊手射擊武器的高速優勢。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="子彈時間"></div>
@@ -199,13 +215,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 A 級狙擊手技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="One shoot, one kill!" data-level="A">
+<div class="tb" id="f-2-6" data-trait="One shoot, one kill!" data-level="A">
 <div class="tb-name">One shoot, one kill!<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你習慣了用第一發子彈終結戰鬥，開第二槍對你來說就是一種失敗。</p><p>每個敵人一次，當本場戰鬥其第一次受到來源爲你的瞄準射擊時，你的破甲和破魔獲得相當於你傳奇決心+槍械技能等級帶來的附加成功數/點的提升，並且忽略等同於本數值的傷害吸收或者傷害減免，由你選擇。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="One shoot, one kill!"></div>
 
 </div>
-<div class="tb" data-trait="死亡直覺" data-level="A">
+<div class="tb" id="f-2-7" data-trait="死亡直覺" data-level="A">
 <div class="tb-name">死亡直覺<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你的視線完全聚焦在你的狙擊目標上時，你的潛意識也會竭力調動你的感官，這使得你更加謹慎而致命，不放過你周圍一絲機會或是細微的危險徵兆。這使得你獲得等同於敏感視覺範圍的盲感。在你的盲感範圍內，你免疫A級措手不及，也無法被突襲。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="死亡直覺"></div>
@@ -218,12 +234,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>超距打擊<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>射程就是射手的生命線。</p><div class="effect"><p>當你使用狙擊槍或其它遠程武器時，你在槍械技能等級上每有一點附加成功，你槍械的極限射程就提升一倍，如常承受射程減值。……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>快速轉移<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>如果你在同一個地方開了兩槍，那麼第三槍打中的就是自己的腦袋。</p><div class="effect"><p>狙擊手可以將攻擊插在移動中進行，這表現爲你在移動的過程中，可以如常發動攻擊。……</p></div>
@@ -231,17 +247,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-2" data-branch="">
 <h4>廣域偵察<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>敏銳的視覺和戰術偵察動作的結合使得你的視線範圍遠超常人。</p><div class="effect"><p>你的視線能夠覆蓋身周的360度，你的敏感視覺範圍翻倍，但是這不會同步擴大你的模糊視距。……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-3" data-branch="">
 <h4>超凡射擊<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>當你進行瞄準射擊時，你進行一個沉着檢定，本次檢定獲得你槍械技能等級帶來的附加成功。……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-4" data-branch="">
 <h4>心似鋼鐵<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>附加在一個瞄準射擊中</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>自身</span><span><b>持續</b>立即</span></div>
 <p>“我是一塊石頭，沒有呼吸，沒有聲音，沒有顫抖。”……</p><div class="effect"><p>當你持有狙擊槍，並且進行瞄準射擊的時候，你可以發動本能力……</p></div>
@@ -249,17 +265,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-5" data-branch="">
 <h4>恐懼狙擊<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>“顫抖吧，恐懼吧！無力反抗，無路可逃，你們唯一的選擇就是死亡。”</p><div class="effect"><p>當你進行瞄準射擊併成功造成傷害時，所有意識到這次攻擊，並且在你射擊範圍內的敵人都會感受到危險並戰慄。……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-6" data-branch="">
 <h4>戰場幽魂<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>你掌握了消除自己的氣息乃至存在感的隱匿方法。觀測者會下意識地忽略你的存在。</p><div class="effect"><p>若你擁有反偵測能力，則目標想精確定位你則必須先以感知+調查（偵查）檢定對抗你的敏捷+躲藏（隱藏）檢定……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-7" data-branch="">
 <h4>Maximum Rifle<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>附加在一次瞄準射擊中</span><span><b>消耗</b>3點意志力</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>僅僅是一槍。</p><div class="effect"><p>狙擊手在進行瞄準射擊時可以指定額外的目標，額外目標不需要和主目標相鄰……</p></div>
@@ -267,28 +283,28 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-8" data-branch="">
 <h4>決死一擊<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>5點意志力</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>距離就是狙擊手的生命，而這一手是以生命爲賭注的絕殺把戲。</p><div class="effect"><p>當有目標處於你5米範圍內時，你可以發動本能力。……</p></div>
 <p class="snote">特殊：本技能使用時其他目標不得使用反射動作</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-9" data-branch="">
 <h4>白色死神<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>5點意志力</span><span><b>射程</b>以自身爲中心</span><span><b>範圍</b>視距範圍</span><span><b>目標</b>所有目標</span><span><b>持續</b>一個場景/解消</span></div>
 <p>你的存在本身就是狙擊手最爲可怖的傳說之具現。……</p><div class="effect"><p>你啓動本能力，在範圍內開啓一個固有結界：……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-10" data-branch="">
 <h4>裁決宣告<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>5點意志力</span><span><b>射程</b>見下</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>一場恐怖片</span></div>
 <p>你的狙殺超越了時間和空間的桎梏，你以決絕的語言宣告目標必然被毀滅的命運。……</p><div class="effect"><p>你宣言一個你知曉名字或任何其它可以作爲識別標誌的代號的目標。……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-11" data-branch="">
 <h4>絕命狂徒<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>見下</span><span><b>消耗</b>5點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>你愛上與死亡擦肩而過的體驗……</p><div class="effect"><p>決死一擊不再是一種迫不得已的選擇，而是你刻意追求並享受的戰鬥方式。……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-12" data-branch="">
 <h4>決死-真實死亡<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>當你於回合外，目標對你進行攻擊時，你以反射動作發動決死一擊時，你可以選擇先承受對方的攻擊，再發出決死一擊。……</p></div>

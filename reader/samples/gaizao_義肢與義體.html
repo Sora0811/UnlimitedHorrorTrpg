@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>義肢與義體</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">義體</a></nav>
 <div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="義肢：戰鬥型機械臂" onclick="setBranch(this.dataset.b)">義肢：戰鬥型機械臂</button><button type="button" class="bb-btn" data-b="義肢：戰鬥型機械臂ＭＫ２" onclick="setBranch(this.dataset.b)">義肢：戰鬥型機械臂ＭＫ２</button><button type="button" class="bb-btn" data-b="義肢：戰鬥型機械腿" onclick="setBranch(this.dataset.b)">義肢：戰鬥型機械腿</button><button type="button" class="bb-btn" data-b="義體：狂戰士體" onclick="setBranch(this.dataset.b)">義體：狂戰士體</button><button type="button" class="bb-btn" data-b="義體：YoRHa Type B（E）" onclick="setBranch(this.dataset.b)">義體：YoRHa Type B（E）</button><button type="button" class="bb-btn" data-b="義體：YoRHa Type S" onclick="setBranch(this.dataset.b)">義體：YoRHa Type S</button><button type="button" class="bb-btn" data-b="義體：YoRHa Type A" onclick="setBranch(this.dataset.b)">義體：YoRHa Type A</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="義肢：戰鬥型機械臂">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+500（一套）</span>
@@ -138,37 +154,37 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">義肢：戰鬥型機械臂</div>
 <div class="marks"><span class="mark attr">屬性：力量+1，敏捷+1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性疊加" data-level="D">
+<div class="tb" id="f-1-0" data-trait="屬性疊加" data-level="D">
 <div class="tb-name">屬性疊加</div>
 <div class="tb-text"><p>本改造帶來的屬性加值與人機改造下的屬性相疊加。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="屬性疊加"></div>
 
 </div>
-<div class="tb" data-trait="強大手臂" data-level="D">
+<div class="tb" id="f-1-1" data-trait="強大手臂" data-level="D">
 <div class="tb-name">強大手臂</div>
 <div class="tb-text"><p>你的近戰攻擊檢定獲得1點附加成功。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="強大手臂"></div>
 
 </div>
-<div class="tb" data-trait="臂刃槽" data-level="D">
+<div class="tb" id="f-1-2" data-trait="臂刃槽" data-level="D">
 <div class="tb-name">臂刃槽</div>
 <div class="tb-text"><p>獲得一個臂刃槽插件。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="臂刃槽"></div>
 
 </div>
-<div class="tb" data-trait="能量槽" data-level="D">
+<div class="tb" id="f-1-3" data-trait="能量槽" data-level="D">
 <div class="tb-name">能量槽</div>
 <div class="tb-text"><p>獲得一個能量槽插件。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能量槽"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="D">
+<div class="tb" id="f-1-4" data-trait="超載" data-level="D">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得1點力量和1點敏捷，只能超載1次。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="超載"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="D">
+<div class="tb" id="f-1-5" data-trait="能耗" data-level="D">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據5點能源 上限。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能耗"></div>
@@ -185,25 +201,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">義肢：戰鬥型機械臂ＭＫ２</div>
 <div class="marks"><span class="mark attr">屬性：力量+1，敏捷+1，耐力+1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="粒子炮" data-level="C">
+<div class="tb" id="f-1-6" data-trait="粒子炮" data-level="C">
 <div class="tb-name">粒子炮<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的手心安裝有一門粒子炮。</p><p>分類：步槍</p><p>武器基本屬性：武器傷害7L，破甲4，基本射出100米</p><p>武器特殊屬性：【能量武器】</p><p>光能武器：本武器造成光能傷害。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="粒子炮"></div>
 
 </div>
-<div class="tb" data-trait="強大手臂" data-level="C">
+<div class="tb" id="f-1-7" data-trait="強大手臂" data-level="C">
 <div class="tb-name">強大手臂</div>
 <div class="tb-text"><p>你的近戰攻擊檢定再獲得2點附加成功。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="強大手臂"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="C">
+<div class="tb" id="f-1-8" data-trait="超載" data-level="C">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得1點力量，1點敏捷和1點耐力，只能超載2次。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="超載"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="C">
+<div class="tb" id="f-1-9" data-trait="能耗" data-level="C">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>每次攻擊消耗5點能量。</p><p>佔據10點能源 上限。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="能耗"></div>
@@ -220,31 +236,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">義肢：戰鬥型機械腿</div>
 <div class="marks"><span class="mark attr">屬性：力量+2，敏捷+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性疊加" data-level="D">
+<div class="tb" id="f-1-10" data-trait="屬性疊加" data-level="D">
 <div class="tb-name">屬性疊加</div>
 <div class="tb-text"><p>本改造帶來的屬性加值與人機改造下的屬性相疊加。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="屬性疊加"></div>
 
 </div>
-<div class="tb" data-trait="快速移動" data-level="D">
+<div class="tb" id="f-1-11" data-trait="快速移動" data-level="D">
 <div class="tb-name">快速移動</div>
 <div class="tb-text"><p>你的陸地速度增加20米。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="快速移動"></div>
 
 </div>
-<div class="tb" data-trait="奔跑助力" data-level="D">
+<div class="tb" id="f-1-12" data-trait="奔跑助力" data-level="D">
 <div class="tb-name">奔跑助力</div>
 <div class="tb-text"><p>跳躍無需助跑，並且運動（跳躍）檢定獲得3DP器械加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="奔跑助力"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="D">
+<div class="tb" id="f-1-13" data-trait="超載" data-level="D">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得1點力量和1點敏捷，只能超載1次。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="超載"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="D">
+<div class="tb" id="f-1-14" data-trait="能耗" data-level="D">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據5點能源 上限。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能耗"></div>
@@ -260,7 +276,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">義體：狂戰士體</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="負效" data-level="B">
+<div class="tb" id="f-1-15" data-trait="負效" data-level="B">
 <div class="tb-name">負效<span class="rank">特殊</span></div>
 <div class="tb-text"><p>效果：</p><p>1.你無法應用任何變身能力，自身基礎屬性變爲力量12，敏捷16，耐力12，2天防，體積5，能源上限120。</p><p>2.你獲得【義體特性】。</p><p>3.你視爲已經穿戴動力盔甲（重甲），獲得盔甲防禦12/12，DR4/精金，4點全能量抗力。</p><p>4.你的近戰攻擊檢定獲得2點附加成功，運動技能檢定獲得6DP器械加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="負效"></div>
@@ -275,7 +291,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">義體：YoRHa Type B（E）</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="負效" data-level="C">
+<div class="tb" id="f-1-16" data-trait="負效" data-level="C">
 <div class="tb-name">負效<span class="rank">特殊</span></div>
 <div class="tb-text"><p>效果：</p><p>1.你無法應用任何變身能力，自身基礎屬性變爲力量11，敏捷11，耐力6，4天防，體積5，能源上限60。</p><p>2.你獲得【義體特性】，並且由於大腦也被替換了，你無法使用【人工腦改造】。</p><p>3.基礎移動速度+20米，跳躍無需助跑，並且運動檢定獲得4DP器械加值。</p><p>4. 你可以在你的白刃/肉搏/槍械/駕駛中選擇兩項，各提升1級（最高不超過 8 級），並且你可以選擇一個你所提升的技能的相關專長，獲得那個專長的1-2級（如果有的話）。你選擇提升的技能下的專業現在爲你提供3dp的加值 。</p><p>5. 你的武器可以懸浮在你的背後，這不會計算入你的負重中。可以放置兩把武器。在你背上的武器視爲你 已經裝備在手中 ，你使用這些武器不需要接觸到這些武器， 這些 武器的力量需求 減少2點 。這項機能所選擇的武器體積不可超過 8 ，並且兩把武器的體積總和不可超過1 5 。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="負效"></div>
@@ -290,7 +306,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">義體：YoRHa Type S</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="負效" data-level="C">
+<div class="tb" id="f-1-17" data-trait="負效" data-level="C">
 <div class="tb-name">負效<span class="rank">特殊</span></div>
 <div class="tb-text"><p>效果：</p><p>1.你無法應用任何變身能力，自身基礎屬性變爲力量6，敏捷11，耐力11，2天防，體積5，能源上限30。</p><p>2.你獲得【義體特性】，並且由於大腦也被替換了，你無法使用【人工腦改造】。</p><p>3.由於9S的特殊設計，你無法兌換任何瞳術，並失去已有的瞳術。 你獲得你感知*5米盲視 。</p><p>4. 你可以在你的 調查 /電腦/駕駛/ 科學/學識 中選擇兩項，提升 1 級（最高 8 ）。並且你在 調查 和與電腦相關的檢定中獲得 4DP 器械加值。</p><p>5. 你可以以一個整輪動作， 對 一個 敏感範圍內 具有電子儀器的目標進行駭客入侵， 如果有人正在操作該儀器，則雙方進行 智力+電腦對抗 ，若該儀器無主且無智能，則你進行一次智力+電腦判定，入侵DC=1+目標支線等級*3。若對方爲智能機械，則你用智力+電腦對抗其意志。成功後，目標將癱瘓你的電腦技能等級輪。</p><p>6.當駕駛載具攻擊時，可以直接用駕駛技能作判定，而非攻擊技能和駕駛技能取低。</p><p>7. 你的武器可以懸浮在你的背後，這不會計算入你的負重中 ， S型只可放置一把。在你背上的武器視爲你 已經裝備在手中 ，你使用這些武器不需要接觸到這些武器， 這些 武器的力量需求 減少2點 。這項機能所選擇的武器體積不可超過 8 。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="負效"></div>
@@ -305,7 +321,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">義體：YoRHa Type A</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="負效" data-level="C">
+<div class="tb" id="f-1-18" data-trait="負效" data-level="C">
 <div class="tb-name">負效<span class="rank">特殊</span></div>
 <div class="tb-text"><p>效果：</p><p>1.你無法應用任何變身能力，自身基礎屬性變爲力量11，敏捷6，耐力11，4天防，體積5，能源上限60。</p><p>2.你獲得【義體特性】，並且由於大腦也被替換了，你無法使用【人工腦改造】。</p><p>3.基礎移動速度上升20米，跳躍無需助跑，並且運動檢定獲得4點器械加值。</p><p>4. 你的肉搏和白刃技能上升 1 級 （最高到8） ，並且選擇一個白刃或肉搏的相關專長 提升2級 。</p><p>5.超載：一天一次， 你進入狂戰士模式 。取代正常的超載效果， 你 每輪結束時 受到 進入超載時間輪數 點 不可避免的嚴重 傷害 。 在這個狀態下，你的力量+ 5器械加值 ，敏捷+ 5器械加值 ， 基礎 速度上升20米，攻擊檢定獲得5 DP器械加值 和1點自動成功 ，武器的破甲和高速每輪提升1點 。狂戰士模式無法主動解除，直到你 沒有完好的生命時自動解除 。</p><p>6. 你的武器可以懸浮在你的背後，這不會計算入你的負重中。可以放置兩把武器。在你背上的武器視爲你 已經裝備在手中 ，你使用這些武器不需要接觸到這些武器， 這些 武器的力量需求 減少2點 。這項機能所選擇的武器體積不可超過 8 ，並且兩把武器的體積總和不可超過1 5 。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="負效"></div>

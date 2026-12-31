@@ -81,7 +81,11 @@ def build_data():
                     'l': parse_level(it),
                     't': derive_type(d, it),
                     'st': [f"{x.get('k')} {x.get('v')}" for x in (it.get('stats') or [])][:4],
-                    'x': (it.get('text') or '')[:70],
+                    'x': ' '.join(y for y in (
+                        it.get('text') or '',
+                        ' '.join(f'{x.get("k", "")} {x.get("v", "")}' for x in (it.get('stats') or [])),
+                        ' '.join(' '.join(z for z in ((a.get('name') or ''), (a.get('text') or '')) if z) for a in (it.get('abilities') or [])),
+                    ) if y)[:240],
                 })
         docs.append({'id': d.get('id'), 'name': d.get('name'), 'top': top, 'essence': d.get('essence'),
                      'type': d.get('type'), 'items': items})
@@ -121,7 +125,8 @@ JS = r'''
 var DATA = JSON.parse(document.getElementById('item-data').textContent);
 var VIEW = 'orig', Q = '', ESS = '';
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
-function match(it){ if(ESS && (it.e||'')!==ESS) return false; if(Q && !((it.n||'')+' '+(it.c||'')+' '+(it.x||'')).toLowerCase().includes(Q.toLowerCase())) return false; return true; }
+function hay(it){ return [(it.n||''),(it.c||''),(it.x||''),(it.t||''),(it.l||''),(it.p||''),(it.e||'')].join(' ').toLowerCase(); }
+function match(it){ if(ESS && (it.e||'')!==ESS) return false; if(Q && !hay(it).includes(Q.toLowerCase())) return false; return true; }
 function itemCard(it, rid){ return '<a class="icard" href="'+esc(rid)+'.html#'+esc(it.a)+'"><span class="price">'+esc(it.p||'')+'</span><span class="in">'+esc(it.n)+'</span>'
   + (it.e?'<span class="badge e">'+esc(it.e)+'</span>':'') + (it.l&&it.l!=='未標'?'<span class="badge">'+esc(it.l)+'</span>':'') + (it.c?'<span class="badge">'+esc(it.c)+'</span>':'')
   + '<div class="im">'+(it.z?'體積 '+esc(it.z)+' · ':'')+(it.t||'')+'</div>'
@@ -181,7 +186,7 @@ def main():
            '<button class="btn on" data-v="orig">原文目錄（本質＞等級）</button>',
            '<button class="btn" data-v="level">依等級</button>',
            '<button class="btn" data-v="type">依類型</button>',
-           '<input id="q" type="search" placeholder="搜物品名／分類／摘要">',
+           '<input id="q" type="search" placeholder="搜物品名／類型／等級／價格／能力／摘要">',
            '<select id="ess"><option value="">全部本質</option>']
     for e in ess_set:
         out.append(f'<option>{esc(e)}</option>')

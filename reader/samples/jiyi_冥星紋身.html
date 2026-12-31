@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>冥星紋身</h1>
@@ -133,21 +149,21 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-0" data-branch="">
 <h4>千眼君王<span class="price">C ＋ 1400</span></h4>
 <p>尼羅格的第一階層是思考者，無月之夜在千眼君王星座即將落下的時刻，紋刻於思考者之身的紋身可以使他們更加敏銳。以一個迅捷動作消耗 1 意志可以喚醒千眼君王，它的千隻眼睛遊走在你的體表。你獲得全局視野，且當你進行任何基於智力或感知的技能或屬性判定時，獲得＋ 3DP 的加值。持續 1 個場景。</p><p>你可以學習怎樣更好地利用千眼君王，投入經驗值獲得新的能力：</p><p>第一級：你投入 5 經驗以獲取此能力。在你啓動千眼君王期間，你可以在基於智力或感知的超自然判定上獲得該加值，這也會結束效果。</p><p>第二級：在第一級的基礎上，你投入 9 經驗以獲取此能力，融合千眼君王的強大力量。在你的千眼君王啓動期間，你使用的任何基於智力或感知的超自然判定若可以增幅，其上限增加 2 能量。</p><p>第三級：在第一級的基礎上，你投入 16 經驗以獲取此能力，喚醒千眼君王的太古智慧。在你的千眼君王啓動期間，你使用的上述能力視爲已經以 2 能量增幅的。若使用靈感點規則，你需要投入 9 經驗和 1 相關靈感點。</p>
 </article>
 </div>
 <div class="skill-lv">DD</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-1" data-branch="">
 <h4>九翼龍<span class="price">DD ＋ 1000</span></h4>
 <p>尼羅格的第二階層是戰士，半月下於九翼龍星座達到中天之時刻下的紋身可以成爲他們無形的爪牙。以一個迅捷動作消耗 1 意志可以喚醒九翼龍，它會遊走在你的肢體上，在你以肉搏或天生武器攻擊敵人時齧咬敵人，這使你的天生武器傷害提升了 3L ，持續 1 輪 / 意志值。</p><p>你可以學習怎樣更好地利用九翼龍，投入經驗值獲得新的能力：</p><p>第一級：你投入 5 經驗以獲取此能力。在你啓動九翼龍時，以一個迅捷動作，你駕馭九翼龍擊破對方的防禦力量。你忽略 2 點來自格檔、盾牌或掩蔽的防禦。</p><p>第二級：在第一級的基礎上，你投入 9 經驗以獲取此能力，迫發出九翼龍的強大力量。當你使用第一級的能力時，你可以同時忽略 3 點來自盔甲或天生的防禦。</p><p>第三級：在第二級的基礎上，你投入 16 經驗以獲取此能力，喚醒九翼龍的可怕速度。當你使用第一級能力時，你可以同時忽略 4 點基本防禦。若使用靈感點規則，你需要投入 9 經驗和 1 相關靈感點。</p>
 </article>
 </div>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-2" data-branch="">
 <h4>十臂聖子<span class="price">D ＋ 400</span></h4>
 <p>尼羅格的第三階層是勞作者。滿月下當十臂聖子星座初升時刻下的紋身可以賦與他們快速工作的能力。當進行一個需要延長動作的手藝、科學、文科、表達等判定時，消耗 1 意志值，在通常進行一次判定的時間內你可以進行兩次判定。</p><p>你可以學習更好地利用十臂聖子，投入經驗值以獲得增強：</p><p>第一級：你投入 5 經驗以獲取此能力。在你啓動十臂聖子期間，你的相關判定獲得＋ 2DP 加值。</p><p>第二級：在第一級的基礎上，你投入 9 經驗以獲取此能力。在你啓動十臂聖子期間，你的相關判定具有 1 個額外自動成功。</p><p>第三級：在第二級的基礎上，你投入 16 經驗以獲取此能力。你啓動十臂聖子期間，你的相關判定獲得的加值提升到＋ 3DP 。</p>
 </article>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>藍魔鬼</h1>
@@ -130,14 +146,14 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>你獲得了藍魔鬼那過人的平衡性和靈活性，並且長出了一條2尺長的尾巴。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+500</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+1 敏捷+2 感知+2 決心+1 沉着+1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="極限攀爬" data-level="D">
+<div class="tb" id="f-1-0" data-trait="極限攀爬" data-level="D">
 <div class="tb-name">極限攀爬<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得相當於基礎速度的攀爬速度，可以停留在任何固態物質的表面而不會下墜。同時，你無視等級不高於改造等級的效果創造的困難地形（自然形成的困難地形視爲無支線）。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="極限攀爬"></div>
@@ -152,7 +168,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷+3 感知+3 決心+1 沉着+1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="空間滑動" data-level="C">
+<div class="tb" id="f-1-1" data-trait="空間滑動" data-level="C">
 <div class="tb-name">空間滑動<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>藍魔鬼可以從現實世界進入異空間，然後再從異空間進入現實世界的某一個地點。你可以用移動動作瞬移到視野內距離你不超過基礎移速的位置，你與目標地點必須擁有視野線.在你發動瞬移的回合，受到你攻擊的人視爲措手不及，這是一個C級措手不及效果。</p><p>特殊的，你也可以傳送到沒有視野線的位置上，此時你必須經過一個感知檢定，每傳送1米則DC+1，若你失敗則傳送失敗。若該位置爲固體，則你被擠壓至最近的空間內，每強制移動一米，則你受到1點惡性傷害。</p><p>特殊的，你可以用標準動作取代移動動作來攜帶1米*感知內的自願生物一起瞬移，每攜帶一個人就要消耗1點意志。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="空間滑動"></div>

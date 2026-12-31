@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>夜魔</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>人類體內相當於生命力的元精受來自於魅魔魔王的魔物魔力影響後，就會逐漸轉化爲夜魔，身體素質和恢復能力都會大幅提高，就連三觀也會爲之改變，成爲一個完美的好丈夫。儘管是後天影響，但是夜魔化的人類連遺傳因子也會一同改變――也就是說，夜魔與魔物娘只會生下夜魔或者魔物娘，而夜魔由於本身的元精沾染了魔物魔力，所以與普通人類女性接觸後也會將其變爲魔物娘，但由於某些不足爲外人道的原因，主神捨棄了其中的一部分Pink。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">特殊</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D級： 半夜魔</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：魔力</span><span class="mark attr">屬性：耐力 +2，風度+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="精力增強" data-level="D">
+<div class="tb" id="f-1-0" data-trait="精力增強" data-level="D">
 <div class="tb-name">精力增強</div>
 <div class="tb-text"><p>若魔力池不空，則你的自然恢復速度加倍。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="精力增強"></div>
 
 </div>
-<div class="tb" data-trait="魔物本能" data-level="D">
+<div class="tb" id="f-1-1" data-trait="魔物本能" data-level="D">
 <div class="tb-name">魔物本能</div>
 <div class="tb-text"><p>你獲得等同於本血統等級的施法者等級。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="魔物本能"></div>
 
 </div>
-<div class="tb" data-trait="對應特性" data-level="D">
+<div class="tb" id="f-1-2" data-trait="對應特性" data-level="D">
 <div class="tb-name">對應特性</div>
 <div class="tb-text"><p>夜魔化會帶來魔物的特性，從以下三種中選擇一項：</p><p>魔能抗力：獲得能量抗力1，類型從寒冷/炎熱/黑暗/雷電/腐蝕中選擇。</p><p>如魚得水：你獲得水下呼吸能力和等同於基礎陸行速度的游泳速度，這視爲在水中的機動性普通的飛行能力。但離開水後，你有關生理屬性的檢定會受到1DP的內在減值。</p><p>夜間行者：獲得黑暗視覺。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="對應特性"></div>
@@ -165,13 +181,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+ 3 ，風度+ 3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="一體兩面" data-level="C">
+<div class="tb" id="f-1-3" data-trait="一體兩面" data-level="C">
 <div class="tb-name">一體兩面<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>元精與魔力是互爲陰陽的存在，儘管夜魔不知如何轉化，但也可以粗淺地應用。當你需要消耗魔力施展本血統施法職能下的法術時，你可以將消耗改爲給自己造成等值的不可避免的嚴重傷害。</p><p>只要在一次消耗中你受到了嚴重傷害，則本次施法你可以使用耐力代替智力進行施法檢定，若如此做，則在計算此類法術的射程、持續時間和法術效果時，你必須以耐力代替智力進行計算。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="一體兩面"></div>
 
 </div>
-<div class="tb" data-trait="魔物化" data-level="C">
+<div class="tb" id="f-1-4" data-trait="魔物化" data-level="C">
 <div class="tb-name">魔物化</div>
 <div class="tb-text"><p>當你進行攻擊前，你可以宣言額外消耗傳奇風度*血統等級/點魔力，使得這次攻擊造成傷害以後額外對目標造成傳奇風度*血統等級/點的魅惑點數，不可豁免，不可疊加，這是一個C級影響心靈的效果。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="魔物化"></div>
@@ -187,13 +203,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+4，風度+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="聯繫代償" data-level="B">
+<div class="tb" id="f-1-5" data-trait="聯繫代償" data-level="B">
 <div class="tb-name">聯繫代償<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>在一個目標自願的情況下，你可以與其建立魔力聯繫。具體建立方式爲與其相處1 5 分鐘，並將不超過其生命值的魔力注入其身體，每點魔力可以維持1個小時的聯繫。每場景一次，當你受到傷害後，與你建立魔力聯繫的隊友可以馬上獲得針對傷害來源的一個整輪動作，這個動作必須立刻使用，並且只能用於直接攻擊傷害來源。</p><p>你同一時間只能與一個目標進行魔力聯繫。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="聯繫代償"></div>
 
 </div>
-<div class="tb" data-trait="提升-魔物本能" data-level="B">
+<div class="tb" id="f-1-6" data-trait="提升-魔物本能" data-level="B">
 <div class="tb-name">提升-魔物本能<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的運動檢定獲得【9加骰】。你魔物魔力池擴大20點。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-魔物本能"></div>
@@ -209,19 +225,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+ 6 ，風度+ 6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="魔王職責" data-level="A">
+<div class="tb" id="f-1-7" data-trait="魔王職責" data-level="A">
 <div class="tb-name">魔王職責<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>魔王統帥萬千魔物，卻要等待勇者上門挑戰，並命中註定會落敗。你獲得8 DR/ 神兵、8點全能量抗力。強化時選擇一項美德和一項惡德，攻擊者每擁有其中一項則可以忽略本特性提供的4 DR/ 神兵和4點全能量抗力。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="魔王職責"></div>
 
 </div>
-<div class="tb" data-trait="光暗合一" data-level="A">
+<div class="tb" id="f-1-8" data-trait="光暗合一" data-level="A">
 <div class="tb-name">光暗合一</div>
 <div class="tb-text"><p>你的所有攻擊都可以自由選擇帶上【褻瀆】或是【神聖】特性，且具有【褻瀆】或【神聖】的攻擊對你傷害降低一級，最低衝擊傷害。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="光暗合一"></div>
 
 </div>
-<div class="tb" data-trait="提升-魔物本能" data-level="A">
+<div class="tb" id="f-1-9" data-trait="提升-魔物本能" data-level="A">
 <div class="tb-name">提升-魔物本能</div>
 <div class="tb-text"><p>你以耐力進行施法檢定時，施法檢定上獲得風度值的內在加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-魔物本能"></div>

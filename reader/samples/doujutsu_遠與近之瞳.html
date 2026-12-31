@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">瞳術</div>
 <h1>遠與近之瞳</h1>
@@ -130,13 +146,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>描述：擁有操控距離程度的能力，可以將空間延伸或縮短，模糊遠近的界限，擁有者的瞳中不再具有遠近的概念，</p><p>而是無數個空間座標的點與線，投過兩個點將空間摺疊，或者將空間的曲線延展拉長</p></div>
 </header>
 <nav class="toc"><a href="#s0">稱號等級</a></nav>
-<section id="s0" id="sec-3256780172167902029" class="block"><h2>稱號等級</h2><div class="levels">
+<section id="s0" id="sec-2099227901780686046" class="block"><h2>稱號等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：感知+2，沉着+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="遠與近的境界" data-level="D">
+<div class="tb" id="f-1-0" data-trait="遠與近的境界" data-level="D">
 <div class="tb-name">遠與近的境界<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你可以用雙目操控距離的遠近，你可以自由調節你的視距，你可以將你的視距擴大或者縮小相當於你感知屬性*10米的距離。</p><p>舉例而言，若你的視距爲20米，但敵人在距離你30米的位置，你的感知屬性爲4，則你可以上調40米，從而看見他。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="遠與近的境界"></div>
@@ -151,7 +167,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：感知+3，沉着+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="遠與近的境界" data-level="C">
+<div class="tb" id="f-1-1" data-trait="遠與近的境界" data-level="C">
 <div class="tb-name">遠與近的境界<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你現在可以花費一點意志力，以一個移動動作或者反射動作調整空間上2個點的距離，持續1輪。</p><p>你最多可以將相當於你感知值*10米的距離進行延長或者縮短。</p><p>需要注意的是，這種擴大和縮小改變的是座標上的2個點，這兩個點都必須處於你的視野範圍內，但無需效果線。</p><p>任何處於兩個點上的目標和單位都會受到影響，並且該影響將如同真實的距離一般影響雙方的移動距離，射程範圍，視距等。</p><p>舉例而言：一個目標攻擊你，你可以以反射動作啓動，然後擴大你與攻擊者之間的距離，從而“移動”出目標的攻擊範圍。</p><p>舉例而言：原本一個目標在你隊友的射程之外，你可以以移動動作，然後縮小目標與你隊友之間的距離，從而讓目標進入你隊友的射程範圍內。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="遠與近的境界"></div>
@@ -166,7 +182,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：感知+4，沉着+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="遠與近的境界" data-level="B">
+<div class="tb" id="f-1-2" data-trait="遠與近的境界" data-level="B">
 <div class="tb-name">遠與近的境界<span class="rank">三特性</span></div>
 <div class="tb-text"><p>當你知道任何一個地點的具體位置時，你可以消耗3點意志力以一個整輪動作，將視覺切換到該點，你可以如同身臨其境一般觀測該點爲中心視距範圍內的具體情況，但這會讓你暫時失去你對自身周圍環境的視覺，直到你將視覺切換回自身。</p><p>請注意，這種方法只能讓你偵查該地點，你無法通過任何方式藉助本能力來影響該區域。（如施展射程無限，只需視野線的能力）</p><p>說明：具體位置表現爲你去過該地點，或者你可以準確描述該地點。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="遠與近的境界"></div>

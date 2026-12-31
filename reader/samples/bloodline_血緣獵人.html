@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>血緣獵人</h1>
@@ -130,44 +146,44 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">背景</a> <a href="#s3">B 級分支</a> <a href="#s4">A 級引子</a></nav>
 <div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="處刑人契約：光明" onclick="setBranch(this.dataset.b)">處刑人契約：光明</button><button type="button" class="bb-btn" data-b="古老獵人" onclick="setBranch(this.dataset.b)">古老獵人</button><button type="button" class="bb-btn" data-b="血族契約：腐敗" onclick="setBranch(this.dataset.b)">血族契約：腐敗</button><button type="button" class="bb-btn" data-b="聖歌團：祕法" onclick="setBranch(this.dataset.b)">聖歌團：祕法</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級： 夢境的旅人</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：7 點屬性自由分配，單項最高 2 點</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="D">
+<div class="tb" id="f-1-0" data-trait="屬性自由分配" data-level="D">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>7 點屬性自由分配，單項最高 2 點</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="獵人詭兵" data-level="D">
+<div class="tb" id="f-1-1" data-trait="獵人詭兵" data-level="D">
 <div class="tb-name">獵人詭兵</div>
 <div class="tb-text"><p>工欲善其事，必先利其器。獵人得掌握住自己握有的武器，才能化身爲獵人的獠牙，賜與獵物一個痛快。選擇槍械，白刃，神祕學使其中一個技能等級上升一級，最高 4 級。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="獵人詭兵"></div>
 
 </div>
-<div class="tb" data-trait="鮮血狩獵" data-level="D">
+<div class="tb" id="f-1-2" data-trait="鮮血狩獵" data-level="D">
 <div class="tb-name">鮮血狩獵</div>
 <div class="tb-text"><p>獵人有獨特的方法將自身的血液灌注進子彈，又或者塗抹在利刃上使其更具殺傷力。對自身造成一點惡性傷害，指定一件武器在接下來的一次攻擊獲得血統等級的附加成功。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="鮮血狩獵"></div>
 
 </div>
-<div class="tb" data-trait="槍反" data-level="D">
+<div class="tb" id="f-1-3" data-trait="槍反" data-level="D">
 <div class="tb-name">槍反</div>
 <div class="tb-text"><p>槍反是在電光石火中咬住那獵物最危險的一刻，也是最脆弱的一刻進行。 在你手持槍械的時候，支付 1 點意志力，使用一個整輪動作進行一次白刃格擋，這次格擋你可以自己選擇使用白刃技能值或者槍械技能值。當你在此狀態下受到針對你的單體攻擊時，則你可以選擇失去全部防禦，並且以反射動作進行一次槍械攻擊檢定。對方根據你的新防禦（即 0 ）進行攻擊檢定，與你的這次攻擊檢定進行對抗。若你勝出，你可以對目標造成勝利數的嚴重傷害。你也可以選擇不造成傷害，改爲對目標造成等額的糾纏點數，反射豁免，不可疊加。</p><p>若你選擇造成傷害，則在你造成的傷害計算後，若目標可以發動攻擊，則你如常受到目標對你造成的傷害。</p><p>若你選擇造成糾纏點數，則在你造成的糾纏點數後，若目標可以發動攻擊，則重新進行一次攻擊檢定，依然使用你的新防禦（防禦0），對你如常造成傷害。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="槍反"></div>
 
 </div>
-<div class="tb" data-trait="玻璃病症" data-level="D">
+<div class="tb" id="f-1-4" data-trait="玻璃病症" data-level="D">
 <div class="tb-name">玻璃病症<span class="rank">負特性</span></div>
 <div class="tb-text"><p>不知道爲什麼即使是能殺死古神的獵人也會因爲臺階而摔死。獵人每段距離受到的掉落傷害額外增加 1 點，上限翻倍。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="玻璃病症"></div>
 
 </div>
-<div class="tb" data-trait="折翼之人" data-level="D">
+<div class="tb" id="f-1-5" data-trait="折翼之人" data-level="D">
 <div class="tb-name">折翼之人<span class="rank">負特性</span></div>
 <div class="tb-text"><p>獵人的自身飛行速度恆定爲 0 ，這意味着就算獵人獲得了飛行術，或者類似的飛行能力，則也無法飛行。但是可以通過乘坐載具，或者其他人攜帶的方術進行飛行。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="折翼之人"></div>
@@ -183,19 +199,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：6點屬性自由分配，單項最高 3 點</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="C">
+<div class="tb" id="f-1-6" data-trait="屬性自由分配" data-level="C">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>6點屬性自由分配，單項最高 3 點</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="內臟暴擊" data-level="C">
+<div class="tb" id="f-1-7" data-trait="內臟暴擊" data-level="C">
 <div class="tb-name">內臟暴擊</div>
 <div class="tb-text"><p>當你使用“槍反”成功對目標造成傷害或者不良點數，則你可以立即支付 1 點意志力並且透支下一輪的標準動作，對目標進行一次攻擊，這次攻擊變爲致命攻擊。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="內臟暴擊"></div>
 
 </div>
-<div class="tb" data-trait="怪物獵人" data-level="C">
+<div class="tb" id="f-1-8" data-trait="怪物獵人" data-level="C">
 <div class="tb-name">怪物獵人</div>
 <div class="tb-text"><p>獵人可以從以下四項中選擇一項獲得，一旦選擇不可更改。</p><p>重劍：獵人所使用的武器增加（2*血統等級）的體積，該效果只對獵人正在手持的武器生效。</p><p>短刃：獵人可以使用敏捷代替力量進行白刃檢定，並且獲得4點表現加值。</p><p>血質：獵人可以使用（耐力代替力量，神祕學代替白刃）進行白刃檢定。</p><p>奧祕：獵人可以使用（智力代替力量，神祕學代替白刃）進行白刃檢定。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="怪物獵人"></div>
@@ -211,19 +227,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">處刑人契約：光明</div>
 <div class="marks"><span class="mark attr">屬性：11 點屬性自由分配，單項最高 4 點</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="B">
+<div class="tb" id="f-1-9" data-trait="屬性自由分配" data-level="B">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>11 點屬性自由分配，單項最高 4 點</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="月光" data-level="B">
+<div class="tb" id="f-1-10" data-trait="月光" data-level="B">
 <div class="tb-name">月光</div>
 <div class="tb-text"><p>月光劍是一種概念，獵人可以將這項技術應用於其他劍類武器。</p><p>以一個標準動作，消耗 1 點意志力，獵人可以使用當前武器進行一次帶有【貫穿】的遠程攻擊，最大射程爲 10 米，武器傷害增加 5 點。</p><p>以一個標準動作，你消耗 3 點意志力，獵人可以使用當前武器進行一次範圍攻擊，範圍爲你的敏感範圍，如同【火力壓制】一般，攻擊檢定改爲你攻擊主屬性 + 白刃的攻擊檢定。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="月光"></div>
 
 </div>
-<div class="tb" data-trait="劍聖" data-level="B">
+<div class="tb" id="f-1-11" data-trait="劍聖" data-level="B">
 <div class="tb-name">劍聖</div>
 <div class="tb-text"><p>路德維希是一名擅長使用大劍的劍聖，獵人在使用劍類武器時，武器體積翻倍。並使用劍類武器時，武器獲得【爆矢】特性。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="劍聖"></div>
@@ -239,31 +255,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">古老獵人</div>
 <div class="marks"><span class="mark attr">屬性：11 點屬性自由分配，單項最高 4 點</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="B">
+<div class="tb" id="f-1-12" data-trait="屬性自由分配" data-level="B">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>11 點屬性自由分配，單項最高 4 點</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="獵人狩獵者" data-level="B">
+<div class="tb" id="f-1-13" data-trait="獵人狩獵者" data-level="B">
 <div class="tb-name">獵人狩獵者</div>
 <div class="tb-text"><p>總有獵人被鮮血迷惑了雙眼，而烏鴉獵人所要做的就是給予其天葬。在面對人形生物時，你的每次攻擊都會使接下來的所有攻擊獲得 1 點附加成功，最多不超過血統等級的兩倍，持續一個場景。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="獵人狩獵者"></div>
 
 </div>
-<div class="tb" data-trait="天葬" data-level="B">
+<div class="tb" id="f-1-14" data-trait="天葬" data-level="B">
 <div class="tb-name">天葬</div>
 <div class="tb-text"><p>獵人們總是遭遇各種麻煩而其中一些已經失去理智，不過不用擔心會有人解決這一切。在夜晚時，你可以指定模糊範圍內的一個可被偵測目標，將目標拉入一個場景爲亞丹墓地的決鬥場。</p><p>在決鬥場內，烏鴉獵人所有行動獲得 6 點環境加值，所有在該場景的敵對目標每回合將進行一次 dc 爲獵人血統等級的意志檢定，失敗則受到失敗數值的精神束縛，可以疊加。</p><p>在該場景烏鴉獵人的服飾強制變爲黑色的羽毛衣服，以及木製的鳥嘴面具。</p><p>決鬥場所內無法被外部所幹擾，被拉入決鬥場所的單位從原地消失，決鬥場所解除後出現在原來消失的地點，如果位置被佔據則出現在最近的地點。決鬥場的持續時間爲獵人傳奇敏捷 + 傳奇沉着 / 輪，本效果每個夜晚只能發動一次。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="天葬"></div>
 
 </div>
-<div class="tb" data-trait="晚鐘" data-level="B">
+<div class="tb" id="f-1-15" data-trait="晚鐘" data-level="B">
 <div class="tb-name">晚鐘<span class="rank">負特性</span></div>
 <div class="tb-text"><p>烏鴉獵人從來沒有善終的，每一次狩獵成功都會帶來巨大的傷痛。烏鴉獵人每次成功擊殺一個目標都需要進行一次 DC 爲（當前場景擊殺數 + 血統等級）的意志檢定，失敗則受到 5 點不可避免的精神束縛不良點數，可以疊加。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="晚鐘"></div>
 
 </div>
-<div class="tb" data-trait="快攻" data-level="B">
+<div class="tb" id="f-1-16" data-trait="快攻" data-level="B">
 <div class="tb-name">快攻</div>
 <div class="tb-text"><p>烏鴉獵人善於使用短小的兵器，能夠用其在極短時間內造成毀滅性的傷害。烏鴉獵人可以消耗 1 點意志力並且使用移動動作 + 迅捷移動合併成一個標準動作。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="快攻"></div>
@@ -279,19 +295,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">血族契約：腐敗</div>
 <div class="marks"><span class="mark attr">屬性：11 點屬性自由分配，單項最高 4 點</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="B">
+<div class="tb" id="f-1-17" data-trait="屬性自由分配" data-level="B">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>11 點屬性自由分配，單項最高 4 點</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="污穢之血" data-level="B">
+<div class="tb" id="f-1-18" data-trait="污穢之血" data-level="B">
 <div class="tb-name">污穢之血</div>
 <div class="tb-text"><p>這是瑪利亞最強但是也是最不想用的力量，流淌在身體裏的污穢之血。你對自己造成 2 點不可避免的惡性傷害，然後接下來一個場景，你武器的基本射程或者觸及增加相當於你非完好生命值 / 米。同時獵人每有 1 點嚴重傷害 /1 點惡性即會在攻擊檢定上獲得 1DP/2DP 的內在加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="污穢之血"></div>
 
 </div>
-<div class="tb" data-trait="古老獵人之骨" data-level="B">
+<div class="tb" id="f-1-19" data-trait="古老獵人之骨" data-level="B">
 <div class="tb-name">古老獵人之骨</div>
 <div class="tb-text"><p>原本是祕法的力量但永久固化在了身上，獵人的移動視覺上被視爲瞬間移動（這沒有任何實際效果），同時每次移動後的攻擊增加 6 點破甲和 6 點高速。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="古老獵人之骨"></div>
@@ -307,19 +323,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">聖歌團：祕法</div>
 <div class="marks"><span class="mark attr">屬性：11點屬性自由分配，單項最高 4 點</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="B">
+<div class="tb" id="f-1-20" data-trait="屬性自由分配" data-level="B">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>11點屬性自由分配，單項最高 4 點</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="祕法獵人" data-level="B">
+<div class="tb" id="f-1-21" data-trait="祕法獵人" data-level="B">
 <div class="tb-name">祕法獵人</div>
 <div class="tb-text"><p>你獲得魔力能量池，並且你獲得相當於血統等級的施法者等級，可以學習和使用通用魔法。獵人的法術增幅上限額外增加 2 點，法術威力提升 2 點。 無論是什麼樣的獵人都必須有一項近身能力，從現在開始獵人可以使用智力代替力量作爲白刃攻擊的的傷害上限。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="祕法獵人"></div>
 
 </div>
-<div class="tb" data-trait="水銀子彈" data-level="B">
+<div class="tb" id="f-1-22" data-trait="水銀子彈" data-level="B">
 <div class="tb-name">水銀子彈</div>
 <div class="tb-text"><p>獵人可以隨時使用普通子彈轉化成水銀彈（最大持有數量≤目前上限最小的能量池）。每一個標準 / 移動 / 迅捷，可以轉換 6/4/2 枚。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="水銀子彈"></div>
@@ -334,13 +350,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：16 點屬性自由分配，單項最高 6 點</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="A">
+<div class="tb" id="f-1-23" data-trait="屬性自由分配" data-level="A">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>16 點屬性自由分配，單項最高 6 點</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="似夢非夢" data-level="A">
+<div class="tb" id="f-1-24" data-trait="似夢非夢" data-level="A">
 <div class="tb-name">似夢非夢<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>一週目一輪迴，沒有了記憶但是一切都是那麼似曾相識。你獲得 A 級措手不及免疫和心靈免疫，因爲你早已經歷過一次了。你洞悉所有敵人，因爲你已經殺過它們一次了。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="似夢非夢"></div>

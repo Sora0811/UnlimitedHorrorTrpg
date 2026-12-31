@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>假面騎士Cronus</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>傳說，在人們面臨絕望的時刻，一直被人們傳頌的勇者，便會帶着希望降臨。</p><p>當兌換者使用BugvisorII與編年史卡帶變身成爲假面騎士Cronus的時候，腰帶的會發出變身音效。</p><p>“Buggle Up！抓住天際的Rider！（Wow）刻入Chronicle！現在正是時候――達到極致！（Wow！）”</p></div>
 </header>
 <nav class="toc"><a href="#s0">一次性</a> <a href="#s2">假面騎士Cronus技能樹</a> <a href="#s3">假面騎士Cronus專屬能量道具系列</a> <a href="#s4">假面騎士Cronus專屬能量道具系列</a></nav>
-<section id="s0" id="sec-3179637679265827564" class="block"><h2>一次性</h2><div class="levels">
+<section id="s0" id="sec-5773838565387313804" class="block"><h2>一次性</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性改造</span>
@@ -138,19 +154,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓A級假面騎士Cronus技能樹</span><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="Pause" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="Pause" data-level="一次性">
 <div class="tb-name">Pause<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每場景一次，在變身狀態下，你可以花費一個迅捷動作支付9點意志力施展本能力，隨後將全影片的時間停止，持續1輪，但你自身不會受該效果影響，這是一個A級時間效果。</p><p>時間停止則意味着，若目標沒有免疫時間能力，則其無法正常行動，並且在回合外失去基礎防禦，閃避防禦以及格擋防禦。</p><p>但是其他對抗性檢定以及其他防禦，或者能力如常繼續生效。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="Pause"></div>
 
 </div>
-<div class="tb" data-trait="變身" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="變身" data-level="一次性">
 <div class="tb-name">變身<span class="rank">四特性</span></div>
 <div class="tb-text"><p>使用“BugvisorⅡ”與“假面騎士編年史轉玩卡帶”變身而成的假面騎士，盔甲配色爲黑色與青色交織。這是傳說中被銘刻在歷史當中的勇者之力！飄揚的裙襬，在微風與陽光下顯得無比璀璨。</p><p>你能夠與ST協商決定盔甲的外形，但盔甲的配色必須爲黑色與青色交織，其具體屬性如下：</p><p>假面騎士（Cronus）鎧甲</p><p>本質：特異本質</p><p>分類：重甲</p><p>描述：黑色與青色交織。這是傳說中被銘刻在歷史當中的勇者之力！飄揚的裙襬，在微風與陽光下顯得無比璀璨。</p><p>盔甲基本屬性：盔甲防禦26/26，盔甲減值2</p><p>盔甲特殊屬性：【防彈】【防能量武器】【三防】【法術抗力4】【封閉4】</p><p>能量湧動：你在力量與敏捷上分別獲得6點能量加值。</p><p>強大防禦：你獲得4點傷害忽略能力與2點全能量抗力。</p><p>近戰增強：你在近戰攻擊檢定上獲得12DP器械加值，同時在計算基礎防禦時在自身敏捷和感知值中取高者計算。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="變身"></div>
 
 </div>
-<div class="tb" data-trait="BugvisorⅡ" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="BugvisorⅡ" data-level="一次性">
 <div class="tb-name">BugvisorⅡ</div>
 <div class="tb-text"><p>在變身後，你自動裝備一把長劍，該長劍會在解除變身後立刻消失，具體屬性如下：</p><p>BugvisorⅡ・平板模式</p><p>本質：特異本質</p><p>分類：長劍</p><p>體積：3</p><p>描述：Chronicle Gamer使用的可變型武器，Bugvisor的改良型，同時具有平板模式與光線槍模式與電鋸模式。後兩種模式之間手動進行切換，按A鍵或B鍵發動特殊攻擊。啓動音效爲“Gashacon Bugvisor Zwei！”，切換爲光線槍模式或電鋸模式時的音效爲“Gachan！”，切換爲平板模式（即拆卸）時的音效爲“Gachon！”</p><p>當BugvisorⅡ處於剛剛變身時是以平板模式使用，伴隨着“GACHHON!”的音效，你將腰間佩戴的BugvisorII摘下來放置到右手上。這時的BugvisorII具有長劍的效用。綠色的能量光輝帶着劇烈的風壓，一瞬間斬裂敵人的身軀。</p><p>武器基本屬性：武器傷害12L，破甲4，破魔4，【8加骰】</p><p>武器特殊屬性：【幽冥】【神兵】</p><p>模式切換：你能夠花費一個迅捷動作將本武器切換爲光線槍模式或電鋸模式，具體屬性如下：</p><p>光線槍模式</p><p>本質：特異本質</p><p>分類：手槍</p><p>體積：1</p><p>描述：“不懂事的孩子，我很討厭――”“GACHHAN!”“hit！”隨着一聲劇烈的爆炸，能量光束穿心而過。</p><p>旋轉BugvisorII可以將其轉換成光線槍模式，其彈藥屬於無限彈藥。</p><p>武器基本屬性：武器傷害12L，破甲6，基本射程200米</p><p>武器特殊屬性：【能量武器】【無限彈藥】【長點射】【短點射】</p><p>對靈體武器：本武器可以正常攻擊靈體與虛體。</p><p>子彈獨佔：該手槍不可裝載任何其他子彈。</p><p>模式切換：你能夠花費一個迅捷動作將本武器切換爲平板模式或電鋸模式。</p><p>電鋸模式</p><p>本質：特異本質</p><p>分類：特殊武器（電鋸）</p><p>體積：1</p><p>描述：“假面騎士編年史無法被攻略，所有的稀有角色都是遊戲內的bug！”“GACCHAN!”</p><p>綠色的能量刀片高速旋轉，以猛烈的姿態切斷敵人的身軀！</p><p>武器基本屬性：武器傷害14L</p><p>武器特殊屬性：【幽冥】【神兵】</p><p>切割：本武器能夠無視B級以下的盔甲提供的一切效果，如同目標沒有裝備這件盔甲一般。</p><p>排外：本模式下你不可將本武器用於施展本假面騎士技能樹外的主動能力。</p><p>模式切換：你能夠花費一個迅捷動作將本武器切換爲平板模式或光線槍模式。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="BugvisorⅡ"></div>
@@ -165,17 +181,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">假面騎士Cronus技能樹</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="假面騎士Cronus技能樹">
+<article class="skill" id="k-2-0" data-branch="假面騎士Cronus技能樹">
 <h4>遊戲領域<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>以自身爲中心</span><span><b>範圍</b>半徑等同於自身意志值*10米</span><span><b>目標</b>所有目標</span><span><b>持續</b>一個場景</span></div>
 <p>假面騎士戰鬥時爲了不跟顯示留下痕跡都是打開遊戲領域進入並戰鬥。</p><div class="effect"><p>每場景一次，在施展本能力後，無論當前環境原本爲何，範圍內的環境都會被替換爲特殊場景（你可以將心中一個戰鬥場景路線出來：例如天空懸掛着一輪青月古堡、憑空生起的鋼鐵叢林、巨大的冰海平面等等，但該場景必須要符合你的卡帶，或者明顯是以遊戲爲藍本製作，ST可以自己根據PC性格決定其形象。），若當前環境已被其他單位強制替換，或是其他單位試圖替換本環境，則你與對方進行一次意志對抗，若你勝出則可以如常替換本環境，若失敗則無法繼續替換，並且因此消耗的動作不會退還。</p><p>位於範圍內的所有目標免疫任何惡劣環境造成的影響，以及困難地形，甚至環境傷害。包括但不限於森林，沙漠的困難地形，熔岩，水壓帶來的傷害，真空，水下的糾纏等。因爲你的結界改變了這一環境。</p><p>對於沒有任何傳奇屬性的單位而言，他們無法發現該環境已經被你改變，並且他們會如同受到“閒人勿近告示牌”一般離開且不會靠近該範圍內，這是一個C級影響心靈的效果。</p><p>注意：免疫的環境本質皆爲自然本質，若爲超自然能力製造出來的則無法免疫。</p></div>
 </article>
-<article class="skill" data-branch="假面騎士Cronus技能樹">
+<article class="skill" id="k-2-1" data-branch="假面騎士Cronus技能樹">
 <h4>Critical Sacrifice<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>見下</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>在“BugvisorⅡ”電鋸光線槍模式插入卡帶的情況下按下A鍵後，再次按下B鍵發動。將巨大的迴旋刃形狀的綠色能量波射出斬裂敵人。或者是刀身纏繞綠色的能力直接將敵人斬裂。</p><div class="effect"><p>只有使用武器BugvisorⅡ的光線槍模式才能施展本能力。</p><p>你以BugvisorⅡ光線槍對目標進行一次遠程槍械攻擊，若成功造成傷害，則額外造成4點純能量嚴重傷害，同時還會對目標額外造成等同於該次傷害值的流血點數，可以疊加，目標以強韌豁免。</p></div>
 </article>
-<article class="skill" data-branch="假面騎士Cronus技能樹">
+<article class="skill" id="k-2-2" data-branch="假面騎士Cronus技能樹">
 <h4>Critical Judgment<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>見下</span></div>
 <p>在“Gashacon缺陷護罩Ⅱ”光線槍模式插入卡帶的情況下按下B鍵後，再次按下A鍵發動。用綠色的光線向周圍橫向割開。或者是發射出綠色的能量彈。</p><div class="effect"><p>只有使用武器BugvisorⅡ的光線槍模式才能施展本能力。</p><p>效果持續期間，你的BugvisorⅡ光線槍模式獲得【火力壓制】【貫穿】特性，並且使用該武器進行的遠程槍械攻擊爲B級接觸攻擊，持續至切換模式或場景爲止。</p></div>
@@ -183,12 +199,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="假面騎士Cronus技能樹">
+<article class="skill" id="k-2-3" data-branch="假面騎士Cronus技能樹">
 <h4>Critical Crews-Aid<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>立即</span></div>
 <p>按動“BugvisorⅡ”B鍵兩次後發動。左腳收束綠色的能量並在腳下投影出巨大的時鐘後，以逆時針迴旋釋出踢擊。</p><div class="effect"><p>你以標準動作進行一次衝鋒攻擊，該次衝鋒攻擊中你可移動的距離提升1倍，同時你在該次攻擊中獲得16DP能量加值。</p></div>
 </article>
-<article class="skill" data-branch="假面騎士Cronus技能樹">
+<article class="skill" id="k-2-4" data-branch="假面騎士Cronus技能樹">
 <h4>Gamedeus遊戲天神數據包・I<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>Cronus將Gamedeus吸收進體內成爲Bugster之後，配合使用“BugvisorⅡ”與“假面騎士編年史轉玩卡帶”管理員卡帶變身的最終形態，這會加強你的鎧甲並賦予新的武裝，同時讓你的鎧甲變成金色。嚴密地講此形態並非“假面騎士”而屬於“怪人”。以“DeuSlasher”與“Deus Rampart”爲武器。可以自由使用所有Bugster的武裝與能力。</p><div class="effect"><p>現在你變身後，假面騎士（Cronus）鎧甲更名爲Gamedeus Cronus鎧甲，這會使該盔甲額外獲得以下特性：</p><p>攻擊削弱：你免疫B級以下的接觸攻擊，並且防禦上的附加成功可以反覆使用。</p><p>狀態增強：針對“假面騎士Cronus專屬能量道具”中所有持續時間爲“一個場景”的效果，其持續時間改爲意志值*1小時與一個場景中取高。</p></div>
@@ -196,12 +212,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="假面騎士Cronus技能樹">
+<article class="skill" id="k-2-5" data-branch="假面騎士Cronus技能樹">
 <h4>Gamedeus遊戲天神數據包・II<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>你會獲得聖劍DeuSlasher。</p><div class="effect"><p>現在你變身後，你會自動裝備一把聖劍“DeuSlasher”，具體屬性如下：</p><p>聖劍DeuSlasher</p><p>本質：特異本質</p><p>分類：長劍</p><p>前提：擁有假面騎士Cronus改造</p><p>體積：4</p><p>描述：遊戲神力量的具現化。洋溢着金色傳說力量的聖劍可以斬斷一切。在它的斬擊下，就算是整個世界，也會被切成兩段。</p><p>武器基本屬性：武器傷害16L</p><p>武器特殊屬性：【幽冥】【神兵】【威猛】【格擋】【神聖】【認主】</p><p>破滅：使用本武器進行的近戰白刃攻擊可以無視目標的傷害減免和傷害抵消能力。</p></div>
 </article>
-<article class="skill" data-branch="假面騎士Cronus技能樹">
+<article class="skill" id="k-2-6" data-branch="假面騎士Cronus技能樹">
 <h4>Gamedeus遊戲天神數據包・III<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>你會獲得聖劍Deus Rampart。</p><div class="effect"><p>現在你變身後，你會自動裝備一面聖盾“Deus Rampart”，具體屬性如下：</p><p>聖盾Deus Rampart</p><p>本質：特異本質</p><p>分類：輕盾</p><p>前提：擁有假面騎士Cronus改造</p><p>體積：4</p><p>描述：遊戲神力量的具現化。洋溢着金色傳說力量的聖盾有着可以免疫改寫規則的力量。在它的防護之下，就算是世界的規則，對其擁有者也沒有效用。</p><p>盾牌基本屬性：武器傷害3L</p><p>盾牌特殊屬性：【防彈】【防能量武器】【格擋】【神兵】【認主】</p><p>規則免疫：你免疫A級以下的因果律能力。</p><p>狀態吸收：當你持用本盾牌時，你每輪行動開始時可以消除自身合計不超過10點不良狀態點數，具體消除哪些由你自己決定。</p><p>能量吸收：針對所有目標包含你在內且具備【能量武器】特性的攻擊，若該攻擊需要進行檢定，則該次檢定失去8個成功數。</p></div>
@@ -214,7 +230,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">假面騎士Cronus專屬能量道具系列</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="假面騎士Cronus專屬能量道具系列">
+<article class="skill" id="k-3-0" data-branch="假面騎士Cronus專屬能量道具系列">
 <h4>能量道具・高速化<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <div class="effect"><p>效果持續期間，你的陸行速度翻倍，同時在所有檢定上獲得等同於你傳奇敏捷的速度加值。</p></div>
@@ -222,37 +238,37 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="假面騎士Cronus專屬能量道具系列">
+<article class="skill" id="k-3-1" data-branch="假面騎士Cronus專屬能量道具系列">
 <h4>能量道具・鋼鐵化<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <div class="effect"><p>效果持續期間，你免疫特定部位攻擊與破甲。</p></div>
 </article>
-<article class="skill" data-branch="假面騎士Cronus專屬能量道具系列">
+<article class="skill" id="k-3-2" data-branch="假面騎士Cronus專屬能量道具系列">
 <h4>能量道具・肌肉化<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <div class="effect"><p>效果持續時間內，你的近戰攻擊獲得8DP招式加值，並且傷害上限提升8點，同時該次檢定中等同於你傳奇耐力*1個骰子自動取滿，但你不會因此而獲得加骰。</p></div>
 </article>
-<article class="skill" data-branch="假面騎士Cronus專屬能量道具系列">
+<article class="skill" id="k-3-3" data-branch="假面騎士Cronus專屬能量道具系列">
 <h4>能量道具・回覆<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>全回合動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <div class="effect"><p>效果持續期間，你獲得等同於自身傳奇耐力-1點再生。</p></div>
 </article>
-<article class="skill" data-branch="假面騎士Cronus專屬能量道具系列">
+<article class="skill" id="k-3-4" data-branch="假面騎士Cronus專屬能量道具系列">
 <h4>能量道具・猛毒<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>結合在一次近戰攻擊中</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>你該次近戰攻擊的傷害類型轉換爲毒素傷害，這是一個B級毒素效果。</p></div>
 </article>
-<article class="skill" data-branch="假面騎士Cronus專屬能量道具系列">
+<article class="skill" id="k-3-5" data-branch="假面騎士Cronus專屬能量道具系列">
 <h4>能量道具・透明化<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <div class="effect"><p>效果持續期間，你獲得隱身，這是一個B級特異本質的反偵測能力。</p></div>
 </article>
-<article class="skill" data-branch="假面騎士Cronus專屬能量道具系列">
+<article class="skill" id="k-3-6" data-branch="假面騎士Cronus專屬能量道具系列">
 <h4>能量道具・幸運<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span></div>
 <div class="effect"><p>效果持續期間，當你進行進行解開基因鎖檢定時，你可以進行三次，取較好的結果，同時你的解鎖結果增加2點。</p></div>
 </article>
-<article class="skill" data-branch="假面騎士Cronus專屬能量道具系列">
+<article class="skill" id="k-3-7" data-branch="假面騎士Cronus專屬能量道具系列">
 <h4>能量道具・終末<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>結合在一次攻擊中</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>該次攻擊可以無視目標一半的傷害抵消或傷害吸收能力，具體無視哪種由你在作出攻擊時選擇。</p></div>

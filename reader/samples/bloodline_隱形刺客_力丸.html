@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>隱形刺客_力丸</h1>
@@ -130,25 +146,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>力丸是偉大的塔林王朝的二皇子。他有一個將會繼承王位的兄長，還有一個受到百般照顧的弟弟，而作爲二子的力丸，則似乎生來就是隱形人。</p><p>他自己很注意培養這一項特殊才能，在一個晚上，國家被叛徒所顛覆，他的家人被屠殺，只有力丸因爲隱身技能活了下來。矮小而敏捷的力丸</p><p>用煙霧做掩護，無比謹慎的逃離了，他也是唯一逃脫的皇族。善於突襲的他殺出了皇家庭院，無聲地切開一個又一個敵人的喉嚨。不再揹負皇</p><p>室治國之責以後，力丸開始運用他的天賦以謀生，他成爲了一名隱形刺客。現在他於無聲中將敵人殺死，不斷精進自己的技術，期望有一天可</p><p>以能夠手刃那些殺死他家人，奪走他國家的叛徒。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +2 ，感知 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="刀光諜影" data-level="D">
+<div class="tb" id="f-1-0" data-trait="刀光諜影" data-level="D">
 <div class="tb-name">刀光諜影<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>力丸從出生起就處於一種若隱若現的奇妙狀態，其他人經常會看不到並且忽視他的存在。長大後的力丸通過自己的努力和不斷的練習，逐漸的掌握了這份特殊的力量。</p><p>這意味着你獲得隱形，這是一個相當於你血統等級的魔幻本質反偵測能力，你無法主動關閉該隱形效果，但當你進行攻擊時該隱形效果會立刻消失，之後當你連續三個回合沒有進行攻擊時，你會重新獲得本隱形效果。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="刀光諜影"></div>
 
 </div>
-<div class="tb" data-trait="背刺" data-level="D">
+<div class="tb" id="f-1-1" data-trait="背刺" data-level="D">
 <div class="tb-name">背刺</div>
 <div class="tb-text"><p>長久的刺客行爲讓力丸掌握了一種快速處決敵人的方法，當力丸攻擊處於措手不及的目標時，若成功命中，則額外造成相當於傳奇敏捷與傳奇感知取低的嚴重傷害。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="背刺"></div>
 
 </div>
-<div class="tb" data-trait="等級天賦" data-level="D">
+<div class="tb" id="f-1-2" data-trait="等級天賦" data-level="D">
 <div class="tb-name">等級天賦</div>
 <div class="tb-text"><p>你會獲得額外的天賦獎勵，你從以下兩個特性選擇一個，一旦選擇不可更改：</p><p>生命恢復 +5 ：你每 10 分鐘可以恢復 1 點嚴重傷害。</p><p>敏捷 +8 ：你在進行近戰白刃攻擊時，攻擊檢定獲得 3DP 內在加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="等級天賦"></div>
@@ -162,19 +178,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +3 ，感知 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升特性 - 背刺" data-level="C">
+<div class="tb" id="f-1-3" data-trait="提升特性 - 背刺" data-level="C">
 <div class="tb-name">提升特性 - 背刺</div>
 <div class="tb-text"><p>你現在“背刺”造成的額外傷害改爲傳奇敏捷與傳奇感知取高的嚴重傷害。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升特性 - 背刺"></div>
 
 </div>
-<div class="tb" data-trait="煙幕" data-level="C">
+<div class="tb" id="f-1-4" data-trait="煙幕" data-level="C">
 <div class="tb-name">煙幕</div>
 <div class="tb-text"><p>你以一個標準動作，消耗 1 點意志力，以自己爲中心散佈一片煙幕，煙幕的半徑範圍爲感知 *5 米，持續 3 輪。煙幕內的視爲相當於血統等級的超自然黑暗環境。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="煙幕"></div>
 
 </div>
-<div class="tb" data-trait="等級天賦" data-level="C">
+<div class="tb" id="f-1-5" data-trait="等級天賦" data-level="C">
 <div class="tb-name">等級天賦</div>
 <div class="tb-text"><p>你從以下兩個特性選擇一個，一旦選擇不可更改：</p><p>-5 煙幕冷卻：“煙幕”的施展動作由標準降爲迅捷。</p><p>+20% 致命一擊（ 150% ）： 當你一次近戰白刃攻擊造成傷害後，你可以投一個 D10 骰子，這不是一個檢定，也無法使用任何能力重投，若結果爲 9 以上，則你下次近戰白刃攻擊檢定獲得等同於你白刃技能等級的褻瀆加值，該加值若不使用，最多持續一個場景。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="等級天賦"></div>
@@ -188,25 +204,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +4 ，感知 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升特性 - 煙幕" data-level="B">
+<div class="tb" id="f-1-6" data-trait="提升特性 - 煙幕" data-level="B">
 <div class="tb-name">提升特性 - 煙幕</div>
 <div class="tb-text"><p>現在處於煙幕內的敵方目標陷入沉默狀態。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升特性 - 煙幕"></div>
 
 </div>
-<div class="tb" data-trait="提升特性 - 背刺" data-level="B">
+<div class="tb" id="f-1-7" data-trait="提升特性 - 背刺" data-level="B">
 <div class="tb-name">提升特性 - 背刺</div>
 <div class="tb-text"><p>你現在“背刺”造成的額外傷害改爲傳奇敏捷與傳奇感知之和。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升特性 - 背刺"></div>
 
 </div>
-<div class="tb" data-trait="閃爍突襲" data-level="B">
+<div class="tb" id="f-1-8" data-trait="閃爍突襲" data-level="B">
 <div class="tb-name">閃爍突襲</div>
 <div class="tb-text"><p>你以一個移動動作，消耗 1 點意志力，你可以瞬間移動到你基礎移動範圍內的一個點。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="閃爍突襲"></div>
 
 </div>
-<div class="tb" data-trait="等級天賦" data-level="B">
+<div class="tb" id="f-1-9" data-trait="等級天賦" data-level="B">
 <div class="tb-name">等級天賦</div>
 <div class="tb-text"><p>你從以下兩個特性選擇一個，一旦選擇不可更改：</p><p>+900 碼閃爍突襲距離：：“閃爍突襲”的距離變爲你可移動的最大距離。</p><p>+0.2 背刺係數：背刺傷害再加上你白刃等級附加成功數。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="等級天賦"></div>
@@ -220,25 +236,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +6 ，感知 +6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升特性 - 煙幕" data-level="A">
+<div class="tb" id="f-1-10" data-trait="提升特性 - 煙幕" data-level="A">
 <div class="tb-name">提升特性 - 煙幕</div>
 <div class="tb-text"><p>現在處於煙幕內的敵方目標若進行攻擊時，進行一個機運檢定，若不爲成功，則該攻擊直接未命中。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升特性 - 煙幕"></div>
 
 </div>
-<div class="tb" data-trait="提升特性 - 背刺" data-level="A">
+<div class="tb" id="f-1-11" data-trait="提升特性 - 背刺" data-level="A">
 <div class="tb-name">提升特性 - 背刺</div>
 <div class="tb-text"><p>背刺傷害再加上你的武器傷害。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升特性 - 背刺"></div>
 
 </div>
-<div class="tb" data-trait="絕殺祕技" data-level="A">
+<div class="tb" id="f-1-12" data-trait="絕殺祕技" data-level="A">
 <div class="tb-name">絕殺祕技</div>
 <div class="tb-text"><p>全回合動作啓動，需維持，最多持續 3 輪，持續時間內你移除本位面，然後在你輪結束時，你對你敏感範圍內的一個目標進行一次近戰白刃攻擊，本次攻擊擁有 A 級措手不及特性，本能力每場景只能使用一次。你無法受到任何來自本位面的影響，同時你也無法影響該位面。但是你在另 外的位面如常有所有的行動，這意味着你可以利用這段時間給自己上BUFF等行爲。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="絕殺祕技"></div>
 
 </div>
-<div class="tb" data-trait="等級天賦（ 25 級）" data-level="A">
+<div class="tb" id="f-1-13" data-trait="等級天賦（ 25 級）" data-level="A">
 <div class="tb-name">等級天賦（ 25 級）</div>
 <div class="tb-text"><p>你從以下兩個特性選擇一個，一旦選擇不可更改：</p><p>刀光諜影不顯形：現在你“刀光諜影”帶來的隱身效果無論做出什麼動作都不會被打破。</p><p>+400</p><p>絕殺祕技範圍：絕殺祕技的持續時間增加 1 輪，並且可以在啓動時選擇附身於一個單位，此時你將跟隨目標進行移動。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="等級天賦（ 25 級）"></div>

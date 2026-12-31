@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>太吾傳人</h1>
@@ -131,7 +147,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">附屬</a> <a href="#s4">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>同一隊輪迴小隊中，最多隻有1人可兌換本稱號的A級。</p><p>此外，本稱號下所提及的“攻擊”與其檢定不包括使用法術、槍械、分類爲“炮”的武器所進行的遠程攻擊在內。</p></div></section>
-<section id="s1" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">無名小卒</span>
@@ -139,7 +155,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：內力</span><span class="mark tree">技能樹：開啓D級太吾傳人技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="氣聚丹田" data-level="D">
+<div class="tb" id="f-2-0" data-trait="氣聚丹田" data-level="D">
 <div class="tb-name">氣聚丹田<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你可以花費一個移動動作降低自己X點內力上限，隨後獲得X點“本源真氣”點數，恢復以此法減少的內力上限是一個移動動作，你僅能以此法恢復因此減少的內力上限，並且在恢復之前你無法再通過本能力降低自己的內力上限，X最多爲本稱號等級*15點，一旦你的內力上限回覆，則你因此獲得的“本源真氣”立即失去。</p><p>你可以花費一個整輪動作將“本源真氣”分配到“摧破”、“輕靈”、“護體”與“奇竅”這四類真氣上，你每朝其中一類真氣分配N點“本源真氣”，該類真氣便會增加1點，N等同於該類真氣當前的點數，修改已分配的“本源真氣”同樣是一個整輪動作，這會爲你帶來不同的收益，具體如下：</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="氣聚丹田"></div>
@@ -154,13 +170,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓C級太吾傳人技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="洞若觀火" data-level="C">
+<div class="tb" id="f-2-1" data-trait="洞若觀火" data-level="C">
 <div class="tb-name">洞若觀火<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你進行特定部位攻擊時，若你該次攻擊成功造成傷害，目標對應的部位會出現一層“破綻”，“破綻”持續時間爲一個場景。無論是否由你造成的，目標同一個部位同時只能擁有不超過本稱號等級+1層“破綻”，在“破綻”持續期間，你針對目標對應部位進行攻擊時，該次攻擊的傷害上限提升等同於“破綻”層數*1點，並且可以獲得等額的附加成功。</p><p>但是，視爲同一次攻擊的能力即使在該次行動中進行了多次攻擊，該次行動最多也僅能對目標該部位造成1層“破綻”。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="洞若觀火"></div>
 
 </div>
-<div class="tb" data-trait="義結金蘭" data-level="C">
+<div class="tb" id="f-2-2" data-trait="義結金蘭" data-level="C">
 <div class="tb-name">義結金蘭<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你能夠花費三個整輪動作與一名除自己以外的自願單位結爲“好友”。這會使你和對方皆能夠無視前提獲得並能夠使用“守護戰士”專長第4級的效果，但該效果只能以對方爲目標，並且使用次數改爲每場景一次。“好友”的數量最多等同於本稱號等級*1名，在結爲“好友”後，只有在“好友”死亡後才能夠解除“好友”關係。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="義結金蘭"></div>
@@ -175,7 +191,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓B級太吾傳人技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="運籌帷幄" data-level="B">
+<div class="tb" id="f-2-3" data-trait="運籌帷幄" data-level="B">
 <div class="tb-name">運籌帷幄<span class="rank">四特性</span></div>
 <div class="tb-text"><p>每次你進入戰鬥場景並投擲過先攻後，你可以在以下三項效果中選擇一項並獲得對應的好處。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="運籌帷幄"></div>
@@ -190,19 +206,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓A級太吾傳人技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="伏虞劍柄" data-level="A">
+<div class="tb" id="f-2-4" data-trait="伏虞劍柄" data-level="A">
 <div class="tb-name">伏虞劍柄</div>
 <div class="tb-text"><p>在兌換本級稱號後，你會獲得一把“伏虞劍柄”，其大小約等同於你的手掌，體積視爲1且具備【認主】特性，該物品無法以任何方式摧毀，即便遺失或被奪走，也會在24小時內重新出現在你身上，其本身沒有任何作用，也無法視作武器使用，僅僅是你作爲太吾傳人身份的信物。</p><p>你可以花費一個標準動作向所有能感知到你的單位展示伏虞劍柄，這會使對方知道你擁有A級太吾傳人稱號強化，隨後若其當前對你的初始友善度不低於警惕，則提升至友好，若已爲友好則提升至親切，該效果對同一單位僅能起效一次，並且你依舊可能因爲交涉不當或其他行爲導致對方的友善度下降，在劇情上表現爲對方被伏虞劍柄中世代傳承、對抗相樞的偉大精神所影響，從而對你的印象大幅改善。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="伏虞劍柄"></div>
 
 </div>
-<div class="tb" data-trait="太吾傳承" data-level="A">
+<div class="tb" id="f-2-5" data-trait="太吾傳承" data-level="A">
 <div class="tb-name">太吾傳承<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>在你死亡時，你可以選擇將“伏虞劍柄”交給一名位於你模糊範圍內且自願接受它的單位，這無需動作，隨後該單位除血統、改造與瞳術以外的所有強化都會被洗去，而你能夠選擇讓對方繼承你除血統、改造、瞳術以外的所有強化，若對方當前強化與其繼承的強化有衝突，則對方不會繼承會發生衝突的強化和以該強化爲前提的後續兌換（例如已有黑暗生物血統的單位不能繼承聖武士稱號，擁有改造給予的魔力池則無法繼承混元劍經與其技能樹下的能力等）。特殊的，如果你擁有造人，則無論該造人是否位於你的模糊範圍內，你都能直接將“伏虞劍柄”轉交給對方，這會使造人不會隨你的死亡被抹殺，並且能夠立刻獲得輪迴隊員手錶並加入你死亡時所在的輪迴小隊。</p><p>在這之後你視作失去所有繼承給對方的強化，並且無法以任何方式復活。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="太吾傳承"></div>
 
 </div>
-<div class="tb" data-trait="太吾氏" data-level="A">
+<div class="tb" id="f-2-6" data-trait="太吾氏" data-level="A">
 <div class="tb-name">太吾氏</div>
 <div class="tb-text"><p>你可以選定一位“好友”的一項技能，一旦選定不可更改，隨後只要該“好友”在該項技能上的等級低於你，其在花費XP提升該技能等級時所需支付的XP便降低等同於你在該項技能上的附加成功數+2點，最低降至1點，這無需動作，即使你已經死亡，你的“好友”也能夠獲得本特性帶來的好處，但每一位好友只能在一項技能上獲得該好處。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="太吾氏"></div>
@@ -212,18 +228,18 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s3" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>伏虞劍柄<span class="rank">生成</span><span class="ref">p41–p42</span></h3><div class="ftext"><p>伏虞劍柄：在兌換本級稱號後，你會獲得一把“伏虞劍柄”，其大小約等同於你的手掌，體積視爲1且具備【認主】特性，該物品無法以任何方式摧毀，即便遺失或被奪走，也會在24小時內重新出現在你身上，其本身沒有任何作用，也無法視作武器使用，僅僅是你作爲太吾傳人身份的信物。</p><p>你可以花費一個標準動作向所有能感知到你的單位展示伏虞劍柄，這會使對方知道你擁有A級太吾傳人稱號強化，隨後若其當前對你的初始友善度不低於警惕，則提升至友好，若已爲友好則提升至親切，該效果對同一單位僅能起效一次，並且你依舊可能因爲交涉不當或其他行爲導致對方的友善度下降，在劇情上表現爲對方被伏虞劍柄中世代傳承、對抗相樞的偉大精神所影響，從而對你的印象大幅改善。</p></div></article>
+<article class="feature" id="a-3-0"><h3>伏虞劍柄<span class="rank">生成</span><span class="ref">p41–p42</span></h3><div class="ftext"><p>伏虞劍柄：在兌換本級稱號後，你會獲得一把“伏虞劍柄”，其大小約等同於你的手掌，體積視爲1且具備【認主】特性，該物品無法以任何方式摧毀，即便遺失或被奪走，也會在24小時內重新出現在你身上，其本身沒有任何作用，也無法視作武器使用，僅僅是你作爲太吾傳人身份的信物。</p><p>你可以花費一個標準動作向所有能感知到你的單位展示伏虞劍柄，這會使對方知道你擁有A級太吾傳人稱號強化，隨後若其當前對你的初始友善度不低於警惕，則提升至友好，若已爲友好則提升至親切，該效果對同一單位僅能起效一次，並且你依舊可能因爲交涉不當或其他行爲導致對方的友善度下降，在劇情上表現爲對方被伏虞劍柄中世代傳承、對抗相樞的偉大精神所影響，從而對你的印象大幅改善。</p></div></article>
 </div></section>
 <section id="s4" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-0" data-branch="">
 <h4>三十六手易針法<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>當你針對類人生物（具體由ST定義）進行特定部位攻擊時，你能夠使目標陷入D級措手不及狀態中，你每在醫學技能等級上擁有2個附加成功，便能使該措手不及狀態提升1級，並讓你該次特定攻擊攻擊所造成的不良點數等級提升1級。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-1" data-branch="">
 <h4>刀槍不入法<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>1點內力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>3輪</span></div>
 <div class="effect"><p>效果持續期間，你的肉身獲得【防彈】特性，並且在防禦上獲得4點盔甲加值；同時，當你進行格擋時，由格擋帶來的格擋加值類型改爲盾牌加值，並且可以與由【格擋】特性帶來的盾牌加值疊加計算。</p></div>
@@ -231,12 +247,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-2" data-branch="">
 <h4>臟腑剖切法<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>當你進行特定部位攻擊時，若攻擊的部位已有“破綻”層數，則該“破綻”層數視作比原本要高3層，這可以突破“破綻”層數上限；此外，你這次攻擊若成功造成傷害，可以選擇將該次傷害中不超過對應部位“破綻”層數*1點傷害提升至惡性傷害。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-3" data-branch="">
 <h4>亂針錯穴<span class="price">C+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>你可以使用醫學技能代替求生技能進行強韌檢定，同時免疫C級以下的毒素效果，你每在醫學技能等級上擁有2個附加成功，便能使該免疫能力提升1級。</p></div>
@@ -244,12 +260,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-4" data-branch="">
 <h4>闢甲真鋼十四訣<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>當你進行攻擊時，只要該次攻擊中你武器的【破甲】不低於對方防具（包括防具類概念武裝在內）提供的防禦，則僅針對該次攻擊，對方視作沒有穿戴該防具。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-5" data-branch="">
 <h4>百草雀啄灸<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>當你針對敵方類人生物（具體由ST定義）進行特定部位攻擊時，若目標因你該次攻擊陷入了措手不及狀態，則你可以立刻選擇將自身不超過你醫學技能等級一半的傷害恢復至完好。該效果每回合最多隻能觸發不超過你醫學技能等級上的附加成功數+1次。</p></div>
@@ -257,12 +273,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-6" data-branch="">
 <h4>無極勁<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>7點內力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>3輪</span></div>
 <div class="effect"><p>效果持續期間，你在防禦上獲得14個附加成功，當你受到攻擊且該攻擊沒有對你造成傷害時，攻擊者立刻失去其當輪剩餘的所有攻擊次數與動作，若攻擊者位於你的觸及範圍內，你還可以花費反射動作對其進行一次近戰攻擊，但該次攻擊不可攀附任何主動能力。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-7" data-branch="">
 <h4>生死八門<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>每回合開始時，你都可以獲得等同於自身醫學技能等級*2層“門”，“門”在每回合結束時會自動清空。 在你受到傷害時，在該次傷害結算完畢後，你每有1點生命值因此轉換爲嚴重傷害，你便可以消耗1層“門”，來使你身上1點衝擊傷害恢復至完好；你每有1點生命值因此轉換爲惡性傷害，你便可以消耗1層“門”，來使你身上1點嚴重傷害恢復至完好。 例子：玩家A擁有20點完好生命值，在受到21點嚴重傷害後他的生命值狀態變爲[19L1A]，此時他可以消耗1層“門”來將1點嚴重傷害恢復至完好，生命值狀態變爲[1完好18L1A]；隨後其再受到10點傷害，這使他的生命值狀態變爲[10L10A]，此時他可以消耗9層“門”來將9點嚴重傷害恢復至完好，使生命值狀態變爲[9完好1L10A]。</p></div>

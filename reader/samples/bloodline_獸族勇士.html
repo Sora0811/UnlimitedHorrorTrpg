@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>獸族勇士</h1>
@@ -130,20 +146,20 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>你的肌肉膨脹犬牙變大，皮膚下出不正常紅色獸血在遍佈的血管中湧動。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：獸族勇士</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +2 ，耐力 +2，決心+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="獸血" data-level="D">
+<div class="tb" id="f-1-0" data-trait="獸血" data-level="D">
 <div class="tb-name">獸血<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你在所有心智系屬性相關檢定上承受 4DP 內在減值，你無法學習任何能夠讓你以敏捷代替力量進行近戰攻擊的招式和技能，但你在所有力量相關檢定上獲得 2 個附加成功。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="獸血"></div>
 
 </div>
-<div class="tb" data-trait="蠻荒勇士" data-level="D">
+<div class="tb" id="f-1-1" data-trait="蠻荒勇士" data-level="D">
 <div class="tb-name">蠻荒勇士<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>你可以在肉搏、白刃、運動技能中選擇一項，使其提升 1 級（上限爲 5 ）。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="蠻荒勇士"></div>
@@ -159,13 +175,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +3 ，耐力 +2 ，決心 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="冠軍鬥士" data-level="C">
+<div class="tb" id="f-1-2" data-trait="冠軍鬥士" data-level="C">
 <div class="tb-name">冠軍鬥士<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得1點物理傷害吸收，同時意志池上限增加6點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="冠軍鬥士"></div>
 
 </div>
-<div class="tb" data-trait="獸血" data-level="C">
+<div class="tb" id="f-1-3" data-trait="獸血" data-level="C">
 <div class="tb-name">獸血</div>
 <div class="tb-text"><p>你在強化本血統之後，你持握的近戰白刃武器自動獲得“重量級”武器，一旦脫手則該武器失去本改造。若該武器已經有了其他的“物品改造”，則你針對該武器無法啓動本特性。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="獸血"></div>
@@ -181,13 +197,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +4 ，耐力 +2 ，決心 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰爭狂暴者" data-level="B">
+<div class="tb" id="f-1-4" data-trait="戰爭狂暴者" data-level="B">
 <div class="tb-name">戰爭狂暴者<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你在使用獲得“武器改造：重量級”的武器進行近戰攻擊時，你的近戰攻擊檢定獲得等同於自身決心值一半的內在加值；此外，你每擁有 1 點傳奇決心，便可以使你的近戰攻擊檢定獲得 1 個附加成功。最後，當你使用意志力的基礎用法來強化你的近戰攻擊時，你可以額外消耗 1 點意志力，使該次近戰攻擊再獲得 3DP 完美加值，這不代表你使用了意志力的基礎用法。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="戰爭狂暴者"></div>
 
 </div>
-<div class="tb" data-trait="沸騰之血" data-level="B">
+<div class="tb" id="f-1-5" data-trait="沸騰之血" data-level="B">
 <div class="tb-name">沸騰之血<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的體積增加 3 點，你在進行強韌檢定時獲得等同於你力量值一半的內在加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="沸騰之血"></div>
@@ -203,19 +219,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +6 ，耐力 +6 ，決心 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="跳劈" data-level="A">
+<div class="tb" id="f-1-6" data-trait="跳劈" data-level="A">
 <div class="tb-name">跳劈<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你進行一次跳躍檢定，之後你可以移動最多等同於該次跳躍檢定成功數的米數並進行一次近戰攻擊，該次近戰攻擊可以攀附其他需要標準動作施展的招式、技能，並且本次攻擊檢定可以獲得等同於該次跳躍檢定的成功數的速度加值。這是一個整輪動作。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="跳劈"></div>
 
 </div>
-<div class="tb" data-trait="劍聖" data-level="A">
+<div class="tb" id="f-1-7" data-trait="劍聖" data-level="A">
 <div class="tb-name">劍聖<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>你必須選擇一種近戰武器分類，之後當你使用具有該武器分類的武器進行近戰攻擊時，加骰提升 1 級（最多爲【 8 加骰】），並且使用該武器進行攻擊時，你可以花費 1 點意志力，進行一次機運檢定，若成功，則本次攻擊中的附加成功全部翻倍（若你在本次攻擊中使用減少附加成功增加 DP 的類似能力時，先計算類似能力最後計算本能力）。但當你使用不屬於該武器分類的武器時，你在攻擊檢定上承受 24DP 無名減值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="劍聖"></div>
 
 </div>
-<div class="tb" data-trait="劍刃風暴" data-level="A">
+<div class="tb" id="f-1-8" data-trait="劍刃風暴" data-level="A">
 <div class="tb-name">劍刃風暴</div>
 <div class="tb-text"><p>當你使用意志力的基礎用法來強化你的近戰攻擊時，本次攻擊你可以同時攻擊你觸及範圍內的所有敵人。並且你在本次攻擊的前後皆可進行移動，但移動的總距離不可超過你每回合可移動距離的上限。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="劍刃風暴"></div>

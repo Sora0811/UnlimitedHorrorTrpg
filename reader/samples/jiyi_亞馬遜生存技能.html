@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>亞馬遜生存技能</h1>
@@ -133,27 +149,27 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-0" data-branch="">
 <h4>Eye of Zeus （宙斯之眼）<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>1 點能量</span><span><b>射程</b>10 米 / 感知</span><span><b>範圍</b>一個目標生物（同時只能存在一個被標記生物）</span><span><b>持續</b>1 分鐘 / 意志</span></div>
 <p>使用者可以標記視野範圍內的一個目標，讓目標在使用者的視覺範圍內呈現高亮，以便於攻擊。</p><div class="effect"><p>使用者消耗一個標準動作標記一個目標，此後針對此目標的任何攻擊獲得 +2DP 洞察加值，並且在對抗此目標的潛行、僞裝、哄騙技能時有 +2DP 洞察加值。</p><p>強化：每多消耗 1 點能量， DP+1 ，上限爲 3 點。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-1" data-branch="">
 <h4>Critical Shot （臨界一擊）<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>1 點能量</span><span><b>射程</b>自己</span><span><b>持續</b>1 輪 / 意志</span></div>
 <p>這是一個很有用的技能，但是很被動，在你進行任何需要肢體動作的非攻擊判定的時候提高成功的幾率。</p><div class="effect"><p>當使用者使用這個技能後，在技能持續時間內，使用者所有需要肢體的非攻擊動作判定都由 10 加骰提升爲 9 加骰（例如：攀爬、跳躍、破門、 SEX ！等等……）。不和其他能力或裝備獲得的加骰疊加。</p><p>強化：每多消耗 1 點能量，持續時間增加 1 輪，上限爲 3 點。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-2" data-branch="">
 <h4>Dodge （躲避）<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>無動作</span><span><b>消耗</b>1 點能量</span><span><b>射程</b>自己</span><span><b>持續</b>1 輪</span></div>
 <p>是亞馬遜戰士的被動技能，躲避技能允許亞馬遜戰士在任何情況下儘量降低突如其來的打擊所造成的傷害。</p><div class="effect"><p>在任何突如其來的狀況下使用者可以被動使用該技能，基礎防禦獲得 +2 加值。此作用只在被偷襲、無察覺的危害狀況下可以產生效果。</p><p>強化：每多消耗 1 點能量，基礎防禦 +1 ，上限爲 3 點。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-3" data-branch="">
 <h4>Jab （猛刺）<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>一個全回合動作（包括施展技能和攻擊）</span><span><b>消耗</b>1 點能量</span><span><b>射程</b>武器範圍</span><span><b>範圍</b>一個目標生物</span><span><b>持續</b>1 輪</span></div>
 <p>速度更快，但是代價就是每一次擊中的傷害力減低了。</p><div class="effect"><p>使用者消耗全回合動作針對同一目標連續近戰攻擊 3 次，同時本次攻擊中造成的傷害降低 1 級，最低到衝擊。並且每擊造成的傷害減半。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-4" data-branch="">
 <h4>Power Strike （威力一擊）<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>一個全回合動作（包括施展技能和攻擊）</span><span><b>消耗</b>1 點能量</span><span><b>射程</b>武器範圍</span><span><b>範圍</b>一個目標生物</span><span><b>持續</b>1 輪</span></div>
 <p>威力一擊是一種相當直接的技能，可以在一般攻擊上附加閃電傷害。在一般攻擊上增加其他種類的傷害通常總是件好事，因爲可以同時強化戳刺攻擊的傷害值和攻擊力。</p><div class="effect"><p>使用者消耗全回合動作針對單一目標進行攻擊，攻擊傷害 +2DP ， +1DP 雷電傷害。</p><p>強化：每多消耗 1 點能量，攻擊傷害 +1DP ，每多消耗 2 點能量攻擊傷害 +2DP ， +1DP 雷電傷害。最多一次消耗 4 點。</p></div>
@@ -165,27 +181,27 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>Avoid （消除）<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>3 點能量</span><span><b>射程</b>自己</span><span><b>持續</b>1 輪 / 意志</span></div>
 <p>使使用者在移動狀態下避免被對手用近距武器攻擊。並且提高用戶的移動速度減少地形對用戶的影響。</p><div class="effect"><p>使用者使用此能力後在受到近戰攻擊時，基礎防禦獲得 +4 加值；並且移動速度提升爲（力量 + 敏捷） *2+ 體型；忽視困難地形最多 4 點減值。</p><p>強化：每多消耗 1 點能量，持續時間增加 2 輪，上限爲 4 點。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>Penetrate （滲透）<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>3 點能量</span><span><b>射程</b>自己</span><span><b>持續</b>1 輪 / 意志</span></div>
 <p>這項技能允許使用者刺透對手的盔甲以造成更大的傷害。</p><div class="effect"><p>使用者施展此技能後將在肉搏、近戰攻擊、投擲攻擊中獲得 +4 破甲。此破甲可針對任何類型的裝甲。針對物體將忽略 8 點物體硬度。</p><p>強化：每多消耗 1 點能量，破甲 +1 ，忽略硬度 +2 ，上限爲 4 點。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>Fist of Ares （阿瑞斯之拳）<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>3 點能量</span><span><b>射程</b>自己</span><span><b>持續</b>1 輪</span></div>
 <p>這項技能能夠成倍的增加使用者的攻擊傷害力</p><div class="effect"><p>使用者消耗一個移動動作施展此技能，之後在本輪中使用者的肉搏、武器、投擲攻擊中獲得 +5DP ， +1 自動成功的神聖加值。</p><p>強化：每多消耗 1 點能量， DP+1 ，上限爲 4 點。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>Evade （規避）<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>無動作</span><span><b>消耗</b>3 點能量</span><span><b>射程</b>自己</span><span><b>持續</b>1 輪 / 意志</span></div>
 <p>這是一個被動的技能，使使用者能夠成功的避過飛行物體的攻擊（例如：箭支、標槍、彈藥等）。</p><div class="effect"><p>在被遠程武器攻擊時使用者可以被動使用該技能，在受到遠程攻擊時，基礎防禦獲得 +4 加值。</p><p>強化：每多消耗 1 點能量，基礎防禦 +1 ，上限爲 4 點。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>刺爆（ Impale ）<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>一個全回合動作（包括施展技能和攻擊）</span><span><b>消耗</b>3 點能量</span><span><b>射程</b>武器範圍</span><span><b>範圍</b>一個目標生物</span><span><b>持續</b>1 輪</span></div>
 <p>這種技能是更具威力的單一攻擊，可以對您所攻擊的敵人造成更大的傷害，但是會有一定的幾率造成武器損壞。</p><div class="effect"><p>使用者消耗全回合動作針對單一目標進行攻擊，武器傷害 +5 ，且額外獲得 1 個自動成功，並且加骰降低一級，若已經爲 8 加骰，則額外獲得 3 個附加成功。武器有 10% 的幾率損壞且無法再次使用。（可回主神空間進行修復，消耗武器成本價的 1/10 。）</p><p>強化：每多消耗 1 點能量，武器傷害 +1 ，上限爲 4 。</p></div>
@@ -197,7 +213,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>Pierce（刺穿）<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>5 點能量</span><span><b>射程</b>自己</span><span><b>持續</b>1 輪 / 意志</span></div>
 <p>使使用者在攻擊時可以刺穿一個對手的身體從而傷害下一個對手，同時造成比 Penetrate （滲透）更大的傷害力。</p><div class="effect"><p>使用者施展此技能後，在獲得滲透能力的同時使得所用攻擊方式還獲得了【貫穿】屬性。且攻擊時每 2 點關鍵屬性在傷害上獲得 1DP 加值。只能使用穿刺性武器。</p><p>強化：每多消耗 1 點能量，破甲 +1 ，忽略硬度 +2 ，上限爲 4.</p></div>

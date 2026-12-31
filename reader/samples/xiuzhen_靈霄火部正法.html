@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">修真</div>
 <h1>靈霄火部正法</h1>
@@ -131,7 +147,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全書規則／說明</a> <a href="#s1">修煉層級</a> <a href="#s3">附屬</a> <a href="#s4">技能</a></nav>
 <section id="s0" class="block"><h2>全書規則／說明</h2><div class="prose"><p>出自：《天書奇譚》</p><p>“天下功法萬千，但凡直指金丹大道者，若論爭雄鬥勝，我爲第二，誰敢稱雄！”</p></div></section>
-<section id="s1" id="sec-7792625519650302335" class="block"><h2>修煉層級</h2><div class="levels">
+<section id="s1" id="sec-2670974282431236379" class="block"><h2>修煉層級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">靈霄火部正法?入道（D）</span>
@@ -139,7 +155,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：真氣</span><span class="mark tree">技能樹：開啓D級技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="基礎用法煉魔神火" data-level="D">
+<div class="tb" id="f-2-0" data-trait="基礎用法煉魔神火" data-level="D">
 <div class="tb-name">基礎用法煉魔神火</div>
 <div class="tb-text"><p>你獲得基礎用法煉魔神火，你可以用風度 + 神祕學 + 武器傷害（火部正法等級× 2 ）進行一次遠程攻擊，射程爲你的風度× 10 米、這次的攻擊額外獲得【能量武器】【神聖】特性。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="基礎用法煉魔神火"></div>
@@ -156,7 +172,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓C級技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="火之化身" data-level="C">
+<div class="tb" id="f-2-1" data-trait="火之化身" data-level="C">
 <div class="tb-name">火之化身</div>
 <div class="tb-text"><p>可以將風度上的自動成功數作爲修行加值計入任何判定上，並在先攻和防禦上也獲得這一加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="火之化身"></div>
@@ -172,7 +188,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓B級技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="火之化身 - 提升" data-level="B">
+<div class="tb" id="f-2-2" data-trait="火之化身 - 提升" data-level="B">
 <div class="tb-name">火之化身 - 提升</div>
 <div class="tb-text"><p>煉魔神火已化作你身體不可分割的一部分，水乳交融。當你受到近戰攻擊時，可以立即反擊對手，反擊在對手對你造成的傷害計算後發動，若你先行死亡，則效果無效化。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="火之化身 - 提升"></div>
@@ -187,7 +203,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">A+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="火之鬥神" data-level="A">
+<div class="tb" id="f-2-3" data-trait="火之鬥神" data-level="A">
 <div class="tb-name">火之鬥神<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>從預備鬥神一步步殺過來成爲真正的火部鬥神的你，能夠注意到對手最微小的空門和破綻。與你戰鬥的目標，其基礎防禦降低等於你風度值的數值，這不會實際的影響防禦，但若被降低到 0 或 0 以下，那麼他在和你戰鬥時視爲措手不及。另外你在攻擊措手不及的目標時，可以造成等於你在風度上附加成功數的額外傷害。同時你的基礎防禦變爲你的風度值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="火之鬥神"></div>
@@ -201,7 +217,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">S+16000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="火之化身 - 提升" data-level="S">
+<div class="tb" id="f-2-4" data-trait="火之化身 - 提升" data-level="S">
 <div class="tb-name">火之化身 - 提升<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你免疫火焰傷害，面對你的火焰傷害，火抗和火免疫只能將傷害下降一級，你的所有火法攻擊都額外造成你風度上附加成功數的火焰傷害，並且這些火焰傷害造成惡性傷害。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="火之化身 - 提升"></div>
@@ -211,44 +227,44 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s3" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>神火護甲<span class="rank">生成</span><span class="ref">p72–p80</span></h3><div class="ftext"><p>神火護甲</p><p>本質：魔幻本質</p><p>分類：輕甲</p><p>描述：一身紅色爲主要色調的道袍，道袍上有火焰飛舞不定，聲勢烜赫，氣勢驚人。</p><p>盔甲基本屬性：盔甲防禦 6/6</p><p>盔甲特殊屬性：【防能量武器】</p><p>真氣凝聚：以一個標準動作消耗 3 點真氣啓動，創造並穿戴本盔甲，創造後每回合消耗 1 點真氣維持。本盔甲不可轉交。</p><p>威風凜凜：穿戴者獲得 6 點力場防禦， 4 點表現防禦。同時其隱藏檢定獲得 6DP 器械減值。</p><p>火焰護身：任何對穿戴者進行的肉體接觸或者近戰攻擊都會受到 1/ 穿戴者火部正法等級點火焰嚴重傷害，對同一生物每輪只能生效一次。</p></div></article>
-<article class="feature"><h3>斬魔不二神鋒<span class="rank">裝備</span><span class="ref">p111–p122</span></h3><div class="ftext"><p>斬魔不二神鋒</p><p>本質：魔幻本質</p><p>價格： B+3000</p><p>分類：法寶（刀）</p><p>描述：『臨敵之際，不需二刀』這是一把金紅色的短刀，不二神鋒這件法寶，是火部正法祕典之中的異數。它和一般的法寶截然不同，每次出手都只能攻擊一下，一回之後，便要重新溫養許久，才能再次發動。但這一擊的威力卻驚天動地，號稱“臨敵之際，不需二刀”不二神鋒的名字，就是由此而來。按照祕典的記載，但凡不二神鋒揮出，必定會有敵人被一刀兩斷，絕無例外。</p><p>武器基本屬性：特殊【 8 加骰】</p><p>武器特殊屬性：【魔法】【幽冥】【神兵】</p><p>認主：本法寶獲得同名特性。</p><p>溫養：購買後，本武器將佔用主人相當於其風度值 1/3 的煉魔神火。</p><p>接觸武器：本武器發動的攻擊視爲接觸攻擊。</p><p>恐怖威力：本武器的武器傷害與破甲和破魔等於主人的風度值。無視所有無視所有等級不高於你火部正法等級的任何傷害減免以及魔幻防護作用，觸及範圍增加你的火部正法等級 + 風度上的附加成功 / 米。攻擊檢定時，你可以再額外消耗的每點煉魔神火都可以使這次攻擊的一個非成功的骰子自動變爲成功，但是不會獲得加骰。</p><p>一擊皆斬：本法寶每場恐怖片只能使用一次。</p></div></article>
+<article class="feature" id="a-3-0"><h3>神火護甲<span class="rank">生成</span><span class="ref">p72–p80</span></h3><div class="ftext"><p>神火護甲</p><p>本質：魔幻本質</p><p>分類：輕甲</p><p>描述：一身紅色爲主要色調的道袍，道袍上有火焰飛舞不定，聲勢烜赫，氣勢驚人。</p><p>盔甲基本屬性：盔甲防禦 6/6</p><p>盔甲特殊屬性：【防能量武器】</p><p>真氣凝聚：以一個標準動作消耗 3 點真氣啓動，創造並穿戴本盔甲，創造後每回合消耗 1 點真氣維持。本盔甲不可轉交。</p><p>威風凜凜：穿戴者獲得 6 點力場防禦， 4 點表現防禦。同時其隱藏檢定獲得 6DP 器械減值。</p><p>火焰護身：任何對穿戴者進行的肉體接觸或者近戰攻擊都會受到 1/ 穿戴者火部正法等級點火焰嚴重傷害，對同一生物每輪只能生效一次。</p></div></article>
+<article class="feature" id="a-3-1"><h3>斬魔不二神鋒<span class="rank">裝備</span><span class="ref">p111–p122</span></h3><div class="ftext"><p>斬魔不二神鋒</p><p>本質：魔幻本質</p><p>價格： B+3000</p><p>分類：法寶（刀）</p><p>描述：『臨敵之際，不需二刀』這是一把金紅色的短刀，不二神鋒這件法寶，是火部正法祕典之中的異數。它和一般的法寶截然不同，每次出手都只能攻擊一下，一回之後，便要重新溫養許久，才能再次發動。但這一擊的威力卻驚天動地，號稱“臨敵之際，不需二刀”不二神鋒的名字，就是由此而來。按照祕典的記載，但凡不二神鋒揮出，必定會有敵人被一刀兩斷，絕無例外。</p><p>武器基本屬性：特殊【 8 加骰】</p><p>武器特殊屬性：【魔法】【幽冥】【神兵】</p><p>認主：本法寶獲得同名特性。</p><p>溫養：購買後，本武器將佔用主人相當於其風度值 1/3 的煉魔神火。</p><p>接觸武器：本武器發動的攻擊視爲接觸攻擊。</p><p>恐怖威力：本武器的武器傷害與破甲和破魔等於主人的風度值。無視所有無視所有等級不高於你火部正法等級的任何傷害減免以及魔幻防護作用，觸及範圍增加你的火部正法等級 + 風度上的附加成功 / 米。攻擊檢定時，你可以再額外消耗的每點煉魔神火都可以使這次攻擊的一個非成功的骰子自動變爲成功，但是不會獲得加骰。</p><p>一擊皆斬：本法寶每場恐怖片只能使用一次。</p></div></article>
 </div></section>
 <section id="s4" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-0" data-branch="">
 <h4>神火掌控<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作（凝聚武器）</span><span><b>消耗</b>1 點真氣</span><span><b>持續</b>武器持續風度/輪</span></div>
 <div class="effect"><p>“火化爲形，翩若驚鴻，矯若遊龍。聚散無常，縹緲無定。”</p><p>對煉魔神火進一步掌控的你可以做到“入微”之境。你現在可以將煉魔神火外放，凝聚而不散。消耗 1 點真氣，你可以花費一個整輪動作凝聚武器，你最多凝練一把，武器體積最大爲 3 ，若凝練新的則舊的會消失。武器傷害相當於你的風度附加成功，破甲相當於你的感知、破魔相當於你的決心。最高不超過火部正法修行等級，武器持續你的風度 / 輪。</p><p>進階（消耗 16XP 領悟）：你可以將真氣纏繞在武器（包括天生武器）上，消耗 1 點真氣，正常對敵方進行一次近戰攻擊，該次攻擊額外增加你火法等級的能量 DP 加值。並且該次攻擊額外具備【能量武器】【神聖】特性。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-1" data-branch="">
 <h4>神火分化<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>消耗</b>每額外 1 點真氣</span></div>
 <div class="effect"><p>傻子也知道兩個比一個更難躲</p><p>每消耗 1 點真氣，當你使用煉魔神火時，就可以額外製造 1 個煉魔神火進行遠程攻擊。消耗的真氣上限爲你的風度值。</p><p>這不會讓你的傷害或者其他能力有任何提升，但是對方如同受到多次攻擊一般，受到防禦減值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-2" data-branch="">
 <h4>追蹤神火<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>1 點煉魔神火</span></div>
 <div class="effect"><p>你以爲你躲過去了嗎？天真（ naive ！）</p><p>當你使用煉魔神火時，對攻擊結果不滿意或者未命中，則可以花費一個迅捷動作消耗 1 點煉魔神火重新攻擊一次，這次攻擊要承受 -5 不利。無論這次結果如何，你都要用這次結果代替之前的結果。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-3" data-branch="">
 <h4>爆破神火<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>消耗</b>1 點真氣</span></div>
 <div class="effect"><p>侵掠如火。</p><p>你可以在進行煉魔神火時，消耗 1 點真氣，使這次攻擊附加【貫穿】特性。如果她在神祕學技能和風度上都各自至少擁有一個附加成功的話，那麼她可以再額外支付 1 點煉魔神火，使該次攻擊獲得 +2 破甲。她在神祕學和風度上的每個的附加成功，都能使這個破甲值再提高一點。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-4" data-branch="">
 <h4>神火護盾<span class="price">DD+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>2 點真氣</span><span><b>目標</b>自身</span></div>
 <div class="effect"><p>火，不僅是進攻的武器，也可以用來作爲防守的盾。</p><p>消耗 2 點真氣，以一個標準動作。進行一次風度 + 神祕學（專業：道術）的施法檢定。圍繞施術者，出現各種圍繞你的神祕文字的透明火焰護盾。護盾不會阻礙你的任何行動，但是可以自動吸收能量攻擊。爲你提供風度附加成功（不超過火部正法等級× 2 ）點全能量抗力。可以吸收除寒冰之外所有種類能量傷害。施法骰的成功數爲吸收的上限，當吸收的能量超過上限時則護盾消失。每吸收 2 能量傷害，神火護盾可以使施法者在下次使用煉魔神火時額外獲得一個附加成功加值。</p><p>增幅：你可以額外支付 2 點意志以反射動作來施展這個技能，持續你的風度 / 輪。</p><p>增幅：當你的火部正法等級達到 C 級時，花費 20XP 進化，額外消耗 3 點真氣，獲得相當於你的火部正法等級× 3 的盔甲防禦，這視爲輕甲。相當於你的火部正法等級的物理傷害吸收。</p><p>增幅：當你的火部正法等級達到 C 級時，花費 20XP 進化，額外消耗 3 點真氣，獲得相當於你的風度附加 + 火部正法等級的盾牌防禦。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-5" data-branch="">
 <h4>神火沸血<span class="price">DD+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>2 點真氣</span><span><b>目標</b>自身</span><span><b>持續</b>風度/輪</span></div>
 <div class="effect"><p>熱血在身體流淌，充斥着硫磺味道般的血液能賜給你最大的力量。</p><p>消耗 2 點真氣，用一個標準動作發動。刺激你的肉體，放出更大的潛力。選擇一項生理屬性，此項屬性獲得 +2 能量加值，天生防禦 +2. 火部正法達到 C 級你的肉體獲得【防彈】特性， A 級獲得【防能量武器】特性，持續你的風度 / 輪。</p><p>增幅：你的火部正法每比 D 多一級都可以額外消耗 2 點真氣多選擇一項生理屬性增幅。</p><p>增幅：你的火部正法每比 D 多一級都可以額外消耗 2 點真氣使生理屬性加值與天生防禦 +1</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-6" data-branch="">
 <h4>萬火之尊<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>煉魔神火乃火中至尊，凡火皆須臣服。</p><p>這是一個被動效果，從此你處於高溫環境時，你真氣的回覆速度翻倍。</p></div>
@@ -256,23 +272,23 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-7" data-branch="">
 <h4>不動火界<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>3 點真氣</span><span><b>範圍</b>風度×風度米</span><span><b>目標</b>選定區域內敵人</span><span><b>持續</b>施法成功數 / 輪</span></div>
 <div class="effect"><p>“封天絕地，不動火界”</p><p>選定一片風度 * 風度米的地區，製造出一片扭曲的火界，進行一次風度 + 神祕學（專業：道術）檢定，選定區域內的敵人以強韌檢定進行豁免。如果勝出數大於選定區域內敵人耐力和求生上的附加成功，則敵人陷入相當於此次勝出數 - 敵人耐力上的附加成功 - 敵人求生上的附加成功的糾纏點數，最多不超過你的火部正法等級 / 輪。</p><p>增幅：每有一個在 C 以上的火部正法等級，可以讓你額外支付 5 點真氣，每支付 1 點煉魔神火擴展 10 米影響半徑。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-8" data-branch="">
 <h4>如火靈動（身法）<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點真氣</span><span><b>持續</b>五輪，之後每額外支付 1 點真氣可以延續 1 輪</span></div>
 <div class="effect"><p>“其疾如風，侵掠如火”</p><p>身法發動後速度獲得相當於你的火部正法等級× 10 米的增強加值，跳躍時永遠視爲已助跑。近戰攻擊獲得相當於你的風度附加 + 火部正法等級的高速，防禦上獲得等量閃避防禦。</p><p>增幅：可以額外消耗 3 點煉魔神火，可以將風度附加計入防禦附加成功中。</p><p>進化： 28XP ，敏捷和感知都達到 11 。</p><p>若是有武器 / 暗器 / 子彈攻來，你可以用反射動作進行一次煉魔神火，做一次攻擊檢定對抗對方這次攻擊檢定，成功則能擊落對方的武器 / 暗器 / 子彈，擊落後則對方此次攻擊無效。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-9" data-branch="">
 <h4>神火護甲<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點真氣（每回合 1 點維持）</span><span><b>目標</b>自身</span></div>
 <p>一身紅色爲主要色調的道袍，道袍上有火焰飛舞不定，聲勢烜赫，氣勢驚人。</p><div class="effect"><p>本質：魔幻本質</p><p>分類：輕甲</p><p>盔甲基本屬性：盔甲防禦 6/6</p><p>盔甲特殊屬性：【防能量武器】</p><p>真氣凝聚：以一個標準動作消耗 3 點真氣啓動，創造並穿戴本盔甲，創造後每回合消耗 1 點真氣維持。本盔甲不可轉交。</p><p>威風凜凜：穿戴者獲得 6 點力場防禦， 4 點表現防禦。同時其隱藏檢定獲得 6DP 器械減值。</p><p>火焰護身：任何對穿戴者進行的肉體接觸或者近戰攻擊都會受到 1/ 穿戴者火部正法等級點火焰嚴重傷害，對同一生物每輪只能生效一次。</p></div>
 <p class="snote">規格見附屬「神火護甲」。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-10" data-branch="">
 <h4>風火雙翼<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點煉魔神火</span><span><b>目標</b>自身</span><span><b>持續</b>五輪，之後每額外支付 1 點真氣可以延續 1 輪</span></div>
 <div class="effect"><p>身後展開漆黑如夜空的雙翼，令你能夠翱翔於空中。在法術持續期間，你獲得等於你地面移動速度的飛行能力，機動性爲良好，如果你已經擁有了飛行能力，那麼改爲提升你已有的飛行速度，但只有該數值的一半。當受到任何攻擊時，由火焰構成的火焰之翼會自動偏轉覆蓋到你身上，爲你吸收傷害。你獲得 1 點全傷害吸收，並且每吸收 5 點傷害，風火雙翼就可以多持續 2 輪時間。在法術結束時，如果你還在空中，那麼你會以每輪 30 米的速度下降每神祕學等級一輪時間，之後將直接從空中掉落。</p><p>特殊：你可以選擇支付 2 點意志，以反射動作施展這個法術。</p><p>增幅：在 B 級時，你可以選擇多支付 3 點真氣，來使飛行速度額外提升一倍，並且得到額外的 1 點全傷害吸收，並且得到一對額外的光翼。在 A 級時，你可以選擇多支付 12 點煉魔神火，來使飛行速度額外提升 4 倍，以及獲得額外的 4 點全傷害吸收。</p><p>增幅：當你的法術等級達到 A 時，你可以選擇多支付 3 點真氣，使機動性提升爲完美。</p></div>
@@ -280,12 +296,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-11" data-branch="">
 <h4>斬魔一刀</h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5 點真氣</span><span><b>持續</b>每成功數 1 輪</span></div>
 <p>“焚山斷嶽，斬魔一刀”</p><p>斬魔一刀，一刀兩式。第一式是爆發全身的火力，以火翼推動，將法力催生到超過極限的地步，展出最以消滅一般意義上的‘巨魔’的火焰長刀。如果這一刀無法斬殺敵人，那麼構成長刀的火焰就會崩散開來，附着在敵人身上，將自己調整到和敵人契合的模式，點燃敵人的身體。不僅如此，它會藉助敵人的身體，源源不斷培養強大的火力，並且將火力不斷滲入敵人體內，讓火力和敵人勾連起來，不分彼此。還會藉助周圍一切可以利用的東西，儘可能地增強火勢。</p><div class="effect"><p>本質：魔幻本質</p><p>分類：長刀</p><p>體積： 10</p><p>武器基本屬性：特殊</p><p>武器特殊屬性：特殊</p><p>凝火成刀：消耗 5 點真氣，以一個整輪動作製造一把巨大無比的火焰長刀。進行一次風度 + 神祕學（道術）的施法檢定，每有一個成功數，則本長刀持續 1 輪續。</p><p>火部之刃：本武器的武器傷害等於製造者其（火部正法等級 *4+1 ） L ，破甲和破魔等於製作者的火部正法等級 *2 。</p><p>巨刃：使用本武器攻擊體積比武器體積大的目標時，本武器每有 1 點體積則該攻擊檢定獲得 1 點附加成功。</p><p>破刃：使用本武器攻擊時，忽略目標相當於等於自身武器傷害值的硬度和傷害減免，一旦使用本能力，若輪結束時，目標未死亡，則武器自動消散。</p><p>崩焰：使用本武器攻擊時，若成功命中，則可以將該武器持續時間立即結束，使目標進入“崩焰”狀態，處於該狀態下，目標失去所有快速醫療的效果，並且每有 1 點快速醫療，目標每輪受到 1 點嚴重傷害。“崩焰”狀態持續到目標使用一個整輪動作將其撲滅。</p><p>增幅：每一個 B 以上的火部正法等級（包括 B 級），都可以讓你額外支付 1 點真氣，使製造本武器的動作下降一級，並且使武器體積 +1 。（ B ：標準， A ：移動， S ：迅捷）</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-12" data-branch="">
 <h4>百萬神兵</h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點真氣和 1 點意志</span><span><b>持續</b>每輪 1 點真氣維持</span></div>
 <div class="effect"><p>“天羅地網，百萬神兵。”</p><p>以一個標準動作支付 5 點真氣和 1 點意志，你可以進行一個施法檢定， DP 爲你的風度 + 神祕學（道術），每一個成功都可以使你身邊出現 1D10+10 名神兵，神兵的外形類似你本人。這些神兵完全服從你的指揮，視爲身體屬性 4 ，相關戰鬥技能 3 ，免疫一切恐懼、魅惑、暗示、操縱和脅迫效果。神兵可以進行近戰攻擊，武器傷害視爲 3 ，具有破甲 6 和破魔 6 的魔法武器，也可以釋放能量彈進行遠程攻擊，射程 50 米，同樣武器傷害爲 3 ，具有 8 點高速優勢的魔法武器，若你在任何對抗恐懼的檢定中失敗，他們的行動就會承受 -4 減值；若你在能力維持期間失敗兩次，或者在 10 分鐘裏沒有發生任何戰鬥，他們就會立刻消失。維持此能力是一個迅捷動作，並且每輪消耗 1 點真氣。</p><p>增幅：每一個 B 以上的火部正法等級（包括 B 級），都可以讓你額外支付 2 點真氣，額外消耗的每點真氣都會使你所召喚的神兵屬性技能以及武器傷害 +1</p></div>

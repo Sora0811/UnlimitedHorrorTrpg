@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>羽人</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>普通羽人的外表與人類很相似。他們臉和身體給人以文弱纖細的感覺，四肢細長。他們的身高比人類略高，但相差不明顯。他們的膚色和髮色比人類淡，通常留長髮。眼睛的顏色有各種各樣，但也普遍偏淡，如淡紫和淡藍等。具有相當於第二層眼皮的透明瞬膜。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#extra-features">其他特性</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：羽人之體</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +2 ，感知 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="遠程大師" data-level="D">
+<div class="tb" id="f-1-0" data-trait="遠程大師" data-level="D">
 <div class="tb-name">遠程大師<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>羽人進行遠程攻擊時，獲得 2 點【破甲】並忽略 3 點針對特定部位減值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="遠程大師"></div>
 
 </div>
-<div class="tb" data-trait="輕身如羽" data-level="D">
+<div class="tb" id="f-1-1" data-trait="輕身如羽" data-level="D">
 <div class="tb-name">輕身如羽</div>
 <div class="tb-text"><p>羽人免疫困難地形帶來的影響。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="輕身如羽"></div>
 
 </div>
-<div class="tb" data-trait="自然親和" data-level="D">
+<div class="tb" id="f-1-2" data-trait="自然親和" data-level="D">
 <div class="tb-name">自然親和</div>
 <div class="tb-text"><p>當羽人處於“森林”環境下時，在所有檢定上獲得 1DP 內在加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="自然親和"></div>
@@ -165,19 +181,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +3 ，感知 +2 ，沉着 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 遠程大師" data-level="C">
+<div class="tb" id="f-1-4" data-trait="提升 - 遠程大師" data-level="C">
 <div class="tb-name">提升 - 遠程大師</div>
 <div class="tb-text"><p>羽人在進行遠程攻擊時額外再增加 2 點【破甲】並忽略 5 點特定部位減值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升 - 遠程大師"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 輕身如羽" data-level="C">
+<div class="tb" id="f-1-5" data-trait="提升 - 輕身如羽" data-level="C">
 <div class="tb-name">提升 - 輕身如羽</div>
 <div class="tb-text"><p>羽人免疫墜落傷害。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升 - 輕身如羽"></div>
 
 </div>
-<div class="tb" data-trait="雙月" data-level="C">
+<div class="tb" id="f-1-6" data-trait="雙月" data-level="C">
 <div class="tb-name">雙月</div>
 <div class="tb-text"><p>羽人獲得黑暗視覺，同時羽人的視距翻倍。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="雙月"></div>
@@ -193,25 +209,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +4 ，感知 +2 ，沉着 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 遠程大師" data-level="B">
+<div class="tb" id="f-1-8" data-trait="提升 - 遠程大師" data-level="B">
 <div class="tb-name">提升 - 遠程大師</div>
 <div class="tb-text"><p>羽人進行遠程攻擊時，可以無視距離減值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升 - 遠程大師"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 輕身如羽" data-level="B">
+<div class="tb" id="f-1-9" data-trait="提升 - 輕身如羽" data-level="B">
 <div class="tb-name">提升 - 輕身如羽</div>
 <div class="tb-text"><p>每回合一次，當羽人受到針對他的單體攻擊時，羽人可以選擇失去所有防禦，然後進行反射豁免檢定，每有 1 個成功數，抵消本次的 1 點傷害。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升 - 輕身如羽"></div>
 
 </div>
-<div class="tb" data-trait="羽衣" data-level="B">
+<div class="tb" id="f-1-10" data-trait="羽衣" data-level="B">
 <div class="tb-name">羽衣</div>
 <div class="tb-text"><p>羽人能夠以迅捷動作或者反射動作進行一次移動。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="羽衣"></div>
 
 </div>
-<div class="tb" data-trait="飛行" data-level="B">
+<div class="tb" id="f-1-11" data-trait="飛行" data-level="B">
 <div class="tb-name">飛行</div>
 <div class="tb-text"><p>羽人獲得等同於自身基礎移動速度的飛行速度，機動性爲完美。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="飛行"></div>
@@ -227,19 +243,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +6 ，感知 +3 ，沉着 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 飛行" data-level="A">
+<div class="tb" id="f-1-12" data-trait="提升 - 飛行" data-level="A">
 <div class="tb-name">提升 - 飛行<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>本血統提供的飛行速度變爲羽人基礎移動速度的 12 倍。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升 - 飛行"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 羽衣" data-level="A">
+<div class="tb" id="f-1-13" data-trait="提升 - 羽衣" data-level="A">
 <div class="tb-name">提升 - 羽衣</div>
 <div class="tb-text"><p>羽人在防禦上獲得等同於自身敏捷值的閃避加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升 - 羽衣"></div>
 
 </div>
-<div class="tb" data-trait="散羽" data-level="A">
+<div class="tb" id="f-1-14" data-trait="散羽" data-level="A">
 <div class="tb-name">散羽</div>
 <div class="tb-text"><p>羽人能夠以一個反射動作支付 5 點意志力，將自己轉化爲爲無數由體積小於 1 的羽毛所組成的集羣生物，最多持續自身傳奇沉着 *1 輪，主動將自己由集羣生物轉化回原本的生物類型是一個迅捷動作。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="散羽"></div>
@@ -251,12 +267,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="extra-features" class="block"><h2>其他特性</h2><div class="features">
-<article class="feature">
+<article class="feature" id="f-1-3">
 <h3><span class="lv-mini">D</span>可選</h3>
 <div class="ftext"><p>每年一次（通常是七月七日，玩家亦可定爲自己的生日等），羽人背後會凝結出白色翅膀，之後可以以等同於自身基礎移動速度兩倍的飛行速度，機動性爲笨拙。凝結翅膀需要一整輪，持續 8 小時。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-7">
 <h3><span class="lv-mini">C</span>可選</h3>
 <div class="ftext"><p>每月一次（通常是圓月日，玩家亦可自己選擇日期），羽人背後會凝結出白色翅膀，之後可以以等同於自身基礎移動速度兩倍的飛行速度，機動性爲普通。凝結翅膀需要一整輪時間，持續 12 小時，這會替代本血統 D 級獲得的可選能力。</p></div>
 

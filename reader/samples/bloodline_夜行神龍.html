@@ -123,37 +123,53 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>夜行神龍</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +2 ，耐力 +2 ，敏捷 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="堅韌皮膚" data-level="D">
+<div class="tb" id="f-1-0" data-trait="堅韌皮膚" data-level="D">
 <div class="tb-name">堅韌皮膚</div>
 <div class="tb-text"><p>你獲得 3 點天生防禦。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="堅韌皮膚"></div>
 
 </div>
-<div class="tb" data-trait="利爪" data-level="D">
+<div class="tb" id="f-1-1" data-trait="利爪" data-level="D">
 <div class="tb-name">利爪</div>
 <div class="tb-text"><p>你的雙手變爲利爪，這會使其被視爲武器傷害 1L 的天生武器，你可以利用爪子進行攀爬，這視爲你獲得等同自身基礎移動速度一半的攀爬速度。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="利爪"></div>
 
 </div>
-<div class="tb" data-trait="滑翔飛翼" data-level="D">
+<div class="tb" id="f-1-2" data-trait="滑翔飛翼" data-level="D">
 <div class="tb-name">滑翔飛翼</div>
 <div class="tb-text"><p>在你下落的過程中你獲得等同於你基礎移動速度的飛行速度，機動性爲笨拙。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="滑翔飛翼"></div>
 
 </div>
-<div class="tb" data-trait="石化沉眠" data-level="D">
+<div class="tb" id="f-1-3" data-trait="石化沉眠" data-level="D">
 <div class="tb-name">石化沉眠<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>當你有超過自身體積一半（向上取整）的身體部分裸露在陽光下時（具體可由 ST 裁定），你的身體會全部陷入石化，持續至你自身體積一半以上的身體部分不再裸露於陽光下。當你處於石化狀態時，你獲得 1 點快速醫療。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="石化沉眠"></div>
@@ -168,13 +184,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +3 ，耐力 +3 ，敏捷 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="抗魔之軀" data-level="C">
+<div class="tb" id="f-1-4" data-trait="抗魔之軀" data-level="C">
 <div class="tb-name">抗魔之軀</div>
 <div class="tb-text"><p>你獲得 4 點【法術抗力】。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="抗魔之軀"></div>
 
 </div>
-<div class="tb" data-trait="飛翔" data-level="C">
+<div class="tb" id="f-1-5" data-trait="飛翔" data-level="C">
 <div class="tb-name">飛翔</div>
 <div class="tb-text"><p>你獲得等同於自身基礎移動速度的飛行速度，機動性爲普通。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="飛翔"></div>
@@ -189,7 +205,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +4 ，耐力 +4 ，敏捷 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="神之石像" data-level="B">
+<div class="tb" id="f-1-6" data-trait="神之石像" data-level="B">
 <div class="tb-name">神之石像<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你的生物類型轉換爲構裝體，同時免疫 B 級以下，非本血統造成的石化效果。你現在不會再因部分身體裸露在陽光下而陷入石化，同時你能夠以一個迅捷或反射動作主動使自己和身上的裝備一起陷入石化，當你透過本特性主動進入石化時，你增加等同於血統等級的 DR/ 神兵，同時獲得 B 級特異本質的反偵測能力，其他單位會將你視作普通的雕像並且無視你的存在，如同你隱形了一般，你可以主動解除透過本特性進入的石化狀態，這無須動作。當你通過本血統的能力進入石化狀態時，你不會失去意識。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="神之石像"></div>

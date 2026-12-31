@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>資訊統合思念體</h1>
@@ -130,20 +146,20 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>他們最初是以資訊的形態誕生，然後經過各種資訊會互相結合後會產生意識，最後依靠擷取其他資訊進化。沒有實體，只能以資訊的形態存在的他們，就算用最先進的光學檢驗方式，也無法觀測出來。幾乎和宇宙同時誕生的他們，隨着宇宙的膨脹而擴大，相對的資訊網也逐漸擴大、巨大化。宛如象徵着信息交互的神明。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能樹</a> <a href="#s3">信息量</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+600</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：信息量</span><span class="mark tree">技能樹：開啓資訊統合思念體D級技能樹</span><span class="mark attr">屬性：智力+2 耐力+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="資訊操作" data-level="D">
+<div class="tb" id="f-1-0" data-trait="資訊操作" data-level="D">
 <div class="tb-name">資訊操作</div>
 <div class="tb-text"><p>世界本身不過是各種信息交互所構成的表現，當你運用無窮無盡的信息去改變篡改這個世界時，便與魔法無異了，你可以使用電腦技能代替神祕學技能進行施法檢定。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="資訊操作"></div>
 
 </div>
-<div class="tb" data-trait="自律進化" data-level="D">
+<div class="tb" id="f-1-1" data-trait="自律進化" data-level="D">
 <div class="tb-name">自律進化</div>
 <div class="tb-text"><p>作爲信息體的你，無時無刻不在藉助整個世界的資訊產生進化，你獲得等同於血統等級的施法者等級，這可以讓你學習和使用通用法術，通用法術中所消耗的魔力變爲信息量。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="自律進化"></div>
@@ -157,13 +173,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓資訊統合思念體C級技能樹</span><span class="mark attr">屬性：智力+3 耐力+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="資訊體" data-level="C">
+<div class="tb" id="f-1-2" data-trait="資訊體" data-level="C">
 <div class="tb-name">資訊體</div>
 <div class="tb-text"><p>只要世界上仍然存在信息交互，你的身體就會不斷地恢復。你獲得1點再生。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="資訊體"></div>
 
 </div>
-<div class="tb" data-trait="自律進化" data-level="C">
+<div class="tb" id="f-1-3" data-trait="自律進化" data-level="C">
 <div class="tb-name">自律進化</div>
 <div class="tb-text"><p>作爲信息體的你，無時無刻不在藉助整個世界的資訊產生進化，當你與某一類生物進行交互時，例如人類、靈體、貓科動物、犬科動物等，當你對他們成功進行1次某種檢定後，若你下次再進行該檢定則可以獲得2DP內在加值，針對一個類型的生物你最多可以獲得6DP加值，特殊的一個種族中不同的階級不算做同一類生物，即帝王、官員、平民不視爲同一種生物，動物中狼王與普通狼也不視爲同一類生物。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="自律進化"></div>
@@ -177,19 +193,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓資訊統合思念體B級技能樹</span><span class="mark attr">屬性：智力+4 耐力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="外星人" data-level="B">
+<div class="tb" id="f-1-4" data-trait="外星人" data-level="B">
 <div class="tb-name">外星人</div>
 <div class="tb-text"><p>而這個地球上並沒有孕育你這樣龐大的資訊體的養料，你來自遙遠的異星，來自遠方的你仍保有少量來自家鄉的科技能力，在判斷解讀科技造物圖紙的前提時你可以時你可以用電腦代替科學進行檢定，如常使用科學上的對應專業，你的電腦技能提升1級，最大爲7級。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="外星人"></div>
 
 </div>
-<div class="tb" data-trait="人形終端" data-level="B">
+<div class="tb" id="f-1-5" data-trait="人形終端" data-level="B">
 <div class="tb-name">人形終端</div>
 <div class="tb-text"><p>你就是一個人形的電腦終端，當你進行計算機判定時你視爲相當於血統等級的計算機，並且在電腦技能檢定上獲得傳奇智力/點DP內在加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="人形終端"></div>
 
 </div>
-<div class="tb" data-trait="自律進化" data-level="B">
+<div class="tb" id="f-1-6" data-trait="自律進化" data-level="B">
 <div class="tb-name">自律進化</div>
 <div class="tb-text"><p>在戰鬥中你可以通過不斷地進化來更好的適應作戰，當你針對某一類生物或某一個目標，每與其作戰一輪，你可以選擇在針對其的攻擊中將3點破防能力（即破甲、破魔、高速）以1：1的比轉換爲另一種破防能力，當你與其作戰超過5輪，你可以選擇你對其攻擊的傷害類型在本身類型與純能量或物理中相互轉換。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="自律進化"></div>
@@ -203,19 +219,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓資訊統合思念體A級技能樹</span><span class="mark attr">屬性：智力+6 耐力+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="外星人" data-level="A">
+<div class="tb" id="f-1-7" data-trait="外星人" data-level="A">
 <div class="tb-name">外星人</div>
 <div class="tb-text"><p>你可以在宇宙中自由行動或作戰，你現在也無需呼吸、食物和飲水，並且你不再需要睡眠。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="外星人"></div>
 
 </div>
-<div class="tb" data-trait="人形終端" data-level="A">
+<div class="tb" id="f-1-8" data-trait="人形終端" data-level="A">
 <div class="tb-name">人形終端</div>
 <div class="tb-text"><p>你的施法檢定獲得等同自身電腦技能等級/點DP內在加值；並且額外獲得等電腦技能等級帶來的附加成功數/個附加成功。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="人形終端"></div>
 
 </div>
-<div class="tb" data-trait="資訊調用" data-level="A">
+<div class="tb" id="f-1-9" data-trait="資訊調用" data-level="A">
 <div class="tb-name">資訊調用</div>
 <div class="tb-text"><p>在你敏感範圍內，每有一個消耗能量的能力使用，你的攻擊，防禦，反射，強韌，意志獲得1點環境加值，加值上限爲你的智力值，持續一場景。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="資訊調用"></div>
@@ -228,17 +244,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>資訊記錄<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>你從龐大的信息中記錄需要的能力。</p><div class="effect"><p>你選擇任意一項心智系技能，使其等級提升1級，上限爲6級；並且你在本技能上取得全專業。</p><p>特殊：本能力可以重複購買</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>資訊抹除<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>1</span><span><b>射程</b>智力值*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span><span><b>威力值</b>2</span><span><b>專業</b>電腦使用</span><span><b>成分</b>姿勢，語言，器械（電腦）</span></div>
 <div class="effect"><p>你以施法檢定對目標進行一次遠程攻擊檢定，這次攻擊具備【能量武器】特性，武器傷害等同於威力值。</p><p>增幅：增幅：你每有1級施法者等級，在施展本法術時便可以額外支付2點信息量，每點信息量使你施法檢定獲得1DP完美加值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>資訊覆蓋<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>1</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個物體</span><span><b>持續</b>威力值*傳奇智力*1分鐘</span><span><b>威力值</b>2</span><span><b>專業</b>電腦使用</span><span><b>成分</b>姿勢，語言，器械（電腦）</span></div>
 <div class="effect"><p>你調集特定的數據覆蓋在一個物品上，當你使用該物體進行符合其用途的行爲時，獲得等同於威力值的的器械加值。（如使用武器攻擊，使用帶【格擋】特性的武器格擋等）</p></div>
@@ -246,22 +262,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>思念體<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>你免疫任何類型的電腦病毒，自然壽命變爲無限；並且你可以不受限制地食用不超過正常人食量七倍的食物，也不會感到撐；在計算生命值時，你的生命值提高了傳奇智力/點。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>信息進化<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>3</span><span><b>射程</b>敏感範圍</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>一個場景</span><span><b>威力值</b>4</span><span><b>專業</b>電腦使用</span><span><b>成分</b>姿勢，語言，器械（電腦）</span></div>
 <p>你可以對任何你可以感知到的生物或物體進行分析。</p><div class="effect"><p>你對目標進行一次施法檢定，若目標若具有自我意識可以以操縱+掩飾進行豁免，若你的累計勝出數超過目標全屬性之和（若爲生物）或目標支線等級*10（若爲物體），則你可以立即獲得該目標的全部信息（包括不限於強化列表等）。</p><p>當你完全獲得其信息時，你可以使其全檢定承受相當於你傳奇智力+神祕學技能等級帶來附加成功/點無名減值。</p><p>你累計的成功數在本場景結束後會清空。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>資訊擴充<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>反射</span><span><b>消耗</b>3</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>立即</span><span><b>威力值</b>4</span><span><b>專業</b>電腦使用</span><span><b>成分</b>姿勢，語言，器械（電腦）</span></div>
 <div class="effect"><p>你可以吸納一些冗餘的資訊來擴充自己，以抵禦攻擊。</p><p>當你受到攻擊時，你可以立即啓動本能力，獲得相當於威力值/點臨時生命。本次攻擊結束後剩餘的臨時生命立即失去，在畫面效果上視爲你將冗雜的資訊排除了體外。</p><p>增幅：你每有1點傳奇智力，則你可以在施展本法術時，可以額外消耗1點魔力，每點魔力使你再獲得1點臨時生命。</p><p>增幅：你每有1級施法者等級，則你可以在施展本法術時，可以額外消耗1點魔力，每點魔力使你再獲得1點臨時生命。</p><p>增幅：你每有1點因電腦技能等級帶來的附加成功，則你可以在施展本法術時，可以額外消耗1點魔力，每點魔力使你再獲得1點臨時生命。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>對象調整<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>3</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個物品</span><span><b>持續</b>智力值/輪</span><span><b>威力值</b>4</span><span><b>專業</b>電腦使用</span><span><b>成分</b>姿勢，語言，器械（電腦）
 
@@ -271,27 +287,27 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-7" data-branch="">
 <h4>資訊行者<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>5</span><span><b>射程</b>智力值*威力值*10米</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>立即</span><span><b>威力值</b>6</span><span><b>專業</b>電腦使用</span><span><b>成分</b>姿勢，語言，器械（電腦）</span></div>
 <div class="effect"><p>你可以立即通過你身上的任何一件可以聯網的電子設備，移動至射程之內的任何一件聯網的電子設備的位置，這在劇情效果上視爲你化身信息流鑽進電子設備中，又從另一個電子設備中鑽了出來。</p><p>增幅：你可以額外支付3點意志力，以反射動作啓動本法術。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-8" data-branch="">
 <h4>資訊掩蓋<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>傳奇智力*1分鐘</span><span><b>威力值</b>6</span><span><b>專業</b>電腦使用</span><span><b>成分</b>姿勢，語言，器械（電腦）</span></div>
 <p>你調集冗雜的數據掩蓋自身的痕跡。</p><div class="effect"><p>你獲得隱身，這是一個特異本質，並相當有（本法術等級+1）級反偵測能力。</p><p>升階：當本法術升階至A級時，持續時間變爲傳奇智力/小時。</p><p>升階：當本法術升階至S級時，持續時間變爲智力值/小時。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-9" data-branch="">
 <h4>資訊糾纏傳輸<span class="price">B+3000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>僅當你處於大氣層之外時，本法術可以生效，在你確定移動起始點與終點距離時，每1光年僅視爲1000米，如果你這樣做，你的每次移動動作需要上調兩級。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-10" data-branch="">
 <h4>現實編譯<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>5</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>見下</span><span><b>威力值</b>6</span><span><b>專業</b>電腦使用</span><span><b>成分</b>姿勢，語言，器械（電腦）</span></div>
 <div class="effect"><p>你進行一個施法檢定，每有1點成功數，則你的下一次檢定獲得等額的環境加值，本法術無法強化本法術，也不會獲得類似效果的強化（如“虛過程”），連續使用本法術則只有最後一次使用本法術的結果有效。</p><p>增幅：你每有1點傳奇智力，則你可以在施展本法術時，額外消耗2點信息量，每點額外消耗的信息量會使你本法術增加1點威力值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-11" data-branch="">
 <h4>虛過程<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>5</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>見下</span><span><b>威力值</b>6</span><span><b>專業</b>電腦使用</span><span><b>成分</b>姿勢，語言，器械（電腦）</span></div>
 <p>通過對資訊流的處理，你能實現虛過程的運算，對歷史進行求和，將因果倒置，從結果出發計算達成的途徑，但這種處理終究受你本身能力限制，不可能事件不會因此改變。</p><div class="effect"><p>你施展本能力後，你的下一次檢定獲得相當於威力值/點附加成功。</p><p>本法術無法強化本法術，也不會獲得類似效果的強化（如“現實編譯”），連續使用本法術則只有最後一次使用本法術的結果有效。</p></div>
@@ -299,22 +315,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-12" data-branch="">
 <h4>資訊領域<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷</span><span><b>消耗</b>7</span><span><b>射程</b>以自身爲中心</span><span><b>範圍</b>半徑智力值*10米</span><span><b>目標</b>範圍內所有目標</span><span><b>持續</b>智力值*1輪</span><span><b>威力值</b>10</span><span><b>專業</b>電腦使用</span><span><b>成分</b>姿勢，語言，器械（電腦）</span></div>
 <div class="effect"><p>你召喚巨量的資訊覆蓋了周圍的空間，使其變得更加適宜你行動。</p><p>你進行一個施法檢定，記錄成功數。法術範圍內你可以以一個迅捷動作製造任何可以被五感正常感知的真實的幻象，但這些幻像只有其材質觸感、味道、色彩、聲音等也可以阻礙敵人行動，但不具備特殊效果，即你可以製造一面嵌核彈的牆，他可以阻礙敵人行動，但核彈並不會真正爆炸，或者你也可以使其爆炸，但不會造成任何傷害，這是一個A級幻象能力。受影響的目標可以用偵查對抗你的施法檢定，如果成功則可以識破，此時幻象不會對其再造成影響。</p><p>當你處於範圍內時，你的全檢定獲得相當於威力值/點環境加值。</p><p>本法術範圍不會隨着你移動而移動。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-13" data-branch="">
 <h4>資訊統合思念體<span class="price">A+6000</span></h4>
 <div class="smeta"><span><b>動作</b>1分鐘</span><span><b>消耗</b>7</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一場恐怖片</span><span><b>威力值</b>10</span><span><b>專業</b>電腦使用</span><span><b>成分</b>姿勢，語言，器械（電腦）</span></div>
 <p>龐大的如同神明般的信息體讓你忽略了幾乎所有的惡意。</p><div class="effect"><p>你進行一次施法檢定，記錄下成功數。</p><p>當你承受任何不良狀態或是不良效果（包括不限於措手不及、接觸攻擊、定身、即死等）時，你可以選擇發動此能力，目標需要用其施展檢定對抗你的成功數，若沒有施展檢定的則改爲以意志對抗。</p><p>若其失敗，則該能力如果具有能力等級則等級降低一級（即S級措手不及效果下降爲A級措手不及效果）。</p><p>若失敗且其成功數低於本法術威力值*2，則降低兩級，同時若該效果具有不良點數則產生的不良點數減少差值/點。</p><p>若失敗且其成功數低於本法術威力值，則該效果直接被無效化。</p><p>該能力每場景最多觸發傳奇智力/次。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-14" data-branch="">
 <h4>資訊凍結<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>7</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>半徑智力值*10米</span><span><b>目標</b>見下</span><span><b>持續</b>威力值/輪</span><span><b>威力值</b>10</span><span><b>專業</b>電腦使用</span><span><b>成分</b>姿勢，語言，器械（電腦）</span></div>
 <div class="effect"><p>你凍結了一個區域的全部資訊，該區域支線等級爲C級以下全部生物及物體視爲陷入時間停止狀態，無法進行任何活動也不會有期間的任何記憶，也不會再受到任何C級以下能力的影響，而支線等級高於C級的生物和物體直接無視本效果。</p><p>升階：當本法術升階至S級時，持續時間變爲威力值/分鐘。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-15" data-branch="">
 <h4>修改現實<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>7</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>半徑爲智力*威力*10米</span><span><b>目標</b>見下</span><span><b>持續</b>一個場景</span><span><b>威力值</b>10</span><span><b>專業</b>電腦使用</span><span><b>成分</b>姿勢，語言，器械（電腦）</span></div>
 <p>你能大規模修改環境資訊，令現實環境產生鉅變。</p><div class="effect"><p>本能力使用後，在持續時間內，你能重塑範圍內的環境，這包括</p><p>-地形地貌：你能使用這個能力改變地形地貌，憑空創造山嶽或深淵都是可能的，本能力可能瞬間令原本存在的建築失去根基而被摧毀。</p><p>-天候氣溫：你能用這個能力改變範圍內的天氣和溫度，見環境規則影響</p><p>-其他：你也能用這個能力來創造輻射，真空，失重等環境</p><p>選開技能：本法術平衡性未經任何調整，只因還原原典需要故此通過此法術，ST根據自己的實際情況決定是否予以開放，若開放本法術則造成的任何後果由ST自行承擔。</p></div>
@@ -322,7 +338,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">S</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-16" data-branch="">
 <h4>世界重置<span class="price">S+8000</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>消耗</b>9</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>一個世界</span><span><b>持續</b>立即</span><span><b>威力值</b>16</span><span><b>專業</b>電腦使用</span><span><b>成分</b>姿勢，語言，器械（電腦）</span></div>
 <div class="effect"><p>你可以立即將你所掌控的任何一個世界，直接重置到過去的任何一個時間段，其中不高於S級的生物也將一併回到那個時間點，這可能導致世界內的生物復活或死亡，但這個法術不會對你產生任何影響，也不會對從世界外來到該世界的生物產生任何影響。</p></div>

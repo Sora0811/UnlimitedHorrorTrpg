@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>螺旋族</h1>
@@ -130,13 +146,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>這是一個，被戰鬥因果所支配的，將宇宙的命運鑽開風洞的男人的故事――</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">D 級螺旋力技能樹</a> <a href="#s3">C 級螺旋族技能樹</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 D 級螺旋族技能樹</span><span class="mark attr">屬性：決心 +2 ，沉着 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="螺旋力" data-level="D">
+<div class="tb" id="f-1-0" data-trait="螺旋力" data-level="D">
 <div class="tb-name">螺旋力<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你開啓一個特殊的刻度，名爲螺旋力。螺旋力在每部影片開始時自動清零，上限等同於你的決心值，你每有 1 點傳奇決心，其上限便增加 5 點。</p><p>只要你在一個回合中沒有作出任何逃避、退讓、降格的行爲（包括但不限於逃跑，躲在安全的地方操縱召喚物作戰，使用幻術欺瞞對手等，隱身偷襲對手等，具體由 ST 裁定），你便可以在該回合結束時獲得等同於你傳奇決心兩倍 + 本血統等級 *2 點螺旋力，你每次切換場景時最多隻能保留不超過本血統等級三倍的螺旋力，多出的部分會自動清空。</p><p>螺旋力有以下基礎用法：</p><p>每輪一次，當你進行任何決心相關檢定時，你可以無需動作直接支付不超過本血統等級 *1 點螺旋力，使該次檢定獲得等額的附加成功。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="螺旋力"></div>
@@ -151,7 +167,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 C 級螺旋族技能樹</span><span class="mark attr">屬性：決心 +3 ，沉着 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="靠氣勢來駕駛！" data-level="C">
+<div class="tb" id="f-1-1" data-trait="靠氣勢來駕駛！" data-level="C">
 <div class="tb-name">靠氣勢來駕駛！<span class="rank">三正特性一負特性</span></div>
 <div class="tb-text"><p>你在與駕駛機械類載具相關的所有檢定上必須使用決心代替關鍵屬性進行檢定。</p><p>但當你位於戰鬥場景中駕駛機械類載具時，你每輪行動結束時都會失去等同於該載具支線等級（ D1C3B5A7S9 ） *1 點螺旋力，並且你當前擁有的螺旋力低於你正駕駛的機械類載具支線等級時，你將無法駕駛該機械類載具。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="靠氣勢來駕駛！"></div>
@@ -165,13 +181,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：決心 +4 ，沉着 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="男人需要的是氣勢！" data-level="B">
+<div class="tb" id="f-1-2" data-trait="男人需要的是氣勢！" data-level="B">
 <div class="tb-name">男人需要的是氣勢！</div>
 <div class="tb-text"><p>你在駕駛戰鬥機器人時，該戰鬥機器人可以完美運用你本人所掌握的招式，當機師運用能量發動招式能力時，機體會感應相應狀態進行模擬，將效果完全同步過去，同時在外形上發生一定的變化（例如，機師如果機體中用內力推動金鐘罩，機體也會獲得金鐘罩效果，用氣催動石破天驚拳，機體也同樣能打出石破天驚拳，甚至機師在機體中變身，機體也會有相應改變）。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="男人需要的是氣勢！"></div>
 
 </div>
-<div class="tb" data-trait="用你的鑽頭突破天際！" data-level="B">
+<div class="tb" id="f-1-3" data-trait="用你的鑽頭突破天際！" data-level="B">
 <div class="tb-name">用你的鑽頭突破天際！<span class="rank">三特性</span></div>
 <div class="tb-text"><p>當你駕駛戰鬥機器人時，你可以在每回合開始時選擇額外失去等於該戰鬥機器人支線等級（ D1C3B5A7S9 ） - 自身傳奇決心 *1 點螺旋力（最多降至 1 點），使該戰鬥機器人的出力和機動恆定爲你的決心值，持續一回合。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="用你的鑽頭突破天際！"></div>
@@ -186,19 +202,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：決心 +6 ，沉着 +6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="化不可能爲可能！" data-level="A">
+<div class="tb" id="f-1-4" data-trait="化不可能爲可能！" data-level="A">
 <div class="tb-name">化不可能爲可能！</div>
 <div class="tb-text"><p>每部影片傳奇決心 *1 次，當你進行任意一次檢定時，你可以使其中等同於你決心值的骰子自動取 10 ，但不會因此帶來加骰。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="化不可能爲可能！"></div>
 
 </div>
-<div class="tb" data-trait="給我把牙――咬緊！" data-level="A">
+<div class="tb" id="f-1-5" data-trait="給我把牙――咬緊！" data-level="A">
 <div class="tb-name">給我把牙――咬緊！</div>
 <div class="tb-text"><p>你花費標準動作進行一次近戰肉搏攻擊，該次攻擊無論如何只能夠造成物理衝擊傷害，同時你進行一次風度 + 脅迫檢定，之後你可以移除目標身上等同於該次檢定成功數 + 你該次肉搏攻擊傷害值兩倍的情緒點數，若目標身上同時承受多項情緒點數，則具體移除哪幾種情緒點數由你決定。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="給我把牙――咬緊！"></div>
 
 </div>
-<div class="tb" data-trait="億萬破天鑽！" data-level="A">
+<div class="tb" id="f-1-6" data-trait="億萬破天鑽！" data-level="A">
 <div class="tb-name">億萬破天鑽！<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你駕駛戰鬥機器人進行衝鋒攻擊時，衝鋒攻擊可以自由轉向，無須沿直線移動，並且可以無視所有硬度低於你該次攻擊破甲值的障礙物，同時你可以對沖鋒路徑上的所有敵人各進行一次攻擊，並且每次攻擊都能獲得衝鋒攻擊帶來的增強加值，每次攻擊可獲得的增強加值根據你攻擊到敵人時的實際移動距離計算。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="億萬破天鑽！"></div>
@@ -213,13 +229,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：決心 +16 ，沉着 +8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="單屬性上限突破" data-level="S">
+<div class="tb" id="f-1-7" data-trait="單屬性上限突破" data-level="S">
 <div class="tb-name">單屬性上限突破</div>
 <div class="tb-text"><p>單屬性上限突破</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="單屬性上限突破"></div>
 
 </div>
-<div class="tb" data-trait="天元突破！" data-level="S">
+<div class="tb" id="f-1-8" data-trait="天元突破！" data-level="S">
 <div class="tb-name">天元突破！<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你操控機械類載具進行攻擊時可將你的決心值計入攻擊檢定和傷害上限中，並且可以無視目標的硬度與免疫破甲能力。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="天元突破！"></div>
@@ -235,27 +251,27 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">D 級螺旋力技能樹</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="D 級螺旋力技能樹">
+<article class="skill" id="k-2-0" data-branch="D 級螺旋力技能樹">
 <h4>好大的臉！<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>在戰鬥中找到的這張臉就是絕世無雙的金字招牌。</p><div class="effect"><p>當你駕駛戰鬥機器人時，該機體的面部表情會與你當前的表情同步呈現，這使你能夠在駕駛戰鬥機器人時可以照常進行互動系技能相關檢定並且在互動系技能相關檢定中獲得等同於該機體支線等級（ D1C2B3A4S5 ，雙支線視作單支線計算）的附加成功。</p></div>
 </article>
-<article class="skill" data-branch="D 級螺旋力技能樹">
+<article class="skill" id="k-2-1" data-branch="D 級螺旋力技能樹">
 <h4>你以爲，我是誰！<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>見下</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>你，閃亮登場。</p><div class="effect"><p>每場景一次，當開始投擲先攻時，你可以透支你第一輪的移動動作，之後擺出一個屬於你的獨特姿勢（比如抖動斗篷，摘下墨鏡等，具體由你自己決定，但這一行爲本身不可以帶來任何實際效果。），之後你在所有檢定上獲得等同於本血統等級的表現加值，持續一個場景。</p></div>
 </article>
-<article class="skill" data-branch="D 級螺旋力技能樹">
+<article class="skill" id="k-2-2" data-branch="D 級螺旋力技能樹">
 <h4>鑽頭是你的靈魂！<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>1 點螺旋力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>你正在駕駛的戰鬥機器人</span><span><b>持續</b>一個場景</span></div>
 <p>無</p><div class="effect"><p>本招式可以且僅能在你駕駛戰鬥機器人時施展。</p><p>你選定目標其中一條四肢或頭部，之後根據你的選擇，目標的手、腳或額頭會長出一個鑽頭，鑽頭視爲近戰白刃武器，但免疫武器擊落，持續一個場景，其具體屬性如下：</p><p>鑽頭</p><p>分類：異種武器（鑽頭）</p><p>體積：等同於你的傳奇決心 *2</p><p>描述：無</p><p>武器基本屬性：武器傷害等同於你的傳奇決心 *2L+2L</p><p>武器特殊屬性：【貫穿】</p><p>這是鑽頭：該武器獲得等同於你傳奇決心的破甲與破魔。</p><p>螺旋認證：當駕駛者沒有螺旋族血統時，本鑽頭會立刻消失。</p></div>
 </article>
-<article class="skill" data-branch="D 級螺旋力技能樹">
+<article class="skill" id="k-2-3" data-branch="D 級螺旋力技能樹">
 <h4>突破天際！<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>1 點螺旋力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>你當前駕駛的機械類載具</span><span><b>持續</b>立即</span></div>
 <p>無</p><div class="effect"><p>本招式可以且僅能在你駕駛機械類載具時施展。</p><p>每輪一次，當你駕駛機械類載具進行近戰攻擊時，可以花費自由動作支付 1 點螺旋力，使該次攻擊增加等同於你傳奇決心 *2 點【破甲】，並獲得【貫穿】特性，若該次攻擊已具備【貫穿】特性，則改爲獲得 4DP 招式加值。</p><p>增幅：在施展本招式時，你可以額外支付不超過本血統等級 *2 點螺旋力，每額外支付 1 點螺旋力，你該次攻擊便可忽略目標 1 點硬度。</p></div>
 </article>
-<article class="skill" data-branch="D 級螺旋力技能樹">
+<article class="skill" id="k-2-4" data-branch="D 級螺旋力技能樹">
 <h4>螺旋增強<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>見下</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>無</p><div class="effect"><p>每輪一次，當你操控機械類載具進行近戰攻擊時，可以花費自由動作支付不超過本血統等級 *1 點螺旋力，每支付 1 點螺旋力便可使該次攻擊的武器傷害提升 2L</p></div>
@@ -268,22 +284,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">C 級螺旋族技能樹</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="C 級螺旋族技能樹">
+<article class="skill" id="k-3-0" data-branch="C 級螺旋族技能樹">
 <h4>螺旋充能<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>10 點螺旋力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>你當前駕駛的機械類載具</span><span><b>持續</b>立即</span></div>
 <p>無</p><div class="effect"><p>你可以支付 10 點螺旋力爲你當前駕駛的機械類載具提供等同於一枚標準能量電池的電量，若該載具本身可容納的電量有上限，則多出的部分會自動消失。</p></div>
 </article>
-<article class="skill" data-branch="C 級螺旋族技能樹">
+<article class="skill" id="k-3-1" data-branch="C 級螺旋族技能樹">
 <h4>鑽頭的每次旋轉，都會讓我前進一步！<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>你主動打開基因鎖所需要的 XP 減半，同時當你駕駛機械類載具進行近戰攻擊之前或之後，你可以花費迅捷動作移動不超過你決心值的距離，並且該次攻擊獲得【 9 加骰】。</p></div>
 </article>
-<article class="skill" data-branch="C 級螺旋族技能樹">
+<article class="skill" id="k-3-2" data-branch="C 級螺旋族技能樹">
 <h4>螺旋維修<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>見下</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>你當前駕駛的機械類載具</span><span><b>持續</b>立即</span></div>
 <p>無</p><div class="effect"><p>每輪一次，你可以花費移動動作支付不超過本血統等級 *1 點螺旋力，每支付 1 點螺旋力便可爲你當前正在駕駛的機械類載具恢復 5 點結構值。</p><p>增幅：你每有 1 點傳奇決心，便可以在施展本能力時額外支付 1 點螺旋力，這不會記入該次可支付的螺旋力上限。</p></div>
 </article>
-<article class="skill" data-branch="C 級螺旋族技能樹">
+<article class="skill" id="k-3-3" data-branch="C 級螺旋族技能樹">
 <h4>螺旋強化<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>3 點螺旋力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>無</p><div class="effect"><p>你可以花費迅捷動作支付 3 點螺旋力，之後在效果持續期間你可以在生理系屬性上皆獲得 2 點內在加值。</p><p>增幅：你每有 1 個傳奇決心，便可以在施展本能力時額外支付 3 點螺旋力，之後效果持續期間你可以在生理系屬性上再獲得 1 點內在加值。</p></div>

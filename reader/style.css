@@ -150,6 +150,8 @@ body {
   background: var(--surface);
   box-shadow: 0 6px 20px rgba(63, 52, 44, 0.12);
   font-size: 0.9rem;
+  max-height: calc(100vh - 110px);
+  overflow-y: auto;
 }
 
 .search-panel p { margin: 0; }
@@ -388,3 +390,5 @@ body.dragging iframe { pointer-events: none; }
 .item-hit .ipre{display:block;font-size:11px;color:#8a5a2b;margin-top:1px}
 .item-hit .isum{display:block;font-size:11px;color:#666;line-height:1.5;margin-top:1px}
 .item-hit mark{background:#ffe9a8;color:inherit}
+.item-more{font-size:11px;color:#9a8f7c;padding:3px 8px}
+.item-more-btn{display:block;margin:6px auto}

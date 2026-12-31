@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>妙筆丹青</h1>
@@ -135,22 +151,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-0" data-branch="">
 <h4>墨靈素心<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1 點能量</span><span><b>範圍</b>自己</span><span><b>目標</b>自己</span></div>
 <p>墨滴無聲入水驚，如煙嫋嫋幻似生。</p><div class="effect"><p>被動效果：你在 [ 表達 - 丹青 ] 相關檢定上獲得 4 點修行加值。</p><p>你的近戰攻擊可以以風度 + 表達 - 丹青代替正常的近戰攻擊檢定，該次攻擊傷害上限爲你的 [ 表達 - 丹青 ]*2 。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-1" data-branch="">
 <h4>山水畫<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>1 點能量</span><span><b>射程</b>10 米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>青山綠水，妙筆叢生，你憑空繪出山水，阻礙敵人行動。</p><div class="effect"><p>目標被重重山水阻礙，行動困難。該目標下一次被攻擊時，其基礎防禦和格擋防禦分別受到 4 點減值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-2" data-branch="">
 <h4>玄墨咒<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1 點能量</span><span><b>射程</b>風度 *10 米</span><span><b>範圍</b>無</span><span><b>目標</b>單個目標</span><span><b>持續</b>立即</span></div>
 <p>夢爲遠別啼難換，書被催成墨未濃。以指爲筆，繪出法陣，水墨化作利箭傷人。</p><div class="effect"><p>人物以風度 + 表達 - 丹青進行一次遠程攻擊檢定，傷害上限爲你的 [ 表達 - 丹青 ]*2 。，這次攻擊具備【幽冥】【破魔 4 】特性。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-3" data-branch="">
 <h4>靈硯繪虎<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>1 點能量</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>風度值 *1 輪</span></div>
 <p>虎鼓瑟兮鸞回車，仙之人兮列如麻。以指爲筆，繪出虎嘯山林圖。而後這隻猛虎如同活了一般，一躍而起。附在某把武器之上。</p><div class="effect"><p>以一個移動動作，使接觸的人造白刃武器增加等同於風度附加成功數 +1 的武器傷害。</p></div>
@@ -158,17 +174,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-4" data-branch="">
 <h4>潛龍濯<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>3 點能量</span><span><b>射程</b>50 米</span><span><b>範圍</b>無</span><span><b>目標</b>多個目標</span><span><b>持續</b>風度值 *1 輪</span></div>
 <p>潛龍育神驅，濯磷戲蘭池。</p><div class="effect"><p>選擇射程內最多不超過風度附加成功 +1 的目標，使他們在防禦上獲得 2+[ 表達 - 丹青 ] 附加成功點的偏斜加值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-5" data-branch="">
 <h4>百馬奔嶽<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點能量</span><span><b>射程</b>風度 *10 米</span><span><b>範圍</b>半徑十米的圓形範圍</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>汗馬千路蹄合一羣，單于鼓角隔山聞。以指爲筆。面前的地面繪出一隻駿馬的圖案，之後右手拍擊地面，只聽得長鳴一聲，數十匹駿馬從身後呼嘯而來，衝向敵羣。</p><div class="effect"><p>進行一次風度 + 表達 - 丹青的檢定，你在這次檢定中獲得 6 點招式加值，對影響範圍內的敵人造成成功數點嚴重傷害，反射豁免。對方若至少受到 1 點傷害，則需要再進行一次力量 + 運動（平衡感）或敏捷 + 運動（平衡感）檢定， DC 爲受到的傷害，若失敗，則被擊倒，並承受差值的衝擊傷害。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-6" data-branch="">
 <h4>羊駝踏嶽<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點能量</span><span><b>射程</b>風度 *10 米</span><span><b>範圍</b>半徑十米的圓形範圍</span><span><b>目標</b>多個目標</span><span><b>持續</b>立即</span></div>
 <p>左手向前一揮。不知產於何處的神獸羊駝突然衝鋒而至，咩咩咩咩咩帶來極大的精神污染。</p><div class="effect"><p>進行一次風度 + 表達 - 丹青檢定，你在這次檢定中獲得 6 點招式加值，對影響範圍內的敵人造成成功數點嚴重傷害，反射豁免。若敵人至少受到 1 點傷害，則需要再進行一次意志檢定， DC 爲受到的傷害，若失敗，則承受差值的精神束縛點數。</p></div>
@@ -176,7 +192,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-7" data-branch="">
 <h4>丹青化五靈<span class="price">B+4000</span></h4>
 <div class="smeta"><span><b>動作</b>見效果</span><span><b>消耗</b>5 點能量</span><span><b>射程</b>風度 *100 米</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>一個場景</span></div>
 <p>九氣分爲九色霞，五靈仙奴五雲車。以自身能量催動，快速書寫火水土風雷五個小篆，五個小篆環繞在你身側，可以催發出去攻擊敵人。</p><div class="effect"><p>標準動作書寫風、雷、水、火、土五個小篆，“風”字爲你的敏捷提供 1 點增強加值、“水”字爲你的耐力提供 1 點增強加值、“火”字爲你的力量提供 1 點增強加值，“土”字爲你的沉着提供 1 點增強加值，“雷”字爲你的風度提供 1 點增強加值。</p><p>以一個移動動作催動其中一個小篆進行攻擊，發射後失去該小篆帶來的好處，未發射的小篆可維持一個場景，只有將所有小篆發射出去後纔可以重新書寫小篆，五個小篆分別會造成以下效果：</p><p>風：進行風度 + 表達 - 丹青的檢定，造成成功點數的暈眩點數，強韌豁免。</p><p>水：進行風度 + 表達 - 丹青的檢定，造成成功點數的凍結點數，強韌豁免。</p><p>火：進行風度 + 表達 - 丹青的檢定，造成成功點數的燃燒點數，反射豁免。</p><p>雷：進行風度 + 表達 - 丹青的檢定，造成成功點數的麻痹點數，強韌豁免。</p><p>土：進行風度 + 表達 - 丹青的檢定，造成成功點數的糾纏點數，反射豁免。</p></div>
@@ -184,7 +200,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-8" data-branch="">
 <h4>文星耀太虛<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7 點能量</span><span><b>射程</b>無</span><span><b>範圍</b>人物敏感範圍內</span><span><b>目標</b>無</span><span><b>持續</b>一個場景</span></div>
 <p>身體作出太極拳的起手勢，而實際上在調動能量匯聚天地陰陽。身後的太極魚和八卦圖標逐漸現形。隨後向前踏步，身後的太極圖現形。天地間只剩下，黑與白的混沌狀態。</p><div class="effect"><p>施展後，在持續期間你獲得盲視，並且免疫心靈效果，盲視的範圍爲自己的敏感範圍，同時敏感範圍內的友方單位不會承受任何環境加值與環境減值，不分敵我所有單位失去靈體、虛體特性。人物可選擇最多不超過操縱附加成功數 +1 的單位，使其免受“文星耀太虛”的影響。</p></div>

@@ -1,0 +1,90 @@
+Q 止戈流 | items 10 {'技能': 8, '特性': 2} | groups 1 big [('jiyi_止戈流', 10)] | name 8 | pages 2 | term None | trunc False
+    top: [('止戈流：開陣', '技能', 'jiyi_止戈流'), ('止戈流：真陣', '技能', 'jiyi_止戈流'), ('止戈流：鬼破', '技能', 'jiyi_止戈流')]
+Q 空氣槍 | items 1 {'物品': 1} | groups 1 big [('wupin_特異本質_D級武器', 1)] | name 1 | pages 1 | term None | trunc False
+    top: [('空氣槍', '物品', 'wupin_特異本質_D級武器')]
+Q IXA變身器 | items 1 {'物品': 1} | groups 1 big [('wupin_特異本質_D級武器', 1)] | name 1 | pages 2 | term None | trunc False
+    top: [('IXA變身器（原型機）', '物品', 'wupin_特異本質_D級武器')]
+Q 暗器大師 | items 4 {'專長': 1, '技能': 1, '特性': 2} | groups 3 big [('title_暗器使', 2), ('specialty_暗器大師', 1), ('title_超頻連線者（Burst Linker）', 1)] | name 1 | pages 3 | term None | trunc False
+    top: [('暗器大師', '專長', 'specialty_暗器大師'), ('永恆之槍I', '技能', 'title_超頻連線者（Burst Linker）'), ('暗器精通', '特性', 'title_暗器使')]
+Q 洞察人心 | items 2 {'專長': 1, '物品': 1} | groups 2 big [('specialty_洞察人心', 1), ('wupin_特異本質_帝具系列', 1)] | name 1 | pages 7 | term None | trunc False
+    top: [('洞察人心', '專長', 'specialty_洞察人心'), ('五視萬能（觀察者）', '物品', 'wupin_特異本質_帝具系列')]
+Q 袖裏乾坤 | items 1 {'專長': 1} | groups 1 big [('specialty_暗器大師', 1)] | name 0 | pages 1 | term None | trunc False
+    top: [('暗器大師', '專長', 'specialty_暗器大師')]
+Q 自愈 | items 7 {'技能': 1, '特性': 6} | groups 3 big [('bloodline_畸人', 5), ('nengliangchi_元氣', 1), ('gaizao_烈日行者', 1)] | name 6 | pages 7 | term None | trunc False
+    top: [('自愈', '技能', 'nengliangchi_元氣'), ('畸人自愈', '特性', 'bloodline_畸人'), ('畸人自愈', '特性', 'bloodline_畸人')]
+Q 元氣 | items 19 {'物品': 4, '技能': 11, '特性': 4} | groups 8 big [('nengliangchi_元氣', 9), ('gaizao_渾天寶鑑', 3), ('wupin_魔幻本質_消耗品_藥水', 2)] | name 3 | pages 29 | term None | trunc False
+    top: [('元氣口服液', '物品', 'wupin_特異本質_消耗品'), ('元氣彈', '技能', 'jiyi_元氣彈'), ('元氣轉化', '特性', 'gaizao_渾天寶鑑')]
+Q 查克拉 | items 19 {'技能': 9, '特性': 10} | groups 8 big [('doujutsu_寫輪眼', 5), ('doujutsu_白眼', 4), ('title_忍者', 4)] | name 0 | pages 26 | term None | trunc False
+    top: [('土遁・黃泉沼', '技能', 'nengliangchi_土遁'), ('四象封印', '技能', 'nengliangchi_忍術'), ('大蛇丸流替身術', '技能', 'nengliangchi_忍術')]
+Q 查克拉概述 | items 0 {} | groups 0 big [] | name 0 | pages 1 | term None | trunc False
+    top: []
+Q 火球術 | items 2 {'技能': 2} | groups 2 big [('title_法師稱號', 1), ('nengliangchi_通用C級法術', 1)] | name 2 | pages 12 | term None | trunc False
+    top: [('火球術', '技能', 'title_法師稱號'), ('火球術', '技能', 'nengliangchi_通用C級法術')]
+Q 火遁 | items 8 {'技能': 8} | groups 2 big [('nengliangchi_火遁', 7), ('title_九劍宗師', 1)] | name 8 | pages 6 | term None | trunc False
+    top: [('火遁', '技能', 'title_九劍宗師'), ('火遁·豪火球之術', '技能', 'nengliangchi_火遁'), ('火遁·鳳仙火之術', '技能', 'nengliangchi_火遁')]
+Q 破甲 | items 368 {'技能': 204, '特性': 91, '物品': 20, '附屬': 53} | groups 198 big [('gaizao_菲特身體改造', 14), ('title_靈魂觸發者', 11), ('bloodline_夜之君', 9)] | name 11 | pages 440 | term 破甲 | trunc True
+    top: [('破甲打擊', '技能', 'title_戰士'), ('破甲強化', '特性', 'title_機裝體'), ('超級破甲', '特性', 'title_機裝體')]
+Q 護世之兵 | items 1 {'特性': 1} | groups 1 big [('jiyi_止戈流', 1)] | name 1 | pages 1 | term None | trunc False
+    top: [('護世之兵', '特性', 'jiyi_止戈流')]
+Q 力場武器 | items 1 {'物品': 1} | groups 1 big [('wupin_特異本質_物品改造', 1)] | name 0 | pages 12 | term None | trunc False
+    top: [('靈能武器', '物品', 'wupin_特異本質_物品改造')]
+Q 魔龍皇拳 | items 3 {'技能': 3} | groups 1 big [('jiyi_天魔功（心法）', 3)] | name 1 | pages 1 | term None | trunc False
+    top: [('魔龍皇拳', '技能', 'jiyi_天魔功（心法）'), ('掌握', '技能', 'jiyi_天魔功（心法）'), ('天魔大滅絕', '技能', 'jiyi_天魔功（心法）')]
+Q 血族 | items 6 {'技能': 2, '特性': 3, '附屬': 1} | groups 5 big [('bloodline_血族', 2), ('grimoire_十三夜書', 1), ('gaizao_安卡如吸血鬼', 1)] | name 2 | pages 30 | term None | trunc False
+    top: [('第十三夜禮——13 Thirsty Vampires（十三個血族飲瓊漿）', '技能', 'grimoire_十三夜書'), ('血族之握', '特性', 'gaizao_安卡如吸血鬼'), ('佈雷格利德流血十字拳套', '附屬', 'jiyi_佈雷格利德流血鬥術')]
+Q 萬物支配者 | items 1 {'附屬': 1} | groups 1 big [('bloodline_萬物支配者', 1)] | name 0 | pages 2 | term None | trunc False
+    top: [('不潔密修會指環（標準）', '附屬', 'bloodline_萬物支配者')]
+Q 仙風雲體術 | items 0 {} | groups 0 big [] | name 0 | pages 2 | term None | trunc False
+    top: []
+Q 專長 | items 152 {'物品': 2, '附屬': 10, '技能': 31, '特性': 62, '專長': 44, '子資源': 3} | groups 120 big [('title_術士', 6), ('title_欺詐師', 4), ('xiuzhen_大品天仙訣', 3)] | name 1 | pages 231 | term None | trunc False
+    top: [('特殊專長 - 追翼傳承 1', '物品', 'wupin_魔幻本質_D級武器'), ('被喚醒的屍體', '附屬', 'title_死靈牧者'), ('小鬼', '附屬', 'title_術士')]
+Q 物品 | items 228 {'特性': 92, '物品': 24, '技能': 90, '附屬': 22} | groups 137 big [('bloodline_血族', 7), ('gaizao_萬磁王', 7), ('bloodline_萬物支配者', 6)] | name 7 | pages 394 | term 物品前提 | trunc False
+    top: [('物品本質', '特性', 'grimoire_抱朴子'), ('物品改造-EX系統', '物品', 'wupin_物品附魔與改造_物品改造'), ('FLAG 物品', '物品', 'wupin_特異本質_D級輔助物品')]
+Q 能量池 | items 156 {'特性': 89, '專長': 1, '技能': 62, '物品': 3, '附屬': 1} | groups 105 big [('xiuzhen_體修', 9), ('jiyi_氣魔劍', 6), ('bloodline_龍魂', 5)] | name 3 | pages 603 | term None | trunc False
+    top: [('能量池提升', '特性', 'bloodline_門之守護者血脈'), ('廣域能量池探知', '特性', 'doujutsu_洞察之眼'), ('能量池強化', '專長', 'specialty_能量池強化')]
+Q 技能樹 | items 105 {'特性': 57, '附屬': 15, '技能': 33} | groups 53 big [('title_符咒術', 12), ('title_絕地武士_西斯武士', 6), ('bloodline_斯巴達之子', 5)] | name 1 | pages 590 | term None | trunc False
+    top: [('智慧技能樹', '特性', 'gaizao_第二質點-智慧'), ('丹砂-黃', '附屬', 'title_符咒術'), ('丹砂-玄', '附屬', 'title_符咒術')]
+Q D+1000 | items 12 {'物品': 1, '附屬': 9, '特性': 1, '子資源': 1} | groups 10 big [('bloodline_萬物支配者', 3), ('wupin_特異本質_成長武器', 1), ('title_符咒師', 1)] | name 1 | pages 268 | term None | trunc False
+    top: [('升級DD+1000', '物品', 'wupin_特異本質_成長武器'), ('精製品狩衣', '附屬', 'title_符咒師'), ('天龍座之盾', '附屬', 'title_聖鬥士')]
+Q 價格 | items 243 {'附屬': 204, '技能': 17, '特性': 8, '物品': 6, '子資源': 7, '專長': 1} | groups 82 big [('title_藥師', 31), ('title_精血養劍術', 24), ('title_怪物獵人', 21)] | name 0 | pages 769 | term None | trunc True
+    top: [('瓦斯氣罐', '附屬', 'title_300玩家'), ('闡釋者（裝逼者）', '附屬', 'title_300玩家'), ('光頭披風服', '附屬', 'title_一拳超人')]
+Q 1000分 | items 11 {'特性': 1, '附屬': 10} | groups 2 big [('title_藥師', 10), ('title_獵人', 1)] | name 0 | pages 11 | term None | trunc False
+    top: [('第一夢', '特性', 'title_獵人'), ('微型生命藥水（藥劑成品）', '附屬', 'title_藥師'), ('微型魔力藥劑（藥劑成品）', '附屬', 'title_藥師')]
+Q 元氣 池 | items 0 {} | groups 0 big [] | name 0 | pages 0 | term None | trunc False
+    top: []
+Q 元气 | items 0 {} | groups 0 big [] | name 0 | pages 0 | term None | trunc False
+    top: []
+Q 能量 | items 1135 {'附屬': 49, '技能': 698, '特性': 345, '物品': 38, '專長': 5} | groups 399 big [('jiyi_DOTA能力組', 22), ('gaizao_貝薩因都', 21), ('title_靈魂觸發者', 20)] | name 101 | pages 879 | term 能量武器 | trunc True
+    top: [('能量武裝', '附屬', 'bloodline_萬物支配者'), ('能量斷流', '技能', 'title_反擊咒術士'), ('破碎能量', '技能', 'title_反擊咒術士')]
+Q 手槍 | items 48 {'附屬': 7, '物品': 26, '技能': 9, '特性': 4, '專長': 2} | groups 27 big [('wupin_科技本質_無支線系列武器_無支線手槍系列', 6), ('wupin_科技本質_D級系列武器_D級手槍系列', 4), ('wupin_魔幻本質_A級以上武器', 3)] | name 15 | pages 62 | term None | trunc False
+    top: [('特種手槍', '附屬', 'gaizao_死侍'), ('IXA昇華器（手槍）', '物品', 'wupin_特異本質_D級武器'), ('自衛程序的手槍', '附屬', 'title_信息員')]
+Q 傳奇決心 | items 142 {'技能': 67, '特性': 70, '附屬': 5} | groups 72 big [('bloodline_聖戰天使', 15), ('jiyi_霸氣', 9), ('bloodline_光影血脈——帝皇俠', 7)] | name 0 | pages 133 | term None | trunc True
+    top: [('只要仍有一絲火光', '技能', 'title_人民英雄'), ('振奮怒吼', '技能', 'title_戰士'), ('原文無此欄（未具名技能）', '技能', 'title_業務員')]
+Q 攻擊加成 | items 0 {} | groups 0 big [] | name 0 | pages 0 | term None | trunc False
+    top: []
+Q 增幅 | items 175 {'技能': 129, '特性': 41, '附屬': 1, '物品': 3, '專長': 1} | groups 77 big [('jiyi_飛燕劍', 16), ('title_肌肉支配者', 12), ('nengliangchi_通用D級法術', 10)] | name 30 | pages 270 | term 增幅 | trunc True
+    top: [('灼熱增幅', '技能', 'gaizao_貝薩因都'), ('螺旋增幅', '技能', 'jiyi_鐵球迴轉'), ('射程增幅', '特性', 'title_機裝體')]
+Q 仙術 | items 6 {'技能': 4, '特性': 1, '物品': 1} | groups 4 big [('nengliangchi_仙術', 3), ('title_忍者', 1), ('title_港漫強者', 1)] | name 1 | pages 16 | term None | trunc False
+    top: [('仙術・兩生之術', '技能', 'nengliangchi_仙術'), ('仙法・五右衛門', '技能', 'nengliangchi_仙術'), ('仙法・蛤蟆臨唱', '技能', 'nengliangchi_仙術')]
+Q D級 | items 124 {'附屬': 1, '技能': 30, '特性': 91, '子資源': 1, '物品': 1} | groups 80 big [('bloodline_巨龍', 5), ('title_巫女_神祝', 4), ('gaizao_基礎基因', 4)] | name 0 | pages 268 | term None | trunc False
+    top: [('螺旋紋章', '附屬', 'title_紋章劍術'), ('毒槍', '技能', 'title_亞馬遜'), ('未知的恐怖', '技能', 'title_人狩')]
+Q 血統 | items 466 {'特性': 330, '附屬': 18, '技能': 114, '物品': 4} | groups 194 big [('bloodline_告死鴉', 12), ('bloodline_血族', 11), ('bloodline_聖戰天使', 11)] | name 4 | pages 358 | term None | trunc False
+    top: [('亡者血統', '特性', 'bloodline_喪屍'), ('亡者血統', '特性', 'bloodline_完美生物'), ('亡者血統', '特性', 'bloodline_殭屍')]
+Q 輪迴隊 | items 9 {'物品': 2, '技能': 4, '特性': 3} | groups 8 big [('wupin_特異本質_C級輔助物品', 2), ('title_死靈牧者', 1), ('title_術士', 1)] | name 1 | pages 40 | term None | trunc False
+    top: [('輪迴隊員手錶', '物品', 'wupin_特異本質_C級輔助物品'), ('邪惡不息', '技能', 'title_死靈牧者'), ('特殊契約：惡魔契約', '技能', 'title_術士')]
+Q 龍氣 | items 38 {'技能': 22, '特性': 15, '物品': 1} | groups 8 big [('jiyi_帝胄心經', 11), ('title_煉氣士', 8), ('jiyi_劍道十三章', 7)] | name 9 | pages 17 | term None | trunc False
+    top: [('龍氣加身', '技能', 'bloodline_龍魂'), ('龍氣劍', '技能', 'jiyi_龍氣劍'), ('龍氣場', '特性', 'bloodline_淮陰柳氏')]
+Q 召喚 | items 331 {'技能': 208, '特性': 69, '附屬': 43, '物品': 7, '子資源': 4} | groups 117 big [('grimoire_封印之書', 36), ('grimoire_蓋魯摩尼克聖典', 27), ('title_決鬥者', 16)] | name 41 | pages 214 | term None | trunc True
+    top: [('召喚師禁咒', '技能', 'title_心靈塑師'), ('幻影劍召喚', '技能', 'title_狩魔獵人'), ('召喚儀式', '技能', 'title_術士')]
+Q 額外攻擊 | items 4 {'技能': 4} | groups 4 big [('title_九劍宗師', 1), ('title_靈魂觸發者', 1), ('bloodline_博麗巫女', 1)] | name 0 | pages 25 | term None | trunc False
+    top: [('貓鼬之怒', '技能', 'title_九劍宗師'), ('技擊：搏滅', '技能', 'title_靈魂觸發者'), ('夢想封印 - 散', '技能', 'bloodline_博麗巫女')]
+Q 元素 | items 137 {'附屬': 10, '技能': 80, '特性': 43, '子資源': 2, '物品': 2} | groups 50 big [('bloodline_雅娜斯特', 21), ('title_薩滿祭司', 18), ('title_名詠式', 12)] | name 60 | pages 93 | term None | trunc True
+    top: [('元素之種', '附屬', 'xiuzhen_五行仙靈元法'), ('元素詛咒', '技能', 'title_術士'), ('元素秩序', '技能', 'grimoire_奧術神座')]
+Q 傷害 | items 2697 {'技能': 1750, '特性': 776, '附屬': 118, '物品': 46, '專長': 7} | groups 616 big [('gaizao_貝薩因都', 38), ('title_靈魂觸發者', 33), ('bloodline_血族', 33)] | name 8 | pages 930 | term 傷害降低一級 | trunc True
+    top: [('傷害突破', '技能', 'title_炸彈支配者'), ('增強傷害', '技能', 'title_炸彈支配者'), ('傷害減輕', '技能', 'gaizao_貝薩因都')]
+Q 防具 | items 9 {'技能': 7, '物品': 1, '特性': 1} | groups 9 big [('title_超頻連線者（Burst Linker）', 1), ('wupin_魔幻本質_智能神器_防具類智能神器', 1), ('title_九劍宗師', 1)] | name 2 | pages 43 | term None | trunc False
+    top: [('強化外裝・武器/防具/載具', '技能', 'title_超頻連線者（Burst Linker）'), ('普睿特之盾（ The Shield of Prator ）【神器・防具】', '物品', 'wupin_魔幻本質_智能神器_防具類智能神器'), ('先覺劍', '技能', 'title_九劍宗師')]
+Q 消耗品 | items 67 {'附屬': 56, '技能': 8, '特性': 2, '物品': 1} | groups 24 big [('title_藥師', 19), ('title_符咒術', 16), ('title_嗑藥士兵', 7)] | name 0 | pages 82 | term 消耗品 | trunc True
+    top: [('提神劑', '附屬', 'title_嗑藥士兵'), ('安撫劑', '附屬', 'title_嗑藥士兵'), ('抑鬱劑', '附屬', 'title_嗑藥士兵')]
+Q 特殊 | items 358 {'技能': 127, '特性': 95, '物品': 48, '專長': 4, '附屬': 84} | groups 216 big [('gaizao_菲特身體改造', 17), ('title_靈魂觸發者', 7), ('grimoire_槍火之章', 7)] | name 9 | pages 899 | term 特殊 | trunc True
+    top: [('特殊契約：惡魔契約', '技能', 'title_術士'), ('特殊狀態', '特性', 'doujutsu_十字眼'), ('特殊攻擊', '特性', 'doujutsu_審判眼')]

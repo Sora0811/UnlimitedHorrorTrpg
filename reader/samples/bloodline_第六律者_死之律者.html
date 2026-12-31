@@ -123,31 +123,47 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>第六律者，死之律者</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+4 風度+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="衰" data-level="B">
+<div class="tb" id="f-1-0" data-trait="衰" data-level="B">
 <div class="tb-name">衰</div>
 <div class="tb-text"><p>只要崩壞能池不空，你的攻擊若成功命中，則目標生物會立即衰老至壽命的一半，再次接觸會再衰老至剩餘壽命的一半，以此類推，本效果本輪只會生效一次。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="衰"></div>
 
 </div>
-<div class="tb" data-trait="凋亡" data-level="B">
+<div class="tb" id="f-1-1" data-trait="凋亡" data-level="B">
 <div class="tb-name">凋亡<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你的攻擊若成功命中且造成傷害，你可以消耗X點崩壞能，目標生物受到X點耐力傷害，可疊加，本效果本輪只會生效一次（若本次攻擊對多個目標造成傷害，也只能選擇一個目標），X最大等於你傳奇風度/點。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="凋亡"></div>
 
 </div>
-<div class="tb" data-trait="不朽" data-level="B">
+<div class="tb" id="f-1-2" data-trait="不朽" data-level="B">
 <div class="tb-name">不朽<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你免疫衰老效果以及血統等級以下的即死效果。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="不朽"></div>
@@ -162,19 +178,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+6 風度+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="凋亡" data-level="A">
+<div class="tb" id="f-1-3" data-trait="凋亡" data-level="A">
 <div class="tb-name">凋亡</div>
 <div class="tb-text"><p>只要崩壞能池不空，你的所有攻擊都還會對目標附加1個凋亡標記（持續時間爲永久），目標每有1個凋亡標記，則當其受到傷害時，其受到的傷害中相當於凋亡標記數量的傷害提升1級。（衝擊――嚴重――惡性）。</p><p>這是一個A級詛咒效果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="凋亡"></div>
 
 </div>
-<div class="tb" data-trait="創生" data-level="A">
+<div class="tb" id="f-1-4" data-trait="創生" data-level="A">
 <div class="tb-name">創生</div>
 <div class="tb-text"><p>你可以以一個標準動作接觸一個生物，使其1點再生，持續1輪。你每額外花費1點崩壞能，則持續時間增加1輪，同時再生提升1點，再生最多提升X點，X爲你的傳奇耐力。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="創生"></div>
 
 </div>
-<div class="tb" data-trait="凋零" data-level="A">
+<div class="tb" id="f-1-5" data-trait="凋零" data-level="A">
 <div class="tb-name">凋零<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你的攻擊若成功命中且造成傷害時，你可以消耗7點崩壞能，使目標身上所有的非物品帶來的快速醫療能力和再生能力的醫療能力下降1級（即4點快速醫療回覆1點嚴重傷害，1點快速醫療只能回覆1點衝擊傷害，惡性傷害無法回覆），本效果可疊加。若此時目標身上的所有非物品帶來的快速醫療皆無法回覆生命值。則再次使用本能力，會使目標的所有非物品帶來的快速醫療和再生能力對目標自身造成等額不可避免的物理嚴重傷害，並在目標物品來源的快速醫療與再生能力生效前結算該傷害。</p><p>在本能力生效期間，當目標受到能夠無效化其快速醫療或再生能力的效果影響時，如效果本身無特殊說明，則該效果會優先無效化目標物品來源的快速醫療與再生能力。</p><p>這是一個A級詛咒效果。</p><p>例子：目標自身擁有改造提供的3點快速醫療，通過法術效果獲得了臨時的4點再生，同時又擁有爲自己提供2點快速醫療的盔甲，並且透過服食丹藥獲得了1點臨時的快速醫療，則目標每輪行動開始時會先不可避免地受到3點物理嚴重傷害與1點物理惡性傷害，之後再因盔甲和丹藥提供的快速醫療恢復3點嚴重傷害）。</p><p>持續時間爲一場景。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="凋零"></div>

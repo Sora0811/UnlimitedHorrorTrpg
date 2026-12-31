@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>迦樓羅</h1>
@@ -130,14 +146,14 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>縱橫天界的鳥神，其羽毛呈五彩翼展有 336 萬里，遮天蔽日，作爲天龍八部中的一員，是龍衆的死敵，它每天要喫一個龍及五百條小龍。到它命終時，諸龍吐毒，無法再喫，於是上下翻飛七次，飛到金剛輪山頂上命終。其死後自焚，新的加樓羅自烈火重再生。因此擁有此血統的人們對火焰有着強大的控制力，甚至他們自己就是火焰的化身，這股力量可以讓他們從死亡中復活。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D ：祈靈者</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +2 ，耐力 +1 ，感知 +2 ，決心 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="苦修" data-level="D">
+<div class="tb" id="f-1-0" data-trait="苦修" data-level="D">
 <div class="tb-name">苦修<span class="rank">三特性</span></div>
 <div class="tb-text"><p>在白刃，神祕，運動，弓箭，肉搏中選擇一項提升 1 級，上限 5 ，選擇白刃或肉搏時，可以再選擇已掌握的一個相關專業，其所屬分類的武器可以用敏捷代替力量進行攻擊檢定。你增加每血統等級 1 點的閃避防禦。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="苦修"></div>
@@ -152,19 +168,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +3 ，耐力 +1 ，感知 +1 ，決心 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="迦樓羅之羽" data-level="C">
+<div class="tb" id="f-1-1" data-trait="迦樓羅之羽" data-level="C">
 <div class="tb-name">迦樓羅之羽</div>
 <div class="tb-text"><p>你得到再生 1</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="迦樓羅之羽"></div>
 
 </div>
-<div class="tb" data-trait="迦樓羅之魂" data-level="C">
+<div class="tb" id="f-1-2" data-trait="迦樓羅之魂" data-level="C">
 <div class="tb-name">迦樓羅之魂</div>
 <div class="tb-text"><p>選擇一種你有專業的武器，你用它發動的攻擊獲得 3DP 內在加值和 2 點附加成功。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="迦樓羅之魂"></div>
 
 </div>
-<div class="tb" data-trait="迦樓羅之佑" data-level="C">
+<div class="tb" id="f-1-3" data-trait="迦樓羅之佑" data-level="C">
 <div class="tb-name">迦樓羅之佑</div>
 <div class="tb-text"><p>你可以忽略 8 點高速優勢。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="迦樓羅之佑"></div>
@@ -179,19 +195,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +4 ，耐力 +1 ，感知 +2 ，決心 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="迦樓達之心" data-level="B">
+<div class="tb" id="f-1-4" data-trait="迦樓達之心" data-level="B">
 <div class="tb-name">迦樓達之心</div>
 <div class="tb-text"><p>你現在使用敏捷代替力量進行的攻擊檢定，可以將敏捷代替力量來計算傷害上限。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="迦樓達之心"></div>
 
 </div>
-<div class="tb" data-trait="迦樓羅之魂" data-level="B">
+<div class="tb" id="f-1-5" data-trait="迦樓羅之魂" data-level="B">
 <div class="tb-name">迦樓羅之魂</div>
 <div class="tb-text"><p>你可以將你造成的近戰物理傷害全部變爲火焰傷害。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="迦樓羅之魂"></div>
 
 </div>
-<div class="tb" data-trait="迦樓達之翼" data-level="B">
+<div class="tb" id="f-1-6" data-trait="迦樓達之翼" data-level="B">
 <div class="tb-name">迦樓達之翼<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你得到等於基礎移動速度 3 倍的完美飛行速度。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="迦樓達之翼"></div>
@@ -206,19 +222,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +6 ，耐力 +2 ，感知 +2 ，決心 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="浴火重生" data-level="A">
+<div class="tb" id="f-1-7" data-trait="浴火重生" data-level="A">
 <div class="tb-name">浴火重生</div>
 <div class="tb-text"><p>C 級的再生提升到 4 點，並且增加每血統等級 1 點的閃避防禦。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="浴火重生"></div>
 
 </div>
-<div class="tb" data-trait="火之心" data-level="A">
+<div class="tb" id="f-1-8" data-trait="火之心" data-level="A">
 <div class="tb-name">火之心<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你現在受到的火焰傷害自動下降 1 級，並且免疫燃燒點數。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="火之心"></div>
 
 </div>
-<div class="tb" data-trait="火之翼" data-level="A">
+<div class="tb" id="f-1-9" data-trait="火之翼" data-level="A">
 <div class="tb-name">火之翼</div>
 <div class="tb-text"><p>當你受到近戰攻擊後，可以立即以近戰攻擊反擊對手，反擊在對手對你造成的傷害計算後發動，若你先行死亡。則效果無效化。本能力每輪最多發動你傳奇敏捷 / 次。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="火之翼"></div>

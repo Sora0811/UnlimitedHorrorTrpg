@@ -123,31 +123,47 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>第三律者，雷之律者</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能樹</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓雷之律者技能樹</span><span class="mark attr">屬性：感知+4 風度+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="超電場" data-level="B">
+<div class="tb" id="f-1-0" data-trait="超電場" data-level="B">
 <div class="tb-name">超電場<span class="rank">三特性</span></div>
 <div class="tb-text"><p>雷之律者有着包圍在周身絕緣物理和能源攻擊的超電場，只要崩壞能池不空，雷之律者就獲得血統等級*6的力場防禦。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="超電場"></div>
 
 </div>
-<div class="tb" data-trait="掌控雷電" data-level="B">
+<div class="tb" id="f-1-1" data-trait="掌控雷電" data-level="B">
 <div class="tb-name">掌控雷電</div>
 <div class="tb-text"><p>只要崩壞能池不空，你的近戰攻擊額外造成血統等級*1點嚴重雷電傷害；你造成的所有雷電嚴重傷害中的一半傷害轉爲惡性傷害，可同其他傷害轉化效果疊加。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="掌控雷電"></div>
 
 </div>
-<div class="tb" data-trait="掌控磁場" data-level="B">
+<div class="tb" id="f-1-2" data-trait="掌控磁場" data-level="B">
 <div class="tb-name">掌控磁場<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>只要崩壞能池不空，你獲得對金屬物品的盲視，對可以影響磁場的物體（一般爲金屬物品）獲得額外的感知，這視爲一個相當於敏感範圍的血統等級的特異本質偵測效果。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="掌控磁場"></div>
@@ -161,25 +177,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：感知+6 風度+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="EMP之力" data-level="A">
+<div class="tb" id="f-1-3" data-trait="EMP之力" data-level="A">
 <div class="tb-name">EMP之力</div>
 <div class="tb-text"><p>只要崩壞能池不空，當你的近戰攻擊造成雷電傷害時，對目標自動造成EMP力場效果，作用範圍與該攻擊的範圍相同，等級爲A級。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="EMP之力"></div>
 
 </div>
-<div class="tb" data-trait="雷電之魂" data-level="A">
+<div class="tb" id="f-1-4" data-trait="雷電之魂" data-level="A">
 <div class="tb-name">雷電之魂</div>
 <div class="tb-text"><p>雷之律者免疫麻痹點數。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="雷電之魂"></div>
 
 </div>
-<div class="tb" data-trait="雷電之速" data-level="A">
+<div class="tb" id="f-1-5" data-trait="雷電之速" data-level="A">
 <div class="tb-name">雷電之速</div>
 <div class="tb-text"><p>你的移動方式變爲傳送。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="雷電之速"></div>
 
 </div>
-<div class="tb" data-trait="雷鳴" data-level="A">
+<div class="tb" id="f-1-6" data-trait="雷鳴" data-level="A">
 <div class="tb-name">雷鳴</div>
 <div class="tb-text"><p>你可以以一個迅捷動作，消耗7點崩壞能啓動，你獲得元素生物特性，分類爲雷元素。此時你可以如常使用武器，同時你的近戰攻擊觸及變爲你的模糊範圍。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="雷鳴"></div>
@@ -193,12 +209,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>強電磁脈衝<span class="price">B+ 2 000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點崩壞能</span><span><b>射程</b>風度值*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>破壞分子內化學鍵的電磁脈衝是雷之律者的能力之一。</p><div class="effect"><p>你射出一道雷電擊打目標，對目標造成相當於你傳奇風度*4點雷電惡性傷害。目標耐力豁免，若目標成功受到傷害，則目標每受到1點雷電傷害，就受到1點耐力傷害。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>電能汲取<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點崩壞能</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>風度值*20米</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>有沒有電還不是我說的算。</p><div class="effect"><p>你以風度+神祕學進行檢定，範圍內所有攜帶電池或者以“電池”進行充能物品的敵人進行的反射豁免，若你成功，你可以直接吸乾其對應物品的電池和電池裏的電能。</p><p>若該物品或者電池處於“空間儲存裝置”或者類似的環境中可以避免受到本效果。</p><p>如果有人機改造，機裝體，人造人等存在“電力”能量池的角色受到該效果，則其進行強韌豁免，若你成功，則目標的“電力”能量池損失差值的點數。</p></div>

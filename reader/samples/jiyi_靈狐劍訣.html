@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>靈狐劍訣</h1>
@@ -133,45 +149,45 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">靈狐劍訣</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="靈狐劍訣">
+<article class="skill" id="k-0-0" data-branch="靈狐劍訣">
 <h4>靈狐貫甲<span class="price">D+500</span></h4>
 <div class="effect"><p>當你使用貫甲時，你可以額外移動白刃等級的距離。</p></div>
 </article>
-<article class="skill" data-branch="靈狐劍訣">
+<article class="skill" id="k-0-1" data-branch="靈狐劍訣">
 <h4>靈狐突刺<span class="price">D+500</span></h4>
 <div class="effect"><p>整輪動作，選擇一個在基礎速度一半內的目標，對其發起一次衝撞 , 用近戰白刃攻擊判定替代力量 + 肉搏。</p></div>
 </article>
-<article class="skill" data-branch="靈狐劍訣">
+<article class="skill" id="k-0-2" data-branch="靈狐劍訣">
 <h4>靈狐之速<span class="price">D+500</span></h4>
 <div class="effect"><p>你在進行近戰白刃攻擊判定時，可以花費一個移動動作，用你的風度 + 掩飾對抗目標的感知 + 沉着。你每勝出 2 ，則獲得 1 點高速。</p></div>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="靈狐劍訣">
+<article class="skill" id="k-0-3" data-branch="靈狐劍訣">
 <h4>玄狐決：突<span class="price">C+1500</span></h4>
 <div class="effect"><p>當你使用貫甲時，破甲值上升你的白刃等級。同時移動距離變爲你的兩倍白刃等級的距離。</p></div>
 </article>
-<article class="skill" data-branch="靈狐劍訣">
+<article class="skill" id="k-0-4" data-branch="靈狐劍訣">
 <h4>玄狐決：亂<span class="price">C+1500</span></h4>
 <div class="effect"><p>在你發動靈狐突刺後，若對方被你擊倒或者擊退超過其體積值後，你可以馬上對其再發動一次近戰白刃普通攻擊，這次攻擊無法附帶任何技能和招式，同時你將失去下個回合的移動動作。</p></div>
 </article>
-<article class="skill" data-branch="靈狐劍訣">
+<article class="skill" id="k-0-5" data-branch="靈狐劍訣">
 <h4>玄狐決：影<span class="price">C+1500</span></h4>
 <div class="effect"><p>現在你靈狐之速的對抗再加上你的白刃等級，同時你每勝出數 1 ，則獲得 1 點高速加值，而非勝出 2 點。</p></div>
 </article>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="靈狐劍訣">
+<article class="skill" id="k-0-6" data-branch="靈狐劍訣">
 <h4>慧狐決：斬<span class="price">B+3000</span></h4>
 <div class="effect"><p>當你使用貫甲時，你額外造成等於你風度附加成功數的嚴重傷害，這部分傷害不計算在傷害上限內，同時無視傷害減免與傷害吸收。並且你現在發動貫甲可正常移動</p></div>
 </article>
-<article class="skill" data-branch="靈狐劍訣">
+<article class="skill" id="k-0-7" data-branch="靈狐劍訣">
 <h4>慧狐決：崩<span class="price">B+3000</span></h4>
 <div class="effect"><p>你現在發動靈狐突刺後，若選擇擊退，並且成功連擊後，則可以繼續發動靈狐突刺，不過這次的傷害要減去等於上一次追擊的成功數的 DP 。若選擇擊退，並且成功連擊（該次連擊受到同額減值）後，則可以繼續發動靈狐突刺，並且這次的傷害要減去第一次追擊的成功數的 DP 和第二次追擊成功的 DP ，以此類推。</p></div>
 </article>
-<article class="skill" data-branch="靈狐劍訣">
+<article class="skill" id="k-0-8" data-branch="靈狐劍訣">
 <h4>慧狐決：閃<span class="price">B+3000</span></h4>
 <div class="effect"><p>現在你靈狐之速的對抗每勝出 1 ，則對方減少 1 點基礎防禦。若對方的基礎防禦因此減少到 0 ，則對方失去全部的防禦附加成功（包括盔甲，魔法等來源），並且視爲措手不及，你可以發動某些措手不及的對應能力。</p></div>
 </article>

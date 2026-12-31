@@ -123,31 +123,47 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>第七律者，炎之律者</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+4 風度+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="真炎" data-level="B">
+<div class="tb" id="f-1-0" data-trait="真炎" data-level="B">
 <div class="tb-name">真炎<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>只要崩壞能池不空，你的所有攻擊都可以獲得【能量武器】特性，並且所有的傷害中額外混入火焰傷害的傷害類型，這會造成混合類型傷害。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="真炎"></div>
 
 </div>
-<div class="tb" data-trait="分子加速運動" data-level="B">
+<div class="tb" id="f-1-1" data-trait="分子加速運動" data-level="B">
 <div class="tb-name">分子加速運動</div>
 <div class="tb-text"><p>你造成的所有火焰傷害實際上是對方的分子運動加速，而非真實的火焰傷害，這使得你造成的火焰傷害都無視火焰能量抗力，它依然是能量傷害（全能量抗力有效），免疫火焰傷害依然對你造成的火焰傷害有效。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="分子加速運動"></div>
 
 </div>
-<div class="tb" data-trait="掌控火焰" data-level="B">
+<div class="tb" id="f-1-2" data-trait="掌控火焰" data-level="B">
 <div class="tb-name">掌控火焰<span class="rank">四特性</span></div>
 <div class="tb-text"><p>只要崩壞能池不空，你免疫高溫環境的影響，你免疫燃燒點數。你造成火焰傷害和燃燒點數的能力在進行檢定時，額外獲得相當於血統等級*2點附加成功。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="掌控火焰"></div>
@@ -162,13 +178,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+6 風度+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="掌控火焰" data-level="A">
+<div class="tb" id="f-1-3" data-trait="掌控火焰" data-level="A">
 <div class="tb-name">掌控火焰<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你免疫火焰傷害。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="掌控火焰"></div>
 
 </div>
-<div class="tb" data-trait="分子加速運動" data-level="A">
+<div class="tb" id="f-1-4" data-trait="分子加速運動" data-level="A">
 <div class="tb-name">分子加速運動</div>
 <div class="tb-text"><p>你造成的所有火焰傷害實際上是對方的分子運動加速，而非真實的火焰傷害，這還視爲你造成的燃燒點數無法通過豁免的方式去消除。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="分子加速運動"></div>

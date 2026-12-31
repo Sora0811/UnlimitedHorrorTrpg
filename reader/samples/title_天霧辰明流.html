@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>天霧辰明流</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>爲傳承500年以上的古流，一般是被統稱爲“介者劍術”。以在戰場上一對多並且以身穿重裝備防具爲前提所設立的流派，其所流傳下來的招式大多都是動作極大的大範圍劍技，與較爲近代的流派相比之下，很明顯的在時代變遷的適應性上較爲不利，但是相較於近代流派的一對一決鬥特化，作爲古流的天霧辰明流招數種類非常多元，除了劍術以外還有槍術、小太刀術、空手組討術、一對多戰鬥術。根據傳統天霧辰明流的學徒必須在完成劍術的修煉後展開其他修行。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">天霧辰明流入門</span>
@@ -138,19 +154,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：星辰力</span><span class="mark tree">技能樹：開啓 D 級天霧辰明流技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰場流派" data-level="D">
+<div class="tb" id="f-1-0" data-trait="戰場流派" data-level="D">
 <div class="tb-name">戰場流派</div>
 <div class="tb-text"><p>天霧辰明流源於那無謂黑白、殊死拼殺的戰場，在瞬息萬變的戰場上，每一分的力量都是活下去的關鍵，在舊力已逝，新力未生的那剎那間，就是大部分人隕落的瞬間，在殘酷的訓練中，你掌握了存留力量以保護自己的關鍵，那便是在進攻時留有三分餘力。你的近戰白刃攻擊檢定永久性承受2DP不可避免的招式減值，但是你進行白刃格擋時，會增加4點招式加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="戰場流派"></div>
 
 </div>
-<div class="tb" data-trait="武器精通" data-level="D">
+<div class="tb" id="f-1-1" data-trait="武器精通" data-level="D">
 <div class="tb-name">武器精通<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>天霧辰明流的招式並不拘泥形式，更不侷限於器械的樣式，無論是刀、劍、槍、戟或是手半劍、是雙手劍、是鐮，都是天霧辰明流的戰鬥夥伴，哪怕是失卻了常用的武器，天霧辰明流的傳人也不會因此失去戰力，因爲即便是路邊拾起的一根木柴，也是殺人的利器。你的白刃技能提升1級，上限爲5級；你在白刃技能上獲得全專業，若你原本便具備全專業，則你白刃技能上專業的專業加值提升爲3DP。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="武器精通"></div>
 
 </div>
-<div class="tb" data-trait="超凡應對" data-level="D">
+<div class="tb" id="f-1-2" data-trait="超凡應對" data-level="D">
 <div class="tb-name">超凡應對</div>
 <div class="tb-text"><p>在戰場上經常出現以一敵多的情況，面對多人的圍攻而手忙腳亂的導致自己的空門大開是很多人殞命的重要原因，只有極快的反應纔可以應對。你無視相當於你傳奇敏捷/點多次攻擊減值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="超凡應對"></div>
@@ -166,19 +182,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 C 級天霧辰明流技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升——戰場流派" data-level="C">
+<div class="tb" id="f-1-3" data-trait="提升——戰場流派" data-level="C">
 <div class="tb-name">提升——戰場流派</div>
 <div class="tb-text"><p>天霧辰明流源於那無謂黑白、殊死拼殺的戰場，在瞬息萬變的戰場上，每一分的力量都是活下去的關鍵，在舊力已逝，新力未生的那剎那間，就是大部分人隕落的瞬間，在殘酷的訓練中，你掌握了存留力量以保護自己的關鍵，那便是在進攻時留有三分餘力。你的近戰白刃攻擊檢定永久性承受2DP不可避免的招式減值，但是你進行白刃格擋時，會增加4點招式加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升——戰場流派"></div>
 
 </div>
-<div class="tb" data-trait="提升雙特性——武器精通" data-level="C">
+<div class="tb" id="f-1-4" data-trait="提升雙特性——武器精通" data-level="C">
 <div class="tb-name">提升雙特性——武器精通<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>天霧辰明流的招式並不拘泥形式，更不侷限於器械的樣式，無論是刀、劍、槍、戟或是手半劍、是雙手劍、是鐮，都是天霧辰明流的戰鬥夥伴，哪怕是失卻了常用的武器，天霧辰明流的傳人也不會因此失去戰力，因爲即便是路邊拾起的一根木柴，也是殺人的利器。你的白刃技能提升1級，上限爲5級；你在白刃技能上獲得全專業，若你原本便具備全專業，則你白刃技能上專業的專業加值提升爲3DP。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升雙特性——武器精通"></div>
 
 </div>
-<div class="tb" data-trait="提升——超凡應對" data-level="C">
+<div class="tb" id="f-1-5" data-trait="提升——超凡應對" data-level="C">
 <div class="tb-name">提升——超凡應對</div>
 <div class="tb-text"><p>在戰場上經常出現以一敵多的情況，面對多人的圍攻而手忙腳亂的導致自己的空門大開是很多人殞命的重要原因，只有極快的反應纔可以應對。你無視相當於你傳奇敏捷/點多次攻擊減值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升——超凡應對"></div>
@@ -194,19 +210,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 B 級天霧辰明流技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升——戰場流派" data-level="B">
+<div class="tb" id="f-1-6" data-trait="提升——戰場流派" data-level="B">
 <div class="tb-name">提升——戰場流派</div>
 <div class="tb-text"><p>天霧辰明流源於那無謂黑白、殊死拼殺的戰場，在瞬息萬變的戰場上，每一分的力量都是活下去的關鍵，在舊力已逝，新力未生的那剎那間，就是大部分人隕落的瞬間，在殘酷的訓練中，你掌握了存留力量以保護自己的關鍵，那便是在進攻時留有三分餘力。你的近戰白刃攻擊檢定永久性承受2DP不可避免的招式減值，但是你進行白刃格擋時，會增加4點招式加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升——戰場流派"></div>
 
 </div>
-<div class="tb" data-trait="提升雙特性——武器精通" data-level="B">
+<div class="tb" id="f-1-7" data-trait="提升雙特性——武器精通" data-level="B">
 <div class="tb-name">提升雙特性——武器精通<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>天霧辰明流的招式並不拘泥形式，更不侷限於器械的樣式，無論是刀、劍、槍、戟或是手半劍、是雙手劍、是鐮，都是天霧辰明流的戰鬥夥伴，哪怕是失卻了常用的武器，天霧辰明流的傳人也不會因此失去戰力，因爲即便是路邊拾起的一根木柴，也是殺人的利器。你的白刃技能提升1級，上限爲5級；你在白刃技能上獲得全專業，若你原本便具備全專業，則你白刃技能上專業的專業加值提升爲3DP。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升雙特性——武器精通"></div>
 
 </div>
-<div class="tb" data-trait="提升——超凡應對" data-level="B">
+<div class="tb" id="f-1-8" data-trait="提升——超凡應對" data-level="B">
 <div class="tb-name">提升——超凡應對</div>
 <div class="tb-text"><p>在戰場上經常出現以一敵多的情況，面對多人的圍攻而手忙腳亂的導致自己的空門大開是很多人殞命的重要原因，只有極快的反應纔可以應對。你無視相當於你傳奇敏捷/點多次攻擊減值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升——超凡應對"></div>
@@ -221,19 +237,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 A 級天霧辰明流技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升——戰場流派" data-level="A">
+<div class="tb" id="f-1-9" data-trait="提升——戰場流派" data-level="A">
 <div class="tb-name">提升——戰場流派</div>
 <div class="tb-text"><p>天霧辰明流源於那無謂黑白、殊死拼殺的戰場，在瞬息萬變的戰場上，每一分的力量都是活下去的關鍵，在舊力已逝，新力未生的那剎那間，就是大部分人隕落的瞬間，在殘酷的訓練中，你掌握了存留力量以保護自己的關鍵，那便是在進攻時留有三分餘力。你的近戰白刃攻擊檢定永久性承受2DP不可避免的招式減值，但是你進行白刃格擋時，會增加4點招式加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升——戰場流派"></div>
 
 </div>
-<div class="tb" data-trait="提升雙特性——武器精通" data-level="A">
+<div class="tb" id="f-1-10" data-trait="提升雙特性——武器精通" data-level="A">
 <div class="tb-name">提升雙特性——武器精通<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>天霧辰明流的招式並不拘泥形式，更不侷限於器械的樣式，無論是刀、劍、槍、戟或是手半劍、是雙手劍、是鐮，都是天霧辰明流的戰鬥夥伴，哪怕是失卻了常用的武器，天霧辰明流的傳人也不會因此失去戰力，因爲即便是路邊拾起的一根木柴，也是殺人的利器。你的白刃技能提升1級，上限爲5級；你在白刃技能上獲得全專業，若你原本便具備全專業，則你白刃技能上專業的專業加值提升爲3DP。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升雙特性——武器精通"></div>
 
 </div>
-<div class="tb" data-trait="提升——超凡應對" data-level="A">
+<div class="tb" id="f-1-11" data-trait="提升——超凡應對" data-level="A">
 <div class="tb-name">提升——超凡應對</div>
 <div class="tb-text"><p>在戰場上經常出現以一敵多的情況，面對多人的圍攻而手忙腳亂的導致自己的空門大開是很多人殞命的重要原因，只有極快的反應纔可以應對。你無視相當於你傳奇敏捷/點多次攻擊減值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升——超凡應對"></div>
@@ -247,32 +263,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>貳蛟龍<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點星辰力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你用劍進行一次橫斬，在敵人閃躲地狼狽行動間再追加一次豎挑……</p><div class="effect"><p>你可以向敵人發動兩次近戰白刃攻擊，本次攻擊獲得8DP招式加值，同時這兩次近戰白刃攻擊視爲同一次攻擊。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>肆祁蜂<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點星辰力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>以電光石火的速度往外繞大圈……</p><div class="effect"><p>你繞着目標以急速飛奔了一圈……你可以宣言此次攻擊是衝鋒攻擊……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>櫃羽穿<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點星辰力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>潛入到對手下方，雙腳反向朝上用力蹬踹。</p><div class="effect"><p>你以敏捷代替力量進行一次近戰肉搏攻擊……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>腑牙躰<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點星辰力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你將身體蜷縮起以匯聚力量，接着一口氣向下劈擊重創敵人。</p><div class="effect"><p>你進行一次近戰白刃攻擊，這次近戰攻擊你必須宣言進行了全力攻擊……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>臥蔓<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>以全力反覆衝撞對方，被稱之爲天霧辰明流組討術原點的古老技能。</p><div class="effect"><p>當你進行近戰攻擊並且成功命中對手時，可以直接對目標發動一次衝撞。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>壬雷<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>特殊</span><span><b>消耗</b>見下</span><span><b>射程</b>見下</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>這是天霧辰明流的獨特戰法，先以右手掌底擊打對手下顎……</p><div class="effect"><p>以一個標準動作消耗1點星辰之力，你以白刃技能代替肉搏技能對一個敵人進行一次近戰肉搏攻擊……</p></div>
@@ -280,27 +296,27 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>九牙太刀<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點星辰力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>以肉眼完全無法看清的速度連續斬擊……</p><div class="effect"><p>你進行一次近戰白刃攻擊，本次攻擊你獲得12DP招式加值……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-7" data-branch="">
 <h4>十毗薊<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點星辰力</span><span><b>射程</b>以自身爲中心</span><span><b>範圍</b>半徑爲敏捷值/米</span><span><b>目標</b>範圍內所有目標</span><span><b>持續</b>立即</span></div>
 <p>你以右手抓住大劍，身體彷佛轉圈那樣砍出軌跡。</p><div class="effect"><p>你進行一次近戰白刃攻擊檢定，對範圍內的所有目標造成相當於你檢定成功數/點範圍嚴重傷害……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-8" data-branch="">
 <h4>刳裏殼<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點星辰力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>刀尖朝下往上揮，然後迅速下劈。</p><div class="effect"><p>你進行一次近戰白刃攻擊，這次攻擊你獲得8DP招式加值……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-9" data-branch="">
 <h4>不和轟<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點星辰力</span><span><b>射程</b>見下</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>跳躍到空中朝下三連踢。</p><div class="effect"><p>你先進行一次跳躍檢定，每有1點成功數，你可以移動1米。……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-10" data-branch="">
 <h4>刳輪祓<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點星辰力</span><span><b>射程</b>見下</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>抓住對手上投再壓向地面，然後從正上方朝下肘擊。</p><div class="effect"><p>當你成功擒抱住一名敵人時，你可以選擇發動這個能力……</p></div>
@@ -308,42 +324,42 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-11" data-branch="">
 <h4>矢汰烏<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>5點星辰力</span><span><b>射程</b>以你爲中心</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>傳奇沉着/輪</span></div>
 <p>此劍術是以自我中心爲畫圓……</p><div class="effect"><p>在效果持續時間內，面對一次針對你的單體攻擊或者將你囊括於內的範圍攻擊……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-12" data-branch="">
 <h4>貳鬼蜂<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點星辰力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>再敏銳的敵人也有露出破綻的剎那……</p><div class="effect"><p>你先發動一次虛招……然後你對目標進行一次近戰白刃攻擊，進行這次攻擊你獲得高速12……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-13" data-branch="">
 <h4>夜紋塵<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點星辰力</span><span><b>射程</b>見下</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你高速奔跑的同時抽轉身體，雙手持劍一閃，全力突進刺進敵人的身軀。</p><div class="effect"><p>你發動一次衝鋒攻擊，這次攻擊你獲得12DP招式加值……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-14" data-branch="">
 <h4>千嘴離<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5點星辰力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>你快速衝刺並揮動大劍，借力扭轉身體，緊接着斬擊敵手。</p><div class="effect"><p>你進行一次移動……然後你對移動路徑上的所有目標進行一次近戰白刃攻擊……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-15" data-branch="">
 <h4>奈落蜘蛛<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點星辰力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>右斜切、左橫、旋轉身體後右刺拳……總計七連擊，全部分毫不差地擊中同一處。</p><div class="effect"><p>你進行多次近戰肉搏攻擊……直到你無法命中或者攻擊了七次爲止，這些攻擊不視爲一次攻擊。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-16" data-branch="">
 <h4>壬卦錘<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點星辰力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>傾注全力的一拳，星脈世代可配合星辰力使用……</p><div class="effect"><p>你以敏捷代替力量，以白刃技能代替肉搏技能進行一次近戰肉搏攻擊……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-17" data-branch="">
 <h4>士茅薙<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>5點星辰力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>無論是什麼樣的戰況，天霧辰明流總能從容面對……</p><div class="effect"><p>當你面對一次針對你的攻擊或者效果，你可以立即啓動本能力……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-18" data-branch="">
 <h4>壬雲蜂<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5點星辰力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>天霧辰明流小太刀術是以無與倫比的迅猛高速發出的完全同時刺擊的三連突刺……</p><div class="effect"><p>你對目標進行四次近戰白刃攻擊，這四次白刃攻擊不視爲同一次攻擊。</p></div>
@@ -351,12 +367,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-19" data-branch="">
 <h4>逆羅剎<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>7點星辰力</span><span><b>射程</b>見下</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>天霧辰明流奧傳劍術，自由引誘多名對手的攻擊……</p><div class="effect"><p>面對一次針對你的攻擊或者效果，你以近戰白刃攻擊檢定與其此次檢定進行一次對抗……</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-20" data-branch="">
 <h4>九牙錘<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7點星辰力</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>將對手的雙手雙腳折斷……正所謂「貫穿五臟毀盡四肢」。</p><div class="effect"><p>你以敏捷代替力量並且以白刃技能代替肉搏技能進行一次近戰肉搏攻擊……</p></div>

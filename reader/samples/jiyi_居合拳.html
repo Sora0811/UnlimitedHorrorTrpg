@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>居合拳</h1>
@@ -135,28 +151,28 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-0" data-branch="">
 <h4>居合拳<span class="price">2000</span></h4>
 <div class="effect"><p>啓動時，使用天生武器的攻擊數值，但並不提升拳頭本身的傷害，在攻擊時提供 +2 招式加值及忽略對方 2 點來自基本防禦或格擋的防禦，並獲得 1 個攻擊上的自動成功，每次攻擊消耗 1 點能量。</p></div>
 </article>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-1" data-branch="">
 <h4>居合拳<span class="price">4000</span></h4>
 <div class="effect"><p>啓動時，使用天生武器的攻擊數值，並不提升拳頭本身的傷害，攻擊範圍擴展到 10 米，在攻擊時提供 +4 招式加值及忽略對方 4 點來自基本防禦或格擋的防禦，獲得 3 點破甲，並獲得 2 個攻擊上的自動成功，每次攻擊消耗 1 點能量。</p></div>
 </article>
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-2" data-branch="">
 <h4>居合拳<span class="price">8000</span></h4>
 <div class="effect"><p>啓動時，使用天生武器的攻擊數值，但並不提升拳頭本身的傷害，攻擊範圍擴展到 20 米，在攻擊時提供 +6 招式加值及忽略對方 6 點來自基本防禦或格擋的防禦，破甲提高到 6 點，並獲得 4 個攻擊上的自動成功，每次攻擊消耗 1 點能量。</p></div>
 </article>
 </div>
 <div class="skill-lv">AA</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-3" data-branch="">
 <h4>豪殺居合拳<span class="price">aa+12000</span></h4>
 <p>居合拳的強化版，豪殺居合拳，利用鹹卦法將氣及魔力結合，再全力打出威力更強的居合拳，在空中形成一道直徑 1 米的圓柱形拳勁攻擊敵人，威力極大</p><div class="effect"><p>此拳一出，絕大威力使得敵人無從抵禦，攻擊範圍 30 米，使用天生武器的攻擊數值，在攻擊時提供 +10 招式加值及忽略對方 6 點來自基本防禦或格擋的防禦， 6 破甲，無視 3 點 dr ，並獲得 10 個攻擊上的自動成功，每一擊消耗能量爲 10 （魔力和內力的消耗可以自由分配）。</p></div>
 </article>

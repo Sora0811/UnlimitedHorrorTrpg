@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>現代魔法</h1>
@@ -133,7 +149,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>現代魔法<span class="price">D+1000</span></h4>
 </article>
 </div>
@@ -146,7 +162,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-0" data-branch="">
 <h4>矢量箭<span class="price">D+800</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>見說明</span><span><b>射程</b>10 米 / 每點智力</span><span><b>範圍</b>數個目標（投射類法術，見說明）</span><span><b>持續</b>即時</span><span><b>專業</b>咒法</span><span><b>成分</b>動作</span><span><b>對抗</b>無</span></div>
 <p>這是一個樸素而又極具殺傷力的法術，魔法能量化成一根帶箭頭的直線或者折線向目標飛射而去。</p><p>你支付 2 點魔力製造出一根矢量箭向一個目標進行遠程攻擊，造成嚴重穿刺傷害，並且這是能量傷害，丟理科 + 智力，如果你額外支付 2 點魔力，你可以重擲所有失敗的 DP 。</p><p>這個法術的傷害上限爲你的施法主屬性+主要技能</p><p>增幅：只要你擁有一個 B 級以上的法術等級，在製造矢量箭的時候額外支付 2 點魔力，攻擊判定 DP 上增加你的“神祕學”技能。</p><p>增幅：每有一個在 C 以上的法術等級，你就可以多製造一根矢量箭，你可以爲新的矢量箭指定新的目標。</p>
@@ -155,7 +171,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-1" data-branch="">
 <h4>線性規劃<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>4 點 + 增幅</span><span><b>射程</b>10 米 / 每點智力</span><span><b>範圍</b>10 米 *10 米</span><span><b>持續</b>即時</span><span><b>專業</b>咒法</span><span><b>成分</b>動作</span><span><b>對抗</b>見說明</span></div>
 <p>作爲矢量箭的擴充版本，你發射出大量矢量箭掃射一個空間。</p><p>你丟理科 + 智力，造成等同於成功數的嚴重穿刺傷害，該傷害是能量傷害，對方可以丟敏捷 + 平衡來抵消等於成功數的傷害。特別的，如果你額外支付 4 點魔力，重擲所有失敗的 DP 。</p><p>這個法術的傷害上限爲你的施法主屬性+主要技能。</p><p>增幅：如果你擁有至少一個 B 級以上的法術等級，額外支付 3 點魔力，在決定傷害的時候 DP+ 你的敏捷。</p>
@@ -164,7 +180,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">CC</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-2" data-branch="">
 <h4>方向向量<span class="price">CC+1000</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>3 點 + 見說明</span><span><b>射程</b>10 米 / 每點智力</span><span><b>範圍</b>1*1 米</span><span><b>持續</b>1 分鐘 / 每點智力（解消）</span><span><b>專業</b>咒法</span><span><b>成分</b>動作、語言</span><span><b>對抗</b>無</span></div>
 <p>你在一個支持面上畫上了一個箭頭符號，於是從上方飛過的所有物體都飛向箭頭所指的方向。</p><p>這個法術可以將所有飛過箭頭上方且具有平行於箭頭所在支持面的速度的非神兵物體的速度方向改爲箭頭所指方向。因此，所有有實體的非神兵遠程攻擊（包括但不限於：箭、子彈、飛刀）均被改變方向，如果發出者自願，能量攻擊也能改變方向。但是，若該次攻擊的發出者不願意進行這樣的改變，他可以與你進行堅毅 + 沉着對抗，如果勝出，這次攻擊可以正常進行。</p><p>被改變方向的遠程攻擊需要重新對這個法術所指向的目標（如果有）作攻擊鑑定（即使新目標是發出攻擊者自己也照常處理）。</p><p>你在施放這個法術的時候可以指定某個生物爲方向，但是如果該生物移動，箭頭仍然指向一開始的方向而不會隨生物的移動而變化。如果某些射擊攻擊不穿過該法術區域的對邊，則它不受到影響。（具體情況由 ST 決定是否起效）。</p><p>如果一個生物在移動的同時踏上該箭頭，則他按照箭頭的方向移動等於他該次移動總長一半（小數點捨去）的距離，然後移動停止（如果該生物非自願，他可以和你對抗堅毅 + 沉着，勝出則不受影響）。</p><p>增幅：如果你額外支付 2 點魔力，你可以以一個自由動作在對方行動的同時施放該法術。</p><p>增幅：如果你額外支付 2 點魔力，你可以以使被該法術影響的遠程攻擊增加 4DP 、 4 傷害上限，被該法術影響的移動中的生物推離距離 *3 。</p>
@@ -173,7 +189,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-3" data-branch="">
 <h4>橢圓焦點<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>6 點魔力 + 增幅</span><span><b>射程</b>20 米 / 每點智力</span><span><b>範圍</b>一個目標</span><span><b>持續</b>1 分鐘 / 每點智力</span><span><b>專業</b>咒法</span><span><b>成分</b>動作、語言</span><span><b>對抗</b>無</span></div>
 <p>通過精確的計算，你製造了一個只對你的遠程攻擊起效的方向向量橢圓。你站在這個橢圓的焦點上，向橢圓邊界發射的一切都向着站在另一個焦點的對方飛射而去。</p><p>你可以重擲一次你的每一個對目標的遠程攻擊擲骰，你必須接受後一次的結果，即使它比先前那個還要糟糕。</p><p>這個橢圓會根據你和目標的位置變化而變化，始終保證你和目標分別站在橢圓的兩個焦點上。</p><p>如果你使用 [ 貫穿 ] 武器攻擊目標，如果成功貫穿，除非你通過 DC= 你的智力 的堅毅 + 沉着鑑定，則你成爲下一個目標。</p><p>增幅：如果你在遠程攻擊時額外支付 1 點魔力，你這次攻擊得到 2 個自動成功</p><p>增幅：如果你在遠程攻擊時額外使用 1 點意志，你可以多重擲一次。</p>

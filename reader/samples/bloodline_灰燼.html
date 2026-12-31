@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>灰燼</h1>
@@ -130,32 +146,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>無火的餘灰是靈魂的容器。</p><p>沒有名字，甚至無法成爲柴薪，被詛咒的不死人。</p><p>但是，正是如此。</p><p>灰燼纔會追求餘火吧。</p><p>這裏的灰燼，是當一切終結之後，做出了自己的選擇，然後從永恆的命運，無盡的輪迴中脫離。</p><p>他得到了自由。</p><p>灰燼是一個人類血統。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：一無所有之人</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 4 點屬性自由分配，最高項不超過 2 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="已逝之憶" data-level="D">
+<div class="tb" id="f-1-0" data-trait="已逝之憶" data-level="D">
 <div class="tb-name">已逝之憶<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以在神祕學、白刃、肉搏技能中選擇一項並使其提升 1 級，最高提升至 5 級。此外，你可以忽略等同於你血統等級 *1 點影響心靈的不良狀態點數。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="已逝之憶"></div>
 
 </div>
-<div class="tb" data-trait="過去之影" data-level="D">
+<div class="tb" id="f-1-1" data-trait="過去之影" data-level="D">
 <div class="tb-name">過去之影<span class="rank">負特性</span></div>
 <div class="tb-text"><p>你的膝蓋因爲某些原因僵硬如鐵，這表現爲你在運動（攀爬）、運動（跳躍）與運動（游泳）相關檢定上承受 3DP 內在減值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="過去之影"></div>
 
 </div>
-<div class="tb" data-trait="魂" data-level="D">
+<div class="tb" id="f-1-2" data-trait="魂" data-level="D">
 <div class="tb-name">魂<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你可以花費 1 分鐘吸取敏感範圍內所有死亡未超過七天的單位的靈魂，之後獲得等同於其最高支線等級（ D1C2B3A4S5 ，雙支線算作單支線）的“魂”，若目標也擁有“魂”或儲存靈魂的能力（如灰燼血統，魔鬼血統，具體可由 ST 裁定，被你以此方式吸走“魂”的單位在復活後視作失去其儲存的所有靈魂。），則其擁有的靈魂也會根據這些靈魂對應的主人的最高支線等級折算後計入你所擁有的“魂”中。</p><p>你只能從最高支線等級等於或高於你血統等級的單位身上吸取到“魂”，你最多隻能夠儲存血統等級 *10 枚“魂”。</p><p>任何擁有不低於你血統等級的偵測能力的聖職者（如聖武士、聖騎士等，具體可由 ST 裁定）都會看到你身體內容納的無意識靈魂碎片，但他們同時也會意識到這些靈魂只是單純的魂而已，並不是什麼邪惡的獻祭儀式，但他們仍可能對你產生好奇。</p><p>特殊的，如果你敏感範圍內已死的單位因任何原因被其他人掠去了靈魂（如魔鬼或是灰燼血統的能力，具體由 ST 裁定），則你無法從該單位身上吸取到靈魂。</p><p>在現在這個等級，你可以花費 1 個自由動作並支付 1 點“魂”或 1 點意志力進入“薪王”狀態，之後選擇你其中一項生理屬性，使其獲得等同於你血統等級的增強加值，持續 1 輪。你可以每輪以一個自由動作支付 1 點“魂”或 1 點意志力以維持“薪王”狀態。</p><p>特殊的，在背景允許的情況下， ST 可以允許 PC 透過與魔鬼或是強大的存在進行交易以獲得“魂”。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="魂"></div>
 
 </div>
-<div class="tb" data-trait="屬性自由分配" data-level="D">
+<div class="tb" id="f-1-3" data-trait="屬性自由分配" data-level="D">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>共 4 點屬性自由分配，最高項不超過 2 。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="屬性自由分配"></div>
@@ -171,13 +187,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 8 點屬性自由分配，最高項不超過 3 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 魂" data-level="C">
+<div class="tb" id="f-1-4" data-trait="提升 - 魂" data-level="C">
 <div class="tb-name">提升 - 魂</div>
 <div class="tb-text"><p>在現在這個等級，當你進入“薪王”狀態時，你可以再選擇任意一項屬性，使其獲得等同於你血統等級的增強加值，該增強加值與本血統 D 級特性提供的增強加值不疊加計算。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升 - 魂"></div>
 
 </div>
-<div class="tb" data-trait="屬性自由分配" data-level="C">
+<div class="tb" id="f-1-5" data-trait="屬性自由分配" data-level="C">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>共 8 點屬性自由分配，最高項不超過 3 。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="屬性自由分配"></div>
@@ -193,25 +209,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 8 點屬性自由分配，最高項不超過 4 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="記憶覺醒" data-level="B">
+<div class="tb" id="f-1-6" data-trait="記憶覺醒" data-level="B">
 <div class="tb-name">記憶覺醒</div>
 <div class="tb-text"><p>你免疫 B 級以下影響心靈的效果。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="記憶覺醒"></div>
 
 </div>
-<div class="tb" data-trait="盾擋反衝" data-level="B">
+<div class="tb" id="f-1-7" data-trait="盾擋反衝" data-level="B">
 <div class="tb-name">盾擋反衝</div>
 <div class="tb-text"><p>當你持用盾牌且受到針對你的近戰攻擊時，若對方位於你觸及範圍內，你可以花費一個反射動作並支付 3 點意志力，之後對對方進行一次近戰白刃攻擊，這次攻擊不造成傷害，而是改爲使對方在其這次針對你的近戰攻擊中承受等同於你該次攻擊成功數的招式減值，若你造成的減值高於目標的沉着值 + 傳奇沉着 *2 點，則目標會陷入措手不及，這是一個 B 級措手不及效果，持續 1 回合。若對方這次攻擊的 DP 數因此降至 0 ，則對方這次攻擊視作失手，並且你可以立刻對對方進行一次近戰白刃攻擊，但該次攻擊不可攀附任何招式或技能。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="盾擋反衝"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 魂" data-level="B">
+<div class="tb" id="f-1-8" data-trait="提升 - 魂" data-level="B">
 <div class="tb-name">提升 - 魂</div>
 <div class="tb-text"><p>在現在這個等級，當你進入“薪王”狀態時，你還會獲得等同於自身傳奇決心一半（最少爲 1 ）的 DR/- 與全能量抗力。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升 - 魂"></div>
 
 </div>
-<div class="tb" data-trait="屬性自由分配" data-level="B">
+<div class="tb" id="f-1-9" data-trait="屬性自由分配" data-level="B">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>共 8 點屬性自由分配，最高項不超過 4 。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="屬性自由分配"></div>
@@ -227,19 +243,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 12 點屬性自由分配，最高項不超過 6 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="鋼鐵靈魂" data-level="A">
+<div class="tb" id="f-1-10" data-trait="鋼鐵靈魂" data-level="A">
 <div class="tb-name">鋼鐵靈魂<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你位於“薪王”狀態下時，僅針對在各大神話體系中出現過的生物及幻想種（如奇美拉，冰霜巨人，邪龍法夫納，美杜莎甚至是太上老君等，具體可由 ST 裁定），其所有免疫能力對你而言降低一級（即免疫火焰傷害降低至免疫 A 級以下的火焰傷害，免疫 S 級以下的影響心靈效果降低至僅免疫 A 級以下等，若無對抗等級的免疫能力則不受影響，具體由 ST 裁定）。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="鋼鐵靈魂"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 魂" data-level="A">
+<div class="tb" id="f-1-11" data-trait="提升 - 魂" data-level="A">
 <div class="tb-name">提升 - 魂</div>
 <div class="tb-text"><p>在現在這個等級，當你進入“薪王”狀態時，你還可以在攻擊檢定與防禦上獲得等同於自身決心值的一半的內在加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升 - 魂"></div>
 
 </div>
-<div class="tb" data-trait="屬性自由分配" data-level="A">
+<div class="tb" id="f-1-12" data-trait="屬性自由分配" data-level="A">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>共 12 點屬性自由分配，最高項不超過 6 。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="屬性自由分配"></div>
@@ -255,19 +271,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：共 24 點屬性自由分配，最高項不超過 8 。</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="堅定意志" data-level="S">
+<div class="tb" id="f-1-13" data-trait="堅定意志" data-level="S">
 <div class="tb-name">堅定意志<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每部影片一次，當你生命槽被惡性傷害填滿時，你可以立刻消耗所有的“魂”，之後將意志力上限作爲“第二生命槽”，“第二生命槽”與正常生命槽完全相同，你身上所有關鍵抵抗屬性包含生理系屬性的不良狀態點數與不良狀態全部清除，你免疫 S 級以下的即死效果和關鍵抵抗屬性包含生理系屬性的不良狀態點數與不良狀態，你自動進入“薪王”狀態並且無須支付“魂”或意志力維持來維持“薪王”狀態，持續一個場景。</p><p>當持續時間結束或是“第二生命槽”也被惡性傷害填滿後，你失去“第二生命槽”，同時正常的生命槽改爲被惡性傷害填滿。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="堅定意志"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 魂" data-level="S">
+<div class="tb" id="f-1-14" data-trait="提升 - 魂" data-level="S">
 <div class="tb-name">提升 - 魂</div>
 <div class="tb-text"><p>在現在這個等級，當你進入“薪王”狀態時，你可以將意志值計入生命值上限中（包括“第二生命槽”），這會爲你帶來等額的完好生命值，當你脫離“薪王”狀態時你也會直接失去等額的完好生命值。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="提升 - 魂"></div>
 
 </div>
-<div class="tb" data-trait="屬性自由分配" data-level="S">
+<div class="tb" id="f-1-15" data-trait="屬性自由分配" data-level="S">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>共 24 點屬性自由分配，最高項不超過 8 。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="屬性自由分配"></div>

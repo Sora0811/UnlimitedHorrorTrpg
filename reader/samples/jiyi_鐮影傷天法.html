@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>鐮影傷天法</h1>
 <div class="summary"><p>專門爲了配合哀魔法則而誕生的招式。值得一提的是大魔女工匠可蜜卡・瑪亞・迪捷尼路並非極道強者，本身性格也並非嗜殺。爲何這套殺傷性極大，被評爲“有傷天和”的武技會出現在她手上，一直是海藍星曆史中的不解之謎。惟有哀魔法則的持有者才能學習這套武技，而且，這套武技也只能搭配哀魔法則的特殊構造來使用，在以其他巨鐮施展鐮影傷天法時，武器本身的傷害無法計入 DP ，並且需要額外承受等於武器體積的減值。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s1">應用技</a> <a href="#s2">規則</a></nav>
-<section id="s0" id="sec-2335514687248284694" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7301900002882504022" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">500</span>
@@ -160,21 +176,21 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">應用技</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="應用技">
+<article class="skill" id="k-1-0" data-branch="應用技">
 <h4>消逝於黑夜<span class="price">D+1500</span></h4>
 <p>購買 C 級鐮影傷天法後纔可學習的技能。以獨特的運勁方法，高速揮舞巨鐮形成範圍的音波攻擊。魔音穿腦，甚至能破壞人的五感和平衡系統。</p><div class="effect"><p>使用時，花費 5 點能量，進行一次 [ 敏捷 + 白刃 + 武器 ] 的攻擊判定，每個成功數能對 1 米 / 成功數半徑範圍內的所有生物造成一點音波衝擊傷害。若傷害超過體積或體魄中低者的兩倍，則每超過一點都會使其生理系行動 -1DP 。若傷害超過體積 + 體魄，則其下一輪失去一個動作（標準或移動，由其選擇），若超過 [ 體積和體魄中低者 X2+ 高者 ] ，則失去下一回合。消逝於黑夜造成的效果可以消耗 C 級以上能量來抵抗，受影響者骰（ DP= 消耗能量數），每個成功可以恢復 1 點 DP 。</p></div>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="應用技">
+<article class="skill" id="k-1-1" data-branch="應用技">
 <h4>舞動於白晝<span class="price">C+2000</span></h4>
 <p>購買 B 級鐮影傷天法後纔可學習的技能。以獨特的運勁方法，虛構出無數道鐮影在鐮刃之前，用以迷惑對手的招式。</p><div class="effect"><p>使用時，額外花費 5 點能量，進行一次風度 + 白刃判定，每個成功數，可以令你在防禦上獲得一個自動成功，或在攻擊時減少對方一個防禦上的自動成功。</p></div>
 </article>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="應用技">
+<article class="skill" id="k-1-2" data-branch="應用技">
 <h4>迴歸於原初<span class="price">B+3000</span></h4>
 <p>購買 A 級鐮影傷天法後纔可學習的技能。直接斬殺目標的“存在”，將對方直接送回生命的原初。</p><div class="effect"><p>使用時，額外花費 10 點能量和 1 點意志，你的攻擊穿越時間和空間的桎梏，直接傷害到對方存在的根本。這次攻擊，在扣除對方所有防禦手段之後，剩餘的 DP 全部自動取 10 ，但無法獲得加骰。</p></div>
 </article>

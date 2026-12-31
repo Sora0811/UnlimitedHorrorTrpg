@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>哈利波特</h1>
@@ -133,73 +149,73 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>泡頭咒（ bubble-head ）<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>1 點魔力（戲法）</span><span><b>範圍</b>自身或自願的對象</span><span><b>持續</b>10 分鐘 / 每成功數</span><span><b>專業</b>召喚</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>――</span></div>
 <p>召喚一個氣泡包住受術者的頭，並在泡內提供新鮮空氣。</p><p>氣泡的 HP 只有 1 ，被尖銳的東西碰觸會馬上破裂。</p>
 <p class="snote">專有：――</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-1" data-branch="">
 <h4>快樂咒（ CheeringCharm ）<span class="price">D+505</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>1 點魔力（戲法）</span><span><b>範圍</b>自身或自願的對象</span><span><b>持續</b>立刻</span><span><b>專業</b>惑控</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>――</span></div>
 <p>讓人放鬆心情，變得高興一些，但是不會失去常態。</p><p>如果那個人處在負面的情緒或狀態中，</p><p>那麼這個法術在對抗上能爲他帶來 +2 的加值。</p>
 <p class="snote">專有：――</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-2" data-branch="">
 <h4>阿拉霍洞開（ Alohomora ）<span class="price">D+505</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>三分之一點魔力</span><span><b>範圍</b>一個鎖</span><span><b>持續</b>――</span><span><b>專業</b>變化</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>――</span></div>
 <p>你可以用它來打開簡單的鎖而不發出聲音。</p><p>做一個施法檢定，能減少開鎖的 DC 1 。</p><p>但每個鎖的最終開鎖 DC 均由 DM 決定並不需要告訴 PC 。</p>
 <p class="snote">專有：――</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-3" data-branch="">
 <h4>飛鳥羣羣（ Avis ）<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>1 點魔力</span><span><b>範圍</b>自身</span><span><b>持續</b>1 分鐘 / 每成功數</span><span><b>專業</b>變化</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>――</span></div>
 <p>用魔法召喚一羣小小的、嘰嘰喳喳的鳥，自顧自的亂飛。</p><p>鳥兒不會聽從你的差遣，時間到了以後就會消失。</p>
 <p class="snote">專有：――</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-4" data-branch="">
 <h4>清理一新<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>1 點魔力</span><span><b>範圍</b>一個目標 /1 米每成功數</span><span><b>持續</b>立刻</span><span><b>專業</b>變化</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>――</span></div>
 <p>能讓一塊髒乎乎的地方變得乾淨起來。</p><p>一般來說，可以用來去除物體表面的污物等。</p>
 <p class="snote">專有：――</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-5" data-branch="">
 <h4>飛來咒（ Accio ）<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>1 點魔力</span><span><b>範圍</b>50 米</span><span><b>持續</b>立刻或飛來的時間</span><span><b>專業</b>變化</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>敏捷 + 力量</span></div>
 <p>當你知道某樣物品的大致方位（最好能看到）以及適當的定義之後，</p><p>你可以用“ XX 飛來”這個咒語來召喚它。</p><p>召喚物品等同於一個飛行效果，物品會被暫時附魔並且以最短的路程飛向你。</p><p>所以物體不能是被牢固固定的，並且也要有可以飛向你的路徑。</p><p>（比如你無法從一間鋼筋水泥的密室裏召喚出一把鑰匙）</p><p>具體召喚的 DC</p><p>離你 10 米以上每 10 米使 DC+2</p><p>輕巧的小物體（羽毛或者紙張） -5</p><p>較小的物體（如書本或者彈珠） -3</p><p>較大的物體（如一個杯子或者一個鍵盤） -2</p><p>沉重的物體 +5 乃至更高</p><p>你自己的物體 -3</p><p>別人的物體 +5</p><p>你沒見過的物體 +5</p><p>付出額外魔力 每一點魔力能使 DC-1 ，範圍 +10 米</p><p>給出明確的定義（如“哈利的掃帚”） -1</p>
 <p class="snote">專有：――</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-6" data-branch="">
 <h4>燃燭咒（ Candlemagic ）<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>1 魔力</span><span><b>範圍</b>1/ 施術者的神祕根蠟燭</span><span><b>持續</b>1 天 / 每成功數</span><span><b>專業</b>變化</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>――</span></div>
 <p>這個戲法每次能點燃最多你的神祕等級數量的蠟燭。</p><p>並讓它們飄在空中。同時也會延長蠟燭的燃燒時間。</p><p>在魔法界，通常它被用來製作等同於電燈的長期照明。</p><p>（如霍格沃茨的宴會大廳）</p><p>當然，用它來嚇唬不懂魔法的麻瓜也是很有趣的。</p>
 <p class="snote">專有：――</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-7" data-branch="">
 <h4>召喚咒（ Conjureditems ）<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>2 點魔力</span><span><b>範圍</b>自身</span><span><b>持續</b>10 分鐘 / 每成功數</span><span><b>專業</b>變化</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>――</span></div>
 <p>憑空召喚出一些日用品或者常見的人造物品。</p><p>被召喚物必須是這個世界普遍而通用的物品，</p><p>材質，價格等等都以最普通的來算。</p><p>該法術的實際作用是從“這個世界某個不起眼的角落”</p><p>暫時的“借來”某樣東西，時間到了以後歸還。</p><p>特殊：你可以投入魔力來增幅這個法術，每多付出 2 魔力，</p><p>可以在材質 / 製作 / 數量 / 類型上獲得 +1 加值。</p>
 <p class="snote">專有：――</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-8" data-branch="">
 <h4>熄滅咒（ ExtinguishingSpell ）<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>1 點魔力</span><span><b>範圍</b>5 米內</span><span><b>持續</b>立刻</span><span><b>專業</b>變化</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>――</span></div>
 <p>你可以用這個咒語讓範圍爲你的智力值 X1 米半徑的火焰的非魔法火焰熄滅。</p>
 <p class="snote">專有：――</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-9" data-branch="">
 <h4>輕如鴻毛（ Feather-light ）<span class="price">D+100</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>1 點魔力</span><span><b>範圍</b>自身</span><span><b>持續</b>10 分鐘 / 每成功數</span><span><b>專業</b>變化</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>――</span></div>
 <p>讓自己變得很輕。可以用在各種方面。不會受到墜落傷害。</p>
 <p class="snote">專有：――</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-10" data-branch="">
 <h4>修復如初（ Reparo ）<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>1 點魔力</span><span><b>範圍</b>一個目標</span><span><b>持續</b>立刻</span><span><b>專業</b>變化</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>――</span></div>
 <p>這個咒語可以修復一個體積爲 1 以下的物品，使它回到剛剛被造好時的樣子。</p><p>但消耗的能量不會補充。</p><p>對大物體無效，對魔法物體無效。</p>
 <p class="snote">專有：――</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-11" data-branch="">
 <h4>無聲無息（ Sliencio ）<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>1 點魔力</span><span><b>範圍</b>自己</span><span><b>持續</b>10 分鐘 / 每成功數</span><span><b>專業</b>變化</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>――</span></div>
 <p>在自己身邊大概半米的地方展開一個微型的隔音結界。</p><p>能有效的阻止較小的聲音（腳步聲，低聲說話等）</p><p>對方聆聽檢定 +2DC 。</p><p>但是對較大的聲音無效（如開槍之類的）</p>
@@ -208,25 +224,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-12" data-branch="">
 <h4>麻瓜驅逐咒（ Muggle-Repelling Charm ）<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>5 點魔力</span><span><b>範圍</b>一個目標 /50 米每成功數</span><span><b>持續</b>1 分鐘 / 每成功數</span><span><b>專業</b>變化</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>沉着 + 堅毅</span></div>
 <p>能讓一片區域中沒有超自然力量的人們“想起什麼”而離開。</p><p>不過只限於心情自然放鬆的普通生物。心情急迫的想通過此地，</p><p>或者有堅定信念的普通人可以在對抗中得到 2-14 不等的加值 .</p>
 <p class="snote">專有：――</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-13" data-branch="">
 <h4>金絲雀變形咒（ Canarytransfigurationhex ）<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>3 點魔力</span><span><b>範圍</b>自身</span><span><b>持續</b>1 分鐘 / 每成功數</span><span><b>專業</b>魔法</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>體質 + 決心</span></div>
 <p>施展一個咒語，使受術者變成一隻金絲雀，過一會兒就恢復。</p><p>受術者投體質 + 決心對抗，失敗則變成金絲雀。</p><p>變成金絲雀的人依舊擁有本體的 HP ，一切防禦和特殊防禦。</p><p>持續時間 1 分鐘 / 每成功數。</p><p>可以施放在一個食物上面，當一個人喫下食物時被觸發。</p>
 <p class="snote">專有：――</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-14" data-branch="">
 <h4>除你武器（ Expelliarmus ）<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>3 點魔力</span><span><b>範圍</b>自身</span><span><b>持續</b>立刻</span><span><b>專業</b>變化</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>沉着 + 敏捷</span></div>
 <p>使用此咒語，做出射線攻擊攻擊對手的武器。</p><p>（視爲部位攻擊並承受相應的減值。對天生武器和固定武器無效）</p><p>如果在對抗中勝出，則對方的武器飛離手上，落到一邊。</p>
 <p class="snote">專有：――</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-15" data-branch="">
 <h4>魔法鐐銬（ Chains,magical ）<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>3 點魔力</span><span><b>範圍</b>一個離你 60 米內的人（射線）</span><span><b>持續</b>1 分鐘 / 每成功數</span><span><b>專業</b>變化</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>敏捷 + 沉着</span></div>
 <p>你可以用魔杖變出一條鐐銬 / 繩子來綁住別人。</p><p>鐐銬的硬度和 HP 均等於你的神祕技能，但上限 5.</p><p>特殊：你可以投入魔力來增幅這個法術，每 2 魔力使上限 +1.</p>
@@ -235,7 +251,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-16" data-branch="">
 <h4>終結咒（ Finite ）<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>8 點魔力</span><span><b>範圍</b>特殊</span><span><b>持續</b>立即</span><span><b>專業</b>變化</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>施法</span></div>
 <p>終結咒是一種強大的法術，可以解除各種法術所創造的效果，</p><p>也可以打斷 / 消除正在持續的魔法效果，和解除程度較輕的附魔。</p><p>此法術一般有以下幾種使用方法：</p><p>1 ：針對目標：你對一個 10 米 / 感知之內的目標施展此法術，針對目標身上的每一個上述效果，對方施展者與你進行施展對抗（若對方不需要施展判定，則投意志），若效果不是魔法，則你受到－ 3 的減值。對方效果的等級每比 B 高一級，你再受－ 3 的減值。若你勝出，你解除此效果。你無法解除持續時間爲“立即”的法術。你可以指定一個持續中的範圍效果爲目標。</p><p>2 ：針對法術：你可以以準備動作來施展解除魔法，若你如此做，你可以指定一個正在施展中的上述能力，與其進行上述對抗，並受到如上的減值。若你勝出，你強迫對方終止法術，對方所使用的能量和材料被浪費。若某能力施展時間爲 1 輪或更長，你可以在其施展過程中解除，而不需要準備動作。</p><p>增幅：你每消耗 1 意志，就可以抵消 2 點減值。</p><p>特殊：在嘗試解除某些如心靈異能，精神力之類的“非常規法術”，</p><p>或者原理特別奇異的法術時可能會有額外的減值，具體由 DM 決定</p>
@@ -244,7 +260,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">AA</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-17" data-branch="">
 <h4>阿瓦達索命（ Avada Kedavra ）<span class="price">AA+18000</span></h4>
 <div class="smeta"><span><b>動作</b>一個標準動作</span><span><b>消耗</b>13 點魔力</span><span><b>範圍</b>一個目標</span><span><b>持續</b>立即</span><span><b>專業</b>詛咒 , 死靈</span><span><b>成分</b>語言，姿勢，魔杖</span><span><b>對抗</b>耐力 + 決心</span></div>
 <p>( 無法在學校中學到 )</p><p>這是哈利波特世界中最可怕的法術。</p><p>揮動魔杖，做出一個射線攻擊。</p><p>（敏捷 + 神祕 + 法術等級 + 其它， D1S9 ，本法術 8 ）</p><p>被命中者以耐力 + 決心對抗施術者的智力 + 神祕。</p><p>當對抗結果低於 6 時，立刻填滿受術者的嚴重傷害槽。</p><p>低於 11 時，立刻填滿受術者的惡性傷害槽。 （所有傷害減免，傷害吸收均不起作用）</p><p>低於 13 時，受術者立刻死亡。 （某些特殊情形可由 DM 判定）</p><p>特殊：這個法術是設計用來對付人類的。</p><p>擁有超自然血統的生物，在對抗時擁有額外的加值（ D1S9 ）</p><p>如果受術者身邊有一個生物（一般來說，是愛着受術者的人），出於本心願意爲他付出自己的一切。</p><p>那麼她可以用自己的愛與生命替受術者擋下這次攻擊。</p><p>這個生物的靈魂與血脈將融入受術者，爲他帶來此後對這個法術的免疫。</p><p>同時施術者受到法術的反噬，惡性傷害槽將被填滿三分之二（向上取整）</p><p>另：擋下咒語的必須是純潔而善良的愛，脅迫，操控或者欺騙所帶來的愛都不能起效。</p><p>特殊：這個法術是如此的可怕和臭名昭著，以至於對它有所瞭解的人都會傾盡全力的對抗它。</p><p>當受術者的敏捷大於等於 5 且聽說過這個法術時，他可以支付 3 意志點，</p><p>花費自己下一個回合的標準動作，在原地立刻做一個反擊來對抗這個法術。</p><p>擁有魔杖和槍支等遠程攻擊方式，且攻擊中帶有超自然元素的，</p><p>可以用這次攻擊來和這個法術“對沖” .( 其他超自然遠程攻擊手段也可，但不能是無形的精神力之類的 )</p><p>用自己的攻擊檢定和對方的施法檢定對抗，</p><p>若勝出，施術者再投 D3 ， 2,3 時法術被打飛， 1 時法術能量暴走反噬自己，反噬效果如上文。</p>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>腦內限制解除</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>人體的潛力，遠比你想象中的大很多。</p><p>人類就算認爲已經使出全力，但通常都不是「真正的全力」。</p><p>筋肉會自然做出保留，讓人類將比原本還要大幅縮小的力量當成「全力」。</p><p>腦部之所以保留全力，是爲了要保護自身的關節與筋肉。界限這個詞就如同字面上的意義是界限，要是給予過大的負荷，筋肉與骨頭就只有毀壞一途。</p><p>然而，如果有一天大腦無法控制筋肉的力量了，那麼人又會變成怎麼樣呢？</p><p>如果肉體最終沒有自毀的話，那麼就會走上另一條進化的道路。</p><p>雖然體內的肌肉纖維想要不斷變粗，但不斷被逼迫到極限的肉體卻不給細胞那樣的時間。</p><p>然後，不知是必然還是奇蹟，細胞選擇了另一條路。肌肉纖維放棄變得比現在更粗，選擇維持在那般纖細下變得更強韌。最低限度的再生。爲了變得更強韌，就連關節與骨頭也配合這種進化而改變了成長方式。骨頭變得像鐵一般堅硬，關節在不斷脫臼中――超越了習慣性而進化得更爲強韌。</p></div>
 </header>
 <nav class="toc"><a href="#s0">一次性</a></nav>
-<section id="s0" id="sec-3179637679265827564" class="block"><h2>一次性</h2><div class="levels">
+<section id="s0" id="sec-5773838565387313804" class="block"><h2>一次性</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性改造</span>
@@ -138,25 +154,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+4 耐力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="鋼鐵之軀" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="鋼鐵之軀" data-level="一次性">
 <div class="tb-name">鋼鐵之軀<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你的身體獲得2點硬度與2點傷害抵消。接受改造後，你每有1點傳奇力量便使身體硬度再增加1點，每有1點傳奇耐力便能使你再獲得1點傷害抵消。（注：本改造提供的傷害抵消能力與化勁、渾天寶鑑提供的傷害抵消能力取高計算，但與傷害吸收、減免、忽略能力疊加。）</p><p>由於你的身體內在已經產生了巨大的變化，通常的鍛鍊方法已經不適用於你的肉體，你在花費分數提升身體屬性時，要支付等於當前屬性值*2的XP就可以如常提升。</p><p>最後，你自然恢復的速度提升爲原本的一倍，並且你每具有一級死硬專長，你的生命值就額外增加一點。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="鋼鐵之軀"></div>
 
 </div>
-<div class="tb" data-trait="以力破巧" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="以力破巧" data-level="一次性">
 <div class="tb-name">以力破巧</div>
 <div class="tb-text"><p>你在進行任何與生理屬性相關的檢定時，相當於你該屬性基礎值（即除去增強、修行、幸運等加值後的數值）的DP視爲擲出了10，但不會因此而獲得加骰，你其餘部分的DP照常進行檢定和加骰。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="以力破巧"></div>
 
 </div>
-<div class="tb" data-trait="完美防禦" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="完美防禦" data-level="一次性">
 <div class="tb-name">完美防禦</div>
 <div class="tb-text"><p>你防禦上基於敏捷和感知的附加成功可以反覆使用。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="完美防禦"></div>
 
 </div>
-<div class="tb" data-trait="箭在弦上" data-level="一次性">
+<div class="tb" id="f-1-3" data-trait="箭在弦上" data-level="一次性">
 <div class="tb-name">箭在弦上<span class="rank">負特性</span></div>
 <div class="tb-text"><p>你不能在進行生理屬性相關檢定時選擇留手，除非你支付一點意志，並且進行一次意志檢定，在這次檢定中，你每獲得一個成功數，你便能留手一個成功數。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="箭在弦上"></div>

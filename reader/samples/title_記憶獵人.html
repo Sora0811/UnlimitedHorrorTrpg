@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>記憶獵人</h1>
@@ -130,19 +146,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>2084 年的新巴黎，虛擬現實與記憶控制掌控着人類。人類可以數字化、販售、購買或交換個人記憶，人類的性行爲活動已消失，只是處在一個社交網絡與地理定位技術的簡單社會體。這一被稱爲“監視社會”的社會系統已被居民接受，這是一個沒人考慮挑戰的世界。</p><p>以這樣的世界爲舞臺，一羣自稱“義勇軍”的犯罪分子以掌控這個世界的龐大商業組織「記憶之眼」爲敵人而活躍着。他們通過名爲「記憶手套」的非法工具，隨意破壞、奪取他人的記憶，而其中的佼佼者更是能肆意篡改他人的記憶，重塑他人的人生……這樣的犯罪者被平民和政府畏懼地稱爲「記憶獵人」。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">附屬</a> <a href="#s3">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="記憶共享" data-level="D">
+<div class="tb" id="f-1-0" data-trait="記憶共享" data-level="D">
 <div class="tb-name">記憶共享</div>
 <div class="tb-text"><p>通過一次接觸（一般使用接觸攻擊檢定），你可以向目標傳輸一段你擁有的記憶，或者從目標處獲得一段其自願提供的記憶。共享的記憶長度沒有限制，但無論如何必定爲共享者認爲是真實的，且以第一人稱的形式存放在被共享者的腦海中，但是可以與原本的記憶明確區分開來。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="記憶共享"></div>
 
 </div>
-<div class="tb" data-trait="數據流" data-level="D">
+<div class="tb" id="f-1-1" data-trait="數據流" data-level="D">
 <div class="tb-name">數據流</div>
 <div class="tb-text"><p>你裝備了“記憶手套”的手的觸及範圍提升 10 ＋ 1 米 / 意志，在額外的範圍中，你不能使用“記憶獵人”的能力以外的行動。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="數據流"></div>
@@ -155,13 +171,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="記憶竊取" data-level="C">
+<div class="tb" id="f-1-2" data-trait="記憶竊取" data-level="C">
 <div class="tb-name">記憶竊取</div>
 <div class="tb-text"><p>通過一次接觸，你可以對目標發起一次意志對抗，若你勝出，則可讀取目標任意由你指定的時間段內的記憶，最長時長爲 1 分鐘 / 勝出數。無論成功或者失敗，目標不會意識到你讀取了他的記憶。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="記憶竊取"></div>
 
 </div>
-<div class="tb" data-trait="意志爆破" data-level="C">
+<div class="tb" id="f-1-3" data-trait="意志爆破" data-level="C">
 <div class="tb-name">意志爆破</div>
 <div class="tb-text"><p>每當你在針對一個敵人的行動中使用了意志（如攻擊，施法等），並且該次檢定成功造成效果，則目標失去 1 點意志。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="意志爆破"></div>
@@ -174,13 +190,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">B+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="記憶破壞" data-level="B">
+<div class="tb" id="f-1-4" data-trait="記憶破壞" data-level="B">
 <div class="tb-name">記憶破壞</div>
 <div class="tb-text"><p>通過一次接觸，你可以對目標發起一次意志對抗，若你勝出，則可消除目標任意由你指定的時間段內的記憶，最長時長爲 1 分鐘 / 勝出數。你可以在同一次接觸中使用「記憶竊取」，若如此做，則兩者共享判定和指定的時間，表現爲你將記憶從目標腦海中剝離到了自己腦海中。記憶的丟失只會讓目標受到一些劇情效果，不會讓目標以往其任何學會的技能和技藝，同時若目標得到提醒，則可以回想其這部分記憶。（本效果由 ST 擁有最終解釋權）</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="記憶破壞"></div>
 
 </div>
-<div class="tb" data-trait="記憶超載" data-level="B">
+<div class="tb" id="f-1-5" data-trait="記憶超載" data-level="B">
 <div class="tb-name">記憶超載</div>
 <div class="tb-text"><p>每當你“使用記憶手套”的手進行肉搏攻擊並對目標造成傷害的時候，你可以選擇減少任意數量的傷害，改爲對減少敵人等量的意志。每輪可造成的最高上限爲當前稱號等級 x2 。</p><p>---</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="記憶超載"></div>
@@ -190,23 +206,23 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s2" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>記憶手套<span class="rank">裝備</span><span class="ref">p23–p30</span></h3><div class="ftext"><p>記憶手套</p><p>本質：特異本質</p><p>價格： 100</p><p>分類：拳套</p><p>描述：這是一個樣式自定的奇特手套，以「記憶之眼」泄露出來技術製作的特殊工具，本質功能是對記憶的操控，通過編入程序可以實現各種各樣不可思議的特殊功能。</p><p>武器基本屬性：提升雙手天生武器傷害 1L</p><p>武器特殊屬性：無</p><p>記憶獵人：記憶獵人的所有通過接觸的能力必須通過它才能使用。</p></div></article>
+<article class="feature" id="a-2-0"><h3>記憶手套<span class="rank">裝備</span><span class="ref">p23–p30</span></h3><div class="ftext"><p>記憶手套</p><p>本質：特異本質</p><p>價格： 100</p><p>分類：拳套</p><p>描述：這是一個樣式自定的奇特手套，以「記憶之眼」泄露出來技術製作的特殊工具，本質功能是對記憶的操控，通過編入程序可以實現各種各樣不可思議的特殊功能。</p><p>武器基本屬性：提升雙手天生武器傷害 1L</p><p>武器特殊屬性：無</p><p>記憶獵人：記憶獵人的所有通過接觸的能力必須通過它才能使用。</p></div></article>
 </div></section>
 <section id="s3" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>數據脈衝－萬能鑰匙<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>射程</b>觸及範圍內</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>通過向目標發送大量坈餘的垃圾數據流，使其過載</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>數據脈衝－結構破壞<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>射程</b>觸及範圍內</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>針對構造物的結構數據的破壞</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-2" data-branch="">
 <h4>記憶接口 - 僞裝<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <div class="effect"><p>選擇你擁有的一段記憶，使用整輪動作將該記憶的持有者的數據覆蓋在自身的外表</p></div>
@@ -214,12 +230,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-3" data-branch="">
 <h4>記憶接口－暴怒<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷</span><span><b>消耗</b>2 點意志</span><span><b>目標</b>自身</span><span><b>持續</b>三輪</span></div>
 <p>將大量的記憶殘片包裹在記憶手套上</p><div class="effect"><p>迅捷動作開啓，花費 2 點意志</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-4" data-branch="">
 <h4>邏輯炸彈<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷</span><span><b>消耗</b>3 點意志</span><span><b>射程</b>半徑 50 米</span><span><b>範圍</b>半徑 50 米</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>花費 3 點意志和一個迅捷動作進行一次意志檢定</p></div>
@@ -227,12 +243,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-5" data-branch="">
 <h4>記憶接口－ D.o.S<span class="price">B+4000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>3 點意志</span><span><b>射程</b>10+1m/ 意志</span><span><b>範圍</b>10+1m/ 意志</span><span><b>持續</b>立即</span></div>
 <p>通過攻擊目標神經網絡的缺陷，讓目標的記憶系統無法提供正常的功能</p><div class="effect"><p>花費 3 點意志和一個整輪動作，對周圍 10+1 米 / 意志範圍內的敵人發起一次意志對抗</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-6" data-branch="">
 <h4>鏽蝕碎片<span class="price">B+4000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>2 點意志</span><span><b>射程</b>觸及範圍內</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>選擇一個支線等級不超過稱號等級 -1 的機械 / 構裝體單位</p></div>
@@ -240,7 +256,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-7" data-branch="">
 <h4>記憶接口－重現<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5 點意志</span><span><b>射程</b>觸及範圍內</span><span><b>持續</b>立即</span></div>
 <p>這是將你從他人處獲得的記憶的重新再現，模擬其技術的能力。</p><div class="effect"><p>使用一個整輪動作立刻讀取你所擁有的一段記憶</p></div>

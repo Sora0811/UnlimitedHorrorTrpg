@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>死神</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span><span><b>取得價格</b>B+3600</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性血統</span>
@@ -137,19 +153,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：靈力</span><span class="mark attr">屬性：11 點屬性自由分配（單屬性上限不能超過 4 ）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由屬性分配" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="自由屬性分配" data-level="一次性">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>11 點屬性自由分配（單屬性上限不能超過 4 ）</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="死神武裝" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="死神武裝" data-level="一次性">
 <div class="tb-name">死神武裝<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>成爲死神之後，人物會獲得一把斬魄刀和一套死霸裝。召喚斬魄刀和死霸裝是移動動作，被視爲使用了一個 DC4 的靈力技能，持續時間至解消。</p><p>斬魄刀</p><p>體積： 2</p><p>分類：彎刀</p><p>武器基本屬性：武器傷害 6L ，破甲等於傳奇決心 / 點，破魔等於傳奇沉着 / 點。傳奇決心和傳奇沉着之和每有 2 點則加骰提升 1 級，最高 8 加骰。</p><p>武器特殊屬性：獲得【魔法】特性。</p><p>獲得對靈體武器特性。</p><p>對靈體武器：本武器可以正常傷害並影響靈體，但是這並不視爲擁有【幽冥】特性。</p><p>死霸裝</p><p>分類：輕甲</p><p>盔甲基本屬性：盔甲防禦：傳奇決心與傳奇沉着之和 / 傳奇決心與傳奇沉着之和</p><p>盔甲特殊屬性：【魔法】，傳奇決心和傳奇沉着之和有 2 點，則獲得【防彈】特性，傳奇決心和傳奇沉着之和有 4 點，則獲得【防能量武器】特性。</p><p>獲得對靈體盔甲特性。</p><p>對靈體盔甲：本裝備帶來的盔甲防禦對靈體正常生效。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="死神武裝"></div>
 
 </div>
-<div class="tb" data-trait="靈壓" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="靈壓" data-level="一次性">
 <div class="tb-name">靈壓<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>死神在動用靈力時會自動產生靈壓。死神獲得靈力能量池，由於每個人的靈力特徵都不同，因此可以通過靈壓辨認死神的身份。 你現在可以使用和學習所有的靈力通用技能。同時 靈壓會壓制周圍有敵意者的行動。每當你使用任意靈力技能後，以你爲中心，半徑意志值 *10 米範圍內，所有敵方生物進行意志豁免， DC= 靈力技能檢定成功數。若目標失敗，則全檢定受到失敗數的 DP 環境減值，持續 1 輪。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="靈壓"></div>

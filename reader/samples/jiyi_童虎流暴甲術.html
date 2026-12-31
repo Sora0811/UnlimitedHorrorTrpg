@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>童虎流暴甲術</h1>
@@ -133,14 +149,14 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>童虎流暴衣術<span class="price">D+1000</span></h4>
 <p>從 17 世紀起，在聖鬥士之間就流傳着一種超然的戰鬥技巧，那就是在戰鬥時脫去聖衣，集迷惑敵人、震懾敵人爲一體的戰術。使用後既可趁機殺敵，皆可利用機會撤退。</p><div class="effect"><p>學習後，得到的最初能力就是快速脫掉盔甲，不管是防彈衣還是動力裝甲。消耗 1 點意志或 1 點內力（其他能量也可），用一個整輪動作就可完全脫掉盔甲，該盔甲必須有 2 點以上防禦加值。</p><p>同時所有看到的敵人都要進行一次意志鑑定， DC= 你的風度和體質上的自動成功。</p><p>失敗的話會進入震懾 1 輪，就算成功，在接下來的 1 輪內，他們也不會攻擊你。</p><p>異性在判定時 -3 不利，基佬自動失敗。</p><p>一場戰鬥中同一個對手只受一次暴衣帶來效果。</p></div>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-5" data-branch="">
 <h4>超能力換裝術<span class="price">C+1500</span></h4>
 <p>學習後，你可以以一個整輪動作消耗 1 點能量把自己身上的衣服換成別的其他任何款式。並且周圍的所有敵人必須通過一個 DC=5 的意志檢定，否則在本輪內不能攻擊你。</p><div class="effect"><p>如果在換裝的同時擺出合適的 POSE ，那麼本次戰鬥中你在所有檢定中獲得 +1 士氣加值。</p></div>
 </article>
@@ -149,19 +165,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="後續修煉">
 <h3 class="branch-h">後續修煉</h3>
 <div class="skills">
-<article class="skill" data-branch="後續修煉">
+<article class="skill" id="k-0-1" data-branch="後續修煉">
 <h4>熟練暴甲<span class="price">2XP</span></h4>
 <div class="effect"><p>當使用超過 10 次時，再投入 2 點 XP ，可以得到專業：脫衣術。</p><p>以後每次戰時暴衣，就不消耗意志 / 能量。</p></div>
 </article>
-<article class="skill" data-branch="後續修煉">
+<article class="skill" id="k-0-2" data-branch="後續修煉">
 <h4>閃光變裝<span class="price">3XP</span></h4>
 <div class="effect"><p>你在使用脫衣術時會發出強烈的光芒，讓人不能直視，除了意志以外還要進行一次強韌檢定，失敗得到等額的目眩點數。</p></div>
 </article>
-<article class="skill" data-branch="後續修煉">
+<article class="skill" id="k-0-3" data-branch="後續修煉">
 <h4>北斗暴衫拳<span class="price">4XP</span></h4>
 <p>流傳於另一流派的暴衫技法，這招不是用於脫甲，而是粉碎你穿着的襯衫。</p><div class="effect"><p>必須穿着裝甲加值不超過 1/1 的襯衫形外套，在整輪暴衫同時，發出怪叫和打出拳法，下輪肉搏攻擊得到 +3DP 神聖加值。</p></div>
 </article>
-<article class="skill" data-branch="後續修煉">
+<article class="skill" id="k-0-4" data-branch="後續修煉">
 <h4>狂暴脫甲<span class="price">5XP</span></h4>
 <p>你的裝甲並不是提供防護，而是限制你使用力量。</p><div class="effect"><p>你如果擁有變身 / 狂暴能力（比如狼人的變形），可在整輪脫甲同時使用該能力，你可得到 1 點額外屬性，增加到任意身體屬性上。</p></div>
 </article>

@@ -66,7 +66,8 @@ def render_tree_features(items):
             rk_html = '' if (not rk or rk == '無') else f' <span class="rank">{esc(rk)}</span>'
             lv = f'<span class="lv-mini">{esc(it.get("level"))}</span>' if it.get('level') else ''
             ref = f'<span class="ref">{esc(it["ref"])}</span>' if it.get('ref') else ''
-            out.append('<article class="feature">')
+            idattr = f' id="{esc(it["_a"])}"' if it.get('_a') else ''
+            out.append(f'<article class="feature"{idattr}>')
             out.append(f'<h3>{lv}{esc(it.get("name",""))}{rk_html}{ref}</h3>')
             out.append(f'<div class="ftext">{paras(it.get("text",""))}</div>')
             out.append('</article>')
@@ -75,9 +76,11 @@ def render_tree_features(items):
     return '\n'.join(out)
 
 
-def render_levels(sec, featmap=None, opt_all=None):
+def render_levels(sec, featmap=None, opt_all=None, feat_anchor=None, used_anchors=None):
     featmap = featmap or {}
     opt_all = opt_all or {}
+    feat_anchor = feat_anchor or {}
+    used_anchors = used_anchors if used_anchors is not None else set()
     out = [f'<section id="sec-{abs(hash(sec.get("title","")))}" class="block"><h2>{esc(sec.get("title", "等級"))}</h2><div class="levels">']
     for r in sec.get('rows', []):
         badge = r.get('level') or ''
@@ -109,11 +112,18 @@ def render_levels(sec, featmap=None, opt_all=None):
             out.append('<div class="trait-blocks">')
             for t in tr:
                 nm = t.get('name', '')
-                it = (featmap.get((r.get('branch') or None, r.get('level'), nm))
-                      or featmap.get((None, r.get('level'), nm)) or {})
+                k1 = (r.get('branch') or None, r.get('level'), nm)
+                k2 = (None, r.get('level'), nm)
+                it = featmap.get(k1) or featmap.get(k2) or {}
+                matched = k1 if k1 in featmap else (k2 if k2 in featmap else None)
+                anchor = feat_anchor.get(matched) if matched else None
+                id_attr = ''
+                if anchor and anchor not in used_anchors:
+                    used_anchors.add(anchor)
+                    id_attr = f' id="{anchor}"'
                 rk = it.get('rank') or t.get('rank') or ''
                 rk_html = '' if (not rk or rk == '無') else f'<span class="rank">{esc(rk)}</span>'
-                out.append(f'<div class="tb" data-trait="{esc(nm)}" data-level="{esc(r.get("level") or "")}">')
+                out.append(f'<div class="tb"{id_attr} data-trait="{esc(nm)}" data-level="{esc(r.get("level") or "")}">')
                 out.append(f'<div class="tb-name">{esc(nm)}{rk_html}</div>')
                 txt = it.get('text')
                 if txt:
@@ -154,7 +164,8 @@ def render_features(sec):
         rk_html = '' if (not rk or rk == '無') else f' <span class="rank">{esc(rk)}</span>'
         lv = f'<span class="lv-mini">{esc(it.get("level"))}</span>' if it.get('level') else ''
         ref = f'<span class="ref">{esc(it["ref"])}</span>' if it.get('ref') else ''
-        out.append('<article class="feature">')
+        idattr = f' id="{esc(it["_a"])}"' if it.get('_a') else ''
+        out.append(f'<article class="feature"{idattr}>')
         out.append(f'<h3>{lv}{esc(it.get("name",""))}{rk_html}{ref}</h3>')
         out.append(f'<div class="ftext">{paras(it.get("text",""))}</div>')
         out.append(child_links(it))
@@ -165,11 +176,13 @@ def render_features(sec):
 
 def render_skills(sec):
     items = sec.get('items', [])
+    sid = sec.get('_i', 0)
+    pos = {id(it): j for j, it in enumerate(items)}
     out = [f'<section class="block"><h2>{esc(sec.get("title", "技能"))}</h2>']
 
     def card(it, br):
         price = f'<span class="price">{esc(it["price"])}</span>' if it.get('price') else ''
-        lines = [f'<article class="skill" data-branch="{esc(br)}">',
+        lines = [f'<article class="skill" id="k-{sid}-{pos[id(it)]}" data-branch="{esc(br)}">',
                  f'<h4>{esc(it.get("name",""))}{price}</h4>']
         meta = []
         for lab, key in (('動作', 'action'), ('消耗', 'cost'), ('啓動DC', 'dc'), ('射程', 'range'),
@@ -291,10 +304,11 @@ def render_items(sec):
 
 def render_attachments(sec):
     out = [f'<section class="block"><h2>{esc(sec.get("title", "附屬"))}</h2><div class="features">']
-    for it in sec.get('items', []):
+    sid = sec.get('_i', 0)
+    for j, it in enumerate(sec.get('items', [])):
         rel = f'<span class="rank">{esc(it["relation"])}</span>' if it.get('relation') else ''
         ref = f'<span class="ref">{esc(it["ref"])}</span>' if it.get('ref') else ''
-        out.append(f'<article class="feature"><h3>{esc(it.get("name",""))}{rel}{ref}</h3><div class="ftext">{paras(it.get("text",""))}</div></article>')
+        out.append(f'<article class="feature" id="a-{sid}-{j}"><h3>{esc(it.get("name",""))}{rel}{ref}</h3><div class="ftext">{paras(it.get("text",""))}</div></article>')
     out.append('</div></section>')
     return '\n'.join(out)
 
@@ -530,10 +544,15 @@ def render(d):
     secs = d.get('sections') or []
     # 特性全文 lookup：(branch, level, name) → feature item（branch 可為 None）
     featmap = {}
-    for s in secs:
+    feat_key_anchor = {}
+    feat_item_anchor = {}
+    for si, s in enumerate(secs):
         if s.get('kind') == 'features':
-            for it in s.get('items', []):
-                featmap.setdefault((it.get('branch') or None, it.get('level'), it.get('name')), it)
+            for j, it in enumerate(s.get('items', [])):
+                key = (it.get('branch') or None, it.get('level'), it.get('name'))
+                featmap.setdefault(key, it)
+                feat_key_anchor.setdefault(key, f'f-{si}-{j}')
+                feat_item_anchor[id(it)] = f'f-{si}-{j}'
     used_keys = set()
     for s in secs:
         if s.get('kind') == 'levels':
@@ -546,8 +565,8 @@ def render(d):
                         used_keys.add((None, r.get('level'), t.get('name')))
     leftover = [it for s in secs if s.get('kind') == 'features' for it in s.get('items', [])
                 if (it.get('branch') or None, it.get('level'), it.get('name')) not in used_keys]
-    tree_leftover = [it for it in leftover if it.get('tree')]
-    other_leftover = [it for it in leftover if not it.get('tree')]
+    tree_leftover = [dict(it, _a=feat_item_anchor.get(id(it))) for it in leftover if it.get('tree')]
+    other_leftover = [dict(it, _a=feat_item_anchor.get(id(it))) for it in leftover if not it.get('tree')]
     # options benefits：trait → level → [texts]（options.traits 未指定時相容舊資料：只目標「呼吸法」）
     opt_all = {}
     for s in secs:
@@ -596,6 +615,7 @@ def render(d):
     preview_rendered = False
     branch_bar_rendered = False
     tree_rendered = False
+    used_feat_anchors = set()
     for i, s in enumerate(secs):
         if s.get('kind') in ('features', 'options'):
             continue
@@ -618,9 +638,11 @@ def render(d):
             out.append(render_tree_features(tree_leftover))
             tree_rendered = True
         if s.get('kind') == 'levels':
-            html_s = render_levels(s, featmap, opt_all)
+            html_s = render_levels(s, featmap, opt_all, feat_key_anchor, used_feat_anchors)
         elif s.get('kind') == 'items':
             html_s = render_items(dict(s, _i=i))
+        elif s.get('kind') in ('skills', 'attachments'):
+            html_s = fns[s['kind']](dict(s, _i=i))
         else:
             html_s = fns[s['kind']](s)
         # inject anchor id

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>符咒師</h1>
@@ -131,7 +147,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">附屬</a> <a href="#s4">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>每個咒裝只能附着一次，同時裝備多種咒裝被稱爲連裝，你每有一點傳奇決心與傳奇沉着則可以額外連裝一個咒裝。</p></div></section>
-<section id="s1" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">入門符咒師</span>
@@ -139,13 +155,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：靈力</span><span class="mark tree">技能樹：開啓D級符咒師技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="符咒訓練" data-level="D">
+<div class="tb" id="f-2-0" data-trait="符咒訓練" data-level="D">
 <div class="tb-name">符咒訓練<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你從以下三個流派中選擇一個流派的好處獲得，一旦選擇不可更改。</p><p>陣：當目標對抗由你的咒裝造成的效果時，其豁免受到稱號等級/點環境減值。</p><p>兵：當你使用咒裝爲你的武器增加傷害時，武器傷害提升部分再增加2點。</p><p>鬥：當你使用咒裝進行攻擊時，攻擊檢定獲得相當於你附着咒裝數的DP環境加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="符咒訓練"></div>
 
 </div>
-<div class="tb" data-trait="基礎繪製" data-level="D">
+<div class="tb" id="f-2-1" data-trait="基礎繪製" data-level="D">
 <div class="tb-name">基礎繪製<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>本技能樹下的符咒皆可以由符咒師繪製，繪製好的符咒可以交由他人使用，非符咒師使用時需支付相當於符咒等級的意志力，或直接積累使用DC的靈感疲勞，符咒皆爲消耗品，其效果如同你在使用，但是其要消耗對應的動作。</p><p>使用繪製好的符咒時，無法使用其增幅效果。</p><p>你每繪製一張符咒，則你積累其相當於該符咒靈力使用DC的靈感疲勞，該符咒被使用前，對應點數的靈感疲勞不會恢復。同時，若你的靈感疲勞到達上限，則你無法繪製符咒。</p><p>繪製符咒需要消耗符咒支線等級的平方*1小時。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="基礎繪製"></div>
@@ -160,7 +176,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓C級符咒師技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="分支訓練" data-level="C">
+<div class="tb" id="f-2-2" data-trait="分支訓練" data-level="C">
 <div class="tb-name">分支訓練<span class="rank">四特性</span></div>
 <div class="tb-text"><p>根據你在D級選擇的流派獲得以下好處。</p><p>陣：當目標豁免由你的咒裝造成的效果時，其豁免檢定結果失去相當於附加最高符咒等級+稱號等級的成功數。</p><p>兵：當你使用附加了咒裝效果的武器進行戰鬥時，每附加一個咒裝，其攻擊檢定獲得相當於稱號等級的能量加值</p><p>鬥：當你使用咒裝造成傷害時，每造成一次傷害，目標的攻擊和防禦便會受到1點無名減值，可疊加，持續稱號等級輪，持續命中會刷新持續時間，</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="分支訓練"></div>
@@ -175,7 +191,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓B級符咒師技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-分支訓練" data-level="B">
+<div class="tb" id="f-2-3" data-trait="提升-分支訓練" data-level="B">
 <div class="tb-name">提升-分支訓練<span class="rank">四特性</span></div>
 <div class="tb-text"><p>根據你在C級選擇的流派獲得以下好處。</p><p>陣：當目標豁免由你的咒裝造成的效果時，其豁免檢定失去3項加值類型帶來的加值，具體的加值類型由目標選擇。</p><p>兵：當你裝備咒裝進行戰鬥時，每裝備一個咒裝，你的防禦就獲得稱號等級點偏斜加值，同時獲得相當於咒裝數的全傷害吸收。</p><p>鬥：當你使用咒裝攻擊時，目標針對你的本次攻擊每使用了1點防禦附加成功，則你的攻擊檢定獲得1點附加成功，你也可以選擇每支付3點意志力，還能無視對方一種防禦類型，如偏斜，內在，盔甲等。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-分支訓練"></div>
@@ -185,60 +201,60 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s3" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>狩衣<span class="rank">裝備</span><span class="ref">p36–p43</span></h3><div class="ftext"><p>狩衣</p><p>價格：500</p><p>本質：魔幻本質</p><p>分類：輕甲</p><p>描述：與污穢作戰的基礎裝備之一，擁有在低級相對不錯的防禦力。</p><p>盔甲基本屬性：盔甲防禦4/4</p><p>盔甲特殊屬性：無</p><p>靈術偏斜：其盔甲防禦全額轉換爲力場防禦。</p></div></article>
-<article class="feature"><h3>精製品狩衣<span class="rank">裝備</span><span class="ref">p44–p52</span></h3><div class="ftext"><p>精製品狩衣 （ps：此精製品不是附魔中的那個精製品）</p><p>價格：D+1000</p><p>本質：魔幻本質</p><p>分類：輕甲</p><p>描述：爲了重要目標特別製作的輕甲，其不僅具備超強的防禦力，對使用者也有極大的增幅。</p><p>盔甲基本屬性：盔甲防禦8/8</p><p>盔甲特殊屬性：無</p><p>靈術偏斜：其盔甲防禦全額轉換爲力場防禦。</p><p>激活：消耗一個標準動作激活盔甲，這是一個啓動DC爲4的靈力技能，啓動後使用者的決心和沉着獲得1點能量加值，靈力啓動檢定獲得1點附加成功，最多維持使用者的靈力啓動檢定成功數輪，每超過1輪，則積累超過輪數的靈感疲勞。</p></div></article>
-<article class="feature"><h3>插槽<span class="rank">裝備</span><span class="ref">p53–p59</span></h3><div class="ftext"><p>插槽</p><p>價格：100</p><p>本質：科技本質</p><p>分類：道具（腰帶插件）</p><p>體積：1</p><p>描述：與污穢作戰的基礎裝備之一，可以讓陰陽師快速取出符咒。</p><p>效果：插槽一共左右兩個，特殊的設計僅能用於安放符咒。從插槽中抽取符咒是一個自由動作，最多安裝左右各10枚符咒。</p></div></article>
+<article class="feature" id="a-3-0"><h3>狩衣<span class="rank">裝備</span><span class="ref">p36–p43</span></h3><div class="ftext"><p>狩衣</p><p>價格：500</p><p>本質：魔幻本質</p><p>分類：輕甲</p><p>描述：與污穢作戰的基礎裝備之一，擁有在低級相對不錯的防禦力。</p><p>盔甲基本屬性：盔甲防禦4/4</p><p>盔甲特殊屬性：無</p><p>靈術偏斜：其盔甲防禦全額轉換爲力場防禦。</p></div></article>
+<article class="feature" id="a-3-1"><h3>精製品狩衣<span class="rank">裝備</span><span class="ref">p44–p52</span></h3><div class="ftext"><p>精製品狩衣 （ps：此精製品不是附魔中的那個精製品）</p><p>價格：D+1000</p><p>本質：魔幻本質</p><p>分類：輕甲</p><p>描述：爲了重要目標特別製作的輕甲，其不僅具備超強的防禦力，對使用者也有極大的增幅。</p><p>盔甲基本屬性：盔甲防禦8/8</p><p>盔甲特殊屬性：無</p><p>靈術偏斜：其盔甲防禦全額轉換爲力場防禦。</p><p>激活：消耗一個標準動作激活盔甲，這是一個啓動DC爲4的靈力技能，啓動後使用者的決心和沉着獲得1點能量加值，靈力啓動檢定獲得1點附加成功，最多維持使用者的靈力啓動檢定成功數輪，每超過1輪，則積累超過輪數的靈感疲勞。</p></div></article>
+<article class="feature" id="a-3-2"><h3>插槽<span class="rank">裝備</span><span class="ref">p53–p59</span></h3><div class="ftext"><p>插槽</p><p>價格：100</p><p>本質：科技本質</p><p>分類：道具（腰帶插件）</p><p>體積：1</p><p>描述：與污穢作戰的基礎裝備之一，可以讓陰陽師快速取出符咒。</p><p>效果：插槽一共左右兩個，特殊的設計僅能用於安放符咒。從插槽中抽取符咒是一個自由動作，最多安裝左右各10枚符咒。</p></div></article>
 </div></section>
 <section id="s4" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-0" data-branch="">
 <h4>快速着裝<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>你可以直接積累相當於咒裝等級的靈感疲勞，將裝備咒裝的動作下降一級</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-1" data-branch="">
 <h4>無名·怨敵退散<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一件人造武器</span><span><b>持續</b>一個場景</span></div>
 <p>咒文：怨敵退散，急急如律令</p><div class="effect"><p>使用後，附着的武器變爲“咒裝”。該武器傷害提升2L，並獲得【魔法】特性</p></div>
 <p class="snote">啓動DC：3</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-2" data-branch="">
 <h4>韋馱天符·飛天駿腳<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>咒文：飛天駿腳，急急如律令</p><div class="effect"><p>啓動後，你的近戰攻擊獲得4點高速優勢，基礎移動速度增加20米</p></div>
 <p class="snote">啓動DC：3</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-3" data-branch="">
 <h4>斬淨穢符·萬魔降伏<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一件人造武器</span><span><b>持續</b>一個場景</span></div>
 <p>咒文：萬魔降伏，急急如律令</p><div class="effect"><p>使用後，附着的武器變爲“咒裝”。該武器傷害提升2L，破甲提升3點，並獲得【魔法】特性</p></div>
 <p class="snote">啓動DC：3</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-4" data-branch="">
 <h4>金剛符·鎧包葉羅<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一件人造盔甲</span><span><b>持續</b>一個場景</span></div>
 <p>咒文：鎧包葉羅，急急如律令</p><div class="effect"><p>使用後，附着的盔甲變爲“咒裝”。該盔甲的盔甲防禦提升相當於你傳奇沉着和傳奇決心之和的提升</p></div>
 <p class="snote">啓動DC：3</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-5" data-branch="">
 <h4>轟腕符·碎巖獅子<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>咒文：碎巖獅子，急急如律令</p><div class="effect"><p>當你進行攻擊時，針對本次攻擊，你的力量視爲獲得2點能量加值，敏捷視爲獲得2點能量加值</p></div>
 <p class="snote">啓動DC：3</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-6" data-branch="">
 <h4>魔彈符·裂空魔彈<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>決心*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>咒文：對身受恩惠仍背叛之敵，以籠弓與羽箭將其射落</p><div class="effect"><p>你使用意志檢定進行一次遠程攻擊檢定，傷害上限爲你的決心值</p></div>
 <p class="snote">啓動DC：3</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-7" data-branch="">
 <h4>裂光霸彈（研發）<span class="price">12xp</span></h4>
 <div class="effect"><p>你使用的彈藥每有一體積，你的攻擊獲得2DP器械加值和一點傷害上限</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-8" data-branch="">
 <h4>無名·結界<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>決心*10米</span><span><b>範圍</b>半徑爲決心*1米的圓</span><span><b>目標</b>所有目標</span><span><b>持續</b>傳奇決心*1輪</span></div>
 <p>咒文：悠悠上古，神之烏鴉，輕言告知，曾幾何時存在本源之恩惠，七難即滅，七里即星，急急如律令。</p><div class="effect"><p>你的靈力啓動檢定每有1點成功數，則結界具備1點結構值</p></div>
@@ -247,43 +263,43 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-9" data-branch="">
 <h4>星裝顯符·焰·重奏陰陽術式·星方舞裝<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>一個場景</span></div>
 <p>咒文：污穢拔除，災厄肅清，給予守護，賜予造福，急急如律令</p><div class="effect"><p>針對你自身的天生武器或者正在手持的人造武器使用本能力</p></div>
 <p class="snote">啓動DC：6</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-10" data-branch="">
 <h4>天翔顯符·朱染雀羽<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一件人造武器</span><span><b>持續</b>一個場景</span></div>
 <p>咒文：朱染雀羽，急急如律令</p><div class="effect"><p>使用後，附着的武器變爲“咒裝”。武器傷害提升4L，破甲增加3點，體積增加3點</p></div>
 <p class="snote">啓動DC：6</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-11" data-branch="">
 <h4>朱染雀羽（飛行形態）<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個裝備天翔顯符的物品</span><span><b>持續</b>一個場景</span></div>
 <p>咒文：唵 伽囉帝耶 娑婆訶 ，降天迦樓羅，急急如律令</p><div class="effect"><p>你的武器散爲無數金屬羽毛，在你身後組裝爲翅膀</p></div>
 <p class="snote">啓動DC：6</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-12" data-branch="">
 <h4>獸爪顯符·白蓮虎砲<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>咒文：白蓮虎砲，急急如律令</p><div class="effect"><p>啓動後，你的天生武器傷害增加4L，接觸範圍增加5米，獲得6點高速優勢</p></div>
 <p class="snote">啓動DC：6</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-13" data-branch="">
 <h4>鋼殼顯符·玄帝武閨<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>決心*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>一個場景</span></div>
 <p>咒文：玄帝武閨，急急如律令</p><div class="effect"><p>目標獲得12點力場防禦。</p></div>
 <p class="snote">啓動DC：6</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-14" data-branch="">
 <h4>斬礁霧形<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>咒文：斬礁霧形，急急如律令</p><div class="effect"><p>啓動後，你的近戰肉搏攻擊獲得B級措手不及效果。</p></div>
 <p class="snote">啓動DC：6</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-15" data-branch="">
 <h4>斷神暗腳<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>咒文：斷神暗腳，急急如律令</p><div class="effect"><p>啓動後，你的近戰肉搏攻擊獲得B級接觸攻擊。</p></div>
@@ -292,49 +308,49 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-16" data-branch="">
 <h4>無名·鐵塊羅巖<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>立即</span></div>
 <p>有大筋力，行步平正，遊行無畏如獅子王，鐵塊羅巖，急急如律令</p><div class="effect"><p>針對一次傷害，你獲得相當於你靈力啓動檢定成功數一半的硬度</p></div>
 <p class="snote">啓動DC：9</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-17" data-branch="">
 <h4>星裝顯符<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>全回合動作</span><span><b>射程</b>接觸</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>靈力檢定成功數*1分鐘</span></div>
 <p>咒文：污穢拔除，災厄肅清，急急如律令</p><div class="effect"><p>你對一個擁有持續性效果的目標發動本能力，選擇其身上的一個目標爲“自身”的持續性效果</p></div>
 <p class="snote">啓動DC：12</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-18" data-branch="">
 <h4>竜鱗顯符·青閃龍冴<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>咒文：青閃龍冴，急急如律令</p><div class="effect"><p>啓動後，你的天生武器接觸範圍增加攻擊檢定主屬性*10米</p></div>
 <p class="snote">啓動DC：12</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-19" data-branch="">
 <h4>斷罪顯符·六華合獄<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>傳奇決心*1輪</span></div>
 <p>咒文：六華合獄，急急如律令</p><div class="effect"><p>你的生理屬性進行檢定時，獲得相當於啓動DC點DP能量加值</p></div>
 <p class="snote">啓動DC：12</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-20" data-branch="">
 <h4>魔軍顯符·大戲陰葬<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>決心*50米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>咒文：大戲陰葬，急急如律令</p><div class="effect"><p>你對目標進行一次意志檢定，本次檢定獲得相當於你自身操控值/點DP招式加值</p></div>
 <p class="snote">啓動DC：12</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-21" data-branch="">
 <h4>鬥神顯符·天元空我<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個載具</span><span><b>持續</b>立即</span></div>
 <p>描述咒文：天元空我，急急如律令</p><div class="effect"><p>目標立即恢復相當於啓動DC/點結構值</p></div>
 <p class="snote">啓動DC：12</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-22" data-branch="">
 <h4>紫電孤虐<span class="price">B+4000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>立即</span></div>
 <p>咒文：紫電孤虐，急急如律令</p><div class="effect"><p>你的速度得到了近乎恐怖的提升，當你進行一次攻擊後，你可以立即啓動本能力</p></div>
 <p class="snote">啓動DC：12</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-23" data-branch="">
 <h4>霸刃顯符·貴爀人機<span class="price">B+4000</span></h4>
 <div class="smeta"><span><b>動作</b>附加在一次攻擊動作中</span><span><b>射程</b>與本次攻擊相同</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>見下</span></div>
 <p>見下</p><div class="effect"><p>當你進行攻擊時，且你本次攻擊的目標必須且只能爲一個目標時，你可以同時啓動本能力</p></div>

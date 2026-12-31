@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">瞳術</div>
 <h1>直死魔眼</h1>
@@ -131,12 +147,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全書規則／說明</a> <a href="#s1">稱號等級</a></nav>
 <section id="s0" class="block"><h2>全書規則／說明</h2><div class="prose"><p>特殊：如無特殊說明，高級的直死之魔眼會替代低級的直死之魔眼特性。本瞳術下的所有效果（包括但不限於你攻擊目標死點或死線時的所有效果），皆爲等同於本瞳術等級的因果律效果。若要攻擊目標的死線，你必須先通過自身瞳術提供的“感知死亡”能力看見對方的死線後才能對其死線進行攻擊。</p><p>感知死亡：你花費一個標準動作來選擇一個在你敏感範圍視線內的目標，選擇後，你的感知值必須大於目標的神祕等級纔可以看到其死點或者死線。（若你無法看到死線，則動作也不返還）</p><p>若目標爲生物：則神祕等級爲1+目標的最高兌換能力等級*3（D1,C2,B3以此類推）+最高傳奇屬性。</p><p>若目標爲物品：則神祕等級爲1+目標的支線等級+目標體積或硬度取高。</p><p>當你無法理解事物之死時，你可以嘗試強迫自己去理解。每對自己造成1點不可避免的智力傷害，你可以使你理解時的有效感知值提高1點，你能對自己造成的傷害總數至多相當於你的決心值，這結合在啓動“感知死亡”的標準動作內。</p><p>你無法得知你需要對自己造成多大的傷害才能理解目標之死，也無法在對自己造成傷害後反悔來撤消。</p><p>若所受傷害使你智力降低到0，那麼你將陷入昏迷直到恢復1點智力。因此造成的智力傷害你可以每進行1小時良好的休息和恢復1點。</p><p>當你看到目標的死線或者死點後，然後下次攻擊纔可以攻擊目標的死線或者死點，無論如何，針對同一名目標，你每回合只能攻擊一次對方的死線或死點。</p><p>看到目標的死線或者死點後，一旦目標退出你的敏感視線範圍，則下次需要重新觀察。</p><p>若目標免疫因果律，則你無法看到目標的死線或者死點。</p></div></section>
-<section id="s1" id="sec-3256780172167902029" class="block"><h2>稱號等級</h2><div class="levels">
+<section id="s1" id="sec-2099227901780686046" class="block"><h2>稱號等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="線魔眼" data-level="D">
+<div class="tb" id="f-2-0" data-trait="線魔眼" data-level="D">
 <div class="tb-name">線魔眼<span class="rank">六特性</span></div>
 <div class="tb-text"><p>若目標爲生物，攻擊生物的死線時，無視生物本身的盔甲防禦和盾牌防禦，但是不代表你擁有足夠高的破甲，這意味着這些盔甲盾牌的其他能力依然生效。由於生物的行動會使死線的位置產生變化，因此你在攻擊時受到無名減值，相當於目標當前的基礎防禦與閃避防禦之和。</p><p>目標因你攻擊死線而受到的本次傷害的一半提升1級，並且這些傷害的治療難度上升1級（其中的惡性傷害無法被主神以外的手段治癒）。</p><p>若目標爲物品，若該物品擁有基礎防禦（如穿着在身上的盔甲，拿在手中的武器，正在移動的載具等），則你在攻擊時受到的減值如同目標爲生物。若沒有基礎防禦，則你的攻擊不受減值，你攻擊死物的死線時，無視目標的裝甲值，直接對物品的結構值造成傷害。</p><p>每次你攻擊一個目標的死點或死線後，你不可避免的受到1點嚴重傷害，該嚴重傷害恢復難度等同於惡性傷害。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="線魔眼"></div>
@@ -150,7 +166,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-head"><span class="lv-badge">C</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="點線魔眼" data-level="C">
+<div class="tb" id="f-2-1" data-trait="點線魔眼" data-level="C">
 <div class="tb-name">點線魔眼<span class="rank">五特性</span></div>
 <div class="tb-text"><p>若目標爲生物，攻擊生物的死線時，無視生物本身的盔甲防禦和盾牌防禦，某種意義上這代表着你擁有足夠高的破甲，這意味着這些盔甲盾牌的與破甲相關的能力不再生效。由於生物的行動會使死線的位置產生變化，因此你在攻擊時受到無名減值，相當於目標當前的（基礎防禦+閃避防禦）*2。</p><p>目標因你攻擊死線而受到的本次傷害的一半提升1級，並且只能被主神治癒。</p><p>在攻擊死線或死點時，你可以選擇對目標進行特定部位攻擊，但這次攻擊你需要承受雙倍的特定部位攻擊減值，若你這麼做，則由該次特定部位攻擊帶來的不良狀態點數累積至重度不良狀態時，會視作進入毀滅性後果。</p><p>若目標爲物品，若該物品擁有基礎防禦（如穿着在身上的盔甲，拿在手中的武器，正在移動的載具等），則你在攻擊時受到的減值如同目標爲生物。若沒有基礎防禦，則你的攻擊不受減值，你攻擊死物的死線時，無視目標的裝甲值與一半硬度，直接對物品的結構值造成傷害。</p><p>每次你攻擊一個目標的死點或死線後，你不可避免的受到2點嚴重傷害，該嚴重傷害恢復難度等同於惡性傷害。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="點線魔眼"></div>
@@ -164,7 +180,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-head"><span class="lv-badge">B</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="點魔眼" data-level="B">
+<div class="tb" id="f-2-2" data-trait="點魔眼" data-level="B">
 <div class="tb-name">點魔眼<span class="rank">五特性</span></div>
 <div class="tb-text"><p>現在你啓動“感知死亡”只需要花費一個移動動作。</p><p>若目標爲生物，攻擊生物的死點時，無視生物本身的天生防禦，盔甲防禦和盾牌防禦，並且無視這些盔甲盾牌的其他能力。由於生物的行動會使死點的位置產生變化，因此你在攻擊時受到無名減值，相當於目標當前的（基礎防禦+閃避防禦）*3。</p><p>目標因你攻擊死點而受到的傷害是惡性傷害，並且只能被主神治癒。</p><p>在攻擊死線或死點時，你可以選擇對目標進行特定部位攻擊，但這次攻擊你需要承受雙倍的特定部位攻擊減值，若你這麼做，則由該次特定部位攻擊帶來的不良狀態點數累積至重度不良狀態時，會視作進入毀滅性後果。</p><p>若目標爲物品，若該物品擁有基礎防禦（如穿着在身上的盔甲，拿在手中的武器，正在移動的載具等），則你在攻擊時受到的減值如同目標爲生物。若沒有基礎防禦，則你的攻擊不受減值，你攻擊死物的死點時，無視目標的裝甲值與硬度，直接對物品的結構值造成傷害。</p><p>每次你攻擊一個目標的死點或死線後，你不可避免的受到3點嚴重傷害，該嚴重傷害恢復難度等同於惡性傷害。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="點魔眼"></div>
@@ -178,7 +194,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-head"><span class="lv-badge">A</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="方正魔眼" data-level="A">
+<div class="tb" id="f-2-3" data-trait="方正魔眼" data-level="A">
 <div class="tb-name">方正魔眼<span class="rank">五特性</span></div>
 <div class="tb-text"><p>現在你啓動“感知死亡”只需要花費一個迅捷動作。</p><p>若目標爲生物，攻擊生物的死點時，由於死點並不在生物身上，並且沒有硬度的概念，所以無視生物的硬度，無視生物本身的天生防禦，盔甲防禦和盾牌防禦，並且無視這些盔甲盾牌的其他能力。</p><p>但是生物的行動會使死點的位置產生變化，因此你在攻擊時受到無名減值，相當於目標當前的（基礎防禦+閃避防禦）*4。</p><p>目標因你攻擊死點而受到的傷害是惡性傷害，並且只能被主神治癒。並且無視目標的傷害減免，傷害忽略，傷害吸收和傷害抵消能力。</p><p>在攻擊死線或死點時，你可以選擇對目標進行特定部位攻擊，但這次攻擊你需要承受雙倍的特定部位攻擊減值，若你這麼做，則由該次特定部位攻擊帶來的不良狀態點數累積至重度不良狀態時，會視作進入毀滅性後果。</p><p>若目標爲物品，若該物品擁有基礎防禦（如穿着在身上的盔甲，拿在手中的武器，正在移動的載具等），則你在攻擊時受到的減值如同目標爲生物。若沒有基礎防禦，則你的攻擊不受減值，你攻擊死物的死點時，無視目標的硬度與裝甲值，直接對物品的結構值造成雙倍傷害（在計算傷害上限之後翻倍）。</p><p>攻擊概念的死點時，你的攻擊不受減值，但是必須獲得相當於該概念神祕等級的成功數纔可將你所理解的概念毀滅。你應當在攻擊前與ST在概念毀滅的效果上取得一致，然後再進行對概念之死的理解。</p><p>每次你攻擊一個目標的死點或死線後，你不可避免的受到4點嚴重傷害，該嚴重傷害恢復難度等同於惡性傷害。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="方正魔眼"></div>
@@ -192,7 +208,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-head"><span class="lv-badge">S</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="直死魔眼" data-level="S">
+<div class="tb" id="f-2-4" data-trait="直死魔眼" data-level="S">
 <div class="tb-name">直死魔眼<span class="rank">五特性</span></div>
 <div class="tb-text"><p>現在你啓動“感知死亡”只需要花費一個迅捷動作，並且可以無視所有S級或以下的免疫因果律的效果。</p><p>若目標爲生物，攻擊生物的死點時，由於死點並不在生物身上，並且沒有硬度的概念，所以無視生物的硬度，無視生物本身的天生防禦，盔甲防禦和盾牌防禦，並且無視這些盔甲盾牌的其他能力。</p><p>但是生物的行動會使死點的位置產生變化，因此你在攻擊時受到無名減值，相當於目標當前的（基礎防禦+閃避防禦）*5。</p><p>只要你命中死點，則目標宣告死亡，這是一個S級的即死效果。</p><p>但若你該次攻擊因你的DP數爲0或更低而只能投擲機運骰來決定是否可以命中，並在該次機運骰中擲出10而獲得成功，那麼目標也能進行一次機運骰，若目標也擲出10，你對死點的干涉由於某種不可抗力因素而失敗。</p><p>若目標免疫即死效果，則其因你攻擊死點而受到的傷害皆爲惡性傷害，並且只能被主神治癒。並且該傷害無視目標的傷害減免，傷害忽略，傷害吸收和傷害抵消能力。</p><p>在攻擊死線或死點時，你可以選擇對目標進行特定部位攻擊，但這次攻擊你需要承受雙倍的特定部位攻擊減值，若你這麼做，則由該次特定部位攻擊帶來的不良狀態點數累積至重度不良狀態時，會視作進入毀滅性後果。</p><p>若目標爲物品，若該物品擁有基礎防禦（如穿着在身上的盔甲，拿在手中的武器，正在移動的載具等），則你在攻擊時受到的減值如同目標爲生物。若沒有基礎防禦，則你的攻擊不受減值，你攻擊物品的死點時，無視物品的裝甲值和硬度，物品的結構值直接降低爲0而毀滅，因此毀滅的事物其原本的功用一概無法發揮（比如手雷）。</p><p>攻擊概念的死點時，你的攻擊不受減值，只要至少獲得1個成功即可將你所理解的概念毀滅。你應當在攻擊前與ST在概念毀滅的效果上取得一致，然後再進行對概念之死的理解。</p><p>每次你攻擊一個目標的死點或死線後，你不可避免的受到5點嚴重傷害，該嚴重傷害恢復難度等同於惡性傷害。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="直死魔眼"></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>運動系統</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">人機改-骨骼</a> <a href="#s3">人機改-肌肉</a> <a href="#s4">人機改-皮膚</a></nav>
 <div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="碳化陶瓷合金骨骼" onclick="setBranch(this.dataset.b)">碳化陶瓷合金骨骼</button><button type="button" class="bb-btn" data-b="超合金納米骨骼" onclick="setBranch(this.dataset.b)">超合金納米骨骼</button><button type="button" class="bb-btn" data-b="超電磁骨骼" onclick="setBranch(this.dataset.b)">超電磁骨骼</button><button type="button" class="bb-btn" data-b="強作用力骨骼" onclick="setBranch(this.dataset.b)">強作用力骨骼</button><button type="button" class="bb-btn" data-b="骨骼鍊金術" onclick="setBranch(this.dataset.b)">骨骼鍊金術</button><button type="button" class="bb-btn" data-b="符咒骨骼" onclick="setBranch(this.dataset.b)">符咒骨骼</button><button type="button" class="bb-btn" data-b="魔像骨骼" onclick="setBranch(this.dataset.b)">魔像骨骼</button><button type="button" class="bb-btn" data-b="堅不可摧骨骼" onclick="setBranch(this.dataset.b)">堅不可摧骨骼</button><button type="button" class="bb-btn" data-b="蛋白質生化肌肉" onclick="setBranch(this.dataset.b)">蛋白質生化肌肉</button><button type="button" class="bb-btn" data-b="蛋白質生化肌肉II型" onclick="setBranch(this.dataset.b)">蛋白質生化肌肉II型</button><button type="button" class="bb-btn" data-b="納米肌肉" onclick="setBranch(this.dataset.b)">納米肌肉</button><button type="button" class="bb-btn" data-b="SEERS細胞進化肌肉" onclick="setBranch(this.dataset.b)">SEERS細胞進化肌肉</button><button type="button" class="bb-btn" data-b="人工超彈性皮膚" onclick="setBranch(this.dataset.b)">人工超彈性皮膚</button><button type="button" class="bb-btn" data-b="裝甲皮膚" onclick="setBranch(this.dataset.b)">裝甲皮膚</button><button type="button" class="bb-btn" data-b="自由行動皮膚" onclick="setBranch(this.dataset.b)">自由行動皮膚</button><button type="button" class="bb-btn" data-b="鏡面皮膚" onclick="setBranch(this.dataset.b)">鏡面皮膚</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="碳化陶瓷合金骨骼">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+500</span>
@@ -138,25 +154,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">碳化陶瓷合金骨骼</div>
 <div class="marks"><span class="mark attr">屬性：耐力+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="鋼筋鐵骨" data-level="D">
+<div class="tb" id="f-1-0" data-trait="鋼筋鐵骨" data-level="D">
 <div class="tb-name">鋼筋鐵骨<span class="rank">四特性</span></div>
 <div class="tb-text"><p>獲得3天生防禦，獲得1dr/精金</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="鋼筋鐵骨"></div>
 
 </div>
-<div class="tb" data-trait="排他" data-level="D">
+<div class="tb" id="f-1-1" data-trait="排他" data-level="D">
 <div class="tb-name">排他</div>
 <div class="tb-text"><p>不可與骨骼鍊金術共存</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="排他"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="D">
+<div class="tb" id="f-1-2" data-trait="能耗" data-level="D">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據3能源上限。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="D">
+<div class="tb" id="f-1-3" data-trait="超載" data-level="D">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得2點耐力，只能超載1次。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="超載"></div>
@@ -173,19 +189,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超合金納米骨骼</div>
 <div class="marks"><span class="mark attr">屬性：耐力+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升―鋼筋鐵骨" data-level="C">
+<div class="tb" id="f-1-4" data-trait="提升―鋼筋鐵骨" data-level="C">
 <div class="tb-name">提升―鋼筋鐵骨<span class="rank">三特性</span></div>
 <div class="tb-text"><p>天生防禦再獲得3點，獲得2DR/神兵，生命值上限增加3點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升―鋼筋鐵骨"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="C">
+<div class="tb" id="f-1-5" data-trait="能耗" data-level="C">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據9能源上限。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="C">
+<div class="tb" id="f-1-6" data-trait="超載" data-level="C">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得3點耐力，只能超載2次。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="超載"></div>
@@ -202,19 +218,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">超電磁骨骼</div>
 <div class="marks"><span class="mark attr">屬性：耐力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升―鋼筋鐵骨" data-level="B">
+<div class="tb" id="f-1-7" data-trait="提升―鋼筋鐵骨" data-level="B">
 <div class="tb-name">提升―鋼筋鐵骨<span class="rank">四特性</span></div>
 <div class="tb-text"><p>天生防禦再獲得6點，獲得6DR/魔法，以及4DR/神兵，2DR/- ，生命值上限再增加5點。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升―鋼筋鐵骨"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="B">
+<div class="tb" id="f-1-8" data-trait="能耗" data-level="B">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據15能源上限。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="B">
+<div class="tb" id="f-1-9" data-trait="超載" data-level="B">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得4點耐力，只能超載3次。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="超載"></div>
@@ -231,19 +247,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">強作用力骨骼</div>
 <div class="marks"><span class="mark attr">屬性：耐力+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升―鋼筋鐵骨" data-level="A">
+<div class="tb" id="f-1-10" data-trait="提升―鋼筋鐵骨" data-level="A">
 <div class="tb-name">提升―鋼筋鐵骨<span class="rank">三特性</span></div>
 <div class="tb-text"><p>天生防禦再獲得12點，獲得8DR/魔法，以及6DR/神兵，4DR/-，生命值上限再提升10點。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升―鋼筋鐵骨"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="A">
+<div class="tb" id="f-1-11" data-trait="能耗" data-level="A">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據30能源上限。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="A">
+<div class="tb" id="f-1-12" data-trait="超載" data-level="A">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得6點耐力，只能超載4次。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="超載"></div>
@@ -259,31 +275,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">骨骼鍊金術</div>
 <div class="marks"><span class="mark attr">屬性：耐力+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="本質改變" data-level="D">
+<div class="tb" id="f-1-13" data-trait="本質改變" data-level="D">
 <div class="tb-name">本質改變</div>
 <div class="tb-text"><p>本改造的本質變爲魔幻本質，並且後續的升級皆爲魔幻本質。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="本質改變"></div>
 
 </div>
-<div class="tb" data-trait="鍊金骨骼" data-level="D">
+<div class="tb" id="f-1-14" data-trait="鍊金骨骼" data-level="D">
 <div class="tb-name">鍊金骨骼<span class="rank">三特性</span></div>
 <div class="tb-text"><p>強韌檢定獲得3DP器械加值。反射檢定獲得3DP器械加值，生命值上限增加2點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="鍊金骨骼"></div>
 
 </div>
-<div class="tb" data-trait="排他" data-level="D">
+<div class="tb" id="f-1-15" data-trait="排他" data-level="D">
 <div class="tb-name">排他</div>
 <div class="tb-text"><p>不可與碳化陶瓷合金骨骼共存。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="排他"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="D">
+<div class="tb" id="f-1-16" data-trait="能耗" data-level="D">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據3能源上限。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="D">
+<div class="tb" id="f-1-17" data-trait="超載" data-level="D">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得2點耐力，只能超載1次。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="超載"></div>
@@ -300,25 +316,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">符咒骨骼</div>
 <div class="marks"><span class="mark attr">屬性：耐力+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升―鍊金骨骼" data-level="C">
+<div class="tb" id="f-1-18" data-trait="提升―鍊金骨骼" data-level="C">
 <div class="tb-name">提升―鍊金骨骼<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>強韌檢定再獲得3DP器械加值。反射檢定再獲得3DP器械加值，生命值上限再增加3點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升―鍊金骨骼"></div>
 
 </div>
-<div class="tb" data-trait="差價補全" data-level="C">
+<div class="tb" id="f-1-19" data-trait="差價補全" data-level="C">
 <div class="tb-name">差價補全</div>
 <div class="tb-text"><p>可以支付差價進行升級。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="差價補全"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="C">
+<div class="tb" id="f-1-20" data-trait="能耗" data-level="C">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據9能源上限。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="C">
+<div class="tb" id="f-1-21" data-trait="超載" data-level="C">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得3點耐力，只能超載2次。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="超載"></div>
@@ -335,25 +351,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">魔像骨骼</div>
 <div class="marks"><span class="mark attr">屬性：耐力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升―鍊金骨骼" data-level="B">
+<div class="tb" id="f-1-22" data-trait="提升―鍊金骨骼" data-level="B">
 <div class="tb-name">提升―鍊金骨骼<span class="rank">三特性</span></div>
 <div class="tb-text"><p>強韌檢定再獲得6DP器械加值。反射檢定再獲得6DP器械加值，生命值上限再增加5點。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升―鍊金骨骼"></div>
 
 </div>
-<div class="tb" data-trait="差價補全" data-level="B">
+<div class="tb" id="f-1-23" data-trait="差價補全" data-level="B">
 <div class="tb-name">差價補全</div>
 <div class="tb-text"><p>可以支付差價進行升級。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="差價補全"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="B">
+<div class="tb" id="f-1-24" data-trait="能耗" data-level="B">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據15能源上限。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="B">
+<div class="tb" id="f-1-25" data-trait="超載" data-level="B">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得4點耐力，只能超載3次。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="超載"></div>
@@ -370,25 +386,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">堅不可摧骨骼</div>
 <div class="marks"><span class="mark attr">屬性：耐力+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升―鍊金骨骼" data-level="A">
+<div class="tb" id="f-1-26" data-trait="提升―鍊金骨骼" data-level="A">
 <div class="tb-name">提升―鍊金骨骼<span class="rank">三特性</span></div>
 <div class="tb-text"><p>強韌檢定再獲得12DP器械加值。反射檢定再獲得12DP器械加值，生命值上限再增加10點。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升―鍊金骨骼"></div>
 
 </div>
-<div class="tb" data-trait="差價補全" data-level="A">
+<div class="tb" id="f-1-27" data-trait="差價補全" data-level="A">
 <div class="tb-name">差價補全</div>
 <div class="tb-text"><p>可以支付差價進行升級。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="差價補全"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="A">
+<div class="tb" id="f-1-28" data-trait="能耗" data-level="A">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據30能源上限。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="A">
+<div class="tb" id="f-1-29" data-trait="超載" data-level="A">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得6點耐力，只能超載4次。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="超載"></div>
@@ -405,31 +421,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">蛋白質生化肌肉</div>
 <div class="marks"><span class="mark attr">屬性：力量+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="人造肌肉" data-level="D">
+<div class="tb" id="f-1-30" data-trait="人造肌肉" data-level="D">
 <div class="tb-name">人造肌肉<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的近戰物理攻擊獲得1點附加成功，你的遠程攻擊獲得3DP器械加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="人造肌肉"></div>
 
 </div>
-<div class="tb" data-trait="高速移動" data-level="D">
+<div class="tb" id="f-1-31" data-trait="高速移動" data-level="D">
 <div class="tb-name">高速移動</div>
 <div class="tb-text"><p>你的陸地移動速度增加你人機改造最高支線等級（D1,C2,B3,A4）*10米。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="高速移動"></div>
 
 </div>
-<div class="tb" data-trait="槽位增加" data-level="D">
+<div class="tb" id="f-1-32" data-trait="槽位增加" data-level="D">
 <div class="tb-name">槽位增加</div>
 <div class="tb-text"><p>背部槽位+1.</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="槽位增加"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="D">
+<div class="tb" id="f-1-33" data-trait="能耗" data-level="D">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據3點能源上限。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="D">
+<div class="tb" id="f-1-34" data-trait="超載" data-level="D">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得2點力量，只能超載1次。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="超載"></div>
@@ -446,25 +462,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">蛋白質生化肌肉II型</div>
 <div class="marks"><span class="mark attr">屬性：力量+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升―人造肌肉" data-level="C">
+<div class="tb" id="f-1-35" data-trait="提升―人造肌肉" data-level="C">
 <div class="tb-name">提升―人造肌肉<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>近戰攻擊再獲得1點附加成功，遠程攻擊再獲得3DP器械加值，獲得1點全能量抗力。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升―人造肌肉"></div>
 
 </div>
-<div class="tb" data-trait="槽位增加" data-level="C">
+<div class="tb" id="f-1-36" data-trait="槽位增加" data-level="C">
 <div class="tb-name">槽位增加</div>
 <div class="tb-text"><p>背部槽位+1.</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="槽位增加"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="C">
+<div class="tb" id="f-1-37" data-trait="能耗" data-level="C">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據9點能源上限。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="C">
+<div class="tb" id="f-1-38" data-trait="超載" data-level="C">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得3點力量，只能超載2次。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="超載"></div>
@@ -481,25 +497,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">納米肌肉</div>
 <div class="marks"><span class="mark attr">屬性：力量+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升―人造肌肉" data-level="B">
+<div class="tb" id="f-1-39" data-trait="提升―人造肌肉" data-level="B">
 <div class="tb-name">提升―人造肌肉<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>近戰攻擊再獲得2點附加成功，遠程攻擊再獲得6DP器械加值，再獲得1點全能量抗力。</p><p>槽位增加：背部槽位+1.</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升―人造肌肉"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="B">
+<div class="tb" id="f-1-40" data-trait="能耗" data-level="B">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據15點能源上限。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="B">
+<div class="tb" id="f-1-41" data-trait="超載" data-level="B">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得4點力量，只能超載3次。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="超載"></div>
 
 </div>
-<div class="tb" data-trait="高速移動" data-level="B">
+<div class="tb" id="f-1-42" data-trait="高速移動" data-level="B">
 <div class="tb-name">高速移動</div>
 <div class="tb-text"><p>高速移動</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="高速移動"></div>
@@ -516,25 +532,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">SEERS細胞進化肌肉</div>
 <div class="marks"><span class="mark attr">屬性：力量+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升―人造肌肉" data-level="A">
+<div class="tb" id="f-1-43" data-trait="提升―人造肌肉" data-level="A">
 <div class="tb-name">提升―人造肌肉<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>近戰攻擊再獲得4點附加成功，遠程攻擊再獲得12DP器械加值，再獲得2點全能量抗力。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升―人造肌肉"></div>
 
 </div>
-<div class="tb" data-trait="進化肌肉" data-level="A">
+<div class="tb" id="f-1-44" data-trait="進化肌肉" data-level="A">
 <div class="tb-name">進化肌肉</div>
 <div class="tb-text"><p>SEERS細胞會根據你的戰鬥經驗逐漸進化。你每獲得10點經驗（只需獲得即可，無需將其在此消耗），就可以選擇永久性提升1點力量、1點全能量抗力、近戰攻擊再獲得1點附加成功或者遠程攻擊再獲得3DP器械加值。這可以重複獲取。資源中給予紅利的資源，針對本效果紅利經驗也有效，但是針對資源中直接送經驗的資源無法獲得本效果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="進化肌肉"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="A">
+<div class="tb" id="f-1-45" data-trait="能耗" data-level="A">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據30點能源上限。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="A">
+<div class="tb" id="f-1-46" data-trait="超載" data-level="A">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得6點力量，只能超載4次。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="超載"></div>
@@ -550,19 +566,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">人工超彈性皮膚</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="人造皮膚" data-level="D">
+<div class="tb" id="f-1-47" data-trait="人造皮膚" data-level="D">
 <div class="tb-name">人造皮膚<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你視爲穿戴一件輕甲：</p><p>分類：輕甲</p><p>盔甲基本屬性：盔甲防禦6/6</p><p>盔甲特殊屬性：【防彈】</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="人造皮膚"></div>
 
 </div>
-<div class="tb" data-trait="擬化" data-level="D">
+<div class="tb" id="f-1-48" data-trait="擬化" data-level="D">
 <div class="tb-name">擬化<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你可以非常精確地讓皮膚的每一個部分變色，這可以做出任意形狀的紋身，或者讓你像變色龍一樣隨意變色，你可以融入環境，你獲得隱形，這是一個C級科技本質的反偵測效果。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="擬化"></div>
 
 </div>
-<div class="tb" data-trait="耗能" data-level="D">
+<div class="tb" id="f-1-49" data-trait="耗能" data-level="D">
 <div class="tb-name">耗能</div>
 <div class="tb-text"><p>佔據3點能源上限。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="耗能"></div>
@@ -578,19 +594,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">裝甲皮膚</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升―人造皮膚" data-level="C">
+<div class="tb" id="f-1-50" data-trait="提升―人造皮膚" data-level="C">
 <div class="tb-name">提升―人造皮膚<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>皮膚的外表可以發生更完全的轉變，讓它變得更加堅固，這是肉眼可見的。在這種情況下，其盔甲防禦變爲8/8.並且盔甲特殊屬性獲得【防能量武器】特性。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升―人造皮膚"></div>
 
 </div>
-<div class="tb" data-trait="提升―擬化" data-level="C">
+<div class="tb" id="f-1-51" data-trait="提升―擬化" data-level="C">
 <div class="tb-name">提升―擬化<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你現在的反偵測等級變爲B級。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升―擬化"></div>
 
 </div>
-<div class="tb" data-trait="耗能" data-level="C">
+<div class="tb" id="f-1-52" data-trait="耗能" data-level="C">
 <div class="tb-name">耗能</div>
 <div class="tb-text"><p>佔據9點能源上限。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="耗能"></div>
@@ -606,19 +622,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">自由行動皮膚</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由行動" data-level="C">
+<div class="tb" id="f-1-53" data-trait="自由行動" data-level="C">
 <div class="tb-name">自由行動</div>
 <div class="tb-text"><p>你免疫水壓帶來的影響。你免疫困難地形。你免疫環境帶來的環境減值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="自由行動"></div>
 
 </div>
-<div class="tb" data-trait="融身入石" data-level="C">
+<div class="tb" id="f-1-54" data-trait="融身入石" data-level="C">
 <div class="tb-name">融身入石<span class="rank">三特性</span></div>
 <div class="tb-text"><p>每天一次，消耗10點能能源，每次持續1+每點耐力上的附加成功數/小時，可以裸身潛入地面，將沒有施加魔法的土石地面視爲水體，可以在其中以游泳速度行動，經過的地方會重新化爲堅固的土石。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="融身入石"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="C">
+<div class="tb" id="f-1-55" data-trait="能耗" data-level="C">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據9點能源上限。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="能耗"></div>
@@ -634,13 +650,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">鏡面皮膚</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="鏡面" data-level="B">
+<div class="tb" id="f-1-56" data-trait="鏡面" data-level="B">
 <div class="tb-name">鏡面<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你免疫C級以下能量武器的傷害，並具有2點全能量抗力，這可以跟人工肌肉提供的能量抗力疊加。同時你由“擬化”帶來的反偵測效果提升至B級。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="鏡面"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="B">
+<div class="tb" id="f-1-57" data-trait="能耗" data-level="B">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據15點能源</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="能耗"></div>

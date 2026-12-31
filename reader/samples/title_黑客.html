@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>黑客</h1>
@@ -130,20 +146,20 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>在第七龍神 2020 的世界中，代表人類最後的防線，從雲機構第 13 小隊 S 級戰鬥人員中，代表現代科技的黑客們通過衛星以及電腦網絡對數字化遊戲世界的數據進行入侵，獲得改變世界構造的力量來戰鬥。這一原本只能應用與數字化遊戲世界的技術，主神開放這一特殊稱號和技藝給輪迴小隊隊員，直接通過主神的龐大系統入侵所有輪迴世界數據的技術就是真正的輪迴小隊黑客。</p><p>需要注意的是，本稱號下的所有能力皆爲影響心靈的效果。</p><p>## 必備電腦</p><p>想要使用黑客稱號中的能力必須擁有一臺至少 D 級支線以上的電腦，例如主神手錶增強組件中的超高性能計算插件、艾米利商業電腦、伺服骷髏等都可以符合以上要求。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓黑客 D 級技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="Hack one" data-level="D">
+<div class="tb" id="f-1-0" data-trait="Hack one" data-level="D">
 <div class="tb-name">Hack one<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你以一個標準動作對敏感範圍內一個目標發動黑客入侵，你進行智力 + 電腦（黑客）檢定，目標意志豁免，若你成功，則對其造成差值的入侵不良狀態點數。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="Hack one"></div>
 
 </div>
-<div class="tb" data-trait="電腦使用" data-level="D">
+<div class="tb" id="f-1-1" data-trait="電腦使用" data-level="D">
 <div class="tb-name">電腦使用<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的電腦技能提升 1 級，最大到 5 ，並且你根據你所使用的電腦獲得器械加值，該電腦每有 1 級支線等級，則你在使用時獲得 2DP 修行加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="電腦使用"></div>
@@ -158,19 +174,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓黑客 C 級技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="Hack gem" data-level="C">
+<div class="tb" id="f-1-2" data-trait="Hack gem" data-level="C">
 <div class="tb-name">Hack gem<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你以一個標準動作對敏感範圍內所有敵對目標發動黑客入侵，你進行智力 + 電腦（黑客）檢定標意志豁免，若你成功，則對其造成差值的入侵不良狀態點數。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="Hack gem"></div>
 
 </div>
-<div class="tb" data-trait="快速破解" data-level="C">
+<div class="tb" id="f-1-3" data-trait="快速破解" data-level="C">
 <div class="tb-name">快速破解</div>
 <div class="tb-text"><p>當戰鬥開始時，如果黑客在投擲先攻時第一個行動，則可以立即消耗 1 點意志力，立即發動一次“ Hack one ”。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="快速破解"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 電腦使用" data-level="C">
+<div class="tb" id="f-1-4" data-trait="提升 - 電腦使用" data-level="C">
 <div class="tb-name">提升 - 電腦使用</div>
 <div class="tb-text"><p>你的電腦技能提升 1 級，最大到 5 ，並且你根據你所使用的電腦獲得器械加值，該電腦每有 1 級支線等級，則你在使用時獲得 2DP 修行加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升 - 電腦使用"></div>
@@ -184,19 +200,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓黑客 B 級技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="黑客入侵" data-level="B">
+<div class="tb" id="f-1-5" data-trait="黑客入侵" data-level="B">
 <div class="tb-name">黑客入侵<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你成功造成入侵不良狀態點數時，你可以立即消耗 5 點意志力，立刻獲得一個額外的標準動作，但是這一動作只能用來施展黑客技能，這一效果每輪只能施展一次。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="黑客入侵"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 電腦使用" data-level="B">
+<div class="tb" id="f-1-6" data-trait="提升 - 電腦使用" data-level="B">
 <div class="tb-name">提升 - 電腦使用</div>
 <div class="tb-text"><p>你的電腦技能提升 1 級，最大到 5 ，並且你根據你所使用的電腦獲得器械加值，該電腦每有 1 級支線等級，則你在使用時獲得 2DP 修行加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升 - 電腦使用"></div>
 
 </div>
-<div class="tb" data-trait="禁斷的祕技" data-level="B">
+<div class="tb" id="f-1-7" data-trait="禁斷的祕技" data-level="B">
 <div class="tb-name">禁斷的祕技</div>
 <div class="tb-text"><p>你以一個整輪動作，消耗 5 點意志力，選擇敏感範圍內的所有友方目標，所有友方目標在這一輪內忽略 A 級以下能力造成的任意傷害，這視爲 9999 點傷害忽略，但是由於無法承受傷害，自爆或者自殘之類的能力也判定爲不滿足發動條件無法發動。本能力無法免疫真空造成的窒息，屬性傷害，衰老造成的自然死亡，不良狀態點數等。本技能每部影片只能使用一次。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="禁斷的祕技"></div>
@@ -210,12 +226,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>B 數據鐳射光<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>敏感範圍</span><span><b>目標</b>友方目標</span><span><b>持續</b>5輪</span></div>
 <div class="effect"><p>持續時間內，範圍內所有目標身上的所有不良狀態點數每輪分別回覆1點</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>非法邪惡<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>敏感範圍</span><span><b>目標</b>見下</span><span><b>持續</b>一場景</span></div>
 <div class="effect"><p>對範圍內所有有入侵不良點數的目標發動；每有1點入侵不良狀態點數，其攻擊、防禦以及對抗性檢定承受1DP器械減值</p></div>
@@ -223,27 +239,27 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>邏輯視窗炸彈<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>感知*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>5輪</span></div>
 <p>利用目標心靈陰影的錯誤，引發一連串的錯誤視窗。</p><div class="effect"><p>發動黑客入侵，智力+電腦（黑客）檢定對意志豁免；成功則目標被錯視視窗遮住視線，視為目盲，任何其他單位對其視為隱形</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>殭屍電腦<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>感知*10米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>見下</span></div>
 <p>透過侵佔目標腦內思考權限，以此將目標思考能力化爲自己所用。</p><div class="effect"><p>智力檢定對目標意志豁免；成功降低目標智力至最低0，每降低1點提升你1點智力（能量加值）；目標每輪豁免可回復</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>再生<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>敏感範圍</span><span><b>目標</b>所有友方目標</span><span><b>持續</b>5輪</span></div>
 <div class="effect"><p>所有受到影響的目標獲得相當於黑客稱號等級/點快速醫療</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>全體睡眠<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>敏感範圍</span><span><b>目標</b>見下</span><span><b>持續</b>見下</span></div>
 <div class="effect"><p>只能對射程內有入侵不良點數的目標發動；目標意志豁免DC為其身上入侵不良點數，失敗進入睡眠直至入侵不良狀態消失</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>全體詛咒<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>以自己爲中心</span><span><b>範圍</b>敏感範圍</span><span><b>目標</b>見下</span><span><b>持續</b>見下</span></div>
 <div class="effect"><p>對範圍內身上有入侵不良點數的目標發動；目標每輪受1點精神惡性傷害，持續到入侵不良狀態消失；一種詛咒效果</p></div>
@@ -251,27 +267,27 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-7" data-branch="">
 <h4>失落之力 X<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點意志力</span><span><b>射程</b>以你爲中心</span><span><b>範圍</b>敏感範圍</span><span><b>目標</b>見下</span><span><b>持續</b>見下</span></div>
 <div class="effect"><p>對範圍內有入侵不良點數的目標發動；每1點入侵不良狀態點數造成1點精神嚴重傷害並附加劇痛、精神束縛、麻痹或疲乏之一，無法豁免、不可疊加；然後清空其入侵不良點數</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-8" data-branch="">
 <h4>攻擊優勢<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>敏感範圍</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>1輪</span></div>
 <div class="effect"><p>智力+電腦（黑客）檢定，目標攻擊檢定獲成功數DP器械加值；若同時擁有防禦優勢，可整輪動作+1點意志力同時啟動兩者</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-9" data-branch="">
 <h4>防禦優勢<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>敏感範圍</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>1輪</span></div>
 <div class="effect"><p>智力+電腦（黑客）檢定，目標防禦獲成功數DP器械加值；若同時擁有攻擊優勢，可整輪動作+1點意志力同時啟動兩者</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-10" data-branch="">
 <h4>黑洞防禦<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>3點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>5輪</span></div>
 <p>將一切發送到你的封包全部捨棄！</p><div class="effect"><p>智力+電腦（黑客）檢定並記錄成功數；持續時間內遠程攻擊需意志檢定超過成功數才能命中，否則消失；每次攻擊降低1點成功數</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-11" data-branch="">
 <h4>瘋狂相鬥<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>3點意志力</span><span><b>射程</b>敏感範圍</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>1輪</span></div>
 <div class="effect"><p>只能對有入侵不良點數的目標發動；目標意志豁免DC為入侵不良點數，失敗被控制，如同奴役術，但無法強制自殘</p></div>

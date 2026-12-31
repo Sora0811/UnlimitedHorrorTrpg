@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>島田忍術</h1>
@@ -131,16 +147,16 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s1">附屬</a> <a href="#s2">技能</a> <a href="#extra-features">其他特性</a></nav>
 <section id="s1" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>合金武士刀<span class="rank">生成</span><span class="ref">p10</span></h3><div class="ftext"><p>島田武器：你獲得合金武士刀以及合金肋差，或者獲得一把多功能特種弓以及六十支合金羽箭。</p></div></article>
-<article class="feature"><h3>合金肋差<span class="rank">生成</span><span class="ref">p10</span></h3><div class="ftext"><p>島田武器：你獲得合金武士刀以及合金肋差，或者獲得一把多功能特種弓以及六十支合金羽箭。</p></div></article>
-<article class="feature"><h3>多功能特種弓<span class="rank">生成</span><span class="ref">p10</span></h3><div class="ftext"><p>島田武器：你獲得合金武士刀以及合金肋差，或者獲得一把多功能特種弓以及六十支合金羽箭。</p></div></article>
-<article class="feature"><h3>合金羽箭<span class="rank">生成</span><span class="ref">p10</span></h3><div class="ftext"><p>島田武器：你獲得合金武士刀以及合金肋差，或者獲得一把多功能特種弓以及六十支合金羽箭。</p></div></article>
+<article class="feature" id="a-1-0"><h3>合金武士刀<span class="rank">生成</span><span class="ref">p10</span></h3><div class="ftext"><p>島田武器：你獲得合金武士刀以及合金肋差，或者獲得一把多功能特種弓以及六十支合金羽箭。</p></div></article>
+<article class="feature" id="a-1-1"><h3>合金肋差<span class="rank">生成</span><span class="ref">p10</span></h3><div class="ftext"><p>島田武器：你獲得合金武士刀以及合金肋差，或者獲得一把多功能特種弓以及六十支合金羽箭。</p></div></article>
+<article class="feature" id="a-1-2"><h3>多功能特種弓<span class="rank">生成</span><span class="ref">p10</span></h3><div class="ftext"><p>島田武器：你獲得合金武士刀以及合金肋差，或者獲得一把多功能特種弓以及六十支合金羽箭。</p></div></article>
+<article class="feature" id="a-1-3"><h3>合金羽箭<span class="rank">生成</span><span class="ref">p10</span></h3><div class="ftext"><p>島田武器：你獲得合金武士刀以及合金肋差，或者獲得一把多功能特種弓以及六十支合金羽箭。</p></div></article>
 </div></section>
 <section id="s2" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>聲吶箭<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>無</span><span><b>射程</b>弓箭射程範圍內任一一點爲中心</span><span><b>範圍</b>邊長10米範圍內</span><span><b>目標</b>無</span><span><b>持續</b>1輪</span></div>
 <p>竜系的島田忍者們通過訓練神龍信仰之力的掌控方式獲得了一種全新的用法，將神龍信仰之力灌注在箭上，以波動的形式釋放並感知它的反射。</p><div class="effect"><p>效果針對該區域，島田忍者獲得該區域的詳細情況，如同針對該區域擁有盲感一般。</p></div>
@@ -148,37 +164,37 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>閃<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>見下</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>斬系的島田忍者們通過對於肋差的無比了解使得使用刀上一個合適的地方來反彈敵方的武器成爲可能。</p><div class="effect"><p>當你受到遠程攻擊時，攻擊者在你的敏感範圍之內，且你持有短劍時，你啓動本能力。你對對你進行該次遠程攻擊的目標進行一次白刃攻擊檢定，若你的成功數大於該次遠程攻擊的成功數，則你可以反彈該次遠程攻擊。被反彈的遠程攻擊視爲由你施展，目標僅限爲原主人，攻擊檢定數爲原主人的攻擊DP檢定並繼承其所有特性，如常扣除目標防禦後進行攻擊檢定。 這個能力使用後，需要等待4輪才能再次使用。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>散射箭<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>弓箭射程範圍內任一一點爲中心</span><span><b>範圍</b>邊長5米範圍內</span><span><b>目標</b>所有敵對目標</span><span><b>持續</b>立即</span></div>
 <p>竜系的島田忍者們通過將神龍信仰之力灌注在箭上，在落地之時引爆造就了一種全新的箭。</p><div class="effect"><p>你對該範圍內的所有敵對目標分別進行一次弓箭攻擊。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>影<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>所有目標（不分敵我）</span><span><b>持續</b>立即</span></div>
 <p>斬系的島田忍者們通過強化自己的身體使得他們擁有了快速移動的方式。</p><div class="effect"><p>你立即移動相當於你基礎移動速度的一條直線，並對直線上的所有目標（不分敵我）進行一次白刃近戰普通攻擊，若成功造成傷害，則再計算目標傷害減免等能力後，最終傷害減半。 這個能力使用後，需要等待4輪才能再次使用，若此技能擊殺了敵人，那麼將清除冷卻。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>本能射擊<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>無</span><span><b>射程</b>弓箭射程範圍內任一一點爲中心</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>常年的訓練，竜系的島田忍者已經把射擊演化爲喫飯睡覺一樣平常的事。</p><div class="effect"><p>被動：你現在可以使用一個迅捷動作瞄準來獲得整輪瞄準的效果。但是一輪依然只能瞄準一次。 你進行兩次遠程攻擊射擊攻擊，並且這兩隻箭不視爲一次攻擊，你可以選擇分別攻擊2個目標或者一個目標攻擊2次。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>龍神劍氣<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>至解消</span></div>
 <div class="effect"><p>啓動後，持續時間內你的攻擊檢定獲得12DP招式加值，並且你的觸及增加5米，同時每次攻擊可以攻擊觸及範圍內的所有敵人，如同順勢斬一般，但是沒有減值。 本能力需要每輪消耗你1點意志力維持。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>斬<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>附加在一次近戰攻擊動作中</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>島田的斬系忍者們喊出口號“竜神の剣を喰らえ”，啓動合金武士刀，將神龍的力量賦予其上。</p><div class="effect"><p>你本次攻擊造成的所有傷害在計算目標傷害降低等能力後，額外再造成其傷害數一半的傷害，傷害類型和特性與之前的傷害相同，特殊的，這些傷害計算在傷害上限之內。 本能力每場景只能使用一次。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-7" data-branch="">
 <h4>竜<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>弓箭射程</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>島田的竜系忍者們時喊出口號“竜が我が敵を喰らう”，啓動了紋身，將神龍的力量凝聚於合金羽箭之上，射出一支附帶北風神龍之力的羽箭。</p><div class="effect"><p>你進行一次遠程弓箭攻擊，若成功命中，則對目標額外造成相當於你敏捷值的物理嚴重傷害，特殊的，這些傷害計算在傷害上限之內。然後，箭矢會變成神龍繼續前進，對目標直線上的所有敵人繼續造成範圍物理嚴重傷害，傷害值爲前者所受到的最終傷害的一半，目標反射豁免，並且神龍可以穿越障礙物繼續前進，完全掩蔽的敵人無法避免本次傷害。神龍最多會移動基礎弓箭射程的距離或者直至沒有傷害爲止。</p></div>
@@ -188,17 +204,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 </section>
 <section id="extra-features" class="block"><h2>其他特性</h2><div class="features">
-<article class="feature">
+<article class="feature" id="f-0-0">
 <h3>徒手攀爬<span class="ref">p7、p8</span></h3>
 <div class="ftext"><p>依靠體術，島田的忍者們可以在光滑的玻璃上徒手上下，也可以像燕子般在障礙間飛舞。島田忍者獲得蛛行術。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-0-1">
 <h3>神龍護體<span class="ref">p7、p9</span></h3>
 <div class="ftext"><p>常年的訓練，斬系的島田忍者們對於神龍之力的應用已經出神入化。以一個反射動作，你可以啓動一個護盾，護盾如同臨時生命一般，最大值等於你的傳奇耐力，護盾持續時間6輪，這個能力每場景只能發動一次。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-0-2">
 <h3>島田武器 <span class="rank">雙特性</span><span class="ref">p7、p10</span></h3>
 <div class="ftext"><p>你獲得合金武士刀以及合金肋差，或者獲得一把多功能特種弓以及六十支合金羽箭。</p></div>
 

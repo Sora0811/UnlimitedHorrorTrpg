@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>惡靈騎士</h1>
 <div class="meta"><span><b>本質</b>特異本質</span><span><b>取得價格</b>B+3600</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性血統</span>
@@ -137,31 +153,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：決心 +4 力量 +4 耐力 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="復仇天使" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="復仇天使" data-level="一次性">
 <div class="tb-name">復仇天使<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>作爲被放逐的天使，惡靈騎士同時具有光與暗的特性。在判定血統時，惡靈騎士視爲同時具有光明生物和黑暗生物類別，這意味着惡靈騎士承受光明生物和黑暗生物帶來的負面效果。但是其又不是真正的光明生物和黑暗生物，因此無法強化光明生物和黑暗生物相關的能力，同時也無法通過其他能力變爲光明生物和黑暗生物，一旦獲得則直接爆體而亡。惡靈騎士的任何攻擊皆獲得【神聖】與【褻瀆】特性，並且其意志和強韌檢定中獲得 6DP 神聖加值以及 6DP 褻瀆加值。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="復仇天使"></div>
 
 </div>
-<div class="tb" data-trait="地獄騎士" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="地獄騎士" data-level="一次性">
 <div class="tb-name">地獄騎士</div>
 <div class="tb-text"><p>惡靈騎士是出色的騎手和駕駛者。角色在進行駕駛相關檢定時獲得 6DP 內在加值。</p><p>惡靈騎士可以通過 1 小時的儀式，將總體積不超過自身意志值 *2 的機械類載具與自己進行靈魂綁定，被綁定的載具本質變爲特異本質，並且針對惡靈騎士獲得【認主】特性。</p><p>綁定的載具平時藏於一個特殊位面內，角色可通過一個自由動作召喚靜止狀態載具出現在角色身邊（會受到空間大小限制），或在保持接觸的情況下，通過自由動作遣散空載載具。</p><p>綁定後的載具可通過惡靈騎士的意識進行操作，這意味着角色可以遠程遙控載具，但是規則如同一般操作一樣，其有效操作距離相當於角色的感知 / 公里範圍。若超過範圍，則該載具自動返回特殊位面中。</p><p>需要注意的是，角色無法與載具感知相連，所以一旦載具離開角色的感知範圍後，角色將無法確定載具的動向，情況和位置。</p><p>角色同一時間只能綁定一個載具，綁定新的將解除舊有的。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="地獄騎士"></div>
 
 </div>
-<div class="tb" data-trait="煉獄活力" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="煉獄活力" data-level="一次性">
 <div class="tb-name">煉獄活力</div>
 <div class="tb-text"><p>因爲來自下界的“祝福”，陰影中的惡靈騎士異常強大。在非日光直射情況下，惡靈騎士將自動展露出燃火顱骨的真容。真容狀態下，角色獲得2點快速醫療，並且可以使用“地獄之火”與“審判之眼”，角色可通過每輪消耗一個自由動作維持壓制真容。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="煉獄活力"></div>
 
 </div>
-<div class="tb" data-trait="審判之眼" data-level="一次性">
+<div class="tb" id="f-1-3" data-trait="審判之眼" data-level="一次性">
 <div class="tb-name">審判之眼</div>
 <div class="tb-text"><p>惡靈騎士的眼睛能洞悉靈魂並將之撕裂。角色獲得黑暗視覺與靈視。並且角色可以以一個標準動作，選擇一個敏感範圍內的目標，雙方以意志對抗，若目標失敗，則受到失敗數的恐懼點數，可以疊加。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="審判之眼"></div>
 
 </div>
-<div class="tb" data-trait="地獄之火" data-level="一次性">
+<div class="tb" id="f-1-4" data-trait="地獄之火" data-level="一次性">
 <div class="tb-name">地獄之火<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>下層界的烈火永不停息的奔流在惡靈騎士體內。通過一個自由動作，角色可以將地獄烈焰包覆自身。在烈焰覆體狀態下，角色的所有近戰物理傷害造成的傷害變爲精神傷害，並且額外獲得【魔法】【幽冥】特性。若目標受到傷害，則同時受到等額的劇痛點數，強韌豁免。</p><p>角色也可以將地獄之火作爲投擲武器使用，基本射程相當於角色的意志值 *10 米，武器傷害爲角色決心值的一半，造成精神傷害，獲得【魔法】【幽冥】特性。若目標受到傷害，則同時受到等額的劇痛點數，強韌豁免。</p><p>特殊：角色手持的近戰武器，以及所綁定的載具皆可獲得地獄之火的影響。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="地獄之火"></div>

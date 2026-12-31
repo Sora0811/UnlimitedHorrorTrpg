@@ -123,26 +123,42 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>上古之血</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能樹</a> <a href="#s3">背景</a> <a href="#s4">特殊</a> <a href="#s5">唯一</a> <a href="#extra-features">其他特性</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D ：“ Catch me if you can. ”</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：靈能</span><span class="mark tree">技能樹：開啓上古之血 D 級技能樹</span><span class="mark attr">屬性：敏捷 +2 決心 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="上古之子" data-level="D">
+<div class="tb" id="f-1-0" data-trait="上古之子" data-level="D">
 <div class="tb-name">上古之子</div>
 <div class="tb-text"><p>你可以學習和使用相當於你血統等級的靈能通用技能。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="上古之子"></div>
 
 </div>
-<div class="tb" data-trait="燕子" data-level="D">
+<div class="tb" id="f-1-1" data-trait="燕子" data-level="D">
 <div class="tb-name">燕子</div>
 <div class="tb-text"><p>你可以用敏捷代替力量進行白刃攻擊檢定。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="燕子"></div>
@@ -157,13 +173,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓上古之血 C 級技能樹</span><span class="mark attr">屬性：敏捷 +3 ，決心 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="白霜終結者" data-level="C">
+<div class="tb" id="f-1-2" data-trait="白霜終結者" data-level="C">
 <div class="tb-name">白霜終結者</div>
 <div class="tb-text"><p>終結白霜是每一位是每位上古之血繼承者的使命，隨着血脈能量的覺醒，白霜對他們來說不再是致死的風暴，而是象徵着重生的涅盤之火。你仍正常受到寒冷傷害，但在傷害結算之後，每受到 1 點寒冷傷害便可將生命值上的 1 點【 B 】轉化爲【完好】，每 2 點寒冷傷害可使 1 點【 L 】轉化爲【 B 】，每 4 點寒冷傷害可使 1 點【 A 】轉化爲【 L 】，每個場景轉化的點數不可以超過上古之血的上限。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="白霜終結者"></div>
 
 </div>
-<div class="tb" data-trait="覺醒" data-level="C">
+<div class="tb" id="f-1-3" data-trait="覺醒" data-level="C">
 <div class="tb-name">覺醒</div>
 <div class="tb-text"><p>當你進行靈能現象時，你可以進行相當於你血統等級 / 次的檢定，然後你選擇其中的一次作爲結果。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="覺醒"></div>
@@ -177,13 +193,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓上古之血 B 級技能樹</span><span class="mark attr">屬性：敏捷 +4 ，決心 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="瞬光斬黯黮" data-level="B">
+<div class="tb" id="f-1-4" data-trait="瞬光斬黯黮" data-level="B">
 <div class="tb-name">瞬光斬黯黮</div>
 <div class="tb-text"><p>在進行白刃攻擊時，若你使用敏捷代替力量進行攻擊檢定，則你也可以用敏捷代替力量計算你的傷害上限。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="瞬光斬黯黮"></div>
 
 </div>
-<div class="tb" data-trait="世界之門" data-level="B">
+<div class="tb" id="f-1-5" data-trait="世界之門" data-level="B">
 <div class="tb-name">世界之門<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得“無限之門”靈能。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="世界之門"></div>
@@ -197,7 +213,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓上古之血 A 級技能樹</span><span class="mark attr">屬性：敏捷 +6 ，決心 +6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="能量掌控" data-level="A">
+<div class="tb" id="f-1-6" data-trait="能量掌控" data-level="A">
 <div class="tb-name">能量掌控<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你在白刃攻擊檢定和反射檢定上獲得等同於你敏捷值的內在加值。你每輪行動結束後都可以獲得 1 個標準動作，該標準動作只能用來進行近戰白刃攻擊。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="能量掌控"></div>
@@ -211,19 +227,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +16 ，決心 +8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="飄渺不定" data-level="S">
+<div class="tb" id="f-1-7" data-trait="飄渺不定" data-level="S">
 <div class="tb-name">飄渺不定<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>以一個標準動作消耗等同於靈能上限一半的靈能開啓，你所有移動方式皆轉化爲瞬間移動，但移動的距離不變。在你自己的回合，你本體會快速的在亞空間和現實之間切換，所以敵人無法在你的回合對你使用目標爲單體的能力，除非該能力可以跨位面生效。你的每一次攻擊都會使敵人措手不及，這是一個 S 級的措手不及能力，持續意志值 *1 輪。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="飄渺不定"></div>
 
 </div>
-<div class="tb" data-trait="先發制人" data-level="S">
+<div class="tb" id="f-1-8" data-trait="先發制人" data-level="S">
 <div class="tb-name">先發制人</div>
 <div class="tb-text"><p>先發制人</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="先發制人"></div>
 
 </div>
-<div class="tb" data-trait="單屬性上限突破" data-level="S">
+<div class="tb" id="f-1-9" data-trait="單屬性上限突破" data-level="S">
 <div class="tb-name">單屬性上限突破</div>
 <div class="tb-text"><p>單屬性上限突破</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="單屬性上限突破"></div>
@@ -237,12 +253,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>相位移動<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>迅捷動作</span><span><b>消耗</b>1 點靈能</span><span><b>目標</b>自身</span><span><b>持續</b>一輪</span></div>
 <p>你短暫的虛化，以穿過一些障礙物</p><div class="effect"><p>啓動後，失去碰撞體積，在移動時可以穿越非力場性質的障礙物和其他目標，但是你移動結束時無法與障礙物或者其他目標處於一起，否則你會強制移動到距離你最近的空間內，並受到相當於強制移動距離的無法避免的惡性傷害。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>先發制人<span class="price">D+1000</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>1 點靈能</span><span><b>目標</b>自身</span><span><b>持續</b>1 輪</span></div>
 <p>“先下手爲強。”</p><div class="effect"><p>每場景一次，當你進行先攻投擲時，若你的先攻高於所有戰鬥參與者，你可以支付 1 點上古之血，使該輪內你所有攻擊都會使對方陷入措手不及，這是一個 C 級措手不及效果。同時，你可以在攻擊前選擇進行一次敏捷檢定，對方以沉着檢定進行對抗，若你勝出，則使對方震懾一輪，若你失敗，則對方會從措手不及中恢復過來。</p><p>你的“上古之血 ” 血統每提升一級，你便可以支付差價升級一次本技能，依次支付 DD+500/CC+1000/BB+2000 進行升級，這會使本技能造成的措手不及等級提升至 B/A/S 級。</p></div>
@@ -250,17 +266,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>閃擊<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>3 點靈能</span><span><b>目標</b>自身</span><span><b>持續</b>一輪</span></div>
 <div class="effect"><p>你本輪內的衝鋒不再受到“必須沿直線移動”以及“必須有一條暢通無阻的清晰路徑”的限制，可以衝鋒任意一個你可以精確定位的敵人。並且在衝鋒過程中，你可以忽略所有體積小於你體積一半並且可能阻礙你進行衝鋒的物體，你甚至可以向天空中的目標衝鋒，在衝鋒結束後若你沒有滯留在天空中的能力，則會如常墜落。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>瞬斬<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>3 點靈能</span><span><b>射程</b>敏感範圍</span><span><b>目標</b>最多不超出你傳奇敏捷 / 個目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>按照你選擇的順序，依次瞬移至目標身後進行一次斬擊，最後回到你原先處於的位置，這是一個整輪動作。第一個被此招式攻擊的目標視爲措手不及，這是一個 D 級措手不及的能力。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-4" data-branch="">
 <h4>極速回避<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>3 點靈能</span><span><b>目標</b>自身</span><span><b>持續</b>立即</span></div>
 <p>伴隨着瑩綠色的光芒閃過，本應受制於敵人劍下的你已經繞到了對方身後。</p><div class="effect"><p>當人物受到任意攻擊時，可以支付 3 點上古之血，以反射動作移動至多等同於自身基礎移動速度的距離，這次移動視爲瞬間移動。</p></div>
@@ -268,12 +284,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-5" data-branch="">
 <h4>閃電穿刺<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>5 點靈能</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>你發動一次特殊的衝鋒攻擊，這次衝鋒攻擊具有以下額外特性：</p><p>1. 此次衝鋒中你的基礎移動速度提升一倍，並可以如一陣風一樣穿過阻擋你的生物以及障礙物，這被視爲一次瞬間移動。</p><p>2. 你可以對所有被你穿過的敵人進行一次攻擊。</p><p>3. 該次攻擊具有【高速 8 】效果，若已具備高速，則改爲增加 4 點高速。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-6" data-branch="">
 <h4>斬<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>包含在一次攻擊動作中</span><span><b>消耗</b>5 點靈能</span><span><b>目標</b>自身</span><span><b>持續</b>立即</span></div>
 <p>隨着對血脈的熟悉，你能更加靈巧地使用自己的血脈力量了——比方說在攻擊敵人的一瞬間將武器虛化。</p><div class="effect"><p>你的本次攻擊視爲接觸攻擊，並且可以無視目標防禦上的格擋加值，傷害類型轉化爲力場傷害。</p></div>
@@ -281,7 +297,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-7" data-branch="">
 <h4>能量暴走<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>所有靈能</span><span><b>範圍</b>特殊</span><span><b>目標</b>範圍內所有單位</span><span><b>持續</b>5 輪</span></div>
 <p>歷代上古之血的擁有者們幾乎沒有一個能完美地控制住自己能量，當他們情緒出現極大的波動時，蘊含在她們體內的巨大能量將噴湧而出，在主神的改造下，選擇這一血脈的輪迴者也可以透過自我刺激的方式引發能量暴走。</p><div class="effect"><p>持續內除非人物失去意識，否則一經啓動無法自主停止。施展此能力後，靈能會停止自動恢復，持續一週。</p><p>消耗一個整輪動作和所有靈能，你發出一陣持續的，尖銳的咆哮。</p><p>與你距離在 100 米內的所有生物每輪會受到等同你消耗的靈能能量一半的純能量嚴重傷害，意志豁免。同時，範圍內的生物需要與你進行一次意志對抗，若失敗，則獲得無法豁免的 15 點耳鳴點數，無法疊加。在此範圍內的生物若想主動進行移動則必須以力量 + 運動（掙脫）與你的意志進行對抗，每有一點差值，便在移動速度上承受 10 米減值。</p><p>與你距離在 101-500 米內的生物每輪會受到等同於你消耗的靈能 1/3 的純粹能量嚴重傷害，意志豁免，每輪開始時他們都會被能量暴走產生的漩渦拉向你的位置。同時，範圍內的生物需要與你進行一次意志對抗，若失敗，則獲得無法豁免的 10 點耳鳴點數，無法疊加。其以力量 + 運動（掙脫）與你的意志進行對抗，每有一點差值，便會被拉近 5 米。</p><p>與你距離在 501 米到感知 *100 米範圍內的生物每輪會受到等同於你消耗的靈能四分之一的純粹能量嚴重傷害，意志豁免。</p><p>與此同時，你周圍一公里的範圍內所有 A 級或以下的空間能力都將被禁用（禁用的意思是不許使用而非使用後無效）。</p><p>在本技能結束後，你會立刻承受等同於你所消耗的靈能能量數的沮喪點數，該沮喪點數不可豁免，即便有免疫沮喪點數或免疫心靈效果的能力也會如常承受該沮喪點數帶來的一切影響，但不會使你陷入毀滅性後果。</p></div>
@@ -293,7 +309,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <section id="s4" class="block"><h2>特殊</h2><div class="prose"><p>在激發上古之血的力量時，人物周邊會散發出無法以任何手段掩蓋的瑩綠色光芒，在藉由上古之血的力量進行高速移動時看上去就像一道瑩綠色的流光在敵人之間流竄，在發動上古之血能力後，直到你下一輪行動前，你在隱藏檢定結果上承受等同於血統等級的減值。</p></div></section>
 <section id="s5" class="block"><h2>唯一</h2><div class="prose"><p>同一隊輪迴小隊中，只有一人可選擇此血統。</p></div></section>
 <section id="extra-features" class="block"><h2>其他特性</h2><div class="features">
-<article class="feature">
+<article class="feature" id="f-1-10">
 <h3><span class="lv-mini">S</span>無所遁形</h3>
 <div class="ftext"><p>任何以你爲目標的行動，如果會對你產生任何負面效果並且你可以精確定位該行動的使用者，則你可以在該效果生效之前以一個反射動作消耗 10 點靈能，無視時間與空間上的限制，你可以立刻出現在對方身邊並獲得一整輪的動作，隨後回到你原來身處的位置，這次行動發生在對方攻擊之前，除非目標因此死亡，否則該負面效果在你這次行動結束後依然照常生效，本能力一部影片中只可使用相當於你血統等級 *1 次。</p></div>
 

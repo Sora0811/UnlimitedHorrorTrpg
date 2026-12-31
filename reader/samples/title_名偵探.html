@@ -123,37 +123,53 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>名偵探</h1>
 <div class="summary"><p>你命中註定成爲名偵探，毫無顧及的展現着縝密的邏輯和大膽的推理。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="price">B+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="線索發現" data-level="B">
+<div class="tb" id="f-1-0" data-trait="線索發現" data-level="B">
 <div class="tb-name">線索發現</div>
 <div class="tb-text"><p>名偵探的武器就是 [ 線索 ] ！你對與案件有關的事物特別在意，如果你忽略了某些地方，使用本技能後可得到 ST 小窗提示。每個場景可用 1 次。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="線索發現"></div>
 
 </div>
-<div class="tb" data-trait="邏輯和推理" data-level="B">
+<div class="tb" id="f-1-1" data-trait="邏輯和推理" data-level="B">
 <div class="tb-name">邏輯和推理</div>
 <div class="tb-text"><p>使用武器的方法就是 [ 邏輯 ] 和 [ 推理 ] ！你可將得到的線索以邏輯的方法聯繫在一起，再輔以嚴密的推理。</p><p>進行一次智力 + 偵探智慧判定，每個成功可將一條相關線索融合（ [ 邏輯 ] ），或以該線索爲起點得到另一條 ST 給予的提示（ [ 推理 ] ）。如果成功數可將所有線索融合並完成推理， ST 給直接給予其最終結果――犯人爲誰。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="邏輯和推理"></div>
 
 </div>
-<div class="tb" data-trait="兇手就在我們當中" data-level="B">
+<div class="tb" id="f-1-2" data-trait="兇手就在我們當中" data-level="B">
 <div class="tb-name">兇手就在我們當中</div>
 <div class="tb-text"><p>名偵探的當家法寶。在發現犯罪人就在身邊後，你虎軀一震高聲斷喝並用手點指兇手，兇手將被你的氣勢震懾，直到你向衆人解釋犯人的手法和動機完畢爲止。如果你的證據足夠充分，他會震懾一輪，並受到 5 點無法減免的精神束縛。或者你也可先揍犯人一頓，然後再講解，這樣他會受到 20 點精神束縛。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="兇手就在我們當中"></div>
 
 </div>
-<div class="tb" data-trait="災星降世" data-level="B">
+<div class="tb" id="f-1-3" data-trait="災星降世" data-level="B">
 <div class="tb-name">災星降世</div>
 <div class="tb-text"><p>名偵探心靈的一角永遠是孤獨的，因爲他們會在不自覺間呼喚出身邊人的死兆星。</p><p>與你同處一場景內的角色機運骰自動失敗。如果在非戰鬥狀態下可能引出 [ 案件 ] ，則該判定 +2 自動成功。</p><p>例子：一名小偷要偷竊你隊友的物品，則盜竊判定 +2 自動成功；一個殺手以狙擊槍射擊被你們保護的劇情人物，該次攻擊 +2 自動成功。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="災星降世"></div>
@@ -165,7 +181,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <section id="s2" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>偵探智慧<span class="price">無</span></h4>
 <p>可以學習技能：偵探智慧。</p><p>在進行與一個特定案件有關的判定時，名偵探可用 [ 偵探智慧 ] 來代替搜索、政治外的所有精神系技能。</p>
 </article>

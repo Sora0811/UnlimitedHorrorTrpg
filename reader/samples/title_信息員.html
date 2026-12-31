@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>信息員</h1>
@@ -131,7 +147,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">附屬</a> <a href="#s4">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>無</p><p>### D 級權限</p><p>操作權上限爲 10 。執行信息操作時，全回合動作可提供 2 操作量，標準動作可提供 1 操作量。</p><p>### 入門訓練</p><p>應對常人至信息員的巨大跨步而進行的知識灌輸行爲。信息員的電腦技能立刻提升 1 ，最多到 5 。同時獲得電腦技能全部專業，使用電腦的相關專業時，專業加值變爲 3 點。</p><p>### C</p><p>高級授權</p><p>技能樹：開啓 C 級程序使用權</p><p>特性：C 級權限，虛擬系統， IMAGO ，電腦大師</p><p>技能樹：C 級程序開啓</p><p>無</p><p>### C 級權限</p><p>操作權上限變爲 20 。執行信息操作時，全回合動作可提供 2 操作量，標準動作可提供 2 操作量。</p><p>### 虛擬系統</p><p>信息員獲得一臺無形的虛擬計算機，可投射出全息界面進行操作而不用再攜帶常規計算機。此虛擬機實際上就是信息員自己，因此硬件能力取決於信息員本身。此虛擬機時刻與主神保持無線網絡連接，並可通過特異本質的電磁波與其他科技裝置進行有線或無線連接（可能需要投射出接口界面）。雖然它投射出的窗口及虛擬鍵盤等是無形的，但卻匪夷所思的可被所有者觸碰、點擊或拖動。虛擬機默認只接受信息員一人的操作，其他人若想操作此虛擬機需經過信息員的同意。</p><p>### IMAGO</p><p>用意念直接進行數據交換與信息操作的能力表現出來就是所謂的“空想具現化”。此能力使得信息員在進行信息操作時（無論使用什麼動作）可支付意志力瞬間增加提供的操作量，每支付 1 點意志力可額外獲得 3 操作量。</p><p>### 電腦大師</p><p>你現在進行電腦的相關檢定獲得【 9 加骰】。</p><p>### B</p><p>VIP 授權</p><p>技能樹：開啓 B 級程序使用權</p><p>特性：B 級權限，電腦大師，優先級提升（雙特性）</p><p>無</p><p>### B 級權限</p><p>操作權上限爲 40. 執行信息操作時，全回合動作可提供 4 操作量，標準動作爲 2 ，移動動作爲 1 。</p><p>### 電腦大師</p><p>你現在進行電腦的相關檢定獲得【 8 加骰】。</p><p>### 優先級提升</p><p>你在主神系統中的運行優先級被提升了，優先級提升的效果像是整個世界都在配合你，或者主神單方面降低難度對你放水一樣。你機運骰獲得 8 加骰。先攻骰變爲 D20 。</p><p>### A</p><p>終端機授權</p><p>特性：A 級權限，備用帳戶（三特性）</p><p>技能樹：A 級程序開啓</p><p>無</p><p>### A 級權限</p><p>操作權上限爲 80 。執行信息操作時，全回合動作可提供 8 操作量，標準動作爲 4 ，移動動作爲 3 ，迅捷動作爲 1 。</p><p>### 備用帳戶</p><p>你預支唯一的一次復活機會創建一個備用帳戶。當進入影片時，你的本體留在主神空間處於無意識狀態並操作一個完全相同的複製體進入影片。如果備用帳戶在影片中死亡，你會在主神空間醒來，本次影片獎勵和懲罰全部和你無關，否則一切如常</p><p>操作權</p><p>這是一個特殊能量池。</p><p>操作權是主神合法分配給信息員，用於在權限內對影片世界的數據做出修改的權力。</p><p>操作權只是在機制上與能量類似，並不是任何一種能量，也無法作爲能量應用到其他行動上。</p><p>操作權的大小爲固定數值，不會受到擴大上限，減小上限以及改變恢復速度的能力影響。</p><p>### 操作權的基礎用法</p><p>操作權沒有基礎用法</p><p>程序即事先編寫好以便在某種特定場合即刻調用的工具，不管是 21 世紀的電子計算機還是在數據空間裏都是如此。</p><p>操作程序並不一定需要主動調用，有些是被動的或一直存在的，其可以理解爲掛載於程序員身上的外掛程序。</p><p>有別與用常規手法操作常規計算機的行爲，信息員們使用操作程序改變數據空間，也即是如同魔法般改變世界的行爲就叫做信息操作。</p><p>信息操作的檢定爲智力 + 電腦（對應專業），並且必須擁有可以用於編程的電子設備（電腦，手機）纔可以使用消耗操作權的所有能力。</p><p>### 操作權的恢復方式</p><p>每天恢復兩倍上限的點數，平均至每小時。</p><p>### 操作量</p><p>調用操作程序並不是按動作來判定消耗，強大的信息員即使只用一個念頭，所帶有的信息量及操作命令也比菜鳥信息員滿頭大汗對着鍵盤噼裏啪啦一陣亂打多無數倍。調用程序需要使用操作量，越複雜的程序需要的操作量就越多。另外，因爲不是按照動作判定消耗，所以在能提供足夠操作量的情況下你可以一氣調用很多操作程序。</p><p>＝ D 級操作程序列表＝</p><p>## 自衛程序</p><p>價格：D+500</p><p>消耗：無</p><p>射程：見下</p><p>目標：見下</p><p>範圍：無</p><p>專業：防火牆</p><p>持續：被動</p><p>ST 可以以任何理由（比如怕麻煩）未由禁止 PC 使用本能力。</p><p>## 公用防火牆</p><p>價格：A+4000</p><p>消耗：3 操作權 +2 操作量</p><p>射程：視野內</p><p>目標：一個目標</p><p>範圍：無</p><p>專業：防火牆</p><p>持續：1 小時 / 操作權</p></div></section>
-<section id="s1" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">初級授權</span>
@@ -139,13 +155,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：操作權（原文 p5「能量：操作權」）</span><span class="mark tree">技能樹：開啓 D 級程序使用權</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="D 級權限" data-level="D">
+<div class="tb" id="f-2-0" data-trait="D 級權限" data-level="D">
 <div class="tb-name">D 級權限</div>
 <div class="tb-text"><p>初級授權</p><p>能量：操作權</p><p>技能樹：開啓 D 級程序使用權</p><p>特性：D 級權限，入門訓練（三特性）</p><p>特殊：無</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="D 級權限"></div>
 
 </div>
-<div class="tb" data-trait="入門訓練" data-level="D">
+<div class="tb" id="f-2-1" data-trait="入門訓練" data-level="D">
 <div class="tb-name">入門訓練<span class="rank">三特性</span></div>
 <div class="tb-text"><p>應對常人至信息員的巨大跨步而進行的知識灌輸行爲。信息員的電腦技能立刻提升 1 ，最多到 5 。同時獲得電腦技能全部專業，使用電腦的相關專業時，專業加值變爲 3 點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="入門訓練"></div>
@@ -160,25 +176,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 C 級程序使用權</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="C 級權限" data-level="C">
+<div class="tb" id="f-2-2" data-trait="C 級權限" data-level="C">
 <div class="tb-name">C 級權限</div>
 <div class="tb-text"><p>高級授權</p><p>技能樹：開啓 C 級程序使用權</p><p>特性：C 級權限，虛擬系統， IMAGO ，電腦大師</p><p>技能樹：C 級程序開啓</p><p>特殊：無</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="C 級權限"></div>
 
 </div>
-<div class="tb" data-trait="虛擬系統" data-level="C">
+<div class="tb" id="f-2-3" data-trait="虛擬系統" data-level="C">
 <div class="tb-name">虛擬系統</div>
 <div class="tb-text"><p>信息員獲得一臺無形的虛擬計算機，可投射出全息界面進行操作而不用再攜帶常規計算機。此虛擬機實際上就是信息員自己，因此硬件能力取決於信息員本身。此虛擬機時刻與主神保持無線網絡連接，並可通過特異本質的電磁波與其他科技裝置進行有線或無線連接（可能需要投射出接口界面）。雖然它投射出的窗口及虛擬鍵盤等是無形的，但卻匪夷所思的可被所有者觸碰、點擊或拖動。虛擬機默認只接受信息員一人的操作，其他人若想操作此虛擬機需經過信息員的同意。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="虛擬系統"></div>
 
 </div>
-<div class="tb" data-trait="IMAGO" data-level="C">
+<div class="tb" id="f-2-4" data-trait="IMAGO" data-level="C">
 <div class="tb-name">IMAGO</div>
 <div class="tb-text"><p>用意念直接進行數據交換與信息操作的能力表現出來就是所謂的“空想具現化”。此能力使得信息員在進行信息操作時（無論使用什麼動作）可支付意志力瞬間增加提供的操作量，每支付 1 點意志力可額外獲得 3 操作量。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="IMAGO"></div>
 
 </div>
-<div class="tb" data-trait="電腦大師" data-level="C">
+<div class="tb" id="f-2-5" data-trait="電腦大師" data-level="C">
 <div class="tb-name">電腦大師</div>
 <div class="tb-text"><p>你現在進行電腦的相關檢定獲得【 9 加骰】。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="電腦大師"></div>
@@ -193,19 +209,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 B 級程序使用權</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="B 級權限" data-level="B">
+<div class="tb" id="f-2-6" data-trait="B 級權限" data-level="B">
 <div class="tb-name">B 級權限</div>
 <div class="tb-text"><p>VIP 授權</p><p>技能樹：開啓 B 級程序使用權</p><p>特性：B 級權限，電腦大師，優先級提升（雙特性）</p><p>特殊：無</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="B 級權限"></div>
 
 </div>
-<div class="tb" data-trait="電腦大師" data-level="B">
+<div class="tb" id="f-2-7" data-trait="電腦大師" data-level="B">
 <div class="tb-name">電腦大師</div>
 <div class="tb-text"><p>你現在進行電腦的相關檢定獲得【 9 加骰】。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="電腦大師"></div>
 
 </div>
-<div class="tb" data-trait="優先級提升" data-level="B">
+<div class="tb" id="f-2-8" data-trait="優先級提升" data-level="B">
 <div class="tb-name">優先級提升<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你在主神系統中的運行優先級被提升了，優先級提升的效果像是整個世界都在配合你，或者主神單方面降低難度對你放水一樣。你機運骰獲得 8 加骰。先攻骰變爲 D20 。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="優先級提升"></div>
@@ -220,13 +236,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：A 級程序開啓（原文 p29）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="A 級權限" data-level="A">
+<div class="tb" id="f-2-9" data-trait="A 級權限" data-level="A">
 <div class="tb-name">A 級權限</div>
 <div class="tb-text"><p>終端機授權</p><p>特性：A 級權限，備用帳戶（三特性）</p><p>技能樹：A 級程序開啓</p><p>特殊：無</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="A 級權限"></div>
 
 </div>
-<div class="tb" data-trait="備用帳戶" data-level="A">
+<div class="tb" id="f-2-10" data-trait="備用帳戶" data-level="A">
 <div class="tb-name">備用帳戶<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你預支唯一的一次復活機會創建一個備用帳戶。當進入影片時，你的本體留在主神空間處於無意識狀態並操作一個完全相同的複製體進入影片。如果備用帳戶在影片中死亡，你會在主神空間醒來，本次影片獎勵和懲罰全部和你無關，否則一切如常</p><p>操作權</p><p>這是一個特殊能量池。</p><p>操作權是主神合法分配給信息員，用於在權限內對影片世界的數據做出修改的權力。</p><p>操作權只是在機制上與能量類似，並不是任何一種能量，也無法作爲能量應用到其他行動上。</p><p>操作權的大小爲固定數值，不會受到擴大上限，減小上限以及改變恢復速度的能力影響。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="備用帳戶"></div>
@@ -236,33 +252,33 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s3" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>自衛程序的手槍<span class="rank">生成</span><span class="ref">p54–p58</span></h3><div class="ftext"><p>效果：你獲得一把體積 1 的手槍，這是一個概念武裝。</p><p>武器基本屬性：武器傷害 4L ，破甲 4 ，基本射程 50 米</p><p>武器特殊屬性：【無限彈藥】</p><p>電腦操作：攻擊檢定爲智力 + 電腦（防火牆）而非常規射擊檢定，傷害上限爲武器傷害 *2+ 電腦技能等級。使用本武器攻擊並非消耗標準動作，而是消耗操作權。每次攻擊需要消耗 1 點操作權與 1 點操作量，每輪你只能使用本武器攻擊一次。</p><p>此程序可多次購買，每次增加一個概念武裝數，這些概念武裝視爲同一個，若你有多次攻擊的能力則可以同時使用多把，具體數量根據多次攻擊能力來決定。</p></div></article>
-<article class="feature"><h3>個人防火牆<span class="rank">生成</span><span class="ref">p110–p112</span></h3><div class="ftext"><p>效果：你獲得防火牆。你花費 1 操作量開啓或者關閉。</p><p>開啓後，你獲得全傷害吸收，你每消耗 1 點操作權即可吸收 1 點傷害。</p><p>如果你同時開啓個人防火牆和公用防火牆，則公用防火牆會先吸收傷害，若有剩餘再通過個人防火牆吸收。</p></div></article>
-<article class="feature"><h3>公用防火牆護盾<span class="rank">生成</span><span class="ref">p215–p217</span></h3><div class="ftext"><p>描述：調用應急防火牆抵禦破壞性數據。一層發光代碼組成的防護罩將保護受術者。</p><p>效果：你進行一次智力 + 電腦（防火牆）檢定，目標獲得一個護盾。該護盾擁有全傷害吸收能力，可以吸收相當於你檢定成功數的傷害。當一次的攻擊突破防火牆後，由目標承擔剩餘傷害，並且防火牆會崩潰， 24 小時內無法再次調用此防火牆。</p><p>在崩潰之前，你可以嘗試修復防火牆，每 1 點操作量可給單個防火牆恢復 1 點傷害吸收量。將已有的防火牆轉移至其他人處需要 1 操作量。</p></div></article>
+<article class="feature" id="a-3-0"><h3>自衛程序的手槍<span class="rank">生成</span><span class="ref">p54–p58</span></h3><div class="ftext"><p>效果：你獲得一把體積 1 的手槍，這是一個概念武裝。</p><p>武器基本屬性：武器傷害 4L ，破甲 4 ，基本射程 50 米</p><p>武器特殊屬性：【無限彈藥】</p><p>電腦操作：攻擊檢定爲智力 + 電腦（防火牆）而非常規射擊檢定，傷害上限爲武器傷害 *2+ 電腦技能等級。使用本武器攻擊並非消耗標準動作，而是消耗操作權。每次攻擊需要消耗 1 點操作權與 1 點操作量，每輪你只能使用本武器攻擊一次。</p><p>此程序可多次購買，每次增加一個概念武裝數，這些概念武裝視爲同一個，若你有多次攻擊的能力則可以同時使用多把，具體數量根據多次攻擊能力來決定。</p></div></article>
+<article class="feature" id="a-3-1"><h3>個人防火牆<span class="rank">生成</span><span class="ref">p110–p112</span></h3><div class="ftext"><p>效果：你獲得防火牆。你花費 1 操作量開啓或者關閉。</p><p>開啓後，你獲得全傷害吸收，你每消耗 1 點操作權即可吸收 1 點傷害。</p><p>如果你同時開啓個人防火牆和公用防火牆，則公用防火牆會先吸收傷害，若有剩餘再通過個人防火牆吸收。</p></div></article>
+<article class="feature" id="a-3-2"><h3>公用防火牆護盾<span class="rank">生成</span><span class="ref">p215–p217</span></h3><div class="ftext"><p>描述：調用應急防火牆抵禦破壞性數據。一層發光代碼組成的防護罩將保護受術者。</p><p>效果：你進行一次智力 + 電腦（防火牆）檢定，目標獲得一個護盾。該護盾擁有全傷害吸收能力，可以吸收相當於你檢定成功數的傷害。當一次的攻擊突破防火牆後，由目標承擔剩餘傷害，並且防火牆會崩潰， 24 小時內無法再次調用此防火牆。</p><p>在崩潰之前，你可以嘗試修復防火牆，每 1 點操作量可給單個防火牆恢復 1 點傷害吸收量。將已有的防火牆轉移至其他人處需要 1 操作量。</p></div></article>
 </div></section>
 <section id="s4" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-0" data-branch="">
 <h4>自衛程序<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>消耗</b>無</span><span><b>射程</b>見下</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>被動</span></div>
 <p>在自己身上掛載一個自衛程序</p><div class="effect"><p>你獲得一把體積 1 的手槍，這是一個概念武裝。</p></div>
 <p class="snote">專業：防火牆</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-1" data-branch="">
 <h4>DELETE-D<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>消耗</b>1 操作權 / 每操作量</span><span><b>射程</b>敏感範圍</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>以初級權限直接從代碼層面解離單一生物或物體。</p><div class="effect"><p>消耗 1 點操作量給予單一生物或物體 1 點不可避免的嚴重物理傷害</p></div>
 <p class="snote">專業：黑客</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-2" data-branch="">
 <h4>畫圖<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>消耗</b>1 操作權 +1 操作量 / 每平米</span><span><b>射程</b>視距</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>1 點操作權 / 分鐘</span></div>
 <p>調用最萬惡的畫圖程序在物體上塗塗抹抹……</p><div class="effect"><p>你進行一個智力 + 電腦（黑客）檢定</p></div>
 <p class="snote">專業：黑客</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-3" data-branch="">
 <h4>代碼作業<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>消耗</b>1 操作權 / 每操作量</span><span><b>射程</b>敏感範圍</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>直接在代碼層面上解離或修補某個對象。</p><div class="effect"><p>信息員每提供 4 點操作量，就可以直接對該對象造成 1 點不可避免的惡行傷害</p></div>
@@ -271,33 +287,33 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-4" data-branch="">
 <h4>積極防禦許可<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>信息員獲得積極防禦許可，將所有的「主動防禦代碼」進行升級。</p><div class="effect"><p>這件武器獲得以下改變</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-5" data-branch="">
 <h4>個人防火牆<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>消耗</b>見下</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>永久。</span></div>
 <div class="effect"><p>你獲得防火牆。你花費 1 操作量開啓或者關閉。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-6" data-branch="">
 <h4>VIP 防火牆<span class="price">C+1000</span></h4>
 <div class="effect"><p>你改爲每消耗 1 點操作權即可吸收 2 點傷害</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-7" data-branch="">
 <h4>修改面板<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>消耗</b>1 操作權 +2 點操作量 / 每 3 點體積</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個物品</span><span><b>持續</b>1 點操作權 / 分鐘</span></div>
 <p>調用圖形軟件的修改面板，篡改現有的非魔法無生命物體。</p><div class="effect"><p>此效果只能對非【認主】或者【神兵】的非生命物品生效。</p></div>
 <p class="snote">專業：黑客</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-8" data-branch="">
 <h4>創建面板<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>消耗</b>1 操作權 / 每 3 點體積</span><span><b>射程</b>敏感範圍</span><span><b>範圍</b>無</span><span><b>目標</b>無</span><span><b>持續</b>1 點操作權 / 分鐘</span></div>
 <p>調用創建面板，創建六種基本幾何體</p><div class="effect"><p>你消耗 2 操作量，然後進行一個智力 + 電腦（電腦使用）檢定</p></div>
 <p class="snote">專業：電腦使用</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-9" data-branch="">
 <h4>有償租借協議<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>消耗</b>5 操作權 +1 操作量</span><span><b>射程</b>見下</span><span><b>範圍</b>無</span><span><b>目標</b>一個物品</span><span><b>持續</b>見說明</span></div>
 <div class="effect"><p>這個協議允許信息員從主神處租借物品，以便臨時使用。</p></div>
@@ -305,17 +321,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-10" data-branch="">
 <h4>殺毒軟件許可<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>信息員被系統晉升爲殺毒程序，將所有的「主動防禦代碼」進行升級。</p><div class="effect"><p>這件武器獲得以下改變</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-11" data-branch="">
 <h4>個人局域網<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>消耗</b>見下</span><span><b>射程</b>見下</span><span><b>範圍</b>見下</span><span><b>目標</b>見下</span><span><b>持續</b>永久 / 解消</span></div>
 <p>信息員以自己爲服務器建立局域網絡</p><div class="effect"><p>所有自願的生物都可以加入到這個網絡當中</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-12" data-branch="">
 <h4>註釋<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>消耗</b>1 操作權 / 每操作量</span><span><b>射程</b>觸及</span><span><b>範圍</b>無</span><span><b>目標</b>一個物品</span><span><b>持續</b>1 點操作權 / 分鐘</span></div>
 <p>分析某件物品的代碼構成並在數據中填加註釋</p><div class="effect"><p>填加註釋首先需要對物品進行分析</p></div>
@@ -324,17 +340,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-13" data-branch="">
 <h4>虛境工程<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>消耗</b>1 操作權 / 每週期</span></div>
 <p>信息員使用虛擬現實軟件進行電腦繪圖。</p><div class="effect"><p>這個程序允許信息員無視原材料、設備、車間、環境和資源的需求製造物品</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-14" data-branch="">
 <h4>關鍵幀倒轉<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>消耗</b>10 操作權 +5 操作量 / 每輪</span><span><b>射程</b>無</span><span><b>範圍</b>整個位面</span><span><b>目標</b>無</span><span><b>持續</b>立即</span></div>
 <p>要讓時間倒流其實很簡單</p><div class="effect"><p>信息員可以將整個世界倒帶</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-15" data-branch="">
 <h4>公用防火牆<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>消耗</b>3 操作權 +2 操作量</span><span><b>射程</b>視野內</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>1 小時 / 操作權</span></div>
 <p>調用應急防火牆抵禦破壞性數據。</p><div class="effect"><p>你進行一次智力 + 電腦（防火牆）檢定，目標獲得一個護盾。</p></div>

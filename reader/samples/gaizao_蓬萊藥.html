@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>蓬萊藥</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>這個微小的錯誤，就是把蓬萊藥，也就是不老不死之藥交給輝夜。輝夜出於天真的好奇心找我要不老不老之藥。我告訴她，不老不死之藥就是名爲蓬萊藥的東西，並且做給她看。</p><p>月之民有蓬萊藥並不是不可思議的事。主要是送給人類，用來測試地上的權力者，和引發新的紛爭。</p><p>「人類喝了這藥，身體就不會朽壞，永遠地活着。可是，任何人都絕對不能喝這個藥。」</p><p>「爲什麼不能喝？」</p><p>「人類喝了藥，就會永遠受苦。不被允許死去，也不能成仙，再也不能像一個人類一樣和其它人類生活。這個藥是月之民爲了測試地上的人類而存在的。」</p><p>「不過，要是月之民喝了這個藥會怎樣？」</p><p>「如果，沒有污穢的月之民喝了這個藥……」</p><p>「如果喝了？」</p><p>「變得不老不死的同時，由於被不老不死所誘惑，也會產生和人類同樣的污穢，再也不能在月都繼續生活吧。」</p><p>引自―儚月抄</p><p>沒有自帶帶異能，只能加速傷勢癒合，而非快速醫療。</p><p>功能一長生不死爲核心、傾向於一設的蓬萊藥改造。</p></div>
 </header>
 <nav class="toc"><a href="#s0">一次性</a></nav>
-<section id="s0" id="sec-3179637679265827564" class="block"><h2>一次性</h2><div class="levels">
+<section id="s0" id="sec-5773838565387313804" class="block"><h2>一次性</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性改造</span>
 <span class="price">C+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="新生" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="新生" data-level="一次性">
 <div class="tb-name">新生<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你 不會因爲傷勢而陷入昏迷，你的恢復能力得到增強，具有1點再生。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="新生"></div>
 
 </div>
-<div class="tb" data-trait="魂靈" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="魂靈" data-level="一次性">
 <div class="tb-name">魂靈<span class="rank">四特性</span></div>
 <div class="tb-text"><p>當你的肉身被殺死後，不會徹底的死亡，而是以魂魄爲核心進行再生，你必須如同恢復肢體一般，再生出等同於你體型的肉體纔可以復活，在你復活期間，僅有新生所帶來的再生1可以生效，除了復活能力，任何能力、藥物或者其他能力，無法加速這個過程。因爲再生的過程中，你還未真正從死亡中脫離。</p><p>用魂魄再生肉體的過程中，你被視爲一個靈體，擁有靈體具有的相關特性，但除了觀察、移動外，不能在這個狀態使用你的原有任何一種能力，你的移動速度改爲意志值*1米</p><p>擁有【幽冥】特性以及其他傷害靈體的能力，可以徹底殺死你。面對這些能力時，以你殘餘意志值算作HP，用於計算是否能夠存活，若你變成靈體時意志爲0，則你無法啓動復活能力。</p><p>如果你在肉身死亡的狀態下返回主神空間，則你可以花費分數來重鑄肉身。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="魂靈"></div>
 
 </div>
-<div class="tb" data-trait="黑暗生物" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="黑暗生物" data-level="一次性">
 <div class="tb-name">黑暗生物<span class="rank">負特性</span></div>
 <div class="tb-text"><p>黑暗生物</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="黑暗生物"></div>

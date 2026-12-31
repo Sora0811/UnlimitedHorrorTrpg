@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>究極生命體</h1>
 <div class="meta"><span><b>本質</b>特異本質</span><span><b>取得價格</b>C+1000</span></div>
 </header>
 <nav class="toc"><a href="#s0">一次性</a></nav>
-<section id="s0" id="sec-3179637679265827564" class="block"><h2>一次性</h2><div class="levels">
+<section id="s0" id="sec-5773838565387313804" class="block"><h2>一次性</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性改造</span>
@@ -137,25 +153,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="無窮潛能" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="無窮潛能" data-level="一次性">
 <div class="tb-name">無窮潛能<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每經歷一場恐怖片，在恐怖片結束時你獲得 3 點屬性，這是永久內在加值。當最高屬性與最低屬性相差 15 點時，自動將 1 自由屬性點加到最低屬性，如果有多個自由屬性，則按照本人意願分配。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="無窮潛能"></div>
 
 </div>
-<div class="tb" data-trait="高位生命體" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="高位生命體" data-level="一次性">
 <div class="tb-name">高位生命體<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你獲得等於你最高屬性的傳奇屬性 / 點的全傷害吸收和快速醫療。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="高位生命體"></div>
 
 </div>
-<div class="tb" data-trait="能量爆發" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="能量爆發" data-level="一次性">
 <div class="tb-name">能量爆發</div>
 <div class="tb-text"><p>你以標準動作選擇消耗 1 點屬性內在加值，這 1 點屬性必須是你由本改造獲得的，將自身部分潛能短時間爆發出。所有由本改造獲得的屬性翻倍，持續一場景，一部影片可以使用三次。</p><p>若你使用本技能後，你的最高屬性與最低屬性相差超過 15 ，則超過部分的屬性暫不生效，直至你將最低屬性重新購買上來。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="能量爆發"></div>
 
 </div>
-<div class="tb" data-trait="純淨而唯一" data-level="一次性">
+<div class="tb" id="f-1-3" data-trait="純淨而唯一" data-level="一次性">
 <div class="tb-name">純淨而唯一<span class="rank">負特性</span></div>
 <div class="tb-text"><p>此改造一旦購買，則無法使用洗點系統，除非強化本改造，否則無法以任何方式獲得或模擬本改造的特性。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="純淨而唯一"></div>

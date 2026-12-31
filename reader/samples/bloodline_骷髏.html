@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>骷髏</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>骷髏是再經典不過的恐怖形象和怪物，和史萊姆，哥布林，狼一樣都是大多數西方奇幻遊戲新手總是要面對的。</p><p>拿着盾牌和刀劍裸奔（噫）的骷髏是冒險者的回憶之一，但你是否想成爲他們的一員呢？</p><p>主神抽取了骷髏的存在和概念進行重新整合，再融入了一些奇怪的東西整合成骷髏血統供給輪迴者使用。</p><p>由於變成骷髏，所以你失去基因鎖，這意味着若你兌換之前擁有基因鎖，則你永久失去它，並且你無法做開鎖檢定，這使你每級獲得一個負特性。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級骷髏兵</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：4 點屬性自由分配 單項不超過 2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="化身骷髏" data-level="D">
+<div class="tb" id="f-1-0" data-trait="化身骷髏" data-level="D">
 <div class="tb-name">化身骷髏<span class="rank">9 正 5 負</span></div>
 <div class="tb-text"><p>你獲得不死生物特性。但是你失去原有的感官，你偵查和觀察世界的手段改爲靈魂感知，你失去模糊範圍。</p><p>由於你的非人本質，你的互動系檢定除了威嚇之外，承受 3DP 內在減值。</p><p>由於你的身體失去血肉和內臟（再也不能交配了），不能應用關於血肉的改造（人機改造視爲天然能源 0 ），同時任何藥水，食物，丹藥，毒品等服用或者注射類效果對你無法生效。重量降低爲原先的 1/3 ，取而代之的是飄在頭顱中的一團靈魂之火（自選顏色），但他不是真的火焰，但是你可以僞裝成有血肉皮膚的人類。</p><p>並且你由不死生物特性帶來的免疫能力在計算支線等級時，視爲比血統等級低一級。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="化身骷髏"></div>
 
 </div>
-<div class="tb" data-trait="屬性自由分配" data-level="D">
+<div class="tb" id="f-1-1" data-trait="屬性自由分配" data-level="D">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>4 點屬性自由分配 單項不超過 2</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="失去基因鎖" data-level="D">
+<div class="tb" id="f-1-2" data-trait="失去基因鎖" data-level="D">
 <div class="tb-name">失去基因鎖<span class="rank">負特性</span></div>
 <div class="tb-text"><p>失去基因鎖</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="失去基因鎖"></div>
@@ -165,25 +181,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：6 點屬性自由分配 單項不超過 3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="骨頭本質" data-level="C">
+<div class="tb" id="f-1-3" data-trait="骨頭本質" data-level="C">
 <div class="tb-name">骨頭本質</div>
 <div class="tb-text"><p>當你受到穿刺傷害時，在計算傷害減免等能力之後，最終的傷害減半。當你受到鈍擊傷害時，在計算傷害減免能力之後，最終的傷害翻倍。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="骨頭本質"></div>
 
 </div>
-<div class="tb" data-trait="骨質武器" data-level="C">
+<div class="tb" id="f-1-4" data-trait="骨質武器" data-level="C">
 <div class="tb-name">骨質武器<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>以一個整輪動作，選擇一件你持有的人造武器將其變爲骨質，其獲得以下兩種特性中的一個，一旦選擇不可更改：</p><p>骨戰：武器傷害額外提升你血統等級 *1L 。同時可以正常攻擊靈體，並且額外獲得【魔法】【黑暗】特性。</p><p>骨法：你現在施法檢定獲得相當於血統等級的 DP 器械加值，並且可以代替成分中的器材和材料。並且施法檢定獲得【 9 加骰】。</p><p>骨質武器在他人手中無法使用，一旦使用則立即失去本特性帶來的效果。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="骨質武器"></div>
 
 </div>
-<div class="tb" data-trait="全屬性自由分配" data-level="C">
+<div class="tb" id="f-1-5" data-trait="全屬性自由分配" data-level="C">
 <div class="tb-name">全屬性自由分配</div>
 <div class="tb-text"><p>6 點屬性自由分配 單項不超過 3</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="全屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="失去基因鎖" data-level="C">
+<div class="tb" id="f-1-6" data-trait="失去基因鎖" data-level="C">
 <div class="tb-name">失去基因鎖<span class="rank">負特性</span></div>
 <div class="tb-text"><p>失去基因鎖</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="失去基因鎖"></div>
@@ -199,31 +215,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：8 點屬性自由分配 單項不超過 4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="死掉的敵人就是盟友" data-level="B">
+<div class="tb" id="f-1-7" data-trait="死掉的敵人就是盟友" data-level="B">
 <div class="tb-name">死掉的敵人就是盟友<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>花費 1 點意志力以一個整輪動作，選在你風度 /10 米內死亡的任何生命體，都會復活，視爲你的造人。這些骷髏的超自然能力視爲 D 級，同時受你指揮，你製造的上限爲你的決心值，對他們發出指令是一個移動動作，若骷髏再次被摧毀則無法制造。持續一個場景。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="死掉的敵人就是盟友"></div>
 
 </div>
-<div class="tb" data-trait="全屬性自由分配" data-level="B">
+<div class="tb" id="f-1-8" data-trait="全屬性自由分配" data-level="B">
 <div class="tb-name">全屬性自由分配</div>
 <div class="tb-text"><p>8 點屬性自由分配 單項不超過 4</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="全屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="靈魂感知" data-level="B">
+<div class="tb" id="f-1-9" data-trait="靈魂感知" data-level="B">
 <div class="tb-name">靈魂感知</div>
 <div class="tb-text"><p>針對活物，你獲得等同於敏感範圍的盲視。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="靈魂感知"></div>
 
 </div>
-<div class="tb" data-trait="骨質武器" data-level="B">
+<div class="tb" id="f-1-10" data-trait="骨質武器" data-level="B">
 <div class="tb-name">骨質武器</div>
 <div class="tb-text"><p>根據 C 級的選擇，你的骨質武器獲得提升：</p><p>骨戰：你現在使用骨質武器若成功造成傷害，則進行一個 1D10 檢定，若結果爲 8,9,10 ，則本次傷害在計算目標的傷害減免等能力後，傷害翻倍，這個檢定不是機運檢定。</p><p>骨法：你的施法檢定提升爲【 8 加骰】。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="骨質武器"></div>
 
 </div>
-<div class="tb" data-trait="失去基因鎖" data-level="B">
+<div class="tb" id="f-1-11" data-trait="失去基因鎖" data-level="B">
 <div class="tb-name">失去基因鎖<span class="rank">負特性</span></div>
 <div class="tb-text"><p>失去基因鎖</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="失去基因鎖"></div>
@@ -239,37 +255,37 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：12 點屬性自由分配 單項不超過 6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="恐懼靈氣" data-level="A">
+<div class="tb" id="f-1-12" data-trait="恐懼靈氣" data-level="A">
 <div class="tb-name">恐懼靈氣</div>
 <div class="tb-text"><p>在你面前弱小的傢伙連站都站不穩，一個場景一次，迅捷動作開啓恐懼光環，風度 *10 米內所有的敵對活物受到等同你風度值的恐懼點數，意志豁免，不可疊加。若目標爲以骨頭爲食的生物（如犬類）或者本身爲不死生物則受到的的恐懼點數會變爲爲等額魅惑，關閉恐懼光環是一個自由動作。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="恐懼靈氣"></div>
 
 </div>
-<div class="tb" data-trait="生命汲取" data-level="A">
+<div class="tb" id="f-1-13" data-trait="生命汲取" data-level="A">
 <div class="tb-name">生命汲取</div>
 <div class="tb-text"><p>所有的骷髏生命都可以吸取活物的生氣以治療自身。當你成功造成傷害後，可以將相當於造成傷害總額1/5數值的自身生命值轉爲完好。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="生命汲取"></div>
 
 </div>
-<div class="tb" data-trait="復生" data-level="A">
+<div class="tb" id="f-1-14" data-trait="復生" data-level="A">
 <div class="tb-name">復生</div>
 <div class="tb-text"><p>一部影片一次，你在死亡一輪後，到你的輪開始時自動復活，如常進行你的回合，但復活時生命值被嚴重填滿，所有能量池恢復至原本的一半。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="復生"></div>
 
 </div>
-<div class="tb" data-trait="靈魂收割" data-level="A">
+<div class="tb" id="f-1-15" data-trait="靈魂收割" data-level="A">
 <div class="tb-name">靈魂收割</div>
 <div class="tb-text"><p>你以一個整輪動作呼喚死者之神的虛影釋放一次斬擊，指定敏感範圍內的一個目標，你進行耐力 + 風度檢定，目標意志豁免，若其失敗，則其所有生命值降低 1 級（完好 - 衝擊 - 嚴重 - 惡性），每個目標每場景只會受到一次本效果影響。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="靈魂收割"></div>
 
 </div>
-<div class="tb" data-trait="全屬性自由分配" data-level="A">
+<div class="tb" id="f-1-16" data-trait="全屬性自由分配" data-level="A">
 <div class="tb-name">全屬性自由分配</div>
 <div class="tb-text"><p>12 點屬性自由分配 單項不超過 6</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="全屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="失去基因鎖" data-level="A">
+<div class="tb" id="f-1-17" data-trait="失去基因鎖" data-level="A">
 <div class="tb-name">失去基因鎖<span class="rank">負特性</span></div>
 <div class="tb-text"><p>失去基因鎖</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="失去基因鎖"></div>
@@ -285,25 +301,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：24 點屬性自由分配 單項不超過 16</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性極限突破" data-level="S">
+<div class="tb" id="f-1-18" data-trait="屬性極限突破" data-level="S">
 <div class="tb-name">屬性極限突破</div>
 <div class="tb-text"><p>屬性極限突破</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="屬性極限突破"></div>
 
 </div>
-<div class="tb" data-trait="自由屬性分配" data-level="S">
+<div class="tb" id="f-1-19" data-trait="自由屬性分配" data-level="S">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>24 點屬性自由分配 單項不超過 16</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="不朽" data-level="S">
+<div class="tb" id="f-1-20" data-trait="不朽" data-level="S">
 <div class="tb-name">不朽<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你現在一部影片可以復活的次數變爲傳奇決心或者傳奇耐力取高 +1/ 次，並且復活時生命和能量池全滿。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="不朽"></div>
 
 </div>
-<div class="tb" data-trait="失去基因鎖" data-level="S">
+<div class="tb" id="f-1-21" data-trait="失去基因鎖" data-level="S">
 <div class="tb-name">失去基因鎖<span class="rank">負特性</span></div>
 <div class="tb-text"><p>失去基因鎖</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="失去基因鎖"></div>

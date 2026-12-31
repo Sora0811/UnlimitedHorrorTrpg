@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>賢者之石</h1>
@@ -130,38 +146,38 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>“予苦難以歡喜，予戰鬥以勝利，予死者以再生，這是如血般鮮紅的石頭所做的承諾，人們滿懷敬意地稱之爲‘賢者之石’”</p><p>賢者之石是傳說中的鍊金術增幅器，據說含有令人不老不死的力量。實則爲靈魂的高度濃縮體，練成賢者之石其實還是需要等價交換原則，需要很多活人來練成的。若將賢者之石納入體內，並且能忍受住無數靈魂的反噬的話，就能借助賢者之石的力量達到永生。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">賢者能量</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：賢者能量</span><span class="mark attr">屬性：4點屬性自由分配，單屬性上限2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="D">
+<div class="tb" id="f-1-0" data-trait="屬性自由分配" data-level="D">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>4點屬性自由分配，單屬性上限2</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="超凡之體" data-level="D">
+<div class="tb" id="f-1-1" data-trait="超凡之體" data-level="D">
 <div class="tb-name">超凡之體<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你免疫改造等級的毒素、疾病效果，你不會因爲傷勢而昏迷。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="超凡之體"></div>
 
 </div>
-<div class="tb" data-trait="黑暗視覺" data-level="D">
+<div class="tb" id="f-1-2" data-trait="黑暗視覺" data-level="D">
 <div class="tb-name">黑暗視覺</div>
 <div class="tb-text"><p>你獲得黑暗視覺。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="黑暗視覺"></div>
 
 </div>
-<div class="tb" data-trait="黑暗生物" data-level="D">
+<div class="tb" id="f-1-3" data-trait="黑暗生物" data-level="D">
 <div class="tb-name">黑暗生物<span class="rank">負特性</span></div>
 <div class="tb-text"><p>黑暗生物</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="黑暗生物"></div>
 
 </div>
-<div class="tb" data-trait="致命弱點" data-level="D">
+<div class="tb" id="f-1-4" data-trait="致命弱點" data-level="D">
 <div class="tb-name">致命弱點<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>你的體內埋入了一顆賢者之石，從此，你的命運與這塊小小的鮮紅的石頭息息相關。</p><p>特殊：賢者之石本身視爲體積1，硬度爲2+改造等級（D1S5）*2，擁有6+（D1S5）*3點裝甲值，生命值等於你的耐力值，任何人只要通過一個DC爲2+改造等級*3的感知+調查（偵查）檢定就可以發現他是你生命的根源，針對他的攻擊需要承受10點特定部位減值，對於範圍攻擊由於賢者之石在你體內，視爲具有你天生防禦/盔甲加值取高【封閉】特性，一旦他破碎你將不可避免的死亡，如果要對它進行修復，你必須爲每一點傷害支付200獎勵點。</p><p>賢者之石可以在你自願的情況下取出來，取出來之後你的肉體立即死亡，但是此時你並不視爲死亡。其他人依然可以通過上述DC發現賢者之石的攜帶者並且如常攻擊，此時其不會在受到特定部分減值，賢者之石也不會獲得【封閉】特性。賢者之石無法放入任何空間裝置中。你可以隨時在賢者之石所處的位置重塑身體，若當前的空間不夠，則你無法這麼做。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="致命弱點"></div>
@@ -176,13 +192,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：6點屬性自由分配，單屬性上限3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="C">
+<div class="tb" id="f-1-5" data-trait="屬性自由分配" data-level="C">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>6點屬性自由分配，單屬性上限3</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="心血來潮" data-level="C">
+<div class="tb" id="f-1-6" data-trait="心血來潮" data-level="C">
 <div class="tb-name">心血來潮<span class="rank">三特性</span></div>
 <div class="tb-text"><p>面對危險你開始有了一種冥冥中的直覺，你獲得相當於改造等級的心靈影響，你從此後免疫衰老，同時不再需要呼吸。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="心血來潮"></div>
@@ -197,13 +213,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：8點屬性自由分配，單屬性上限4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="B">
+<div class="tb" id="f-1-7" data-trait="屬性自由分配" data-level="B">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>8點屬性自由分配，單屬性上限4</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="不朽之初" data-level="B">
+<div class="tb" id="f-1-8" data-trait="不朽之初" data-level="B">
 <div class="tb-name">不朽之初<span class="rank">三特性</span></div>
 <div class="tb-text"><p>現在你的身體越發的超脫凡類，即使在宇宙中也可以自由的生存與作戰，並且免疫任何環境影響。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="不朽之初"></div>
@@ -218,19 +234,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：12點屬性自由分配，單屬性上限6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="A">
+<div class="tb" id="f-1-9" data-trait="屬性自由分配" data-level="A">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>12點屬性自由分配，單屬性上限6</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="聖體無暇" data-level="A">
+<div class="tb" id="f-1-10" data-trait="聖體無暇" data-level="A">
 <div class="tb-name">聖體無暇<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得改造等級的免疫時間和空間效果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="聖體無暇"></div>
 
 </div>
-<div class="tb" data-trait="神之目光" data-level="A">
+<div class="tb" id="f-1-11" data-trait="神之目光" data-level="A">
 <div class="tb-name">神之目光</div>
 <div class="tb-text"><p>獲得真實視覺。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="神之目光"></div>
@@ -245,19 +261,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：24點屬性自由分配，單屬性上限8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性自由分配" data-level="S">
+<div class="tb" id="f-1-12" data-trait="屬性自由分配" data-level="S">
 <div class="tb-name">屬性自由分配</div>
 <div class="tb-text"><p>24點屬性自由分配，單屬性上限8</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="屬性自由分配"></div>
 
 </div>
-<div class="tb" data-trait="真實不朽" data-level="S">
+<div class="tb" id="f-1-13" data-trait="真實不朽" data-level="S">
 <div class="tb-name">真實不朽<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>只要你的賢者之石不曾被打碎，那麼即使你的生命完全被惡性傷害填滿也只會使你失去行動能力，而不會令你死去，但此時你視爲無助，直到你回覆1點完好生命。同時你免疫S級的即死，因果律效果。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="真實不朽"></div>
 
 </div>
-<div class="tb" data-trait="賢者之石" data-level="S">
+<div class="tb" id="f-1-14" data-trait="賢者之石" data-level="S">
 <div class="tb-name">賢者之石</div>
 <div class="tb-text"><p>賢者之石可以滿足一切的願望，你獲得奇蹟術，但是能耗改爲降低賢者之石9點生命值上限，無論如何，哪怕你復活也無法恢復。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="賢者之石"></div>

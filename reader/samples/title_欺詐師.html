@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>欺詐師</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>慢慢學會以適應這個世界的方式來生存下去。</p><p>即使我們自身都滅亡，世界也會一直一直存在下去。</p><p>黑暗和光明，也會永無止盡。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">見習詐欺師</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="白鷺" data-level="D">
+<div class="tb" id="f-1-0" data-trait="白鷺" data-level="D">
 <div class="tb-name">白鷺</div>
 <div class="tb-text"><p>大多以騙取錢財爲目的，最正統的詐欺師。你的操控 +1 ，掩飾技能判定時獲得 2DP 的加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="白鷺"></div>
 
 </div>
-<div class="tb" data-trait="紅鷺" data-level="D">
+<div class="tb" id="f-1-1" data-trait="紅鷺" data-level="D">
 <div class="tb-name">紅鷺</div>
 <div class="tb-text"><p>目的和白鷺大致相同，以美色佈局誘騙他人。你的風度 +1 ，欺詐師專長中的美麗陷阱專長提升 1 級（最大2級）。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="紅鷺"></div>
 
 </div>
-<div class="tb" data-trait="黑鷺" data-level="D">
+<div class="tb" id="f-1-2" data-trait="黑鷺" data-level="D">
 <div class="tb-name">黑鷺</div>
 <div class="tb-text"><p>以白鷺和紅鷺爲詐欺對象，也被稱爲詐欺師獵人。你的智力 +1 ，掩飾技能提升 1 級（最大 4 級），並獲得唬騙專業。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="黑鷺"></div>
@@ -163,19 +179,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="白鷺" data-level="C">
+<div class="tb" id="f-1-3" data-trait="白鷺" data-level="C">
 <div class="tb-name">白鷺</div>
 <div class="tb-text"><p>操控 +2 ，所有操控相關的社交技能時判定變爲 9 加骰，如已經達到 9 加骰，則獲得 1 個額外的自動成功。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="白鷺"></div>
 
 </div>
-<div class="tb" data-trait="紅鷺" data-level="C">
+<div class="tb" id="f-1-4" data-trait="紅鷺" data-level="C">
 <div class="tb-name">紅鷺</div>
 <div class="tb-text"><p>風度 +2 ，免費獲得 12 點 XP 獎勵，但只能用於購買社交系專長。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="紅鷺"></div>
 
 </div>
-<div class="tb" data-trait="黑鷺" data-level="C">
+<div class="tb" id="f-1-5" data-trait="黑鷺" data-level="C">
 <div class="tb-name">黑鷺</div>
 <div class="tb-text"><p>智力 +2 ，進行社交技能判定時可以花費 1 意志用掩飾技能代替，相關專業改爲唬騙。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="黑鷺"></div>
@@ -189,19 +205,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">B+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="白鷺" data-level="B">
+<div class="tb" id="f-1-6" data-trait="白鷺" data-level="B">
 <div class="tb-name">白鷺</div>
 <div class="tb-text"><p>操控 +3 ，所有操控相關的社交技能時判定變爲 8 加骰，如已經達到 8 加骰，則獲得 1 個額外的自動成功。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="白鷺"></div>
 
 </div>
-<div class="tb" data-trait="紅鷺" data-level="B">
+<div class="tb" id="f-1-7" data-trait="紅鷺" data-level="B">
 <div class="tb-name">紅鷺</div>
 <div class="tb-text"><p>風度 +3 ，免費獲得點 24XP 獎勵，但只能用於購買社交系專長。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="紅鷺"></div>
 
 </div>
-<div class="tb" data-trait="黑鷺" data-level="B">
+<div class="tb" id="f-1-8" data-trait="黑鷺" data-level="B">
 <div class="tb-name">黑鷺</div>
 <div class="tb-text"><p>智力 +3 ，免疫所有非超自然的以及 B 級或 B 級以下超自然物品和能力製造的謊言和欺詐，包含且不僅限於各種幻術、僞裝、詐欺師專長等等。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="黑鷺"></div>

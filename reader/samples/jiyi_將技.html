@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>將技</h1>
@@ -134,40 +150,40 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>一擊<span class="price">D+500</span></h4>
 <p>勢大力沉的一擊，毫無花巧。</p><div class="effect"><p>以自由動作支付一點意志，你在本回閤中的下一次攻擊會額外增加你本次攻擊附加成功的DP數，本攻擊附加成功數只計入武器，屬性，技能，專長所帶來的附加成功。在計算完其他效果之後，再計算本招式的效果。</p><p>特殊：在DP計算過程中增加附加成功的特殊能力（例如斬龍劍）不會被計算入內。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-1" data-branch="">
 <h4>氣旋<span class="price">D+500</span></h4>
 <p>你將武器舉過頭頂旋轉，巨大的風壓將你的敵人推的踉蹌後退。</p><div class="effect"><p>以一個整輪動作支付一點意志，你以一個力量+白刃（你使用的武器）對抗你力量上附加成功/米內，最多不超過你白刃技能數的敵人的力量+運動。每勝出一點，你就可以將其推後1米，並造成一點嚴重傷害。若在過程中撞到了任何物體，則移動停止，並受到相當於剩餘移動米數的衝擊傷害。</p></div>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-2" data-branch="">
 <h4>拖刀<span class="price">C+1000</span></h4>
 <p>你倒拖武器，突然轉身，藉着武器的迴旋，給予不知死活追上來的敵人以致命的打擊。</p><div class="effect"><p>要使用這個技巧，你在第一輪必須不造成任何傷害，並指定一個敵人後進行一次遠離該敵人的移動，至少要移動出你武器的最大觸及範圍；第二輪，若回合開始時，此敵人仍然在你的觸及範圍內，你可以支付一點意志，使得本輪本次攻擊增加10DP技藝加值，並獲得9加骰。</p><p>可選規則：若你持偃月刀使用此技藝，你的攻擊視爲8加骰。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-3" data-branch="">
 <h4>連刺<span class="price">C+1000</span></h4>
 <p>“槍尖顫動，如百鳥朝鳳。”</p><div class="effect"><p>支付一點意志，在本次攻擊之前，目標視爲已經被攻擊了等同於（你的白刃等級）的次數，並承受相應的防禦減值。這對其他人的攻擊也有效。（比如你的白刃爲7的時候，使用此招，在進行閃避/格擋判定時，則對方視爲已經被攻擊了7次）。</p><p>特殊：若要使用本招數，你的武器必須有尖。</p></div>
 </article>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-4" data-branch="">
 <h4>大喝<span class="price">B+2000</span></h4>
 <p>“當陽橋前一聲吼,喝斷了橋樑水倒流！”</p><div class="effect"><p>以一個標準動作支付一點意志，發出一聲震天怒吼，你的吼聲與意志結合，造成有若實質的傷害。以進行一次威嚇檢定，對抗最多不超過你白刃技能數的敵人的意志。每勝出一點，對方就會受到一點精神束縛效果，和一點精神傷害。這是一個基於聲音的效果。</p><p>可選規則1：若你的ST准許，可以將精神傷害替換爲其他類型的、因爲“巧合”而產生的傷害，例如一頭撞下馬腦漿迸裂之類的效果。</p><p>可選規則2：若你的ST准許，你可以以說服檢定代替威嚇檢定來使用此技藝，此時使用本技藝的動作提升爲一個整輪，且無論你說了什麼，都需以“我從未見過如此厚顏無恥之徒！”作爲你的結尾。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-5" data-branch="">
 <h4>挑斬<span class="price">B+2000</span></h4>
 <p>見過...糖葫蘆嗎？</p><div class="effect"><p>以一個標準動作支付一點意志並發動一次刺擊。若本次攻擊造成了傷害，並此時敵方的生命值小於其生命值的1/5.則你可以使用一個自由動作，以力量檢定對抗對方的耐力檢定，若成功，則視爲對方被你貫穿身體，舉起，並狠狠地摔到地上，造成檢定差值*對方生命值的嚴重傷害。若傷害未達到標準，或者力量檢定失敗，則不會發生任何效果。</p></div>
 </article>
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-6" data-branch="">
 <h4>亂舞<span class="price">A+4000</span></h4>
 <p>“人間五十年，如夢亦似幻；一度得生者，豈有不滅乎？”</p><div class="effect"><p>使用一個整輪動作，支付一點意志，你對觸及範圍內的所有敵人進行一次攻擊。若你的觸及範圍內只有一個人，則由其承受最多不超過（你白刃技能上的附加成功數+1）次的攻擊。</p></div>
 </article>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>黃金精神</h1>
@@ -130,20 +146,20 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>勇氣，就是知道什麼是恐懼，並面對它，然後將它視爲自己的囊中之物 。</p><p>只有跨越了來自人類自身恐懼的人，纔有資格被稱爲站在顛峯的人，而人類的讚歌，就是勇氣的讚歌！鬥爭本身就是美！</p><p>價格：D+1000分</p><p>能量池：無</p><p>特性：勇氣 （雙特性） ，紳士風度 （雙特性）</p><p>“爲了做一名真正的紳士，即使明知必輸無疑，也要有勇氣接受挑戰。” ------喬納森・喬斯達</p><p>## 勇氣</p><p>你 每有1級 黃金精神稱號，你的意志值增加1點，意志 檢定 增加 3 DP表現加值</p><p>## 紳士風度</p><p>你的風度與沉着因喬納森那優雅的貴族風度增加一點，視爲通過XP得到的</p><p>.“喬納森，你知道什麼是勇氣嗎？ ”</p><p>“……”</p><p>“聽好了，喬納森，勇氣就是知道什麼是恐懼，並面對它，將它視爲自己的囊中之物。” ---齊貝林一世</p><p>## 齊貝林教學法</p><p>你對波紋技能學習時，可以讓「波紋功法」學習需要的獎勵分需求減半，波紋能量池上限+5。</p><p>“JOJO！這是我最後的波紋了！”：每 部影片 1次，當你將要昏迷/死亡時發動。支付1點意志，你的波紋能量池上限臨時翻倍且立刻恢復至滿，你無視先攻順序立刻獲得一個動作，這 個動作 必須 是 使用可以發動波紋能力的 動作，同時，該次動作的檢定獲得相當於你決心值附加成功的表現加值 。完成 該 動作後，你如常陷入昏迷或死亡。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：無（原文 p7）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="勇氣" data-level="D">
+<div class="tb" id="f-1-0" data-trait="勇氣" data-level="D">
 <div class="tb-name">勇氣<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你 每有1級 黃金精神稱號，你的意志值增加1點，意志 檢定 增加 3 DP表現加值</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="勇氣"></div>
 
 </div>
-<div class="tb" data-trait="紳士風度" data-level="D">
+<div class="tb" id="f-1-1" data-trait="紳士風度" data-level="D">
 <div class="tb-name">紳士風度<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的風度與沉着因喬納森那優雅的貴族風度增加一點，視爲通過XP得到的</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="紳士風度"></div>
@@ -157,13 +173,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="齊貝林教學法" data-level="C">
+<div class="tb" id="f-1-2" data-trait="齊貝林教學法" data-level="C">
 <div class="tb-name">齊貝林教學法</div>
 <div class="tb-text"><p>你對波紋技能學習時，可以讓「波紋功法」學習需要的獎勵分需求減半，波紋能量池上限+5。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="齊貝林教學法"></div>
 
 </div>
-<div class="tb" data-trait="“JOJO！這是我最後的波紋了！”" data-level="C">
+<div class="tb" id="f-1-3" data-trait="“JOJO！這是我最後的波紋了！”" data-level="C">
 <div class="tb-name">“JOJO！這是我最後的波紋了！”<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每 部影片 1次，當你將要昏迷/死亡時發動。支付1點意志，你的波紋能量池上限臨時翻倍且立刻恢復至滿，你無視先攻順序立刻獲得一個動作，這 個動作 必須 是 使用可以發動波紋能力的 動作，同時，該次動作的檢定獲得相當於你決心值附加成功的表現加值 。完成 該 動作後，你如常陷入昏迷或死亡。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="“JOJO！這是我最後的波紋了！”"></div>
@@ -176,7 +192,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>不屈的正義<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>獲得1點快速醫療，並且在意志豁免上獲得3點士氣加值</p></div>

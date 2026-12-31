@@ -123,26 +123,42 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>賽亞人</h1>
 <div class="meta"><span><b>本質</b>特異本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：賽亞人</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +2 ，敏捷 +2 ，耐力 +2 ，感知 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰鬥民族" data-level="D">
+<div class="tb" id="f-1-0" data-trait="戰鬥民族" data-level="D">
 <div class="tb-name">戰鬥民族<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>“咦？沒打中嗎？”“當然打中了！而且還很痛呢！”賽亞人擁有不同與地球人的堅韌肉體，賽亞人獲得血統等級的天生防禦，並獲得【防彈】特性。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="戰鬥民族"></div>
 
 </div>
-<div class="tb" data-trait="弱點尾巴" data-level="D">
+<div class="tb" id="f-1-1" data-trait="弱點尾巴" data-level="D">
 <div class="tb-name">弱點尾巴<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>當獲得賽亞人血統時會獲得一條尾巴，這條尾巴可以視作一個額外的肢體，但是這同時也是賽亞人與生俱來的最大的弱點。對尾巴的攻擊和擒抱視爲對特定部位攻擊，減值 3 ，敵人可以選擇對賽亞人的尾巴發動擒抱，一旦接觸攻擊命中，接下來賽亞人每回合受到 3 點無法避免的疲乏點數。但是對手一旦鬆開尾巴，之前的疲乏點數將一併消失。你也可以選擇將尾巴切掉來無效這個弱點，同時失去巨猿變化特性，即便如此，尾巴還是會在下一個月圓之夜重新長出來，你也可以在主神那裏花費 50 分來修復尾巴。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="弱點尾巴"></div>
@@ -157,13 +173,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +3 、耐力 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升―戰鬥民族" data-level="C">
+<div class="tb" id="f-1-2" data-trait="提升―戰鬥民族" data-level="C">
 <div class="tb-name">提升―戰鬥民族</div>
 <div class="tb-text"><p>你忽略 8 點高速優勢。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升―戰鬥民族"></div>
 
 </div>
-<div class="tb" data-trait="巨猿變化" data-level="C">
+<div class="tb" id="f-1-3" data-trait="巨猿變化" data-level="C">
 <div class="tb-name">巨猿變化<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>賽亞人看到圓月或受到 1700 萬布魯茲光線照射之後就會變身爲巨猿猴，並且可能失去自我意識，開始不分敵我的肆意破壞，直到尾巴被切斷或者圓月消失爲止。變成巨猿之後，體積提升爲 10 ，獲得 +3 力量， +3 耐力，天生武器傷害增加 3L ，增加 3 點天生防禦。巨猿變化獲得的屬性均爲增強加值，變身是一個整輪動作，變身持續一整夜，但是一旦布魯茲光線消失或者尾巴被切斷巨猿變化會立刻結束。並且此時你失去“弱點尾巴”的負特性。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="巨猿變化"></div>
@@ -178,13 +194,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +4 、敏捷 +2 、耐力 +4 、感知 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="宇宙作戰" data-level="B">
+<div class="tb" id="f-1-4" data-trait="宇宙作戰" data-level="B">
 <div class="tb-name">宇宙作戰</div>
 <div class="tb-text"><p>你可以不借助任何設備在宇宙和深海中求生，真空、輻射和水壓不會對你造成影響（最大能承受相當於馬裏亞納海溝底部水壓的壓力，但水壓依然會限制你的行動，只是你不會因爲一般的高壓和低壓而受到傷害）。同時，作爲宇宙種族，你不再需要呼吸。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="宇宙作戰"></div>
 
 </div>
-<div class="tb" data-trait="提升―戰鬥民族" data-level="B">
+<div class="tb" id="f-1-5" data-trait="提升―戰鬥民族" data-level="B">
 <div class="tb-name">提升―戰鬥民族<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你每有 1 點傳奇力量，則你的傷害上限額外提升 1 點，並且你以天生武器進行的肉搏攻擊獲得相當於你傳奇力量的高速點數。同時，你獲得等於你耐力值的天生防禦，最多不超過你的肉搏等級。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升―戰鬥民族"></div>
@@ -199,19 +215,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +5 、敏捷 +3 、耐力 +5 、感知 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升――戰鬥民族" data-level="A">
+<div class="tb" id="f-1-6" data-trait="提升――戰鬥民族" data-level="A">
 <div class="tb-name">提升――戰鬥民族</div>
 <div class="tb-text"><p>你的肉體獲得【防能量武器】特性，你現在每有 1 點傳奇力量，則你造成的近戰肉搏傷害中等於你傳奇力量 *2 的部分傷害提升 1 級。這與其他的能力疊加。並且你每有 1 點傳奇耐力，則額外獲得 2 點生命值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升――戰鬥民族"></div>
 
 </div>
-<div class="tb" data-trait="王者風範" data-level="A">
+<div class="tb" id="f-1-7" data-trait="王者風範" data-level="A">
 <div class="tb-name">王者風範</div>
 <div class="tb-text"><p>你作爲賽亞人的王者，你對抗性檢定獲得傳奇力量與傳奇耐力之和的附加成功。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="王者風範"></div>
 
 </div>
-<div class="tb" data-trait="前方的路" data-level="A">
+<div class="tb" id="f-1-8" data-trait="前方的路" data-level="A">
 <div class="tb-name">前方的路</div>
 <div class="tb-text"><p>你每次受到的惡性傷害超過你耐力值一半時，若之後你生命值全部恢復成完好，你可以投擲一個 1D10 ，根據該 1D10 決定效果。</p><p>1-4 無事發生。</p><p>5-7 獲得 6 點臨時生命值。</p><p>8-9 獲得 4 點臨時屬性， 2 點分配在力量上， 2 點分配在耐力上，持續一場恐怖片</p><p>10 永久獲得 1 點屬性，自由分配在力量或者耐力上。</p><p>特殊：該能力每場恐怖片只能使用 3 次。你可以利用隊友或者自身的技能來使用本能力。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="前方的路"></div>
@@ -226,13 +242,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +8 、敏捷 +7 、耐力 +8 、感知 +6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="金色形態" data-level="S">
+<div class="tb" id="f-1-9" data-trait="金色形態" data-level="S">
 <div class="tb-name">金色形態<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>花費 7 點意志力和一個移動動作，憑自我意志開啓金色形態，變身爲超級賽亞人。覺醒的超級賽亞人頭髮變成金黃色。瞳孔變成綠色，並且頭髮變硬豎直起來，混身不斷放出金黃色的氣，效果持續一場景或者自動解除。由金色形態恢復爲普通形態是自由動作。</p><p>金色形態下，你額外獲得 6 點力量， 6 點敏捷， 6 點耐力， 6 點感知。這些都是內在加值。同時在金色形態下，你所有戰鬥民族特性中的收益數值部分翻倍，同時你的基礎陸行速度翻倍。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="金色形態"></div>
 
 </div>
-<div class="tb" data-trait="提升――戰鬥民族" data-level="S">
+<div class="tb" id="f-1-10" data-trait="提升――戰鬥民族" data-level="S">
 <div class="tb-name">提升――戰鬥民族</div>
 <div class="tb-text"><p>你現在每有 1 點傳奇力量，則可以使你的天生武器傷害提升 2 點。同時，你獲得等於你傳奇耐力數的全傷害吸收。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="提升――戰鬥民族"></div>

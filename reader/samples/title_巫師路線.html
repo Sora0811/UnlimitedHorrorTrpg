@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>巫師路線</h1>
 <div class="meta"><span><b>前提</b>當你以法師路線升級後，你選擇以下巫師訓練或者牧師訓練，一旦選擇不可更改，其決定你後續的升級路線</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">B</span>
 <span class="lv-label">巫師訓練</span>
@@ -137,19 +153,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：無（原文 p4「技能樹：無」）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="魔力掌握" data-level="B">
+<div class="tb" id="f-1-0" data-trait="魔力掌握" data-level="B">
 <div class="tb-name">魔力掌握</div>
 <div class="tb-text"><p>你的神祕學檢定變爲【 8 加骰】。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="魔力掌握"></div>
 
 </div>
-<div class="tb" data-trait="雙倍投擲" data-level="B">
+<div class="tb" id="f-1-1" data-trait="雙倍投擲" data-level="B">
 <div class="tb-name">雙倍投擲<span class="rank">三特性</span></div>
 <div class="tb-text"><p>智者能在施法時令法術效果成倍發生，將這視爲一個 A 級超魔技巧，你在施法時消耗雙倍魔力（或 7 點，取高，有增幅的話包括增幅一併加倍），施法完成後，該效果重複兩次，若這個法術原本需要指定目標，範圍，效果等，自動指向同一目標，範圍，選擇同一效果（這不會讓同名的增益效果生效兩次）。若這個法術原本需要進行施法檢定，則進行一次施法檢定，兩次都應用同一結果，但兩次法術的傷害上限獨立計算。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="雙倍投擲"></div>
 
 </div>
-<div class="tb" data-trait="自由詠唱" data-level="B">
+<div class="tb" id="f-1-2" data-trait="自由詠唱" data-level="B">
 <div class="tb-name">自由詠唱</div>
 <div class="tb-text"><p>賢者可以自由的爲其施展的法術附加【無表徵施法】超魔專長，不會產生額外消耗，也不需要學習其他前置。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="自由詠唱"></div>
@@ -165,19 +181,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：無（原文 p12「技能樹：無」）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="魔力增幅" data-level="A">
+<div class="tb" id="f-1-3" data-trait="魔力增幅" data-level="A">
 <div class="tb-name">魔力增幅</div>
 <div class="tb-text"><p>當你進行施法檢定時，你可以投入額外的魔力進行增幅，每投入 1 點魔力使你的施法檢定獲得 1DP 增強加值，每投入 5 點額外增加 1 個附加成功，單次能投入的魔力不超過你施法檢定相關屬性中的較高者。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="魔力增幅"></div>
 
 </div>
-<div class="tb" data-trait="汲取魔力" data-level="A">
+<div class="tb" id="f-1-4" data-trait="汲取魔力" data-level="A">
 <div class="tb-name">汲取魔力<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>若你進行了一個能對對手造成傷害的施法檢定，你能撕裂其靈魂並從中汲取魔力，你造成的傷害恢復難度提升一級，若原本造成的就是惡性傷害，現在這個惡性傷害無法回覆，這視爲一個 A 級詛咒效果，同時你恢復相當於你造成傷害的魔力，但是不能超過該法術的消耗的魔力（含增幅消耗），也不能超過受害者的耐力值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="汲取魔力"></div>
 
 </div>
-<div class="tb" data-trait="怪物情報" data-level="A">
+<div class="tb" id="f-1-5" data-trait="怪物情報" data-level="A">
 <div class="tb-name">怪物情報<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你從訓練中學會了用魔力查探對手強度的技巧，以一個移動動作消耗 5 點魔力，你可以探查到對手當前靜態的屬性值，防禦值（含防禦附加，吸收減免能力），攻擊值（含攻擊附加，天生武器特性，如果有）和豁免值，若其還有超常的特殊弱點，你可以一併識破，該效果如同智識，但你用神祕取代白刃進行檢定，檢定 DP 不減半並且可以將加值共享給敏感感知範圍內的隊友。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="怪物情報"></div>

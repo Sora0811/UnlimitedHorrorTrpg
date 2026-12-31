@@ -123,20 +123,36 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>不可視狼人</h1>
 <div class="meta"><span><b>本質</b>特異本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">總述</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：無形</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +2 ，感知 +2 ，耐力 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="重力稀釋" data-level="D">
+<div class="tb" id="f-1-0" data-trait="重力稀釋" data-level="D">
 <div class="tb-name">重力稀釋<span class="rank">三特性</span></div>
 <div class="tb-text"><p>通過削減自身的重量，人狼可以擺脫重力的束縛。</p><p>你可以隨時消耗 1 點意志力，以一個自由動作啓動這個效果，持續一個場景。</p><p>在本效果下你可以任意調整自己的體重，使自己的基本移動速度上獲得至多 5 米 * 血統等級的提升。</p><p>此外，視體重的減輕程度，你將可以在大部分的固體和液體表面站立、移動，包括但不限於水面、電線乃至草尖，同時這使你免疫困難地形。</p><p>你就可以完全消除自身的重量，不受重力拘束地進行跳躍，這意味着你在跳躍時視爲已經助跑。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="重力稀釋"></div>
@@ -151,13 +167,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +3 ，感知 +3 ，耐力 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="身形抹消" data-level="C">
+<div class="tb" id="f-1-1" data-trait="身形抹消" data-level="C">
 <div class="tb-name">身形抹消</div>
 <div class="tb-text"><p>通過消除自身對包括光線在內的各種波的反射，人狼可以做到類似隱身的效果。</p><p>你可以隨時以一個標準動作啓動這個效果，你的身影將會被隱去，視爲處於一個 C 級的特異本質反偵查效果的籠罩下。之後對於這個特性的提升特性，只有在你開啓【身形抹消】的時候纔可以選擇是否生效。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="身形抹消"></div>
 
 </div>
-<div class="tb" data-trait="重力消除" data-level="C">
+<div class="tb" id="f-1-2" data-trait="重力消除" data-level="C">
 <div class="tb-name">重力消除</div>
 <div class="tb-text"><p>你免疫墜落傷害。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="重力消除"></div>
@@ -172,13 +188,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +4 ，感知 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="存在的悖論" data-level="B">
+<div class="tb" id="f-1-3" data-trait="存在的悖論" data-level="B">
 <div class="tb-name">存在的悖論<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你是不存在的存在，存在的悖論，現在你可以將自身的存在抹消，使自身轉爲量子糾纏的狀態，你在【身形抹消】狀態下的反偵查等級提升至 B 。你不會被普通物理行爲影響或傷害到，也無法對外界施加普通的物理影響，只有具有【魔法】【能量傷害】【力場】【幽冥】等特性的行爲都可以正常傷害或影響到你，你也只能以這些方式影響外界。</p><p>你可以使用其在低級的狀態，這會使反偵查等級也降至對應等級。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="存在的悖論"></div>
 
 </div>
-<div class="tb" data-trait="狼人視界" data-level="B">
+<div class="tb" id="f-1-4" data-trait="狼人視界" data-level="B">
 <div class="tb-name">狼人視界<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>作爲狼人的優秀感知能力，你的敏感範圍提升 1 倍，這同時會增大你的模糊範圍，同時你獲得敏感範圍內的【盲感】能力。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="狼人視界"></div>
@@ -193,13 +209,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +6 ，感知 +6，耐力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="密度抹消" data-level="A">
+<div class="tb" id="f-1-5" data-trait="密度抹消" data-level="A">
 <div class="tb-name">密度抹消<span class="rank">提升特性</span></div>
 <div class="tb-text"><p>你可以完全消除自身的密度，這將會使你無法被觸碰到，不受現世普通物質影響，這意味你可以穿透固體，液體等，但在固體中時你會失去視覺。</p><p>你在【身形抹消】狀態下的反偵查等級提升至 A 。</p><p>你依舊可以使用其在低級的狀態，這會使反偵查等級也降至對應等級。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="密度抹消"></div>
 
 </div>
-<div class="tb" data-trait="孤狼的無感" data-level="A">
+<div class="tb" id="f-1-6" data-trait="孤狼的無感" data-level="A">
 <div class="tb-name">孤狼的無感<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>除了物理層面，人狼也能稀釋自身的精神層面乃至更本質的東西，人狼可以消除作用於自身的等級不超過 A 的詛咒、毒素、附身、疾病效果。特殊的，人狼可以選擇針對某個效果不發動這個能力。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="孤狼的無感"></div>
@@ -214,19 +230,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +8 ，感知 +8 ，耐力 +8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="虛狼的神隱" data-level="S">
+<div class="tb" id="f-1-7" data-trait="虛狼的神隱" data-level="S">
 <div class="tb-name">虛狼的神隱<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>“不可視之狼”的力量向着“不存在之狼”進化，其消失的能力突破了“生物”或者說“物理”的限制，直接影響了因果律。</p><p>你在【身形抹消】狀態下的反偵查等級提升至 S 。並且所要偵查你的目標必須擁有免疫因果律的能力纔可以看穿你的反偵察能力，哪怕目標擁有盲感，盲視和真實視覺。</p><p>你依舊可以使用其在低級的狀態，這會使反偵查等級也降至對應等級。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="虛狼的神隱"></div>
 
 </div>
-<div class="tb" data-trait="消失的訊息" data-level="S">
+<div class="tb" id="f-1-8" data-trait="消失的訊息" data-level="S">
 <div class="tb-name">消失的訊息</div>
 <div class="tb-text"><p>不可視的狼人可以做到的極限是從根源上抹消自己的存在，包括自己的存在本身、他人對自己記憶、自己留下的痕跡（例如有着自己影像的照片等）。</p><p>你可以隨時以一個全回合動作開啓這個狀態，使你本身成爲“從未存在”，不會受到從外界而來的一切干涉，也無法對外界產生任何干涉。</p><p>這個狀態無法主動關閉，你必須在開啓這個狀態前留下一個“訊息”，當這個“訊息”被滿足時，你就會立刻脫離這個狀態。（例如訊息爲“有人進入我的房間”時，當有人踏入你的房間的一瞬間，你就會立刻脫離這個狀態，這個效果必須是可以達成且是主觀效果，如時間流逝6秒，秋天到來時等自然客觀規律不能作爲訊息，具體由ST判定）</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="消失的訊息"></div>
 
 </div>
-<div class="tb" data-trait="虛幻的因果" data-level="S">
+<div class="tb" id="f-1-9" data-trait="虛幻的因果" data-level="S">
 <div class="tb-name">虛幻的因果</div>
 <div class="tb-text"><p>你現在可以消除自身造成或者承受的影響，每兩輪一次，你可以選擇自身上一輪或本輪造成或者承受的效果點數（包括但不限於傷害、異常狀態、治療等），使它們各下降至多不超過你傳奇耐力和傳奇沉着之和的數值。</p><p>這些增加或減少的點數視爲該效果在上一輪內所發生的真實改變，將它插入最終的效果點數中。 這有可能部分改變已發生的事實，例如原本死亡的戰士現在其實並沒有死。若你改變了一個已經影響任一輪迴小隊成員支線獎勵或分數的事實，這一影響不會被轍消或重複，但因你的改變而發生的影響正常生效。（例如，你的隊伍殺死劇情人物得到 C+1000 ，你以此法術改變該劇情人物的死亡使之生存，不會使你已得到的 C+1000 被收回，任何人再次殺死他也不會得到獎勵。）</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="虛幻的因果"></div>

@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>食腦祕術</h1>
 <div class="meta"><span><b>本質</b>特異本質</span><span><b>取得價格</b>B+2000</span></div>
 </header>
 <nav class="toc"><a href="#s0">一次性</a></nav>
-<section id="s0" id="sec-3179637679265827564" class="block"><h2>一次性</h2><div class="levels">
+<section id="s0" id="sec-5773838565387313804" class="block"><h2>一次性</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性改造</span>
@@ -137,13 +153,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：無</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="光影遊離" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="光影遊離" data-level="一次性">
 <div class="tb-name">光影遊離<span class="rank">負特性</span></div>
 <div class="tb-text"><p>施展這個可怕儀式的代價，施法者將成爲遊離於光明與黑暗之間的陰影。他將同時承受光明與黑暗生物不利的一面，但不能得到相關的優勢，這包括不能獲得得以光明黑暗生物爲前提條件的能力。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="光影遊離"></div>
 
 </div>
-<div class="tb" data-trait="食腦儀式" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="食腦儀式" data-level="一次性">
 <div class="tb-name">食腦儀式<span class="rank">八特性</span></div>
 <div class="tb-text"><p>舉行儀式需要花費一個場景的時間，這個過程中不能被人打擾，否則需要重新來過。被食用的大腦必須還保持着新鮮和完整，支離破碎或者腐爛的腦組織無法讓儀式使用者獲得力量，另外每天你只能進行一次這個儀式。</p><p>你最多可以獲得相當於耐力或者感知取高的容量，同時你每擁有 1 點傳奇感知和傳奇耐力，則容量額外增加 1 點。</p><p>通過本儀式，你可以獲得包括死者生前具備的非生理系屬性、技能、稱號、專長、通用法術、技藝，一旦獲得不可改變。</p><p>而能力，能量、血統、改造、瞳術、魔導書、物品等等無法通過這種形式得到繼承。</p><p>稱號：你可以獲得死者生前具備的一個稱號，這個稱號不能超過你的最高強化等級或者死者生前的等級。該稱號必須從低級到高級開始繼承，每繼承 1 級稱號則佔用 4 點容量。</p><p>針對同一個稱號，你不能重複獲得（有特殊說明的除外，如戰士稱號可以分別獲得武器，狂暴，防禦三次）。</p><p>招式，技藝，法術：你可以獲得一種死者生前具備的法術、技藝或者能力，必須滿足前提條件。如果此技藝來自於專屬技能樹，你必須先滿足其血統 / 改造 / 稱號 / 施法者等級 / 能量 / 屬性 / 技能等級等要求。通過本方式每習得一個招式，技藝，法術都會佔用 3 點容量。</p><p>若該能力有等級判定（如施法者等級等），則使用你自己的進行判定，若死者將該能力進行了研發或者升階，則你只能獲得最低級的效果，你不會獲得死者的研發和升階效果，並且你也無法使用該能力的升階或者研發效果。</p><p>針對同一個招式，技藝，法術，你不能重複獲得。</p><p>專長：你可以獲得死者所具備的一個普通專長或者輪迴隊專長，該專長必須從低級到高級開始繼承，每繼承 1 級專長則佔用 1 點容量，每繼承 1 級輪迴隊專長則佔用 2 點容量。同時你也無法使用 XP 提升這種方式獲得的專長。</p><p>針對同一個專長，你不能重複獲得。</p><p>屬性：你可以選擇你的一個屬性，在該屬性上獲得相當於死者對應該屬性的傳奇屬性的褻瀆加值。每點屬性會佔用 1 點容量。</p><p>針對同一個屬性，你無法重複選擇。</p><p>技能：你可以選擇你的一個技能，在該技能的等級上提升相當於死者對應該技能的附加成功 / 點，通過此法帶來的技能等級不會帶來額外的 XP 減免。每等級技能會佔用 1 點容量。</p><p>針對同一個技能，你無法重複選擇。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="食腦儀式"></div>

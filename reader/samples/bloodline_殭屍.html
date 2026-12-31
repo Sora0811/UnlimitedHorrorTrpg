@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>殭屍</h1>
@@ -130,44 +146,44 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>殭屍，集天地怨氣穢氣而生，不老、不死、不滅。被天地人三界遺棄在衆生六道之外，浪蕩無依，流離失所，在人間而怨爲力、而血爲食，用衆生鮮血宣泄無盡的孤寂。不受六道以內所管制，擁有無窮無盡的歲月</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：普通殭屍</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +2 ，耐力 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="銅皮鐵骨" data-level="D">
+<div class="tb" id="f-1-0" data-trait="銅皮鐵骨" data-level="D">
 <div class="tb-name">銅皮鐵骨</div>
 <div class="tb-text"><p>殭屍渾身內外堅硬似鐵，你獲得 3 天生防禦。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="銅皮鐵骨"></div>
 
 </div>
-<div class="tb" data-trait="靈敏嗅覺" data-level="D">
+<div class="tb" id="f-1-1" data-trait="靈敏嗅覺" data-level="D">
 <div class="tb-name">靈敏嗅覺</div>
 <div class="tb-text"><p>殭屍獲得靈敏嗅覺。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="靈敏嗅覺"></div>
 
 </div>
-<div class="tb" data-trait="致命獠牙" data-level="D">
+<div class="tb" id="f-1-2" data-trait="致命獠牙" data-level="D">
 <div class="tb-name">致命獠牙</div>
 <div class="tb-text"><p>變成殭屍後，你的牙齒邊尖，指甲邊長。現在你的牙齒視爲 2L 天生武器，雙手視爲 1L 的天生武器。當你使用你的天生武器攻擊到生物後，生物必須進行一次 DC 爲 2 的耐力檢定以避免持續傷害，若失敗，則接下來的一天將受到 1 點耐力傷害。一個成功的醫療檢定可以移除這個效果。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="致命獠牙"></div>
 
 </div>
-<div class="tb" data-trait="不死生命" data-level="D">
+<div class="tb" id="f-1-3" data-trait="不死生命" data-level="D">
 <div class="tb-name">不死生命</div>
 <div class="tb-text"><p>喪屍本來就是已經死亡的軀體，他們只有在惡性傷害槽被填滿的情況下才會倒下。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="不死生命"></div>
 
 </div>
-<div class="tb" data-trait="亡者血統" data-level="D">
+<div class="tb" id="f-1-4" data-trait="亡者血統" data-level="D">
 <div class="tb-name">亡者血統</div>
 <div class="tb-text"><p>喪屍的血統被視爲黑暗血統，具有黑暗生物特性，但同時，喪屍素允許喪屍在任何環境下都不需要睡眠或休息。它們對極端的冷熱溫度都不會有反應，其免疫溫度帶來的環境減值。即便在最可怕的天氣裏 , 它們也不會尋求庇護所。但是致命的環境（比如致死的寒冷或高溫帶來的傷害）依然會讓肉體死亡。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="亡者血統"></div>
 
 </div>
-<div class="tb" data-trait="僵硬軀幹" data-level="D">
+<div class="tb" id="f-1-5" data-trait="僵硬軀幹" data-level="D">
 <div class="tb-name">僵硬軀幹<span class="rank">負特性</span></div>
 <div class="tb-text"><p>殭屍由於關節僵硬導致很難活動，任何關於敏捷或者運動的相關承受 3DP 內在減值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="僵硬軀幹"></div>
@@ -183,19 +199,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +3 ，耐力 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 銅皮鐵骨" data-level="C">
+<div class="tb" id="f-1-6" data-trait="提升 - 銅皮鐵骨" data-level="C">
 <div class="tb-name">提升 - 銅皮鐵骨</div>
 <div class="tb-text"><p>銅甲屍的身軀相對於普通殭屍而言更加堅硬，對於多數物理攻擊都無視，天生防禦提升 3 點，獲得 1DR/ 光明。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升 - 銅皮鐵骨"></div>
 
 </div>
-<div class="tb" data-trait="驚人耐力" data-level="C">
+<div class="tb" id="f-1-7" data-trait="驚人耐力" data-level="C">
 <div class="tb-name">驚人耐力</div>
 <div class="tb-text"><p>在計算其生命值時，你每有 1 點傳奇決心則獲得 1 點生命值上限。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="驚人耐力"></div>
 
 </div>
-<div class="tb" data-trait="殭屍軀殼" data-level="C">
+<div class="tb" id="f-1-8" data-trait="殭屍軀殼" data-level="C">
 <div class="tb-name">殭屍軀殼</div>
 <div class="tb-text"><p>抵消 D 級僵硬軀幹特性，肉體獲得【防彈】特性。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="殭屍軀殼"></div>
@@ -211,19 +227,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +4 ，耐力 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 銅皮鐵骨" data-level="B">
+<div class="tb" id="f-1-9" data-trait="提升 - 銅皮鐵骨" data-level="B">
 <div class="tb-name">提升 - 銅皮鐵骨<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>銀甲屍的身軀具有魔性，全身筋骨肉化爲一體，散發出銀灰色的光芒。無論全身內外，都具有強大的堅韌性，能夠無視大多數物理和能量攻擊。對冷熱，毒素等也具有極高的耐性。天生防禦提升 6 點，獲得 2 點硬度以及 2 點全能量抗力， DR 提升爲 2DR/ 光明。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升 - 銅皮鐵骨"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 致命獠牙" data-level="B">
+<div class="tb" id="f-1-10" data-trait="提升 - 致命獠牙" data-level="B">
 <div class="tb-name">提升 - 致命獠牙</div>
 <div class="tb-text"><p>你現在的牙齒和雙手視爲 6L 的天生武器，同時獲得【黑暗】【魔法】特性，並可正常碰觸靈體。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升 - 致命獠牙"></div>
 
 </div>
-<div class="tb" data-trait="不死生物" data-level="B">
+<div class="tb" id="f-1-11" data-trait="不死生物" data-level="B">
 <div class="tb-name">不死生物</div>
 <div class="tb-text"><p>你獲得不死生物特性。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="不死生物"></div>
@@ -239,19 +255,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +6 ，耐力 +6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 銅皮鐵骨" data-level="A">
+<div class="tb" id="f-1-12" data-trait="提升 - 銅皮鐵骨" data-level="A">
 <div class="tb-name">提升 - 銅皮鐵骨<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>金甲屍不僅肉身比銀甲屍更加堅韌，且魂魄肉身化爲一體，不分彼此，無比凝固。天生防禦提升 12 點，硬度提升 4 點。 DR 提升爲 4DR/- ，全能量抗力提升 2 點 .</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升 - 銅皮鐵骨"></div>
 
 </div>
-<div class="tb" data-trait="神魂合一" data-level="A">
+<div class="tb" id="f-1-13" data-trait="神魂合一" data-level="A">
 <div class="tb-name">神魂合一</div>
 <div class="tb-text"><p>金甲屍神魂肉體融合爲一體，不分彼此。你可以使用你的耐力值作爲意志檢定的結果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="神魂合一"></div>
 
 </div>
-<div class="tb" data-trait="吸取生氣" data-level="A">
+<div class="tb" id="f-1-14" data-trait="吸取生氣" data-level="A">
 <div class="tb-name">吸取生氣</div>
 <div class="tb-text"><p>你現在可以在戰鬥中吸取對方的生氣來治療自己。戰鬥中每次你用天生武器造成傷害後，可以進行一次耐力判定，每 1 點成功回覆 1 點嚴重傷害或者衝擊傷害，每 4 點成功回覆 1 點惡性傷害，上限爲你本次造成的傷害。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="吸取生氣"></div>
@@ -267,19 +283,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +8 ，耐力 +8 ，決心 +8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升 - 驚人耐力" data-level="S">
+<div class="tb" id="f-1-15" data-trait="提升 - 驚人耐力" data-level="S">
 <div class="tb-name">提升 - 驚人耐力</div>
 <div class="tb-text"><p>你現在的耐力值獲得相當於決心值的內在加值。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="提升 - 驚人耐力"></div>
 
 </div>
-<div class="tb" data-trait="不滅之軀" data-level="S">
+<div class="tb" id="f-1-16" data-trait="不滅之軀" data-level="S">
 <div class="tb-name">不滅之軀<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>此時你免疫 S 級的即死效果以及詛咒效果，並且如果你的屍體沒有被分割到體積均不足 2 點，你將可以在七七四十九天後從較大的屍塊上重生。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="不滅之軀"></div>
 
 </div>
-<div class="tb" data-trait="赤地千里" data-level="S">
+<div class="tb" id="f-1-17" data-trait="赤地千里" data-level="S">
 <div class="tb-name">赤地千里</div>
 <div class="tb-text"><p>你現在的耐力 / 公里範圍內的所有關鍵字爲【水】的法術威力值下降你傳奇耐力 / 點，所有自然本質的淡水源（包括不限於河水，泉水，冰）立即乾枯，海水不受影響，天氣將不再產生雨，雪相關的氣候。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="赤地千里"></div>

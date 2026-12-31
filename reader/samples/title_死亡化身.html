@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>死亡化身</h1>
 <div class="summary"><p>“死亡是生命流轉的過程，不要心懷畏懼，那僅僅是回到了故鄉。”</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s1">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">渡魂者</span>
@@ -153,25 +169,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-0" data-branch="">
 <h4>安魂曲<span class="price">D+1000</span></h4>
 <p>睡眠是死亡的兄弟，睡夢中人最接近與死。</p><div class="effect"><p>以風度＋表演檢定使生者睡眠、死者安息；生者意志對抗失敗睡眠每成功數 1 小時，冤魂失敗獲得沮喪點數</p></div>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-1" data-branch="">
 <h4>死亡如影隨行<span class="price">C+1000</span></h4>
 <p>你永遠死亡無法逃離生命終結的那天，你無法逃避死亡的結局。</p><div class="effect"><p>對敵對生物下達印記；每當其停下休息，你可用一個移動動作從其影子中出現</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-2" data-branch="">
 <h4>生與死的輪舞<span class="price">C+1000</span></h4>
 <p>你明白死亡是新生的起始點，你可以通過死亡之力促使傷勢癒合。</p><div class="effect"><p>消耗 1 點死亡之力，接下來 24 小時獲得與稱號等級一致的快速醫療</p></div>
 </article>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-3" data-branch="">
 <h4>收割之鐮<span class="price">B+3500</span></h4>
 <p>你可以通過消耗一點死亡之力，使你的一次攻擊僅僅針對目標的靈魂。</p><div class="effect"><p>一次近戰白刃攻擊轉為接觸攻擊、無視格擋／傷害減免／能量抗力，造成嚴重精神傷害；視為招式，對無靈魂目標無效</p></div>
 </article>

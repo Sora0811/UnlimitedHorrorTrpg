@@ -123,32 +123,48 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>香料篇</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">生體改造</a></nav>
-<section id="s0" id="sec-8377345061377853385" class="block"><h2>生體改造</h2><div class="levels">
+<section id="s0" id="sec-8224144424003704310" class="block"><h2>生體改造</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">安神香祕料植入</span>
 <span class="price">D+500</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：沉着+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="安神" data-level="安神香祕料植入">
+<div class="tb" id="f-1-0" data-trait="安神" data-level="安神香祕料植入">
 <div class="tb-name">安神<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你的意志值增加3點，並且你不會因傷勢而陷入昏迷。</p></div>
 <div class="tb-choice" data-choice-level="安神香祕料植入" data-trait="安神"></div>
 
 </div>
-<div class="tb" data-trait="加值轉換" data-level="安神香祕料植入">
+<div class="tb" id="f-1-1" data-trait="加值轉換" data-level="安神香祕料植入">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本改造的屬性加值類型改變爲器械加值。</p></div>
 <div class="tb-choice" data-choice-level="安神香祕料植入" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="內耗" data-level="安神香祕料植入">
+<div class="tb" id="f-1-2" data-trait="內耗" data-level="安神香祕料植入">
 <div class="tb-name">內耗</div>
 <div class="tb-text"><p>佔據3點內耗上限。</p></div>
 <div class="tb-choice" data-choice-level="安神香祕料植入" data-trait="內耗"></div>
@@ -164,25 +180,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：沉着+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="安神" data-level="下位眷族僕從級祕料植入">
+<div class="tb" id="f-1-3" data-trait="安神" data-level="下位眷族僕從級祕料植入">
 <div class="tb-name">安神<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的意志檢定獲得2點附加成功，你獲得1點快速醫療。</p></div>
 <div class="tb-choice" data-choice-level="下位眷族僕從級祕料植入" data-trait="安神"></div>
 
 </div>
-<div class="tb" data-trait="加值轉換" data-level="下位眷族僕從級祕料植入">
+<div class="tb" id="f-1-4" data-trait="加值轉換" data-level="下位眷族僕從級祕料植入">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本改造的屬性加值類型改變爲器械加值。</p></div>
 <div class="tb-choice" data-choice-level="下位眷族僕從級祕料植入" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="內耗" data-level="下位眷族僕從級祕料植入">
+<div class="tb" id="f-1-5" data-trait="內耗" data-level="下位眷族僕從級祕料植入">
 <div class="tb-name">內耗</div>
 <div class="tb-text"><p>佔據6點內耗上限。</p></div>
 <div class="tb-choice" data-choice-level="下位眷族僕從級祕料植入" data-trait="內耗"></div>
 
 </div>
-<div class="tb" data-trait="差價升級" data-level="下位眷族僕從級祕料植入">
+<div class="tb" id="f-1-6" data-trait="差價升級" data-level="下位眷族僕從級祕料植入">
 <div class="tb-name">差價升級</div>
 <div class="tb-text"><p>若你擁有 “安神香祕料植入”，則你可以直接支付差價升級。</p></div>
 <div class="tb-choice" data-choice-level="下位眷族僕從級祕料植入" data-trait="差價升級"></div>
@@ -198,25 +214,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：沉着+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="安神" data-level="上位眷族祭祀級祕料植入">
+<div class="tb" id="f-1-7" data-trait="安神" data-level="上位眷族祭祀級祕料植入">
 <div class="tb-name">安神<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的意志檢定獲得4點附加成功，你在使用意志力的基本用法時，獲得的加值提高傳奇決心+傳奇沉着/點。</p></div>
 <div class="tb-choice" data-choice-level="上位眷族祭祀級祕料植入" data-trait="安神"></div>
 
 </div>
-<div class="tb" data-trait="加值轉換" data-level="上位眷族祭祀級祕料植入">
+<div class="tb" id="f-1-8" data-trait="加值轉換" data-level="上位眷族祭祀級祕料植入">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本改造的屬性加值類型改變爲器械加值。</p></div>
 <div class="tb-choice" data-choice-level="上位眷族祭祀級祕料植入" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="內耗" data-level="上位眷族祭祀級祕料植入">
+<div class="tb" id="f-1-9" data-trait="內耗" data-level="上位眷族祭祀級祕料植入">
 <div class="tb-name">內耗</div>
 <div class="tb-text"><p>佔據12點內耗上限。</p></div>
 <div class="tb-choice" data-choice-level="上位眷族祭祀級祕料植入" data-trait="內耗"></div>
 
 </div>
-<div class="tb" data-trait="差價升級" data-level="上位眷族祭祀級祕料植入">
+<div class="tb" id="f-1-10" data-trait="差價升級" data-level="上位眷族祭祀級祕料植入">
 <div class="tb-name">差價升級</div>
 <div class="tb-text"><p>若你擁有 “下位眷族僕從級祕料植入”，則你可以直接支付差價升級。</p></div>
 <div class="tb-choice" data-choice-level="上位眷族祭祀級祕料植入" data-trait="差價升級"></div>
@@ -232,31 +248,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：沉着+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="安神" data-level="選民級祕料植入">
+<div class="tb" id="f-1-11" data-trait="安神" data-level="選民級祕料植入">
 <div class="tb-name">安神</div>
 <div class="tb-text"><p>當你受到任何影響心靈能力時，施術者必須於你進行意志對抗，若你勝出則你直接無視該能力。</p></div>
 <div class="tb-choice" data-choice-level="選民級祕料植入" data-trait="安神"></div>
 
 </div>
-<div class="tb" data-trait="薰香" data-level="選民級祕料植入">
+<div class="tb" id="f-1-12" data-trait="薰香" data-level="選民級祕料植入">
 <div class="tb-name">薰香</div>
 <div class="tb-text"><p>你的意志檢定獲得相當於沉着值的器械加值。</p></div>
 <div class="tb-choice" data-choice-level="選民級祕料植入" data-trait="薰香"></div>
 
 </div>
-<div class="tb" data-trait="加值轉換" data-level="選民級祕料植入">
+<div class="tb" id="f-1-13" data-trait="加值轉換" data-level="選民級祕料植入">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本改造的屬性加值類型改變爲器械加值。</p></div>
 <div class="tb-choice" data-choice-level="選民級祕料植入" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="內耗" data-level="選民級祕料植入">
+<div class="tb" id="f-1-14" data-trait="內耗" data-level="選民級祕料植入">
 <div class="tb-name">內耗</div>
 <div class="tb-text"><p>佔據24點內耗上限。</p></div>
 <div class="tb-choice" data-choice-level="選民級祕料植入" data-trait="內耗"></div>
 
 </div>
-<div class="tb" data-trait="差價升級" data-level="選民級祕料植入">
+<div class="tb" id="f-1-15" data-trait="差價升級" data-level="選民級祕料植入">
 <div class="tb-name">差價升級</div>
 <div class="tb-text"><p>若你擁有 “上位眷族祭祀級祕料植入”，則你可以直接支付差價升級。</p></div>
 <div class="tb-choice" data-choice-level="選民級祕料植入" data-trait="差價升級"></div>
@@ -272,25 +288,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：沉着+8、決心+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="降神" data-level="降神級祕料植入">
+<div class="tb" id="f-1-16" data-trait="降神" data-level="降神級祕料植入">
 <div class="tb-name">降神<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的肉體與靈魂散發着特殊的香氣，這香氣如同實質形成了12扇漆黑的羽翼的，將你保護在了其中，你可以忽略等同於你意志值一半的傷害。</p></div>
 <div class="tb-choice" data-choice-level="降神級祕料植入" data-trait="降神"></div>
 
 </div>
-<div class="tb" data-trait="加值轉換" data-level="降神級祕料植入">
+<div class="tb" id="f-1-17" data-trait="加值轉換" data-level="降神級祕料植入">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本改造的屬性加值類型改變爲器械加值。</p></div>
 <div class="tb-choice" data-choice-level="降神級祕料植入" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="內耗" data-level="降神級祕料植入">
+<div class="tb" id="f-1-18" data-trait="內耗" data-level="降神級祕料植入">
 <div class="tb-name">內耗</div>
 <div class="tb-text"><p>佔據48點內耗上限。</p></div>
 <div class="tb-choice" data-choice-level="降神級祕料植入" data-trait="內耗"></div>
 
 </div>
-<div class="tb" data-trait="差價升級" data-level="降神級祕料植入">
+<div class="tb" id="f-1-19" data-trait="差價升級" data-level="降神級祕料植入">
 <div class="tb-name">差價升級</div>
 <div class="tb-text"><p>若你擁有 “選民級祕料植入”，則你可以直接支付差價升級。</p></div>
 <div class="tb-choice" data-choice-level="降神級祕料植入" data-trait="差價升級"></div>

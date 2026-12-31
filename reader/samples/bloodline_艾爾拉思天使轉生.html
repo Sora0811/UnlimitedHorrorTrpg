@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>艾爾拉思天使轉生</h1>
 <div class="summary"><p>本血統雖然名爲天使轉生，但是實際上與基督教關係不大。該天使實際上指艾爾拉思的天使們。</p><p>艾爾拉思領導着光靈和天使。</p><p>光之龍被當做太陽神來崇拜，其神職包括權威、真相、忠誠和正義。</p><p>他的信徒尋求照亮黑暗之處，征服邪惡，追尋個人榮譽和英雄主義。</p><p>他的信徒主要是天使，但是天使在長老之戰中損失慘重。</p><p>艾爾拉思是神聖帝國（聖堂勢力）的主神。</p><p>這是一個信仰導向的能力。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">耳語傾者</span>
@@ -137,31 +153,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：7 點自由屬性 ( 單屬性上限不能超過 2)</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="耳語之聲" data-level="D">
+<div class="tb" id="f-1-0" data-trait="耳語之聲" data-level="D">
 <div class="tb-name">耳語之聲<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>在死去天使的靈魂向你低語，訴說着艾爾拉思之子的智慧與對無面者的仇恨，這使你在白刃、肉搏、神祕學、學識技能上不會受到沒有專業懲罰。</p><p>任何時候你都能一眼辨認出具備黑暗血統的存在，你以一個整輪動作，進行一個感知 + 感受（察言觀色）的檢定與對方的智力 / 操控 + 掩飾（唬騙）進行對抗，如果成功就可以得知目標是否爲黑暗生物。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="耳語之聲"></div>
 
 </div>
-<div class="tb" data-trait="自由屬性分配" data-level="D">
+<div class="tb" id="f-1-1" data-trait="自由屬性分配" data-level="D">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>7 點自由屬性 ( 單屬性上限不能超過 2)</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="自由屬性分配"></div>
 
 </div>
-<div class="tb" data-trait="天堂活力" data-level="D">
+<div class="tb" id="f-1-2" data-trait="天堂活力" data-level="D">
 <div class="tb-name">天堂活力</div>
 <div class="tb-text"><p>爲了容納天使之力，你的肉體生命力被強化了，天使的力量也使你的鬥志更爲高昂。你額外獲得如同你血統等級的生命值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="天堂活力"></div>
 
 </div>
-<div class="tb" data-trait="光明生物" data-level="D">
+<div class="tb" id="f-1-3" data-trait="光明生物" data-level="D">
 <div class="tb-name">光明生物<span class="rank">負特性</span></div>
 <div class="tb-text"><p>光明生物</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="光明生物"></div>
 
 </div>
-<div class="tb" data-trait="信仰導向" data-level="D">
+<div class="tb" id="f-1-4" data-trait="信仰導向" data-level="D">
 <div class="tb-name">信仰導向<span class="rank">負特性</span></div>
 <div class="tb-text"><p>信仰導向</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="信仰導向"></div>
@@ -178,19 +194,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：6 點自由屬性（單屬性上限不能超過 3 ）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="光輝之顏" data-level="C">
+<div class="tb" id="f-1-5" data-trait="光輝之顏" data-level="C">
 <div class="tb-name">光輝之顏</div>
 <div class="tb-text"><p>天使們有一層獨一無二的靈氣覆蓋在面貌上，可以稍微轉變其外表，使其看上去與同他們接觸的生靈相似。因此，在精靈眼中，天使會略有精靈的外表；而獸人眼中他們則有獸人的外貌特徵等等。無論如何，在別人的眼中，天使總是具有無上的美貌，並且始終顯得十分年輕。</p><p>你的互動系相關檢定獲得了相當與你的血統等級的 DP 內在加值，並且任何生物與人物交流時，對人物的初始態度提高一級。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="光輝之顏"></div>
 
 </div>
-<div class="tb" data-trait="天使本質" data-level="C">
+<div class="tb" id="f-1-6" data-trait="天使本質" data-level="C">
 <div class="tb-name">天使本質</div>
 <div class="tb-text"><p>你獲得黑暗視覺與靈視，並且你可以正常影響靈體。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="天使本質"></div>
 
 </div>
-<div class="tb" data-trait="全屬性自由分配" data-level="C">
+<div class="tb" id="f-1-7" data-trait="全屬性自由分配" data-level="C">
 <div class="tb-name">全屬性自由分配</div>
 <div class="tb-text"><p>6 點自由屬性（單屬性上限不能超過 3 ）</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="全屬性自由分配"></div>
@@ -207,19 +223,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：11 點自由屬性（單屬性上限不能超過 4 ）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="天使之翼" data-level="B">
+<div class="tb" id="f-1-8" data-trait="天使之翼" data-level="B">
 <div class="tb-name">天使之翼</div>
 <div class="tb-text"><p>你揹負的白色羽翼，你獲得相當於你基礎陸行速度的完美飛行能力。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="天使之翼"></div>
 
 </div>
-<div class="tb" data-trait="超凡體質" data-level="B">
+<div class="tb" id="f-1-9" data-trait="超凡體質" data-level="B">
 <div class="tb-name">超凡體質</div>
 <div class="tb-text"><p>你超脫於人類之上，從此你無需睡眠、呼吸和飲食，你免疫衰老效果，以及毒素和疾病效果。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="超凡體質"></div>
 
 </div>
-<div class="tb" data-trait="全自由屬性分配" data-level="B">
+<div class="tb" id="f-1-10" data-trait="全自由屬性分配" data-level="B">
 <div class="tb-name">全自由屬性分配</div>
 <div class="tb-text"><p>11 點自由屬性（單屬性上限不能超過 4 ）</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="全自由屬性分配"></div>
@@ -236,25 +252,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：12 點自由屬性（單屬性上限不能超過 6 ）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="無雙戰技" data-level="A">
+<div class="tb" id="f-1-11" data-trait="無雙戰技" data-level="A">
 <div class="tb-name">無雙戰技<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的攻擊和防禦獲得相當於你感知值一半的 DP 內在加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="無雙戰技"></div>
 
 </div>
-<div class="tb" data-trait="傳奇重生" data-level="A">
+<div class="tb" id="f-1-12" data-trait="傳奇重生" data-level="A">
 <div class="tb-name">傳奇重生</div>
 <div class="tb-text"><p>你獲得 4 點快速醫療。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="傳奇重生"></div>
 
 </div>
-<div class="tb" data-trait="絕對純淨" data-level="A">
+<div class="tb" id="f-1-13" data-trait="絕對純淨" data-level="A">
 <div class="tb-name">絕對純淨</div>
 <div class="tb-text"><p>昊天使對艾爾拉思的信念可以使他們對一起試圖使它們偏離信仰的魔法免疫。你免疫一切 B 級即以下以心智屬性爲關鍵屬性的能量或者類能量對你造成的效果無效化</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="絕對純淨"></div>
 
 </div>
-<div class="tb" data-trait="自由屬性分配" data-level="A">
+<div class="tb" id="f-1-14" data-trait="自由屬性分配" data-level="A">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>12 點自由屬性（單屬性上限不能超過 6 ）</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="自由屬性分配"></div>
@@ -271,25 +287,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：24 點自由屬性（單屬性上限不能超過 8 ）</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="狂熱" data-level="S">
+<div class="tb" id="f-1-15" data-trait="狂熱" data-level="S">
 <div class="tb-name">狂熱</div>
 <div class="tb-text"><p>你激發了一個盟友或者自身內心潛藏的對戰鬥的狂熱，花費一個整輪動作，進行一個風度 + 表達的檢定，選擇敏感範圍內的一個目標，使其攻擊，防禦和技能以及對抗檢定上他將獲得想當於此檢定同等 DP 的士氣加值。你可以花費意志進行增幅，每額外花費 1 點意志力，則可以額外影響一個目標，上限爲你的風度值。持續時間一場景。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="狂熱"></div>
 
 </div>
-<div class="tb" data-trait="神聖之怒" data-level="S">
+<div class="tb" id="f-1-16" data-trait="神聖之怒" data-level="S">
 <div class="tb-name">神聖之怒</div>
 <div class="tb-text"><p>如果場景內你的輪迴隊員隊友陣亡，則你會被激怒。在激怒狀態下，你無法使用和消耗任何心智系能量。但是你每回合可以額外獲得一個標準動作。同時，你計算死去盟友身上的所有支線，每有 1 個 C 級支線等級，則你接下來的任意檢定獲得 1DP 神聖加值。你可以隨時在自己的回合進行一個 DC 爲你沉着值的意志檢定，若成功，則你可以主動停止該狀態。否則本狀態將持續到戰鬥結束。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="神聖之怒"></div>
 
 </div>
-<div class="tb" data-trait="超凡存在" data-level="S">
+<div class="tb" id="f-1-17" data-trait="超凡存在" data-level="S">
 <div class="tb-name">超凡存在</div>
 <div class="tb-text"><p>你獲得超凡神聖，等級爲 0 級。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="超凡存在"></div>
 
 </div>
-<div class="tb" data-trait="自由屬性分配" data-level="S">
+<div class="tb" id="f-1-18" data-trait="自由屬性分配" data-level="S">
 <div class="tb-name">自由屬性分配</div>
 <div class="tb-text"><p>24 點自由屬性（單屬性上限不能超過 8 ）</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="自由屬性分配"></div>

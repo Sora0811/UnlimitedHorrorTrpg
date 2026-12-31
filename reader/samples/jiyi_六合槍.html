@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>六合槍</h1>
@@ -133,41 +149,41 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>槍法入門<span class="price">D+600</span></h4>
 <div class="effect"><p>白刃等級 +1 ，上限 5 ，使用槍 / 矛 / 戟類武器戰鬥時，攻擊得到 +1 表現加值，攻擊距離 +1 ，並得到一個分類屬於：槍 / 矛 / 戟的武器專業</p></div>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-1" data-branch="">
 <h4>霸王戰意<span class="price">C+2500</span></h4>
 <div class="smeta"><span><b>消耗</b>1 意志</span></div>
 <div class="effect"><p>反射動作發動後，每過一輪，當你使用槍 / 矛 / 戟類武器戰鬥時，攻擊自動就加一，此能力額外提升的攻擊自動不得超過力量上的自動數。持續到遭遇結束爲止</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-2" data-branch="">
 <h4>金剛不壞<span class="price">C+2500</span></h4>
 <div class="smeta"><span><b>消耗</b>1 意志</span></div>
 <div class="effect"><p>反射動作發動後，每過一輪，當你使用槍 / 矛 / 戟類武器戰鬥時，防禦自動就加一，此能力額外提升的防禦自動不得超過防禦關鍵屬性上的自動數。持續到遭遇結束爲止</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-5" data-branch="">
 <h4>疾電<span class="price">C+2000</span></h4>
 <div class="smeta"><span><b>消耗</b>3</span></div>
 <p>巧妙擊破對手防禦，並給對方造成相當大的破綻。</p><div class="effect"><p>標準動作發動，發動一次基本近戰攻擊，在造成傷害之餘，將你的力量 + 白刃對抗對手的體魄 + 體積，若你勝出，對手被麻痹無法移動，他基於閃避類型的防禦值減半，持續時間等於你的勝出數的一半輪 +1 ，若你失敗，則他的基礎防禦僅僅 -2 ，持續到你下一次行動結束爲止</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-6" data-branch="">
 <h4>昴龍閃<span class="price">C+2000</span></h4>
 <div class="smeta"><span><b>消耗</b>3</span></div>
 <div class="effect"><p>對視野內不超過白刃等級的目標發動連續的突刺，射程爲武器攻距 +1/ 白刃，其他規則如同掃射。</p></div>
 <p class="snote">（攻擊技）</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-7" data-branch="">
 <h4>青龍汲水<span class="price">C+2000</span></h4>
 <div class="smeta"><span><b>消耗</b>2</span></div>
 <div class="effect"><p>以其他任意 C 或以下級近戰招勢發動，因此受傷的目標在等於傷害點數輪裏，每輪受到一點不可避免的嚴重傷害，機械，無血液者免疫該效果。因此效果而受傷害的目標在等於傷害點數輪裏受到每輪 1 點可累計的攻防懲罰。</p></div>
 <p class="snote">（合擊技）</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-8" data-branch="">
 <h4>槍挑華嶽<span class="price">C+1800</span></h4>
 <div class="smeta"><span><b>消耗</b>3</span></div>
 <div class="effect"><p>以其他任意 C 或以下級近戰招勢發動，因此受傷的目標若體積比你大，則把兩者的差值轉爲惡性傷害，機械類或無惡性傷害的目標，將兩者的差值轉爲加倍傷害。</p></div>
@@ -175,13 +191,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-3" data-branch="">
 <h4>虎牙斷<span class="price">DD+800</span></h4>
 <div class="smeta"><span><b>消耗</b>1</span></div>
 <div class="effect"><p>一次基本近戰攻擊無視對手因護身勁帶來的任意 DR2 點，任意防禦 6 點</p></div>
 <p class="snote">（攻擊技）</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-9" data-branch="">
 <h4>白蟒破山槍<span class="price">DD+1000</span></h4>
 <div class="smeta"><span><b>消耗</b>1</span></div>
 <div class="effect"><p>以其他任意 C 或以下級近戰招勢發動，這一擊附帶貫穿效果，貫穿距離爲武器攻距離 +3+1/ 白刃，除原始攻擊目標以外，每多貫穿一個目標，你的下一擊就得到一個自動並可以忽略一個目標等於貫穿數的基礎防禦。</p></div>
@@ -190,7 +206,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">AA</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-4" data-branch="">
 <h4>霸王崩山勁<span class="price">AA+9000</span></h4>
 <div class="smeta"><span><b>消耗</b>9</span></div>
 <div class="effect"><p>全力攻擊發動，但基礎防禦減 10 ，對單一目標發動的絕強三連突，以基本近戰攻擊連突目標 3 次，每次攻擊 DP 減 5 ，若全部命中，則在第三擊的傷害計算時，把等於白刃等級的數值 *3 。若第一擊落空，第二擊裏白刃帶來的 DP 效果加倍，若第二擊依然落空，第三擊忽略對手基於閃避的防禦。但此時就算命中也沒有之前的傷害獎勵</p></div>
@@ -199,13 +215,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-10" data-branch="">
 <h4>赤焰穿心槍<span class="price">B+3600</span></h4>
 <div class="smeta"><span><b>消耗</b>4</span></div>
 <div class="effect"><p>這次基本近戰攻得到 3 的 DP 加值，若你因此傷害了一個目標，以傷害點對抗目標的體魄，每勝出一點則造成一點額外的火焰自動傷害。</p></div>
 <p class="snote">（攻擊技）</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-11" data-branch="">
 <h4>磐龍決<span class="price">B+3600</span></h4>
 <div class="effect"><p>當你使用槍 / 矛 / 戟類武器戰鬥時，攻防各得 +2 內在加值，速度 +3 ，並如同擁有：心眼真和心眼僞</p></div>
 <p class="snote">（被動技）</p>

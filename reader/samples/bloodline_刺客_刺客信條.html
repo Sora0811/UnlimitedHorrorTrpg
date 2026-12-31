@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>刺客（刺客信條）</h1>
@@ -130,13 +146,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>當其他人盲目的追尋真相的時候，記住 萬物皆虛 當其他的人被道德和法律所束縛，記住 萬事皆允 我們行走於黑暗，服務於光明。我們是刺客。 萬物皆虛，萬事皆允 在遙遠的過去，一個名爲「先行者」的種族跨越星河，在古老的地球定居。 不知處於何種目的，他們按照自己的形象，以地球上已有的一個物種作爲藍本，再將其基因大幅度改造，從而創造出了「人類」這一種族。 經歷了漫長的歲月之後，有許多先行者的成員與人類的成員結合並孕育了後代，這些後代擁有人類的外表，但卻被賦予了來自先行者的神祕力量――這便是刺客血統的起源。 他們隱藏在人羣之中，以自己的方式維護着人類歷史的進程，守護人類文明的火種。 隨着時光的演變，刺客們漸漸潛入了歷史的陰暗面，但數千年來，他們的信條從未改變。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +2 ，感知 +2 ，沉着 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="基因記憶" data-level="D">
+<div class="tb" id="f-1-0" data-trait="基因記憶" data-level="D">
 <div class="tb-name">基因記憶<span class="rank">三特性</span></div>
 <div class="tb-text"><p>基因記憶也稱遺傳記憶，從理論上講，是指祖先通過 DNA 遺傳給後代的記憶。它能夠激活動物的各種本能技能，同時在人類身上起着歷史檔案的作用。普通人類的這一機能早已退化，只餘下生存所必須的本能，但作爲先行者與人類的混血後裔，你仍舊可以讀取到祖先所遺留下來的信息。 你在白刃、運動、躲藏、掩飾上這些技能相關的檢定上獲得 2DP 的內在加值。此外，你學會了如何使用「袖劍」，這視爲匕首，你獲得對應的專業。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="基因記憶"></div>
@@ -150,7 +166,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +3 ，感知 +2 ，沉着 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自由奔跑" data-level="C">
+<div class="tb" id="f-1-1" data-trait="自由奔跑" data-level="C">
 <div class="tb-name">自由奔跑<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每一名刺客都會接受一系列關於機動性的特殊訓練，這種能力被刺客們廣泛應用，通過這些被一般大衆普遍視爲異類的行動方式，使得刺客能夠到達常人所無法接近的地方，甚至可以藉此在任何時候快速到達城市中的任何地點。而在這其中，最爲著名的便是信仰之躍――刺客們的招牌動作。</p><p>你免疫墜落傷害。你無視困難地形，並且你在移動時獲得蛛行術，這使得你可以隨意在任意地形移動（包括天花板、牆壁、管線等）而不需要進行運動檢定，但在回合結束時必須獲得穩固的支撐點，否則將跌落。你現在在進行近戰攻擊時也可以獲得瞄準帶來的好處。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="自由奔跑"></div>
@@ -164,13 +180,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：敏捷 +4 ，感知 +3 ，沉着 +4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="出血效應" data-level="B">
+<div class="tb" id="f-1-2" data-trait="出血效應" data-level="B">
 <div class="tb-name">出血效應<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>隨着你與祖先記憶的不斷同步，你從中獲得了更多的經驗與智慧，當你與祖先的記憶融爲一體，你便能夠成爲傳說中無所不能的刺客大師。你從肉搏、白刃、運動、躲藏、掩飾、求生上選擇總共四項你具有的專業。選定後不可更改。</p><p>此後，以一個整輪動作，你將出血效應的大門打開。當出血效應被打開時，你選擇的四項專業若進行檢定，則獲得 12DP 內在加值，持續一個場景。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="出血效應"></div>
 
 </div>
-<div class="tb" data-trait="完美突襲" data-level="B">
+<div class="tb" id="f-1-3" data-trait="完美突襲" data-level="B">
 <div class="tb-name">完美突襲</div>
 <div class="tb-text"><p>在突襲輪中，若你爲能夠行動的參戰單位，你改爲獲得完整的一回合。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="完美突襲"></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>富江</h1>
@@ -130,32 +146,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>自明治初期至今，已有無數個名叫富江的女孩被殺，成爲未了結的兇案，警方追查中發現離奇的故事</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">重生複製</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+500</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+2、風度+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="D">
+<div class="tb" id="f-1-0" data-trait="加值轉換" data-level="D">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本級改造提供的屬性加值爲增強加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="黑暗生物" data-level="D">
+<div class="tb" id="f-1-1" data-trait="黑暗生物" data-level="D">
 <div class="tb-name">黑暗生物<span class="rank">負特性</span></div>
 <div class="tb-text"><p>黑暗生物</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="黑暗生物"></div>
 
 </div>
-<div class="tb" data-trait="身份神祕" data-level="D">
+<div class="tb" id="f-1-2" data-trait="身份神祕" data-level="D">
 <div class="tb-name">身份神祕<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你進入一部恐怖片後，你可以自主選擇一個本土世界的身份獲得，並且擁有這個身份所應具備的一切記憶和人際關係，他人也對你具有相關的記憶，你每有一點傳奇風度身份可以提升一級身份等級：流浪漢-貧民子女-小康子女-中產子女-基層官員子女/小型企業家子女。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="身份神祕"></div>
 
 </div>
-<div class="tb" data-trait="迷心咒" data-level="D">
+<div class="tb" id="f-1-3" data-trait="迷心咒" data-level="D">
 <div class="tb-name">迷心咒<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你進行的互動系相關檢定時，可以用風度代替操控進行檢定，並且這些檢視爲改造等級的影響心靈能力。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="迷心咒"></div>
@@ -170,19 +186,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+3、風度+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="C">
+<div class="tb" id="f-1-4" data-trait="加值轉換" data-level="C">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本級改造提供的屬性加值爲增強加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="超細胞再生" data-level="C">
+<div class="tb" id="f-1-5" data-trait="超細胞再生" data-level="C">
 <div class="tb-name">超細胞再生</div>
 <div class="tb-text"><p>你獲得1點再生。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="超細胞再生"></div>
 
 </div>
-<div class="tb" data-trait="魅惑" data-level="C">
+<div class="tb" id="f-1-6" data-trait="魅惑" data-level="C">
 <div class="tb-name">魅惑</div>
 <div class="tb-text"><p>當你對一個目標造成傷害時，目標就會承受相當於你傳奇風度/點魅惑點數，不可豁免，可以疊加。當這種魅惑點數累計進入毀滅時，目標不會進入迷情，而是會令其瘋狂的攻擊你，試圖將你分屍。</p><p>這是一個相當於血統等級的影響心靈的能力。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="魅惑"></div>
@@ -197,19 +213,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+4、風度+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="B">
+<div class="tb" id="f-1-7" data-trait="加值轉換" data-level="B">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本級改造提供的屬性加值爲增強加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="分屍" data-level="B">
+<div class="tb" id="f-1-8" data-trait="分屍" data-level="B">
 <div class="tb-name">分屍</div>
 <div class="tb-text"><p>所有愛着你的人，也是傷害你最深的人，每當你受到一次傷害時，你就會留下一塊血肉，此時攻擊者受到等同於你傳奇風度/點精神束縛點數，不可豁免，可以疊加。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="分屍"></div>
 
 </div>
-<div class="tb" data-trait="魔性之美" data-level="B">
+<div class="tb" id="f-1-9" data-trait="魔性之美" data-level="B">
 <div class="tb-name">魔性之美</div>
 <div class="tb-text"><p>任何對你進行的攻擊或惡意檢定承受等同於你傳奇風度/點士氣減值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="魔性之美"></div>
@@ -224,13 +240,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+6、風度+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="A">
+<div class="tb" id="f-1-10" data-trait="加值轉換" data-level="A">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本級改造提供的屬性加值爲增強加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="重生" data-level="A">
+<div class="tb" id="f-1-11" data-trait="重生" data-level="A">
 <div class="tb-name">重生<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每當你受到任意傷害時，你就會留下數量等同於你傳奇風度的血肉，這些血肉根據你的需求散落在你風度值*1米內，每團血肉具有相當於你傳奇風度點生命值，其餘任何屬性能力全部沒有，分裂後的血肉再次被攻擊不會繼續分裂。</p><p>當你的肉身被殺死後，你不會徹底的死亡，而是隨機傳送進入一團距離你不超過風度值*1000米內的遺留血肉內，此時你的再生視爲提高傳奇風度/點，但是每天可以生效一次，並且可以以1/4的速度恢復惡性傷害。</p><p>你可以開始以這團血肉爲基礎再生，直至你的所有生命值恢復完好，你完成復活。</p><p>若這團血肉在再生期間被再次摧毀，你的靈體傳送至風度值*1000米仍在存活遺留血肉，繼續重生，若沒有遺留血肉，則你宣佈死亡。</p><p>請注意：若你未完成復活時，你的隊伍返回主神空間，則你將被永久遺留在這個世界。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="重生"></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>槍械充能術</h1>
@@ -134,72 +150,72 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-0" data-branch="">
 <h4>1 級基礎槍械充能術<span class="price">D+500</span></h4>
 <p>每次攻擊消耗 1 點能量，效果同“一級能量射擊術”，除了：對於非爆炸非貫穿單純物理傷害的槍彈，且你使用的能量沒有“殺戮”特性（由 ST 決定）時，你可以選擇非殺傷模式。你在一次射擊內附加的技巧數上限爲 1 。免費獲得一個你滿足其前提的槍械充能技巧。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-1" data-branch="">
 <h4>炮擊<span class="price">D+300</span></h4>
 <div class="effect"><p>能量彈射擊技巧 : 炮擊。若使用火系能量等本身具有“殺戮”特性的能量（由 st 決定），能量消耗 -1 ，最低到 0 。特別地，當使用本身帶有屬性的能量時，可以選擇由本特性造成的額外 DP 變成相應的屬性傷害。（注意：類似魔力的能量是沒有屬性的，儘管你可以用魔力放火球。有屬性的能量的例子；電磁力）</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-2" data-branch="">
 <h4>加速<span class="price">D+300</span></h4>
 <p>槍械高速特性 +1 每點能量，最高到 8 ，由 7 加到 8 要 2 點能量。若使用風系或電 / 磁系等本身具有“加速”或“操控金屬”特性的能量（由 ST 決定），能量消耗 -1 ，最低到 0 。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-3" data-branch="">
 <h4>連射<span class="price">D+800</span></h4>
 <p>本技巧允許你在連射時進行充能，要使用某種連射模式，必須進行相應購買（如下），使用時能量耗費根據射擊模式不同而不同，本技巧的能量耗費只會因彈藥種類不同被加倍，購買本技巧時免費獲得一種連射模式技巧。連射模式包括：短點射，長點射，掃射和火力壓制，每個 1000 （購買連射模式前，必須有相應的專業）。</p>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-4" data-branch="">
 <h4>2 級基礎槍械充能術<span class="price">C+800</span></h4>
 <p>每次攻擊消耗 2 點能量，效果同“二級能量射擊術”，除了：你的能量彈造成的傷害轉化爲惡性傷害的數值等於你能量本身關鍵屬性上的自動成功。你在一次射擊內附加的技巧數上限爲 2 。免費獲得一個你滿足其前提的槍械充能技巧。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-5" data-branch="">
 <h4>誘導<span class="price">C+500</span></h4>
 <div class="effect"><p>同能量彈射擊技巧 : 誘導。除了：若使用念力系或電 / 磁系等本身具有“操縱”或“操控金屬”特性的能量（由 ST 決定），能量消耗 -1 ，最低到 0 。本技巧不能在進行範圍攻擊時使用。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-6" data-branch="">
 <h4>鑽掘<span class="price">C+500</span></h4>
 <div class="effect"><p>同能量彈射擊技巧 : 鑽掘。當至少獲得 +3 破甲時，獲得“貫穿”特性。本技巧不能在進行範圍攻擊時使用。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-7" data-branch="">
 <h4>雙發<span class="price">C+1000</span></h4>
 <p>本技巧使你在使用進行了“雙發”改造的兩把槍械進行同樣的攻擊時，能量消耗降低。使用本技巧時，使用能量和技巧都必須完全相同，這時你只需支付 1.5 倍的能量而非兩把槍的 2 倍能量。</p>
 </article>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-8" data-branch="">
 <h4>3 級基礎槍械充能術<span class="price">B+2000</span></h4>
 <p>每次攻擊消耗 3 點能量，效果同“三級能量射擊術”。免費獲得一個你滿足其前提的槍械充能技巧。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-9" data-branch="">
 <h4>彈幕<span class="price">B+2000</span></h4>
 <p>本技巧允許在進行彈幕射擊法時使用槍械充能術，在進行彈幕射擊法時，“連射”導致的能量耗費和槍械充能技能 / 技巧的能量耗費都將成倍增加，具體數值與使用何種彈幕射擊法有關。</p><p>具體見下：</p><p>連射 槍械充能技能</p><p>目標彈幕 ６ ×２</p><p>指向彈幕 ８ ×３</p><p>彈幕切面 １０ ×４</p><p>球形彈幕 １３ ×６</p><p>彈幕領域 １６ ×８</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-10" data-branch="">
 <h4>爆裂<span class="price">B+1500</span></h4>
 <div class="effect"><p>同能量彈射擊技巧 : 爆裂，若彈藥本身會爆炸，可以疊加；你只能在高於 10 發的射擊中（若用雙槍，兩者一起計算彈數）使用意念控制爆炸能力時，只能指定所有彈藥一起爆炸或者不爆炸。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-11" data-branch="">
 <h4>破靈<span class="price">B+1500</span></h4>
 <p>同“破靈”特性，除了：彈藥會對非靈體生效，效果按去掉本技巧好處之後的值計算。</p>
 </article>
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-12" data-branch="">
 <h4>4 級基礎槍械充能術<span class="price">A+3000</span></h4>
 <p>每次攻擊 4 能量，效果同“四級能量射擊術”。免費獲得一個你滿足其前提的槍械充能技巧。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-13" data-branch="">
 <h4>光束<span class="price">A+2000</span></h4>
 <p>每次攻擊 4 能量，效果能量彈射擊技巧 : 光束。你必須首先將彈藥加速到 8+ 至少 1 點炮擊才能使用本技巧。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-1-14" data-branch="">
 <h4>次元<span class="price">A+2000</span></h4>
 <p>每次攻擊 5 能量，槍彈可以穿越空間，無視所有掩體和護甲。若你使用空間系能量（即本身具有“穿越”特性的能量，由 st 決定），在這個特性上可以少支付一點能量。你只能在帶有貫穿特性（可以是由於鑽掘技巧帶來的）的點射（超過 1 發子彈的射擊都不可以）中使用本特性，並且不能使用任何可能使槍彈拐彎的功能，比如弧線射擊法，以及誘導技能等。</p>
 </article>

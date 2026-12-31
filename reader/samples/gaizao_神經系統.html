@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>神經系統</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">人機改-神經</a> <a href="#s3">人機改-大腦</a> <a href="#s4">人機改-耳蝸</a> <a href="#s5">人機改-義眼</a> <a href="#s6">獨立腦子</a></nav>
 <div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="光子超導神經網絡" onclick="setBranch(this.dataset.b)">光子超導神經網絡</button><button type="button" class="bb-btn" data-b="魔力超導神經" onclick="setBranch(this.dataset.b)">魔力超導神經</button><button type="button" class="bb-btn" data-b="量子神經網絡" onclick="setBranch(this.dataset.b)">量子神經網絡</button><button type="button" class="bb-btn" data-b="分佈式質量效應神經網絡" onclick="setBranch(this.dataset.b)">分佈式質量效應神經網絡</button><button type="button" class="bb-btn" data-b="SEERS神經網絡" onclick="setBranch(this.dataset.b)">SEERS神經網絡</button><button type="button" class="bb-btn" data-b="陽電子腦" onclick="setBranch(this.dataset.b)">陽電子腦</button><button type="button" class="bb-btn" data-b="銀河模" onclick="setBranch(this.dataset.b)">銀河模</button><button type="button" class="bb-btn" data-b="白家完美戰士大腦改造" onclick="setBranch(this.dataset.b)">白家完美戰士大腦改造</button><button type="button" class="bb-btn" data-b="機械耳蝸" onclick="setBranch(this.dataset.b)">機械耳蝸</button><button type="button" class="bb-btn" data-b="增強型電子耳蝸" onclick="setBranch(this.dataset.b)">增強型電子耳蝸</button><button type="button" class="bb-btn" data-b="電子偵查眼" onclick="setBranch(this.dataset.b)">電子偵查眼</button><button type="button" class="bb-btn" data-b="粒子脈衝義眼" onclick="setBranch(this.dataset.b)">粒子脈衝義眼</button><button type="button" class="bb-btn" data-b="量子效應義眼" onclick="setBranch(this.dataset.b)">量子效應義眼</button><button type="button" class="bb-btn" data-b="重力子偵測眼" onclick="setBranch(this.dataset.b)">重力子偵測眼</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="光子超導神經網絡">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+500</span>
@@ -138,31 +154,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">光子超導神經網絡</div>
 <div class="marks"><span class="mark attr">屬性：敏捷+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="靈敏" data-level="D">
+<div class="tb" id="f-1-0" data-trait="靈敏" data-level="D">
 <div class="tb-name">靈敏<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的先攻增加2點，增加2點閃避防禦，反射檢定獲得2DP器械加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="靈敏"></div>
 
 </div>
-<div class="tb" data-trait="量子通訊" data-level="D">
+<div class="tb" id="f-1-1" data-trait="量子通訊" data-level="D">
 <div class="tb-name">量子通訊<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你 已經安裝了量子超空間通訊器。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="量子通訊"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="D">
+<div class="tb" id="f-1-2" data-trait="能耗" data-level="D">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據3能源上限。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="排他" data-level="D">
+<div class="tb" id="f-1-3" data-trait="排他" data-level="D">
 <div class="tb-name">排他</div>
 <div class="tb-text"><p>不可與魔力超導神經共存。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="排他"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="D">
+<div class="tb" id="f-1-4" data-trait="超載" data-level="D">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得2點敏捷，只能超載1次。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="超載"></div>
@@ -179,31 +195,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">魔力超導神經</div>
 <div class="marks"><span class="mark pool">能量池：魔力</span><span class="mark attr">屬性：敏捷+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="本質改變" data-level="D">
+<div class="tb" id="f-1-5" data-trait="本質改變" data-level="D">
 <div class="tb-name">本質改變</div>
 <div class="tb-text"><p>本改造的本質變爲魔幻本質，並且後續的升級，所有位置爲“神經”的皆變爲魔幻本質。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="本質改變"></div>
 
 </div>
-<div class="tb" data-trait="靈敏" data-level="D">
+<div class="tb" id="f-1-6" data-trait="靈敏" data-level="D">
 <div class="tb-name">靈敏<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的獲得先攻增加2點，增加2點閃避防禦，反射檢定獲得2DP器械加值 。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="靈敏"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="D">
+<div class="tb" id="f-1-7" data-trait="能耗" data-level="D">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據3能源。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="排他" data-level="D">
+<div class="tb" id="f-1-8" data-trait="排他" data-level="D">
 <div class="tb-name">排他</div>
 <div class="tb-text"><p>不可與光子超導神經網絡共存</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="排他"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="D">
+<div class="tb" id="f-1-9" data-trait="超載" data-level="D">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得2點敏捷，只能超載1次。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="超載"></div>
@@ -220,25 +236,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">量子神經網絡</div>
 <div class="marks"><span class="mark attr">屬性：敏捷+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-靈敏" data-level="C">
+<div class="tb" id="f-1-10" data-trait="提升-靈敏" data-level="C">
 <div class="tb-name">提升-靈敏<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的先攻再增加4點，你再增加4點閃避防禦，反射檢定再增加4DP器械加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升-靈敏"></div>
 
 </div>
-<div class="tb" data-trait="反應" data-level="C">
+<div class="tb" id="f-1-11" data-trait="反應" data-level="C">
 <div class="tb-name">反應</div>
 <div class="tb-text"><p>你免疫C級的措手不及。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="反應"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="C">
+<div class="tb" id="f-1-12" data-trait="能耗" data-level="C">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據9能源上限。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="C">
+<div class="tb" id="f-1-13" data-trait="超載" data-level="C">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得3點敏捷，只能超載2次。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="超載"></div>
@@ -255,25 +271,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">分佈式質量效應神經網絡</div>
 <div class="marks"><span class="mark attr">屬性：敏捷+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-靈敏" data-level="B">
+<div class="tb" id="f-1-14" data-trait="提升-靈敏" data-level="B">
 <div class="tb-name">提升-靈敏<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的先攻再增加8點，你再增加8點閃避防禦，反射檢定再增加8DP器械加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-靈敏"></div>
 
 </div>
-<div class="tb" data-trait="人造神經" data-level="B">
+<div class="tb" id="f-1-15" data-trait="人造神經" data-level="B">
 <div class="tb-name">人造神經</div>
 <div class="tb-text"><p>只要還能行動，那麼在措手不及狀態下，依然可以做出一個反射動作，即使你事先完全沒有發現。特別的，這可以是一個格擋動作。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="人造神經"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="B">
+<div class="tb" id="f-1-16" data-trait="能耗" data-level="B">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據15能源上限。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="B">
+<div class="tb" id="f-1-17" data-trait="超載" data-level="B">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得4點敏捷，只能超載3次。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="超載"></div>
@@ -290,25 +306,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">SEERS神經網絡</div>
 <div class="marks"><span class="mark attr">屬性：敏捷+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-靈敏" data-level="A">
+<div class="tb" id="f-1-18" data-trait="提升-靈敏" data-level="A">
 <div class="tb-name">提升-靈敏<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的先攻再增加16點，你再增加16點閃避防禦，反射檢定再增加16DP器械加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-靈敏"></div>
 
 </div>
-<div class="tb" data-trait="進化神經" data-level="A">
+<div class="tb" id="f-1-19" data-trait="進化神經" data-level="A">
 <div class="tb-name">進化神經</div>
 <div class="tb-text"><p>SEERS細胞具有自進化系統，隨着你戰鬥經驗的增加，它也會逐漸提升。你每獲得10點經驗（只需獲得即可，無需將其在此消耗），就可以選擇永久性提升1點敏捷、3點先攻，或者3點閃避防禦。這可以重複獲取。資源中給予紅利的資源，針對本效果紅利經驗也有效，但是針對資源中直接送經驗的資源無法獲得本效果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="進化神經"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="A">
+<div class="tb" id="f-1-20" data-trait="能耗" data-level="A">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據30能源上限。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="A">
+<div class="tb" id="f-1-21" data-trait="超載" data-level="A">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得6點敏捷，只能超載4次。並且每場戰鬥一次，消耗10點能源，你可以將自己當前的先攻*2，持續一回合，這可能會改變你在戰鬥中的順序。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="超載"></div>
@@ -325,37 +341,37 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">陽電子腦</div>
 <div class="marks"><span class="mark attr">屬性：智力+8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="人工腦" data-level="B">
+<div class="tb" id="f-1-22" data-trait="人工腦" data-level="B">
 <div class="tb-name">人工腦</div>
 <div class="tb-text"><p>通過高度機械化的心智防火牆，你的三豁免檢定獲得傳奇智力*3的DP內在加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="人工腦"></div>
 
 </div>
-<div class="tb" data-trait="機械心智" data-level="B">
+<div class="tb" id="f-1-23" data-trait="機械心智" data-level="B">
 <div class="tb-name">機械心智<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的攻擊，防禦獲得傳奇智力*2的器械的加值。同時你的先攻獲得等於傳奇智力的加值。並且你現在只有惡性全部填滿纔會倒下。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="機械心智"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="B">
+<div class="tb" id="f-1-24" data-trait="超載" data-level="B">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得4點智力，只能超載3次。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="超載"></div>
 
 </div>
-<div class="tb" data-trait="上限突破" data-level="B">
+<div class="tb" id="f-1-25" data-trait="上限突破" data-level="B">
 <div class="tb-name">上限突破</div>
 <div class="tb-text"><p>上限突破</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="上限突破"></div>
 
 </div>
-<div class="tb" data-trait="基因記憶" data-level="B">
+<div class="tb" id="f-1-26" data-trait="基因記憶" data-level="B">
 <div class="tb-name">基因記憶<span class="rank">負特性</span></div>
 <div class="tb-text"><p>你失去基因鎖帶來的效果，但是這不影響你進行開鎖檢定，同時也不影響你的基因鎖開鎖表現。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="基因記憶"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="B">
+<div class="tb" id="f-1-27" data-trait="能耗" data-level="B">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據15點能源。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="能耗"></div>
@@ -372,37 +388,37 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">銀河模</div>
 <div class="marks"><span class="mark attr">屬性：智力＋10</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-人工腦" data-level="A">
+<div class="tb" id="f-1-28" data-trait="提升-人工腦" data-level="A">
 <div class="tb-name">提升-人工腦</div>
 <div class="tb-text"><p>你的意志檢定獲得智力值的內在加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-人工腦"></div>
 
 </div>
-<div class="tb" data-trait="提升-機械心智" data-level="A">
+<div class="tb" id="f-1-29" data-trait="提升-機械心智" data-level="A">
 <div class="tb-name">提升-機械心智<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的攻擊，防禦獲得的器械加值變爲智力值。同時你的先攻改爲獲得等於傳奇智力*2的加值。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升-機械心智"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="A">
+<div class="tb" id="f-1-30" data-trait="超載" data-level="A">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得6點智力，只能超載3次。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="超載"></div>
 
 </div>
-<div class="tb" data-trait="上限突破" data-level="A">
+<div class="tb" id="f-1-31" data-trait="上限突破" data-level="A">
 <div class="tb-name">上限突破</div>
 <div class="tb-text"><p>上限突破</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="上限突破"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="A">
+<div class="tb" id="f-1-32" data-trait="能耗" data-level="A">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據30點能源。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="基因記憶" data-level="A">
+<div class="tb" id="f-1-33" data-trait="基因記憶" data-level="A">
 <div class="tb-name">基因記憶<span class="rank">負特性</span></div>
 <div class="tb-text"><p>你失去基因鎖帶來的效果，但是這不影響你進行開鎖檢定，同時也不影響你的基因鎖開鎖表現。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="基因記憶"></div>
@@ -419,25 +435,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">白家完美戰士大腦改造</div>
 <div class="marks"><span class="mark attr">屬性：智力 +3 ，沉着 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="人工腦" data-level="C">
+<div class="tb" id="f-1-34" data-trait="人工腦" data-level="C">
 <div class="tb-name">人工腦<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你視爲內置了【超高性能計算插件】，擁有其全部功能，並且無需天線就可以連入所有已知時代的人類衛星，可以同時在腦內免費觀看上百套節目，監聽數以萬計的電話。並且你可以看到過、聽到過的所有信息都儲存在大腦中，可以完美回憶起來。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="人工腦"></div>
 
 </div>
-<div class="tb" data-trait="太古魔道" data-level="C">
+<div class="tb" id="f-1-35" data-trait="太古魔道" data-level="C">
 <div class="tb-name">太古魔道</div>
 <div class="tb-text"><p>你獲得新的心智系技能 - 太古魔道。太古魔道是特殊技能，可以在減半（小數點後無條件捨去）之後，視爲科學技能和神祕學技能，進行相關的技能判定。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="太古魔道"></div>
 
 </div>
-<div class="tb" data-trait="入侵" data-level="C">
+<div class="tb" id="f-1-36" data-trait="入侵" data-level="C">
 <div class="tb-name">入侵</div>
 <div class="tb-text"><p>只要身體跟任何電子設備（及其線路）有直接的物理接觸，在對它們進行【黑客入侵】操作時，你就可以忽略其物理接口，直接跟它連接。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="入侵"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="C">
+<div class="tb" id="f-1-37" data-trait="能耗" data-level="C">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據 10 點能源。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="能耗"></div>
@@ -453,37 +469,37 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">機械耳蝸</div>
 <div class="marks"><span class="mark attr">屬性：感知＋2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性疊加" data-level="D">
+<div class="tb" id="f-1-38" data-trait="屬性疊加" data-level="D">
 <div class="tb-name">屬性疊加</div>
 <div class="tb-text"><p>本改造與位置爲“眼睛”的人機改造所提供的屬性加值相疊加。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="屬性疊加"></div>
 
 </div>
-<div class="tb" data-trait="感官聯合" data-level="D">
+<div class="tb" id="f-1-39" data-trait="感官聯合" data-level="D">
 <div class="tb-name">感官聯合</div>
 <div class="tb-text"><p>若你擁有D級或者D級以上的位置爲“眼睛”的人機改造，則你獲得盲感，範圍爲你的敏感範圍。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="感官聯合"></div>
 
 </div>
-<div class="tb" data-trait="靈敏聽覺" data-level="D">
+<div class="tb" id="f-1-40" data-trait="靈敏聽覺" data-level="D">
 <div class="tb-name">靈敏聽覺</div>
 <div class="tb-text"><p>你的調查（偵查）和調查（聆聽）檢定獲得3DP器械加值。本加值與位置爲“眼睛”的人機改造所提供的器械加值相疊加。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="靈敏聽覺"></div>
 
 </div>
-<div class="tb" data-trait="耳聾抗力" data-level="D">
+<div class="tb" id="f-1-41" data-trait="耳聾抗力" data-level="D">
 <div class="tb-name">耳聾抗力</div>
 <div class="tb-text"><p>你可以忽略相當於你人機改造最高支線級別（D1,C2,B3,A4,S5）等額的耳聾點數。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="耳聾抗力"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="D">
+<div class="tb" id="f-1-42" data-trait="能耗" data-level="D">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據3能源上限。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="D">
+<div class="tb" id="f-1-43" data-trait="超載" data-level="D">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得2點感知，只能超載1次。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="超載"></div>
@@ -500,31 +516,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">增強型電子耳蝸</div>
 <div class="marks"><span class="mark attr">屬性：感知+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性疊加" data-level="C">
+<div class="tb" id="f-1-44" data-trait="屬性疊加" data-level="C">
 <div class="tb-name">屬性疊加</div>
 <div class="tb-text"><p>本改造與位置爲“眼睛”的人機改造所提供的屬性加值相疊加。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="屬性疊加"></div>
 
 </div>
-<div class="tb" data-trait="感官聯合" data-level="C">
+<div class="tb" id="f-1-45" data-trait="感官聯合" data-level="C">
 <div class="tb-name">感官聯合</div>
 <div class="tb-text"><p>若你擁有C級或者C級以上的位置爲“眼睛”的人機改造，則你獲得盲視，範圍爲你的敏感範圍。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="感官聯合"></div>
 
 </div>
-<div class="tb" data-trait="靈敏聽覺" data-level="C">
+<div class="tb" id="f-1-46" data-trait="靈敏聽覺" data-level="C">
 <div class="tb-name">靈敏聽覺</div>
 <div class="tb-text"><p>你現在D級提供給你的器械加值，變爲附加成功。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="靈敏聽覺"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="C">
+<div class="tb" id="f-1-47" data-trait="能耗" data-level="C">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據9能源上限。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="C">
+<div class="tb" id="f-1-48" data-trait="超載" data-level="C">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得3點感知，只能超載2次。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="超載"></div>
@@ -541,55 +557,55 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">電子偵查眼</div>
 <div class="marks"><span class="mark attr">屬性：感知+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性疊加" data-level="D">
+<div class="tb" id="f-1-49" data-trait="屬性疊加" data-level="D">
 <div class="tb-name">屬性疊加</div>
 <div class="tb-text"><p>本改造與位置爲“耳朵”的人機改造所提供的屬性加值相疊加。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="屬性疊加"></div>
 
 </div>
-<div class="tb" data-trait="感官聯合" data-level="D">
+<div class="tb" id="f-1-50" data-trait="感官聯合" data-level="D">
 <div class="tb-name">感官聯合</div>
 <div class="tb-text"><p>若你擁有D級或者D級以上的位置爲“耳朵”的人機改造，則你獲得盲感，範圍爲你的敏感範圍。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="感官聯合"></div>
 
 </div>
-<div class="tb" data-trait="黑暗視覺" data-level="D">
+<div class="tb" id="f-1-51" data-trait="黑暗視覺" data-level="D">
 <div class="tb-name">黑暗視覺</div>
 <div class="tb-text"><p>黑暗視覺</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="黑暗視覺"></div>
 
 </div>
-<div class="tb" data-trait="目眩抗力" data-level="D">
+<div class="tb" id="f-1-52" data-trait="目眩抗力" data-level="D">
 <div class="tb-name">目眩抗力</div>
 <div class="tb-text"><p>你可以忽略相當於你人機改造最高支線級別（D1,C2,B3,A4,S5）等額的目眩點數。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="目眩抗力"></div>
 
 </div>
-<div class="tb" data-trait="視距增強" data-level="D">
+<div class="tb" id="f-1-53" data-trait="視距增強" data-level="D">
 <div class="tb-name">視距增強</div>
 <div class="tb-text"><p>你的視距擴展一倍。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="視距增強"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="D">
+<div class="tb" id="f-1-54" data-trait="能耗" data-level="D">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據3能源上限。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="排他" data-level="D">
+<div class="tb" id="f-1-55" data-trait="排他" data-level="D">
 <div class="tb-name">排他</div>
 <div class="tb-text"><p>不可與 粒子脈衝義眼共存</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="排他"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="D">
+<div class="tb" id="f-1-56" data-trait="超載" data-level="D">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得2點感知，只能超載1次。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="超載"></div>
 
 </div>
-<div class="tb" data-trait="瞳術缺失" data-level="D">
+<div class="tb" id="f-1-57" data-trait="瞳術缺失" data-level="D">
 <div class="tb-name">瞳術缺失<span class="rank">負特性</span></div>
 <div class="tb-text"><p>一旦獲得本改造，則永久失去瞳術位。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="瞳術缺失"></div>
@@ -606,49 +622,49 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">粒子脈衝義眼</div>
 <div class="marks"><span class="mark attr">屬性：感知+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性疊加" data-level="D">
+<div class="tb" id="f-1-58" data-trait="屬性疊加" data-level="D">
 <div class="tb-name">屬性疊加</div>
 <div class="tb-text"><p>本改造與位置爲“耳朵”的人機改造所提供的屬性加值相疊加。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="屬性疊加"></div>
 
 </div>
-<div class="tb" data-trait="感官聯合" data-level="D">
+<div class="tb" id="f-1-59" data-trait="感官聯合" data-level="D">
 <div class="tb-name">感官聯合</div>
 <div class="tb-text"><p>若你擁有D級或者D級以上的位置爲“耳朵”的人機改造，則你獲得盲感，範圍爲你的敏感範圍。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="感官聯合"></div>
 
 </div>
-<div class="tb" data-trait="鐳射" data-level="D">
+<div class="tb" id="f-1-60" data-trait="鐳射" data-level="D">
 <div class="tb-name">鐳射<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得一種新的攻擊方式：</p><p>分類：步槍</p><p>武器基本屬性：武器傷害5L，破甲2，基本射程爲你的敏感視距。</p><p>武器特殊屬性：【能量武器】</p><p>眼部激光：由於本武器是從你的眼睛射出鐳射光，所以你佩戴頭盔和眼鏡時無法使用本攻擊方式。</p><p>激光：以一個標準動作，以敏捷+槍械（步槍）進行攻擊檢定，傷害上限爲武器傷害*2+槍械技能。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="鐳射"></div>
 
 </div>
-<div class="tb" data-trait="火控" data-level="D">
+<div class="tb" id="f-1-61" data-trait="火控" data-level="D">
 <div class="tb-name">火控</div>
 <div class="tb-text"><p>視爲裝備了未來火控眼鏡，自由調節瞳孔顏色。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="火控"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="D">
+<div class="tb" id="f-1-62" data-trait="能耗" data-level="D">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>每次攻擊消耗1點能量。</p><p>佔據3能源上限。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="排他" data-level="D">
+<div class="tb" id="f-1-63" data-trait="排他" data-level="D">
 <div class="tb-name">排他</div>
 <div class="tb-text"><p>不可與 電子偵查眼共存</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="排他"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="D">
+<div class="tb" id="f-1-64" data-trait="超載" data-level="D">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得2點感知，只能超載1次。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="超載"></div>
 
 </div>
-<div class="tb" data-trait="瞳術缺失" data-level="D">
+<div class="tb" id="f-1-65" data-trait="瞳術缺失" data-level="D">
 <div class="tb-name">瞳術缺失<span class="rank">負特性</span></div>
 <div class="tb-text"><p>一旦獲得本改造，則永久失去瞳術位。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="瞳術缺失"></div>
@@ -665,37 +681,37 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">量子效應義眼</div>
 <div class="marks"><span class="mark attr">屬性：感知+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性疊加" data-level="C">
+<div class="tb" id="f-1-66" data-trait="屬性疊加" data-level="C">
 <div class="tb-name">屬性疊加</div>
 <div class="tb-text"><p>本改造與位置爲“耳朵”的人機改造所提供的屬性加值相疊加。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="屬性疊加"></div>
 
 </div>
-<div class="tb" data-trait="感官聯合" data-level="C">
+<div class="tb" id="f-1-67" data-trait="感官聯合" data-level="C">
 <div class="tb-name">感官聯合</div>
 <div class="tb-text"><p>若你擁有C級或者C級以上的位置爲“眼睛”的人機改造，則你獲得盲視，範圍爲你的敏感範圍。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="感官聯合"></div>
 
 </div>
-<div class="tb" data-trait="洞察" data-level="C">
+<div class="tb" id="f-1-68" data-trait="洞察" data-level="C">
 <div class="tb-name">洞察<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的攻擊檢定和防禦分別獲得6DP洞察加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="洞察"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="C">
+<div class="tb" id="f-1-69" data-trait="能耗" data-level="C">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據9能源上限。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="C">
+<div class="tb" id="f-1-70" data-trait="超載" data-level="C">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得3點感知，只能超載2次。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="超載"></div>
 
 </div>
-<div class="tb" data-trait="瞳術缺失" data-level="C">
+<div class="tb" id="f-1-71" data-trait="瞳術缺失" data-level="C">
 <div class="tb-name">瞳術缺失<span class="rank">負特性</span></div>
 <div class="tb-text"><p>一旦獲得本改造，則永久失去瞳術位。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="瞳術缺失"></div>
@@ -712,37 +728,37 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="lv-branch">重力子偵測眼</div>
 <div class="marks"><span class="mark attr">屬性：感知+8</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="屬性疊加" data-level="B">
+<div class="tb" id="f-1-72" data-trait="屬性疊加" data-level="B">
 <div class="tb-name">屬性疊加</div>
 <div class="tb-text"><p>本改造與位置爲“眼睛”的人機改造所提供的屬性加值相疊加。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="屬性疊加"></div>
 
 </div>
-<div class="tb" data-trait="狙擊" data-level="B">
+<div class="tb" id="f-1-73" data-trait="狙擊" data-level="B">
 <div class="tb-name">狙擊</div>
 <div class="tb-text"><p>在你進行瞄準時，你的攻擊檢定增加等同於你傳奇感知*2的DP器械加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="狙擊"></div>
 
 </div>
-<div class="tb" data-trait="單屬性上限突破" data-level="B">
+<div class="tb" id="f-1-74" data-trait="單屬性上限突破" data-level="B">
 <div class="tb-name">單屬性上限突破</div>
 <div class="tb-text"><p>單屬性上限突破</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="單屬性上限突破"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="B">
+<div class="tb" id="f-1-75" data-trait="能耗" data-level="B">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據15點能源。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="能耗"></div>
 
 </div>
-<div class="tb" data-trait="超載" data-level="B">
+<div class="tb" id="f-1-76" data-trait="超載" data-level="B">
 <div class="tb-name">超載</div>
 <div class="tb-text"><p>再獲得4點感知，只能超載3次。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="超載"></div>
 
 </div>
-<div class="tb" data-trait="瞳術缺失" data-level="B">
+<div class="tb" id="f-1-77" data-trait="瞳術缺失" data-level="B">
 <div class="tb-name">瞳術缺失<span class="rank">負特性</span></div>
 <div class="tb-text"><p>一旦獲得本改造，則永久失去瞳術位。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="瞳術缺失"></div>

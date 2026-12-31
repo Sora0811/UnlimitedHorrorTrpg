@@ -123,25 +123,41 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>鬼畜戰士</h1>
 <div class="meta"><span><b>本質</b>特異本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">附屬</a> <a href="#s3">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="品行惡劣" data-level="D">
+<div class="tb" id="f-1-0" data-trait="品行惡劣" data-level="D">
 <div class="tb-name">品行惡劣<span class="rank">兩正特性一負特性</span></div>
 <div class="tb-text"><p>除掩飾與脅迫技能外，你在其他互動系技能的相關檢定上承受3點表現減值，你在的掩飾與脅迫技能提升1點（上限爲5），同時在掩飾與脅迫上專業的專業加值提升至3點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="品行惡劣"></div>
 
 </div>
-<div class="tb" data-trait="無恥戰鬥技巧" data-level="D">
+<div class="tb" id="f-1-1" data-trait="無恥戰鬥技巧" data-level="D">
 <div class="tb-name">無恥戰鬥技巧<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你進行全力一擊時獲得的加值提升3DP，你能夠以移動動作來使用虛招，並且可以以脅迫技能取代掩飾技能進行檢定。當你進行特定部位攻擊時，可以忽略2點特定部位攻擊帶來的減值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="無恥戰鬥技巧"></div>
@@ -156,7 +172,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="女性公敵" data-level="C">
+<div class="tb" id="f-1-2" data-trait="女性公敵" data-level="C">
 <div class="tb-name">女性公敵<span class="rank">四正特性一負特性</span></div>
 <div class="tb-text"><p>你在針對人類女性（具體由ST裁定）的所有檢定上承受2點表現減值，但在針對該女性的友方單位（具體由ST裁定）的所有檢定上獲得2DP表現加值，你在針對該女性的敵對單位（具體由ST裁定）的攻擊檢定上獲得6DP表現加值。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="女性公敵"></div>
@@ -170,13 +186,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">B+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="心之友・卡奧斯" data-level="B">
+<div class="tb" id="f-1-3" data-trait="心之友・卡奧斯" data-level="B">
 <div class="tb-name">心之友・卡奧斯<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得了一把專屬武器“卡奧斯”，具體屬性如下：</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="心之友・卡奧斯"></div>
 
 </div>
-<div class="tb" data-trait="毫無下限" data-level="B">
+<div class="tb" id="f-1-4" data-trait="毫無下限" data-level="B">
 <div class="tb-name">毫無下限</div>
 <div class="tb-text"><p>你在掩飾和脅迫相關檢定上獲得【9加骰】。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="毫無下限"></div>
@@ -190,13 +206,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">A+8000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="鬼畜斬" data-level="A">
+<div class="tb" id="f-1-5" data-trait="鬼畜斬" data-level="A">
 <div class="tb-name">鬼畜斬</div>
 <div class="tb-text"><p>你獲得了一個技能“鬼畜斬”。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="鬼畜斬"></div>
 
 </div>
-<div class="tb" data-trait="才能界限突破" data-level="A">
+<div class="tb" id="f-1-6" data-trait="才能界限突破" data-level="A">
 <div class="tb-name">才能界限突破<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>選擇一個稱號，在計算該稱號中與稱號等級相關的效果時，將該稱號等級視作與你的鬼畜戰士稱號同級，但這不會使你獲得該稱號的高級特性。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="才能界限突破"></div>
@@ -210,7 +226,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">S+16000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="鬼畜王" data-level="S">
+<div class="tb" id="f-1-7" data-trait="鬼畜王" data-level="S">
 <div class="tb-name">鬼畜王<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你在針對人類女性（具體由ST裁定）的掩飾與脅迫相關檢定上獲得3個附加成功與16點修行加值。</p><p>當你進行全力防禦時，你獲得一個額外的標準動作，但你只能使用該標準動作來宣言一個準備動作，你以此法宣言的準備動作不會使你失去下一輪的動作。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="鬼畜王"></div>
@@ -221,13 +237,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s2" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>卡奧斯<span class="rank">生成</span><span class="ref">p16–p24</span></h3><div class="ftext"><p>心之友・卡奧斯：你獲得了一把專屬武器“卡奧斯”，具體屬性如下：</p><p>卡奧斯</p><p>本質：魔幻本質</p><p>分類：長劍</p><p>體積：3</p><p>描述：卡奧斯每個月會定期尋求女性的體液，就像你一樣。</p><p>武器基本屬性：武器傷害9L，破甲4，破魔4</p><p>武器特殊屬性：【認主】【神兵】</p><p>破除：每天一次，你可以指定一個目標，針對該目標上一個已知的魔幻本質的，持續時間爲永久的效果進行一次白刃攻擊檢定，若成功數高於該效果被施加時的成功數，則將其解除，若該效果被施加時爲固定數值，則成功數高於效果等級對應的法術等級威力值時，將該效果解除，這是一個整輪動作。</p></div></article>
+<article class="feature" id="a-2-0"><h3>卡奧斯<span class="rank">生成</span><span class="ref">p16–p24</span></h3><div class="ftext"><p>心之友・卡奧斯：你獲得了一把專屬武器“卡奧斯”，具體屬性如下：</p><p>卡奧斯</p><p>本質：魔幻本質</p><p>分類：長劍</p><p>體積：3</p><p>描述：卡奧斯每個月會定期尋求女性的體液，就像你一樣。</p><p>武器基本屬性：武器傷害9L，破甲4，破魔4</p><p>武器特殊屬性：【認主】【神兵】</p><p>破除：每天一次，你可以指定一個目標，針對該目標上一個已知的魔幻本質的，持續時間爲永久的效果進行一次白刃攻擊檢定，若成功數高於該效果被施加時的成功數，則將其解除，若該效果被施加時爲固定數值，則成功數高於效果等級對應的法術等級威力值時，將該效果解除，這是一個整輪動作。</p></div></article>
 </div></section>
 <section id="s3" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>鬼畜斬</h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>力量*100米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你高高跳起，釋放一道衝擊波。。</p><div class="effect"><p>進行一次 力量+白刃+稱號等級 檢定，同時這次攻擊視作你進行了全力一擊，對目標造成等同於成功數的物理嚴重傷害，目標以反射進行豁免；之後你再對目標進行一次額外的近戰白刃攻擊檢定，這次攻擊可以攀附招式，並且額外獲得等同於第一次攻擊時對敵人造成的傷害數的【破魔】與【破甲】，你此次攻擊中能額外獲得的【破魔】與【破甲】總計不得超過你的白刃等級+稱號等級，這兩次攻擊視爲同一次攻擊。</p></div>

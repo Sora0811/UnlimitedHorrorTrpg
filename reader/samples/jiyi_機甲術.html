@@ -123,13 +123,29 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>機甲術</h1>
 <div class="summary"><p>機甲術並不是能直接提高你攻擊力的技術，對於人機改造者而言，機甲術可以最大的發揮自己的動作的自由度，如行雲流水般進行攻擊。</p><p>非人機改造者很難承受這種過高的機動壓迫力，因此至少要達到敏捷 7 體質 7 之後才能學習機甲術。</p><p>機甲術不消耗能量，而是通過集中精神來達到對戰鬥情況的掌握，爲了向同一部漫畫的某人致敬，我們把這種集中稱爲“機”，雖然他們沒啥關係。因爲機甲術是完全投入實戰的無差別格鬥術，所以只要你使用的武器是中小型武器且不影響你移動，那麼機甲術對這些武器都會有效，除了高週波系列外。</p><p>在戰鬥開始後，你可以以一個整輪動作集中精神，投感知 + 沉着，獲得成功數的“機”你身上每有一個機，你就可以無視一個因爲多變的環境，不穩定的地面等因素帶來的減骰。使用“機”是一個反射動作。戰鬥結束後，“機”清空</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s1">機甲術</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-2335514687248284694" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7301900002882504022" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">機甲學徒</span>
@@ -165,45 +181,45 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">機甲術</h3>
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="機甲術">
+<article class="skill" id="k-2-0" data-branch="機甲術">
 <h4>反擊之機<span class="price">D500</span></h4>
 <div class="effect"><p>消耗一個機，在一個你察覺到的，且你能攻擊到攻擊者攻擊你時，你可以立即先攻擊他一次，忽略他的閃避防禦。你攻擊帶來的任何效果都可以影響到他對你的攻擊</p></div>
 </article>
-<article class="skill" data-branch="機甲術">
+<article class="skill" id="k-2-1" data-branch="機甲術">
 <h4>千機變<span class="price">D500</span></h4>
 <div class="effect"><p>消耗一個機，你能以自由動作切換在你身上的可以被機甲術使用的武器。學徒持續 1 輪，從者 2 輪，類推。</p></div>
 </article>
-<article class="skill" data-branch="機甲術">
+<article class="skill" id="k-2-2" data-branch="機甲術">
 <h4>機敏護身<span class="price">D500</span></h4>
 <div class="effect"><p>消耗一個機，下回合你可以忽略高速，學徒忽略2點，從者忽略4點，武士忽略6點，大師忽略8點。</p></div>
 </article>
-<article class="skill" data-branch="機甲術">
+<article class="skill" id="k-2-3" data-branch="機甲術">
 <h4>精確機打<span class="price">D500</span></h4>
 <div class="effect"><p>消耗一個機，在下次攻擊特定部位的判定上忽略 1DP 的減值。從者忽略 2 ，武士忽略 3 ，大師忽略5，持續一場景。</p></div>
 </article>
-<article class="skill" data-branch="機甲術">
+<article class="skill" id="k-2-4" data-branch="機甲術">
 <h4>自 由機鬥<span class="price">D500</span></h4>
 <div class="effect"><p>消耗一個機，在進行擒抱、摔拌、卸除武器，擊破武器，衝撞或者其他 ST 認爲類似合適的時，獲得 +2DP ，從者 +4DP，武士+6DP，大師+10DP。</p></div>
 </article>
-<article class="skill" data-branch="機甲術">
+<article class="skill" id="k-2-5" data-branch="機甲術">
 <h4>機動逆搏<span class="price">D500</span></h4>
 <div class="effect"><p>消耗一個機，指定一個體型比你大的對手，在本場戰鬥中，對他的攻防都獲得你們體型差的加值。上限不得超過你的感知。</p></div>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="機甲術">
+<article class="skill" id="k-2-6" data-branch="機甲術">
 <h4>高週波拳<span class="price">C+1000</span></h4>
 <div class="effect"><p>消耗一個機，你的下次近戰攻擊附加兩個自動成功的惡性傷害。</p></div>
 </article>
-<article class="skill" data-branch="機甲術">
+<article class="skill" id="k-2-7" data-branch="機甲術">
 <h4>克敵機先<span class="price">C+1000</span></h4>
 <div class="effect"><p>消耗一個機，下輪你可以第一個行動。</p></div>
 </article>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="機甲術">
+<article class="skill" id="k-2-8" data-branch="機甲術">
 <h4>高週波針<span class="price">B+1500</span></h4>
 <div class="effect"><p>消耗五個機，以一個整輪動作，你進行一次近戰接觸攻擊，命中後，你進行一次 感知檢定 。在下次到該目標輪開始時，他受到等於你成功數的惡性傷害，然後進行一次強韌豁免，DC爲受到的傷害，若其失敗，則失去這一輪的行動。如果你攻擊對象爲某個特定肢體，則其不會失去行動，改爲你對其造成等於你最終造成惡性傷害值的肢體妨礙，目標強韌豁免。</p></div>
 </article>

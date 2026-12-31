@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>假面騎士Grease</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>《假面騎士Build》登場的第三位假面騎士。是由“北都”改造而成的假面騎士。最初作爲北都入侵東都的敵對騎士，後與桐生戰兔等騎士一同對抗evol。</p></div>
 </header>
 <nav class="toc"><a href="#s0">一次性</a> <a href="#s2">B級專屬變身形態購買權</a></nav>
-<section id="s0" id="sec-3179637679265827564" class="block"><h2>一次性</h2><div class="levels">
+<section id="s0" id="sec-5773838565387313804" class="block"><h2>一次性</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">一次性改造</span>
@@ -138,19 +154,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓B級專屬變身形態購買權</span><span class="mark attr">屬性：力量+4，耐力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="好戰" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="好戰" data-level="一次性">
 <div class="tb-name">好戰<span class="rank">正負特性</span></div>
 <div class="tb-text"><p>在你進入戰鬥場景後，你每輪行動開始時都需要通過一次DC爲你已經歷的回合數*4的意志豁免檢定，若檢定未通過則會進入“好戰狀態”。在該狀態下，你在力量和耐力上再獲得2點增強加值，但是會敵我不分地優先攻擊距離你最近的目標，並且不會逃跑，該狀態持續至你敏感範圍內沒有生物或你失去意識或切換場景爲止。</p><p>在進入該狀態後，你每輪都可以進行一次DC爲10的意志檢定，若檢定通過則可以主動脫離本狀態，並且在該場景中不會再進入“好戰狀態”。</p><p>“好戰狀態”解除後，你需要在全檢定上承受12DP無名減值，該減值可以無限疊加，持續至你進行一次長休息爲止。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="好戰"></div>
 
 </div>
-<div class="tb" data-trait="變身" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="變身" data-level="一次性">
 <div class="tb-name">變身<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你能夠與ST協商決定盔甲的外形，但盔甲的配色必須爲金色或黑色，其具體屬性如下：</p><p>Grease盔甲</p><p>本質：特異本質</p><p>分類：重甲</p><p>前提：擁有假面騎士Grease改造</p><p>描述：配合“擠壓驅動器”，使用“機器人擠壓果凍”變身的基礎形態。</p><p>盔甲基本屬性：盔甲防禦16/16，盔甲減值2</p><p>盔甲特殊屬性：【防彈】【防能量武器】</p><p>Grease Enhancement Suits：你在進行豁免與對抗由範圍攻擊造成的傷害相關的檢定上獲得2個附加成功。</p><p>Grease Variable Chest Armor：你獲得4點傷害忽略能力。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="變身"></div>
 
 </div>
-<div class="tb" data-trait="雙重破壞者" data-level="一次性">
+<div class="tb" id="f-1-2" data-trait="雙重破壞者" data-level="一次性">
 <div class="tb-name">雙重破壞者<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>在變身後，你自動裝備一件拳套，該拳套會在解除變身後立刻消失，具體屬性如下：</p><p>雙重破壞者</p><p>本質：特異本質</p><p>分類：拳套</p><p>前提：擁有假面騎士Grease改造</p><p>體積：1</p><p>描述：假面騎士Grease的配套武器。</p><p>武器基本屬性：提升雙手天生武器傷害4L</p><p>武器特殊屬性：【肉搏武器】【貫穿】</p><p>攻擊模式：使用本武器進行近戰肉搏攻擊時，你所造成的傷害類型會混合穿刺傷害，因此只有同時對穿刺傷害與你造成的傷害類型起效的傷害降低能力才能夠降低你該次攻擊的傷害。</p><p>Twin Break！：你可以花費一個迅捷動作支付1點意志力，隨後使本武器獲得【能量武器】特性，並使你在使用本武器進行近戰肉搏攻擊時獲得4DP速度加值。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="雙重破壞者"></div>
@@ -165,12 +181,12 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">B級專屬變身形態購買權</h3>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="B級專屬變身形態購買權">
+<article class="skill" id="k-2-0" data-branch="B級專屬變身形態購買權">
 <h4>假面騎士Cross-Z<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>使用“擠壓驅動器”，配合“龍擠壓果凍”變身的強化形態。以“雙重破壞者”爲武器的騎士，其名爲Kamen rider Cross-Z Charge！Cross-Z Charge能夠從戰鬥傷害中保護變身者的同時，能相應危險等級而進行身體強化，當穿戴者承受攻擊時其內部構造與密度平衡將會最適化、耐久度也會提高，戰服內部的伸縮性凝膠墊能輔助動作，並大幅度提升腕力與運動速度。</p><div class="effect"><p>現在當你“變身”時，自動裝備的盔甲更名爲Cross-Z Charge盔甲，這在畫面效果上表現爲購買本能力後你獲得了一枚“龍擠壓果凍”，而在變身時你改爲使用該果凍進行變身，你能夠與ST協商決定盔甲的外形，但盔甲的配色必須爲天藍色，此外你也可以選擇在變身時維持原來的盔甲造型和名字，這不會導致本能力提供的效果消失。</p><p>你的盔甲獲得以下額外特性：</p><p>Cross-Z Charge Enhance Mentos Suits：你在反射檢定上獲得12DP器械加值。</p><p>Cross-Z Charge Variable Chest Armour：你免疫B級以下的接觸攻擊。</p><p>Force Sclash Arm：每場景一次，你可以花費移動動作支付3點意志力，隨後在生理系屬性中選擇一項並使其獲得4點能量加值，持續至變身解除爲止。</p></div>
 </article>
-<article class="skill" data-branch="B級專屬變身形態購買權">
+<article class="skill" id="k-2-1" data-branch="B級專屬變身形態購買權">
 <h4>Let&#x27;s Break！<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>力量*100米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>往“雙重破壞者”攻擊模式中裝填“Cross-Z Dragon”後伴隨着“Ready go！Let&#x27;s Break！”的音效發動，放出模擬了龍的頭部的火焰彈對敵人進行攻擊。</p><div class="effect"><p>你必須在變身後，且使用“雙重破壞者”作爲武器才能施展本能力。</p><p>你對射程範圍內的一名單位進行一次近戰肉搏攻擊，該次攻擊爲B級接觸攻擊且傷害類型改爲火焰傷害，若成功造成傷害，則對以目標額外造成等同於你力量值的火焰嚴重傷害，目標以反射豁免。</p></div>

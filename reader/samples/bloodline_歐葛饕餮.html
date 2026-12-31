@@ -123,26 +123,42 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>歐葛饕餮</h1>
 <div class="meta"><span><b>前提</b>你必須購買 D 級的換生靈纔可以購買本等級，一旦選擇不可更改，並且你只能強化本後續的相關能力</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#extra-features">其他特性</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="lv-label">C 級：仙境居民</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：2 級契約技能樹開啓</span><span class="mark attr">屬性：力量 +2 耐力 +1 風度 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="種族神佑" data-level="C">
+<div class="tb" id="f-1-0" data-trait="種族神佑" data-level="C">
 <div class="tb-name">種族神佑</div>
 <div class="tb-text"><p>歐葛饕餮大多高大健壯，相貌醜陋，因其巨大的力量讓人感到恐懼。歐葛饕餮在進行任何力量相關的檢定或任何威嚇檢定時獲得等同於血統等級的 DP 加值。並且仙靈將自己的一部分感知投射到仙境中，使其獲得靈感視覺。並且可以正常地以自身或者持有的物品接觸或影響虛體和靈體。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="種族神佑"></div>
 
 </div>
-<div class="tb" data-trait="天賦" data-level="C">
+<div class="tb" id="f-1-1" data-trait="天賦" data-level="C">
 <div class="tb-name">天賦</div>
 <div class="tb-text"><p>歐葛饕餮具有原始自然的憤怒力量。人物可以選擇以下天賦之一，一旦原則不可更改，同時歐葛饕餮獲得岩石契約作爲本族契約。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="天賦"></div>
@@ -157,13 +173,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：3 級契約技能樹開啓</span><span class="mark attr">屬性：力量 +3 耐力 +2 感知 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="種族契約強化" data-level="B">
+<div class="tb" id="f-1-8" data-trait="種族契約強化" data-level="B">
 <div class="tb-name">種族契約強化<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>元素精靈如果已經有了 1 級和 2 級岩石契約，則立即獲得 3 級岩石契約，否則改爲獲得 1 級和 2 級岩石契約。每天 1 次，人物可以隨時進行一個決心 + 脅迫的檢定，每個成功數恢復 1 點魔力。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="種族契約強化"></div>
 
 </div>
-<div class="tb" data-trait="高級天賦" data-level="B">
+<div class="tb" id="f-1-9" data-trait="高級天賦" data-level="B">
 <div class="tb-name">高級天賦</div>
 <div class="tb-text"><p>根據之前的選擇，人物的天賦現在得到了增強。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="高級天賦"></div>
@@ -178,13 +194,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：4 級契約技能樹開啓</span><span class="mark attr">屬性：力量 +3 敏捷 +1 耐力 +3 感知 +1 決心 +2 風度 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="情緒操縱" data-level="A">
+<div class="tb" id="f-1-16" data-trait="情緒操縱" data-level="A">
 <div class="tb-name">情緒操縱</div>
 <div class="tb-text"><p>仙靈的血統使她們從凡人中脫穎而出，體內充盈着的力量會使其定期釋放自己的情緒。仙靈貴族可以使用 1 點魔力與 1 點意志力，控制情緒的能量使他人進入到一個渴望情緒的反應。這是一個標準動作，釋放半徑爲每風度值 5 米，影響範圍內任意數量的目標生物。人物選擇一種情緒不良狀態或者魅惑點數，然後進行一個風度 + 表達檢定，所有受影響的目標意志豁免，若失敗，則受到差值你所選擇的不良狀態點數，可以疊加。這視爲受影響的人被使用者的能量迅速吸引，產生施展者想要灌輸給他們的情緒，並因此行動，持續一個場景。在此期間，受影響者都會沉浸在該情緒內，並且變得不太理智，優先按照自己的本能和情緒行動，而非邏輯驅使。受影響者不會自殺或對危險視而不見，只是判斷力被大幅度削弱。當場景轉換，被影響的人恢復正常，他們會意識到自己剛纔的舉動不太正常，會疑惑是否是因爲超自然力量的影響。這是一個 A 級影響心靈的效果。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="情緒操縱"></div>
 
 </div>
-<div class="tb" data-trait="優雅絕倫" data-level="A">
+<div class="tb" id="f-1-17" data-trait="優雅絕倫" data-level="A">
 <div class="tb-name">優雅絕倫<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>仙靈貴族的優雅超乎絕倫，她們的氣度可以產生非凡的力量。仙靈貴族獲得 4 點快速醫療，其獲得相當於傳奇風度的全能量抗力，並且角色力量和耐力的相關檢定獲得相當於傳奇風度的 DP 內在加值，並且角色每有 1 點傳奇風度，則其生命值上限增加 1 點。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="優雅絕倫"></div>
@@ -198,19 +214,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：5 級契約技能樹開啓</span><span class="mark attr">屬性：力量 +6 敏捷 +3 耐力 +5 感知 +4 決心 +3 風度 +3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="美之本源" data-level="S">
+<div class="tb" id="f-1-18" data-trait="美之本源" data-level="S">
 <div class="tb-name">美之本源</div>
 <div class="tb-text"><p>仙境領主單憑自身的完美外表就可以震懾凡人。仙境領主的所有力量與耐力檢定獲得相當於風度值的內在加值。這與 A 級仙靈貴族的類似能力疊加。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="美之本源"></div>
 
 </div>
-<div class="tb" data-trait="阿瓦隆的住民" data-level="S">
+<div class="tb" id="f-1-19" data-trait="阿瓦隆的住民" data-level="S">
 <div class="tb-name">阿瓦隆的住民</div>
 <div class="tb-text"><p>仙境領主可以隨意在仙境與實界間穿梭。人物可以在任何自然界物質上移動的同時隨意進入仙境，但是在自己的回合結束時必須回到現實世界。這視爲人物所做的移動成爲距離等同於基礎移動速度的傳送效果。其也可以選擇一直處於夢境之中，這表現爲目標在另外一個位面，無法與非夢境界面以外的目標進行任何互動和影響，這種情況下仙靈必須一直保持移動。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="阿瓦隆的住民"></div>
 
 </div>
-<div class="tb" data-trait="夢境生靈" data-level="S">
+<div class="tb" id="f-1-20" data-trait="夢境生靈" data-level="S">
 <div class="tb-name">夢境生靈</div>
 <div class="tb-text"><p>仙靈是屬於夢境的生物，她們的一顰一笑都帶有仙境獨有的、凡人做夢都想不到的絕美與優雅，她們對夢境本源的親和也遠遠超過其他的超自然生物。仙靈進行任何說服、交際、掩飾與威嚇檢定時，每消耗 1 點魔力，則獲得 1 點附加成功。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="夢境生靈"></div>
@@ -220,62 +236,62 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="extra-features" class="block"><h2>其他特性</h2><div class="features">
-<article class="feature">
+<article class="feature" id="f-1-2">
 <h3><span class="lv-mini">C</span>獨眼巨人</h3>
 <div class="ftext"><p>神佑是靈敏知覺。感知 +2 。人物獲得敏感範圍的盲感。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-3">
 <h3><span class="lv-mini">C</span>旅者</h3>
 <div class="ftext"><p>神佑是隱祕的饋贈。敏捷 +2 。人物的躲藏與手上功夫相關檢定獲得等同於血統等級的內在加值。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-4">
 <h3><span class="lv-mini">C</span>巨人</h3>
 <div class="ftext"><p>神佑是雄健如山。風度 +2 。人物的體積增加 2 點。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-5">
 <h3><span class="lv-mini">C</span>打磨軟骨</h3>
 <div class="ftext"><p>神佑是恐怖尖牙。力量 +2 。人物的牙齒變長變尖，可視爲基礎傷害 2L 的天生武器，並且傷害中的 1 點會被轉化爲惡性傷害。使用尖牙攻擊可以採用肉搏或白刃進行檢定，取較高者。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-6">
 <h3><span class="lv-mini">C</span>精石骨骼</h3>
 <div class="ftext"><p>神佑是鋼鐵之軀。決心 +2 。人物使肌膚變得堅硬勝鐵，在天生防禦上獲得等同於血統等級 *2 的加值。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-7">
 <h3><span class="lv-mini">C</span>水中原住民</h3>
 <div class="ftext"><p>神佑是居於浪底。耐力 +2 。人物獲得在水中呼吸與自由行動的能力，無視水壓的影響，游泳速度爲基礎移動速度，機動性完美。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-10">
 <h3><span class="lv-mini">B</span>獨眼巨人</h3>
 <div class="ftext"><p>力量 +1 ，感知 +1 。人物在任何感知相關的檢定上加骰提升 1 級。並且人物在任何感知相關的檢定上獲得等同於血統等級的 DP 內在加值。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-11">
 <h3><span class="lv-mini">B</span>旅者</h3>
 <div class="ftext"><p>敏捷 +1 ，感知 +1 。人物無視困難地形，並且在求生檢定上獲得等同於血統等級的附加成功。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-12">
 <h3><span class="lv-mini">B</span>巨人</h3>
 <div class="ftext"><p>力量 +1 ，風度 +1 。在使用天賦能力時，人物的體積再增加 3 點。此外，人物每有 1 點傳奇耐力則額外獲得 1 點生命值上限。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-13">
 <h3><span class="lv-mini">B</span>打磨軟骨</h3>
 <div class="ftext"><p>力量 +1 ，敏捷 +1 。人物尖牙的武器傷害變爲 5L ，破甲 3 ，擁有【魔法】特性，並且傷害中的 2 點會被轉化爲惡性傷害。並且可以應用肉搏和白刃招式。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-14">
 <h3><span class="lv-mini">B</span>精石骨骼</h3>
 <div class="ftext"><p>耐力 +1 ，決心 +1 。人物獲得等同於血統等級 / 點 DR/ 神兵的傷害減免。</p></div>
 
 </article>
-<article class="feature">
+<article class="feature" id="f-1-15">
 <h3><span class="lv-mini">B</span>水中原住民</h3>
 <div class="ftext"><p>耐力 +1 ，感知 +1 。你的游泳速度改爲基礎移動速度的六倍。並且人物可以理解和聽懂任何水生生物語言並與之交流。</p></div>
 

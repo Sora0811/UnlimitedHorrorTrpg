@@ -123,26 +123,42 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>先祖傳承</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">先祖傳承</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="信仰導向" data-level="D">
+<div class="tb" id="f-1-0" data-trait="信仰導向" data-level="D">
 <div class="tb-name">信仰導向<span class="rank">負特性</span></div>
 <div class="tb-text"><p>該稱號屬於信仰導向能力，與所有其他信仰導向能力相互排斥。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="信仰導向"></div>
 
 </div>
-<div class="tb" data-trait="戰紋-意志" data-level="D">
+<div class="tb" id="f-1-1" data-trait="戰紋-意志" data-level="D">
 <div class="tb-name">戰紋-意志<span class="rank">五特性</span></div>
 <div class="tb-text"><p>每場景一次，你可以以一個自由動作消耗X點意志力，之後指定一項屬性，你在該屬性相關檢定上獲得 X+1點 附加成功，持續時間一場景，X最多爲你的稱號等級（D1C2B3A4S5）。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="戰紋-意志"></div>
@@ -158,7 +174,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰紋-歷練" data-level="C">
+<div class="tb" id="f-1-2" data-trait="戰紋-歷練" data-level="C">
 <div class="tb-name">戰紋-歷練<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你現在每場影片結束後可額外獲得等同於你感知附加成功數+3點經驗紅利。同時，你使用XP提升屬性值時所消耗的XP減少2點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="戰紋-歷練"></div>
@@ -173,7 +189,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">B+4000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰紋-激發" data-level="B">
+<div class="tb" id="f-1-3" data-trait="戰紋-激發" data-level="B">
 <div class="tb-name">戰紋-激發<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你使用XP提升屬性值時所消耗的XP減半，同時你無須回到主神空間也能隨時消耗XP提升屬性值。</p><p>每場景一次，你可以支付3點意志力激發戰紋，之後指定一項屬性，你在該屬性上獲得3點增強加值，持續一個場景。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="戰紋-激發"></div>
@@ -188,7 +204,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <span class="price">A+8000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰紋-守護" data-level="A">
+<div class="tb" id="f-1-4" data-trait="戰紋-守護" data-level="A">
 <div class="tb-name">戰紋-守護<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你免疫所有揮砍，穿刺和鈍擊傷害，但具備【神兵】特性的武器或攻擊可以忽略該特性，對你照常造成傷害，具備【8加骰】特性的武器或攻擊在計算傷害減免、吸收、抵消和忽略能力後可以對你造成一半的傷害（向上取整）。</p><p>同時 你在所有檢定 以及防禦 上獲得 3 個附加成功。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="戰紋-守護"></div>

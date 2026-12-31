@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>虛刀流</h1>
@@ -140,40 +156,40 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="虛刀流式">
 <h3 class="branch-h">虛刀流式</h3>
 <div class="skills">
-<article class="skill" data-branch="虛刀流式">
+<article class="skill" id="k-6-0" data-branch="虛刀流式">
 <h4>虛刀流一之式：鈴蘭<span class="price">DD+1000</span></h4>
 <p>分類：格擋</p><div class="effect"><p>被動加成：你在防禦上額外獲得【感知上的附加成功數】的洞察加值。</p><p>主動效果：擺出此架勢後，你失去【白刃等級數】的閃避及基礎防禦，並將其轉化爲等值的洞察加值疊加進你的防禦內。</p><p>在擺出鈴蘭架勢的情況下，若你成功格擋敵人的攻擊使其造成的真實傷害不高於你的防禦附加，你可以用反射動作對攻擊你的對象發動「鏡花水月」的終結技。</p></div>
 </article>
-<article class="skill" data-branch="虛刀流式">
+<article class="skill" id="k-6-1" data-branch="虛刀流式">
 <h4>虛刀流二之式：水仙<span class="price">DD+1000</span></h4>
 <p>分類：格擋</p><div class="effect"><p>被動加成：你格擋時額外獲得【感知上的附加成功數】的格擋加值。</p><p>主動效果：擺出此架勢後，你失去【白刃等級數】的閃避及基礎防禦，並將其轉化爲等值的洞察加值疊加進你的防禦內。</p><p>在擺出水仙架勢的情況下，若你成功格擋敵人的攻擊使其造成的真實傷害不高於你的防禦附加，你可以透支標準動作對攻擊你的對象發動「花鳥風月」的終結技。</p></div>
 </article>
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="虛刀流式">
+<article class="skill" id="k-6-2" data-branch="虛刀流式">
 <h4>虛刀流三之式：躑躅<span class="price">C+1500</span></h4>
 <p>分類：移動</p><div class="effect"><p>被動加成：你在使用衝撞攻擊時使用的屬性可選力量或敏捷高者，且忽視完了形變體刀特性帶來的衝撞 DP 減值。</p><p>主動效果：擺出此架勢後，你以腿發動的攻擊額外增加你【白刃等級數】 DP 的技藝加值。</p><p>在擺出躑躅架勢的情況下，「百花繚亂」造成的浮空時間持續到對方回合結束後或對方受身成功爲止，在輪到對方行動時對方必須以迅捷 - 移動 - 標準的動作順序消耗動作強行受身，受身成功數累計，浮空時間結束前無法進行其他肢體相關動作。</p></div>
 </article>
-<article class="skill" data-branch="虛刀流式">
+<article class="skill" id="k-6-3" data-branch="虛刀流式">
 <h4>虛刀流四之式：朝顏<span class="price">C+2000</span></h4>
 <p>分類：格擋</p><div class="effect"><p>被動加成：你在攻擊時可將你【白刃等級數】的傷害轉化爲音波能量傷害，被轉化的能量傷害不會計入傷害上限。</p><p>主動效果：擺出此架勢後，若你可以定位到你想攻擊的對象，只要對方與你的攻擊間有連續的介質（如牆壁或石頭等），你可以如同攻擊對方般攻擊該介質並使傷害傳導過去，且不會對介質造成傷害，傳導的距離最多不超過你的【白刃等級數】× 10 米。</p></div>
 </article>
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="虛刀流式">
+<article class="skill" id="k-6-4" data-branch="虛刀流式">
 <h4>虛刀流五之式：夜顏<span class="price">B+3000</span></h4>
 <p>分類：移動</p><div class="effect"><p>被動加成：你可以無視困難地形進行移動或衝鋒，你的基礎移動速度增加你【白刃等級數 *10 】米。</p><p>主動效果：擺出此架勢後，你在每次攻擊有流血不良點數的目標時可將對方的【流血不良點數】加入你的攻擊 DP 中。</p><p>在擺出夜顏架勢的情況下，每輪有且僅有一次，在你發動「飛花落葉」終結技時，額外花費一個移動動作令被提高一級的傷害數翻倍。</p></div>
 </article>
-<article class="skill" data-branch="虛刀流式">
+<article class="skill" id="k-6-5" data-branch="虛刀流式">
 <h4>虛刀流六之式：鬼燈<span class="price">B+3000</span></h4>
 <p>分類：移動</p><div class="effect"><p>被動加成：你額外獲得【白刃等級數】的閃避防禦，衝鋒時你的基礎防禦不會被扣除。</p><p>主動效果：擺出此架勢後，你額外獲得等於你【基礎防禦】的閃避防禦。</p><p>在擺出鬼燈架勢的情況下，每輪有且僅有一次，若你以「錦上添花」擊中對手，你可以以一個移動動作做一個與虛刀流架勢無關的格擋動作。</p></div>
 </article>
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="虛刀流式">
+<article class="skill" id="k-6-6" data-branch="虛刀流式">
 <h4>虛刀流七之式：杜若<span class="price">A+4000</span></h4>
 <p>分類：移動</p><div class="effect"><p>被動加成：你的跳躍檢定增加你【白刃等級數】的 DP 加值。</p><p>主動效果：擺出此架勢後，你額外獲得一次移動機會，距離爲【移動速度－力量】米數，你可以將這個距離結合進移動中，也可以在攻擊完成後使用這個移動機會遠離對手。</p><p>在擺出杜若架勢的情況下，若你攻擊前僅進行了直線移動而沒有往側面移動，你本輪可以以標準動作發動衝鋒，且可以結合虛刀流奧義的終結技攻擊。</p><p>同時，若你的連擊中包含「落花狼藉」，你衝鋒帶來的 DP 加值以【基礎防禦或力量】兩者中的高者爲上限而非低者，且衝鋒距離以移動距離決定，而非前進距離。</p></div>
 </article>
@@ -184,23 +200,23 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="虛刀流奧義">
 <h3 class="branch-h">虛刀流奧義</h3>
 <div class="skills">
-<article class="skill" data-branch="虛刀流奧義">
+<article class="skill" id="k-7-0" data-branch="虛刀流奧義">
 <h4>一之奧義：「鏡花水月」<span class="price">DD+1000</span></h4>
 <p>脫胎自虛刀流一之式：鈴蘭，虛刀流最快的奧義，明明是推掌直擊對手，卻能造成大量出血的神速技藝。</p><div class="effect"><p>起始技：不造成任何傷害，而是令你的天生武器的武器傷害獲得你【白刃等級數】的提升。</p><p>接續技：不造成任何傷害，而是令你在本輪內額外獲得一個僅能用於切換架勢或使用架勢主動效果的移動動作。</p><p>終結技：正常造成穿刺傷害，並對對手造成你【天生武器傷害值】點的流血效果。不可疊加，每輪自動 -1.</p></div>
 </article>
-<article class="skill" data-branch="虛刀流奧義">
+<article class="skill" id="k-7-1" data-branch="虛刀流奧義">
 <h4>二之奧義：「花鳥風月」<span class="price">CC+2000</span></h4>
 <p>脫胎自虛刀流二之式：水仙，強化貫穿力的奧義，以可稱爲利刃的貫手瞄準對手要害全力刺穿的技藝。</p><div class="effect"><p>起始技：不造成任何傷害，而是令你本輪所有攻擊均忽視你【白刃等級數】點特定部位攻擊減值。</p><p>接續技：不造成任何傷害，而是令你對對手造成的所有流血不良點數不能被對手通過強韌的方式豁免。</p><p>終結技：正常造成穿刺傷害，且額外對對手造成其通過虛刀流造成的【不良狀態點數總和】的嚴重傷害，可以用強韌檢定抵消此傷害。</p></div>
 </article>
-<article class="skill" data-branch="虛刀流奧義">
+<article class="skill" id="k-7-2" data-branch="虛刀流奧義">
 <h4>三之奧義：「百花繚亂」<span class="price">CC+2000</span></h4>
 <p>脫胎自虛刀流三之式：躑躅，將人擊飛至空中的奧義，以膝撞產生的巨大衝擊力影響對手身體平衡，使其在落地前無法輕易動作的技藝。</p><p>與其他奧義不同，百花繚亂的接續技和終結技爲一個衝撞，而非普通攻擊。</p><div class="effect"><p>衝撞：你將對手向着空中衝撞且擊飛，視爲擊退效果，並且擊退的距離變爲其擊飛的高度。被擊飛的對象若沒有飛行能力或者其飛行能力爲笨拙則在輪到其行動前獲得【浮空】狀態，且落地時如常受到墜落傷害。若其飛行能力不爲完美和笨拙，在輪到其行動前其飛行能力下降 1 級。若其飛行能力爲完美則不受本技能浮空影響，但是依然會被擊飛。</p><p>起始技：不造成任何傷害，而是令你在本輪的所有攻擊，獲得等於你【白刃等級數】的招式 DP 加值。</p><p>接續技：不造成任何傷害，而是令你在擊飛對方的同時也跳躍到與對方等高的空中，並在本輪內的攻擊檢定獲得對方被擊飛高度 DP 招式加值。</p><p>終結技：正常造成鈍擊傷害，同時對對手造成等同於【白刃等級數】的噁心，不可豁免，不可疊加，每輪自動 -1 。</p></div>
 </article>
-<article class="skill" data-branch="虛刀流奧義">
+<article class="skill" id="k-7-5" data-branch="虛刀流奧義">
 <h4>六之奧義：「錦上添花」<span class="price">BB+3500</span></h4>
 <p>脫胎自虛刀流六之式：鬼燈，活用虛刀流鋒利手刀的奧義，雙手分別揮砍敵人的不同部位要害，令其不知從何防禦的技藝。</p><div class="effect"><p>起始技：本起始技無需攻擊檢定，也就無需命中，你直接選擇一個目標，然後你在攻擊上減少一定數值的攻擊附加成功，然後目標本輪內減少等額的防禦附加成功，視爲目標已經使用過這些附加成功。若你選擇的數值超過目標的防禦附加成功，則超出部分等額降低目標的傷害減免和傷害吸收點數。</p><p>接續技：不造成任何傷害，而是令對手的所有以虛刀流造成的不良狀態點數翻倍，翻倍的點數持續到你的回合結束。</p><p>終結技：正常造成揮砍傷害，進行兩次攻擊，若你這兩次攻擊給對手造成相同的不良點數，這兩個不良點數疊加計算。</p></div>
 </article>
-<article class="skill" data-branch="虛刀流奧義">
+<article class="skill" id="k-7-7" data-branch="虛刀流奧義">
 <h4>八之奧義：「七花八裂·改」</h4>
 <p>虛刀流第七代當家，完了型變體刀·鑢七花在某天不知道打斷了多少棵樹才實驗出來的奧義，並非創造出新的奧義，而是將原有的七個奧義連續打出，但由於需要所有奧義以最快的方式打出，因此發動奧義的順序只有一種，順序爲「柳綠花紅」「鏡花水月」「飛花落葉」「落花狼藉」「百花繚亂」「錦上添花」「花鳥風月」。</p><div class="effect"><p>發動七花八裂·改必須使用全回合動作，由於動作不夠所以需要透支下一輪的標準動作，你的本次攻擊增加【白刃等級數】的破甲，無視目標等於你【白刃等級數】的傷害減免或者傷害吸收，並且目標降低等於你【白刃等級數】的防禦附加成功。若成功命中，目標身上所有由虛刀流造成不良點數全部翻倍。並且你本次攻擊的傷害上升 1 級，這個招式每場景只能發動一次。</p></div>
 <p class="snote">你將虛刀流的七個奧義盡數習得時，自動獲得七花八裂·改。</p>
@@ -208,18 +224,18 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="虛刀流奧義">
+<article class="skill" id="k-7-3" data-branch="虛刀流奧義">
 <h4>四之奧義：「柳綠花紅」<span class="price">B+3000</span></h4>
 <p>脫胎自虛刀流四之式：朝顏，虛刀流唯一握拳使用的奧義，如同拳法中隔山打牛般無視對手甲冑直接從內部破壞的技藝。</p><div class="effect"><p>起始技：不造成任何傷害，而是令你本輪所有攻擊均轉化爲接觸攻擊，並忽視 4 點音波能量抗力及 DR/- 。</p><p>接續技：柳綠花紅動作過大，無法作爲接續技使用。</p><p>終結技：正常造成鈍擊傷害，同時額外對對手造成你【白刃等級數】的音波能量傷害及噁心，噁心點數不可豁免，不可疊加，每輪自動 -1 。</p></div>
 </article>
-<article class="skill" data-branch="虛刀流奧義">
+<article class="skill" id="k-7-4" data-branch="虛刀流奧義">
 <h4>五之奧義：「飛花落葉」<span class="price">B+3000</span></h4>
 <p>脫胎自虛刀流五之式：夜顏，以精妙的控制力攻擊表面的奧義，雙手併攏推掌，將掌力造成的衝擊如活剮人的刀鋒般擴散至對手全身卻不傷內臟甚至肌肉的技藝。</p><div class="effect"><p>起始技：不造成任何傷害，而是令目標的盔甲防禦獲得你【白刃等級數】的減值，持續一個場景，如同目標遭受了破甲一般。若降低爲 0 ，則溢出部分將對對手造成等值的劇痛，劇痛點數不可疊加，不可豁免，每輪降低 1 點。</p><p>接續技：不造成任何傷害，而是對對手造成你【天生武器傷害值】點的流血效果，不可疊加，不可豁免，每輪降低 1 點。</p><p>終結技：正常造成揮砍傷害，本次攻擊你的破甲增加你【白刃等級數】的護甲。若你成功造成傷害，並且目標盔甲防禦計算後爲 0 ，則你將你【白刃等級數】的傷害提高一級。</p></div>
 </article>
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="虛刀流奧義">
+<article class="skill" id="k-7-6" data-branch="虛刀流奧義">
 <h4>七之奧義：「落花狼藉」<span class="price">A+4000</span></h4>
 <p>脫胎自虛刀流七之式：杜若，從空中攻擊的奧義，高跳並向前前空翻，使用全身的體重和力量強化下劈力道的技藝。</p><div class="effect"><p>起始技：不造成任何傷害，而是令你的天生武器的造成傷害後，目標獲得你【白刃等級數】的眩暈點數，不可豁免，不可疊加，每輪自動 -1. 提升。</p><p>接續技：不造成任何傷害，而是打亂被攻擊方的架勢，使其失去基礎防禦，格擋防禦和閃避防禦。</p><p>終結技：正常造成切割傷害，且造成【白刃等級數】的肢體妨害點數，不可豁免，不可疊加，每輪自動 -1 。</p></div>
 </article>

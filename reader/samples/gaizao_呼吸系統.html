@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>呼吸系統</h1>
@@ -130,32 +146,32 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">人機改-呼吸系統</a></nav>
 <div class="branch-bar" id="branch-bar"><span class="bb-label">分支：</span><button type="button" class="bb-btn on" data-b="" onclick="setBranch(this.dataset.b)">全部</button><button type="button" class="bb-btn" data-b="人工肺" onclick="setBranch(this.dataset.b)">人工肺</button><button type="button" class="bb-btn" data-b="嘴部激光炮" onclick="setBranch(this.dataset.b)">嘴部激光炮</button><button type="button" class="bb-btn" data-b="龍息" onclick="setBranch(this.dataset.b)">龍息</button><button type="button" class="bb-btn" data-b="使徒十字光線" onclick="setBranch(this.dataset.b)">使徒十字光線</button><span class="bb-status" id="branch-status">目前顯示：全部分支</span></div>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="人工肺">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+500</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">人工肺</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="人工肺" data-level="D">
+<div class="tb" id="f-1-0" data-trait="人工肺" data-level="D">
 <div class="tb-name">人工肺</div>
 <div class="tb-text"><p>你免疫所有自然本質呼吸性毒素。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="人工肺"></div>
 
 </div>
-<div class="tb" data-trait="運動增強" data-level="D">
+<div class="tb" id="f-1-1" data-trait="運動增強" data-level="D">
 <div class="tb-name">運動增強</div>
 <div class="tb-text"><p>可以增強運動力。在運動檢定上獲得3DP的器械加值，可以與人機改造中的其他器械加值疊加。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="運動增強"></div>
 
 </div>
-<div class="tb" data-trait="水下呼吸" data-level="D">
+<div class="tb" id="f-1-2" data-trait="水下呼吸" data-level="D">
 <div class="tb-name">水下呼吸<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你的肺現在可以過濾水中的氧氣，你獲得水下呼吸。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="水下呼吸"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="D">
+<div class="tb" id="f-1-3" data-trait="能耗" data-level="D">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據3點能源 上限。當你進行運動相關的檢定時，以一個自由動作，每消耗1點能源，運動檢定再獲得1點器械加值，消耗的上限爲2點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="能耗"></div>
@@ -171,19 +187,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">嘴部激光炮</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="武器化" data-level="C">
+<div class="tb" id="f-1-4" data-trait="武器化" data-level="C">
 <div class="tb-name">武器化<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>安裝有一門微型粒子炮。</p><p>分類：炮</p><p>武器基本屬性：武器傷害12L，破甲6，基本射程300米。</p><p>武器特殊屬性：【能量武器】【炮擊】</p><p>音波武器：本武器造成的傷害爲音波傷害。</p><p>炮擊修正：武器的體積視爲你的體積。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="武器化"></div>
 
 </div>
-<div class="tb" data-trait="聲音模擬" data-level="C">
+<div class="tb" id="f-1-5" data-trait="聲音模擬" data-level="C">
 <div class="tb-name">聲音模擬<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你現在可以模擬任何一個你聽過的聲音，在只根據聲音進行判斷的掩飾（僞裝）檢定上獲得2點附加成功，並且當你面對聲音鎖或者類似裝置時，無需檢定自動成功。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="聲音模擬"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="C">
+<div class="tb" id="f-1-6" data-trait="能耗" data-level="C">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>每次發射消耗3點能量。</p><p>佔據9點能源 上限，當你進行運動相關的檢定時，以一個自由動作，每消耗1點能源，運動檢定再獲得2點器械加值，消耗的上限爲4點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="能耗"></div>
@@ -198,19 +214,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">龍息</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="龍息" data-level="B">
+<div class="tb" id="f-1-7" data-trait="龍息" data-level="B">
 <div class="tb-name">龍息<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你現在失去C級的武器化特性，改爲本特性。</p><p>你可以模擬龍息進行攻擊。</p><p>分類：炮</p><p>武器基本屬性：武器傷害20L，破甲6，基本射程500米。</p><p>武器特殊屬性：【能量武器】</p><p>能量武器：你可以從 【灼熱】【寒冰】【腐蝕】【光能】【雷電】中選擇一種傷害，每次切換需要花費一個整輪動作。</p><p>噴吐：本武器只能造成範圍傷害，角度爲120°，範圍內所有目標進行反射豁免，你進行敏捷+運動（噴吐）或者敏捷+槍械（炮）取高的攻擊檢定，每有1點成功，則目標的反射檢定失去1DP。</p><p>深呼吸：你在使用時可以額外花費5點能量，進行1輪蓄力，增加10點武器傷害，最多蓄力1輪。蓄力1輪後必須進行噴吐，否則能量將消散。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="龍息"></div>
 
 </div>
-<div class="tb" data-trait="次聲波" data-level="B">
+<div class="tb" id="f-1-8" data-trait="次聲波" data-level="B">
 <div class="tb-name">次聲波</div>
 <div class="tb-text"><p>你可以使用次聲波來進行偵查，你獲得相當於你耐力值/米的盲視。啓動本能力時，你必須張着嘴，這會讓你無法使用需要“語言”相關的能力。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="次聲波"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="B">
+<div class="tb" id="f-1-9" data-trait="能耗" data-level="B">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>佔據30點能源 。當你進行運動相關的檢定時，以一個自由動作，每消耗1點能源，運動檢定再獲得1點附加成功，消耗的上限爲4點。</p><p>每次發射消耗5點能量。</p><p>佔據15點能源 。當你進行運動相關的檢定時，以一個自由動作，每消耗1點能源，運動檢定再獲得1點附加成功，消耗的上限爲4點。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="能耗"></div>
@@ -226,13 +242,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="lv-branch">使徒十字光線</div>
 <div class="trait-blocks">
-<div class="tb" data-trait="範圍抹殺" data-level="A">
+<div class="tb" id="f-1-10" data-trait="範圍抹殺" data-level="A">
 <div class="tb-name">範圍抹殺<span class="rank">四特性</span></div>
 <div class="tb-text"><p>分類：炮</p><p>武器基本屬性：武器傷害24L，破甲6，基本射程1000米。</p><p>武器特殊屬性：【能量武器】</p><p>能量武器：你可以從【灼熱】【寒冰】【腐蝕】【光能】【雷電】中選擇一種傷害，每次發射前自由選擇。</p><p>你可以使用本武器造成範圍傷害，若如此做，你選擇射程內的一個點，然後以該點爲中心，半徑100米範圍內所有目標造成等於你武器傷害的範圍傷害。所有目標進行反射豁免。你可以進行一個敏捷+運動（噴吐）或者敏捷+槍械（炮）取高的攻擊檢定，每有1點成功，則目標的反射檢定失去1DP。</p><p>集中攻擊：你可以使用本武器只對一個目標造成傷害，若如此做，選擇一個目標，對其進行正常的攻擊檢定，使用敏捷+運動（噴吐）+武器傷害或者敏捷+槍械（炮）+武器傷害進行攻擊檢定，傷害傷害爲武器傷害*2+所用技能。本次攻擊額外擁有【貫穿】特性。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="範圍抹殺"></div>
 
 </div>
-<div class="tb" data-trait="能耗" data-level="A">
+<div class="tb" id="f-1-11" data-trait="能耗" data-level="A">
 <div class="tb-name">能耗</div>
 <div class="tb-text"><p>每次發射消耗10點能量。</p><p>佔據30點能源。當你進行運動相關的檢定時，以一個自由動作，每消耗1點能源，運動檢定再獲得1點附加成功，消耗的上限爲6點。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="能耗"></div>

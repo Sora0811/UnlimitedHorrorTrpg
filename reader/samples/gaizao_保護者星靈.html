@@ -123,26 +123,42 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>保護者星靈</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">保護者星靈C級技能樹</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+500</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：耐力+2，風度+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="D">
+<div class="tb" id="f-1-0" data-trait="加值轉換" data-level="D">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>此等級的本改造獲得的屬性加值爲增強加值</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="風度翩翩" data-level="D">
+<div class="tb" id="f-1-1" data-trait="風度翩翩" data-level="D">
 <div class="tb-name">風度翩翩<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你友善的舉止與真誠的熱情使大部分人都對你有着十足的好感， 對你初始態度爲“冷淡”以上的單位會對你產生本能的好感，這表現爲其對你的初始態度上升1級，最高提升至“友好”（關於態度，詳見“交際”技能說明），這是一個等同改造等級的影響心靈的效果，但是你依舊可能因爲交涉不當導致你們成爲敵對狀態；你可以使用耐力代替力量進行近戰攻擊檢定。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="風度翩翩"></div>
@@ -158,13 +174,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓保護者星靈C級技能樹</span><span class="mark attr">屬性：風度+3.耐力+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="C">
+<div class="tb" id="f-1-2" data-trait="加值轉換" data-level="C">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>此等級的本改造獲得的屬性加值爲增強加值</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="正氣凌人" data-level="C">
+<div class="tb" id="f-1-3" data-trait="正氣凌人" data-level="C">
 <div class="tb-name">正氣凌人</div>
 <div class="tb-text"><p>你每次消耗生理系或心智系能量都會爲你下次攻擊或施法帶來2DP能量加值，這個效果可以疊加，最多疊加你傳奇風度/次。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="正氣凌人"></div>
@@ -179,13 +195,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度+4，耐力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="B">
+<div class="tb" id="f-1-4" data-trait="加值轉換" data-level="B">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>此等級的本改造獲得的屬性加值爲增強加值</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="風度翩翩―提升" data-level="B">
+<div class="tb" id="f-1-5" data-trait="風度翩翩―提升" data-level="B">
 <div class="tb-name">風度翩翩―提升<span class="rank">二特性</span></div>
 <div class="tb-text"><p>在進行近戰肉搏攻擊時，你可以用耐力代替力量計算傷害上限，同時在你身邊的人會受到你的鼓舞，你敏感範圍內的隊友在全檢定上獲得你傳奇風度一半/點士氣加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="風度翩翩―提升"></div>
@@ -201,19 +217,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：風度+6，耐力+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="A">
+<div class="tb" id="f-1-6" data-trait="加值轉換" data-level="A">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>此等級的本改造獲得的屬性加值爲增強加值</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="星靈本質" data-level="A">
+<div class="tb" id="f-1-7" data-trait="星靈本質" data-level="A">
 <div class="tb-name">星靈本質</div>
 <div class="tb-text"><p>你的力量因守護而生，每部影片一次，當在你敏感範圍內有角色死亡時，你以反射動作消耗9點意志力，使這名角色免除此次死亡並將等同 於生命值上限1/3的生命值轉爲完好，你無法爲自己發動這一能力。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="星靈本質"></div>
 
 </div>
-<div class="tb" data-trait="宇宙之輝" data-level="A">
+<div class="tb" id="f-1-8" data-trait="宇宙之輝" data-level="A">
 <div class="tb-name">宇宙之輝</div>
 <div class="tb-text"><p>保護者星靈講述了你畢生求知的真理，你懂得如何利用這星界的力量來守護，每天不超過傳奇風度/次，你以一個標準動作消耗9點意志力啓動，你選中敏感範圍內的一名目標，你所選中的目標會獲得星界力量的守護，視爲能量抗力、物理傷害吸收無限大，持續1輪。你可以支付更多的意志力同時選中更多的目標，每額外選中一名目標，你就消耗9點意志力並且消耗當日的一次能力施展次數。</p><p>保護者星靈C級技能樹</p><p>炫光</p><p>價格：C+1000</p><p>動作：包含在一次攻擊動作中</p><p>消耗：1點意志力</p><p>射程：見下</p><p>目標：見下</p><p>範圍：無</p><p>持續：立即</p><p>描述：最強的武器必然最美，你爲武器附上能量。</p><p>效果：當你進行一次攻擊時，你可以啓動本能力。</p><p>本次攻擊你獲得6點的破甲與破魔，使其獲得【能量武器】的特性，當你造成傷害，還會帶來本次傷害等額的不可疊加的暈眩點數，眩暈點數以強韌豁免，暈眩點數每輪會自動減少1點。</p><p>堅毅壁壘</p><p>價格：C+2000</p><p>動作：被動</p><p>效果：當你穿着盔甲時，該盔甲獲得你傳奇耐力一半/點全傷害忽略能力，並且你的盔甲防禦會額外提升你傳奇耐力/點。</p><p>星光之觸</p><p>價格：C+1000</p><p>動作：標準動作</p><p>消耗：3點意志力</p><p>射程：耐力值/米</p><p>目標：一個目標</p><p>範圍：無</p><p>持續：立即</p><p>效果：你爲你和一名友軍進行治療，你可以將不超過你傳奇耐力一半的惡性傷害轉爲完好，或是將你傳奇耐力值的嚴重傷害轉爲完好，或是將你傳奇耐力值*2的衝擊傷害轉爲完好。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="宇宙之輝"></div>
@@ -229,17 +245,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <h3 class="branch-h">保護者星靈C級技能樹</h3>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="保護者星靈C級技能樹">
+<article class="skill" id="k-2-0" data-branch="保護者星靈C級技能樹">
 <h4>炫光<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>包含在一次攻擊動作中</span><span><b>消耗</b>1點意志力</span><span><b>射程</b>見下</span><span><b>範圍</b>無</span><span><b>目標</b>見下</span><span><b>持續</b>立即</span></div>
 <p>最強的武器必然最美，你爲武器附上能量。</p><div class="effect"><p>當你進行一次攻擊時，你可以啓動本能力。</p><p>本次攻擊你獲得6點的破甲與破魔，使其獲得【能量武器】的特性，當你造成傷害，還會帶來本次傷害等額的不可疊加的暈眩點數，眩暈點數以強韌豁免，暈眩點數每輪會自動減少1點。</p></div>
 </article>
-<article class="skill" data-branch="保護者星靈C級技能樹">
+<article class="skill" id="k-2-1" data-branch="保護者星靈C級技能樹">
 <h4>堅毅壁壘<span class="price">C+2000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <div class="effect"><p>當你穿着盔甲時，該盔甲獲得你傳奇耐力一半/點全傷害忽略能力，並且你的盔甲防禦會額外提升你傳奇耐力/點。</p></div>
 </article>
-<article class="skill" data-branch="保護者星靈C級技能樹">
+<article class="skill" id="k-2-2" data-branch="保護者星靈C級技能樹">
 <h4>星光之觸<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點意志力</span><span><b>射程</b>耐力值/米</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <div class="effect"><p>你爲你和一名友軍進行治療，你可以將不超過你傳奇耐力一半的惡性傷害轉爲完好，或是將你傳奇耐力值的嚴重傷害轉爲完好，或是將你傳奇耐力值*2的衝擊傷害轉爲完好。</p></div>

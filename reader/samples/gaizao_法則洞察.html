@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>法則洞察</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>法則洞察是看破世間萬物運行規律的異能，即使不能理解事物運作原理，卻可以依所感受的到運作規律來將事物再現或將事物改變的能力。</p><p>覺醒異能改變了你的內在本質，本改造賦予的屬性視爲內在加值</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">LV1-低能力</span>
@@ -138,13 +154,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：感知+2 操控+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="物質解析" data-level="D">
+<div class="tb" id="f-1-0" data-trait="物質解析" data-level="D">
 <div class="tb-name">物質解析<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你能洞悉自然本質和科技本質物品的運作原理，若你有一件實物，你可以使用感知判定來進行延長判定，週期爲一天，DC等同於將其視爲製造物品的圖紙解析，成功解析後，你如同已經解讀了該造物的圖紙，解讀時無需滿足智力和科學條件即可解讀，但是若要製作則必須滿足。</p><p>你完成對物品的解析後，你在使用該種物品時獲得1點加值（取決於物品本身的使用方式，例如載具則是駕駛判定，武器則是攻擊和格擋防禦，盔甲則是盔甲防禦，若物品提供對抗範圍攻擊的加值你也能獲得）</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="物質解析"></div>
 
 </div>
-<div class="tb" data-trait="生物解析" data-level="D">
+<div class="tb" id="f-1-1" data-trait="生物解析" data-level="D">
 <div class="tb-name">生物解析<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你能觀察生物的運作機制，能從生物的行動中獲悉其生理屬性，並在其使用技能時獲悉其所用生理技能等級，你能以一個標準動作觀察目標生物，從其行動中尋找對策，你對該生物攻擊和防禦上獲得+1加值，受其能力影響進行的豁免和對抗中也獲得+1加值，持續一場恐怖片。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="生物解析"></div>
@@ -160,19 +176,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：感知+3 操控+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-物質解析" data-level="C">
+<div class="tb" id="f-1-2" data-trait="提升-物質解析" data-level="C">
 <div class="tb-name">提升-物質解析</div>
 <div class="tb-text"><p>現在你可以解析魔法本質的物品，並可以製造他們，但必須爲該物品每支線等級支付8點XP（D1-S5，無支線0.5，雙支線+0.5，高低支線搭配的按雙支線計算）。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升-物質解析"></div>
 
 </div>
-<div class="tb" data-trait="提升-生物解析" data-level="C">
+<div class="tb" id="f-1-3" data-trait="提升-生物解析" data-level="C">
 <div class="tb-name">提升-生物解析</div>
 <div class="tb-text"><p>現在你能從生物的行動中推斷其行爲模式，你獲悉其社交屬性和心智屬性，並在其使用技能時獲悉其所用心智技能等級和社交技能等級。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="提升-生物解析"></div>
 
 </div>
-<div class="tb" data-trait="能力解析" data-level="C">
+<div class="tb" id="f-1-4" data-trait="能力解析" data-level="C">
 <div class="tb-name">能力解析</div>
 <div class="tb-text"><p>你能從生物使用的能力中解析其原理，若生物使用一個能力且未高於你的改造等級，你自動了解這個能力的效果，學習這個能力的前提條件，若你滿足所有前提條件，你可以以自創技能的形式學習這個能力，通過這一效果，你能以自創技能的形式學習稱號的最低等級。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="能力解析"></div>
@@ -188,13 +204,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：感知+4 操控+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="提升-物質解析" data-level="B">
+<div class="tb" id="f-1-5" data-trait="提升-物質解析" data-level="B">
 <div class="tb-name">提升-物質解析<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每當你成功解析一種物品，你獲得相當於其支線等級的XP。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-物質解析"></div>
 
 </div>
-<div class="tb" data-trait="提升-生物解析" data-level="B">
+<div class="tb" id="f-1-6" data-trait="提升-生物解析" data-level="B">
 <div class="tb-name">提升-生物解析</div>
 <div class="tb-text"><p>現在你能解析生物的弱點，瞭解其dr，能抗，傷害吸收，包括速度，防禦極其構成，以及生命值，並瞭解其具有的能量池以及相關等級。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="提升-生物解析"></div>
@@ -210,7 +226,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：感知+6 操控+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="法則解析" data-level="A">
+<div class="tb" id="f-1-7" data-trait="法則解析" data-level="A">
 <div class="tb-name">法則解析<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你已經完成了對規律的解析，有人嘗試修改時你會獲得感應，你免疫因果律，時間與空間的影響，這是一個A級免疫。除非你主動願意接受。</p><p>你的生物解析只要具有生物的殘骸你就能瞭解其所有能力和特性。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="法則解析"></div>

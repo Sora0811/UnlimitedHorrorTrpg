@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">技藝</div>
 <h1>太刀七雷斬</h1>
@@ -133,31 +149,31 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <section id="s0" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-0" data-branch="">
 <h4>敵欲駐我必襲<span class="price">８ＸＰ</span></h4>
 <div class="effect"><p>·支付１點內力，得到１個附加成功。招式加值。</p><p>·使用此招時，你的先攻視爲比對方要高，不會改變行動順序，但能夠觸發其他能力。</p><p>·對方本輪沒有移動過的話，使用本招式時能夠移動不超過體形＋白刃等級的距離。</p><p>·接下來每一擊都會累積１點多次攻擊形成的防禦減值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-1" data-branch="">
 <h4>敵既退我必追<span class="price">１２ＸＰ</span></h4>
 <div class="effect"><p>·額外支付２點內力，再得到１個附加成功。</p><p>·對方試圖與你拉開距離的話，他會得到【困難地形】的影響，選擇忽略的話在受到你攻擊時基礎防禦減半。</p><p>·對方在面對上一擊時使用某種武學或能力進行移動的話，你可以用反射動作使出本招式，期間獲得上一擊的攻擊前移動的效果。</p><p>·攻擊時，獲得上一擊成功骰（最大１）的ＤＰ加值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-2" data-branch="">
 <h4>敵已亂我再打<span class="price">１６ＸＰ</span></h4>
 <div class="effect"><p>·額外支付３點內力，再得到１個附加成功。</p><p>·對方措手不及時，你的攻擊爲兩次，不過在計算攻擊次數時視爲一次。假如捨棄招式加值，第二擊爲【敵欲守我狂斬】。</p><p>·攻擊時，獲得上一擊成功骰（最大３）的洞察防禦忽略和ＤＰ加值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-3" data-branch="">
 <h4>敵欲守我狂斬<span class="price">２２ＸＰ</span></h4>
 <div class="effect"><p>·額外支付４點內力，再得到１個附加成功。</p><p>·攻擊時，獲得上一擊成功骰（最大６）的格擋或閃避防禦忽略和ＤＰ加值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-4" data-branch="">
 <h4>敵已殘我猛攻<span class="price">２４ＸＰ</span></h4>
 <div class="effect"><p>·額外支付５點內力，再得到１個附加成功。</p><p>·攻擊時，獲得上一擊成功骰（最大１０）的護甲或天生防禦忽略和ＤＰ加值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-5" data-branch="">
 <h4>敵已弱我更撼<span class="price">３２ＸＰ</span></h4>
 <div class="effect"><p>·額外支付６點內力，再得到１個附加成功。</p><p>·攻擊時，獲得上一擊成功骰（最大１５）的ＤＲ或傷害吸收忽略和ＤＰ加值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-0-6" data-branch="">
 <h4>雷霆一擊天下大定<span class="price">６４ＸＰ</span></h4>
 <div class="effect"><p>·額外支付７點內力，再得到１個附加成功。</p><p>·獲得每一擊曾經造成過的防禦忽略。如果未達至７，你可以支付每點內力＋１忽略（最大７）。</p><p>·攻擊時，獲得上一擊成功骰（最大２１）的ＤＰ加值，每有７ＤＰ再＋１附加成功。</p></div>
 </article>

@@ -123,32 +123,48 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>烈陽星靈</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-2367862790718383544" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-4089788573406605924" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+500</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+2，耐力+2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="D">
+<div class="tb" id="f-1-0" data-trait="加值轉換" data-level="D">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>此等級的本改造獲得的屬性加值爲增強加值</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="拉闊爾式訓練" data-level="D">
+<div class="tb" id="f-1-1" data-trait="拉闊爾式訓練" data-level="D">
 <div class="tb-name">拉闊爾式訓練<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你的肉身被強化到了能夠通過拉闊爾族訓練的地步， 你在肉搏，白刃，求生，運動技能上選擇一項提升1級（上限是4），你在進行你所選擇的技能的檢定上，獲得相當於本改造等級/點DP內在加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="拉闊爾式訓練"></div>
 
 </div>
-<div class="tb" data-trait="日光" data-level="D">
+<div class="tb" id="f-1-2" data-trait="日光" data-level="D">
 <div class="tb-name">日光</div>
 <div class="tb-text"><p>你對一名目標造成傷害時會爲其留下一道日光，這是一個特殊的標記，當你或你的隊友對其進行的下一次攻擊檢定會消耗此標記並獲得3DP能量加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="日光"></div>
@@ -164,13 +180,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+3，耐力+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="C">
+<div class="tb" id="f-1-3" data-trait="加值轉換" data-level="C">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>此等級的本改造獲得的屬性加值爲增強加值</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="破曉" data-level="C">
+<div class="tb" id="f-1-4" data-trait="破曉" data-level="C">
 <div class="tb-name">破曉<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>天界星靈的力量透過你的雙眼 炯炯燃燒， 你獲得1點快速醫療，同時 你獲得黑暗視覺與靈感視覺。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="破曉"></div>
@@ -186,13 +202,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+4，耐力+4</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="B">
+<div class="tb" id="f-1-5" data-trait="加值轉換" data-level="B">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本改造獲得的屬性加值爲增強加值</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="日蝕" data-level="B">
+<div class="tb" id="f-1-6" data-trait="日蝕" data-level="B">
 <div class="tb-name">日蝕<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>若要如烈陽般光芒四射，先要如烈陽般燃燒自己。每場景一次，你以一個迅捷動作支付5點意志力啓動，你的武器與盔甲閃爍着星火，這使你的武器傷害與盔甲防禦提升你傳奇力量/點，並且你的武器與盔甲獲得【神聖】特性。同時你因破曉得到的快速醫療1提升爲快速醫療2，這個狀態持續你傳奇決心/輪。</p><p>在視覺上呈現的效果爲天空之上降下烈陽光柱，將你的武器與盔甲融化，隨後融成了新的姿態，你散發着光芒，你就是太陽。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="日蝕"></div>
@@ -208,13 +224,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+6，耐力+6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="加值轉換" data-level="A">
+<div class="tb" id="f-1-7" data-trait="加值轉換" data-level="A">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本改造獲得的屬性加值爲增強加值</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="加值轉換"></div>
 
 </div>
-<div class="tb" data-trait="烈陽之體" data-level="A">
+<div class="tb" id="f-1-8" data-trait="烈陽之體" data-level="A">
 <div class="tb-name">烈陽之體<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你現在啓動“日蝕”後， 在效果持續期間，你進行攻擊時會額外造成武器傷害/點嚴重神聖傷害，同時你因破曉得到的快速醫療1現在改爲提升爲快速醫療4。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="烈陽之體"></div>

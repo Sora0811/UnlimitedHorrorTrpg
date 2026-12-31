@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>打狗棒法</h1>
@@ -131,14 +147,14 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>由於價格翻倍，額外獲得一個特性。</p><p>### 基礎棍法</p><p>你在短棍與長棍中選定一項，之後在白刃技能上獲得對應的專業，且該專業帶來的專業加值改爲 3DP ，使用武器分類爲“長棍”或“短棍”的武器進行近戰白刃攻擊時獲得 4DP 招式加值，該加值可與本技能樹下招式提供的招式加值疊加計算，當你持用該類武器時，僅針對犬科生物（具體由 ST 裁定）的攻擊，你在防禦上獲得 4 點閃避加值。</p><p>此外，你在使用該類武器進行全力一擊時可以額外支付 1 點內力，使你在防禦上因該次全力一擊而承受的減值減少 4 點，這無需動作。</p><p>如無特殊說明，打狗棒法的招式皆爲陽性武學，且只有在你持用武器分類具備“長棍”或“短棍”的武器時才能夠施展和起效。</p><p>### 打狗棒法技能樹</p><p>#### 引字訣</p><p>價格：D+500</p><p>動作：移動動作</p><p>能耗：1 點內力</p><p>射程：無</p><p>目標：自身</p><p>範圍：無</p><p>持續：一輪</p><p>若目標進行的攻擊爲對N個目標分別進行一個攻擊，則你的本能力將影響其所有的攻擊檢定，並且計算你獲得的招式加值只計算一次。</p><p>若目標進行的攻擊爲對一個目標進行N次攻擊，則對N次攻擊全部生效，並且計算你獲得的招式加值只計算一次。</p><p>#### 纏字訣</p><p>價格：D+500</p><p>動作：移動動作</p><p>能耗：1 點內力</p><p>射程：無</p><p>目標：自身</p><p>範圍：無</p><p>持續：一輪</p></div></section>
-<section id="s1" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="price">D+1000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓打狗棒法技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="基礎棍法" data-level="D">
+<div class="tb" id="f-2-0" data-trait="基礎棍法" data-level="D">
 <div class="tb-name">基礎棍法<span class="rank">四特性</span></div>
 <div class="tb-text"><p>你在短棍與長棍中選定一項，之後在白刃技能上獲得對應的專業，且該專業帶來的專業加值改爲 3DP ，使用武器分類爲“長棍”或“短棍”的武器進行近戰白刃攻擊時獲得 4DP 招式加值，該加值可與本技能樹下招式提供的招式加值疊加計算，當你持用該類武器時，僅針對犬科生物（具體由 ST 裁定）的攻擊，你在防禦上獲得 4 點閃避加值。</p><p>此外，你在使用該類武器進行全力一擊時可以額外支付 1 點內力，使你在防禦上因該次全力一擊而承受的減值減少 4 點，這無需動作。</p><p>特殊：如無特殊說明，打狗棒法的招式皆爲陽性武學，且只有在你持用武器分類具備“長棍”或“短棍”的武器時才能夠施展和起效。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="基礎棍法"></div>
@@ -152,17 +168,17 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-0" data-branch="">
 <h4>引字訣<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>1 點內力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一輪</span></div>
 <p>以對手的內力，招式，在打狗棒法的‘引‘字訣下</p><div class="effect"><p>你可以進行一次白刃格擋，同時在效果持續期間你每次受到任何近戰單體攻擊時</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-1" data-branch="">
 <h4>纏字訣<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>1 點內力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一輪</span></div>
 <p>棒身在周身舞轉成圓圈</p><div class="effect"><p>你可以進行一次白刃格擋，同時效果持續期間你在防禦上獲得 4 點招式加值</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-2" data-branch="">
 <h4>絆字訣<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>1 點內力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>棒身着地掃去，襲向下盤，絆敵腿足</p><div class="effect"><p>你進行一次近戰白刃攻擊</p></div>
@@ -170,52 +186,52 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-3" data-branch="">
 <h4>轉字訣<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點內力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>棒身以連綿不絕的方式，連點敵數個穴道</p><div class="effect"><p>你以近戰白刃攻擊對目標進行一次特定部位攻擊</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-4" data-branch="">
 <h4>戳字訣<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>3 點內力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一次近戰攻擊</span><span><b>持續</b>立即</span></div>
 <p>後發先制，以慢打快，半路截敵招式，是謂戳。</p><div class="effect"><p>當你受到針對你的近戰攻擊時</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-5" data-branch="">
 <h4>封字訣<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>見下</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一輪</span></div>
 <p>此訣純爲防守，不攻擊敵身</p><div class="effect"><p>你可以花費 3 點內力進行一次白刃格擋</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-6" data-branch="">
 <h4>挑字訣<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點內力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>在敵用兵器迅猛出招時，以棒身搭住兵器前端把力道前傳</p><div class="effect"><p>你進行一次近戰白刃攻擊</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-7" data-branch="">
 <h4>劈字訣<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>以兇打兇以狠打狠，竹棒徑直向那狗頭上打去</p><div class="effect"><p>當你施展打狗棒法進行攻擊時，還會對目標造成等同於你該次攻擊傷害值的麻痹點數</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-8" data-branch="">
 <h4>獒口奪杖<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>3 點內力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>在竹棒被敵奪去後，伸右手食中二指取敵雙目</p><div class="effect"><p>當你因對抗擊落武器時失敗而導致武器被奪時</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-9" data-branch="">
 <h4>惡狗攔路<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>反射動作</span><span><b>消耗</b>3 點內力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>舉棒橫在身前，待敵兵器擊到，側抖旁纏</p><div class="effect"><p>當你受到攻擊且目標位於你觸及範圍內時</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-10" data-branch="">
 <h4>棒挑癩犬<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點內力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>敵抓住棒身時，前伸斜掠，將棒身挑出。</p><div class="effect"><p>你進行一次近戰白刃攻擊，該次攻擊無視目標在防禦上的格擋加值</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-11" data-branch="">
 <h4>斜打狗背<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3 點內力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>棒身幌動，以綿綿不絕的方式，擊敵面頰。</p><div class="effect"><p>你以近戰白刃攻擊對目標頭部進行任意次特定部位攻擊</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-12" data-branch="">
 <h4>按狗低頭<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>棒身向敵後頸按落。</p><div class="effect"><p>你在使用武器分類具備“短棍”或“長棍”的武器時可以如同其具備【軟兵器】特性一般用其進行擒抱和摔拌</p></div>
@@ -223,7 +239,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-3-13" data-branch="">
 <h4>天下無狗<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>7 點內力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>多個目標</span><span><b>持續</b>立即</span></div>
 <p>「天下無狗」共有六變，是打狗棒法最後一招最後一變的絕招</p><div class="effect"><p>你對觸及範圍內的敵人分別進行一次近戰白刃攻擊</p></div>

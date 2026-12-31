@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>魔法工程師</h1>
@@ -130,26 +146,26 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>“一一得一，一二得二……九九八十一。”初學的魔法世界數學是如此的枯燥、乏味和小兒科，但你卻發現加減乘除都可以對應到元素屬性的奧祕。</p><p>### 工匠</p><p>你現在可以製造魔幻本質物品，並能夠如同學習科技本質的手藝一般學習魔幻本質手藝（除了丹道和仙工）。</p><p>### 快速成形</p><p>僅僅通過一個整輪動作，你就可以完成一次任意物品的製造（如常滿足條件以及足夠的材料），但仍需正常進行延長檢定，同時額外並支付相當於物品製造DC+延長檢定輪數/點魔力。製造出的道具在本場景使用結束後，必須立即花費正常的時間重新制作，否則將不可避免的立即損毀。</p><p>### 施法職能</p><p>你獲得C級的施法者等級，你可以學習和使用通用魔法。</p><p>### 魔法工藝技能樹</p><p>#### 侵蝕的熱度</p><p>關鍵詞：【火】</p><p>專業：變化</p><p>威力值：4</p><p>價格：C+1000</p><p>動作：標準動作</p><p>能耗：3點魔力</p><p>成分：語言，姿勢</p><p>射程：無</p><p>範圍：自身</p><p>持續：一個場景</p><p>崇尚攻擊的炎/光法師，會在所有能造成負面效果的魔法中融入兇暴的高溫能量。</p><p>效果：持續時間內，你施展的所有造成傷害的法術，若成功造成傷害，則對目標額外再造成4點火焰嚴重傷害，同時目標的裝甲值或者天生防禦值下降威力值/點，不可疊加，持續智力值/輪。</p><p>增幅：若你擁有2點傳奇智力，則你在施展本法術時，可以額外花費2點魔力，此時，本法術的增益效果將不侷限於法術，而是改爲所有造成傷害的攻擊與法術。</p><p>增幅：你每擁有1點神祕學等級帶來的附加成功，則你可以額外花費1點魔力使本法術造成的傷害無視目標1點傷害減免或吸收，由你選擇。</p><p>#### 不竭的泉流</p><p>關鍵詞：【水】</p><p>專業：變化</p><p>威力值：4</p><p>價格：C+1000</p><p>動作：標準動作</p><p>能耗：3點魔力</p><p>成分：語言，姿勢</p><p>射程：無</p><p>範圍：自身</p><p>持續：一個場景</p><p>溫柔神祕的法師，會讓自己的每一束魔力都化作清澈的希望之露。</p><p>效果：你進行一個施法檢定，每有1點成功數，則你獲得1治療點數。</p><p>當你有治療點數時，你可以花費一個自由動作，對觸及範圍內的目標恢復傷勢。</p><p>衝擊傷害需要1治療點數，嚴重傷害需要3治療點數，惡性傷害需要9治療點數。你還可以使用治療點數恢復目標的不良狀態點數，每點不良狀態點數需要2點治療點數。</p><p>#### 穿空的魅影</p><p>關鍵詞：【風】</p><p>專業：變化</p><p>威力值：4</p><p>價格：C+1000</p><p>動作：標準動作</p><p>能耗：3點魔力</p><p>成分：語言，姿勢</p><p>射程：無</p><p>範圍：自身</p><p>持續：一個場景</p><p>自由奔放的法師，可以將脆弱的法術壓縮並輸送到遠方。</p><p>效果：持續時間內，使用有射程的法術時，可以令其射程加倍。</p><p>持續時間內，使用有範圍的法術時，可以令其範圍翻倍。</p><p>#### 凝重的山巒</p><p>關鍵詞：【地】</p><p>專業：變化</p><p>威力值：4</p><p>價格：C+1000</p><p>動作：標準動作</p><p>能耗：3點魔力</p><p>成分：語言，姿勢</p><p>射程：無</p><p>範圍：自身</p><p>持續：一個場景</p><p>沉穩踏實的法師，可以擷取法術的精粹成爲自己的力量。</p><p>效果：持續時間內，你每次施法都會獲得相當於威力值/4點可以疊加的臨時生命。</p></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a> <a href="#s2">技能</a></nav>
-<section id="s0" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">C</span>
 <span class="price">C+2000</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark pool">能量池：魔力</span><span class="mark tree">技能樹：魔法工藝技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="工匠" data-level="C">
+<div class="tb" id="f-1-0" data-trait="工匠" data-level="C">
 <div class="tb-name">工匠<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你現在可以製造魔幻本質物品，並能夠如同學習科技本質的手藝一般學習魔幻本質手藝（除了丹道和仙工）。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="工匠"></div>
 
 </div>
-<div class="tb" data-trait="快速成形" data-level="C">
+<div class="tb" id="f-1-1" data-trait="快速成形" data-level="C">
 <div class="tb-name">快速成形</div>
 <div class="tb-text"><p>僅僅通過一個整輪動作，你就可以完成一次任意物品的製造（如常滿足條件以及足夠的材料），但仍需正常進行延長檢定，同時額外並支付相當於物品製造DC+延長檢定輪數/點魔力。製造出的道具在本場景使用結束後，必須立即花費正常的時間重新制作，否則將不可避免的立即損毀。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="快速成形"></div>
 
 </div>
-<div class="tb" data-trait="施法" data-level="C">
+<div class="tb" id="f-1-2" data-trait="施法" data-level="C">
 <div class="tb-name">施法</div>
 <div class="tb-text"><p>你獲得C級的施法者等級，你可以學習和使用通用魔法。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="施法"></div>
@@ -162,25 +178,25 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-0" data-branch="">
 <h4>侵蝕的熱度<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>崇尚攻擊的炎/光法師，會在所有能造成負面效果的魔法中融入兇暴的高溫能量。</p><div class="effect"><p>持續時間內，你施展的所有造成傷害的法術，若成功造成傷害，則對目標額外再造成4點火焰嚴重傷害，同時目標的裝甲值或者天生防禦值下降威力值/點，不可疊加，持續智力值/輪。</p></div>
 <p class="snote">增幅：若你擁有2點傳奇智力，則你在施展本法術時，可以額外花費2點魔力，此時，本法術的增益效果將不侷限於法術，而是改爲所有造成傷害的攻擊與法術。 ／ 增幅：你每擁有1點神祕學等級帶來的附加成功，則你可以額外花費1點魔力使本法術造成的傷害無視目標1點傷害減免或吸收，由你選擇。；關鍵詞：【火】；專業：變化；威力值：4；成分：語言，姿勢</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-1" data-branch="">
 <h4>不竭的泉流<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>溫柔神祕的法師，會讓自己的每一束魔力都化作清澈的希望之露。</p><div class="effect"><p>你進行一個施法檢定，每有1點成功數，則你獲得1治療點數。 當你有治療點數時，你可以花費一個自由動作，對觸及範圍內的目標恢復傷勢。 衝擊傷害需要1治療點數，嚴重傷害需要3治療點數，惡性傷害需要9治療點數。你還可以使用治療點數恢復目標的不良狀態點數，每點不良狀態點數需要2點治療點數。</p></div>
 <p class="snote">關鍵詞：【水】；專業：變化；威力值：4；成分：語言，姿勢</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-2" data-branch="">
 <h4>穿空的魅影<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>自由奔放的法師，可以將脆弱的法術壓縮並輸送到遠方。</p><div class="effect"><p>持續時間內，使用有射程的法術時，可以令其射程加倍。 持續時間內，使用有範圍的法術時，可以令其範圍翻倍。</p></div>
 <p class="snote">關鍵詞：【風】；專業：變化；威力值：4；成分：語言，姿勢</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-2-3" data-branch="">
 <h4>凝重的山巒<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>3點魔力</span><span><b>射程</b>無</span><span><b>範圍</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>沉穩踏實的法師，可以擷取法術的精粹成爲自己的力量。</p><div class="effect"><p>持續時間內，你每次施法都會獲得相當於威力值/4點可以疊加的臨時生命。</p></div>

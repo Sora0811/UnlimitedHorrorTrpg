@@ -123,20 +123,36 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">血統</div>
 <h1>猴子人</h1>
 <div class="meta"><span><b>本質</b>魔幻本質</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-8551082779909668686" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" id="sec-1310415634371717907" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">D 級：猴子人</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +2 ，敏捷 +1 ，耐力 +2 ，感知 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="運動強化" data-level="D">
+<div class="tb" id="f-1-0" data-trait="運動強化" data-level="D">
 <div class="tb-name">運動強化<span class="rank">三特性</span></div>
 <div class="tb-text"><p>你的運動技能提升 1 級，最多到 4 。同時獲得“攀爬”“跳躍”“平衡感”專業。你在進行攀爬時，速度翻倍。跳躍時，提升一倍的距離。可以在狹窄的繩索上、光滑的冰面上、顫動的樹枝上正常行動，人物免疫困難地形。長出沒有用的尾巴。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="運動強化"></div>
@@ -151,7 +167,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +3 ，敏捷 +1 耐力 +3 感知 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="自然生靈" data-level="C">
+<div class="tb" id="f-1-1" data-trait="自然生靈" data-level="C">
 <div class="tb-name">自然生靈<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>人物現在肉搏攻擊可以造成嚴重傷害，獲得 3 點天生防禦。人物獲得靈敏嗅覺以及昏暗視覺。人物獲得強健背肌 1 級和 2 級專長。以及忍耐力 1 級和 2 級和 3 級專長。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="自然生靈"></div>
@@ -166,13 +182,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +4 ，敏捷 +2 ，耐力 +4 ，感知 +1</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="通臂" data-level="B">
+<div class="tb" id="f-1-2" data-trait="通臂" data-level="B">
 <div class="tb-name">通臂</div>
 <div class="tb-text"><p>你現在的觸及範圍擴展 5 倍。並且可以自由扭曲，伸展。強度不會降低，臉上出現濃重鬢角，身上也出現濃密胸毛，可以剃掉，但休息過後會長回。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="通臂"></div>
 
 </div>
-<div class="tb" data-trait="非凡體質" data-level="B">
+<div class="tb" id="f-1-3" data-trait="非凡體質" data-level="B">
 <div class="tb-name">非凡體質<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>人物免疫 B 級的毒素和疾病效果，人物免疫墜落傷害和多次攻擊減值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="非凡體質"></div>
@@ -187,19 +203,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +6 ，敏捷 +2 ，耐力 +6 ，感知 +2</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="強壯體魄" data-level="A">
+<div class="tb" id="f-1-4" data-trait="強壯體魄" data-level="A">
 <div class="tb-name">強壯體魄</div>
 <div class="tb-text"><p>你免疫環境對你造成的負面影響。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="強壯體魄"></div>
 
 </div>
-<div class="tb" data-trait="火眼金睛" data-level="A">
+<div class="tb" id="f-1-5" data-trait="火眼金睛" data-level="A">
 <div class="tb-name">火眼金睛</div>
 <div class="tb-text"><p>你獲得真實視覺。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="火眼金睛"></div>
 
 </div>
-<div class="tb" data-trait="鋼筋鐵骨" data-level="A">
+<div class="tb" id="f-1-6" data-trait="鋼筋鐵骨" data-level="A">
 <div class="tb-name">鋼筋鐵骨</div>
 <div class="tb-text"><p>自由動作開啓，花費 1 點意志力，你獲得相當於你生理系傳奇屬性之和的 DR/- 的傷害減免以及全能量抗力，持續 1 輪。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="鋼筋鐵骨"></div>
@@ -214,19 +230,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量 +8 ，敏捷 +7 ，耐力 +8 ，感知 +6</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="戰無不勝" data-level="S">
+<div class="tb" id="f-1-7" data-trait="戰無不勝" data-level="S">
 <div class="tb-name">戰無不勝</div>
 <div class="tb-text"><p>人物現在免疫即死，若一個效果或者一次攻擊可以直接殺死你，那麼你的惡性傷害全部填滿，但是並不會死去，同時進入石化狀態，然後在 1D10 X 100 年後你將會復活，若期間石頭被破壞，則你依然會死去。若你回到主神空間，解除石化的花費等同於 A 級的詛咒。（額外：該石化狀態屬於物品，可以放入空間袋中，石化之後你的硬度等於你力量 + 敏捷 + 耐力，生命值等於你生命值 X20 ）</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="戰無不勝"></div>
 
 </div>
-<div class="tb" data-trait="無所畏懼" data-level="S">
+<div class="tb" id="f-1-8" data-trait="無所畏懼" data-level="S">
 <div class="tb-name">無所畏懼</div>
 <div class="tb-text"><p>你免疫影響心靈的負面效果，這是一個 S 級能力。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="無所畏懼"></div>
 
 </div>
-<div class="tb" data-trait="毫毛變化" data-level="S">
+<div class="tb" id="f-1-9" data-trait="毫毛變化" data-level="S">
 <div class="tb-name">毫毛變化</div>
 <div class="tb-text"><p>你以一個移動動作消耗 7 點意志力拔下自己的毫毛，然後撒出去。在下一輪，它可以變成小猴子。小猴子的每個屬性和技能爲你對應屬性和技能的一半。體積 4 ，基礎速度與你基礎速度相同。與使用者存在心靈通訊，而非心靈鏈接，完全服從使用者指揮。你可以以一個迅捷動作抖動身體，將它們收回身上。</p><p>這些小猴子同時最多存在你的耐力值 / 個。最多可以可以與你相距你的決心值 *5 公里，最多存在你沉着值 *1 小時。結束後它就會自動變成毫毛飛回使用者身上。</p><p>你也可以拔下自己的毫毛，並設立一個關鍵字，當有人說出這個關鍵字時，毫毛就會變成小猴子。</p></div>
 <div class="tb-choice" data-choice-level="S" data-trait="毫毛變化"></div>

@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">稱號</div>
 <h1>拔刀師</h1>
@@ -131,7 +147,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </header>
 <nav class="toc"><a href="#s0">全頁特殊規則</a> <a href="#s1">主體等級</a> <a href="#s3">附屬</a> <a href="#s4">技能</a></nav>
 <section id="s0" class="block"><h2>全頁特殊規則</h2><div class="prose"><p>如無特殊說明，本稱號（包括技能樹）所提及的“武器”僅指細長且體積不大於人物自身體積 -2 點的曲刃劍（如武士刀、脅差、軍刀、馬刀、阿拉伯彎刀等，具體由 ST 裁定），不包括不符合該條件的武器在內，同時只有在持用符合該條件的武器時，本稱號下的特性與技能才能夠起效。</p></div></section>
-<section id="s1" id="sec-8771863195415339246" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s1" id="sec-7984879530037377417" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">D</span>
 <span class="lv-label">浪客</span>
@@ -139,19 +155,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 D 級拔刀師技能樹與專屬物品購買權</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="居合" data-level="D">
+<div class="tb" id="f-2-0" data-trait="居合" data-level="D">
 <div class="tb-name">居合<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>只有在你沒有持用、攜帶盾牌並且沒有身穿任何盔甲時本特性才能夠生效。</p><p>你能夠無須任何動作便拔出一把收於刀鞘內的武器，但這必須結合在一次近戰白刃攻擊中，若你這麼做，則你該次近戰白刃攻擊必須使用你拔出的武器進行攻擊，並且這次近戰白刃攻擊可以攀附其他招式或能力，這稱之爲一次“拔刀術攻擊”。注意，如果你沒有任何收於刀鞘內的武器，你將無法發動“拔刀術攻擊”。</p><p>你在“拔刀術攻擊”中獲得等同於你傳奇力量與傳奇敏捷取高的速度加值。當你掌握“拔刀術”後，你在“拔刀術檢定”上也可以獲得等額的速度加值。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="居合"></div>
 
 </div>
-<div class="tb" data-trait="縮地" data-level="D">
+<div class="tb" id="f-2-1" data-trait="縮地" data-level="D">
 <div class="tb-name">縮地<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每輪一次，在你進行一次“拔刀術攻擊”之前或之後，你可以花費 1 個自由動作移動最多不超過你白刃技能等級 *1 米。此外，你的基礎陸行速度增加 10 米。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="縮地"></div>
 
 </div>
-<div class="tb" data-trait="先發" data-level="D">
+<div class="tb" id="f-2-2" data-trait="先發" data-level="D">
 <div class="tb-name">先發</div>
 <div class="tb-text"><p>你的先攻增加 3 點。</p></div>
 <div class="tb-choice" data-choice-level="D" data-trait="先發"></div>
@@ -167,19 +183,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 C 級拔刀師技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="先發" data-level="C">
+<div class="tb" id="f-2-3" data-trait="先發" data-level="C">
 <div class="tb-name">先發</div>
 <div class="tb-text"><p>你的先攻增加 3 點。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="先發"></div>
 
 </div>
-<div class="tb" data-trait="洞明" data-level="C">
+<div class="tb" id="f-2-4" data-trait="洞明" data-level="C">
 <div class="tb-name">洞明<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>每次你進行先攻檢定後，你可以選擇自身敏感範圍內不超過你傳奇智力 +1 個目標，這無須動作，之後僅針對你選定的目標，你在近戰白刃攻擊檢定與防禦上分別獲得等同於你傳奇智力與傳奇感知之和的洞察加值，持續一個場景。每輪一次，你可以花費一個迅捷動作重新選定一次目標。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="洞明"></div>
 
 </div>
-<div class="tb" data-trait="殺意感知" data-level="C">
+<div class="tb" id="f-2-5" data-trait="殺意感知" data-level="C">
 <div class="tb-name">殺意感知</div>
 <div class="tb-text"><p>你獲得相當於你敏感範圍的盲感。</p></div>
 <div class="tb-choice" data-choice-level="C" data-trait="殺意感知"></div>
@@ -195,19 +211,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 B 級拔刀師技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="守勢" data-level="B">
+<div class="tb" id="f-2-6" data-trait="守勢" data-level="B">
 <div class="tb-name">守勢<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你能夠以一個自由動作將任意把武器收入刀鞘，當你將武器收入刀鞘時，你在防禦上獲得等同於你傳奇智力的附加成功以及等同於你白刃技能等級的閃避加值。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="守勢"></div>
 
 </div>
-<div class="tb" data-trait="氣合斬" data-level="B">
+<div class="tb" id="f-2-7" data-trait="氣合斬" data-level="B">
 <div class="tb-name">氣合斬</div>
 <div class="tb-text"><p>若你已掌握“拔刀術”，則你可以將“拔刀術檢定”的成功數計入“拔刀術攻擊”的傷害上限中。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="氣合斬"></div>
 
 </div>
-<div class="tb" data-trait="拔刀精通" data-level="B">
+<div class="tb" id="f-2-8" data-trait="拔刀精通" data-level="B">
 <div class="tb-name">拔刀精通</div>
 <div class="tb-text"><p>當你使用拔刀術攻擊時，忽略相當於你傳奇風度的傷害減免或者傷害吸收。</p></div>
 <div class="tb-choice" data-choice-level="B" data-trait="拔刀精通"></div>
@@ -223,19 +239,19 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark tree">技能樹：開啓 A 級拔刀師技能樹</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="連殺" data-level="A">
+<div class="tb" id="f-2-9" data-trait="連殺" data-level="A">
 <div class="tb-name">連殺<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>當你使用“拔刀術攻擊”擊殺敵方單位後，你可以立刻將該武器收入刀鞘並對你觸及範圍內的其他敵方單位進行一次“拔刀術攻擊”，該次攻擊無須動作，可無限次觸發。若你一次攻擊擊殺了多名敵人，也只能連擊一次。</p><p>你每用“拔刀術攻擊”殺死一名敵方單位，你便能在“拔刀術攻擊”中額外獲得 1 個附加成功，並使“拔刀術攻擊”的傷害上限提升 1 點，以此獲得的附加成功與傷害上限在切換場景後會自動清零。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="連殺"></div>
 
 </div>
-<div class="tb" data-trait="提升 - 氣合斬" data-level="A">
+<div class="tb" id="f-2-10" data-trait="提升 - 氣合斬" data-level="A">
 <div class="tb-name">提升 - 氣合斬</div>
 <div class="tb-text"><p>若你已掌握“拔刀術”，則你可以將“拔刀術檢定”的成功數計入“拔刀術攻擊”的傷害上限中。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="提升 - 氣合斬"></div>
 
 </div>
-<div class="tb" data-trait="不屈無畏" data-level="A">
+<div class="tb" id="f-2-11" data-trait="不屈無畏" data-level="A">
 <div class="tb-name">不屈無畏</div>
 <div class="tb-text"><p>你增加相當於你風度值的閃避防禦。</p></div>
 <div class="tb-choice" data-choice-level="A" data-trait="不屈無畏"></div>
@@ -246,33 +262,33 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s3" class="block"><h2>附屬</h2><div class="features">
-<article class="feature"><h3>刀鞘<span class="rank">裝備</span><span class="ref">p42–p51</span></h3><div class="ftext"><p>刀鞘</p><p>本質：科技本質</p><p>價格： 10 分</p><p>分類：裝置（刀鞘）</p><p>前提：擁有符合條件的武器</p><p>體積：見下</p><p>描述：對拔刀師來說，劍與鞘是不可分割的一個整體，如果劍是進攻的利器，那麼鞘便是防守的工具。</p><p>納刀：當購買刀鞘時，你必須選擇一把你擁有的白刃武器，選定後不可更改。刀鞘的體積等同於你選定的武器體積，並且僅能夠裝入一把你購買時選定的武器，若該武器或刀鞘體積發生變化，則武器將無法裝入刀鞘。刀鞘雖然是科技本質，但是可以在科技無效的影片中如常使用。</p><p>攻防一體：當你持用刀鞘時，你可以將刀鞘視作白刃武器來用其進行白刃格擋。</p></div></article>
+<article class="feature" id="a-3-0"><h3>刀鞘<span class="rank">裝備</span><span class="ref">p42–p51</span></h3><div class="ftext"><p>刀鞘</p><p>本質：科技本質</p><p>價格： 10 分</p><p>分類：裝置（刀鞘）</p><p>前提：擁有符合條件的武器</p><p>體積：見下</p><p>描述：對拔刀師來說，劍與鞘是不可分割的一個整體，如果劍是進攻的利器，那麼鞘便是防守的工具。</p><p>納刀：當購買刀鞘時，你必須選擇一把你擁有的白刃武器，選定後不可更改。刀鞘的體積等同於你選定的武器體積，並且僅能夠裝入一把你購買時選定的武器，若該武器或刀鞘體積發生變化，則武器將無法裝入刀鞘。刀鞘雖然是科技本質，但是可以在科技無效的影片中如常使用。</p><p>攻防一體：當你持用刀鞘時，你可以將刀鞘視作白刃武器來用其進行白刃格擋。</p></div></article>
 </div></section>
 <section id="s4" class="block"><h2>技能</h2>
 <div class="skill-branch" data-branch="">
 <div class="skill-lv">D</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-0" data-branch="">
 <h4>表裏一體<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>對拔刀師來說，劍與鞘是不可分割的一個整體，如果劍是進攻的利器，那麼鞘便是防守的工具。</p><div class="effect"><p>當你持用刀鞘進行格擋時，你可以在防禦上額外獲得等同於自身白刃技能的附加成功數 +1 點格擋加值。此外，刀鞘可以視作武器傷害等同於其自身體積 *1L 的短棍來使用。 當你使用刀鞘進行白刃格擋時，刀鞘視作擁有【格擋】特性。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-1" data-branch="">
 <h4>拔刀術<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>洞徹天地敵我之分，穩靜緩慢，氣息內斂歸元，拔刀之初寧靜似止水，及至刀尖離鞘，如疾風閃電，以無比的氣魄一擊斃敵。</p><div class="effect"><p>每次你進行先攻檢定時，你必須同時進行一次風度檢定，這被稱之爲一次“拔刀術檢定”。之後，你可以將“拔刀術檢定”的結果加在先攻結果上。 在進行“拔刀術攻擊”時，若你的先攻結果高於目標，你可以在“拔刀術攻擊”上獲得 1 個附加成功。若如此做，你在進行該次“拔刀術攻擊”後，需要在防禦上承受 3 點無名減值，持續 1 輪， 但即使你在一回合內多次進行“拔刀術攻擊”，你也只需在防禦上承受 3 點無名減值。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-2" data-branch="">
 <h4>拔刀術大成<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>拔刀術已臻化境，天人合一，所向披靡。</p><div class="effect"><p>你在“拔刀術攻擊”中獲得等同於你白刃技能上的附加成功數 +1DP 速度加值，該速度加值可與本稱號“居合”特性提供的速度加值疊加計算。 在進行“拔刀術攻擊”時，若你的先攻結果高於目標，你還可以將你“拔刀術檢定”的結果作爲速度加值加在你每一次“拔刀術攻擊”上。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-3" data-branch="">
 <h4>天翔龍閃<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>在拔刀的同時多跨出一步，帶動身體的旋轉，使出刀之力更爲驚人。 但是，在雙方短兵相接時，多跨一步是極其危險的行爲。</p><div class="effect"><p>你的先攻增加 2 點，同時在“拔刀術檢定”上再獲得 2 點招式加值。 現在在進行“拔刀術攻擊”時，即便你的先攻結果低於目標，你也可以將你“拔刀術檢定”的結果作爲速度加值加在你該次“拔刀術攻擊”上，若你這麼做，則你無法進行格擋，即使你已進行過格擋，你也無法在防禦上獲得由格擋帶來的格擋加值，持續 1 輪。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-4" data-branch="">
 <h4>不動如山<span class="price">D+500</span></h4>
 <div class="smeta"><span><b>動作</b>移動動作</span><span><b>消耗</b>1 點意志力</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>拔刀師可以通過調整呼吸、心跳以及戰意，來克服幾乎所有的困難。</p><div class="effect"><p>每場景一次，你可以選擇一種不良狀態點數，之後在持續時間內忽略最多等同於你決心值 *1 點該點數，若你已受到該不良狀態點數影響，則在本能力持續期間你可以如同沒有受到該點數影響一般，這意味着由該點數帶來的輕度、中度不良狀態和毀滅性後果可能會因此暫時被消除。</p></div>
@@ -280,28 +296,28 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">C</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-5" data-branch="">
 <h4>劍切<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>1 輪</span></div>
 <p>拔刀師可以以居合來架開對方的攻擊，同時發起迅猛的反擊。</p><div class="effect"><p>你只有在武器位於刀鞘中時才能施展本招式。你可以花費一個整輪動作進行白刃格擋，這會使你本輪在防禦上額外獲得等同於你“拔刀術檢定”成功數的附加成功。此外，在本招式持續期間，若有單位對你進行攻擊且沒有造成任何傷害，同時該單位又處於你觸及範圍內時，你能夠對其進行一次近戰白刃攻擊，這是一次“拔刀術攻擊”，該次攻擊不可攀附任何招式或能力，但會使對方陷入 C 級措手不及的效果，這次攻擊無須動作，但在該次攻擊結束後，本招式的持續時間會立刻結束。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-6" data-branch="">
 <h4>精巧閃避<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>無</p><div class="effect"><p>你現在進行全力防禦只需要 1 個移動動作。此外，你可以以反射動作進行移動，但該次移動的距離最多不能超過你基礎移動速度的一半。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-7" data-branch="">
 <h4>燕返<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>在拔刀的同時向天空斬去，那驕傲的長刀可以斬落飛起的燕子。</p><div class="effect"><p>被動效果：你在“拔刀術檢定”上再獲得 6 點招式加值。 本技能是“拔刀術攻擊”，本技能有兩種使用方法。 1. 你以標準動作進行一次近戰白刃攻擊，該次攻擊的觸及範圍增加等同於你風度值 *3 米。 2. 你以標準動作進行一次近戰白刃攻擊檢定，之後你對你觸及範圍內的所有敵人造成等同於你白刃技能等級的揮砍嚴重傷害，目標以反射豁免，但其需要在該次反射檢定中承受等同於你該次檢定成功數的無名減值。你在施展本招式時可以額外支付意志力，每支付 1 點意志力便能使該次攻擊觸及範圍增加 5 米與造成的傷害提升 2 點，你每次最多可投入的意志力上限等同於你的傳奇風度 +1 點。</p></div>
 <p class="snote">研發：支付 12XP 進行研發，之後你在“拔刀術檢定”上再獲得 2 點招式加值，同時你在施展本招式後可以無須動作立刻移動最多不超過你白刃技能等級 *1 米。</p>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-8" data-branch="">
 <h4>二刀流居合 - 羅生門<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>見效果</span><span><b>消耗</b>無</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>見效果</span><span><b>持續</b>立即</span></div>
 <p>吾處亂世之中，自當斬破塵世。</p><div class="effect"><p>你需要至少有兩把裝於刀鞘中的武器才能施展本招式。 你能夠花費一個移動動作和標準動作分別進行兩次“拔刀術攻擊”，但在這兩次“拔刀術攻擊”中不可攀附其他招式或能力。同時，你也無法將你“拔刀術檢定”的結果作爲速度加值加在這兩次“拔刀術攻擊”中，而是改爲在這兩次攻擊中分別獲得等額的【破甲】。 你在施展本招式時可以額外支付意志力，每支付 1 點意志力便能使這兩次“拔刀術攻擊”額外獲得 2 點【破甲】，你每次最多可投入的意志力上限等同於你的傳奇風度 +1 點。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-9" data-branch="">
 <h4>龍回閃<span class="price">C+1000</span></h4>
 <div class="smeta"><span><b>動作</b>被動</span></div>
 <p>離鞘的一擊並非居合師的唯一依靠，優秀的居合師可以以對方的兵器爲鞘來完成加速過程。</p><div class="effect"><p>你在“拔刀術檢定”上再獲得 4 點招式加值。 你用裏面有武器的刀鞘進行白刃格擋時，若有單位使用不具備【軟兵器】特性的武器針對你進行近戰攻擊，且該次近戰攻擊對你造成的傷害低於你的白刃技能等級時，若該單位同時處於你的觸及範圍內，你能夠花費一個反射動作以你用來進行白刃格擋的武器對目標進行一次近戰白刃攻擊，這是一次“拔刀術攻擊”。</p></div>
@@ -309,22 +325,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">B</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-10" data-branch="">
 <h4>勁力澎湃<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>自由動作</span><span><b>消耗</b>無</span><span><b>射程</b>無</span><span><b>範圍</b>無</span><span><b>目標</b>自身</span><span><b>持續</b>一個場景</span></div>
 <p>拔刀師可以集中他的能量和精神，從而爆發出更大的力量。</p><div class="effect"><p>每場景一次，你可以進行一次意志檢定，之後你的生理屬性獲得該次檢定成功數 /3 的增強加值，順序爲力量、敏捷、耐力。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-11" data-branch="">
 <h4>一刀流居合 - 獅子輓歌<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>1 點意志力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>所謂“最強的劍”，就是保護想保護的東西，斬斷想斬斷東西的力量。</p><div class="effect"><p>被動效果：你在“拔刀術檢定”上再獲得 8 點招式加值。 你以整輪動作進行一次“拔刀術攻擊”，你在該次攻擊中獲得等同於你傳奇決心 *1 個附加成功。同時，你在這次攻擊中能夠忽略等同於你“拔刀術檢定”成功數 *1 點的傷害減免與傷害吸收能力，同時若還有剩餘，則獲得剩餘點數的【破甲】。但這次“拔刀術攻擊”中不可攀附其他招式或能力。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-12" data-branch="">
 <h4>祕劍 - 燕歸來<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>3 點意志力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>與流傳下來的燕返不同，燕歸來是佐佐木本人使用的祕劍。 這是將高速劍技燕返發揮到極致，達成多重次元的摺疊，同時存在三刀的軌跡，封鎖目標的所有運動路線，絕對無法迴避的祕劍。</p><div class="effect"><p>被動效果：你在“拔刀術檢定”上再獲得 10 點招式加值。 你進行一次近戰白刃攻擊，該次攻擊的觸及範圍增加等同於你風度值 *3 米，並且你可以進行三次近戰白刃攻擊檢定並取其中一次結果作爲該次攻擊的成功數，這視爲一次攻擊。同時，本次攻擊無視目標的基礎防禦和閃避防禦。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-13" data-branch="">
 <h4>零閃<span class="price">B+2000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>你拔刀出鞘，對目標進行一次其無法反應的不可讀斬擊。</p><div class="effect"><p>被動效果：你在“拔刀術檢定”上再獲得 12 點招式加值。 你進行一次近戰白刃攻擊，該次攻擊獲得 12 點【高速優勢】。同時，你需要進行一次風度 + 白刃檢定，在這次檢定中你獲得等同於你“拔刀術檢定”成功數的速度加值，之後目標以一次敏捷 + 沉着檢定進行對抗，若目標對抗失敗則針對該次攻擊，其會陷入 A 級措手不及的效果中。</p></div>
@@ -332,22 +348,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </div>
 <div class="skill-lv">A</div>
 <div class="skills">
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-14" data-branch="">
 <h4>零閃編隊<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>整輪動作</span><span><b>消耗</b>無</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>見效果</span><span><b>持續</b>立即</span></div>
 <p>無</p><div class="effect"><p>被動效果：你在“拔刀術檢定”上再獲得 20 點招式加值。 你能夠以一個整輪動作進行最多等同於你白刃技能上的附加成功數 *2 次“零閃”，這視作你將拔出武器的動作同時結合在這幾次攻擊中。你在每次“零閃”中分別獲得等同於總攻擊次數 *2DP 招式加值，但你每次攻擊都必須選擇不同的目標，並且你只需和目標中敏捷 + 沉着值最高者進行對抗，只要你勝出即可使所有目標針對該次攻擊陷入措手不及狀態（若你在這次對抗中失敗，則你可以與目標中敏捷 + 沉着值次高者進行該對抗，若你勝出則會使次高者及其以下的目標陷入措手不及，以此類推）。 特殊的，若你只攻擊了一個目標，則該目標會視作已先被攻擊過等同於你白刃技能上的附加成功數 *2 次，同時你在該次“零閃”中額外獲得等額的【破甲】【高速優勢】與附加成功數。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-15" data-branch="">
 <h4>祕奧義・燕歸來・四方切<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>5 點意志力</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>在佐佐木小次郎死後，雖然記載中沒有傳人，但燕返這一招確實的流傳了下來，由後人所完善，克服奧義中無法擊穿的嚴密防禦而完成的燕歸來的最終形態。在奧義的三刀完成之後，充分利用三次能使多重次元摺疊的出刀速度，將三刀的收刀點集於一處後在這速度的幫助下做出最後的突刺。</p><div class="effect"><p>被動效果：你的白刃技能提升 1 級，最高提升至 13 級。 你必須在上一輪或本輪曾施展過“祕劍 - 燕歸來”才能施展本招式。 你進行一次近戰白刃攻擊，本次攻擊無視目標的基礎防禦和閃避防禦，同時你在這次攻擊中獲得總和不超過你上一次“祕劍 - 燕歸來”所造成的傷害值的【破甲】與【破魔】，具體由你自己分配；此外，你在該次攻擊中還會額外獲得等額的速度加值，並總計忽略目標等額的傷害減免與傷害吸收能力。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-16" data-branch="">
 <h4>一閃<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>標準動作</span><span><b>消耗</b>無</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>將全身的精氣神灌注在刀上，以電光火石的一擊瞬間斬殺敵人，此即爲居合之奧義――一閃。</p><div class="effect"><p>每場景一次，你以標準動作進行一次近戰白刃攻擊，目標必須依次進行一次 DC 等同於你“拔刀術檢定”成功數的強韌檢定、反射檢定與意志檢定。若目標強韌檢定未通過，則你該次攻擊造成的傷害提升 1 級；若目標反射檢定爲通過，則該次攻擊視作一次 S 級接觸攻擊；若目標意志檢定未通過，則目標僅針對該次攻擊會陷入 S 級措手不及的效果中。 此外，若目標在這三次檢定中至少有兩次未通過 DC ，則你本次攻擊還會獲得等同於你“拔刀術檢定”成功數的附加成功。</p></div>
 </article>
-<article class="skill" data-branch="">
+<article class="skill" id="k-4-17" data-branch="">
 <h4>肉斬骨斷<span class="price">A+4000</span></h4>
 <div class="smeta"><span><b>動作</b>見效果</span><span><b>消耗</b>無</span><span><b>射程</b>接觸</span><span><b>範圍</b>無</span><span><b>目標</b>一個目標</span><span><b>持續</b>立即</span></div>
 <p>放棄自己所有防禦，以自己的血肉爲枷鎖還以一閃。</p><div class="effect"><p>每場景一次，當你受到近戰攻擊時，若目標位於你的觸及範圍內，你能夠無需動作直接發動本招式，之後僅針對該次攻擊你視作失去所有防禦，對方該次攻擊結算完畢後，你可以立刻對其進行一次近戰白刃攻擊，你該次攻擊無視目標所有防禦，並且造成的傷害提升 1 級。</p></div>

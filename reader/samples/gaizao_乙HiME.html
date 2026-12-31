@@ -123,6 +123,22 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 .options-board{background:linear-gradient(180deg,rgba(184,134,43,.10),rgba(255,253,247,.6));border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 20px;margin-top:26px}
 .options-board h2{border-bottom:none;margin-bottom:6px;padding-bottom:0}
 .tb-choice:empty{display:none}
+.items{display:flex;flex-direction:column;gap:14px}
+.item-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 20px;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.item-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.item-head h3{margin:0;font-size:1.14rem;letter-spacing:.02em}
+.ibadge{display:inline-block;font-size:.74rem;border:1px solid #cfdde3;background:#edf2f4;color:var(--blue);border-radius:3px;padding:0 7px;vertical-align:1px}
+.ibadge.ib-ess{border-color:#dcb2a8;background:#fbeeea;color:var(--accent)}
+.ibadge.ib-lv{border-color:#e8d3a9;background:#fbf1df;color:var(--accent);font-weight:700}
+.isize{font-size:.82rem;color:var(--muted)}
+.imeta{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:.86rem;color:var(--muted);margin:6px 0 2px}
+.imeta b{color:var(--ink);font-weight:600;margin-right:5px}
+.itext{margin-top:4px}
+.itext p{margin:.35em 0;font-size:.95rem}
+.iabs{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+.iabil b{font-size:.98rem;letter-spacing:.01em}
+.iabil div{font-size:.93rem}
+.iabil p{margin:.25em 0}
 </style></head><body><main>
 <header><div class="kicker">改造</div>
 <h1>乙HiME</h1>
@@ -130,7 +146,7 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="summary"><p>『乙Type Highly-advanced Materialising Equipment』（乙式高次物質化能力）</p><p>從久遠的過去開始，每三百年就會有一羣少女，繼承來自媛星的力量，如果她們不彼此爭鬥選出最強的一人，世界就會被媛星和無依者（ORPHAN）所毀滅。</p><p>被選中少女們可以藉由對自己最重要的人的思念，發動被稱爲高次物質化的能力，使用心之子，而這個能力的代價就是將心之子與最重要的人的生命聯繫在一起。若心之子被殺死，HiME最重要的人將會失去其生命。</p><p>少女們爭鬥的標準就是殺死對方的子獸，這是一場註定的悲劇，直到某一天，某一位將媛星粉碎。</p><p>少女們的力量爲世人所知，爲世人所垂涎。</p><p>媛星的碎片灑落大地，將其作爲武力的研究進行着。</p><p>其成果便是這種以媛星碎片所製成的寶石，學名Princess(&#x27;P&#x27;erdect &#x27;R&#x27;ealization of &#x27;In&#x27;dependent Ac&#x27;ceess&#x27;獨立交感型完全具現化工具)，通稱GEM（Generable Enigmatic Matrix媛星能量發生器，簡稱貴石）</p><p>只要通過一定的改造，任何女性都可以使用GEM來獲得HIME的部分力量。</p><p>這些經過改造的女性就被稱爲乙HiME</p><p>雖然無法像HIME那樣完全具現心之子的力量而只能具現某種元素具（element），但相應的也不需要失去自己最重要的人，只需要一名自願的契約者，契約者並不會受什麼實質性的傷害，但是會在乙HIME死亡時一同死亡。</p><p>一般而言，影片世界並不存在人工媛星的制約，所以乙HIME的能力並不會需要認證才能使用，隨時可以主動啓動。</p><p>此改造所需要的納米改造機械，以及兩種標準的GEM（活躍之珊瑚?聖潔之珍珠）均屬於科技本質，但更高品質的GEM都無法以科技手段再現而屬於特異本質。</p><p>屬於科技本質的GEM在科技無效的影片中無法啓動，納米改造機械所帶來的效果本質取決於所使用的GEM。</p><p>GEM可以製成耳環，戒指，項鍊等裝飾品，GEM並不會佔用裝備位。</p></div>
 </header>
 <nav class="toc"><a href="#s0">一次性</a> <a href="#s2">專屬裝備</a></nav>
-<section id="s0" id="sec-3179637679265827564" class="block"><h2>一次性</h2><div class="levels">
+<section id="s0" id="sec-5773838565387313804" class="block"><h2>一次性</h2><div class="levels">
 <article class="level-card" data-branch="">
 <div class="lv-head"><span class="lv-badge">一次性</span>
 <span class="lv-label">納米改造機械</span>
@@ -138,13 +154,13 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
 <div class="marks"><span class="mark attr">屬性：力量+3 敏捷+3</span></div>
 <div class="trait-blocks">
-<div class="tb" data-trait="標準GEM活躍之珊瑚" data-level="一次性">
+<div class="tb" id="f-1-0" data-trait="標準GEM活躍之珊瑚" data-level="一次性">
 <div class="tb-name">標準GEM活躍之珊瑚<span class="rank">雙特性</span></div>
 <div class="tb-text"><p>你獲得一件特異本質的輕甲，你可以額外花費支線和獎勵對其進行強化，視爲本改造的上級強化。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="標準GEM活躍之珊瑚"></div>
 
 </div>
-<div class="tb" data-trait="加值轉換" data-level="一次性">
+<div class="tb" id="f-1-1" data-trait="加值轉換" data-level="一次性">
 <div class="tb-name">加值轉換</div>
 <div class="tb-text"><p>本改造提供的屬性加值爲器械加值。</p></div>
 <div class="tb-choice" data-choice-level="一次性" data-trait="加值轉換"></div>
@@ -155,10 +171,10 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 </article>
 </div></section>
 <section id="s2" class="block"><h2>專屬裝備</h2><div class="features">
-<article class="feature"><h3>標準GEM-活躍之珊瑚<span class="rank">GEM（輕裝甲）</span></h3><div class="ftext"><p>標準GEM-活躍之珊瑚</p><p>本質：特異本質</p><p>分類：輕裝甲</p><p>描述：阿爾德羅貝學院珊瑚級預科生所使用的標準GEM，是一件棕紅色學院制服樣式的舞鬥服，以及一根可以伸縮的長棍式舞鬥具。</p><p>盔甲基本屬性：盔甲防禦6/6</p><p>盔甲特殊屬性：【防彈】</p><p>召喚戰鬥：改造者以一個移動動作喊出“matereallize(物質具現化)”才能穿戴本盔甲，化爲原狀是一個自由動作，持續時間爲決心*1輪</p><p>快速飛行：以一個自由動作支付1點意志，你可以獲得相當於你陸地移動速度的飛行速度，機動性爲普通，持續1分鐘。</p><p>環境適應：高次物質化可以爲你提供一定程度的常識性遮斷，這使使擁有者無視溫度帶來的環境影響，也能提供高次循環，使人物無須呼吸。</p><p>舞鬥具：這種舞鬥具使用長棍的基礎數據，並可以以一個自由動作縮短成體積1的短棍，無論處於何種形態，使用本武器進行攻擊時，攻擊檢定獲得2DP增強加值，並且增加2點破甲，同時加骰提升一級，並且該武器獲得【格擋】特性。</p></div></article>
-<article class="feature"><h3>標準GEM-聖潔之珍珠<span class="rank">GEM（輕裝甲）</span></h3><div class="ftext"><p>標準GEM-聖潔之珍珠</p><p>價格；CC+1500</p><p>本質：特異本質</p><p>分類：輕裝甲</p><p>描述：阿爾德羅貝學院珊瑚級預科生所使用的標準GEM，是一件銀白色學院制服樣式的舞鬥服，和一根可以伸縮的長棍式舞鬥具。</p><p>盔甲基本屬性：盔甲防禦9/9</p><p>盔甲特殊屬性：【防彈】【防能量武器】【三防】</p><p>召喚戰鬥：改造者以一個移動動作喊出“matereallize(物質具現化)”才能穿戴本盔甲，化爲原狀是一個自由動作，持續時間爲決心*1輪</p><p>生理增強：穿戴者的力量和敏捷分別獲得2點器械加值，該加值可以與納米改造機械的加值相疊加。</p><p>快速飛行：你獲得相當於你陸地移動速度的飛行速度，機動性爲良好。</p><p>舞鬥具：這種舞鬥具使用長棍的基礎數據，並可以以一個自由動作縮短成體積1的短棍，無論處於何種形態，使用本武器進行攻擊時，武器傷害提升3點，攻擊檢定改爲獲得6DP增強加值，並且增加4點破甲，同時加骰提升一級，並且該武器獲得【格擋】【眩暈】特性。</p><p>替換：購買標準GEM-聖潔之珍珠自動失去標準GEM-活躍之珊瑚。</p></div></article>
-<article class="feature"><h3>五柱級GEM-炎綬之紅玉『FIRE STIRRING RUBY』<span class="rank">GEM（輕裝甲）</span></h3><div class="ftext"><p>五柱級GEM-炎綬之紅玉『FIRE STIRRING RUBY』 BB+4000</p><p>本質：特異本質</p><p>分類：輕裝甲</p><p>描述：五柱級GEM具現出的不再是制式的舞鬥服，而被稱爲防護服，所使用的也被稱爲元素具（element），每種GEM都有各自獨特的防護服和元素具可以使用，多半畢業生所使用的，代表所屬國的GEM都屬於這個等級。</p><p>盔甲基本屬性：盔甲防禦15/15</p><p>盔甲特殊屬性：【防彈】【防能量武器】【三防】</p><p>召喚戰鬥：改造者以一個移動動作喊出“matereallize(物質具現化)”才能穿戴本盔甲，化爲原狀是一個自由動作，持續時間決心*1輪</p><p>生理增強：穿戴者的力量和敏捷分別獲得5點器械加值，該加值可以與納米改造機械的加值相疊加。</p><p>快速飛行：你獲得相當於你陸地移動速度的飛行速度，機動性爲完美。</p><p>力場護具：本盔甲防禦可以在受到攻擊時自動變爲力場防禦，這視爲哪種情況對你更有利。</p><p>元素具：炎綬之紅玉所提供的元素具是首輪，雙手的手鐲，雙腳的腳環，這些裝飾品並不佔據裝備位，並可以以一個自由動作化爲飛盤大小的風火輪。</p><p>替換：購買五柱級GEM-炎綬之紅玉『FIRE STIRRING RUBY』自動失去標準GEM聖潔之珍珠。</p></div></article>
-<article class="feature"><h3>風火輪<span class="rank">元素具</span></h3><div class="ftext"><p>風火輪</p><p>本質：特異本質</p><p>分類：暗器（飛盤）</p><p>武器基本屬性：武器傷害12L，破甲 10 ， 破魔8， 【8加骰】</p><p>武器特殊屬性：【魔法】【能量武器】【回力】</p><p>投擲武器：使用這些武器進行遠程投擲攻擊時獲得 12 DP增強加值。</p><p>火焰之輪：本武器造成的傷害爲火焰嚴重傷害。</p><p>風火： 攻擊時，若對方的 基礎防禦 ， 閃避防禦 被減少到0，則每剩餘一點 高速，則獲得1DP器械加值</p></div></article>
+<article class="feature" id="a-2-0"><h3>標準GEM-活躍之珊瑚<span class="rank">GEM（輕裝甲）</span></h3><div class="ftext"><p>標準GEM-活躍之珊瑚</p><p>本質：特異本質</p><p>分類：輕裝甲</p><p>描述：阿爾德羅貝學院珊瑚級預科生所使用的標準GEM，是一件棕紅色學院制服樣式的舞鬥服，以及一根可以伸縮的長棍式舞鬥具。</p><p>盔甲基本屬性：盔甲防禦6/6</p><p>盔甲特殊屬性：【防彈】</p><p>召喚戰鬥：改造者以一個移動動作喊出“matereallize(物質具現化)”才能穿戴本盔甲，化爲原狀是一個自由動作，持續時間爲決心*1輪</p><p>快速飛行：以一個自由動作支付1點意志，你可以獲得相當於你陸地移動速度的飛行速度，機動性爲普通，持續1分鐘。</p><p>環境適應：高次物質化可以爲你提供一定程度的常識性遮斷，這使使擁有者無視溫度帶來的環境影響，也能提供高次循環，使人物無須呼吸。</p><p>舞鬥具：這種舞鬥具使用長棍的基礎數據，並可以以一個自由動作縮短成體積1的短棍，無論處於何種形態，使用本武器進行攻擊時，攻擊檢定獲得2DP增強加值，並且增加2點破甲，同時加骰提升一級，並且該武器獲得【格擋】特性。</p></div></article>
+<article class="feature" id="a-2-1"><h3>標準GEM-聖潔之珍珠<span class="rank">GEM（輕裝甲）</span></h3><div class="ftext"><p>標準GEM-聖潔之珍珠</p><p>價格；CC+1500</p><p>本質：特異本質</p><p>分類：輕裝甲</p><p>描述：阿爾德羅貝學院珊瑚級預科生所使用的標準GEM，是一件銀白色學院制服樣式的舞鬥服，和一根可以伸縮的長棍式舞鬥具。</p><p>盔甲基本屬性：盔甲防禦9/9</p><p>盔甲特殊屬性：【防彈】【防能量武器】【三防】</p><p>召喚戰鬥：改造者以一個移動動作喊出“matereallize(物質具現化)”才能穿戴本盔甲，化爲原狀是一個自由動作，持續時間爲決心*1輪</p><p>生理增強：穿戴者的力量和敏捷分別獲得2點器械加值，該加值可以與納米改造機械的加值相疊加。</p><p>快速飛行：你獲得相當於你陸地移動速度的飛行速度，機動性爲良好。</p><p>舞鬥具：這種舞鬥具使用長棍的基礎數據，並可以以一個自由動作縮短成體積1的短棍，無論處於何種形態，使用本武器進行攻擊時，武器傷害提升3點，攻擊檢定改爲獲得6DP增強加值，並且增加4點破甲，同時加骰提升一級，並且該武器獲得【格擋】【眩暈】特性。</p><p>替換：購買標準GEM-聖潔之珍珠自動失去標準GEM-活躍之珊瑚。</p></div></article>
+<article class="feature" id="a-2-2"><h3>五柱級GEM-炎綬之紅玉『FIRE STIRRING RUBY』<span class="rank">GEM（輕裝甲）</span></h3><div class="ftext"><p>五柱級GEM-炎綬之紅玉『FIRE STIRRING RUBY』 BB+4000</p><p>本質：特異本質</p><p>分類：輕裝甲</p><p>描述：五柱級GEM具現出的不再是制式的舞鬥服，而被稱爲防護服，所使用的也被稱爲元素具（element），每種GEM都有各自獨特的防護服和元素具可以使用，多半畢業生所使用的，代表所屬國的GEM都屬於這個等級。</p><p>盔甲基本屬性：盔甲防禦15/15</p><p>盔甲特殊屬性：【防彈】【防能量武器】【三防】</p><p>召喚戰鬥：改造者以一個移動動作喊出“matereallize(物質具現化)”才能穿戴本盔甲，化爲原狀是一個自由動作，持續時間決心*1輪</p><p>生理增強：穿戴者的力量和敏捷分別獲得5點器械加值，該加值可以與納米改造機械的加值相疊加。</p><p>快速飛行：你獲得相當於你陸地移動速度的飛行速度，機動性爲完美。</p><p>力場護具：本盔甲防禦可以在受到攻擊時自動變爲力場防禦，這視爲哪種情況對你更有利。</p><p>元素具：炎綬之紅玉所提供的元素具是首輪，雙手的手鐲，雙腳的腳環，這些裝飾品並不佔據裝備位，並可以以一個自由動作化爲飛盤大小的風火輪。</p><p>替換：購買五柱級GEM-炎綬之紅玉『FIRE STIRRING RUBY』自動失去標準GEM聖潔之珍珠。</p></div></article>
+<article class="feature" id="a-2-3"><h3>風火輪<span class="rank">元素具</span></h3><div class="ftext"><p>風火輪</p><p>本質：特異本質</p><p>分類：暗器（飛盤）</p><p>武器基本屬性：武器傷害12L，破甲 10 ， 破魔8， 【8加骰】</p><p>武器特殊屬性：【魔法】【能量武器】【回力】</p><p>投擲武器：使用這些武器進行遠程投擲攻擊時獲得 12 DP增強加值。</p><p>火焰之輪：本武器造成的傷害爲火焰嚴重傷害。</p><p>風火： 攻擊時，若對方的 基礎防禦 ， 閃避防禦 被減少到0，則每剩餘一點 高速，則獲得1DP器械加值</p></div></article>
 </div></section>
 <footer><span>來源：資源/改造/特異本質改造/乙HiME</span><span>UHTRPG 資源資料 v1</span></footer>
 </main><div id="toast" class="toast"></div>
