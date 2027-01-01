@@ -3,35 +3,56 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Unlimited Horror TRPG 2.34</title>
+  <title>Unlimited Horror TRPG 2.34 — 入口</title>
   <style>
     :root { --fg:#222; --muted:#6b6b6b; --line:#e4e4e4; --accent:#8a5a2b; --bg:#faf9f7; }
     * { box-sizing: border-box; }
     body { margin:0; background:var(--bg); color:var(--fg);
            font:16px/1.8 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif; }
-    .wrap { max-width:820px; margin:0 auto; padding:56px 20px 72px; }
+    .wrap { max-width:860px; margin:0 auto; padding:56px 20px 72px; }
     h1 { font-size:28px; margin:0 0 6px; letter-spacing:.02em; }
-    .sub { color:var(--muted); font-size:14px; margin-bottom:34px; }
+    .sub { color:var(--muted); font-size:14px; margin-bottom:30px; }
+    h2 { font-size:15px; letter-spacing:.08em; color:var(--accent); margin:34px 0 10px; font-weight:700; }
     .cards { display:grid; gap:14px; }
-    a.card { display:block; padding:18px 20px; background:#fff; border:1px solid var(--line);
+    a.card { display:block; padding:16px 20px; background:#fff; border:1px solid var(--line);
              border-radius:10px; text-decoration:none; color:inherit; transition:.15s; }
     a.card:hover { border-color:var(--accent); transform:translateY(-1px); box-shadow:0 4px 14px rgba(0,0,0,.05); }
     a.card b { display:block; font-size:17px; margin-bottom:4px; color:var(--accent); }
     a.card span { font-size:14px; color:var(--muted); }
+    .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:18px 0 4px; }
+    .stat { background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+    .stat b { display:block; font-size:21px; color:var(--accent); line-height:1.3; }
+    .stat span { display:block; font-size:12px; color:var(--muted); }
     .meta { margin-top:34px; font-size:13px; color:var(--muted); }
     .meta code { background:#f1efeb; padding:1px 5px; border-radius:3px; }
-    @media (max-width:600px) { .wrap { padding:36px 14px 56px; } h1 { font-size:23px; } }
+    @media (max-width:640px) { .wrap { padding:36px 14px 56px; } h1 { font-size:23px; } .stats { grid-template-columns:repeat(2,1fr); } }
   </style>
 </head>
 <body>
   <div class="wrap">
     <h1>無限恐怖 TRPG 2.34</h1>
-    <p class="sub">Unlimited Horror TRPG ／ 規則書與資源書</p>
+    <p class="sub">Unlimited Horror TRPG ／ 規則書與資源書 — 資料層、樣張、搜尋與報告入口（2027-01-01）</p>
 
+    <div class="stats">
+      <div class="stat"><b>1,158</b><span>資源 JSON／11 型式</span></div>
+      <div class="stat"><b>18,470</b><span>搜尋卡（17,440 有錨點）</span></div>
+      <div class="stat"><b>1,158</b><span>玩家向樣張</span></div>
+      <div class="stat"><b>98.4%</b><span>欄位與原文相符</span></div>
+    </div>
+
+    <h2>閱讀與搜尋</h2>
     <div class="cards">
-      <a class="card" href="reader/index.html?page=guide/">
-        <b>新版整理版（資源書 1,019 頁）</b>
-        <span>以 2.34 原文為內容基準整理；附目錄、頁內目錄與閱讀提示（搜尋為實驗功能）。</span>
+      <a class="card" href="reader/index.html">
+        <b>閱讀器＋搜尋</b>
+        <span>繁簡查詢、多詞 AND、等級／價格／內文可搜。直接帶查詢：<code>reader/index.html?q=D級 血統</code>。舊頁 1,083 頁＋新樣張對照。</span>
+      </a>
+      <a class="card" href="reader/samples/index.html">
+        <b>資源樣張首頁</b>
+        <span>1,132 張卡（血統 216、改造 178、稱號 168、瞳術 30、修真 17、魔導書 20、技藝 209、物品 103、能量池 61、專長 130）＋子資源 26。單頁可分享、內嵌整份 JSON。</span>
+      </a>
+      <a class="card" href="reader/samples/items_overview.html">
+        <b>物品總覽</b>
+        <span>103 頁、1,773 件物品；原文目錄／依等級／依類型三視圖＋搜尋。</span>
       </a>
       <a class="card" href="reader/guide/index.html">
         <b>規則閱讀指南</b>
@@ -39,12 +60,42 @@
       </a>
       <a class="card" href="Resource/index.html">
         <b>原文規則書（未整理）</b>
-        <span>CHM 原始轉換版，規則區與資源區原樣；供對照與引用。</span>
+        <span>CHM 原始轉換版；供對照與引用。</span>
+      </a>
+    </div>
+
+    <h2>資料、報告與文件（GitHub）</h2>
+    <div class="cards">
+      <a class="card" href="https://github.com/Sora0811/UnlimitedHorrorTrpg/blob/main/work/rules-research/IMPLEMENTATION-REPORT-2027-01-01.md">
+        <b>施作總報告（2027-01-01）</b>
+        <span>做了什麼、成果數字、施工流程、驗證、殘留待辦、使用與抽取方式。</span>
+      </a>
+      <a class="card" href="https://github.com/Sora0811/UnlimitedHorrorTrpg/blob/main/work/rules-research/SITE-AUDIT-2027-01-01.md">
+        <b>整體檢查報告（2027-01-01）</b>
+        <span>資料／索引／錨點／樣張／連結／搜尋／線上一致性——全 PASS；殘留內容問題清單。</span>
+      </a>
+      <a class="card" href="https://github.com/Sora0811/UnlimitedHorrorTrpg/blob/main/data/SCHEMA.md">
+        <b>JSON 格式規格（uhtrpg-resource/1）</b>
+        <span>頂層欄位、sections 九種、priceDefault／effectivePrice／priceSource、索引 uid／anchor 規則。</span>
+      </a>
+      <a class="card" href="https://github.com/Sora0811/UnlimitedHorrorTrpg/blob/main/DOCS-MAP.md">
+        <b>文件地圖（DOCS-MAP）</b>
+        <span>現行文件／歷史文件／工具清單。</span>
+      </a>
+      <a class="card" href="https://github.com/Sora0811/UnlimitedHorrorTrpg/blob/main/work/rules-research/OPEN-ISSUES-2026-12-27.md">
+        <b>既有問題清單</b>
+        <span>待拍板、顯示政策、資料債、流程債。</span>
+      </a>
+      <a class="card" href="https://github.com/Sora0811/UnlimitedHorrorTrpg">
+        <b>GitHub Repo</b>
+        <span>全部 JSON、build 腳本、文件與報告。</span>
       </a>
     </div>
 
     <p class="meta">
-      資料基準：資源 1,019 頁／頁內條目 4,806／表格 13 張 125 列／驗收版本 <code>5b50d07</code>、<code>aa0b09a</code>。
+      資料基準：2.34 資源書（<code>Resource/</code>）。最近更新：2027-01-01（commit <code>54d3a7dd</code>）。<br>
+      資源 JSON 驗證 0 bad；樣張內嵌 JSON 1,158/1,158 一致；線上關鍵檔 17/17 sha256 相等；搜尋 <code>D級 血統</code> → 495（血統 174）。<br>
+      完整數據與重跑指令見 <a href="https://github.com/Sora0811/UnlimitedHorrorTrpg/blob/main/work/rules-research/IMPLEMENTATION-REPORT-2027-01-01.md">施作總報告</a>。
     </p>
   </div>
 </body>
