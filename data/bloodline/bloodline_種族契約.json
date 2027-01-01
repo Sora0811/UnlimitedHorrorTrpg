@@ -30,7 +30,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "2",
-     "components": "無"
+     "components": "無",
+     "uid": "bloodline_種族契約#k0001"
     },
     {
      "name": "元素之袍",
@@ -49,7 +50,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "4",
-     "components": "姿勢，材料"
+     "components": "姿勢，材料",
+     "uid": "bloodline_種族契約#k0002"
     },
     {
      "name": "元素之心",
@@ -68,7 +70,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "6",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_種族契約#k0003"
     },
     {
      "name": "元素掌控",
@@ -87,7 +90,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "10",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_種族契約#k0004"
     },
     {
      "name": "元素聖者",
@@ -106,7 +110,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "16",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_種族契約#k0005"
     }
    ]
   },
@@ -131,7 +136,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "2",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_種族契約#k0006"
     },
     {
      "name": "虛無回憶的箴言",
@@ -150,7 +156,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "4",
-     "components": "語言"
+     "components": "語言",
+     "uid": "bloodline_種族契約#k0007"
     },
     {
      "name": "外交保護的威儀",
@@ -169,7 +176,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "6",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_種族契約#k0008"
     },
     {
      "name": "阿卡迪亞的歌聲",
@@ -188,7 +196,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "10",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_種族契約#k0009"
     },
     {
      "name": "驚悚駭人的美貌",
@@ -207,7 +216,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "16",
-     "components": "無"
+     "components": "無",
+     "uid": "bloodline_種族契約#k0010"
     }
    ]
   },
@@ -232,7 +242,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "2",
-     "components": "無"
+     "components": "無",
+     "uid": "bloodline_種族契約#k0011"
     },
     {
      "name": "撕裂之手",
@@ -251,7 +262,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "4",
-     "components": "無"
+     "components": "無",
+     "uid": "bloodline_種族契約#k0012"
     },
     {
      "name": "塑造大地",
@@ -270,7 +282,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "6",
-     "components": "語言"
+     "components": "語言",
+     "uid": "bloodline_種族契約#k0013"
     },
     {
      "name": "蠻勇無雙",
@@ -289,7 +302,8 @@
      "prerequisite": "在使用此契約的同時，人物必須要誇耀自己的某項身體屬性。",
      "produces": null,
      "power": "10",
-     "components": "語言"
+     "components": "語言",
+     "uid": "bloodline_種族契約#k0014"
     },
     {
      "name": "復仇狂怒",
@@ -308,7 +322,8 @@
      "prerequisite": "人物所愛的人被殺、承受惡性傷害、受到威脅或者被嚴重侮辱，人物爲復仇或拯救所愛之人而作戰。",
      "produces": null,
      "power": "16",
-     "components": "語言"
+     "components": "語言",
+     "uid": "bloodline_種族契約#k0015"
     }
    ]
   }

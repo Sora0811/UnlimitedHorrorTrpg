@@ -36,7 +36,8 @@
      "attributes": "智力+2，感知+2",
      "priceDefault": "D+600",
      "effectivePrice": "D+600",
-     "priceSource": "規則預設"
+     "priceSource": "規則預設",
+     "uid": "bloodline_紅魔族#l0001"
     },
     {
      "level": "C",
@@ -61,7 +62,8 @@
      "attributes": "智力+3，感知+3",
      "priceDefault": "C+1200",
      "effectivePrice": "C+1200",
-     "priceSource": "規則預設"
+     "priceSource": "規則預設",
+     "uid": "bloodline_紅魔族#l0002"
     },
     {
      "level": "B",
@@ -90,7 +92,8 @@
      "attributes": "智力+4，感知+4",
      "priceDefault": "B+3600",
      "effectivePrice": "B+3600",
-     "priceSource": "規則預設"
+     "priceSource": "規則預設",
+     "uid": "bloodline_紅魔族#l0003"
     }
    ]
   },
@@ -102,43 +105,50 @@
      "name": "中二養成",
      "level": "D",
      "rank": "無",
-     "text": "你可以花費一個移動動作在施法檢定上獲得血統等級+1DP表現加值，持續一個場景，這是一個基於語言和聲音的能力，在劇情上表現爲你擺出中二姿勢並大聲喊出招牌臺詞增強自己的法術。"
+     "text": "你可以花費一個移動動作在施法檢定上獲得血統等級+1DP表現加值，持續一個場景，這是一個基於語言和聲音的能力，在劇情上表現爲你擺出中二姿勢並大聲喊出招牌臺詞增強自己的法術。",
+     "uid": "bloodline_紅魔族#f0001"
     },
     {
      "name": "天生的法師",
      "level": "D",
      "rank": "無",
-     "text": "你獲得等同於本血統等級的施法者等級。"
+     "text": "你獲得等同於本血統等級的施法者等級。",
+     "uid": "bloodline_紅魔族#f0002"
     },
     {
      "name": "封印了神力的紅眼",
      "level": "C",
      "rank": "無",
-     "text": "當你身上擁有影響心靈的不良狀態或點數時，你所有法術的威力值提升1點。"
+     "text": "當你身上擁有影響心靈的不良狀態或點數時，你所有法術的威力值提升1點。",
+     "uid": "bloodline_紅魔族#f0003"
     },
     {
      "name": "愛出風頭",
      "level": "C",
      "rank": "無",
-     "text": "每輪一次，當你使用法術殺死至少一名敵人時，你可以立刻花費一個自由動作發動“中二養成”特性，以此法發動的“中二養成”特性所提供的加值可與同名特性提供的加值疊加計算。本能力每場景最多隻能發動血統等級*1次。"
+     "text": "每輪一次，當你使用法術殺死至少一名敵人時，你可以立刻花費一個自由動作發動“中二養成”特性，以此法發動的“中二養成”特性所提供的加值可與同名特性提供的加值疊加計算。本能力每場景最多隻能發動血統等級*1次。",
+     "uid": "bloodline_紅魔族#f0004"
     },
     {
      "name": "魔力擴容",
      "level": "B",
      "rank": "無",
-     "text": "你的魔力池上限增加20點。"
+     "text": "你的魔力池上限增加20點。",
+     "uid": "bloodline_紅魔族#f0005"
     },
     {
      "name": "魔力親和",
      "level": "B",
      "rank": "無",
-     "text": "你在施展僅以魔力作爲能耗的法術時，可以使自己所需支付的魔力減少5點，最低降至1點。此外，你每小時都能進行一次智力+感知檢定並等同於成功數*1點魔力，以此法恢復的魔力可以分攤到每10分鐘上，這屬於一種自然恢復。"
+     "text": "你在施展僅以魔力作爲能耗的法術時，可以使自己所需支付的魔力減少5點，最低降至1點。此外，你每小時都能進行一次智力+感知檢定並等同於成功數*1點魔力，以此法恢復的魔力可以分攤到每10分鐘上，這屬於一種自然恢復。",
+     "uid": "bloodline_紅魔族#f0006"
     },
     {
      "name": "唯氣勢不可缺",
      "level": "B",
      "rank": "無",
-     "text": "在施展法術時，若施展該法術所需的動作不超過一個標準動作且需要進行施法檢定，則你可以使施展所需的動作上升一級，之後在施展該次法術的施法檢定中，你可以獲得12DP內在加值與2點附加成功，這會爲法術添加語言成份，在劇情上表現爲你在施展法術時加入了大量中二臺詞。"
+     "text": "在施展法術時，若施展該法術所需的動作不超過一個標準動作且需要進行施法檢定，則你可以使施展所需的動作上升一級，之後在施展該次法術的施法檢定中，你可以獲得12DP內在加值與2點附加成功，這會爲法術添加語言成份，在劇情上表現爲你在施展法術時加入了大量中二臺詞。",
+     "uid": "bloodline_紅魔族#f0007"
     }
    ]
   },
@@ -165,7 +175,8 @@
      "keywords": "【水】",
      "profession": "創造",
      "power": "2",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_紅魔族#k0001"
     },
     {
      "name": "『Freeze』",
@@ -186,7 +197,8 @@
      "keywords": "【水】",
      "profession": "變化",
      "power": "2",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_紅魔族#k0002"
     },
     {
      "name": "『Tinder』",
@@ -207,7 +219,8 @@
      "keywords": "【火】",
      "profession": "創造",
      "power": "2",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_紅魔族#k0003"
     },
     {
      "name": "『Create Earth』",
@@ -228,7 +241,8 @@
      "keywords": "【土】",
      "profession": "創造",
      "power": "2",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_紅魔族#k0004"
     },
     {
      "name": "『Wind Breath』",
@@ -249,7 +263,8 @@
      "keywords": "【風】",
      "profession": "創造",
      "power": "2",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_紅魔族#k0005"
     },
     {
      "name": "『Unlock』",
@@ -270,7 +285,8 @@
      "keywords": "【風】",
      "profession": "創造",
      "power": "2",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_紅魔族#k0006"
     }
    ]
   },
@@ -297,7 +313,8 @@
      "keywords": "【光】",
      "profession": "塑能",
      "power": "4",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_紅魔族#k0007"
     },
     {
      "name": "『Blade of Wind』",
@@ -318,7 +335,8 @@
      "keywords": "【風】",
      "profession": "塑能",
      "power": "4",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_紅魔族#k0008"
     },
     {
      "name": "『Fire Ball』",
@@ -339,7 +357,8 @@
      "keywords": "【火】",
      "profession": "塑能",
      "power": "4",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_紅魔族#k0009"
     },
     {
      "name": "『Freeze・Gust』",
@@ -360,7 +379,8 @@
      "keywords": "【水】",
      "profession": "咒法",
      "power": "4",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_紅魔族#k0010"
     },
     {
      "name": "『Freeze・Bind』",
@@ -381,7 +401,8 @@
      "keywords": "【水】",
      "profession": "咒法",
      "power": "4",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_紅魔族#k0011"
     },
     {
      "name": "『Sleep』",
@@ -402,7 +423,8 @@
      "keywords": "【暗】",
      "profession": "精神",
      "power": "4",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_紅魔族#k0012"
     },
     {
      "name": "『Flash』",
@@ -423,7 +445,8 @@
      "keywords": "【光】",
      "profession": "塑能",
      "power": "4",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_紅魔族#k0013"
     },
     {
      "name": "『Paralyze』",
@@ -444,7 +467,8 @@
      "keywords": "【暗】",
      "profession": "詛咒",
      "power": "4",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_紅魔族#k0014"
     }
    ]
   },
@@ -471,7 +495,8 @@
      "keywords": "【光】",
      "profession": "塑能",
      "power": "6",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_紅魔族#k0015"
     },
     {
      "name": "『EXPlosion』",
@@ -492,7 +517,8 @@
      "keywords": "【火】",
      "profession": "塑能",
      "power": "6",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_紅魔族#k0016"
     }
    ]
   },

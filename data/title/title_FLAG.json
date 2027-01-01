@@ -29,7 +29,8 @@
      "text": null,
      "priceDefault": "D+1000",
      "effectivePrice": "D+1000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "title_FLAG#l0001"
     },
     {
      "level": "C",
@@ -42,7 +43,8 @@
      "text": null,
      "priceDefault": "C+2000",
      "effectivePrice": "C+2000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "title_FLAG#l0002"
     },
     {
      "level": "B",
@@ -55,7 +57,8 @@
      "text": null,
      "priceDefault": "B+4000",
      "effectivePrice": "B+4000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "title_FLAG#l0003"
     },
     {
      "level": "A",
@@ -68,7 +71,8 @@
      "text": null,
      "priceDefault": "A+8000",
      "effectivePrice": "A+8000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "title_FLAG#l0004"
     }
    ]
   },
@@ -92,7 +96,8 @@
      "effect": null,
      "note": "模因成分：語言；對象：自己",
      "ref": "p30–p36",
-     "prerequisite": "成功觸發美德時"
+     "prerequisite": "成功觸發美德時",
+     "uid": "title_FLAG#k0001"
     },
     {
      "name": "不就是一個 xxx 麼，看老子分分鐘把它 xxx",
@@ -109,7 +114,8 @@
      "effect": null,
      "note": "模因成分：語言；對象：自己",
      "ref": "p37–p43",
-     "prerequisite": "陷入必須克服的困境時"
+     "prerequisite": "陷入必須克服的困境時",
+     "uid": "title_FLAG#k0002"
     },
     {
      "name": "不被發現就不算犯罪哦",
@@ -126,7 +132,8 @@
      "effect": null,
      "note": "模因成分：語言；對象：自己和他人",
      "ref": "p44–p49",
-     "prerequisite": "成功觸發惡德回覆意志力時"
+     "prerequisite": "成功觸發惡德回覆意志力時",
+     "uid": "title_FLAG#k0003"
     },
     {
      "name": "賭上 XXXX 的名譽。",
@@ -143,7 +150,8 @@
      "effect": null,
      "note": "模因成分：語言；對象：他人",
      "ref": "p50–p56",
-     "prerequisite": "互動技能陷入不利因素時"
+     "prerequisite": "互動技能陷入不利因素時",
+     "uid": "title_FLAG#k0004"
     },
     {
      "name": "有兩把刷子嘛！接下來看我的了。",
@@ -160,7 +168,8 @@
      "effect": null,
      "note": "模因成分：語言；對象：自己、他人",
      "ref": "p57–p65",
-     "prerequisite": "視野內角色某檢定達滿意程度時"
+     "prerequisite": "視野內角色某檢定達滿意程度時",
+     "uid": "title_FLAG#k0005"
     },
     {
      "name": "沒事的，我爸爸在夏威夷教過我。",
@@ -177,7 +186,8 @@
      "effect": null,
      "note": "模因成分：語言；對象：自己、他人",
      "ref": "p66–p72",
-     "prerequisite": "進行沒有專業項目的檢定時"
+     "prerequisite": "進行沒有專業項目的檢定時",
+     "uid": "title_FLAG#k0006"
     },
     {
      "name": "對方只有一個人，大家一起上啊！",
@@ -194,7 +204,8 @@
      "effect": null,
      "note": "模因成分：語言；對象：他人",
      "ref": "p73–p80",
-     "prerequisite": "戰鬥開始，敵只1個且友方大於1"
+     "prerequisite": "戰鬥開始，敵只1個且友方大於1",
+     "uid": "title_FLAG#k0007"
     },
     {
      "name": "馬上就能回家了。",
@@ -211,7 +222,8 @@
      "effect": null,
      "note": "模因成分：語言；對象：以自己爲中心一定範圍",
      "ref": "p81–p88",
-     "prerequisite": "合適氛圍下"
+     "prerequisite": "合適氛圍下",
+     "uid": "title_FLAG#k0008"
     },
     {
      "name": "什麼聲音，難道是我的錯覺？就去看一下好了。",
@@ -228,7 +240,8 @@
      "effect": null,
      "note": "模因成分：語言、動作；對象：自己",
      "ref": "p89–p95",
-     "prerequisite": "單獨或他人深睡時聆聽（調查）成功"
+     "prerequisite": "單獨或他人深睡時聆聽（調查）成功",
+     "uid": "title_FLAG#k0009"
     },
     {
      "name": "哼 ~ 到現在除了我之外還沒有任何人能夠 ......",
@@ -245,7 +258,8 @@
      "effect": null,
      "note": "模因成分：動作、語言；對象：自己",
      "ref": "p96–p103",
-     "prerequisite": "你或友方某次行動失敗後說出"
+     "prerequisite": "你或友方某次行動失敗後說出",
+     "uid": "title_FLAG#k0010"
     },
     {
      "name": "回憶殺",
@@ -262,7 +276,8 @@
      "effect": null,
      "note": "模因成分：記憶；對象：自己",
      "ref": "p104–p115",
-     "prerequisite": "惡性生命值填滿一半時"
+     "prerequisite": "惡性生命值填滿一半時",
+     "uid": "title_FLAG#k0011"
     },
     {
      "name": "不是說好的這場戰鬥結束後，大家一起去 xxxx 的嗎？",
@@ -279,7 +294,8 @@
      "effect": null,
      "note": "模因成分：語言；對象：自己和所有隊員",
      "ref": "p116–p125",
-     "prerequisite": "戰鬥前全員約定；隊友或自己死亡時"
+     "prerequisite": "戰鬥前全員約定；隊友或自己死亡時",
+     "uid": "title_FLAG#k0012"
     },
     {
      "name": "靠 ~ 動起來啊！",
@@ -296,7 +312,8 @@
      "effect": null,
      "note": "模因成分：語言、動作；對象：載具",
      "ref": "p126–p139",
-     "prerequisite": "載具癱瘓且駕駛員無法修復時"
+     "prerequisite": "載具癱瘓且駕駛員無法修復時",
+     "uid": "title_FLAG#k0013"
     },
     {
      "name": "跳水逃生",
@@ -313,7 +330,8 @@
      "effect": null,
      "note": "模因成分：動作；對象：自己",
      "ref": "p140–p148",
-     "prerequisite": "被逼無路且身邊有水域"
+     "prerequisite": "被逼無路且身邊有水域",
+     "uid": "title_FLAG#k0014"
     },
     {
      "name": "求生之手",
@@ -330,7 +348,8 @@
      "effect": null,
      "note": "模因成分：動作、記憶；對象：自己",
      "ref": "p149–p156",
-     "prerequisite": "白刃戰絕望且對手下一擊必殺"
+     "prerequisite": "白刃戰絕望且對手下一擊必殺",
+     "uid": "title_FLAG#k0015"
     },
     {
      "name": "死亡迴歸的小隊長。",
@@ -347,7 +366,8 @@
      "effect": null,
      "note": "模因成分：神隱契約；對象：自己（隊長）",
      "ref": "p157–p163",
-     "prerequisite": "隊長與主神簽契約且全員命懸一線"
+     "prerequisite": "隊長與主神簽契約且全員命懸一線",
+     "uid": "title_FLAG#k0016"
     },
     {
      "name": "悲慘經歷",
@@ -364,7 +384,8 @@
      "effect": null,
      "note": "模因成分：概述；對象：自己",
      "ref": "p164–p168",
-     "prerequisite": "人生經歷足夠悲慘"
+     "prerequisite": "人生經歷足夠悲慘",
+     "uid": "title_FLAG#k0017"
     }
    ]
   }

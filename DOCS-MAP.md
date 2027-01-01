@@ -16,6 +16,9 @@
 | [`work/rules-research/OPEN-ISSUES-2026-12-27.md`](work/rules-research/OPEN-ISSUES-2026-12-27.md) | 既有問題清單（殘留待辦） |
 | `data/*/*.json`（1,158 檔）、`data/index/items.json`（18,470 卡）、`reader/samples/`（1,158 份） | 現行資料／索引／樣張（全量） |
 | 線上入口 | https://sora0811.github.io/UnlimitedHorrorTrpg/ （root `index.html`） |
+| [work/rules-research/RECEIPT-ROUND-2027-01-01.md](work/rules-research/RECEIPT-ROUND-2027-01-01.md) | 本輪回執施作報告（R1–R4、M1–M2：狀態／驗收／可複驗） |
+| [data/ID-POLICY.md](data/ID-POLICY.md) | 資源與能力 ID 政策（M2：uid 穩定規則、遷移表） |
+| python build/rebuild_all.py | **完整重建入口**（樣張／索引／總覽／舊站；不刪 samples；--no-old 只重建資料層） |
 
 
 

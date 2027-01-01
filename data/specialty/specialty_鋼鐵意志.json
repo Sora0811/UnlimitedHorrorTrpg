@@ -26,7 +26,8 @@
      "text": "人物在進行意志檢定時獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_鋼鐵意志#l0001"
     },
     {
      "level": "2",
@@ -39,7 +40,8 @@
      "text": "人物在使用意志力的基礎用法爲行動增加 DP （或增加防禦）時，額外獲得 1DP 完美加值（或 1 點完美防禦），當此專長等級達到 4 級時再增加 1 點 。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_鋼鐵意志#l0002"
     },
     {
      "level": "3",
@@ -52,7 +54,8 @@
      "text": "人物 在進行意志檢定時額外獲得 1 個附加成功。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_鋼鐵意志#l0003"
     },
     {
      "level": "4",
@@ -65,7 +68,8 @@
      "text": "在爲影響心靈的效果所帶來的不良狀態點數和固有不良狀態而進行對抗、豁免或移除它們時，人物的關鍵抵抗屬性之一（由你選擇）視爲比原本的屬性要高出此等同於本專長等級 *1 點 。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_鋼鐵意志#l0004"
     },
     {
      "level": "5",
@@ -78,7 +82,8 @@
      "text": "每場景一次，當人物在爲影響心靈的效果所帶來的不良狀態點數和固有不良狀態而進行對抗和豁免時，你可以進行兩次檢定，但你必須接受第二次擲出的結果，即使它更差。人物現在可以在陷入措手不及時使用意志力的基礎用法，同時人物的意志力池擴大 2 點。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_鋼鐵意志#l0005"
     }
    ]
   }

@@ -39,7 +39,8 @@
      "effect": "以一個自由動作，消耗X點內力，攻擊獲得X*3點破甲及高速，X不能大於你的內力等級（D1- A4 ）。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_霸刀三式#k0001"
     },
     {
      "name": "衆生滅",
@@ -57,7 +58,8 @@
      "effect": "以一個自由動作，消耗X點內力，攻擊 增加 X*2點附加成功，X不能大於你的內力等級（D1- A4 ）。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_霸刀三式#k0002"
     },
     {
      "name": "還汝一刀",
@@ -75,7 +77,8 @@
      "effect": "消耗X點內力，耗費一個反射動作，對攻擊發起者造成力量附加+白刃附加+X點物理傷害，反射檢定豁免，X不能大於你的內力等級（D1- A4 ）*2。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_霸刀三式#k0003"
     }
    ]
   }

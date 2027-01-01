@@ -31,7 +31,8 @@
      "text": "當你進行格擋時，你在防禦上獲得等同於你當前有效武器數量*2點專長加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_多武器戰鬥#l0001"
     },
     {
      "level": "3",
@@ -44,7 +45,8 @@
      "text": "你的近戰攻擊攻擊獲得等同於你當前有效武器*2點專長加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_多武器戰鬥#l0002"
     },
     {
      "level": "4",
@@ -57,7 +59,8 @@
      "text": "你可以花費一個整輪動作，之後分別以你的有效武器進行一次近戰攻擊，這不視作同一次攻擊。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_多武器戰鬥#l0003"
     }
    ]
   }

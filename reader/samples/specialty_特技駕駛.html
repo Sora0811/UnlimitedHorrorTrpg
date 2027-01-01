@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>特技駕駛 — UHTRPG 資源</title>
-<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "specialty_特技駕駛", "type": "專長", "name": "特技駕駛", "source": "資源/專長/生理系專長", "category": "一般專長", "subcategory": "生理系", "essence": null, "prerequisite": "需求敏捷 4 ，駕駛技能 3 ，“賽車手”專長 1 級", "oncePrice": null, "summary": "", "sections": [{"kind": "levels", "title": "主體等級", "rows": [{"level": "3", "label": "3 級", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "人物在駕駛載具時，每回合可以獲得一個額外的迅捷動作，該迅捷動作只能用來改變載具的移動方向，詳見載具規則中“載具移動”部分。", "priceDefault": null, "effectivePrice": null, "priceSource": null}]}], "notes": []}</script>
+<script type="application/json" id="uhtrpg-resource">{"schema": "uhtrpg-resource/1", "id": "specialty_特技駕駛", "type": "專長", "name": "特技駕駛", "source": "資源/專長/生理系專長", "category": "一般專長", "subcategory": "生理系", "essence": null, "prerequisite": "需求敏捷 4 ，駕駛技能 3 ，“賽車手”專長 1 級", "oncePrice": null, "summary": "", "sections": [{"kind": "levels", "title": "主體等級", "rows": [{"level": "3", "label": "3 級", "price": null, "pool": null, "trees": [], "traits": [], "special": null, "text": "人物在駕駛載具時，每回合可以獲得一個額外的迅捷動作，該迅捷動作只能用來改變載具的移動方向，詳見載具規則中“載具移動”部分。", "priceDefault": null, "effectivePrice": null, "priceSource": null, "uid": "specialty_特技駕駛#l0001"}]}], "notes": []}</script>
 <style>
 :root{--ink:#1c1916;--muted:#6b6258;--paper:#f7f1e5;--card:#fffdf7;--line:#d9cfbc;--accent:#8c2f21;--gold:#b8862b;--blue:#2f5d7c;}
 *{box-sizing:border-box}
@@ -28,6 +28,17 @@ h2::before{content:"◆";color:var(--accent);font-size:.7em;margin-right:10px;ve
 .price{margin-left:auto;font-family:Georgia,"Times New Roman",serif;font-size:1rem;font-weight:700;color:var(--accent);background:#fbf1df;border:1px solid #e8d3a9;border-radius:999px;padding:2px 14px;white-space:nowrap}
 .price-rule{background:#f4f4f2;border-color:#d8d8d3;color:#6b6b66;font-weight:600}
 .price-rule small{font-size:.72rem;font-weight:400;margin-left:2px}
+.flag{display:inline-block;font-size:.72rem;font-weight:700;border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:2px;border:1px solid #c9b58a;color:#7a5a1e;background:#fbf4e2}
+.flag-sel{background:#eef4ea;border-color:#a9c29a;color:#33552a}
+.flag-review{background:#fbece6;border-color:#d8a390;color:#8c2f21}
+.flag-custom{background:#eef0f8;border-color:#a9b3d6;color:#2f3f7c}
+.lv-limits{margin-top:8px;padding:8px 12px;border-left:3px solid #b8862b;background:rgba(184,134,43,.07);font-size:.86rem;line-height:1.7}
+.lv-limits p,.lv-limits .lim{margin:2px 0}
+.lv-limits b{color:#7a5a1e}
+.limits{margin:12px 0 4px;padding:10px 14px;border-left:3px solid #b8862b;background:rgba(184,134,43,.07);font-size:.9rem}
+.limits p{margin:3px 0}
+.lim-title{margin:4px 0 2px;color:#7a5a1e}
+.flags{margin:6px 0 0}
 .lv-branch{font-size:.85rem;color:var(--muted);margin-top:4px}
 .marks{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
 .mark{font-size:.86rem;padding:2px 10px;border-radius:3px;background:#edf2f4;border:1px solid #cfdde3;color:var(--blue)}
@@ -147,21 +158,30 @@ del{color:#b3261e;text-decoration:line-through;text-decoration-thickness:1px}
 <div class="meta"><span><b>前提</b>需求敏捷 4 ，駕駛技能 3 ，“賽車手”專長 1 級</span></div>
 </header>
 <nav class="toc"><a href="#s0">主體等級</a></nav>
-<section id="s0" id="sec-5910516939044060604" class="block"><h2>主體等級</h2><div class="levels">
+<section id="s0" class="block"><h2>主體等級</h2><div class="levels">
 <article class="level-card" id="lv-0-0" data-branch="">
 <div class="lv-head"><span class="lv-badge">3</span>
 <button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>
+<div class="lv-limits">
+<p class="lim"><b>共通前提：</b>需求敏捷 4 ，駕駛技能 3 ，“賽車手”專長 1 級</p>
+</div>
 <div class="lv-text"><p>人物在駕駛載具時，每回合可以獲得一個額外的迅捷動作，該迅捷動作只能用來改變載具的移動方向，詳見載具規則中“載具移動”部分。</p></div>
 </article>
 </div></section>
 <footer><span>來源：資源/專長/生理系專長</span><span>UHTRPG 資源資料 v1</span></footer>
 </main><div id="toast" class="toast"></div>
+<script type="application/json" id="copy-data">{"lv-0-0": "特技駕駛 — 3\n價格：未標\n共通前提：需求敏捷 4 ，駕駛技能 3 ，“賽車手”專長 1 級\n等級描述：人物在駕駛載具時，每回合可以獲得一個額外的迅捷動作，該迅捷動作只能用來改變載具的移動方向，詳見載具規則中“載具移動”部分。"}</script>
 <script>
 function copyCard(btn){
   var card = btn.closest('.level-card');
-  var clone = card.cloneNode(true);
-  clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
-  var text = clone.innerText.replace(/\n{3,}/g, '\n\n').trim();
+  var data = {};
+  try { data = JSON.parse((document.getElementById('copy-data') || {}).textContent || '{}'); } catch (e) {}
+  var text = data[card.id];
+  if (!text) {
+    var clone = card.cloneNode(true);
+    clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+    text = clone.innerText.replace(/\n{3,}/g, '\n\n').trim();
+  }
   function done(){ var t = document.getElementById('toast'); if(!t) return; t.textContent = '已複製本級內容'; t.classList.add('show'); setTimeout(function(){ t.classList.remove('show'); }, 1400); }
   function fallback(){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(e) {} document.body.removeChild(ta); }
   if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
@@ -240,99 +260,23 @@ function copyCard(btn){
 </script>
 <script>
 (function(){
-  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
-  var CFG = RES.level_preview;
-  if (!CFG) return;
-  var LEVELS = CFG.levels || ['D','C','B','A','AA','S'];
-  var CUR = LEVELS[0] || '';
-  function ix(l){ var i = LEVELS.indexOf(l); return i < 0 ? 99 : i; }
-  function eh(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
-  function para(t){ return String(t || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + eh(x) + '</p>'; }).join(''); }
-  function strikePara(t, list){
-    var out = eh(t);
-    (list || []).forEach(function(s){
-      var e = eh(s);
-      if (e && out.indexOf(e) >= 0) out = out.split(e).join('<del>' + e + '</del>');
-    });
-    return out;
-  }
-  function allFeats(){
-    var a = [];
-    (RES.sections || []).forEach(function(s){ if (s.kind === 'features') a = a.concat(s.items || []); });
-    return a;
-  }
-  function renderTraits(lv){
-    var maxIx = ix(lv);
-    var fs = allFeats().filter(function(f){ return ix(f.level) <= maxIx; });
-    var order = []; var groups = {};
-    fs.forEach(function(f){
-      var nm = f.name || '';
-      var base = nm.replace(/^提升[-—–－]\s*/, '');
-      if (!groups[base]) { groups[base] = []; order.push(base); }
-      groups[base].push(f);
-    });
-    var html = [];
-    order.forEach(function(base){
-      var vs = groups[base].sort(function(a,b){ return ix(a.level) - ix(b.level); });
-      var isChain = vs.length > 1 && vs.some(function(f){ return /^提升[-—–－]/.test(f.name || ''); });
-      if (isChain) {
-        vs.forEach(function(f, i){
-          var later = vs.slice(i + 1);
-          var strikes = [];
-          later.forEach(function(g){ (g.replaces || []).forEach(function(x){ strikes.push(x); }); });
-          var cur = (i === vs.length - 1);
-          var ps = String(f.text || '').split(/\n+/).filter(Boolean).map(function(x){ return '<p>' + strikePara(x, strikes) + '</p>'; }).join('');
-          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '<span class="pv-tag">' + (cur ? '（現行）' : '（舊版）') + '</span></h4><div class="pv-text">' + ps + '</div></div>');
-        });
-      } else {
-        var f = vs[vs.length - 1];
-        html.push('<div class="pv-ver pv-current"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '</h4><div class="pv-text">' + para(f.text) + '</div></div>');
-      }
-    });
-    return html.join('');
-  }
-  function renderMatrix(lv){
-    var html = [];
-    var mat = null;
-    (RES.sections || []).forEach(function(s){ if (s.kind === 'matrix' && s.headers && String(s.headers[0]).indexOf('等級') >= 0 && !mat) mat = s; });
-    if (mat) {
-      var row = null;
-      (mat.rows || []).forEach(function(r){ if (String(r[0]) === String(lv)) row = r; });
-      if (row) {
-        html.push('<table class="pv-table"><thead><tr>' + mat.headers.map(function(h){ return '<th>' + eh(h) + '</th>'; }).join('') + '</tr></thead><tbody><tr>' + row.map(function(c){ return '<td>' + eh(c) + '</td>'; }).join('') + '</tr></tbody></table>');
-      }
-    }
-    (RES.sections || []).forEach(function(s){
-      if (s.kind !== 'levels') return;
-      (s.rows || []).forEach(function(r){
-        if (r.text && ix(r.level) <= ix(lv) && ix(r.level) < 99) {
-          html.push('<div class="pv-ver pv-current"><h4>' + eh((r.label || r.level) + '') + '</h4><div class="pv-text">' + para(r.text) + '</div></div>');
-        }
-      });
-    });
-    return html.join('');
-  }
+  var DATA = {};
+  try { DATA = JSON.parse((document.getElementById('preview-data') || {}).textContent || '{}'); } catch (e) {}
+  var KEYS = Object.keys(DATA);
+  if (!KEYS.length) return;
+  var CUR = KEYS[0];
   window.showLevel = function(lv){
-    if (LEVELS.indexOf(lv) < 0) return;
+    if (!DATA[lv]) return;
     CUR = lv;
     var body = document.getElementById('lvl-pre-body');
-    body.innerHTML = ((CFG.mode || 'traits') === 'matrix') ? renderMatrix(lv) : renderTraits(lv);
+    if (body) body.innerHTML = DATA[lv].html;
     document.querySelectorAll('.lvl-pre-btn').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-level') === lv); });
     var st = document.getElementById('lvl-pre-status');
     if (st) st.textContent = '目前檢視：' + lv + ' 級（列出本級以上已取得的內容；紅色刪除線為已被替換的舊句段）';
   };
   window.copyPreview = function(){
-    var body = document.getElementById('lvl-pre-body');
-    if (!body) return;
-    var clone = body.cloneNode(true);
-    clone.querySelectorAll('del').forEach(function(d){ d.parentNode.removeChild(d); });
-    clone.querySelectorAll('.pv-tag').forEach(function(d){ d.parentNode.removeChild(d); });
-    clone.style.position = 'absolute'; clone.style.left = '-9999px'; clone.style.top = '0';
-    document.body.appendChild(clone);
-    var text = (clone.innerText || clone.textContent || '').replace(/\n{3,}/g, '\n\n').trim();
-    document.body.removeChild(clone);
-    var pre = (RES.name || '') + '（' + CUR + ' 級）\n\n';
-    text = pre + text;
+    var d = DATA[CUR]; if (!d) return;
+    var text = d.copy;
     function done(){ var st = document.getElementById('lvl-pre-status'); if (st) st.textContent = '已複製 ' + CUR + ' 級（' + text.length + ' 字）'; }
     function fallback(){ var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch(e){} document.body.removeChild(ta); done(); }
     if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }

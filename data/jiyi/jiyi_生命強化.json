@@ -28,7 +28,8 @@
      "duration": null,
      "text": "強化初級生命強化的人物生命值上限永久 +5，並且人物自然恢復傷勢恢復速度提升一倍 ，每人只可強化一次。",
      "effect": null,
-     "note": null
+     "note": null,
+     "uid": "jiyi_生命強化#k0001"
     },
     {
      "name": "次級生命強化",
@@ -45,7 +46,8 @@
      "duration": null,
      "text": "強化次級生命強化的人物生命值上限永久再 +10，並且人物自然恢復傷勢恢復速度再提升一倍 ，每人只可強化一次。",
      "effect": null,
-     "note": null
+     "note": null,
+     "uid": "jiyi_生命強化#k0002"
     },
     {
      "name": "中級生命強化",
@@ -62,7 +64,8 @@
      "duration": null,
      "text": "強化中級生命強化的人物生命值上限永久再 +20，並且人物自然恢復傷勢恢復速度再提升一倍 ，每人只可強化一次。",
      "effect": null,
-     "note": null
+     "note": null,
+     "uid": "jiyi_生命強化#k0003"
     },
     {
      "name": "高級生命強化",
@@ -79,7 +82,8 @@
      "duration": null,
      "text": "強化高級生命強化的人物生命值上限永久在 +40，並且人物自然恢復傷勢恢復速度再提升一倍 ，每人只可強化一次。",
      "effect": null,
-     "note": null
+     "note": null,
+     "uid": "jiyi_生命強化#k0004"
     }
    ]
   }

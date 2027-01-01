@@ -31,7 +31,8 @@
      "text": "機關槍的發明比圓珠筆早了 50 年，所以你也有更長的時間用在練習如何更好地轟出大堆的彈藥而不是寫小說上。\n\n人物在進行【火力壓制】時，在該次槍械攻擊檢定中獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_火力手#l0001"
     },
     {
      "level": "2",
@@ -44,7 +45,8 @@
      "text": "你的槍林彈雨讓對方抬不起頭來 ―― 字面意義上的。\n\n當人物進行【火力壓制】時，你【火力壓制】的範圍視爲困難地形。受影響的敵人可以選擇忽視此困難地形，若如此做，則對方在該困難地形內的所有反射檢定成功數減半。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_火力手#l0002"
     },
     {
      "level": "3",
@@ -57,7 +59,8 @@
      "text": "經過大量的實戰，現在你知道如何在最需要的地方和最關鍵的時間傾瀉你的彈雨，而不是一味的胡亂射擊。\n\n人物進行【火力壓制】時，可以選擇最多等同於自身槍械技能值 *1 個目標，使其免受人物的【火力壓制】所影響，此時的你槍械攻擊檢定不會受到影響； 同時，人物進行【火力壓制】時，武器傷害增加1點。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_火力手#l0003"
     },
     {
      "level": "4",
@@ -70,7 +73,8 @@
      "text": "槍彈交織而成的風暴也許並沒有更精準、更威猛或者更強力，只是由龍捲風變成了颶風。\n\n人物進行【火力壓制】時，武器傷害再提升 1點 ，同時【火力壓制】的範圍翻倍；此外，受到人物【火力壓制】影響的目標在以反射檢定豁免人物【火力壓制】造成的傷害時，其在反射檢定上承受等同於本專長等級的環境減值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_火力手#l0004"
     },
     {
      "level": "5",
@@ -83,7 +87,8 @@
      "text": "給你一支機槍，你可以殺滅一支軍隊。你的名字被放在蘭博和伊集院隼人的旁邊念出。\n\n當人物進行【火力壓制】時，武器傷害再提升等同於人物槍械技能的一半的數值。若人物在進行【火力壓制】時支付 1 點意志力，則你還可以使武器傷害再提升傳奇力量或傳奇敏捷數（取高）的數值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_火力手#l0005"
     }
    ]
   }

@@ -29,7 +29,8 @@
      "effect": "消耗 3 點能量，以一個全回合動作施展，對風度 *2 米內一個指定的對象治療。進行風度 + 表達 - 箜篌檢定，每 3 個成功數可以恢復 1 點嚴重傷害，每 9 個成功數可以恢復 1 點惡性傷害。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_箜篌曲#k0001"
     },
     {
      "name": "天玄五音",
@@ -47,7 +48,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_箜篌曲#k0002"
     },
     {
      "name": "終章織夢行雲",
@@ -65,7 +67,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_箜篌曲#k0003"
     }
    ]
   }

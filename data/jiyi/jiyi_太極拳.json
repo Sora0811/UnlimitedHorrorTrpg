@@ -21,10 +21,12 @@
      "trees": [],
      "traits": [],
      "special": null,
-     "text": "前提： D 級內力\n\n你學會了最簡單的太極套路，在肉搏上提升一個等級，最高到 5 ，並獲得專業（拳法）\n\n你可以用敏捷作爲肉搏攻擊的調整值。\n\n在徒手戰鬥時，攻擊防禦上都獲得 +1 招式加值。",
+     "text": "你學會了最簡單的太極套路，在肉搏上提升一個等級，最高到 5 ，並獲得專業（拳法）\n\n你可以用敏捷作爲肉搏攻擊的調整值。\n\n在徒手戰鬥時，攻擊防禦上都獲得 +1 招式加值。",
      "priceDefault": null,
      "effectivePrice": "D+500",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_太極拳#l0001",
+     "prerequisite": "D 級內力"
     },
     {
      "level": "C",
@@ -34,10 +36,12 @@
      "trees": [],
      "traits": [],
      "special": null,
-     "text": "前提： C 級內力\n\n你的肉搏技能提升一個等級，最高到 6 。\n\n標準動作啓動， 1 點內力 / 分鐘，最低 5 點\n\n啓動時：\n\n徒手戰鬥時你的攻擊防禦都獲得 +3 招式加值，代替 D 級 +1 效果。\n\n你可以免費獲得一個 C 級太極拳技能。",
+     "text": "你的肉搏技能提升一個等級，最高到 6 。\n\n標準動作啓動， 1 點內力 / 分鐘，最低 5 點\n\n啓動時：\n\n徒手戰鬥時你的攻擊防禦都獲得 +3 招式加值，代替 D 級 +1 效果。\n\n你可以免費獲得一個 C 級太極拳技能。",
      "priceDefault": null,
      "effectivePrice": "C+1000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_太極拳#l0002",
+     "prerequisite": "C 級內力"
     },
     {
      "level": "B",
@@ -47,10 +51,12 @@
      "trees": [],
      "traits": [],
      "special": null,
-     "text": "前提： B 級內力\n\n你的肉搏技能提升一個等級，最高到 7\n\n標準動作啓動， 1 點內力 / 分鐘 , 最低 7 點\n\n啓動時：\n\n徒手戰鬥時你的攻擊防禦都獲得 +6 招式加值，代替 C 級 +3\n\n你可以免費獲得一個 B 級太極拳技能。",
+     "text": "你的肉搏技能提升一個等級，最高到 7\n\n標準動作啓動， 1 點內力 / 分鐘 , 最低 7 點\n\n啓動時：\n\n徒手戰鬥時你的攻擊防禦都獲得 +6 招式加值，代替 C 級 +3\n\n你可以免費獲得一個 B 級太極拳技能。",
      "priceDefault": null,
      "effectivePrice": "B+3000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_太極拳#l0003",
+     "prerequisite": "B 級內力"
     },
     {
      "level": "A",
@@ -60,10 +66,12 @@
      "trees": [],
      "traits": [],
      "special": null,
-     "text": "前提： A 級內力\n\n你的肉搏技能提升一個等級，最高到 8\n\n標準動作啓動， 1 點內力 / 分鐘，最低 9 點\n\n啓動時：\n\n徒手戰鬥時你的攻擊防禦都獲得 +9 招式加值，代替 B 級 +6\n\n你可以免費獲得一個 A 級太極拳技能。",
+     "text": "你的肉搏技能提升一個等級，最高到 8\n\n標準動作啓動， 1 點內力 / 分鐘，最低 9 點\n\n啓動時：\n\n徒手戰鬥時你的攻擊防禦都獲得 +9 招式加值，代替 B 級 +6\n\n你可以免費獲得一個 A 級太極拳技能。",
      "priceDefault": null,
      "effectivePrice": "A+5000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_太極拳#l0004",
+     "prerequisite": "A 級內力"
     }
    ]
   },
@@ -87,7 +95,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "太極拳初步",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0001"
     },
     {
      "name": "引手",
@@ -105,7 +114,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "太極拳初步",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0002"
     },
     {
      "name": "如封似閉",
@@ -123,7 +133,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "太極拳入門",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0003"
     },
     {
      "name": "招式·攬雀尾",
@@ -141,7 +152,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "太極拳入門",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0004"
     },
     {
      "name": "招式·雲手",
@@ -159,7 +171,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "太極拳入門",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0005"
     },
     {
      "name": "招式·海底針",
@@ -177,7 +190,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "太極拳入門",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0006"
     },
     {
      "name": "纏 絲勁",
@@ -195,7 +209,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "攬雀尾、雲手、海底針、如封似閉、太極拳初步",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0007"
     }
    ]
   },
@@ -224,7 +239,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "太極拳入門",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0008"
     },
     {
      "name": "捋",
@@ -242,7 +258,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "太極拳入門",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0009"
     },
     {
      "name": "擠",
@@ -260,7 +277,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "太極拳入門",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0010"
     },
     {
      "name": "按",
@@ -278,7 +296,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "太極拳入門",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0011"
     },
     {
      "name": "採",
@@ -296,7 +315,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "太極拳入門",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0012"
     },
     {
      "name": "挒",
@@ -314,7 +334,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "太極拳入門",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0013"
     },
     {
      "name": "肘",
@@ -332,7 +353,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "太極拳入門",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0014"
     },
     {
      "name": "靠",
@@ -350,7 +372,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "太極拳入門",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0015"
     }
    ]
   },
@@ -374,7 +397,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "全部八種太極勁，太極拳小成",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0016"
     },
     {
      "name": "太極化勁",
@@ -392,7 +416,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "聽勁、引手、纏絲勁、八勁合一、太極拳大成",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_太極拳#k0017"
     }
    ]
   }

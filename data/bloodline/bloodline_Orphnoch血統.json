@@ -32,7 +32,8 @@
      "attributes": "力量＋2 耐力+1 感知＋1",
      "priceDefault": "D+600",
      "effectivePrice": "D+600",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "bloodline_Orphnoch血統#l0001"
     },
     {
      "level": "C",
@@ -57,7 +58,8 @@
      "attributes": "力量+3 耐力+2 感知+1",
      "priceDefault": "C+1200",
      "effectivePrice": "C+1200",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "bloodline_Orphnoch血統#l0002"
     },
     {
      "level": "B",
@@ -78,7 +80,8 @@
      "attributes": "力量+4 耐力+2 感知+2",
      "priceDefault": "B+3600",
      "effectivePrice": "B+3600",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "bloodline_Orphnoch血統#l0003"
     },
     {
      "level": "A",
@@ -103,7 +106,8 @@
      "attributes": "力量+6 耐力+3 感知+3",
      "priceDefault": "A+7200",
      "effectivePrice": "A+7200",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "bloodline_Orphnoch血統#l0004"
     }
    ]
   },
@@ -115,37 +119,43 @@
      "name": "進化形態",
      "level": "D",
      "rank": "三特性",
-     "text": "你現在可以用一個移動動作消耗1點意志力變身成爲Orphnoch，持續一個場景或者10分鐘取低，也可以以一個自由動作解除變身，外形選擇一類動物作爲自己的本源，選擇後不可更改，變身後成爲擁有該動物特徵的盔甲形態體表顏色都以灰色爲基調，這象徵着“死亡”及“滅亡”，變化的時候瞳孔會變成灰色，臉上會浮現出相應特性形態的花紋，然後身體出現變化。 你的盔甲位、頭盔位、手套位和鞋部位會被佔用，你 獲得3點天生防禦，你的手部和腿部現在是武器傷害3L的天生武器，獲得基於天生防禦的【防彈】。被你殺死的人會在藍色的火焰中變爲一攤沙子，同樣，在你死亡時你也會粉碎成沙粒，不會留下任何屍體，任何非Orphnoch種族的人看見你的變身形態對你的印象立刻下降一級，最低爲敵對。"
+     "text": "你現在可以用一個移動動作消耗1點意志力變身成爲Orphnoch，持續一個場景或者10分鐘取低，也可以以一個自由動作解除變身，外形選擇一類動物作爲自己的本源，選擇後不可更改，變身後成爲擁有該動物特徵的盔甲形態體表顏色都以灰色爲基調，這象徵着“死亡”及“滅亡”，變化的時候瞳孔會變成灰色，臉上會浮現出相應特性形態的花紋，然後身體出現變化。 你的盔甲位、頭盔位、手套位和鞋部位會被佔用，你 獲得3點天生防禦，你的手部和腿部現在是武器傷害3L的天生武器，獲得基於天生防禦的【防彈】。被你殺死的人會在藍色的火焰中變爲一攤沙子，同樣，在你死亡時你也會粉碎成沙粒，不會留下任何屍體，任何非Orphnoch種族的人看見你的變身形態對你的印象立刻下降一級，最低爲敵對。",
+     "uid": "bloodline_Orphnoch血統#f0001"
     },
     {
      "name": "極速分裂",
      "level": "C",
      "rank": "無",
-     "text": "由於自身的細胞可以極速分裂與再生，給肉體帶來了強大的再生能力，你獲得一點再生，但是由於人類身體終究還是無法承受這樣急劇的進化，你將在10年內死亡，這個負特性無法通過永生之酒之類的物品解除，恢復壽命類的物品也對其無效。"
+     "text": "由於自身的細胞可以極速分裂與再生，給肉體帶來了強大的再生能力，你獲得一點再生，但是由於人類身體終究還是無法承受這樣急劇的進化，你將在10年內死亡，這個負特性無法通過永生之酒之類的物品解除，恢復壽命類的物品也對其無效。",
+     "uid": "bloodline_Orphnoch血統#f0002"
     },
     {
      "name": "本能覺醒",
      "level": "C",
      "rank": "無",
-     "text": "你的由改造帶來的天生防禦提升至6點；你的天生武器傷害提升2L。"
+     "text": "你的由改造帶來的天生防禦提升至6點；你的天生武器傷害提升2L。",
+     "uid": "bloodline_Orphnoch血統#f0003"
     },
     {
      "name": "進化形態",
      "level": "B",
      "rank": "三特性",
-     "text": "你現在變身的持續時間延長爲一個小時，你的由改造帶來的天生防禦提升至12點；你的天生武器傷害再提升3L，獲得3DR/神兵的傷害減免，並且獲得基於天生防禦的 【防能量武器】 【封閉2】。"
+     "text": "你現在變身的持續時間延長爲一個小時，你的由改造帶來的天生防禦提升至12點；你的天生武器傷害再提升3L，獲得3DR/神兵的傷害減免，並且獲得基於天生防禦的 【防能量武器】 【封閉2】。",
+     "uid": "bloodline_Orphnoch血統#f0004"
     },
     {
      "name": "賦予",
      "level": "A",
      "rank": "無",
-     "text": "接受了王的力量， Orphnoch不再有壽命的限制，獲得永生， 並免疫一切C以下衰老效果；你的再生能力變爲4點。"
+     "text": "接受了王的力量， Orphnoch不再有壽命的限制，獲得永生， 並免疫一切C以下衰老效果；你的再生能力變爲4點。",
+     "uid": "bloodline_Orphnoch血統#f0005"
     },
     {
      "name": "進化形態",
      "level": "A",
      "rank": "雙特性",
-     "text": "你現在永久進入了變身狀態，無法退出。 你的由改造帶來的天生防禦提升至24點，天生武器傷害再提升8L，並且你免疫A級別的接觸攻擊； 你近戰攻擊的加骰提高1級，最高爲【8加骰】， 若你已具備【8加骰】，則攻擊檢定獲得3點附加成功。"
+     "text": "你現在永久進入了變身狀態，無法退出。 你的由改造帶來的天生防禦提升至24點，天生武器傷害再提升8L，並且你免疫A級別的接觸攻擊； 你近戰攻擊的加骰提高1級，最高爲【8加骰】， 若你已具備【8加骰】，則攻擊檢定獲得3點附加成功。",
+     "uid": "bloodline_Orphnoch血統#f0006"
     }
    ]
   },
@@ -169,7 +179,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "D級專屬道具"
+     "branch": "D級專屬道具",
+     "uid": "bloodline_Orphnoch血統#k0001"
     },
     {
      "name": "手機插件",
@@ -187,7 +198,8 @@
      "note": null,
      "prerequisite": "Faiz變身器",
      "produces": null,
-     "branch": "D級專屬道具"
+     "branch": "D級專屬道具",
+     "uid": "bloodline_Orphnoch血統#k0002"
     },
     {
      "name": "深紅電鑽",
@@ -205,7 +217,8 @@
      "note": null,
      "prerequisite": "Faiz變身器",
      "produces": null,
-     "branch": "D級專屬道具"
+     "branch": "D級專屬道具",
+     "uid": "bloodline_Orphnoch血統#k0003"
     },
     {
      "name": "巨大沖擊",
@@ -223,7 +236,8 @@
      "note": null,
      "prerequisite": "Faiz變身器",
      "produces": null,
-     "branch": "C級專屬道具"
+     "branch": "C級專屬道具",
+     "uid": "bloodline_Orphnoch血統#k0004"
     },
     {
      "name": "SB-555 W Faiz Axel",
@@ -241,7 +255,8 @@
      "note": null,
      "prerequisite": "Faiz變身器",
      "produces": null,
-     "branch": "C級專屬道具"
+     "branch": "C級專屬道具",
+     "uid": "bloodline_Orphnoch血統#k0005"
     },
     {
      "name": "機械天馬",
@@ -259,7 +274,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "B級專屬道具"
+     "branch": "B級專屬道具",
+     "uid": "bloodline_Orphnoch血統#k0006"
     },
     {
      "name": "SB-555 T Faiz Blaster",
@@ -277,7 +293,8 @@
      "note": null,
      "prerequisite": "Faiz變身器",
      "produces": null,
-     "branch": "A級專屬道具"
+     "branch": "A級專屬道具",
+     "uid": "bloodline_Orphnoch血統#k0007"
     }
    ]
   }

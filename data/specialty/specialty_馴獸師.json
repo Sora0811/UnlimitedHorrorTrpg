@@ -26,7 +26,8 @@
      "text": "人物在進行動物溝通技能相關檢定時獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_馴獸師#l0001"
     },
     {
      "level": "2",
@@ -39,7 +40,8 @@
      "text": "智力不高於 3 的動物會對你產生本能的好感，這表現爲其對你的態度上升 1 級，最高提升至“親切”（關於態度，詳見“交際”技能說明）。但是你依舊可能因爲交涉不當導致你們成爲敵對狀態。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_馴獸師#l0002"
     },
     {
      "level": "3",
@@ -52,7 +54,8 @@
      "text": "人物可以額外指定一個單位，使該單位可以自由命令人物的所有動物夥伴。每天一次，人物可以以一個自由動作更改指定的單位。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_馴獸師#l0003"
     }
    ]
   }

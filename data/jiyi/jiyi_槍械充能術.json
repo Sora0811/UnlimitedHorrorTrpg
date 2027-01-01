@@ -34,7 +34,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "專長：槍械充能術 1 級，能量射擊技能 1 級",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_槍械充能術#k0001"
     },
     {
      "name": "炮擊",
@@ -52,7 +53,8 @@
      "effect": "能量彈射擊技巧 : 炮擊。若使用火系能量等本身具有“殺戮”特性的能量（由 st 決定），能量消耗 -1 ，最低到 0 。特別地，當使用本身帶有屬性的能量時，可以選擇由本特性造成的額外 DP 變成相應的屬性傷害。（注意：類似魔力的能量是沒有屬性的，儘管你可以用魔力放火球。有屬性的能量的例子；電磁力）",
      "note": null,
      "prerequisite": "1 級基礎槍械充能術，能量彈射擊技巧：炮擊",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_槍械充能術#k0002"
     },
     {
      "name": "加速",
@@ -70,7 +72,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "1 級基礎槍械充能術",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_槍械充能術#k0003"
     },
     {
      "name": "連射",
@@ -88,7 +91,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "1 級基礎槍械充能術，能量彈射擊技巧：連射",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_槍械充能術#k0004"
     },
     {
      "name": "2 級基礎槍械充能術",
@@ -106,7 +110,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "專長：槍械充能術 2 級，能量射擊技能 2 級",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_槍械充能術#k0005"
     },
     {
      "name": "誘導",
@@ -124,7 +129,8 @@
      "effect": "同能量彈射擊技巧 : 誘導。除了：若使用念力系或電 / 磁系等本身具有“操縱”或“操控金屬”特性的能量（由 ST 決定），能量消耗 -1 ，最低到 0 。本技巧不能在進行範圍攻擊時使用。",
      "note": null,
      "prerequisite": "2 級基礎槍械充能術，能量彈射擊技巧：誘導",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_槍械充能術#k0006"
     },
     {
      "name": "鑽掘",
@@ -142,7 +148,8 @@
      "effect": "同能量彈射擊技巧 : 鑽掘。當至少獲得 +3 破甲時，獲得“貫穿”特性。本技巧不能在進行範圍攻擊時使用。",
      "note": null,
      "prerequisite": "2 級基礎槍械充能術，能量彈射擊技巧：鑽掘",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_槍械充能術#k0007"
     },
     {
      "name": "雙發",
@@ -160,7 +167,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "2 級基礎槍械充能術，能量彈射擊技巧：雙發，專業：雙槍",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_槍械充能術#k0008"
     },
     {
      "name": "3 級基礎槍械充能術",
@@ -178,7 +186,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "專長：槍械充能術 3 級，能量射擊技能 3 級",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_槍械充能術#k0009"
     },
     {
      "name": "彈幕",
@@ -196,7 +205,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "3 級基礎槍械充能術，能量彈射擊技巧：彈幕，彈幕射擊法，槍械充能術技巧：連射，雙發",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_槍械充能術#k0010"
     },
     {
      "name": "爆裂",
@@ -214,7 +224,8 @@
      "effect": "同能量彈射擊技巧 : 爆裂，若彈藥本身會爆炸，可以疊加；你只能在高於 10 發的射擊中（若用雙槍，兩者一起計算彈數）使用意念控制爆炸能力時，只能指定所有彈藥一起爆炸或者不爆炸。",
      "note": null,
      "prerequisite": "3 級基礎槍械充能術，能量彈射擊技巧 : 爆裂",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_槍械充能術#k0011"
     },
     {
      "name": "破靈",
@@ -232,7 +243,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "3 級基礎槍械充能術，能量彈射擊技巧 : 破靈",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_槍械充能術#k0012"
     },
     {
      "name": "4 級基礎槍械充能術",
@@ -250,7 +262,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "專長：槍械充能術 4 級，能量射擊技能 4 級",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_槍械充能術#k0013"
     },
     {
      "name": "光束",
@@ -268,7 +281,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "4 級基礎槍械充能術，能量彈射擊技巧：光束，槍械充能術技巧：炮擊，加速",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_槍械充能術#k0014"
     },
     {
      "name": "次元",
@@ -286,7 +300,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "4 級基礎槍械充能術，能量彈射擊技巧：次元，槍械充能術技巧：鑽掘，加速",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_槍械充能術#k0015"
     }
    ]
   }

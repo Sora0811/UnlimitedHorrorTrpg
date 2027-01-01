@@ -26,7 +26,8 @@
      "text": "在2秒內射空你的彈艙，這只是剛剛入門。\n\n你的武器獲得【短點射】與【長點射】特性。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_西部牛仔（Cowboy）#l0001"
     },
     {
      "level": "2",
@@ -39,7 +40,8 @@
      "text": "……你無從躲閃。\n\n你使用武器進行遠程槍械攻擊時，可以合計無視目標不超過本專長等級+1點防禦上的閃避加值或格擋加值，優先忽略哪一項由你決定。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_西部牛仔（Cowboy）#l0002"
     },
     {
      "level": "3",
@@ -52,7 +54,8 @@
      "text": "幾千枚子彈在空中鋪成了黃銅的彩幕。\n\n只要彈藥在你手中，你便可無須動作爲你手中的武器裝填彈藥，即使你正在使用該武器進行攻擊也一樣。特殊的，如果有某些效果能夠使你在攻擊時額外消耗彈藥數量換取DP等額外的收益，則你無法在發動這類效果時應用本專長能力。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_西部牛仔（Cowboy）#l0003"
     },
     {
      "level": "4",
@@ -65,7 +68,8 @@
      "text": "It's high\n\nnoon.\n\n花費一個整輪動作，你可以對武器基礎射程範圍內最多不超過本專長等級*1名單位分別進行一次遠程槍械攻擊。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_西部牛仔（Cowboy）#l0004"
     }
    ]
   }

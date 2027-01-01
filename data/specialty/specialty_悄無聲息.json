@@ -26,7 +26,8 @@
      "text": "人物在進行躲藏技能相關檢定時獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_悄無聲息#l0001"
     },
     {
      "level": "2",
@@ -39,7 +40,8 @@
      "text": "其他單位在針對你的追蹤檢定上承受 3DP 專長減值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_悄無聲息#l0002"
     },
     {
      "level": "3",
@@ -52,7 +54,8 @@
      "text": "此時，若你在潛行狀態不下降你的基礎移動速度時，你潛行檢定的成功數失去 1/4.",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_悄無聲息#l0003"
     }
    ]
   }

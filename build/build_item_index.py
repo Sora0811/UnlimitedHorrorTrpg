@@ -70,6 +70,26 @@ def price_of_level(d, level):
     return next(iter(prices)) if len(prices) == 1 else None
 
 
+def doc_flags(d):
+    f = []
+    if d.get('selectionRules'):
+        f.append('選開')
+    if d.get('reviewStatus'):
+        f.append(str(d['reviewStatus']))
+    if any(s.get('kind') == 'levels' and any('自訂' in str(r.get('level')) for r in s.get('rows', []))
+           for s in d.get('sections', [])):
+        f.append('自訂層')
+    return f
+
+
+def doc_limits_text(d):
+    parts = []
+    parts += [str(x) for x in (d.get('selectionRules') or [])]
+    if d.get('reviewNote'):
+        parts.append(str(d['reviewNote']))
+    return ' '.join(parts)
+
+
 SKILL_META = ('action', 'cost', 'dc', 'range', 'area', 'target', 'duration',
               'power', 'profession', 'components', 'keywords', 'opposed', 'level')
 
@@ -78,6 +98,8 @@ def build_cards(d, is_child=False):
     rid = d.get('id')
     secs = d.get('sections', [])
     cards = []
+    base_flags = doc_flags(d)
+    lim_txt = doc_limits_text(d)
 
     # 特性錨點：f-{section}-{index}；同名同級同分支重複者只有第一筆有錨點（與 renderer 一致）
     feat_anchor = {}
@@ -100,6 +122,7 @@ def build_cards(d, is_child=False):
             extra = clip(' '.join(x for x in (it.get('branch') or '', it.get('rank') or '', it.get('tree') or '', it.get('text') or '') if x), 420)
             card = {
                 'id': f'{rid}/feature/{level or "x"}/{slug(name)}/{j}',
+                'uid': it.get('uid'),
                 'name': name,
                 'kind': '特性',
                 'resource_id': rid,
@@ -126,6 +149,7 @@ def build_cards(d, is_child=False):
             extra = clip(' '.join(x for x in (meta_txt, it.get('text') or '', it.get('effect') or '') if x), 480)
             card = {
                 'id': f'{rid}/skill/{level or "x"}/{slug(name)}/{j}',
+                'uid': it.get('uid'),
                 'name': name,
                 'kind': '技能',
                 'resource_id': rid,
@@ -148,6 +172,7 @@ def build_cards(d, is_child=False):
             name = it.get('name', '')
             card = {
                 'id': f'{rid}/attachment/{slug(name)}/{j}',
+                'uid': it.get('uid'),
                 'name': name,
                 'kind': '附屬',
                 'resource_id': rid,
@@ -181,6 +206,7 @@ def build_cards(d, is_child=False):
             st_txt, ab_txt, it.get('text') or '', it.get('note') or '') if x), 520)
         card = {
             'id': f'{rid}/item/{level or "x"}/{slug(name)}/{i_idx}',
+            'uid': it.get('uid'),
             'name': name,
             'kind': '物品',
             'resource_id': rid,
@@ -220,6 +246,7 @@ def build_cards(d, is_child=False):
         summ = prefix + ' ' + (d.get('summary') or '') + ' ' + '；'.join(texts)
         card = {
             'id': f'{rid}/zhuangzhang',
+            'uid': f'{rid}#specialty',
             'name': d.get('name', ''),
             'kind': '專長',
             'resource_id': rid,
@@ -247,12 +274,14 @@ def build_cards(d, is_child=False):
                 tr = ' '.join(t.get('name') or '' for t in (r.get('traits') or []))
                 extra = clip(' '.join(x for x in (
                     r.get('label') or '', r.get('attributes') or '', r.get('special') or '',
+                    r.get('prerequisite') or '', r.get('note') or '',
                     r.get('pool') or '', ' '.join(r.get('trees') or []), tr, r.get('text') or '',
-                    d.get('summary') or '') if x), 420)
-                summ_src = ' '.join(x for x in (r.get('label') or '', r.get('text') or '', r.get('special') or '') if x)
+                    d.get('summary') or '', lim_txt) if x), 470)
+                summ_src = ' '.join(x for x in (r.get('label') or '', r.get('text') or '', r.get('special') or '', r.get('prerequisite') or '') if x)
                 eff = r.get('effectivePrice') or r.get('price')
                 cards.append({
                     'id': f'{rid}/level/{si}-{j}',
+                    'uid': r.get('uid'),
                     'name': d.get('name', ''),
                     'kind': typ,
                     'resource_id': rid,
@@ -260,12 +289,13 @@ def build_cards(d, is_child=False):
                     'level': lv,
                     'price': eff,
                     'acquisition': None,
-                    'prerequisite': d.get('prerequisite'),
+                    'prerequisite': r.get('prerequisite') or d.get('prerequisite'),
                     'summary': make_summary(summ_src),
                     'ref': None,
                     'anchor': f'lv-{si}-{j}',
-                    'extra': clip((extra + (' 預設價' if (not r.get('price') and r.get('effectivePrice')) else '')).strip(), 430),
+                    'extra': clip((extra + (' 預設價' if (not r.get('price') and r.get('effectivePrice')) else '')).strip(), 480),
                     'category': typ,
+                    'flags': list(base_flags) + (['自訂層'] if ('自訂' in str(lv) and '自訂層' not in base_flags) else []),
                 })
 
     # 資源頁卡（頁名可搜）：專長已有專長卡、子資源由父頁清單的「子資源」卡代表
@@ -278,9 +308,10 @@ def build_cards(d, is_child=False):
                 if s.get('kind') == 'prose' and (s.get('text') or '').strip():
                     prose_txt = s.get('text')
                     break
-        extra = clip(' '.join(x for x in (typ, prose_txt, d.get('essence') or '') if x), 360)
+        extra = clip(' '.join(x for x in (typ, prose_txt, d.get('essence') or '', lim_txt) if x), 420)
         cards.append({
             'id': f'{rid}/resource',
+            'uid': f'{rid}#resource',
             'name': d.get('name', ''),
             'kind': '資源·' + typ if typ else '資源',
             'resource_id': rid,
@@ -295,6 +326,8 @@ def build_cards(d, is_child=False):
             'extra': extra,
             'category': typ,
         })
+    for c in cards:
+        c.setdefault('flags', list(base_flags))
     return cards
 
 
@@ -331,6 +364,7 @@ def main():
                                 break
                     card = {
                         'id': cid,
+                        'uid': f'{cid}#child',
                         'name': it.get('name', ''),
                         'kind': '子資源',
                         'resource_id': cid,
@@ -358,7 +392,12 @@ def main():
     # 穩定識別：uid = resource_id#(anchor 或 id)。anchor（f-/k-/item-/a-/lv-/s-）不隨 level 等欄位修正而變；
     # id 為人可讀 slug（特性卡的 id 含 level，level 修正時會改名），外部引用請用 anchor 或 uid。
     for c in cards:
-        c['uid'] = f"{c['resource_id']}#{c['anchor'] or c['id']}"
+        if not c.get('uid'):
+            c['uid'] = f"{c['resource_id']}#{c['anchor'] or c['id']}"
+    for c in cards:
+        if 'flags' not in c:
+            dd = docs.get(c.get('resource_id'))
+            c['flags'] = doc_flags(dd) if dd else []
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     io.open(OUT, 'w', encoding='utf-8').write(json.dumps(cards, ensure_ascii=False, indent=1))
     print('docs', len(docs), 'items', len(cards), '->', OUT)

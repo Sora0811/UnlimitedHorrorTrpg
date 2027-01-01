@@ -174,12 +174,33 @@
 ## 索引與錨點（`data/index/`，2026-12-31～2027-01-01）
 
 - `data/index/items.json`：搜尋卡索引（18,470 卡）。欄位：`id, uid, name, kind, resource_id, parent_id, level, price, acquisition, prerequisite, summary, ref, anchor, extra, category`。
-  - `uid = resource_id + '#' + (anchor or id)`：穩定識別（唯一）；外部引用／快取請用 `anchor` 或 `uid`。
+  - `uid`（2027-01-01 起）：**單元穩定 ID**（存在 JSON 單元上，如 `title_太陽階梯#f0007`／`#k0012`／`#i0003`／`#a0001`／`#l0005`；資源卡 `#resource`、專長卡 `#specialty`、子資源卡 `#child`）。插入／搬移／改名不變；外部引用／快取請用 `uid`（深連結另用 `anchor`）。舊 anchor-based uid 的遷移對照見 `data/index/uid_migration_2027-01-01.json`；規則見 `data/ID-POLICY.md`。
   - `anchor`：樣張頁內錨點；特性 `f-{sec}-{j}`、技能 `k-{sec}-{j}`、物品 `item-{sec}-{j}`、附屬 `a-{sec}-{j}`、等級列 `lv-{sec}-{j}`、段 `s{sec}`。目前 17,440 卡的 anchor 可在樣張解析（`work/_anchor_check.py`）。
   - 等級列卡（2026-12-31 加，2,640 張，kind＝血統／改造／稱號／瞳術／修真／魔導書／技藝）：`anchor=lv-{sec}-{j}`、`price=effectivePrice`。專長已有專長卡，不重複建列卡。
 - `data/index/page_map.json`：舊頁 `p`（去尾斜線）→ 樣張 `resource_id`（來源唯一者；1,000 筆）。
 - `data/index/feature_id_map_2026-12-31.json`：37 張特性卡因 `feature.level` 由 null 補值造成的 `id` 舊→新對照（`anchor`/`uid` 不變）。
 - 樣張頁內嵌 `<script type="application/json" id="uhtrpg-resource">`（＝該 JSON 全文），每頁可獨立抽取；`build/render_resource.py` 產出，`build/build_item_index.py` 產索引。
+
+
+## R1 限制／選開／審核欄位（2027-01-01 加，選填）
+
+- 單元 `uid`（M2）：`levels.rows[]`／`features.items[]`／`skills.items[]`／`items.items[]`／`attachments.items[]` 每個單元有 `uid`（`{resource_id}#{f|k|i|a|l}{4位序號}`）。由 `build/assign_unit_uids.py` 指派（可重跑；已有 uid 不動）。不要重用已刪除的號；新單元給新號。
+- 個別等級購買前提：`levels.rows[].prerequisite`（原文該級「前提」；有才填，沒有 → 不填或 null）。
+- 個人等級備註：`levels.rows[].note`（原文該級的註記，有才填）。
+- 文件級選開規則：`selectionRules`（string[]；原文「選開」段落；來自 prose 標題含「選開」或含「選開」的段落；20 檔）。資源頁頁首、等級卡、搜尋卡 `flags` 會標「選開」。
+- 文件級審核說明：`reviewStatus`（例 `待確認`；原文有未經審核／建議不開放等）＋`reviewNote`（原文文字；1 檔：荒古聖體）。頁首與等級卡會標「待確認」。
+- 自訂層：`levels.rows[].level` 含「自訂」（`自訂層`／`自訂`）時，樣張頁／搜尋卡標「自訂層」；不另加資料欄位。
+- 搜尋卡 `flags`（string[]）：`選開`／`待確認`／`自訂層`（依文件與等級列）；等級卡 `prerequisite` = 該列 prerequisite，否則文件 prerequisite。
+- 本級複製：樣張頁內嵌 `<script type="application/json" id="copy-data">` → `{ "lv-{sec}-{j}": "<複製文字>" }`；含名稱、級別、實際價格（effectivePrice；預設價加「（預設價）」）、共通前提、購買前提、屬性／能量池／技能樹、特殊、特性文、等級描述、選開規則、審核狀態。
+- 選級預覽：`level_preview` 文件內嵌 `<script type="application/json" id="preview-data">` → `{ "<級>": {"html": "...", "copy": "..."} }`（HTML 含 `<del>` 編輯刪線；`copy` 為可獨立閱讀的有效內容：名稱、前提、選開、審核、截至該級的等級資訊、有效特性（舊版去除被取代句段＋現行版））。由 Python 端預先計算，JS 只顯示／複製。
+- 段落 id：不再是 `sec-{hash}`（不穩定）；只用注入的 `s{i}`（段序）。
+
+## 重建入口（M1）
+
+- `python build/rebuild_all.py`：驗證 JSON → 重渲染 1,158 份樣張 → 索引（items.json／page_map.json）→ 物品總覽 → 樣張首頁 → 舊 reader 站（md-v2→reader，**不刪 samples**）。
+- `python build/rebuild_all.py --no-old`：只做資料層產物（樣張／索引／總覽），不重建 md-v2 舊頁。
+- 舊站生成器 `build/make_reader_site.py`：script.js／style.css 來自 `web/reader_script.js`、`web/reader_style.css`（非從 Resource 拼舊版）；保留 `reader/samples/`、`reader/v6-preview/`。
+- 重建是確定性的（同一輸入 → 同樣位元組；已移除 hash 隨機的 `sec-` id）。
 
 ## 原則
 

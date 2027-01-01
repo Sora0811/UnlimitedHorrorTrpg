@@ -2,6 +2,8 @@
 
 > **入口＋現況（2027-01-01）**：2.34 資源書已轉成可抽取 JSON、玩家向樣張、可搜尋閱讀器。
 > 施作總報告：[`work/rules-research/IMPLEMENTATION-REPORT-2027-01-01.md`](work/rules-research/IMPLEMENTATION-REPORT-2027-01-01.md)｜整體檢查：[`SITE-AUDIT-2027-01-01.md`](work/rules-research/SITE-AUDIT-2027-01-01.md)｜文件地圖：[`DOCS-MAP.md`](DOCS-MAP.md)
+| [`work/rules-research/RECEIPT-ROUND-2027-01-01.md`](work/rules-research/RECEIPT-ROUND-2027-01-01.md) | **回執 R1–R4／M1–M2 施作報告**（2027-01-01；逐一驗收與複驗） |
+| [`data/ID-POLICY.md`](data/ID-POLICY.md) | 資源／能力 ID 政策（M2 穩定 uid、遷移） |
 > 以下「舊 README」段落為 2026-12-21 以前的歷史紀錄，僅沿革參考。
 
 ## 一、下面這個就是入口
@@ -53,6 +55,7 @@
 cd 'D:\Codex\UHTRPG rulebook'; $env:PYTHONIOENCODING='utf-8'
 python work\_site_audit_2027.py       # 整體檢查（唯讀）
 python work\_anchor_check.py           # anchor 17,440 missing 0 / dup 0
+python build\rebuild_all.py            # 完整重建（樣張→索引→總覽→舊站；不刪 samples）
 python work\_fix_scope.py              # 對原文欄位落差
 python work\_online_parity_2027.py     # 線上 17 檔 sha256
 ```

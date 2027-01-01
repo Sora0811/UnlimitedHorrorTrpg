@@ -29,7 +29,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_RO系列#k0001"
     },
     {
      "name": "蓄氣",
@@ -47,7 +48,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_RO系列#k0002"
     },
     {
      "name": "爆氣",
@@ -65,7 +67,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "蓄氣",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_RO系列#k0003"
     },
     {
      "name": "戰天鬥地",
@@ -83,7 +86,8 @@
      "effect": "當切換至戰鬥場景時，你可以以迅捷 / 反射動作啓動“戰天鬥地”，此時你敏感範圍內每個最高支線強化等級不低於你的單位 ( 包括你 ) 都可以選擇在身邊製造出最大半徑 5 米的球形空間，球型空間中所有自然環境的無支線等級物質（例如流水，岩漿，泥土，樹木）都會被摧毀 / 排斥出周身半徑，摧毀或排斥哪些物質由該單位選擇。\n\n你可以支付 D+500 ，將“戰天鬥地”升級爲彈指貫天地。",
      "note": null,
      "prerequisite": "決心 6 ，至少擁有一個 B 級或以上的強化",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_RO系列#k0004"
     },
     {
      "name": "彈指貫天地",
@@ -101,7 +105,8 @@
      "effect": "當你啓動“戰天鬥地”時，可以選擇同時啓動“彈指貫天地”，此時你的球形空間最大半徑擴大爲你的最高強化支線等級 *10 米。你敏感範圍內的所有當前具備飛行能力的單位（包括你在內）每輪行動結束後都能以迅捷動作移動一定距離，移動距離等於飛行速度最低者的移動距離減半，移動路徑由飛行速度最高者決定。如果受影響單位有任何一輪沒以此法進行移動，則視爲壓制了自己的戰鬥意志，本場景內不能再受該系列能力影響。",
      "note": null,
      "prerequisite": "爆氣 具有飛行能力",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_RO系列#k0005"
     }
    ]
   }

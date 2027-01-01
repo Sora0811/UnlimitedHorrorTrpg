@@ -31,7 +31,8 @@
      "text": "人物在使用盾牌進行格擋時，在防禦上額外獲得等同於專長等級 *1 點盾牌加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_精通盾擊#l0001"
     },
     {
      "level": "3",
@@ -44,7 +45,8 @@
      "text": "人物在進行衝撞對抗時可以將當前持握的盾牌體積計入人物體積中；同時，人物可以使用盾牌進行衝撞，若如此做，人物可以使用白刃技能代替肉搏技能進行衝撞對抗檢定。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_精通盾擊#l0002"
     }
    ]
   }

@@ -31,7 +31,8 @@
      "text": "你在進行近戰肉搏攻擊時可以將傷害類型改爲穿刺傷害，並且該次攻擊獲得5點【高速優勢】，若該次攻擊本身已具備【高速優勢】，則改爲提升3點【高速優勢】。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_一指禪#l0001"
     },
     {
      "level": "2",
@@ -44,7 +45,8 @@
      "text": "你在進行全力一擊時，該次攻擊可以改爲獲得等同於你敏捷值一半的增強加值，並且該次攻擊增加等同於你傳奇敏捷*1點【高速優勢】，其他效果維持不變。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_一指禪#l0002"
     },
     {
      "level": "3",
@@ -57,7 +59,8 @@
      "text": "你的近戰肉搏攻擊可以忽略5點特定部位減值，同時當你以敏捷作爲關鍵屬性進行近戰肉搏攻擊時，你該次攻擊的傷害上限提升等同於你傳奇敏捷*1點。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_一指禪#l0003"
     },
     {
      "level": "4",
@@ -70,7 +73,8 @@
      "text": "你每次攻擊時目標需要通過一個DC爲你肉搏技能技能+傳奇敏捷的感知+調查（偵查）檢定，若其檢定未通過則無法針對你該次攻擊使用反射動作。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_一指禪#l0004"
     }
    ]
   }

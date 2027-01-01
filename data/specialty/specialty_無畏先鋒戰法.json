@@ -31,7 +31,8 @@
      "text": "“我將帶頭衝鋒！”\n\n當你施展“順勢斬”時，不需要再因此承受無名減值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_無畏先鋒戰法#l0001"
     },
     {
      "level": "3",
@@ -44,7 +45,8 @@
      "text": "“人在塔在！”\n\n你可以花費標準動作支付1點意志力，之後你在防禦上獲得等同於你決心值一半的專長加值，持續時間等同於你傳奇決心*輪，最少1輪。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_無畏先鋒戰法#l0002"
     },
     {
      "level": "4",
@@ -57,7 +59,8 @@
      "text": "“德瑪西亞！”\n\n你可以花費標準動作支付1點意志力並進行一次力量+運動（跳躍）檢定，之後你能夠立刻移動等同於該次檢定成功數的米數並對你觸及範圍內的一名單位進行一次近戰白刃攻擊，你在這次攻擊中獲得等同於你該次跳躍檢定成功數的專長加值，但以此法獲得的加值不可超過你力量值的一半。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_無畏先鋒戰法#l0003"
     },
     {
      "level": "5",
@@ -70,7 +73,8 @@
      "text": "“接受制裁吧！”\n\n每場景一次，你花費3點意志力，你可以花費一個整輪動作對一名位於你觸及範圍內的單位進行一次近戰白刃接觸攻擊，若該次攻擊命中目標，則目標當前身上所有衝擊傷害轉爲嚴重傷害，當前所有嚴重傷害轉爲惡性傷害，優先轉化衝擊傷害，目標每有1點降低傷害的能力（包括但不限於能量抗力，傷害減免，全傷害吸收，傷害抵消等），便可以少轉化1點。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_無畏先鋒戰法#l0004"
     }
    ]
   }

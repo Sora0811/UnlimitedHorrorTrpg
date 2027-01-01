@@ -25,7 +25,8 @@
      "prerequisite": "感知３，決心３，風度３，內力能量池",
      "priceDefault": null,
      "effectivePrice": "６００",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_冰心訣#l0001"
     },
     {
      "level": "第二重",
@@ -39,7 +40,8 @@
      "prerequisite": "冰心訣第一重",
      "priceDefault": null,
      "effectivePrice": "６００＋３ＸＰ",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_冰心訣#l0002"
     },
     {
      "level": "第三重",
@@ -53,7 +55,8 @@
      "prerequisite": "冰心訣第二重",
      "priceDefault": null,
      "effectivePrice": "９００＋３ＸＰ",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_冰心訣#l0003"
     },
     {
      "level": "第四重",
@@ -67,7 +70,8 @@
      "prerequisite": "冰心訣第三重",
      "priceDefault": null,
      "effectivePrice": "Ｄ＋９００＋６ＸＰ",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_冰心訣#l0004"
     },
     {
      "level": "第五重",
@@ -81,7 +85,8 @@
      "prerequisite": "冰心訣第四重",
      "priceDefault": null,
      "effectivePrice": "Ｄ＋１２００＋６ＸＰ",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_冰心訣#l0005"
     },
     {
      "level": "第六重",
@@ -95,7 +100,8 @@
      "prerequisite": "冰心訣第五重",
      "priceDefault": null,
      "effectivePrice": "ＤＤ＋１２００＋９ＸＰ",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_冰心訣#l0006"
     },
     {
      "level": "第七重",
@@ -109,7 +115,8 @@
      "prerequisite": "冰心訣第六重",
      "priceDefault": null,
      "effectivePrice": "ＤＤ＋１５００＋９ＸＰ",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_冰心訣#l0007"
     }
    ]
   },

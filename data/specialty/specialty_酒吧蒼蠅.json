@@ -26,7 +26,8 @@
      "text": "人物在進行交際（收集情報）相關檢定時獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_酒吧蒼蠅#l0001"
     },
     {
      "level": "2",
@@ -39,7 +40,8 @@
      "text": "當人物位於酒館，夜總會或是類似的環境下時（具體由 ST 裁定 ），人物進行“收集情報”動作時所需的總時間減半。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_酒吧蒼蠅#l0002"
     },
     {
      "level": "3",
@@ -52,7 +54,8 @@
      "text": "每天一次，當人物位於酒館，夜總會或是類似的環境下時，人物在進行交際（收集情報）相關檢定時可以進行兩次檢定，並取其中成功數較高者作爲該次檢定的結果。 ===========================================================================================================",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_酒吧蒼蠅#l0003"
     }
    ]
   }

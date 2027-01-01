@@ -26,7 +26,8 @@
      "text": "專精鞭撻三十年，響鞭抽下鬼神驚。\n\n人物使用武器特殊屬性爲 “ 軟兵器 ” 的武器進行白刃攻擊時增加相當於你本專長等級的高速。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_鞭撻#l0001"
     },
     {
      "level": "2",
@@ -39,7 +40,8 @@
      "text": "鞭子是唯一能達到超音速的人力冷兵器。\n\n當人物使用武器特殊屬性爲“軟兵器”的武器攻擊沒有盔甲防禦目標的時候，額外獲得此專長等級的DP加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_鞭撻#l0002"
     },
     {
      "level": "3",
@@ -52,7 +54,8 @@
      "text": "見過觸手了沒？\n\n人物使用武器特殊屬性爲 “ 軟兵器 ” 的武器進行擒抱或摔絆時，額外獲得此專長等級的 DP 加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_鞭撻#l0003"
     },
     {
      "level": "4",
@@ -65,7 +68,8 @@
      "text": "我就是不殺你！我就是把你綁起來！\n\n人物在用武器特殊屬性爲“軟兵器”的武器擒抱或者摔絆對手後，可以用一個自由動作與對方進行一次力量對抗，每勝出1點便可以將對手擊退1米，並且倒地，若其後面有障礙物，則受到剩餘米數的衝擊傷害，同時解除擒抱狀態。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_鞭撻#l0004"
     },
     {
      "level": "5",
@@ -78,7 +82,8 @@
      "text": "專精鞭撻三十年，響鞭抽下鬼神驚\n\n人物可以消耗一個標準動作並支付 1 點意志力，之後對一個目標使用 “ 軟兵器 ” 的武器進行白刃攻擊，這次攻擊還會對目標造成等同於該次攻擊成功數的劇痛點數，不可疊加，目標以強韌豁免。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_鞭撻#l0005"
     }
    ]
   },

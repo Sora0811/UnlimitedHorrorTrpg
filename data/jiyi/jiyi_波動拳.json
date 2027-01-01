@@ -29,7 +29,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "有基於肉體的能量，肉搏技能 5 ，有至少一門基於肉體力量的 D 級以上肉搏技能強化。",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_波動拳#k0001"
     },
     {
      "name": "真・波動拳",
@@ -47,7 +48,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "波動拳",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_波動拳#k0002"
     },
     {
      "name": "豪波動",
@@ -65,7 +67,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "波動拳",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_波動拳#k0003"
     },
     {
      "name": "龜派氣功波動拳",
@@ -83,7 +86,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "豪波動",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_波動拳#k0004"
     },
     {
      "name": "真空波動拳",
@@ -101,7 +105,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "豪波動",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_波動拳#k0005"
     }
    ]
   }

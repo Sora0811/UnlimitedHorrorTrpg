@@ -34,7 +34,8 @@
      "text": null,
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#l0001"
     },
     {
      "level": "A",
@@ -56,7 +57,8 @@
      "text": null,
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#l0002"
     }
    ]
   },
@@ -69,35 +71,40 @@
      "level": "頁首（共用）",
      "rank": "無",
      "text": "水晶契約：獲得水晶契約之後，如果你尚未擁有魔力，則你獲得朱雀魔力，如果你已經有魔力，你的魔力能量池轉變爲朱雀魔力能量池，之後你消耗魔力的能力改爲消耗朱雀魔力。朱雀魔力和一般的魔力不同，不再使用“智力+感知”而用“感知+決心”來決定你的魔力池大小，魔力關鍵屬性也隨之改變。朱雀魔力依然是魔力，並且是心智類屬性能量，如果你已經擁有魔力或者再次從其他來源獲得魔力都會使你能量池大小提升（遵守能量池重複開啓規則）。並且你的所有施法判定並非使用一般的“智力+神祕學”而是使用“感知+神祕學”作爲施法判定（包括所有專有法術和通用法術、魔導書特性和魔力相關技能中，所有智力的關鍵詞都由感知取代，例如射程、法術效果、持續時間等等）。阿爾特水晶魔導書給你帶來的智力屬性全都替換成相同數值的感知屬性。",
-     "ref": "p17、p18"
+     "ref": "p17、p18",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#f0001"
     },
     {
      "name": "靈魂抽取",
      "level": "頁首（共用）",
      "rank": "無",
      "text": "靈魂抽取：你可以消耗一個整輪動作，從一個死亡單位的身體中抽取一個靈魔。計算該死亡單位的生物等級（最高強化等級，或者根據怪物圖鑑計算其生物等級），獲得一個同級的靈魔。",
-     "ref": "p17、p19"
+     "ref": "p17、p19",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#f0002"
     },
     {
      "name": "書魔使（本體：莫古利（MOOGLE））",
      "level": "A",
      "rank": "無",
      "text": "阿爾特水晶的 本體：Military Operation Organization/Guildance Logistics \r\nExpert \n 外貌： 因爲名字太長常常會被簡稱爲莫古利(MOOGLE)的像小豬一樣的生物，二頭身，頭頂有天線狀的紅色圓球，圓球周圍有金色齒輪一樣的物體，背後有蝙蝠一樣的翅膀。 \n 由於阿爾特水晶的本體不可能現世，因此莫古利實際上是中轉站和支援程序。 \n 屬性：力量2，敏捷6，耐力5，智力8，感知6，決心6，風度8，操控5，沉着6 \n 技能：視爲所有技能全部爲2。特殊：神祕學7，專業（塑能，變化，結界，附魔） \n 特殊能力：擁有B級魔力槽，並且能施展所有記載於其上的C級和以下的法術。 \n 超魔技巧：全部",
-     "ref": "p24"
+     "ref": "p24",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#f0003"
     },
     {
      "name": "魔術甲冑",
      "level": "B",
      "rank": "無",
      "text": "B級 ： \n 紅色的全身收腰披風，紅色的兜帽蓋在頭上，眼睛部分蓋着遮蔽雙眼的金色眼罩，獲得等同敏感 範圍 的盲感，智力+2，敏捷+2。你可以在一次近戰攻擊之後立刻以一個 迅捷 動作釋放一個這本魔導書中的魔法。 每維持10輪需要5點魔力，不過你可以使用魔導書本體的魔力 。",
-     "ref": "p21–p22"
+     "ref": "p21–p22",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#f0004"
     },
     {
      "name": "魔術甲冑",
      "level": "A",
      "rank": "無",
      "text": "A級 ： \n 鮮紅的軍裝，純白的披風和手套，手肘和肩膀處有漆黑的硬質護甲。智力，敏捷各自再+4，獲得4點全能量抗力。你可以在一次近戰攻擊之後立刻以一個反射動作釋放一個這本魔導書中的魔法，視爲已經增幅過一次，但不可以再次增幅。 每維持10輪需要7點魔力，也可以使用魔導書本體的魔力。",
-     "ref": "p21、p23"
+     "ref": "p21、p23",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#f0005"
     }
    ]
   },
@@ -109,25 +116,29 @@
      "name": "魔術甲冑（B 級）",
      "relation": "裝備",
      "text": "B級 ： \n 紅色的全身收腰披風，紅色的兜帽蓋在頭上，眼睛部分蓋着遮蔽雙眼的金色眼罩，獲得等同敏感 範圍 的盲感，智力+2，敏捷+2。你可以在一次近戰攻擊之後立刻以一個 迅捷 動作釋放一個這本魔導書中的魔法。 每維持10輪需要5點魔力，不過你可以使用魔導書本體的魔力 。",
-     "ref": "p22"
+     "ref": "p22",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#a0001"
     },
     {
      "name": "魔術甲冑（A 級）",
      "relation": "裝備",
      "text": "A級 ： \n 鮮紅的軍裝，純白的披風和手套，手肘和肩膀處有漆黑的硬質護甲。智力，敏捷各自再+4，獲得4點全能量抗力。你可以在一次近戰攻擊之後立刻以一個反射動作釋放一個這本魔導書中的魔法，視爲已經增幅過一次，但不可以再次增幅。 每維持10輪需要7點魔力，也可以使用魔導書本體的魔力。",
-     "ref": "p23"
+     "ref": "p23",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#a0002"
     },
     {
      "name": "本體：莫古利（MOOGLE）",
      "relation": "構成",
      "text": "阿爾特水晶的 本體：Military Operation Organization/Guildance Logistics \r\nExpert \n 外貌： 因爲名字太長常常會被簡稱爲莫古利(MOOGLE)的像小豬一樣的生物，二頭身，頭頂有天線狀的紅色圓球，圓球周圍有金色齒輪一樣的物體，背後有蝙蝠一樣的翅膀。 \n 由於阿爾特水晶的本體不可能現世，因此莫古利實際上是中轉站和支援程序。 \n 屬性：力量2，敏捷6，耐力5，智力8，感知6，決心6，風度8，操控5，沉着6 \n 技能：視爲所有技能全部爲2。特殊：神祕學7，專業（塑能，變化，結界，附魔） \n 特殊能力：擁有B級魔力槽，並且能施展所有記載於其上的C級和以下的法術。 \n 超魔技巧：全部",
-     "ref": "p24"
+     "ref": "p24",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#a0003"
     },
     {
      "name": "靈魔",
      "relation": "生成",
      "text": "靈魂抽取：你可以消耗一個整輪動作，從一個死亡單位的身體中抽取一個靈魔。計算該死亡單位的生物等級（最高強化等級，或者根據怪物圖鑑計算其生物等級），獲得一個同級的靈魔。\n\n升階：本魔導書的法術不使用XP進行升階。\n\n而是消耗3個同級的靈魔。\n\n高級靈魔可以向下轉化：按照1比3的比例，比如1個A靈魔可以轉化3個B級靈魔。\n\n但是低級的靈魔不可以對上合成。\n\n法術優化：每等級的優化只能優化一次。",
-     "ref": "p19、p26–p30"
+     "ref": "p19、p26–p30",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#a0004"
     }
    ]
   },
@@ -154,7 +165,8 @@
      "profession": "塑能",
      "components": "姿勢",
      "keywords": "【 關 鍵 字 ： 火 / 水 / 光 】",
-     "opposed": "無"
+     "opposed": "無",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#k0001"
     },
     {
      "name": "○○SHG",
@@ -173,7 +185,8 @@
      "power": "2",
      "profession": "塑能",
      "components": "姿勢",
-     "opposed": "無"
+     "opposed": "無",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#k0002"
     },
     {
      "name": "○○BOM",
@@ -192,7 +205,8 @@
      "power": "2",
      "profession": "塑能",
      "components": "姿勢",
-     "opposed": "無"
+     "opposed": "無",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#k0003"
     },
     {
      "name": "○○ROK",
@@ -210,7 +224,8 @@
      "duration": "即時",
      "profession": "塑能",
      "components": "姿勢",
-     "opposed": "無"
+     "opposed": "無",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#k0004"
     },
     {
      "name": "○○MIS",
@@ -228,7 +243,8 @@
      "duration": "即時",
      "profession": "塑能",
      "components": "姿勢",
-     "opposed": "無"
+     "opposed": "無",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#k0005"
     },
     {
      "name": "初級治癒",
@@ -247,7 +263,8 @@
      "power": "2",
      "profession": "變化",
      "components": "姿勢",
-     "opposed": "無"
+     "opposed": "無",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#k0006"
     },
     {
      "name": "初級壁障",
@@ -266,7 +283,8 @@
      "power": "2",
      "profession": "結界",
      "components": "姿勢",
-     "opposed": "無"
+     "opposed": "無",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#k0007"
     },
     {
      "name": "初級防護",
@@ -285,7 +303,8 @@
      "power": "2",
      "profession": "結界",
      "components": "姿勢",
-     "opposed": "無"
+     "opposed": "無",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#k0008"
     },
     {
      "name": "初級康復",
@@ -304,7 +323,8 @@
      "power": "2",
      "profession": "變化",
      "components": "姿勢",
-     "opposed": "無"
+     "opposed": "無",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#k0009"
     },
     {
      "name": "初級迴避",
@@ -323,7 +343,8 @@
      "power": "4",
      "profession": "變化",
      "components": "無",
-     "opposed": "無"
+     "opposed": "無",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#k0010"
     },
     {
      "name": "自動復生",
@@ -342,7 +363,8 @@
      "power": "10",
      "profession": "變化",
      "components": "姿勢",
-     "opposed": "無"
+     "opposed": "無",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#k0011"
     },
     {
      "name": "生化",
@@ -361,7 +383,8 @@
      "power": "6",
      "profession": "變化",
      "components": "姿勢",
-     "opposed": "特殊"
+     "opposed": "特殊",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#k0012"
     },
     {
      "name": "地震",
@@ -381,7 +404,8 @@
      "profession": "變化",
      "components": "姿勢",
      "keywords": "【土】",
-     "opposed": "反射"
+     "opposed": "反射",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#k0013"
     },
     {
      "name": "死亡",
@@ -400,7 +424,8 @@
      "power": "10",
      "profession": "變化",
      "components": "姿勢",
-     "opposed": "強韌"
+     "opposed": "強韌",
+     "uid": "grimoire_阿爾特水晶-ALTOCRYSTARIUM#k0014"
     }
    ]
   }

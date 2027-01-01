@@ -29,7 +29,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_勁柔拳#k0001"
     },
     {
      "name": "外式 ・ 穿",
@@ -47,7 +48,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "柔勁拳入門",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_勁柔拳#k0002"
     },
     {
      "name": "裏式 ・ 疾",
@@ -65,7 +67,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "柔勁拳入門",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_勁柔拳#k0003"
     },
     {
      "name": "外式 ・ 削",
@@ -83,7 +86,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "外式 ・ 穿中級內力強化",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_勁柔拳#k0004"
     },
     {
      "name": "裏式 ・ 溯",
@@ -101,7 +105,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "裏式 ・ 疾中級內力強化",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_勁柔拳#k0005"
     },
     {
      "name": "始式 ・ 流刃",
@@ -119,7 +124,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "外式 ・ 穿裏式 ・ 溯 高級內力強化",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_勁柔拳#k0006"
     },
     {
      "name": "終式 ・ 無痕",
@@ -137,7 +143,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "始式 ・ 流刃",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_勁柔拳#k0007"
     }
    ]
   }

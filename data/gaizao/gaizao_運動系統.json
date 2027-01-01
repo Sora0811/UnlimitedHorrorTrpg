@@ -43,7 +43,8 @@
      "branch": "碳化陶瓷合金骨骼",
      "priceDefault": null,
      "effectivePrice": "D+500",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_運動系統#l0001"
     },
     {
      "level": "C",
@@ -66,12 +67,14 @@
       }
      ],
      "special": "由於缺少3點屬性，額外獲得1個特性。",
-     "text": "位置：骨骼\n\n前提：碳化陶瓷合金骨骼\n\n是碳化陶瓷合金骨骼的升級版，擁有之前的全部效果，並且擁有以下增強",
+     "text": "位置：骨骼\n\n是碳化陶瓷合金骨骼的升級版，擁有之前的全部效果，並且擁有以下增強",
      "attributes": "耐力+3",
      "branch": "超合金納米骨骼",
      "priceDefault": null,
      "effectivePrice": "C+1000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_運動系統#l0002",
+     "prerequisite": "碳化陶瓷合金骨骼"
     },
     {
      "level": "B",
@@ -94,12 +97,14 @@
       }
      ],
      "special": "由於缺少4點屬性，額外獲得1個特性。",
-     "text": "位置：骨骼\n\n前提：超合金納米骨骼\n\n是超合金納米骨骼的升級版，安裝了多個隱祕的電磁發生器力場，讓骨骼本身更堅固耐用。擁有之前的全部效果，並且擁有以下增強",
+     "text": "位置：骨骼\n\n是超合金納米骨骼的升級版，安裝了多個隱祕的電磁發生器力場，讓骨骼本身更堅固耐用。擁有之前的全部效果，並且擁有以下增強",
      "attributes": "耐力+4",
      "branch": "超電磁骨骼",
      "priceDefault": null,
      "effectivePrice": "B+2000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_運動系統#l0003",
+     "prerequisite": "超合金納米骨骼"
     },
     {
      "level": "A",
@@ -122,12 +127,14 @@
       }
      ],
      "special": null,
-     "text": "位置：骨骼\n\n前提：超電磁骨骼\n\n是超電磁的升級版，擁有其原先的所有效果，用多個力場發生器並行工作，使骨骼成爲強作用力物質，不僅擁有之前的全部效果，並且擁有以下增強",
+     "text": "位置：骨骼\n\n是超電磁的升級版，擁有其原先的所有效果，用多個力場發生器並行工作，使骨骼成爲強作用力物質，不僅擁有之前的全部效果，並且擁有以下增強",
      "attributes": "耐力+6",
      "branch": "強作用力骨骼",
      "priceDefault": null,
      "effectivePrice": "A+4000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_運動系統#l0004",
+     "prerequisite": "超電磁骨骼"
     },
     {
      "level": "D",
@@ -163,7 +170,8 @@
      "branch": "骨骼鍊金術",
      "priceDefault": null,
      "effectivePrice": "D+500",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_運動系統#l0005"
     },
     {
      "level": "C",
@@ -190,12 +198,14 @@
       }
      ],
      "special": "由於缺少3點屬性，額外獲得1個特性。",
-     "text": "位置：骨骼\n\n前提：骨骼鍊金術\n\n是骨骼鍊金術的升級版，擁有之前的全部效果，並且擁有以下增強",
+     "text": "位置：骨骼\n\n是骨骼鍊金術的升級版，擁有之前的全部效果，並且擁有以下增強",
      "attributes": "耐力+3",
      "branch": "符咒骨骼",
      "priceDefault": null,
      "effectivePrice": "C+1000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_運動系統#l0006",
+     "prerequisite": "骨骼鍊金術"
     },
     {
      "level": "B",
@@ -222,12 +232,14 @@
       }
      ],
      "special": "由於缺少4點屬性，額外獲得1個特性。",
-     "text": "位置：骨骼\n\n前提：符咒骨骼\n\n是符咒骨骼的升級版，擁有之前的全部效果，並且擁有以下增強――",
+     "text": "位置：骨骼\n\n是符咒骨骼的升級版，擁有之前的全部效果，並且擁有以下增強――",
      "attributes": "耐力+4",
      "branch": "魔像骨骼",
      "priceDefault": null,
      "effectivePrice": "B+2000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_運動系統#l0007",
+     "prerequisite": "符咒骨骼"
     },
     {
      "level": "A",
@@ -254,12 +266,14 @@
       }
      ],
      "special": "由於缺少6點屬性，額外獲得1個特性。",
-     "text": "位置：骨骼\n\n前提：魔像骨骼\n\n是魔像骨骼的升級版，擁有之前的全部效果，並且擁有以下增強――",
+     "text": "位置：骨骼\n\n是魔像骨骼的升級版，擁有之前的全部效果，並且擁有以下增強――",
      "attributes": "耐力+6",
      "branch": "堅不可摧骨骼",
      "priceDefault": null,
      "effectivePrice": "A+4000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_運動系統#l0008",
+     "prerequisite": "魔像骨骼"
     },
     {
      "level": "D",
@@ -295,7 +309,8 @@
      "branch": "蛋白質生化肌肉",
      "priceDefault": null,
      "effectivePrice": "D+500",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_運動系統#l0009"
     },
     {
      "level": "C",
@@ -322,12 +337,14 @@
       }
      ],
      "special": "由於缺少3點屬性，額外獲得1個特性。",
-     "text": "位置：肌肉\n\n前提：蛋白質生化肌肉\n\n是蛋白質生化肌肉的升級版，除了可以快速收縮－舒張來取得更大的力量之外，還可以保持普通生物難以做到的穩定和精確。擁有之前的全部效果，並且擁有以下增強",
+     "text": "位置：肌肉\n\n是蛋白質生化肌肉的升級版，除了可以快速收縮－舒張來取得更大的力量之外，還可以保持普通生物難以做到的穩定和精確。擁有之前的全部效果，並且擁有以下增強",
      "attributes": "力量+3",
      "branch": "蛋白質生化肌肉II型",
      "priceDefault": null,
      "effectivePrice": "C+1000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_運動系統#l0010",
+     "prerequisite": "蛋白質生化肌肉"
     },
     {
      "level": "B",
@@ -354,12 +371,14 @@
       }
      ],
      "special": "由於缺少4點屬性，額外獲得1個特性。",
-     "text": "位置：肌肉\n\n前提：蛋白質生化肌肉II型\n\n質之中加入了大量的納米機械鏈接，不但擁有之前的全部效果，並且擁有以下增強――",
+     "text": "位置：肌肉\n\n質之中加入了大量的納米機械鏈接，不但擁有之前的全部效果，並且擁有以下增強――",
      "attributes": "力量+4",
      "branch": "納米肌肉",
      "priceDefault": null,
      "effectivePrice": "B+2000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_運動系統#l0011",
+     "prerequisite": "蛋白質生化肌肉II型"
     },
     {
      "level": "A",
@@ -386,12 +405,14 @@
       }
      ],
      "special": "由於缺少6點屬性，額外獲得1個特性。",
-     "text": "位置：肌肉\n\n前提：納米肌肉\n\n是納米肌肉的升級版，不但擁有之前的全部效果，並且擁有以下增強――",
+     "text": "位置：肌肉\n\n是納米肌肉的升級版，不但擁有之前的全部效果，並且擁有以下增強――",
      "attributes": "力量+6",
      "branch": "SEERS細胞進化肌肉",
      "priceDefault": null,
      "effectivePrice": "A+4000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_運動系統#l0012",
+     "prerequisite": "納米肌肉"
     },
     {
      "level": "D",
@@ -419,7 +440,8 @@
      "branch": "人工超彈性皮膚",
      "priceDefault": null,
      "effectivePrice": "D+500",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_運動系統#l0013"
     },
     {
      "level": "C",
@@ -442,12 +464,14 @@
       }
      ],
      "special": "由於沒有屬性，額外獲得2個特性。",
-     "text": "位置：皮膚\n\n前提：人工超彈性皮膚\n\n人工超彈性皮膚的升級版",
+     "text": "位置：皮膚\n\n人工超彈性皮膚的升級版",
      "attributes": null,
      "branch": "裝甲皮膚",
      "priceDefault": null,
      "effectivePrice": "C+1000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_運動系統#l0014",
+     "prerequisite": "人工超彈性皮膚"
     },
     {
      "level": "C",
@@ -470,12 +494,14 @@
       }
      ],
      "special": "由於沒有屬性，額外獲得2個特性。",
-     "text": "位置：皮膚\n\n前提：人工超彈性皮膚\n\n用特殊方法將皮膚徹底處理，轉換成非人類的材質，並帶來一些特殊的效果。",
+     "text": "位置：皮膚\n\n用特殊方法將皮膚徹底處理，轉換成非人類的材質，並帶來一些特殊的效果。",
      "attributes": null,
      "branch": "自由行動皮膚",
      "priceDefault": null,
      "effectivePrice": "C+1000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_運動系統#l0015",
+     "prerequisite": "人工超彈性皮膚"
     },
     {
      "level": "B",
@@ -494,12 +520,14 @@
       }
      ],
      "special": "本皮膚改造帶來的盔甲在多重着甲時視爲液態盔甲。",
-     "text": "前提：裝甲皮膚 或者自由行動皮膚\n\n這是隱匿皮膚的升級版，擁有其全部功能，並大大增強了它對各種能量的利用和調整能力，有以下功能改變：",
+     "text": "這是隱匿皮膚的升級版，擁有其全部功能，並大大增強了它對各種能量的利用和調整能力，有以下功能改變：",
      "attributes": null,
      "branch": "鏡面皮膚",
      "priceDefault": null,
      "effectivePrice": "B+2000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_運動系統#l0016",
+     "prerequisite": "裝甲皮膚 或者自由行動皮膚"
     }
    ]
   },
@@ -512,406 +540,464 @@
      "level": "D",
      "rank": "四特性",
      "text": "獲得3天生防禦，獲得1dr/精金",
-     "branch": "碳化陶瓷合金骨骼"
+     "branch": "碳化陶瓷合金骨骼",
+     "uid": "gaizao_運動系統#f0001"
     },
     {
      "name": "排他",
      "level": "D",
      "rank": "無",
      "text": "不可與骨骼鍊金術共存",
-     "branch": "碳化陶瓷合金骨骼"
+     "branch": "碳化陶瓷合金骨骼",
+     "uid": "gaizao_運動系統#f0002"
     },
     {
      "name": "能耗",
      "level": "D",
      "rank": "無",
      "text": "佔據3能源上限。",
-     "branch": "碳化陶瓷合金骨骼"
+     "branch": "碳化陶瓷合金骨骼",
+     "uid": "gaizao_運動系統#f0003"
     },
     {
      "name": "超載",
      "level": "D",
      "rank": "無",
      "text": "再獲得2點耐力，只能超載1次。",
-     "branch": "碳化陶瓷合金骨骼"
+     "branch": "碳化陶瓷合金骨骼",
+     "uid": "gaizao_運動系統#f0004"
     },
     {
      "name": "提升―鋼筋鐵骨",
      "level": "C",
      "rank": "三特性",
      "text": "天生防禦再獲得3點，獲得2DR/神兵，生命值上限增加3點。",
-     "branch": "超合金納米骨骼"
+     "branch": "超合金納米骨骼",
+     "uid": "gaizao_運動系統#f0005"
     },
     {
      "name": "能耗",
      "level": "C",
      "rank": "無",
      "text": "佔據9能源上限。",
-     "branch": "超合金納米骨骼"
+     "branch": "超合金納米骨骼",
+     "uid": "gaizao_運動系統#f0006"
     },
     {
      "name": "超載",
      "level": "C",
      "rank": "無",
      "text": "再獲得3點耐力，只能超載2次。",
-     "branch": "超合金納米骨骼"
+     "branch": "超合金納米骨骼",
+     "uid": "gaizao_運動系統#f0007"
     },
     {
      "name": "提升―鋼筋鐵骨",
      "level": "B",
      "rank": "四特性",
      "text": "天生防禦再獲得6點，獲得6DR/魔法，以及4DR/神兵，2DR/- ，生命值上限再增加5點。",
-     "branch": "超電磁骨骼"
+     "branch": "超電磁骨骼",
+     "uid": "gaizao_運動系統#f0008"
     },
     {
      "name": "能耗",
      "level": "B",
      "rank": "無",
      "text": "佔據15能源上限。",
-     "branch": "超電磁骨骼"
+     "branch": "超電磁骨骼",
+     "uid": "gaizao_運動系統#f0009"
     },
     {
      "name": "超載",
      "level": "B",
      "rank": "無",
      "text": "再獲得4點耐力，只能超載3次。",
-     "branch": "超電磁骨骼"
+     "branch": "超電磁骨骼",
+     "uid": "gaizao_運動系統#f0010"
     },
     {
      "name": "提升―鋼筋鐵骨",
      "level": "A",
      "rank": "三特性",
      "text": "天生防禦再獲得12點，獲得8DR/魔法，以及6DR/神兵，4DR/-，生命值上限再提升10點。",
-     "branch": "強作用力骨骼"
+     "branch": "強作用力骨骼",
+     "uid": "gaizao_運動系統#f0011"
     },
     {
      "name": "能耗",
      "level": "A",
      "rank": "無",
      "text": "佔據30能源上限。",
-     "branch": "強作用力骨骼"
+     "branch": "強作用力骨骼",
+     "uid": "gaizao_運動系統#f0012"
     },
     {
      "name": "超載",
      "level": "A",
      "rank": "無",
      "text": "再獲得6點耐力，只能超載4次。",
-     "branch": "強作用力骨骼"
+     "branch": "強作用力骨骼",
+     "uid": "gaizao_運動系統#f0013"
     },
     {
      "name": "本質改變",
      "level": "D",
      "rank": "無",
      "text": "本改造的本質變爲魔幻本質，並且後續的升級皆爲魔幻本質。",
-     "branch": "骨骼鍊金術"
+     "branch": "骨骼鍊金術",
+     "uid": "gaizao_運動系統#f0014"
     },
     {
      "name": "鍊金骨骼",
      "level": "D",
      "rank": "三特性",
      "text": "強韌檢定獲得3DP器械加值。反射檢定獲得3DP器械加值，生命值上限增加2點。",
-     "branch": "骨骼鍊金術"
+     "branch": "骨骼鍊金術",
+     "uid": "gaizao_運動系統#f0015"
     },
     {
      "name": "排他",
      "level": "D",
      "rank": "無",
      "text": "不可與碳化陶瓷合金骨骼共存。",
-     "branch": "骨骼鍊金術"
+     "branch": "骨骼鍊金術",
+     "uid": "gaizao_運動系統#f0016"
     },
     {
      "name": "能耗",
      "level": "D",
      "rank": "無",
      "text": "佔據3能源上限。",
-     "branch": "骨骼鍊金術"
+     "branch": "骨骼鍊金術",
+     "uid": "gaizao_運動系統#f0017"
     },
     {
      "name": "超載",
      "level": "D",
      "rank": "無",
      "text": "再獲得2點耐力，只能超載1次。",
-     "branch": "骨骼鍊金術"
+     "branch": "骨骼鍊金術",
+     "uid": "gaizao_運動系統#f0018"
     },
     {
      "name": "提升―鍊金骨骼",
      "level": "C",
      "rank": "雙特性",
      "text": "強韌檢定再獲得3DP器械加值。反射檢定再獲得3DP器械加值，生命值上限再增加3點。",
-     "branch": "符咒骨骼"
+     "branch": "符咒骨骼",
+     "uid": "gaizao_運動系統#f0019"
     },
     {
      "name": "差價補全",
      "level": "C",
      "rank": "無",
      "text": "可以支付差價進行升級。",
-     "branch": "符咒骨骼"
+     "branch": "符咒骨骼",
+     "uid": "gaizao_運動系統#f0020"
     },
     {
      "name": "能耗",
      "level": "C",
      "rank": "無",
      "text": "佔據9能源上限。",
-     "branch": "符咒骨骼"
+     "branch": "符咒骨骼",
+     "uid": "gaizao_運動系統#f0021"
     },
     {
      "name": "超載",
      "level": "C",
      "rank": "無",
      "text": "再獲得3點耐力，只能超載2次。",
-     "branch": "符咒骨骼"
+     "branch": "符咒骨骼",
+     "uid": "gaizao_運動系統#f0022"
     },
     {
      "name": "提升―鍊金骨骼",
      "level": "B",
      "rank": "三特性",
      "text": "強韌檢定再獲得6DP器械加值。反射檢定再獲得6DP器械加值，生命值上限再增加5點。",
-     "branch": "魔像骨骼"
+     "branch": "魔像骨骼",
+     "uid": "gaizao_運動系統#f0023"
     },
     {
      "name": "差價補全",
      "level": "B",
      "rank": "無",
      "text": "可以支付差價進行升級。",
-     "branch": "魔像骨骼"
+     "branch": "魔像骨骼",
+     "uid": "gaizao_運動系統#f0024"
     },
     {
      "name": "能耗",
      "level": "B",
      "rank": "無",
      "text": "佔據15能源上限。",
-     "branch": "魔像骨骼"
+     "branch": "魔像骨骼",
+     "uid": "gaizao_運動系統#f0025"
     },
     {
      "name": "超載",
      "level": "B",
      "rank": "無",
      "text": "再獲得4點耐力，只能超載3次。",
-     "branch": "魔像骨骼"
+     "branch": "魔像骨骼",
+     "uid": "gaizao_運動系統#f0026"
     },
     {
      "name": "提升―鍊金骨骼",
      "level": "A",
      "rank": "三特性",
      "text": "強韌檢定再獲得12DP器械加值。反射檢定再獲得12DP器械加值，生命值上限再增加10點。",
-     "branch": "堅不可摧骨骼"
+     "branch": "堅不可摧骨骼",
+     "uid": "gaizao_運動系統#f0027"
     },
     {
      "name": "差價補全",
      "level": "A",
      "rank": "無",
      "text": "可以支付差價進行升級。",
-     "branch": "堅不可摧骨骼"
+     "branch": "堅不可摧骨骼",
+     "uid": "gaizao_運動系統#f0028"
     },
     {
      "name": "能耗",
      "level": "A",
      "rank": "無",
      "text": "佔據30能源上限。",
-     "branch": "堅不可摧骨骼"
+     "branch": "堅不可摧骨骼",
+     "uid": "gaizao_運動系統#f0029"
     },
     {
      "name": "超載",
      "level": "A",
      "rank": "無",
      "text": "再獲得6點耐力，只能超載4次。",
-     "branch": "堅不可摧骨骼"
+     "branch": "堅不可摧骨骼",
+     "uid": "gaizao_運動系統#f0030"
     },
     {
      "name": "人造肌肉",
      "level": "D",
      "rank": "雙特性",
      "text": "你的近戰物理攻擊獲得1點附加成功，你的遠程攻擊獲得3DP器械加值。",
-     "branch": "蛋白質生化肌肉"
+     "branch": "蛋白質生化肌肉",
+     "uid": "gaizao_運動系統#f0031"
     },
     {
      "name": "高速移動",
      "level": "D",
      "rank": "無",
      "text": "你的陸地移動速度增加你人機改造最高支線等級（D1,C2,B3,A4）*10米。",
-     "branch": "蛋白質生化肌肉"
+     "branch": "蛋白質生化肌肉",
+     "uid": "gaizao_運動系統#f0032"
     },
     {
      "name": "槽位增加",
      "level": "D",
      "rank": "無",
      "text": "背部槽位+1.",
-     "branch": "蛋白質生化肌肉"
+     "branch": "蛋白質生化肌肉",
+     "uid": "gaizao_運動系統#f0033"
     },
     {
      "name": "能耗",
      "level": "D",
      "rank": "無",
      "text": "佔據3點能源上限。",
-     "branch": "蛋白質生化肌肉"
+     "branch": "蛋白質生化肌肉",
+     "uid": "gaizao_運動系統#f0034"
     },
     {
      "name": "超載",
      "level": "D",
      "rank": "無",
      "text": "再獲得2點力量，只能超載1次。",
-     "branch": "蛋白質生化肌肉"
+     "branch": "蛋白質生化肌肉",
+     "uid": "gaizao_運動系統#f0035"
     },
     {
      "name": "提升―人造肌肉",
      "level": "C",
      "rank": "雙特性",
      "text": "近戰攻擊再獲得1點附加成功，遠程攻擊再獲得3DP器械加值，獲得1點全能量抗力。",
-     "branch": "蛋白質生化肌肉II型"
+     "branch": "蛋白質生化肌肉II型",
+     "uid": "gaizao_運動系統#f0036"
     },
     {
      "name": "槽位增加",
      "level": "C",
      "rank": "無",
      "text": "背部槽位+1.",
-     "branch": "蛋白質生化肌肉II型"
+     "branch": "蛋白質生化肌肉II型",
+     "uid": "gaizao_運動系統#f0037"
     },
     {
      "name": "能耗",
      "level": "C",
      "rank": "無",
      "text": "佔據9點能源上限。",
-     "branch": "蛋白質生化肌肉II型"
+     "branch": "蛋白質生化肌肉II型",
+     "uid": "gaizao_運動系統#f0038"
     },
     {
      "name": "超載",
      "level": "C",
      "rank": "無",
      "text": "再獲得3點力量，只能超載2次。",
-     "branch": "蛋白質生化肌肉II型"
+     "branch": "蛋白質生化肌肉II型",
+     "uid": "gaizao_運動系統#f0039"
     },
     {
      "name": "提升―人造肌肉",
      "level": "B",
      "rank": "雙特性",
      "text": "近戰攻擊再獲得2點附加成功，遠程攻擊再獲得6DP器械加值，再獲得1點全能量抗力。\n\n槽位增加：背部槽位+1.",
-     "branch": "納米肌肉"
+     "branch": "納米肌肉",
+     "uid": "gaizao_運動系統#f0040"
     },
     {
      "name": "能耗",
      "level": "B",
      "rank": "無",
      "text": "佔據15點能源上限。",
-     "branch": "納米肌肉"
+     "branch": "納米肌肉",
+     "uid": "gaizao_運動系統#f0041"
     },
     {
      "name": "超載",
      "level": "B",
      "rank": "無",
      "text": "再獲得4點力量，只能超載3次。",
-     "branch": "納米肌肉"
+     "branch": "納米肌肉",
+     "uid": "gaizao_運動系統#f0042"
     },
     {
      "name": "高速移動",
      "level": "B",
      "rank": "無",
      "text": "高速移動",
-     "branch": "納米肌肉"
+     "branch": "納米肌肉",
+     "uid": "gaizao_運動系統#f0043"
     },
     {
      "name": "提升―人造肌肉",
      "level": "A",
      "rank": "雙特性",
      "text": "近戰攻擊再獲得4點附加成功，遠程攻擊再獲得12DP器械加值，再獲得2點全能量抗力。",
-     "branch": "SEERS細胞進化肌肉"
+     "branch": "SEERS細胞進化肌肉",
+     "uid": "gaizao_運動系統#f0044"
     },
     {
      "name": "進化肌肉",
      "level": "A",
      "rank": "無",
      "text": "SEERS細胞會根據你的戰鬥經驗逐漸進化。你每獲得10點經驗（只需獲得即可，無需將其在此消耗），就可以選擇永久性提升1點力量、1點全能量抗力、近戰攻擊再獲得1點附加成功或者遠程攻擊再獲得3DP器械加值。這可以重複獲取。資源中給予紅利的資源，針對本效果紅利經驗也有效，但是針對資源中直接送經驗的資源無法獲得本效果。",
-     "branch": "SEERS細胞進化肌肉"
+     "branch": "SEERS細胞進化肌肉",
+     "uid": "gaizao_運動系統#f0045"
     },
     {
      "name": "能耗",
      "level": "A",
      "rank": "無",
      "text": "佔據30點能源上限。",
-     "branch": "SEERS細胞進化肌肉"
+     "branch": "SEERS細胞進化肌肉",
+     "uid": "gaizao_運動系統#f0046"
     },
     {
      "name": "超載",
      "level": "A",
      "rank": "無",
      "text": "再獲得6點力量，只能超載4次。",
-     "branch": "SEERS細胞進化肌肉"
+     "branch": "SEERS細胞進化肌肉",
+     "uid": "gaizao_運動系統#f0047"
     },
     {
      "name": "人造皮膚",
      "level": "D",
      "rank": "雙特性",
      "text": "你視爲穿戴一件輕甲：\n\n分類：輕甲\n\n盔甲基本屬性：盔甲防禦6/6\n\n盔甲特殊屬性：【防彈】",
-     "branch": "人工超彈性皮膚"
+     "branch": "人工超彈性皮膚",
+     "uid": "gaizao_運動系統#f0048"
     },
     {
      "name": "擬化",
      "level": "D",
      "rank": "三特性",
      "text": "你可以非常精確地讓皮膚的每一個部分變色，這可以做出任意形狀的紋身，或者讓你像變色龍一樣隨意變色，你可以融入環境，你獲得隱形，這是一個C級科技本質的反偵測效果。",
-     "branch": "人工超彈性皮膚"
+     "branch": "人工超彈性皮膚",
+     "uid": "gaizao_運動系統#f0049"
     },
     {
      "name": "耗能",
      "level": "D",
      "rank": "無",
      "text": "佔據3點能源上限。",
-     "branch": "人工超彈性皮膚"
+     "branch": "人工超彈性皮膚",
+     "uid": "gaizao_運動系統#f0050"
     },
     {
      "name": "提升―人造皮膚",
      "level": "C",
      "rank": "雙特性",
      "text": "皮膚的外表可以發生更完全的轉變，讓它變得更加堅固，這是肉眼可見的。在這種情況下，其盔甲防禦變爲8/8.並且盔甲特殊屬性獲得【防能量武器】特性。",
-     "branch": "裝甲皮膚"
+     "branch": "裝甲皮膚",
+     "uid": "gaizao_運動系統#f0051"
     },
     {
      "name": "提升―擬化",
      "level": "C",
      "rank": "三特性",
      "text": "你現在的反偵測等級變爲B級。",
-     "branch": "裝甲皮膚"
+     "branch": "裝甲皮膚",
+     "uid": "gaizao_運動系統#f0052"
     },
     {
      "name": "耗能",
      "level": "C",
      "rank": "無",
      "text": "佔據9點能源上限。",
-     "branch": "裝甲皮膚"
+     "branch": "裝甲皮膚",
+     "uid": "gaizao_運動系統#f0053"
     },
     {
      "name": "自由行動",
      "level": "C",
      "rank": "無",
      "text": "你免疫水壓帶來的影響。你免疫困難地形。你免疫環境帶來的環境減值。",
-     "branch": "自由行動皮膚"
+     "branch": "自由行動皮膚",
+     "uid": "gaizao_運動系統#f0054"
     },
     {
      "name": "融身入石",
      "level": "C",
      "rank": "三特性",
      "text": "每天一次，消耗10點能能源，每次持續1+每點耐力上的附加成功數/小時，可以裸身潛入地面，將沒有施加魔法的土石地面視爲水體，可以在其中以游泳速度行動，經過的地方會重新化爲堅固的土石。",
-     "branch": "自由行動皮膚"
+     "branch": "自由行動皮膚",
+     "uid": "gaizao_運動系統#f0055"
     },
     {
      "name": "能耗",
      "level": "C",
      "rank": "無",
      "text": "佔據9點能源上限。",
-     "branch": "自由行動皮膚"
+     "branch": "自由行動皮膚",
+     "uid": "gaizao_運動系統#f0056"
     },
     {
      "name": "鏡面",
      "level": "B",
      "rank": "四特性",
      "text": "你免疫C級以下能量武器的傷害，並具有2點全能量抗力，這可以跟人工肌肉提供的能量抗力疊加。同時你由“擬化”帶來的反偵測效果提升至B級。",
-     "branch": "鏡面皮膚"
+     "branch": "鏡面皮膚",
+     "uid": "gaizao_運動系統#f0057"
     },
     {
      "name": "能耗",
      "level": "B",
      "rank": "無",
      "text": "佔據15點能源",
-     "branch": "鏡面皮膚"
+     "branch": "鏡面皮膚",
+     "uid": "gaizao_運動系統#f0058"
     }
    ]
   },

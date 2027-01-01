@@ -76,14 +76,15 @@ def render_tree_features(items):
     return '\n'.join(out)
 
 
-def render_levels(sec, featmap=None, opt_all=None, feat_anchor=None, used_anchors=None, featname=None):
+def render_levels(sec, featmap=None, opt_all=None, feat_anchor=None, used_anchors=None, featname=None, docctx=None):
     featmap = featmap or {}
     opt_all = opt_all or {}
     feat_anchor = feat_anchor or {}
     used_anchors = used_anchors if used_anchors is not None else set()
     featname = featname or {}
+    docctx = docctx or {}
     sid = sec.get('_i', 0)
-    out = [f'<section id="sec-{abs(hash(sec.get("title","")))}" class="block"><h2>{esc(sec.get("title", "等級"))}</h2><div class="levels">']
+    out = [f'<section class="block"><h2>{esc(sec.get("title", "等級"))}</h2><div class="levels">']
     for j, r in enumerate(sec.get('rows', [])):
         badge = r.get('level') or ''
         label = r.get('label') or ''
@@ -96,6 +97,12 @@ def render_levels(sec, featmap=None, opt_all=None, feat_anchor=None, used_anchor
             out.append(f'<span class="price">{esc(price)}</span>')
         elif r.get('effectivePrice'):
             out.append(f'<span class="price price-rule" title="原文未標此級價格；依規則預設價">{esc(r["effectivePrice"])}<small>（預設價）</small></span>')
+        if '自訂' in str(badge):
+            out.append('<span class="flag flag-custom">自訂層</span>')
+        if docctx.get('selectionRules'):
+            out.append('<span class="flag flag-sel">選開</span>')
+        if docctx.get('reviewStatus'):
+            out.append('<span class="flag flag-review">' + esc(str(docctx['reviewStatus'])) + '</span>')
         out.append('<button class="copy" type="button" onclick="copyCard(this)">複製本級</button></div>')
         if r.get('branch'):
             out.append(f'<div class="lv-branch">{esc(r["branch"])}</div>')
@@ -111,6 +118,27 @@ def render_levels(sec, featmap=None, opt_all=None, feat_anchor=None, used_anchor
             marks.append(f'<span class="mark bonus">基本加成：{esc(r["bonus"])}</span>')
         if marks:
             out.append('<div class="marks">' + ''.join(marks) + '</div>')
+        lim = []
+        if docctx:
+            if docctx.get('prerequisite'):
+                lim.append(('共通前提', docctx['prerequisite']))
+            if r.get('prerequisite'):
+                lim.append(('購買前提', r['prerequisite']))
+            if r.get('note'):
+                lim.append(('備註', r['note']))
+            for sr in (docctx.get('selectionRules') or []):
+                lim.append(('選開規則', sr))
+            if docctx.get('reviewStatus'):
+                lim.append(('審核狀態', str(docctx['reviewStatus']) + ('：' + str(docctx['reviewNote']) if docctx.get('reviewNote') else '')))
+        if lim:
+            out.append('<div class="lv-limits">')
+            for k, v in lim:
+                v = str(v)
+                if '\n' in v:
+                    out.append(f'<div class="lim"><b>{esc(k)}：</b>{paras(v)}</div>')
+                else:
+                    out.append(f'<p class="lim"><b>{esc(k)}：</b>{esc(v)}</p>')
+            out.append('</div>')
         tr = r.get('traits') or []
         if tr:
             out.append('<div class="trait-blocks">')
@@ -347,6 +375,200 @@ def render_children(sec):
     return '\n'.join(out)
 
 
+def _feat_of(featmap, featname, r, nm):
+    k1 = (r.get('branch') or None, r.get('level'), nm)
+    k2 = (None, r.get('level'), nm)
+    it = featmap.get(k1) or featmap.get(k2) or {}
+    matched = k1 if k1 in featmap else (k2 if k2 in featmap else None)
+    if not it and featname.get(nm):
+        it = featname[nm]
+        matched = (it.get('branch') or None, it.get('level'), nm)
+    return it, matched
+
+
+def _docctx(d):
+    return {
+        'prerequisite': d.get('prerequisite'),
+        'selectionRules': d.get('selectionRules') or [],
+        'reviewStatus': d.get('reviewStatus'),
+        'reviewNote': d.get('reviewNote'),
+    }
+
+
+def _price_text(r):
+    eff = r.get('effectivePrice') if r.get('effectivePrice') is not None else r.get('price')
+    if not eff:
+        return '未標'
+    if not r.get('price'):
+        return str(eff) + '（預設價）'
+    return str(eff)
+
+
+def _marks_lines(r):
+    out = []
+    if r.get('pool'):
+        out.append('能量池：' + str(r['pool']))
+    for t in (r.get('trees') or []):
+        out.append('技能樹：' + str(t))
+    if r.get('attributes'):
+        out.append('屬性：' + str(r['attributes']))
+    if r.get('bonus'):
+        out.append('基本加成：' + str(r['bonus']))
+    return out
+
+
+def level_copy_text(d, r, featmap, featname, docctx):
+    """本級複製文字：名稱、級別、實際價格、有效能力、適用前提、限制／選開／審核。"""
+    lines = []
+    lv = str(r.get('level') or '')
+    lab = (r.get('label') or '').strip()
+    title = d.get('name', '')
+    head = title + (' — ' + ' '.join(x for x in (lv, lab if lab and lab not in (lv, lv + '級', lv + ' 級') else '') if x) if lv else '')
+    lines.append(head)
+    if r.get('branch'):
+        lines.append('分支：' + str(r['branch']))
+    lines.append('價格：' + _price_text(r))
+    if docctx.get('prerequisite'):
+        lines.append('共通前提：' + str(docctx['prerequisite']))
+    if r.get('prerequisite'):
+        lines.append('購買前提：' + str(r['prerequisite']))
+    lines.extend(_marks_lines(r))
+    if r.get('pick') or r.get('gift'):
+        if r.get('gift'):
+            lines.append('贈送：' + str(r['gift']))
+        if r.get('pick'):
+            lines.append('擇招：' + str(r['pick']))
+    elif r.get('special'):
+        lines.append('特殊：' + str(r['special']))
+    if r.get('note'):
+        lines.append('備註：' + str(r['note']))
+    tr = r.get('traits') or []
+    if tr:
+        lines.append('特性：')
+        for t in tr:
+            nm = t.get('name', '')
+            it, _ = _feat_of(featmap, featname, r, nm)
+            rk = it.get('rank') or t.get('rank') or ''
+            lines.append('・' + nm + (('（' + str(rk) + '）') if rk and rk != '無' else ''))
+            if it.get('text'):
+                lines.append(str(it['text']))
+    if r.get('text'):
+        lines.append('等級描述：' + str(r['text']))
+    for sr in (docctx.get('selectionRules') or []):
+        lines.append('選開規則：' + str(sr))
+    if docctx.get('reviewStatus'):
+        lines.append('審核狀態：' + str(docctx['reviewStatus']) + ('：' + str(docctx['reviewNote']) if docctx.get('reviewNote') else ''))
+    return '\n'.join(lines)
+
+
+def _strike_text(t, strikes):
+    s = str(t or '')
+    for x in strikes or []:
+        if x:
+            s = s.replace(x, '')
+    return s
+
+
+def _pv_para_html(t, strikes):
+    return ''.join('<p>' + esc(x) + '</p>' for x in re.split(r'\n+', t or '') if x.strip())
+
+
+def build_preview_data(d, featmap, featname):
+    """選級預覽：每個等級的 HTML（含刪線）與可獨立閱讀的複製文字。"""
+    cfg = d.get('level_preview') or {}
+    levels = cfg.get('levels') or ['D', 'C', 'B', 'A', 'AA', 'S']
+    def ix(l):
+        return levels.index(l) if l in levels else 99
+    secs = d.get('sections') or []
+    rows = [r for s in secs if s.get('kind') == 'levels' for r in s.get('rows', [])]
+    feats = [it for s in secs if s.get('kind') == 'features' for it in s.get('items', [])]
+    ctx = _docctx(d)
+    out = {}
+    for lv in levels:
+        html = []
+        bodycopy = []
+        if (cfg.get('mode') or 'traits') == 'matrix':
+            mat = None
+            for s in secs:
+                if s.get('kind') == 'matrix' and s.get('headers') and '等級' in str(s['headers'][0]) and mat is None:
+                    mat = s
+            if mat:
+                row = next((r for r in mat.get('rows', []) if str(r[0]) == str(lv)), None)
+                if row:
+                    html.append('<table class="pv-table"><thead><tr>' + ''.join('<th>' + esc(h) + '</th>' for h in mat['headers']) + '</tr></thead><tbody><tr>' + ''.join('<td>' + esc(c) + '</td>' for c in row) + '</tr></tbody></table>')
+                    bodycopy.append('（矩陣列）' + ' ｜ '.join(str(c) for c in row))
+            for r in rows:
+                if r.get('text') and ix(r.get('level')) <= ix(lv) and ix(r.get('level')) < 99:
+                    html.append('<div class="pv-ver pv-current"><h4>' + esc(r.get('label') or r.get('level')) + '</h4><div class="pv-text">' + _pv_para_html(r['text'], None) + '</div></div>')
+                    bodycopy.append('[' + str(r.get('level')) + '] ' + str(r.get('label') or '') + '\n' + str(r['text']))
+        else:
+            order = []; groups = {}
+            for f in feats:
+                if ix(f.get('level') or '') > ix(lv):
+                    continue
+                nm = f.get('name') or ''
+                base = re.sub(r'^提升[-—–－]+\s*', '', nm)
+                if base not in groups:
+                    groups[base] = []; order.append(base)
+                groups[base].append(f)
+            for base in order:
+                vs = sorted(groups[base], key=lambda f: ix(f.get('level')))
+                is_chain = len(vs) > 1 and any(re.match(r'^提升[-—–－]+', f.get('name') or '') for f in vs)
+                if is_chain:
+                    amb = []
+                    for i, f in enumerate(vs):
+                        later = vs[i + 1:]
+                        strikes = []
+                        for g in later:
+                            strikes += (g.get('replaces') or [])
+                        text = str(f.get('text') or '')
+                        ps = ''.join('<p>' + esc(x) + '</p>' for x in re.split(r'\n+', text) if x.strip())
+                        for s0 in strikes:
+                            if s0 and esc(s0) in ps:
+                                ps = ps.replace(esc(s0), '<del>' + esc(s0) + '</del>')
+                        cur = (i == len(vs) - 1)
+                        html.append('<div class="pv-ver' + (' pv-current' if cur else '') + '"><h4>' + esc((f.get('level') or '') + ' ' + (f.get('name') or '')) + '<span class="pv-tag">' + ('（現行）' if cur else '（舊版）') + '</span></h4><div class="pv-text">' + ps + '</div></div>')
+                        if cur:
+                            bodycopy.append('【' + str(f.get('level') or '') + ' ' + str(f.get('name') or '') + '（現行）】\n' + text)
+                        else:
+                            eff = _strike_text(text, [x for g in vs[i + 1:] for x in (g.get('replaces') or [])])
+                            bodycopy.append('【' + str(f.get('level') or '') + ' ' + str(f.get('name') or '') + '（舊版；已扣除被取代句段）】\n' + eff)
+                        if f is not vs[-1] and len(strikes) > 1:
+                            amb.append(f.get('name'))
+                    if amb:
+                        bodycopy.append('（註：%s 的取代為多句段改寫，對應關係待裁定；已在文字中保留現行與舊版殘留。）' % '、'.join(amb))
+                else:
+                    f = vs[-1]
+                    html.append('<div class="pv-ver pv-current"><h4>' + esc((f.get('level') or '') + ' ' + (f.get('name') or '')) + '</h4><div class="pv-text">' + _pv_para_html(f.get('text'), None) + '</div></div>')
+                    bodycopy.append('【' + str(f.get('level') or '') + ' ' + str(f.get('name') or '') + '】\n' + str(f.get('text') or ''))
+        # 累計等級條件（供複製獨立閱讀）
+        cond = []
+        for r in rows:
+            if ix(r.get('level')) <= ix(lv) and ix(r.get('level')) < 99:
+                bits = ['[' + str(r.get('level') or '') + (('：' + str(r.get('label'))) if r.get('label') and str(r.get('label')) not in (str(r.get('level') or ''), str(r.get('level') or '') + '級', str(r.get('level') or '') + ' 級') else '') + ']']
+                bits.append('價格 ' + _price_text(r))
+                if r.get('prerequisite'):
+                    bits.append('購買前提：' + str(r['prerequisite']))
+                bits += _marks_lines(r)
+                if r.get('special'):
+                    bits.append('特殊：' + str(r['special']))
+                if r.get('text'):
+                    bits.append('描述：' + str(r['text']))
+                cond.append(' ｜ '.join(bits))
+        head = [d.get('name', '') + '（選級：' + str(lv) + '）']
+        if d.get('essence'):
+            head.append('本質：' + str(d['essence']))
+        if ctx.get('prerequisite'):
+            head.append('共通前提：' + str(ctx['prerequisite']))
+        for sr in ctx.get('selectionRules') or []:
+            head.append('選開規則：' + str(sr))
+        if ctx.get('reviewStatus'):
+            head.append('審核狀態：' + str(ctx['reviewStatus']) + ('：' + str(ctx['reviewNote']) if ctx.get('reviewNote') else ''))
+        copytxt = '\n'.join(head) + '\n\n── 等級資訊（截至 ' + str(lv) + ' 級）──\n' + '\n'.join(cond) + '\n\n── 有效特性（截至 ' + str(lv) + ' 級）──\n' + '\n\n'.join(bodycopy)
+        out[lv] = {'html': '\n'.join(html), 'copy': copytxt}
+    return out
+
+
 def render_level_preview(cfg):
     levels = cfg.get('levels') or ['D', 'C', 'B', 'A', 'AA', 'S']
     out = [f'<section id="lvl-preview" class="block preview-board"><h2>{esc(cfg.get("title", "選級預覽"))}</h2>']
@@ -409,6 +631,17 @@ h2::before{content:"◆";color:var(--accent);font-size:.7em;margin-right:10px;ve
 .price{margin-left:auto;font-family:Georgia,"Times New Roman",serif;font-size:1rem;font-weight:700;color:var(--accent);background:#fbf1df;border:1px solid #e8d3a9;border-radius:999px;padding:2px 14px;white-space:nowrap}
 .price-rule{background:#f4f4f2;border-color:#d8d8d3;color:#6b6b66;font-weight:600}
 .price-rule small{font-size:.72rem;font-weight:400;margin-left:2px}
+.flag{display:inline-block;font-size:.72rem;font-weight:700;border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:2px;border:1px solid #c9b58a;color:#7a5a1e;background:#fbf4e2}
+.flag-sel{background:#eef4ea;border-color:#a9c29a;color:#33552a}
+.flag-review{background:#fbece6;border-color:#d8a390;color:#8c2f21}
+.flag-custom{background:#eef0f8;border-color:#a9b3d6;color:#2f3f7c}
+.lv-limits{margin-top:8px;padding:8px 12px;border-left:3px solid #b8862b;background:rgba(184,134,43,.07);font-size:.86rem;line-height:1.7}
+.lv-limits p,.lv-limits .lim{margin:2px 0}
+.lv-limits b{color:#7a5a1e}
+.limits{margin:12px 0 4px;padding:10px 14px;border-left:3px solid #b8862b;background:rgba(184,134,43,.07);font-size:.9rem}
+.limits p{margin:3px 0}
+.lim-title{margin:4px 0 2px;color:#7a5a1e}
+.flags{margin:6px 0 0}
 .lv-branch{font-size:.85rem;color:var(--muted);margin-top:4px}
 .marks{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
 .mark{font-size:.86rem;padding:2px 10px;border-radius:3px;background:#edf2f4;border:1px solid #cfdde3;color:var(--blue)}
@@ -547,8 +780,29 @@ def render(d):
         meta.append(f'<span><b>取得價格</b>{esc(d["oncePrice"])}</span>')
     if meta:
         out.append('<div class="meta">' + ''.join(meta) + '</div>')
+    _secs0 = d.get('sections') or []
+    _flags = []
+    if d.get('selectionRules'):
+        _flags.append('<span class="flag flag-sel">選開</span>')
+    if d.get('reviewStatus'):
+        _flags.append('<span class="flag flag-review">' + esc(str(d['reviewStatus'])) + '</span>')
+    if any(s.get('kind') == 'levels' and any('自訂' in str(r.get('level')) for r in s.get('rows', [])) for s in _secs0):
+        _flags.append('<span class="flag flag-custom">自訂層</span>')
+    if _flags:
+        out.append('<div class="flags">' + ''.join(_flags) + '</div>')
     if d.get('summary'):
         out.append('<div class="summary">' + paras(d['summary']) + '</div>')
+    if d.get('selectionRules') or d.get('reviewStatus'):
+        out.append('<div class="limits">')
+        if d.get('selectionRules'):
+            out.append('<p class="lim-title"><b>選開規則</b></p>')
+            for sr in d['selectionRules']:
+                out.append('<div class="lim">' + paras(sr) + '</div>')
+        if d.get('reviewStatus'):
+            out.append('<p class="lim-title"><b>審核狀態：' + esc(str(d['reviewStatus'])) + '</b></p>')
+            if d.get('reviewNote'):
+                out.append('<div class="lim">' + paras(d['reviewNote']) + '</div>')
+        out.append('</div>')
     out.append('</header>')
     secs = d.get('sections') or []
     # 特性全文 lookup：(branch, level, name) → feature item（branch 可為 None）
@@ -587,10 +841,10 @@ def render(d):
     for s in secs:
         if s.get('kind') == 'options':
             for tname in (s.get('traits') or ['呼吸法']):
-                d = opt_all.setdefault(tname, {})
+                _opt_d = opt_all.setdefault(tname, {})
                 for o in s.get('options', []):
                     for lv, txt in (o.get('benefits') or {}).items():
-                        d.setdefault(lv, []).append(txt)
+                        _opt_d.setdefault(lv, []).append(txt)
     options_sec = next((s for s in secs if s.get('kind') == 'options'), None)
     preview_cfg = d.get('level_preview') or None
     # TOC
@@ -631,6 +885,12 @@ def render(d):
     branch_bar_rendered = False
     tree_rendered = False
     used_feat_anchors = set()
+    _ctx = _docctx(d)
+    copy_texts = {}
+    for _si, _s in enumerate(secs):
+        if _s.get('kind') == 'levels':
+            for _j, _r in enumerate(_s.get('rows', [])):
+                copy_texts[f'lv-{_si}-{_j}'] = level_copy_text(d, _r, featmap, featname, _ctx)
     for i, s in enumerate(secs):
         if s.get('kind') in ('features', 'options'):
             continue
@@ -653,7 +913,7 @@ def render(d):
             out.append(render_tree_features(tree_leftover))
             tree_rendered = True
         if s.get('kind') == 'levels':
-            html_s = render_levels(dict(s, _i=i), featmap, opt_all, feat_key_anchor, used_feat_anchors, featname)
+            html_s = render_levels(dict(s, _i=i), featmap, opt_all, feat_key_anchor, used_feat_anchors, featname, _ctx)
         elif s.get('kind') == 'items':
             html_s = render_items(dict(s, _i=i))
         elif s.get('kind') in ('skills', 'attachments'):
@@ -672,12 +932,21 @@ def render(d):
         out.append(html_s)
     out.append(f'<footer><span>來源：{esc(d.get("source",""))}</span><span>UHTRPG 資源資料 v1</span></footer>')
     out.append('</main><div id="toast" class="toast"></div>')
+    out.append('<script type="application/json" id="copy-data">' + json.dumps(copy_texts, ensure_ascii=False).replace('</', '<\\/') + '</script>')
+    if d.get('level_preview'):
+        _pv = build_preview_data(d, featmap, featname)
+        out.append('<script type="application/json" id="preview-data">' + json.dumps(_pv, ensure_ascii=False).replace('</', '<\\/') + '</script>')
     out.append('''<script>
 function copyCard(btn){
   var card = btn.closest('.level-card');
-  var clone = card.cloneNode(true);
-  clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
-  var text = clone.innerText.replace(/\\n{3,}/g, '\\n\\n').trim();
+  var data = {};
+  try { data = JSON.parse((document.getElementById('copy-data') || {}).textContent || '{}'); } catch (e) {}
+  var text = data[card.id];
+  if (!text) {
+    var clone = card.cloneNode(true);
+    clone.querySelectorAll('button').forEach(function(b){ b.remove(); });
+    text = clone.innerText.replace(/\\n{3,}/g, '\\n\\n').trim();
+  }
   function done(){ var t = document.getElementById('toast'); if(!t) return; t.textContent = '已複製本級內容'; t.classList.add('show'); setTimeout(function(){ t.classList.remove('show'); }, 1400); }
   function fallback(){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(e) {} document.body.removeChild(ta); }
   if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
@@ -756,99 +1025,23 @@ function copyCard(btn){
 </script>''')
     out.append('''<script>
 (function(){
-  var RES = JSON.parse(document.getElementById('uhtrpg-resource').textContent);
-  var CFG = RES.level_preview;
-  if (!CFG) return;
-  var LEVELS = CFG.levels || ['D','C','B','A','AA','S'];
-  var CUR = LEVELS[0] || '';
-  function ix(l){ var i = LEVELS.indexOf(l); return i < 0 ? 99 : i; }
-  function eh(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
-  function para(t){ return String(t || '').split(/\\n+/).filter(Boolean).map(function(x){ return '<p>' + eh(x) + '</p>'; }).join(''); }
-  function strikePara(t, list){
-    var out = eh(t);
-    (list || []).forEach(function(s){
-      var e = eh(s);
-      if (e && out.indexOf(e) >= 0) out = out.split(e).join('<del>' + e + '</del>');
-    });
-    return out;
-  }
-  function allFeats(){
-    var a = [];
-    (RES.sections || []).forEach(function(s){ if (s.kind === 'features') a = a.concat(s.items || []); });
-    return a;
-  }
-  function renderTraits(lv){
-    var maxIx = ix(lv);
-    var fs = allFeats().filter(function(f){ return ix(f.level) <= maxIx; });
-    var order = []; var groups = {};
-    fs.forEach(function(f){
-      var nm = f.name || '';
-      var base = nm.replace(/^提升[-—–－]\\s*/, '');
-      if (!groups[base]) { groups[base] = []; order.push(base); }
-      groups[base].push(f);
-    });
-    var html = [];
-    order.forEach(function(base){
-      var vs = groups[base].sort(function(a,b){ return ix(a.level) - ix(b.level); });
-      var isChain = vs.length > 1 && vs.some(function(f){ return /^提升[-—–－]/.test(f.name || ''); });
-      if (isChain) {
-        vs.forEach(function(f, i){
-          var later = vs.slice(i + 1);
-          var strikes = [];
-          later.forEach(function(g){ (g.replaces || []).forEach(function(x){ strikes.push(x); }); });
-          var cur = (i === vs.length - 1);
-          var ps = String(f.text || '').split(/\\n+/).filter(Boolean).map(function(x){ return '<p>' + strikePara(x, strikes) + '</p>'; }).join('');
-          html.push('<div class="pv-ver' + (cur ? ' pv-current' : '') + '"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '<span class="pv-tag">' + (cur ? '（現行）' : '（舊版）') + '</span></h4><div class="pv-text">' + ps + '</div></div>');
-        });
-      } else {
-        var f = vs[vs.length - 1];
-        html.push('<div class="pv-ver pv-current"><h4>' + eh((f.level || '') + ' ' + (f.name || '')) + '</h4><div class="pv-text">' + para(f.text) + '</div></div>');
-      }
-    });
-    return html.join('');
-  }
-  function renderMatrix(lv){
-    var html = [];
-    var mat = null;
-    (RES.sections || []).forEach(function(s){ if (s.kind === 'matrix' && s.headers && String(s.headers[0]).indexOf('等級') >= 0 && !mat) mat = s; });
-    if (mat) {
-      var row = null;
-      (mat.rows || []).forEach(function(r){ if (String(r[0]) === String(lv)) row = r; });
-      if (row) {
-        html.push('<table class="pv-table"><thead><tr>' + mat.headers.map(function(h){ return '<th>' + eh(h) + '</th>'; }).join('') + '</tr></thead><tbody><tr>' + row.map(function(c){ return '<td>' + eh(c) + '</td>'; }).join('') + '</tr></tbody></table>');
-      }
-    }
-    (RES.sections || []).forEach(function(s){
-      if (s.kind !== 'levels') return;
-      (s.rows || []).forEach(function(r){
-        if (r.text && ix(r.level) <= ix(lv) && ix(r.level) < 99) {
-          html.push('<div class="pv-ver pv-current"><h4>' + eh((r.label || r.level) + '') + '</h4><div class="pv-text">' + para(r.text) + '</div></div>');
-        }
-      });
-    });
-    return html.join('');
-  }
+  var DATA = {};
+  try { DATA = JSON.parse((document.getElementById('preview-data') || {}).textContent || '{}'); } catch (e) {}
+  var KEYS = Object.keys(DATA);
+  if (!KEYS.length) return;
+  var CUR = KEYS[0];
   window.showLevel = function(lv){
-    if (LEVELS.indexOf(lv) < 0) return;
+    if (!DATA[lv]) return;
     CUR = lv;
     var body = document.getElementById('lvl-pre-body');
-    body.innerHTML = ((CFG.mode || 'traits') === 'matrix') ? renderMatrix(lv) : renderTraits(lv);
+    if (body) body.innerHTML = DATA[lv].html;
     document.querySelectorAll('.lvl-pre-btn').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-level') === lv); });
     var st = document.getElementById('lvl-pre-status');
     if (st) st.textContent = '目前檢視：' + lv + ' 級（列出本級以上已取得的內容；紅色刪除線為已被替換的舊句段）';
   };
   window.copyPreview = function(){
-    var body = document.getElementById('lvl-pre-body');
-    if (!body) return;
-    var clone = body.cloneNode(true);
-    clone.querySelectorAll('del').forEach(function(d){ d.parentNode.removeChild(d); });
-    clone.querySelectorAll('.pv-tag').forEach(function(d){ d.parentNode.removeChild(d); });
-    clone.style.position = 'absolute'; clone.style.left = '-9999px'; clone.style.top = '0';
-    document.body.appendChild(clone);
-    var text = (clone.innerText || clone.textContent || '').replace(/\\n{3,}/g, '\\n\\n').trim();
-    document.body.removeChild(clone);
-    var pre = (RES.name || '') + '（' + CUR + ' 級）\\n\\n';
-    text = pre + text;
+    var d = DATA[CUR]; if (!d) return;
+    var text = d.copy;
     function done(){ var st = document.getElementById('lvl-pre-status'); if (st) st.textContent = '已複製 ' + CUR + ' 級（' + text.length + ' 字）'; }
     function fallback(){ var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch(e){} document.body.removeChild(ta); done(); }
     if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }

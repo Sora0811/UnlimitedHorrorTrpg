@@ -26,7 +26,8 @@
      "text": "人物在使用擁有“暗器”“輕投擲武器”分類的武器進行投擲攻擊時，人物的投擲攻擊增加相當於你本專長等級的高速。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_暗器大師#l0001"
     },
     {
      "level": "2",
@@ -39,7 +40,8 @@
      "text": "人物取出擁有“暗器”“輕投擲武器”分類的武器是一個自由動作，並且可以一次性掏出你需要的數量。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_暗器大師#l0002"
     },
     {
      "level": "3",
@@ -52,7 +54,8 @@
      "text": "人物在使用擁有“暗器”“輕投擲武器”分類的武器進行投擲攻擊時，可以進行短點射 / 長點射 / 連射，這會消耗同等數量的同種暗器，若一次性投擲的武器不同，在計算武器基本屬性時取最低者，在計算武器特殊屬性與特性時取支線等級最低者（若支線等級相同，則取價格最低者）。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_暗器大師#l0003"
     },
     {
      "level": "4",
@@ -65,7 +68,8 @@
      "text": "人物可以以一個標準動作，在使用擁有“暗器”“輕投擲武器”分類的武器進行投擲攻擊時，使這次攻擊可以同時攻擊最多相當於此專長等級數量的目標，不可對同一個目標發動多次攻擊，同一個目標也無法多次受到能夠造成範圍傷害的能力（如連射）所波及。若人物花費 1 點意志，則無需動作，且此能力可以包含在其他的輕武器投擲攻擊動作中。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_暗器大師#l0004"
     },
     {
      "level": "5",
@@ -78,7 +82,8 @@
      "text": "人物可以以一個迅捷動作，使其本輪內的所有投擲攻擊承受最多等於此專長等級的無名減值，獲得同等數量的附加成功。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_暗器大師#l0005"
     }
    ]
   }

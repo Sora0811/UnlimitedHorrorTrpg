@@ -470,15 +470,22 @@ SEARCH_JS = r"""
 
 
 def build():
-    if OUT.exists():
-        shutil.rmtree(OUT)
-    OUT.mkdir(parents=True)
+    # 非破壞式重建：保留 reader/samples（資源樣張）與 v6-preview；只重建舊 md-v2 頁面與共用檔
+    OUT.mkdir(parents=True, exist_ok=True)
+    for _sub in ("資源", "規則", "guide", "tips"):
+        _p = OUT / _sub
+        if _p.exists():
+            shutil.rmtree(_p)
+    for _f in ("terms.json", "search-index.json", "tags.html", "left.htm", "index.html", "script.js", "style.css"):
+        _p = OUT / _f
+        if _p.exists():
+            _p.unlink()
 
-    for f in ("style.css", "dtree.js", "dtree.css"):
+    for f in ("dtree.js", "dtree.css"):
         shutil.copy(ROOT / "Resource" / f, OUT / f)
     # dtree 的圖示
     if (ROOT / "Resource" / "img").is_dir():
-        shutil.copytree(ROOT / "Resource" / "img", OUT / "img")
+        shutil.copytree(ROOT / "Resource" / "img", OUT / "img", dirs_exist_ok=True)
 
     # 先產生 tags/terms，頁面標記要用
     import subprocess, sys
@@ -707,72 +714,19 @@ def build():
     shell_src = shell_src.replace('src="left.htm"', 'src="left.htm?v=' + _v + '"')
     (OUT / "index.html").write_text(shell_src, encoding="utf-8")
 
-    js = (ROOT / "Resource" / "script.js").read_text(encoding="utf-8")
-    js = js.replace("const DEFAULT_PAGE = '規則/本書說明/簡介/';", "const DEFAULT_PAGE = 'guide/';")
-    js = js.replace("""  searchForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    searchMessage.textContent = '搜尋功能尚未開放。';
-    searchPanel.hidden = false;
-  });""", SEARCH_JS + """
-  searchForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    runSearch(searchInput.value);
-  });
+    # 搜尋/導覽 script 的正式來源：web/reader_script.js（不再由 Resource/script.js + 舊內嵌 SEARCH_JS 拼出）
+    _web_js = ROOT / "web" / "reader_script.js"
+    if _web_js.is_file():
+        shutil.copy(_web_js, OUT / "script.js")
+    else:
+        shutil.copy(ROOT / "Resource" / "script.js", OUT / "script.js")
 
-  searchInput.addEventListener('input', () => {
-    if (searchInput.value.trim().length >= 1) runSearch(searchInput.value);
-  });
-
-  searchPanel.addEventListener('click', (e) => {
-    const chip = e.target.closest('.tchip');
-    if (!chip) return;
-    e.preventDefault();
-    searchInput.value = chip.dataset.q;
-    runSearch(chip.dataset.q);
-  });
-
-  // 可直接分享的搜尋連結：index.html?q=關鍵字
-  const q0 = new URLSearchParams(location.search).get('q');
-  if (q0) {
-    searchInput.value = q0;
-    runSearch(q0);
-  }""")
-    (OUT / "script.js").write_text(js, encoding="utf-8")
-
-    css = (OUT / "style.css").read_text(encoding="utf-8")
-    css += """
-.search-hit{display:block;padding:8px 10px;border-bottom:1px solid #eee;text-decoration:none;color:#222}
-.search-hit:hover{background:#f7f4ee}
-.search-hit b{display:block;font-size:14px;color:#8a5a2b}
-.search-hit span{display:block;font-size:12px;color:#666;line-height:1.5}
-.search-hit mark{background:#ffe9a8;color:inherit}
-.tcard{background:#fbf7f0;border:1px solid #e8dfd0;border-radius:6px;padding:10px 12px;margin-bottom:8px}
-.thead{font-size:13px;margin-bottom:6px}
-.thead b{font-size:14px;color:#8a5a2b}
-.thead .aka{font-size:11px;color:#8a7a5a;margin-left:6px}
-.tcard p{margin:3px 0;font-size:12px;line-height:1.5;color:#333;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;-webkit-line-clamp:2}
-.tcard p.tnote{-webkit-line-clamp:1}
-.tcard p.tnote{color:#5a5142}
-.tsrc{font-size:11px;color:#9a8f7c;margin-top:6px}
-.tchips{margin-top:6px}
-.tchip{display:inline-block;font-size:11px;padding:2px 8px;margin:2px 4px 0 0;background:#fff;border:1px solid #ddd3c2;border-radius:10px;color:#7a5a30;cursor:pointer}
-.tchip:hover{background:#f3ead8}
-.tcount{font-size:12px;color:#888;margin:6px 0}
-.item-filter{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 8px}
-.item-chip{font-size:11px;border:1px solid #ddd3c2;background:#fff;color:#7a5a30;border-radius:10px;padding:2px 9px;cursor:pointer}
-.item-chip.on{background:#8a5a2b;color:#fff;border-color:#8a5a2b}
-.item-group{margin:8px 0 10px}
-.item-group-name{font-size:12px;color:#8a5a2b;font-weight:700;margin:4px 0 2px;border-bottom:1px solid #eee;padding-bottom:2px}
-.item-hit{display:block;padding:6px 8px;border-bottom:1px solid #f0ece2;text-decoration:none;color:#222}
-.item-hit:hover{background:#f7f4ee}
-.item-hit b{display:block;font-size:13px;color:#2a2a2a}
-.item-hit .imeta{display:block;font-size:11px;color:#6d6353;margin-top:1px}
-.item-hit .imeta em{font-style:normal;display:inline-block;background:#fbf1df;border:1px solid #ead9b8;border-radius:3px;padding:0 5px;margin-right:4px}
-.item-hit .ipre{display:block;font-size:11px;color:#8a5a2b;margin-top:1px}
-.item-hit .isum{display:block;font-size:11px;color:#666;line-height:1.5;margin-top:1px}
-.item-hit mark{background:#ffe9a8;color:inherit}
-"""
-    (OUT / "style.css").write_text(css, encoding="utf-8")
+    # style.css 的正式來源：web/reader_style.css
+    _web_css = ROOT / "web" / "reader_style.css"
+    if _web_css.is_file():
+        shutil.copy(_web_css, OUT / "style.css")
+    else:
+        shutil.copy(ROOT / "Resource" / "style.css", OUT / "style.css")
 
     print(f"pages={pages} search={len(search)}")
 

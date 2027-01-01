@@ -24,7 +24,8 @@
      "text": "獲得等同於身上“機”數量的閃避防禦值，只要你不消耗“機”，這些閃避防禦值就不會減少，上限不得超過你的感知。",
      "priceDefault": null,
      "effectivePrice": "D 600",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_機甲術#l0001"
     },
     {
      "level": "C",
@@ -37,7 +38,8 @@
      "text": "在投“機”的數量時獲得一個自動成功。攻擊時，身上每有6個“機”，則加骰提升1級，最高到 8 加骰。",
      "priceDefault": null,
      "effectivePrice": "C 1200",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_機甲術#l0002"
     },
     {
      "level": "B",
@@ -50,7 +52,8 @@
      "text": "當且僅當戰鬥開始的第一回合，若你願意，你可以以一個攻擊動作或移動動作來進行機之集中，但是要在判定時 -2DP 。無論合適，當你使用整輪動作時，你獲得一個自動成功。",
      "priceDefault": null,
      "effectivePrice": "B 2400",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_機甲術#l0003"
     },
     {
      "level": "A",
@@ -63,7 +66,8 @@
      "text": "當且僅當戰鬥開始的第一回合，若你願意，可以以一個自由動作來進行機之集中，但是判定要 -4DP 。",
      "priceDefault": null,
      "effectivePrice": "A 4800",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_機甲術#l0004"
     }
    ]
   },
@@ -92,7 +96,8 @@
      "effect": "消耗一個機，在一個你察覺到的，且你能攻擊到攻擊者攻擊你時，你可以立即先攻擊他一次，忽略他的閃避防禦。你攻擊帶來的任何效果都可以影響到他對你的攻擊",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_機甲術#k0001"
     },
     {
      "name": "千機變",
@@ -110,7 +115,8 @@
      "effect": "消耗一個機，你能以自由動作切換在你身上的可以被機甲術使用的武器。學徒持續 1 輪，從者 2 輪，類推。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_機甲術#k0002"
     },
     {
      "name": "機敏護身",
@@ -128,7 +134,8 @@
      "effect": "消耗一個機，下回合你可以忽略高速，學徒忽略2點，從者忽略4點，武士忽略6點，大師忽略8點。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_機甲術#k0003"
     },
     {
      "name": "精確機打",
@@ -146,7 +153,8 @@
      "effect": "消耗一個機，在下次攻擊特定部位的判定上忽略 1DP 的減值。從者忽略 2 ，武士忽略 3 ，大師忽略5，持續一場景。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_機甲術#k0004"
     },
     {
      "name": "自 由機鬥",
@@ -164,7 +172,8 @@
      "effect": "消耗一個機，在進行擒抱、摔拌、卸除武器，擊破武器，衝撞或者其他 ST 認爲類似合適的時，獲得 +2DP ，從者 +4DP，武士+6DP，大師+10DP。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_機甲術#k0005"
     },
     {
      "name": "機動逆搏",
@@ -182,7 +191,8 @@
      "effect": "消耗一個機，指定一個體型比你大的對手，在本場戰鬥中，對他的攻防都獲得你們體型差的加值。上限不得超過你的感知。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_機甲術#k0006"
     },
     {
      "name": "高週波拳",
@@ -200,7 +210,8 @@
      "effect": "消耗一個機，你的下次近戰攻擊附加兩個自動成功的惡性傷害。",
      "note": null,
      "prerequisite": "要求掌握6個機甲術",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_機甲術#k0007"
     },
     {
      "name": "克敵機先",
@@ -218,7 +229,8 @@
      "effect": "消耗一個機，下輪你可以第一個行動。",
      "note": null,
      "prerequisite": "要求掌握6個機甲術",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_機甲術#k0008"
     },
     {
      "name": "高週波針",
@@ -236,7 +248,8 @@
      "effect": "消耗五個機，以一個整輪動作，你進行一次近戰接觸攻擊，命中後，你進行一次 感知檢定 。在下次到該目標輪開始時，他受到等於你成功數的惡性傷害，然後進行一次強韌豁免，DC爲受到的傷害，若其失敗，則失去這一輪的行動。如果你攻擊對象爲某個特定肢體，則其不會失去行動，改爲你對其造成等於你最終造成惡性傷害值的肢體妨礙，目標強韌豁免。",
      "note": null,
      "prerequisite": "要求掌握8個機甲術",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_機甲術#k0009"
     }
    ]
   }

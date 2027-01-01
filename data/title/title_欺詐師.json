@@ -37,7 +37,8 @@
      "text": null,
      "priceDefault": "D+1000",
      "effectivePrice": "D+1000",
-     "priceSource": "規則預設"
+     "priceSource": "規則預設",
+     "uid": "title_欺詐師#l0001"
     },
     {
      "level": "C",
@@ -63,7 +64,8 @@
      "text": null,
      "priceDefault": "C+2000",
      "effectivePrice": "C+2000",
-     "priceSource": "規則預設"
+     "priceSource": "規則預設",
+     "uid": "title_欺詐師#l0002"
     },
     {
      "level": "B",
@@ -89,7 +91,8 @@
      "text": null,
      "priceDefault": "B+4000",
      "effectivePrice": "B+4000",
-     "priceSource": "規則預設"
+     "priceSource": "規則預設",
+     "uid": "title_欺詐師#l0003"
     }
    ]
   },
@@ -102,63 +105,72 @@
      "level": "D",
      "rank": "無",
      "text": "大多以騙取錢財爲目的，最正統的詐欺師。你的操控 +1 ，掩飾技能判定時獲得 2DP 的加值。",
-     "ref": "p8"
+     "ref": "p8",
+     "uid": "title_欺詐師#f0001"
     },
     {
      "name": "紅鷺",
      "level": "D",
      "rank": "無",
      "text": "目的和白鷺大致相同，以美色佈局誘騙他人。你的風度 +1 ，欺詐師專長中的美麗陷阱專長提升 1 級（最大2級）。",
-     "ref": "p9"
+     "ref": "p9",
+     "uid": "title_欺詐師#f0002"
     },
     {
      "name": "黑鷺",
      "level": "D",
      "rank": "無",
      "text": "以白鷺和紅鷺爲詐欺對象，也被稱爲詐欺師獵人。你的智力 +1 ，掩飾技能提升 1 級（最大 4 級），並獲得唬騙專業。",
-     "ref": "p10"
+     "ref": "p10",
+     "uid": "title_欺詐師#f0003"
     },
     {
      "name": "白鷺",
      "level": "C",
      "rank": "無",
      "text": "操控 +2 ，所有操控相關的社交技能時判定變爲 9 加骰，如已經達到 9 加骰，則獲得 1 個額外的自動成功。",
-     "ref": "p12"
+     "ref": "p12",
+     "uid": "title_欺詐師#f0004"
     },
     {
      "name": "紅鷺",
      "level": "C",
      "rank": "無",
      "text": "風度 +2 ，免費獲得 12 點 XP 獎勵，但只能用於購買社交系專長。",
-     "ref": "p13"
+     "ref": "p13",
+     "uid": "title_欺詐師#f0005"
     },
     {
      "name": "黑鷺",
      "level": "C",
      "rank": "無",
      "text": "智力 +2 ，進行社交技能判定時可以花費 1 意志用掩飾技能代替，相關專業改爲唬騙。",
-     "ref": "p14"
+     "ref": "p14",
+     "uid": "title_欺詐師#f0006"
     },
     {
      "name": "白鷺",
      "level": "B",
      "rank": "無",
      "text": "操控 +3 ，所有操控相關的社交技能時判定變爲 8 加骰，如已經達到 8 加骰，則獲得 1 個額外的自動成功。",
-     "ref": "p16"
+     "ref": "p16",
+     "uid": "title_欺詐師#f0007"
     },
     {
      "name": "紅鷺",
      "level": "B",
      "rank": "無",
      "text": "風度 +3 ，免費獲得點 24XP 獎勵，但只能用於購買社交系專長。",
-     "ref": "p17"
+     "ref": "p17",
+     "uid": "title_欺詐師#f0008"
     },
     {
      "name": "黑鷺",
      "level": "B",
      "rank": "無",
      "text": "智力 +3 ，免疫所有非超自然的以及 B 級或 B 級以下超自然物品和能力製造的謊言和欺詐，包含且不僅限於各種幻術、僞裝、詐欺師專長等等。",
-     "ref": "p18"
+     "ref": "p18",
+     "uid": "title_欺詐師#f0009"
     }
    ]
   }

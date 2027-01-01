@@ -32,7 +32,8 @@
      "produces": null,
      "profession": "咒法",
      "power": "2",
-     "components": "姿勢，材料（封印卷軸）"
+     "components": "姿勢，材料（封印卷軸）",
+     "uid": "nengliangchi_忍術#k0001"
     },
     {
      "name": "變化術",
@@ -53,7 +54,8 @@
      "produces": null,
      "profession": "變化",
      "power": "2",
-     "components": "姿勢"
+     "components": "姿勢",
+     "uid": "nengliangchi_忍術#k0002"
     },
     {
      "name": "分身術",
@@ -74,7 +76,8 @@
      "produces": null,
      "profession": "變化",
      "power": "2",
-     "components": "姿勢"
+     "components": "姿勢",
+     "uid": "nengliangchi_忍術#k0003"
     },
     {
      "name": "倍化之術",
@@ -94,7 +97,8 @@
      "prerequisite": null,
      "produces": null,
      "profession": "變化",
-     "power": "4"
+     "power": "4",
+     "uid": "nengliangchi_忍術#k0004"
     },
     {
      "name": "忍法・爪合",
@@ -115,7 +119,8 @@
      "produces": null,
      "profession": "變化",
      "power": "2",
-     "components": "姿勢"
+     "components": "姿勢",
+     "uid": "nengliangchi_忍術#k0005"
     },
     {
      "name": "忍法 - 創造再生",
@@ -135,7 +140,8 @@
      "prerequisite": null,
      "produces": null,
      "profession": "變化",
-     "power": "4"
+     "power": "4",
+     "uid": "nengliangchi_忍術#k0006"
     },
     {
      "name": "醫療忍術",
@@ -155,7 +161,8 @@
      "prerequisite": null,
      "produces": null,
      "profession": "變化",
-     "power": "4"
+     "power": "4",
+     "uid": "nengliangchi_忍術#k0007"
     },
     {
      "name": "定身術",
@@ -175,7 +182,8 @@
      "prerequisite": null,
      "produces": null,
      "profession": "精神",
-     "power": "4"
+     "power": "4",
+     "uid": "nengliangchi_忍術#k0008"
     },
     {
      "name": "五行封印/解印",
@@ -196,7 +204,8 @@
      "produces": null,
      "profession": "咒法",
      "power": "6",
-     "components": "姿勢"
+     "components": "姿勢",
+     "uid": "nengliangchi_忍術#k0009"
     },
     {
      "name": "舌齒黏酸",
@@ -217,7 +226,8 @@
      "produces": null,
      "profession": "塑能",
      "power": "6",
-     "components": "姿勢，材料"
+     "components": "姿勢，材料",
+     "uid": "nengliangchi_忍術#k0010"
     },
     {
      "name": "封邪法印",
@@ -238,7 +248,8 @@
      "produces": null,
      "profession": "咒法",
      "power": "6",
-     "components": "姿勢"
+     "components": "姿勢",
+     "uid": "nengliangchi_忍術#k0011"
     },
     {
      "name": "四象封印",
@@ -259,7 +270,8 @@
      "produces": null,
      "profession": "咒法",
      "power": "10",
-     "components": "姿勢"
+     "components": "姿勢",
+     "uid": "nengliangchi_忍術#k0012"
     },
     {
      "name": "幻龍九封盡",
@@ -280,7 +292,8 @@
      "produces": null,
      "profession": "咒法",
      "power": "10",
-     "components": "姿勢"
+     "components": "姿勢",
+     "uid": "nengliangchi_忍術#k0013"
     },
     {
      "name": "大蛇丸流替身術",
@@ -301,7 +314,8 @@
      "produces": null,
      "profession": "咒法",
      "power": "10",
-     "components": "無"
+     "components": "無",
+     "uid": "nengliangchi_忍術#k0014"
     },
     {
      "name": "螺旋丸",
@@ -322,7 +336,8 @@
      "produces": null,
      "profession": "塑能",
      "power": "10",
-     "components": "姿勢"
+     "components": "姿勢",
+     "uid": "nengliangchi_忍術#k0015"
     },
     {
      "name": "飛雷神之術",
@@ -341,7 +356,8 @@
      "note": "本質:特異本質\n\n例：你處於A點，模糊範圍100米，B處於你50米位置，C處於你120米的位置，你可以以一個迅捷動作，若你的神祕學附加成功數有1點，則你可以傳動至B然後傳送至C，共計花費你14點查克拉。",
      "prerequisite": null,
      "produces": null,
-     "profession": "咒法"
+     "profession": "咒法",
+     "uid": "nengliangchi_忍術#k0016"
     }
    ]
   }

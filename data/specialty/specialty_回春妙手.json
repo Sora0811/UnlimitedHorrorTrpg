@@ -26,7 +26,8 @@
      "text": "人物在進行醫療技能相關檢定時獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_回春妙手#l0001"
     },
     {
      "level": "2",
@@ -39,7 +40,8 @@
      "text": "當人物攜有齊備的醫療工具（如手術刀，消毒酒精，縫合線等，具體由 ST 裁定 ），或是位於醫院，手術室或是類似的環境下時（具體由 ST 裁定 ），人物進行“長線治療”動作所需的總時間減半。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_回春妙手#l0002"
     },
     {
      "level": "3",
@@ -52,7 +54,8 @@
      "text": "人物可以指定一個觸及範圍內的目標，之後對其進行特殊的“長線治療”檢定， DC 爲目標的生命值。成功後可以使目標生命槽中的嚴重傷害轉化爲衝擊傷害，最多可轉化的嚴重傷害不得超過人物的醫療技能等級；同時，使目標身上的惡性傷害轉化爲嚴重傷害，最多可轉化的惡性傷害不得超過人物醫療技能的附加成功（最低爲 1 ），這視爲一種自然恢復。\n\n無論該次長線治療成功與否，目標皆視爲進行了一次 8 小時的長休息 。人物每 24 小時 只能對一個目標使用此能力一次，若在這之前人物已對目標進行過常規的“長線治療”，則在 24 小時內無法對該目標使用本能力。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_回春妙手#l0003"
     }
    ]
   }

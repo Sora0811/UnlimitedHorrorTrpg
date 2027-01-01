@@ -34,7 +34,8 @@
      "text": null,
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "grimoire_荷布的魔法作戰筆記#l0001"
     },
     {
      "level": "A",
@@ -52,7 +53,8 @@
      "text": null,
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "grimoire_荷布的魔法作戰筆記#l0002"
     }
    ]
   },
@@ -65,21 +67,24 @@
      "level": "頁首（共用）",
      "rank": "無",
      "text": "知識體系：正義戰術。何布的魔法筆記中記錄了與魔族作戰的要訣，當進行關於魔幻本質的黑暗生物的知識判定時，你獲得加值，等於法術書等級的法術威力值。當你用任何具有“進行攻擊判定”描述的法術時，該法術獲得破魔值，等於其自身威力的一半。（所謂攻擊判定，是指需要進行命中以造成效果的判定）",
-     "ref": "p6"
+     "ref": "p6",
+     "uid": "grimoire_荷布的魔法作戰筆記#f0001"
     },
     {
      "name": "魔術甲冑",
      "level": "B",
      "rank": "無",
      "text": "魔法作戰筆記並非提供魔法甲冑，而是將自身第一部分知識與主人融合，從而使主角獲得更爲強大的力量。當你進行關於魔幻本質的黑暗生物的知識判定時，獲得 +10DP 加值。當你使用任何“攻擊性質”的法術時，該法術獲得額外的破魔值，等於該法術自身威力值的一半。",
-     "ref": "p7–p9"
+     "ref": "p7–p9",
+     "uid": "grimoire_荷布的魔法作戰筆記#f0002"
     },
     {
      "name": "魔術甲冑",
      "level": "A",
      "rank": "無",
      "text": "你現在進行關於魔幻本質的黑暗生物的知識判定獲得 +16DP 加值，並且你的破魔值爲當前法術威力值，而不在是一半。",
-     "ref": "p10–p11"
+     "ref": "p10–p11",
+     "uid": "grimoire_荷布的魔法作戰筆記#f0003"
     }
    ]
   },
@@ -91,13 +96,15 @@
      "name": "魔術甲冑（B）",
      "relation": "生成",
      "text": "魔法作戰筆記並非提供魔法甲冑，而是將自身第一部分知識與主人融合，從而使主角獲得更爲強大的力量。當你進行關於魔幻本質的黑暗生物的知識判定時，獲得 +10DP 加值。當你使用任何“攻擊性質”的法術時，該法術獲得額外的破魔值，等於該法術自身威力值的一半。",
-     "ref": "p9"
+     "ref": "p9",
+     "uid": "grimoire_荷布的魔法作戰筆記#a0001"
     },
     {
      "name": "魔術甲冑（A）",
      "relation": "生成",
      "text": "你現在進行關於魔幻本質的黑暗生物的知識判定獲得 +16DP 加值，並且你的破魔值爲當前法術威力值，而不在是一半。",
-     "ref": "p11"
+     "ref": "p11",
+     "uid": "grimoire_荷布的魔法作戰筆記#a0002"
     }
    ]
   },
@@ -122,7 +129,8 @@
      "power": "2",
      "profession": "塑能",
      "components": "動作，咒文",
-     "keywords": "【火】"
+     "keywords": "【火】",
+     "uid": "grimoire_荷布的魔法作戰筆記#k0001"
     },
     {
      "name": "冰凍咒文 夏達",
@@ -140,7 +148,8 @@
      "power": "2",
      "profession": "塑能",
      "components": "動作，咒文",
-     "keywords": "【水】"
+     "keywords": "【水】",
+     "uid": "grimoire_荷布的魔法作戰筆記#k0002"
     },
     {
      "name": "冰凍咒文 夏達可",
@@ -159,7 +168,8 @@
      "power": "4",
      "profession": "塑能",
      "components": "語言，動作",
-     "keywords": "【水】"
+     "keywords": "【水】",
+     "uid": "grimoire_荷布的魔法作戰筆記#k0003"
     },
     {
      "name": "弱化咒文 魯卡尼",
@@ -177,7 +187,8 @@
      "duration": "迅捷維持，最多一個場景",
      "power": "2",
      "profession": "生命、、變化",
-     "components": "聲音，動作"
+     "components": "聲音，動作",
+     "uid": "grimoire_荷布的魔法作戰筆記#k0004"
     },
     {
      "name": "閃熱咒文 吉拉",
@@ -196,7 +207,8 @@
      "power": "4",
      "profession": "塑能",
      "components": "語言，動作",
-     "keywords": "【火】"
+     "keywords": "【火】",
+     "uid": "grimoire_荷布的魔法作戰筆記#k0005"
     },
     {
      "name": "爆裂咒文 伊歐",
@@ -215,7 +227,8 @@
      "power": "4",
      "profession": "塑能",
      "components": "語言，動作",
-     "keywords": "【風】"
+     "keywords": "【風】",
+     "uid": "grimoire_荷布的魔法作戰筆記#k0006"
     },
     {
      "name": "分辨咒文 因帕斯",
@@ -233,7 +246,8 @@
      "duration": "一個場景",
      "power": "4",
      "profession": "預言",
-     "components": "聲音"
+     "components": "聲音",
+     "uid": "grimoire_荷布的魔法作戰筆記#k0007"
     },
     {
      "name": "睡眠咒文 拉里荷",
@@ -251,7 +265,8 @@
      "duration": "立即",
      "power": "4",
      "profession": "精神",
-     "components": "聲音，動作"
+     "components": "聲音，動作",
+     "uid": "grimoire_荷布的魔法作戰筆記#k0008"
     },
     {
      "name": "轉移咒文 魯拉",
@@ -270,7 +285,8 @@
      "power": "6",
      "profession": "結界 召喚",
      "components": "聲音",
-     "keywords": "【風】"
+     "keywords": "【風】",
+     "uid": "grimoire_荷布的魔法作戰筆記#k0009"
     },
     {
      "name": "封咒咒文 瑪荷頓",
@@ -288,7 +304,8 @@
      "duration": "立即，或見下",
      "power": "6",
      "profession": "創造 結界",
-     "components": "語言，動作"
+     "components": "語言，動作",
+     "uid": "grimoire_荷布的魔法作戰筆記#k0010"
     },
     {
      "name": "鋼鐵化咒文 阿斯多隆",
@@ -306,7 +323,8 @@
      "duration": "3 輪，永久",
      "power": "6",
      "profession": "變化 創造 召喚",
-     "components": "語言"
+     "components": "語言",
+     "uid": "grimoire_荷布的魔法作戰筆記#k0011"
     },
     {
      "name": "防禦咒文 夫巴哈",
@@ -324,7 +342,8 @@
      "duration": "1 輪·智力值",
      "power": "10",
      "profession": "結界 變化",
-     "components": "語言，動作"
+     "components": "語言，動作",
+     "uid": "grimoire_荷布的魔法作戰筆記#k0012"
     }
    ]
   }

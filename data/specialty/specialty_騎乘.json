@@ -26,7 +26,8 @@
      "text": "人物在進行動物溝通（騎術）技能相關檢定時獲得等同於本專長的專長加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_騎乘#l0001"
     },
     {
      "level": "2",
@@ -39,7 +40,8 @@
      "text": "人物駕馭生物類載具時，在攻擊檢定上獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_騎乘#l0002"
     },
     {
      "level": "3",
@@ -52,7 +54,8 @@
      "text": "人物駕馭生物類載具時，每回合一次，當自身受到攻擊時，人物可以使用坐騎的防禦代替自身的防禦，若如此做，則人物還可以在防禦上獲得 3 點 閃避加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_騎乘#l0003"
     },
     {
      "level": "4",
@@ -65,7 +68,8 @@
      "text": "當人物進行騎乘衝鋒時，在該次衝鋒中 可以忽略所有體積小於坐騎體積一半且可能阻礙坐騎進行衝鋒的物體（包括生物）。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_騎乘#l0004"
     }
    ]
   }

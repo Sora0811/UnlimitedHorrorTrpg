@@ -31,7 +31,8 @@
      "text": "你免疫困難環境以及無視由自然環境帶來的減值，以此法無視的減值分別不能超過本專長等級*2點。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_自然魔法#l0001"
     },
     {
      "level": "2",
@@ -44,7 +45,8 @@
      "text": "你在施展自然法術時，該法術威力值提升2點。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_自然魔法#l0002"
     },
     {
      "level": "3",
@@ -57,7 +59,8 @@
      "text": "你在施展自然法術時，可以選擇立刻結束一個由你施展的自然法術的持續時間，這無需動作，之後可以選擇使你該次施展的自然法術在施法檢定上獲得等同於被結束的自然法術支線等級（D1C2B3A4S5，雙支線視作單支線計算）*1點附加成功，或是使該次施展的自然法術威力值提升等額的數值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_自然魔法#l0003"
     },
     {
      "level": "4",
@@ -70,7 +73,8 @@
      "text": "當你施展自然法術時，若該法術的施展時間不超過一個整輪動作，則你可以選擇額外支付等同於該法術的支線等級（D1C2B3A4S5，雙支線視作單支線計算）*1點意志力，之後使施展該法術所需的動作下降1級，最低降至迅捷動作。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_自然魔法#l0004"
     }
    ]
   }

@@ -26,7 +26,8 @@
      "text": "人物在進行感受 技能 相關檢定時獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_洞察人心#l0001"
     },
     {
      "level": "2",
@@ -39,7 +40,8 @@
      "text": "每天一次，在進行感受（察言觀色）相關檢定時，若你對結果不滿意，則可以重投該次檢定，但你必須接受重投之後的結果，儘管其可能更差。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_洞察人心#l0002"
     },
     {
      "level": "3",
@@ -52,7 +54,8 @@
      "text": "人物在防禦上獲得 3 點洞察加值 。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_洞察人心#l0003"
     }
    ]
   }

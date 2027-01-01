@@ -193,3 +193,8 @@ python work\_online_parity_2027.py                          # 線上 17 檔 sha2
 | [`OPEN-ISSUES-2026-12-27.md`](OPEN-ISSUES-2026-12-27.md) | 既有問題清單（待拍板／顯示政策／資料債／流程債） |
 | [`_FIX123_R2_REVIEW.md`](_FIX123_R2_REVIEW.md)、[`_FIX2027_R2_REVIEW.md`](_FIX2027_R2_REVIEW.md) | 兩輪 R2 獨立覆核報告 |
 | [`_SEARCH_SM_REVIEW.md`](_SEARCH_SM_REVIEW.md) | 搜尋 S>M R2 覆核 |
+
+
+## 8. 回執輪（R1–R4、M1–M2，2027-01-01）
+
+見 [`RECEIPT-ROUND-2027-01-01.md`](RECEIPT-ROUND-2027-01-01.md)：逐級前提／選開／審核標記、本級＋選級複製、搜尋篩選／操作分類／排序、雙向核對（audit E1–E4）、完整重建入口 `build/rebuild_all.py`、穩定單元 uid（`data/ID-POLICY.md`）。M3／M4（P2）下一輪。

@@ -49,7 +49,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "nengliangchi_元氣#k0001"
     },
     {
      "name": "附加",
@@ -67,7 +68,8 @@
      "effect": "增幅：你的元氣能量每提升一級，你可以額外消耗 1 點元氣，使相應加值提升 2 。",
      "note": "* 使用這種用法時，對象甚至包括載具，如果你進行駕駛的話。",
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "nengliangchi_元氣#k0002"
     },
     {
      "name": "傳遞",
@@ -85,7 +87,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "nengliangchi_元氣#k0003"
     },
     {
      "name": "賦予",
@@ -103,7 +106,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "nengliangchi_元氣#k0004"
     },
     {
      "name": "放出",
@@ -121,7 +125,8 @@
      "effect": "增幅：你的元氣能量每提升 1 級，可以額外消耗 1 點元氣，移動速度再 +30 米或偏斜防禦再 +2 。\n\n使用這些能力都無需動作。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "nengliangchi_元氣#k0005"
     },
     {
      "name": "打消",
@@ -139,7 +144,8 @@
      "effect": "增幅：你至多消耗 2 點元氣來抵消 4 點傷害或不良狀態，同時你的元氣能量每提升 1 級，可以額外消耗 1 點元氣，多抵消 2 點傷害。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "nengliangchi_元氣#k0006"
     },
     {
      "name": "爆發",
@@ -157,7 +163,8 @@
      "effect": "增幅：你可以至多消耗 2 點元氣來製造 2 點額外傷害，同時你的元氣能量每提升 1 級，可以額外消耗 1 點元氣，再造成 1 點額外傷害。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "nengliangchi_元氣#k0007"
     },
     {
      "name": "補強",
@@ -175,7 +182,8 @@
      "effect": "增幅：你可以至多消耗 2 點元氣，來將上述效果中的 2 點變爲 4 點，你的元氣能量每提升 1 級，可以額外消耗 1 點元氣，將效果再提升 2 點。\n\n以一個標準動作，消耗 1 點元氣，你用自己的元氣代替物體缺失的部分將其重構，若物體原本在生命，結構，硬度上受到傷害，你將其恢復 1 點，即使已經完全損毀，碎裂的物品，你也可以在將其結構恢復到最大後重新使用，但是物品中蘊含的能量不會恢復，物品也不能是消耗品（這意味着儘管科技物品可以被修復後正常運行，但魔法物品，特異物品未必可以，由 ST 決定，通常可以認爲來自主神處的多數兌換在被破壞之後運作原理也不會消失，但劇情物品不一定，碎裂失去神性的朗基努斯槍重新拼接起來很可能也只是一把普通的長槍），如果一個物品沒有寫明結構，可以視爲其支線等級 * （分數 /100 ），因此修復一個電磁盾需要 10 點元氣，並且重新提供能量。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "nengliangchi_元氣#k0008"
     },
     {
      "name": "同調",
@@ -193,7 +201,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "nengliangchi_元氣#k0009"
     }
    ]
   }

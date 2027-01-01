@@ -392,3 +392,8 @@ body.dragging iframe { pointer-events: none; }
 .item-hit mark{background:#ffe9a8;color:inherit}
 .item-more{font-size:11px;color:#9a8f7c;padding:3px 8px}
 .item-more-btn{display:block;margin:6px auto}
+.irol{background:#e7eedf !important;color:#2f5d2a !important;border-color:#a9c29a !important}
+.irol-upgrade{background:#eef0f8 !important;color:#2f3f7c !important;border-color:#a9b3d6 !important}
+.irol-restrict{background:#fbece6 !important;color:#8c2f21 !important;border-color:#d8a390 !important}
+.irol-mention{background:#f3f1ea !important;color:#6b6258 !important;border-color:#d9cfbc !important}
+.iflag{background:#fbf4e2 !important;color:#7a5a1e !important;border-color:#c9b58a !important;font-weight:700}

@@ -31,7 +31,8 @@
      "text": "刀，無需保守的防禦，只需乾淨利落，快若流星的攻勢。\n\n當人物使用刀類武器進行格擋時，在防禦上額外獲得等同於本專長等級的格擋加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_刀術#l0001"
     },
     {
      "level": "2",
@@ -44,7 +45,8 @@
      "text": "與我交戰者離死不遠。 並非人身，僅僅只是殺伐之物。 斬無不斷，這纔是我所應有的形態。\n\n人物可以以一個迅捷動作，使其本輪所有近戰白刃攻擊增加相當於該武器傷害的【破甲】，但最多不得超過此專長等級。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_刀術#l0002"
     },
     {
      "level": "3",
@@ -57,7 +59,8 @@
      "text": "人即是刀，刀即是人，正因爲刀術樸實無華，正如你的品質一樣，所以你達到了此等境界。\n\n人物在進行擊落或者擊破武器的相關檢定時，獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_刀術#l0003"
     },
     {
      "level": "4",
@@ -70,7 +73,8 @@
      "text": "刀根本不需要那麼多的技巧，它需要的是樸實無華和簡練流暢。\n\n當人物使用刀類武器進行近戰白刃攻擊時，該武器傷害提升等同於本專長等級的數值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_刀術#l0004"
     },
     {
      "level": "5",
@@ -83,7 +87,8 @@
      "text": "刀爲 “ 百兵之膽 ” ，又說 “ 刀如猛虎 ” ，所以刀要勇猛有力，也許不如天外飛仙的飄逸，但是絕對霸氣威武。\n\n當人物使用刀類武器時，若有單位對人物進行攻擊且沒有造成任何傷害，且該單位處於人物近戰觸及範圍內，則人物可以立即以反射動作對其進行一次近戰白刃攻擊，該次攻擊不可攀附任何招式或能力，但被動效果照常生效。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_刀術#l0005"
     }
    ]
   }

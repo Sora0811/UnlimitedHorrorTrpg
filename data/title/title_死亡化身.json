@@ -24,7 +24,8 @@
      "text": null,
      "priceDefault": "D+1000",
      "effectivePrice": "D+1000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "title_死亡化身#l0001"
     },
     {
      "level": "C",
@@ -37,7 +38,8 @@
      "text": null,
      "priceDefault": "C+2000",
      "effectivePrice": "C+2000",
-     "priceSource": "規則預設"
+     "priceSource": "規則預設",
+     "uid": "title_死亡化身#l0002"
     },
     {
      "level": "B",
@@ -50,7 +52,8 @@
      "text": null,
      "priceDefault": "B+4000",
      "effectivePrice": "B+4000",
-     "priceSource": "規則預設"
+     "priceSource": "規則預設",
+     "uid": "title_死亡化身#l0003"
     }
    ]
   },
@@ -73,7 +76,8 @@
      "text": "睡眠是死亡的兄弟，睡夢中人最接近與死。",
      "effect": "以風度＋表演檢定使生者睡眠、死者安息；生者意志對抗失敗睡眠每成功數 1 小時，冤魂失敗獲得沮喪點數",
      "note": null,
-     "ref": "p33–p36"
+     "ref": "p33–p36",
+     "uid": "title_死亡化身#k0001"
     },
     {
      "name": "死亡如影隨行",
@@ -89,7 +93,8 @@
      "text": "你永遠死亡無法逃離生命終結的那天，你無法逃避死亡的結局。",
      "effect": "對敵對生物下達印記；每當其停下休息，你可用一個移動動作從其影子中出現",
      "note": null,
-     "ref": "p38–p40"
+     "ref": "p38–p40",
+     "uid": "title_死亡化身#k0002"
     },
     {
      "name": "生與死的輪舞",
@@ -105,7 +110,8 @@
      "text": "你明白死亡是新生的起始點，你可以通過死亡之力促使傷勢癒合。",
      "effect": "消耗 1 點死亡之力，接下來 24 小時獲得與稱號等級一致的快速醫療",
      "note": null,
-     "ref": "p41–p43"
+     "ref": "p41–p43",
+     "uid": "title_死亡化身#k0003"
     },
     {
      "name": "收割之鐮",
@@ -121,7 +127,8 @@
      "text": "你可以通過消耗一點死亡之力，使你的一次攻擊僅僅針對目標的靈魂。",
      "effect": "一次近戰白刃攻擊轉為接觸攻擊、無視格擋／傷害減免／能量抗力，造成嚴重精神傷害；視為招式，對無靈魂目標無效",
      "note": null,
-     "ref": "p45–p47"
+     "ref": "p45–p47",
+     "uid": "title_死亡化身#k0004"
     }
    ]
   }

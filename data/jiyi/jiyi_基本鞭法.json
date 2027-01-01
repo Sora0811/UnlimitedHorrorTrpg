@@ -29,7 +29,8 @@
      "effect": "使用鞭類武器時，關鍵屬性改爲敏捷， DP+2",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_基本鞭法#k0001"
     },
     {
      "name": "飛鳳鞭",
@@ -47,7 +48,8 @@
      "effect": "使用鞭類武器時， DP+2 。攻擊時，可通過一個敏捷檢定，只要有一個成功骰即纏上對方的武器，然後通過力量對抗，勝利可以將對方的武器奪過來，失敗會因被對方扯得失去平衡而在下一次行動前失去任何基於閃避的 AC 。",
      "note": null,
      "prerequisite": "鞭類武器",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_基本鞭法#k0002"
     },
     {
      "name": "鳳棲於梧",
@@ -65,7 +67,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_基本鞭法#k0003"
     },
     {
      "name": "鳳舞九天",
@@ -83,7 +86,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_基本鞭法#k0004"
     }
    ]
   }

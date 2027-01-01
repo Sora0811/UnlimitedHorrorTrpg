@@ -359,6 +359,11 @@
   let SEARCH_RUN = 0;
   let SEARCH_SHOW_ALL = false;
   let SEARCH_SHOW_KINDS = false;
+  let SEARCH_OP = '';
+  let SEARCH_LEVEL = '';
+  let SEARCH_PRICE = '';
+  const ROLE_LABEL = { get: '取得', upgrade: '條件提升', restrict: '限制・抵消', mention: '內文提及' };
+  const LEVEL_ORDER = ['D', 'C', 'B', 'A', 'AA', 'S'];
   const ACQ_LABEL = { direct: '隨資源特性', tree: '技能樹', upgrade: '提升', attached: '附屬／生成物' };
 
   // 簡→繁單字對照（zhconv zh-tw；查詢與索引文字做同一個轉換，只供比對）
@@ -381,9 +386,78 @@
   function itemHay(it) {
     if (it._h === undefined) {
       it._h = normText([it.name || '', it.summary || '', it.extra || '', it.kind || '', it.category || '',
-        it.level ? (it.level + '級') : '', it.price || ''].join(' '));
+        it.level ? (it.level + '級') : '', it.price || '', it.prerequisite || '',
+        (it.flags || []).join(' ')].join(' '));
     }
     return it._h;
+  }
+  function isMetaToken(t) {
+    if (/^(aa|s|a|b|c|d|dd|cc|bb|cd|bc|ab)級$/.test(t)) return true;
+    if (/^(aa|s|a|b|c|d)\+?\d*$/.test(t)) return true;
+    return ['血統','改造','稱號','物品','技能','特性','專長','技藝','瞳術','修真','魔導書','能量池','子資源','附屬'].indexOf(t) >= 0;
+  }
+  function hitRole(it, q) {
+    const tks = queryTokens(q).filter(function (t) { return t && !isMetaToken(t); });
+    if (!tks.length) return '';
+    const content = [it.name || '', it.summary || '', it.extra || '', it.prerequisite || ''].join('\n');
+    const cn = normText(content);
+    const REST = /失效|無效|不能|無法|不可|失去|取消|移除|免疫|壓制|阻止|禁止|抑制|抵消|抵抗|豁免|無視|不再/;
+    const UP = /提升|增加|再獲得|再增加|加成|強化/;
+    const COND = /若|如果|已有|擁有|當你|每次|同時|只要/;
+    const GET = /獲得|得到|賦予|提供|給予|使你|使目標|受.*影響/;
+    let role = '';
+    const rank = { '': 0, mention: 0, get: 1, upgrade: 2, restrict: 3 };
+    for (const tk of tks) {
+      if (!tk) continue;
+      let idx = 0;
+      const limit = 40;
+      let n = 0;
+      while ((idx = cn.indexOf(tk, idx)) >= 0 && n < limit) {
+        n++;
+        const before = cn.slice(0, idx);
+        const mStart = Math.max(before.lastIndexOf('。'), before.lastIndexOf('！'), before.lastIndexOf('？'), before.lastIndexOf('!'), before.lastIndexOf('?'), before.lastIndexOf('；'), before.lastIndexOf(';'), before.lastIndexOf('\n'));
+        const afterIdx = idx + tk.length;
+        let mEnd = -1;
+        for (const ch of ['。', '！', '？', '!', '?', '；', ';', '\n']) {
+          const p2 = cn.indexOf(ch, afterIdx);
+          if (p2 >= 0 && (mEnd < 0 || p2 < mEnd)) mEnd = p2;
+        }
+        const ctx = cn.slice(mStart + 1, mEnd < 0 ? cn.length : mEnd + 1);
+        let r = '';
+        if (REST.test(ctx)) r = 'restrict';
+        else if (UP.test(ctx) && COND.test(ctx)) r = 'upgrade';
+        else if (GET.test(ctx)) r = 'get';
+        if (rank[r] > rank[role]) role = r;
+        if (role === 'restrict') break;
+        idx += tk.length || 1;
+      }
+      if (role === 'restrict') break;
+    }
+    if (!role) {
+      const nm = normText(it.name || '');
+      if (tks.some(function (tk) { return tk && (nm === tk || nm.replace(/[（(].*$/, '') === tk); })) role = 'get';
+    }
+    return role || 'mention';
+  }
+  function priceTier(it) {
+    const p = String(it.price || '').trim();
+    if (!p) return '—';
+    const m = p.match(/(AA|S|A|B|C|D)/i);
+    if (!m) return '其他';
+    return m[1].toUpperCase();
+  }
+  function priceOrder(it) {
+    const p = String(it.price || '');
+    const m = p.match(/(AA|S|A|B|C|D)\s*\+?\s*(\d+)?/i);
+    if (!m) return 999999;
+    const base = { D: 600, DD: 600, C: 1200, B: 3600, A: 7200, AA: 10800, S: 14400 };
+    const t = m[1].toUpperCase();
+    return (base[t] || 0) + (m[2] ? parseInt(m[2], 10) : 0);
+  }
+  function levelRank(lv) {
+    const s = lv == null ? '' : String(lv);
+    const i = LEVEL_ORDER.indexOf(s);
+    return i < 0 ? 90 : i;
   }
   function itemMatches(it, q, tks) {
     const hay = itemHay(it);
@@ -453,74 +527,128 @@
   }
   function renderItemHits(q, items) {
     const wrap = document.createElement('div');
-    const kindCount = {};
-    items.forEach((it) => { kindCount[it.kind] = (kindCount[it.kind] || 0) + 1; });
-    const allKinds = Object.keys(kindCount).sort((a, b) => kindCount[b] - kindCount[a]);
+    items.forEach(function (it) { it._role = hitRole(it, q); });
     if (!items.length) return wrap;
-    const bar = document.createElement('div');
-    bar.className = 'item-filter';
-    const mkBtn = (k, label) => {
+    const mkChip = function (label, on, fn) {
       const b = document.createElement('button');
-      b.type = 'button'; b.className = 'item-chip' + (SEARCH_KIND === k ? ' on' : '');
-      b.textContent = label;
-      b.addEventListener('click', () => { SEARCH_KIND = k; runSearch(SEARCH_LAST_Q); });
-      return b;
+      b.type = 'button'; b.className = 'item-chip' + (on ? ' on' : '');
+      b.textContent = label; b.addEventListener('click', fn); return b;
     };
-    bar.appendChild(mkBtn('', '全部 ' + items.length));
+    // 類型
+    const kindCount = {};
+    items.forEach(function (it) { kindCount[it.kind] = (kindCount[it.kind] || 0) + 1; });
+    const allKinds = Object.keys(kindCount).sort(function (a, b) { return kindCount[b] - kindCount[a]; });
+    const bar = document.createElement('div'); bar.className = 'item-filter';
+    bar.appendChild(mkChip('全部 ' + items.length, SEARCH_KIND === '', function () { SEARCH_KIND = ''; runSearch(SEARCH_LAST_Q); }));
     const visKinds = SEARCH_SHOW_KINDS ? allKinds : allKinds.slice(0, 7);
-    visKinds.forEach((k) => bar.appendChild(mkBtn(k, k + ' ' + kindCount[k])));
+    visKinds.forEach(function (k) {
+      bar.appendChild(mkChip(k + ' ' + kindCount[k], SEARCH_KIND === k, function () { SEARCH_KIND = (SEARCH_KIND === k ? '' : k); runSearch(SEARCH_LAST_Q); }));
+    });
     if (allKinds.length > 7 && !SEARCH_SHOW_KINDS) {
-      const more = document.createElement('button');
-      more.type = 'button'; more.className = 'item-chip';
-      more.textContent = '+ 其他 ' + (allKinds.length - 7) + ' 類';
-      more.addEventListener('click', () => { SEARCH_SHOW_KINDS = true; runSearch(SEARCH_LAST_Q); });
-      bar.appendChild(more);
+      bar.appendChild(mkChip('+ 其他 ' + (allKinds.length - 7) + ' 類', false, function () { SEARCH_SHOW_KINDS = true; runSearch(SEARCH_LAST_Q); }));
     }
     wrap.appendChild(bar);
-    const shown = items.filter((it) => !SEARCH_KIND || it.kind === SEARCH_KIND);
+    // 級別
+    const lvCount = {};
+    items.forEach(function (it) { const k = (it.level == null || it.level === '') ? '—' : String(it.level); lvCount[k] = (lvCount[k] || 0) + 1; });
+    const lvs = Object.keys(lvCount).sort(function (a, b) { return levelRank(a) - levelRank(b); });
+    if (lvs.length > 1) {
+      const b2 = document.createElement('div'); b2.className = 'item-filter';
+      b2.appendChild(mkChip('級別：全部', SEARCH_LEVEL === '', function () { SEARCH_LEVEL = ''; runSearch(SEARCH_LAST_Q); }));
+      lvs.forEach(function (k) {
+        b2.appendChild(mkChip((k === '—' ? '無級別' : k) + ' ' + lvCount[k], SEARCH_LEVEL === k, function () { SEARCH_LEVEL = (SEARCH_LEVEL === k ? '' : k); runSearch(SEARCH_LAST_Q); }));
+      });
+      wrap.appendChild(b2);
+    }
+    // 價格
+    const prCount = {};
+    items.forEach(function (it) { const k = priceTier(it); prCount[k] = (prCount[k] || 0) + 1; });
+    const prs = Object.keys(prCount).sort(function (a, b) {
+      if (a === '—') return 1; if (b === '—') return -1;
+      const ia = LEVEL_ORDER.indexOf(a), ib = LEVEL_ORDER.indexOf(b);
+      return (ia < 0 ? 90 : ia) - (ib < 0 ? 90 : ib);
+    });
+    if (prs.length > 1) {
+      const b3 = document.createElement('div'); b3.className = 'item-filter';
+      b3.appendChild(mkChip('價格：全部', SEARCH_PRICE === '', function () { SEARCH_PRICE = ''; runSearch(SEARCH_LAST_Q); }));
+      prs.forEach(function (k) {
+        b3.appendChild(mkChip('價格 ' + k + ' ' + prCount[k], SEARCH_PRICE === k, function () { SEARCH_PRICE = (SEARCH_PRICE === k ? '' : k); runSearch(SEARCH_LAST_Q); }));
+      });
+      wrap.appendChild(b3);
+    }
+    // 操作（取得／條件提升／限制・抵消／內文提及）
+    const opCount = {};
+    items.forEach(function (it) { if (it._role) opCount[it._role] = (opCount[it._role] || 0) + 1; });
+    const ops = ['get', 'upgrade', 'restrict', 'mention'].filter(function (k) { return opCount[k]; });
+    if (ops.length > 1) {
+      const b4 = document.createElement('div'); b4.className = 'item-filter';
+      b4.appendChild(mkChip('操作：全部', SEARCH_OP === '', function () { SEARCH_OP = ''; runSearch(SEARCH_LAST_Q); }));
+      ops.forEach(function (k) {
+        b4.appendChild(mkChip(ROLE_LABEL[k] + ' ' + opCount[k], SEARCH_OP === k, function () { SEARCH_OP = (SEARCH_OP === k ? '' : k); runSearch(SEARCH_LAST_Q); }));
+      });
+      wrap.appendChild(b4);
+    }
+    const shownAll = items.filter(function (it) {
+      if (SEARCH_KIND && it.kind !== SEARCH_KIND) return false;
+      if (SEARCH_OP && it._role !== SEARCH_OP) return false;
+      if (SEARCH_LEVEL) { const k = (it.level == null || it.level === '') ? '—' : String(it.level); if (k !== SEARCH_LEVEL) return false; }
+      if (SEARCH_PRICE && priceTier(it) !== SEARCH_PRICE) return false;
+      return true;
+    });
+    const status = document.createElement('p'); status.className = 'tcount'; status.id = 'item-filter-status';
+    status.textContent = '顯示 ' + shownAll.length + ' / ' + items.length + ' 個項目' + (SEARCH_OP ? '（操作：' + ROLE_LABEL[SEARCH_OP] + '）' : '');
+    wrap.appendChild(status);
+    const shown = shownAll.slice().sort(function (a, b) {
+      const ap = (a.prerequisite || '').trim() ? 1 : 0, bp = (b.prerequisite || '').trim() ? 1 : 0;
+      if (ap !== bp) return ap - bp;
+      const cls = function (x) { if (x.kind === '物品' || x.kind === '附屬' || x.kind === '子資源') return 0; if (x.kind === '技能' || x.kind === '特性') return 1; return 2; };
+      const ac = cls(a), bc = cls(b);
+      if (ac !== bc) return ac - bc;
+      const al = levelRank(a.level), bl = levelRank(b.level);
+      if (al !== bl) return al - bl;
+      const apr = priceOrder(a), bpr = priceOrder(b);
+      if (apr !== bpr) return apr - bpr;
+      return String(a.name || '').localeCompare(String(b.name || ''));
+    });
     const groups = {};
-    shown.forEach((it) => { (groups[it.resource_id] = groups[it.resource_id] || []).push(it); });
+    shown.forEach(function (it) { (groups[it.resource_id] = groups[it.resource_id] || []).push(it); });
     const rids = Object.keys(groups);
     const GROUP_LIMIT = 20, PER_GROUP = 8;
     const visRids = SEARCH_SHOW_ALL ? rids : rids.slice(0, GROUP_LIMIT);
-    visRids.forEach((rid) => {
-      const g = document.createElement('div');
-      g.className = 'item-group';
-      const gh = document.createElement('div');
-      gh.className = 'item-group-name';
+    visRids.forEach(function (rid) {
+      const g = document.createElement('div'); g.className = 'item-group';
+      const gh = document.createElement('div'); gh.className = 'item-group-name';
       gh.textContent = String(rid || '').replace(/^[a-z]+_/, '').replace(/_/g, ' · ') + '（' + groups[rid].length + '）';
       g.appendChild(gh);
-      groups[rid].slice(0, PER_GROUP).forEach((it) => {
+      groups[rid].slice(0, PER_GROUP).forEach(function (it) {
         const a = document.createElement('a');
         a.className = 'item-hit'; a.target = '_blank'; a.rel = 'noopener';
-        a.href = 'samples/' + String(it.resource_id || '').replace('/', '__') + '.html'
-          + (it.anchor ? '#' + it.anchor : '');
+        a.href = 'samples/' + String(it.resource_id || '').replace('/', '__') + '.html' + (it.anchor ? '#' + it.anchor : '');
         const meta = [it.kind, it.level ? 'Lv ' + it.level : '', it.price || '', ACQ_LABEL[it.acquisition] || it.acquisition || ''].filter(Boolean);
         const ql = q.toLowerCase();
         const inName = (it.name || '').toLowerCase().includes(ql);
         const inSum = (it.summary || '').toLowerCase().includes(ql);
         const snip = (!inName && !inSum && it.extra) ? extraSnippet(it.extra, q) : '';
+        const roles = it._role ? ('<em class="irol irol-' + it._role + '">' + ROLE_LABEL[it._role] + '</em>') : '';
+        const fl = (it.flags || []).map(function (x) { return '<em class="iflag">' + mark(String(x), q) + '</em>'; }).join('');
         a.innerHTML = '<b>' + mark(it.name || '', q) + '</b>'
-          + '<span class="imeta">' + meta.map((x) => '<em>' + mark(String(x), q) + '</em>').join('') + '</span>'
+          + '<span class="imeta">' + roles + fl + meta.map(function (x) { return '<em>' + mark(String(x), q) + '</em>'; }).join('') + '</span>'
           + (it.prerequisite ? '<span class="ipre">前提：' + mark(String(it.prerequisite), q) + '</span>' : '')
           + (it.summary ? '<span class="isum">' + mark(String(it.summary).slice(0, 90), q) + '</span>' : '')
           + (snip ? '<span class="isum">內文：' + snip + '</span>' : '');
         g.appendChild(a);
       });
       if (groups[rid].length > PER_GROUP) {
-        const more = document.createElement('div');
-        more.className = 'item-more';
+        const more = document.createElement('div'); more.className = 'item-more';
         more.textContent = '此資源還有 ' + (groups[rid].length - PER_GROUP) + ' 個命中（可切換類型或縮小關鍵字）';
         g.appendChild(more);
       }
       wrap.appendChild(g);
     });
     if (rids.length > GROUP_LIMIT && !SEARCH_SHOW_ALL) {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'item-chip item-more-btn';
+      const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'item-chip item-more-btn';
       btn.textContent = '顯示更多資源群組（還有 ' + (rids.length - GROUP_LIMIT) + ' 組）';
-      btn.addEventListener('click', () => { SEARCH_SHOW_ALL = true; runSearch(SEARCH_LAST_Q); });
+      btn.addEventListener('click', function () { SEARCH_SHOW_ALL = true; runSearch(SEARCH_LAST_Q); });
       wrap.appendChild(btn);
     }
     return wrap;
@@ -631,7 +759,7 @@
     const hit = findTerm(q);
     const itemsAll = await loadItemIndex();
     if (run !== SEARCH_RUN) return;
-    if (q !== SEARCH_LAST_Q) { SEARCH_KIND = ''; SEARCH_SHOW_ALL = false; SEARCH_SHOW_KINDS = false; }
+    if (q !== SEARCH_LAST_Q) { SEARCH_KIND = ''; SEARCH_OP = ''; SEARCH_LEVEL = ''; SEARCH_PRICE = ''; SEARCH_SHOW_ALL = false; SEARCH_SHOW_KINDS = false; }
     SEARCH_LAST_Q = q;
     const tks = queryTokens(q);
     const itemHits = (itemsAll || []).filter((it) => itemMatches(it, q, tks)).sort((a, b) => {

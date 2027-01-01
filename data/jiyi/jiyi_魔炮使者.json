@@ -24,7 +24,8 @@
      "text": "你獲得 D 級魔力池，並習得一級魔彈煉成術。你獲得一個一級咒字。",
      "priceDefault": null,
      "effectivePrice": "D1000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_魔炮使者#l0001"
     },
     {
      "level": "C",
@@ -37,7 +38,8 @@
      "text": "你習得二級魔彈煉成術。你獲得一個二級咒字。",
      "priceDefault": null,
      "effectivePrice": "C3000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_魔炮使者#l0002"
     },
     {
      "level": "B",
@@ -50,7 +52,8 @@
      "text": "你習得三級魔彈煉成術。你獲得一個三級咒字。",
      "priceDefault": null,
      "effectivePrice": "B6000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_魔炮使者#l0003"
     },
     {
      "level": "A",
@@ -63,7 +66,8 @@
      "text": "你習得四級魔彈練成術。你獲得一個四級咒字。",
      "priceDefault": null,
      "effectivePrice": "A10000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_魔炮使者#l0004"
     },
     {
      "level": "S",
@@ -76,7 +80,8 @@
      "text": "你習得五級魔彈練成術。你獲得一個四級咒字。",
      "priceDefault": null,
      "effectivePrice": "S16000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "jiyi_魔炮使者#l0005"
     }
    ]
   },
@@ -120,7 +125,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0001"
     },
     {
      "name": "木",
@@ -138,7 +144,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0002"
     },
     {
      "name": "炎",
@@ -156,7 +163,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0003"
     },
     {
      "name": "蟲",
@@ -174,7 +182,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0004"
     },
     {
      "name": "風",
@@ -192,7 +201,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0005"
     },
     {
      "name": "刃",
@@ -210,7 +220,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0006"
     },
     {
      "name": "白",
@@ -228,7 +239,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0007"
     },
     {
      "name": "黑",
@@ -246,7 +258,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0008"
     }
    ]
   },
@@ -270,7 +283,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0009"
     },
     {
      "name": "狼",
@@ -288,7 +302,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0010"
     },
     {
      "name": "豬",
@@ -306,7 +321,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0011"
     },
     {
      "name": "蛇",
@@ -324,7 +340,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0012"
     },
     {
      "name": "靈",
@@ -342,7 +359,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0013"
     },
     {
      "name": "水",
@@ -360,7 +378,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0014"
     },
     {
      "name": "震",
@@ -378,7 +397,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0015"
     },
     {
      "name": "翔",
@@ -396,7 +416,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0016"
     }
    ]
   },
@@ -420,7 +441,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0017"
     },
     {
      "name": "鳥",
@@ -438,7 +460,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0018"
     },
     {
      "name": "光",
@@ -456,7 +479,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0019"
     },
     {
      "name": "蝕",
@@ -474,7 +498,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0020"
     }
    ]
   },
@@ -498,7 +523,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0021"
     },
     {
      "name": "爆",
@@ -516,7 +542,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0022"
     },
     {
      "name": "撼",
@@ -534,7 +561,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0023"
     },
     {
      "name": "龍",
@@ -552,7 +580,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0024"
     }
    ]
   },
@@ -576,7 +605,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_魔炮使者#k0025"
     }
    ]
   },

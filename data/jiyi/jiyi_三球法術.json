@@ -29,7 +29,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "擁有魔力池，需求智力 11 ，需求技能神祕學 5",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_三球法術#k0001"
     },
     {
      "name": "元素祈喚",
@@ -47,7 +48,8 @@
      "effect": "你習得了元素祈喚，現在你可以將元素球任意搭配，組合搭配，並進行元素祈喚。在你釋放元素祈喚時，依照你現在的元素球組合獲得對應的奧術寶典的法術，列表見下文。\n\n釋放元素祈喚是一個迅捷動作，並會消耗你 1 點魔力。你每次可以提前進行元素祈喚來獲得奧術寶典內的法術，最多提前獲得兩個，當你使用元素祈喚獲得第三個法術時替換最先讀取的法術。\n\n急速冷卻：冰 + 冰 + 冰\n\n幽靈漫步：冰 + 冰 + 雷\n\n強襲颶風：雷 + 雷 + 冰\n\n電磁脈衝：雷 + 雷 + 雷\n\n靈動迅捷：雷 + 雷 + 火\n\n混沌隕石：雷 + 火 + 火\n\n陽炎衝擊：火 + 火 + 火\n\n熔爐精靈：火 + 火 + 冰\n\n寒冰之牆：火 + 冰 + 冰\n\n超震聲波：火 + 冰 + 雷",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_三球法術#k0002"
     }
    ]
   },
@@ -85,7 +87,8 @@
      "power": "2",
      "profession": "精神",
      "components": "言語，姿勢",
-     "opposed": "意志"
+     "opposed": "意志",
+     "uid": "jiyi_三球法術#k0003"
     },
     {
      "name": "幽靈漫步：米瑞特之阻礙",
@@ -107,7 +110,8 @@
      "power": "2",
      "profession": "變化",
      "components": "言語，姿勢",
-     "opposed": "無"
+     "opposed": "無",
+     "uid": "jiyi_三球法術#k0004"
     },
     {
      "name": "強襲颶風：託納魯斯之爪",
@@ -129,7 +133,8 @@
      "power": "2",
      "profession": "塑能",
      "components": "言語，姿勢",
-     "opposed": "反射"
+     "opposed": "反射",
+     "uid": "jiyi_三球法術#k0005"
     },
     {
      "name": "電磁脈衝：恩多利昂的惡之混動",
@@ -151,7 +156,8 @@
      "power": "2",
      "profession": "塑能",
      "components": "言語，姿勢",
-     "opposed": "反射"
+     "opposed": "反射",
+     "uid": "jiyi_三球法術#k0006"
     },
     {
      "name": "靈動迅捷：迅猛作戰之魔令",
@@ -173,7 +179,8 @@
      "power": "2",
      "profession": "變化",
      "components": "言語，姿勢",
-     "opposed": "無"
+     "opposed": "無",
+     "uid": "jiyi_三球法術#k0007"
     },
     {
      "name": "混沌隕石：加拉隆的深淵之核",
@@ -195,7 +202,8 @@
      "power": "2",
      "profession": "塑能",
      "components": "言語，姿勢",
-     "opposed": "反射"
+     "opposed": "反射",
+     "uid": "jiyi_三球法術#k0008"
     },
     {
      "name": "陽炎衝擊：哈雷克之火葬魔咒",
@@ -217,7 +225,8 @@
      "power": "2",
      "profession": "塑能",
      "components": "言語，姿勢",
-     "opposed": "反射"
+     "opposed": "反射",
+     "uid": "jiyi_三球法術#k0009"
     },
     {
      "name": "熔爐精靈：卡爾維因的至邪產物",
@@ -239,7 +248,8 @@
      "power": "2",
      "profession": "創造",
      "components": "言語，姿勢",
-     "opposed": "無"
+     "opposed": "無",
+     "uid": "jiyi_三球法術#k0010"
     },
     {
      "name": "寒冰之牆：科瑞克斯的殺戮之牆",
@@ -260,7 +270,8 @@
      "produces": null,
      "power": "2",
      "profession": "創造",
-     "components": "言語，姿勢"
+     "components": "言語，姿勢",
+     "uid": "jiyi_三球法術#k0011"
     },
     {
      "name": "超震聲波：布魯馮特之無力聲波",
@@ -282,7 +293,8 @@
      "power": "2",
      "profession": "塑能",
      "components": "言語，姿勢",
-     "opposed": "意志"
+     "opposed": "意志",
+     "uid": "jiyi_三球法術#k0012"
     }
    ]
   }

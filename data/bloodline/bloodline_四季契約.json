@@ -30,7 +30,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "2",
-     "components": "無"
+     "components": "無",
+     "uid": "bloodline_四季契約#k0001"
     },
     {
      "name": "常春藤的路徑",
@@ -49,7 +50,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "4",
-     "components": "語言"
+     "components": "語言",
+     "uid": "bloodline_四季契約#k0002"
     },
     {
      "name": "潘多拉的禮物",
@@ -68,7 +70,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "6",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_四季契約#k0003"
     },
     {
      "name": "春天的祭典",
@@ -87,7 +90,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "10",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_四季契約#k0004"
     },
     {
      "name": "魂獸的覺醒",
@@ -106,7 +110,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "16",
-     "components": "語言"
+     "components": "語言",
+     "uid": "bloodline_四季契約#k0005"
     }
    ]
   },
@@ -131,7 +136,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "2",
-     "components": "無"
+     "components": "無",
+     "uid": "bloodline_四季契約#k0006"
     },
     {
      "name": "新春的親吻",
@@ -150,7 +156,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "4",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_四季契約#k0007"
     },
     {
      "name": "溫暖的愛撫",
@@ -169,7 +176,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "6",
-     "components": "姿勢"
+     "components": "姿勢",
+     "uid": "bloodline_四季契約#k0008"
     },
     {
      "name": "昨日的呼吸",
@@ -188,7 +196,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "10",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_四季契約#k0009"
     },
     {
      "name": "母親的恩惠",
@@ -207,7 +216,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "16",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_四季契約#k0010"
     }
    ]
   },
@@ -232,7 +242,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "2",
-     "components": "語言"
+     "components": "語言",
+     "uid": "bloodline_四季契約#k0011"
     },
     {
      "name": "惡意精靈",
@@ -251,7 +262,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "4",
-     "components": "無"
+     "components": "無",
+     "uid": "bloodline_四季契約#k0012"
     },
     {
      "name": "怒火焚血",
@@ -270,7 +282,8 @@
      "prerequisite": "你的生命槽至少有 1 點已經被嚴重或惡性傷害填滿。",
      "produces": null,
      "power": "6",
-     "components": "語言"
+     "components": "語言",
+     "uid": "bloodline_四季契約#k0013"
     },
     {
      "name": "汲取怒意",
@@ -289,7 +302,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "10",
-     "components": "無"
+     "components": "無",
+     "uid": "bloodline_四季契約#k0014"
     },
     {
      "name": "盛夏之火",
@@ -308,7 +322,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "16",
-     "components": "無"
+     "components": "無",
+     "uid": "bloodline_四季契約#k0015"
     }
    ]
   },
@@ -333,7 +348,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "2",
-     "components": "無"
+     "components": "無",
+     "uid": "bloodline_四季契約#k0016"
     },
     {
      "name": "烏爾夫之心",
@@ -352,7 +368,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "4",
-     "components": "姿勢"
+     "components": "姿勢",
+     "uid": "bloodline_四季契約#k0017"
     },
     {
      "name": "正午的豔陽",
@@ -371,7 +388,8 @@
      "prerequisite": "仙靈處於戶外的陽光下。",
      "produces": null,
      "power": "6",
-     "components": "姿勢"
+     "components": "姿勢",
+     "uid": "bloodline_四季契約#k0018"
     },
     {
      "name": "夏至的啓示",
@@ -390,7 +408,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "10",
-     "components": "姿勢"
+     "components": "姿勢",
+     "uid": "bloodline_四季契約#k0019"
     },
     {
      "name": "千陽的光輝",
@@ -409,7 +428,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "16",
-     "components": "語言，姿勢，材料"
+     "components": "語言，姿勢，材料",
+     "uid": "bloodline_四季契約#k0020"
     }
    ]
   },
@@ -434,7 +454,8 @@
      "prerequisite": "受影響者不能知道你的名字。",
      "produces": null,
      "power": "2",
-     "components": "無"
+     "components": "無",
+     "uid": "bloodline_四季契約#k0021"
     },
     {
      "name": "芭芭 - 雅加的傳說",
@@ -453,7 +474,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "4",
-     "components": "語言"
+     "components": "語言",
+     "uid": "bloodline_四季契約#k0022"
     },
     {
      "name": "雄獅的心臟",
@@ -472,7 +494,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "6",
-     "components": "語言"
+     "components": "語言",
+     "uid": "bloodline_四季契約#k0023"
     },
     {
      "name": "收割的氣息",
@@ -491,7 +514,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "10",
-     "components": "無"
+     "components": "無",
+     "uid": "bloodline_四季契約#k0024"
     },
     {
      "name": "芭芭雅佳的威儀",
@@ -510,7 +534,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "16",
-     "components": "無"
+     "components": "無",
+     "uid": "bloodline_四季契約#k0025"
     }
    ]
   },
@@ -535,7 +560,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "2",
-     "components": "姿勢"
+     "components": "姿勢",
+     "uid": "bloodline_四季契約#k0026"
     },
     {
      "name": "威壓光芒",
@@ -554,7 +580,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "4",
-     "components": "無"
+     "components": "無",
+     "uid": "bloodline_四季契約#k0027"
     },
     {
      "name": "疾病的兄弟",
@@ -573,7 +600,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "6",
-     "components": "姿勢"
+     "components": "姿勢",
+     "uid": "bloodline_四季契約#k0028"
     },
     {
      "name": "落葉歸根",
@@ -592,7 +620,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "10",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_四季契約#k0029"
     },
     {
      "name": "秋天的淚水",
@@ -611,7 +640,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "16",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_四季契約#k0030"
     }
    ]
   },
@@ -636,7 +666,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "2",
-     "components": "無"
+     "components": "無",
+     "uid": "bloodline_四季契約#k0031"
     },
     {
      "name": "悲傷之劍",
@@ -655,7 +686,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "4",
-     "components": "語言"
+     "components": "語言",
+     "uid": "bloodline_四季契約#k0032"
     },
     {
      "name": "悲傷之淚",
@@ -674,7 +706,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "6",
-     "components": "無"
+     "components": "無",
+     "uid": "bloodline_四季契約#k0033"
     },
     {
      "name": "悲傷之潮",
@@ -693,7 +726,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "10",
-     "components": "姿勢"
+     "components": "姿勢",
+     "uid": "bloodline_四季契約#k0034"
     },
     {
      "name": "悲傷之歌",
@@ -712,7 +746,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "16",
-     "components": "姿勢"
+     "components": "姿勢",
+     "uid": "bloodline_四季契約#k0035"
     }
    ]
   },
@@ -737,7 +772,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "2",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_四季契約#k0036"
     },
     {
      "name": "北風的呼吸",
@@ -756,7 +792,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "4",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_四季契約#k0037"
     },
     {
      "name": "惡魔的頜骨",
@@ -775,7 +812,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "6",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_四季契約#k0038"
     },
     {
      "name": "冰雪的歌聲",
@@ -794,7 +832,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "10",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_四季契約#k0039"
     },
     {
      "name": "嚴寒的國度",
@@ -813,7 +852,8 @@
      "prerequisite": null,
      "produces": null,
      "power": "16",
-     "components": "語言，姿勢"
+     "components": "語言，姿勢",
+     "uid": "bloodline_四季契約#k0040"
     }
    ]
   }

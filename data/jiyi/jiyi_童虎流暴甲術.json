@@ -29,7 +29,8 @@
      "effect": "學習後，得到的最初能力就是快速脫掉盔甲，不管是防彈衣還是動力裝甲。消耗 1 點意志或 1 點內力（其他能量也可），用一個整輪動作就可完全脫掉盔甲，該盔甲必須有 2 點以上防禦加值。\n\n同時所有看到的敵人都要進行一次意志鑑定， DC= 你的風度和體質上的自動成功。\n\n失敗的話會進入震懾 1 輪，就算成功，在接下來的 1 輪內，他們也不會攻擊你。\n\n異性在判定時 -3 不利，基佬自動失敗。\n\n一場戰鬥中同一個對手只受一次暴衣帶來效果。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_童虎流暴甲術#k0001"
     },
     {
      "name": "熟練暴甲",
@@ -47,7 +48,8 @@
      "effect": "當使用超過 10 次時，再投入 2 點 XP ，可以得到專業：脫衣術。\n\n以後每次戰時暴衣，就不消耗意志 / 能量。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_童虎流暴甲術#k0002"
     },
     {
      "name": "閃光變裝",
@@ -65,7 +67,8 @@
      "effect": "你在使用脫衣術時會發出強烈的光芒，讓人不能直視，除了意志以外還要進行一次強韌檢定，失敗得到等額的目眩點數。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_童虎流暴甲術#k0003"
     },
     {
      "name": "北斗暴衫拳",
@@ -83,7 +86,8 @@
      "effect": "必須穿着裝甲加值不超過 1/1 的襯衫形外套，在整輪暴衫同時，發出怪叫和打出拳法，下輪肉搏攻擊得到 +3DP 神聖加值。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_童虎流暴甲術#k0004"
     },
     {
      "name": "狂暴脫甲",
@@ -101,7 +105,8 @@
      "effect": "你如果擁有變身 / 狂暴能力（比如狼人的變形），可在整輪脫甲同時使用該能力，你可得到 1 點額外屬性，增加到任意身體屬性上。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_童虎流暴甲術#k0005"
     },
     {
      "name": "超能力換裝術",
@@ -119,7 +124,8 @@
      "effect": "如果在換裝的同時擺出合適的 POSE ，那麼本次戰鬥中你在所有檢定中獲得 +1 士氣加值。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_童虎流暴甲術#k0006"
     }
    ]
   }

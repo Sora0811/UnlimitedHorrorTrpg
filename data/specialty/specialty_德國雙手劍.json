@@ -31,7 +31,8 @@
      "text": "揮砍是再單純不過的強力攻擊。\n\n人物在進行近戰白刃攻擊檢定時，獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_德國雙手劍#l0001"
     },
     {
      "level": "2",
@@ -44,7 +45,8 @@
      "text": "如果你的對手架勢沉穩，那就試試咆哮吧。\n\n人物的威嚇（咆哮）檢定獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_德國雙手劍#l0002"
     },
     {
      "level": "3",
@@ -57,7 +59,8 @@
      "text": "勢大力沉，連人帶劍一刀兩斷。\n\n在受到近戰攻擊的時候，人物可以以一個反射動作進行一次 力量 + 白刃（格擋） 檢定，以這次檢定結果針對這次攻擊作爲你的格擋防禦，如果這麼做，你不會失去下個回合的迅捷動作，改爲你失去下個回合的移動動作。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_德國雙手劍#l0003"
     },
     {
      "level": "4",
@@ -70,7 +73,8 @@
      "text": "心體合一，劍動如雷。\n\n人物在進行近戰白刃攻擊時，可以以一個移動動作進行一次威嚇（咆哮）檢定，對手以意志對抗，若目標對抗失敗，則其在基礎防禦上承受差額的士氣減值，持續 1 輪， 這不會使其防禦降低至負數。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_德國雙手劍#l0004"
     },
     {
      "level": "5",
@@ -83,7 +87,8 @@
      "text": "架住攻擊，在敵人破綻大開之時反手一劍。\n\n當人物受到近戰攻擊後，可以消耗反射動作並支付 1 點意志力，之後對攻擊者進行一次近戰白刃攻擊。在這次攻擊中，人物必須承受等於對方攻擊成功數的無名減值，並且該次攻擊的傷害上限上降低關鍵屬性的一半的數值，但目標在基礎防禦上亦需要承受等同於人物白刃技能值的無名減值（僅針對人物該次攻擊）。如果目標的攻擊沒有造成任何傷害，則人物在反擊時無須承受攻擊上的減值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_德國雙手劍#l0005"
     }
    ]
   }

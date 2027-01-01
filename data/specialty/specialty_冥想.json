@@ -26,7 +26,8 @@
      "text": "每天 1 次，人物可以通過 2 小時的冥想恢復 1 點意志力。若人物具有通用能量池，則他可以選擇不恢復意志力，而改爲恢復其中一種通用能量 3 點。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_冥想#l0001"
     },
     {
      "level": "2",
@@ -39,7 +40,8 @@
      "text": "每天 1 次，人物可以通過 4 小時的冥想恢復 2 點意志力。若人物具有通用能量池，則他同時可以同時恢復所有通用能量 3 點，或其中一種通用能量 6 點。此效果與 1 級的效果不疊加，但是人物每天可以分別用兩種方式各冥想 1 次。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_冥想#l0002"
     },
     {
      "level": "3",
@@ -52,7 +54,8 @@
      "text": "當人物分別連續的使用兩種方式冥想時，可以視爲進行了一次長休息而獲得相應的好處。同時，若人物身處適合冥想的環境下（包括但不限於密室，寒玉牀等，具體由 ST 裁定 ），人物冥想所需的總時間減少一半。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_冥想#l0003"
     }
    ]
   },

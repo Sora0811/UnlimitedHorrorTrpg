@@ -26,7 +26,8 @@
      "text": "你在防禦上獲得等同於你當前召喚的決鬥怪獸數量*2點偏斜加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_決鬥大師#l0001"
     },
     {
      "level": "2",
@@ -39,7 +40,8 @@
      "text": "你控制的決鬥怪獸在對抗性檢定與防禦上獲得等同於本專長等級*2點專長加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_決鬥大師#l0002"
     },
     {
      "level": "3",
@@ -52,7 +54,8 @@
      "text": "你控制的決鬥怪獸在所有檢定與防禦上獲得等同於本專長等級/個附加成功。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_決鬥大師#l0003"
     },
     {
      "level": "4",
@@ -65,7 +68,8 @@
      "text": "你現在無須因額外操縱多隻決鬥怪獸而承受精神束縛點數，並且控制多隻決鬥怪獸所需的動作下降1級，最低降至迅捷動作。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_決鬥大師#l0004"
     },
     {
      "level": "5",
@@ -78,7 +82,8 @@
      "text": "你控制的決鬥怪獸在所有檢定上獲得【9加骰】。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_決鬥大師#l0005"
     }
    ]
   }

@@ -48,7 +48,8 @@
      "text": null,
      "priceDefault": null,
      "effectivePrice": "C+2000",
-     "priceSource": "原文"
+     "priceSource": "原文",
+     "uid": "gaizao_足球機械人GGO#l0001"
     }
    ]
   },
@@ -60,31 +61,36 @@
      "name": "足球機械人",
      "level": "一次性",
      "rank": "無",
-     "text": "你可以以一個標準動作，將自己變爲體積1的機械人，機械人的外貌在購買時自由設定。此特性改變的體積不會造成數據上的影響，只會影響佔地和視覺效果。在機械人狀態下變回原本的狀態，也是一個標準動作。只有在機械人狀態下，才能獲得本改造的屬性加值和使用殺人足球技能樹。你的學識+3級（最高到3），並且獲得專業-足球 ， 你的運動獲得特殊專業 ―― 踢足球。"
+     "text": "你可以以一個標準動作，將自己變爲體積1的機械人，機械人的外貌在購買時自由設定。此特性改變的體積不會造成數據上的影響，只會影響佔地和視覺效果。在機械人狀態下變回原本的狀態，也是一個標準動作。只有在機械人狀態下，才能獲得本改造的屬性加值和使用殺人足球技能樹。你的學識+3級（最高到3），並且獲得專業-足球 ， 你的運動獲得特殊專業 ―― 踢足球。",
+     "uid": "gaizao_足球機械人GGO#f0001"
     },
     {
      "name": "未來足球運動員",
      "level": "一次性",
      "rank": "無",
-     "text": "在購買時，選擇一個通用能量池綁定，所有相關支付能量使用綁定的能量池，並且可以選擇所綁定能量池關鍵屬性中的一項，替代敏捷作爲運動（踢足球）的關鍵屬性。"
+     "text": "在購買時，選擇一個通用能量池綁定，所有相關支付能量使用綁定的能量池，並且可以選擇所綁定能量池關鍵屬性中的一項，替代敏捷作爲運動（踢足球）的關鍵屬性。",
+     "uid": "gaizao_足球機械人GGO#f0002"
     },
     {
      "name": "屬性自由分配",
      "level": "一次性",
      "rank": "無",
-     "text": "6 點屬性，自由分配，最高不能超過3點"
+     "text": "6 點屬性，自由分配，最高不能超過3點",
+     "uid": "gaizao_足球機械人GGO#f0003"
     },
     {
      "name": "加值轉換",
      "level": "一次性",
      "rank": "無",
-     "text": "本改造提供的屬性加值類型改爲器械加值。"
+     "text": "本改造提供的屬性加值類型改爲器械加值。",
+     "uid": "gaizao_足球機械人GGO#f0004"
     },
     {
      "name": "球員之路",
      "level": "一次性",
      "rank": "無",
-     "text": "購買時，你從門將，後衛，中場，前鋒4個位置中選擇一個，使用對應技能樹中的技能時，額外獲得 4DP 內在加值。在購買其他位置的技能樹中的技能時，需要額外支付技能等級包含D支線數量 / 點 XP 。"
+     "text": "購買時，你從門將，後衛，中場，前鋒4個位置中選擇一個，使用對應技能樹中的技能時，額外獲得 4DP 內在加值。在購買其他位置的技能樹中的技能時，需要額外支付技能等級包含D支線數量 / 點 XP 。",
+     "uid": "gaizao_足球機械人GGO#f0005"
     }
    ]
   },
@@ -113,7 +119,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "專屬裝備"
+     "branch": "專屬裝備",
+     "uid": "gaizao_足球機械人GGO#k0001"
     },
     {
      "name": "足球腰帶",
@@ -131,7 +138,8 @@
      "note": "支付 D +500升級",
      "prerequisite": null,
      "produces": null,
-     "branch": "專屬裝備"
+     "branch": "專屬裝備",
+     "uid": "gaizao_足球機械人GGO#k0002"
     },
     {
      "name": "足球腰帶",
@@ -149,7 +157,8 @@
      "note": "支付DD+1000升級",
      "prerequisite": null,
      "produces": null,
-     "branch": "專屬裝備"
+     "branch": "專屬裝備",
+     "uid": "gaizao_足球機械人GGO#k0003"
     },
     {
      "name": "足球腰帶",
@@ -167,7 +176,8 @@
      "note": "支付CC+2000升級",
      "prerequisite": null,
      "produces": null,
-     "branch": "專屬裝備"
+     "branch": "專屬裝備",
+     "uid": "gaizao_足球機械人GGO#k0004"
     },
     {
      "name": "腳力增強鞋",
@@ -185,7 +195,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "專屬裝備"
+     "branch": "專屬裝備",
+     "uid": "gaizao_足球機械人GGO#k0005"
     },
     {
      "name": "腳力增強鞋",
@@ -203,7 +214,8 @@
      "note": "支付DD+1000升級",
      "prerequisite": null,
      "produces": null,
-     "branch": "專屬裝備"
+     "branch": "專屬裝備",
+     "uid": "gaizao_足球機械人GGO#k0006"
     },
     {
      "name": "腳力增強鞋",
@@ -221,7 +233,8 @@
      "note": "支付CC+2000升級",
      "prerequisite": null,
      "produces": null,
-     "branch": "專屬裝備"
+     "branch": "專屬裝備",
+     "uid": "gaizao_足球機械人GGO#k0007"
     },
     {
      "name": "閃星射球",
@@ -239,7 +252,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球前鋒"
+     "branch": "殺人足球前鋒",
+     "uid": "gaizao_足球機械人GGO#k0008"
     },
     {
      "name": "火焰射門",
@@ -257,7 +271,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球前鋒"
+     "branch": "殺人足球前鋒",
+     "uid": "gaizao_足球機械人GGO#k0009"
     },
     {
      "name": "魚雷射球",
@@ -275,7 +290,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球前鋒"
+     "branch": "殺人足球前鋒",
+     "uid": "gaizao_足球機械人GGO#k0010"
     },
     {
      "name": "幽靈火焰射球",
@@ -293,7 +309,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球前鋒"
+     "branch": "殺人足球前鋒",
+     "uid": "gaizao_足球機械人GGO#k0011"
     },
     {
      "name": "零角度射球",
@@ -311,7 +328,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球前鋒"
+     "branch": "殺人足球前鋒",
+     "uid": "gaizao_足球機械人GGO#k0012"
     },
     {
      "name": "黑暗火焰射門",
@@ -329,7 +347,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球前鋒"
+     "branch": "殺人足球前鋒",
+     "uid": "gaizao_足球機械人GGO#k0013"
     },
     {
      "name": "鬼影盤球",
@@ -347,7 +366,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球中場"
+     "branch": "殺人足球中場",
+     "uid": "gaizao_足球機械人GGO#k0014"
     },
     {
      "name": "毒藤傳球",
@@ -365,7 +385,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球中場"
+     "branch": "殺人足球中場",
+     "uid": "gaizao_足球機械人GGO#k0015"
     },
     {
      "name": "全方位盤球",
@@ -383,7 +404,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球中場"
+     "branch": "殺人足球中場",
+     "uid": "gaizao_足球機械人GGO#k0016"
     },
     {
      "name": "半彎月傳球",
@@ -401,7 +423,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球中場"
+     "branch": "殺人足球中場",
+     "uid": "gaizao_足球機械人GGO#k0017"
     },
     {
      "name": "引力盤球",
@@ -419,7 +442,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球中場"
+     "branch": "殺人足球中場",
+     "uid": "gaizao_足球機械人GGO#k0018"
     },
     {
      "name": "流星軌跡",
@@ -437,7 +461,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球中場"
+     "branch": "殺人足球中場",
+     "uid": "gaizao_足球機械人GGO#k0019"
     },
     {
      "name": "獅爪攔截",
@@ -455,7 +480,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球后衛"
+     "branch": "殺人足球后衛",
+     "uid": "gaizao_足球機械人GGO#k0020"
     },
     {
      "name": "戰車剷球",
@@ -473,7 +499,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球后衛"
+     "branch": "殺人足球后衛",
+     "uid": "gaizao_足球機械人GGO#k0021"
     },
     {
      "name": "黑暗戰車剷球",
@@ -491,7 +518,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球后衛"
+     "branch": "殺人足球后衛",
+     "uid": "gaizao_足球機械人GGO#k0022"
     },
     {
      "name": "全方位攔截",
@@ -509,7 +537,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球后衛"
+     "branch": "殺人足球后衛",
+     "uid": "gaizao_足球機械人GGO#k0023"
     },
     {
      "name": "軍艦剷球",
@@ -527,7 +556,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球后衛"
+     "branch": "殺人足球后衛",
+     "uid": "gaizao_足球機械人GGO#k0024"
     },
     {
      "name": "彎月攔截",
@@ -545,7 +575,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球后衛"
+     "branch": "殺人足球后衛",
+     "uid": "gaizao_足球機械人GGO#k0025"
     },
     {
      "name": "十字架撲救",
@@ -563,7 +594,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球門將"
+     "branch": "殺人足球門將",
+     "uid": "gaizao_足球機械人GGO#k0026"
     },
     {
      "name": "門將訓練",
@@ -581,7 +613,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球門將"
+     "branch": "殺人足球門將",
+     "uid": "gaizao_足球機械人GGO#k0027"
     },
     {
      "name": "彎月撲救",
@@ -599,7 +632,8 @@
      "note": null,
      "prerequisite": "習得“十字架撲救”",
      "produces": null,
-     "branch": "殺人足球門將"
+     "branch": "殺人足球門將",
+     "uid": "gaizao_足球機械人GGO#k0028"
     },
     {
      "name": "殘影撲救",
@@ -617,7 +651,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球門將"
+     "branch": "殺人足球門將",
+     "uid": "gaizao_足球機械人GGO#k0029"
     },
     {
      "name": "神盾",
@@ -635,7 +670,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球門將"
+     "branch": "殺人足球門將",
+     "uid": "gaizao_足球機械人GGO#k0030"
     },
     {
      "name": "黑暗神盾",
@@ -653,7 +689,8 @@
      "note": null,
      "prerequisite": null,
      "produces": null,
-     "branch": "殺人足球門將"
+     "branch": "殺人足球門將",
+     "uid": "gaizao_足球機械人GGO#k0031"
     }
    ]
   }

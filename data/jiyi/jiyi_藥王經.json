@@ -29,7 +29,8 @@
      "effect": "藥王經總綱，用以給醫道上無基礎者入門的序篇。醫療技能提升 1 級，至多到 2 ，並在醫療技能上獲得一項專業。",
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_藥王經#k0001"
     },
     {
      "name": "藥王經 入門",
@@ -47,7 +48,8 @@
      "effect": "你的醫療等級 +1 ，最高不超過5，並可在醫療技能上獲得一項專業。你的回春妙手專長增加 1 級。",
      "note": null,
      "prerequisite": "需要智力 4 需要醫療 3",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_藥王經#k0002"
     },
     {
      "name": "藥王經 熟習",
@@ -65,7 +67,8 @@
      "effect": "你的醫療等級 +1 ，最高不超過8， 同時你熟悉使用各種醫療工具，在環境裏存在足夠的醫療工具時 , ，你能在醫療檢定上獲得 6DP 環境加值。你的醫療檢定上獲得 9 加骰。",
      "note": null,
      "prerequisite": "藥王經 入門",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_藥王經#k0003"
     },
     {
      "name": "藥王經 精通",
@@ -83,7 +86,8 @@
      "effect": "你的醫療等級 +2 ，最高不超過10。你在醫療檢定上獲得 8 加骰。",
      "note": null,
      "prerequisite": "藥王經 熟習",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_藥王經#k0004"
     }
    ]
   }

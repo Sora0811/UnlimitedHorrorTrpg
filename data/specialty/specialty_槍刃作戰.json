@@ -26,7 +26,8 @@
      "text": "點槍轉劍，再點一槍，奈斯。\n\n當你使用槍械進行遠程射擊攻擊後 ， 你下一次使用白刃武器進行白刃攻擊的攻擊檢定會獲得本專長等級 /點專長加值 ，反之亦然。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_槍刃作戰#l0001"
     },
     {
      "level": "2",
@@ -39,7 +40,8 @@
      "text": "“ 刷刷刷刷””我乃葦名流劍聖，葦名一心是也” “ 砰！”\n\n你可以以一個標準動作分別使用槍械與白刃對一個目標進行一次攻擊，這是兩次攻擊。第一次攻擊不會造成傷害，目標使用感知+感受(察言觀色)與成功數進行對抗，失敗的話則針對第二次攻擊 ， 在防禦上失去失敗數的閃避防禦 。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_槍刃作戰#l0002"
     },
     {
      "level": "3",
@@ -52,7 +54,8 @@
      "text": "猶豫，就會敗北。\n\n每輪第一次攻擊時，若你使用虛招，則可以將槍械或白刃技能等級帶來的附加成功 /點DP 作爲洞察加值加入虛招對抗中。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_槍刃作戰#l0003"
     },
     {
      "level": "4",
@@ -65,7 +68,8 @@
      "text": "”喫我這招拔刀術！！” “ 狗東西，你掏槍出來做什麼！”\n\n角色在進行虛招對抗後，若勝出，則可以透支下一輪的標準動作對目標進行一次不附帶技能的白刃攻擊 並且此次攻擊獲得6DP的洞察加值 。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_槍刃作戰#l0004"
     },
     {
      "level": "5",
@@ -78,7 +82,8 @@
      "text": "葦名劍法，是無敵的。\n\n你在進行虛招對抗時可以獲得相當於手持的白刃或槍械的武器的武器傷害 /點DP加值，上限爲你的智力值的一半。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_槍刃作戰#l0005"
     }
    ]
   }

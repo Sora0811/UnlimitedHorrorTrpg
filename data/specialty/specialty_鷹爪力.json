@@ -31,7 +31,8 @@
      "text": "你雙手的天生武器傷害提升1L，並且在進行近戰肉搏攻擊時可以選擇將傷害類型改爲穿刺傷害或揮砍傷害。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_鷹爪力#l0001"
     },
     {
      "level": "2",
@@ -44,7 +45,8 @@
      "text": "你的雙手現在適於抓住敵人，你肉搏技能上由專業帶來的專業加值提升3點，並且在進行近戰肉搏攻擊時可以忽略目標任意1點非DR/-的傷害減免能力。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_鷹爪力#l0002"
     },
     {
      "level": "3",
@@ -57,7 +59,8 @@
      "text": "你的近戰肉搏攻擊如果命中，這次傷害中最多等同於你該次天生武器傷害恢復難度提升1級（如4點快速醫療可以恢復1點嚴重傷害）。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_鷹爪力#l0003"
     },
     {
      "level": "4",
@@ -70,7 +73,8 @@
      "text": "你的近戰肉搏攻擊還會對目標造成等同於你該次攻擊傷害值的流血點數，目標以強韌豁免，該流血點數不可疊加。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_鷹爪力#l0004"
     }
    ]
   }

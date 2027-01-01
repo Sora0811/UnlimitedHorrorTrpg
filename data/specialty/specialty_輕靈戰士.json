@@ -31,7 +31,8 @@
      "text": "人物在運動技能相關檢定上獲得等同於本專長等級的專長加值。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_輕靈戰士#l0001"
     },
     {
      "level": "2",
@@ -44,7 +45,8 @@
      "text": "人物的基礎移動速度增加等同於本專長等級 *3 米。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_輕靈戰士#l0002"
     },
     {
      "level": "3",
@@ -57,7 +59,8 @@
      "text": "人物在防禦上獲得等同於本專長等級 +1 點閃避防禦。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_輕靈戰士#l0003"
     },
     {
      "level": "4",
@@ -70,7 +73,8 @@
      "text": "人物在進行跳躍時無須助跑，並且可以忽略困難地形帶來的影響。同時獲得 1 點防禦附加成功。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_輕靈戰士#l0004"
     }
    ]
   }

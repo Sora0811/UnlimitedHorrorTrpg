@@ -26,7 +26,8 @@
      "text": "你現在即使不持用對應的武器也能獲得巨武戰士專長帶來的所有好處，並且當你施展“順勢斬”時，你可以選擇只對範圍內任意名目標進行攻擊，而不再強制攻擊觸及範圍內的所有單位。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_巨人戰士#l0001"
     },
     {
      "level": "2",
@@ -39,7 +40,8 @@
      "text": "你在肉搏技能上獲得衝撞專業，並且該專業帶來的加值提升3點，你的天生武器現在適合用於進行衝撞，並且當你進行衝撞時，若你在該次衝撞對抗中勝出，你還可以對目標造成等同於你勝出數的物理嚴重傷害，傷害上限爲力量+肉搏+武器傷害。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_巨人戰士#l0002"
     },
     {
      "level": "3",
@@ -52,7 +54,8 @@
      "text": "你在進行移動時，你可以同時支付1點意志力，之後分別對該次移動中進入你觸及範圍（無論是主動進入還是被動進入都會計算在內）內的單位進行一次衝撞。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_巨人戰士#l0003"
     },
     {
      "level": "4",
@@ -65,7 +68,8 @@
      "text": "你的體積每比5高4點，你在衝撞對抗中便可獲得2個附加成功（若該體積不計入生物體積補正規則，則同樣無法計入本級專長內）。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_巨人戰士#l0004"
     },
     {
      "level": "5",
@@ -78,7 +82,8 @@
      "text": "每場景一次，當你使用意志力的基礎用法強化你與力量或耐力相關的檢定時，你可以爲此額外支付1點意志力。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_巨人戰士#l0005"
     }
    ]
   }

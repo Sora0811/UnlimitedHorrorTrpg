@@ -39,7 +39,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_八極拳#k0001"
     },
     {
      "name": "抱",
@@ -57,7 +58,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_八極拳#k0002"
     },
     {
      "name": "擔",
@@ -75,7 +77,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_八極拳#k0003"
     },
     {
      "name": "提",
@@ -93,7 +96,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_八極拳#k0004"
     },
     {
      "name": "挎",
@@ -111,7 +115,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_八極拳#k0005"
     },
     {
      "name": "纏",
@@ -129,7 +134,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_八極拳#k0006"
     }
    ]
   },
@@ -153,7 +159,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_八極拳#k0007"
     },
     {
      "name": "活步",
@@ -171,7 +178,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_八極拳#k0008"
     },
     {
      "name": "寸勁",
@@ -189,7 +197,8 @@
      "effect": null,
      "note": null,
      "prerequisite": null,
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_八極拳#k0009"
     }
    ]
   },
@@ -213,7 +222,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "六大開全部技法",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_八極拳#k0010"
     },
     {
      "name": "疾步",
@@ -231,7 +241,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "活步",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_八極拳#k0011"
     },
     {
      "name": "疊勁",
@@ -249,7 +260,8 @@
      "effect": null,
      "note": null,
      "prerequisite": "寸勁",
-     "produces": null
+     "produces": null,
+     "uid": "jiyi_八極拳#k0012"
     }
    ]
   },

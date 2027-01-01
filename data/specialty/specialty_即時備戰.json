@@ -26,7 +26,8 @@
      "text": "人物可以以迅捷動作拔出一把隨身攜帶的武器。人物可以將從箭袋中取箭的動作與任何其他動作結合而不佔用迅捷動作。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_即時備戰#l0001"
     },
     {
      "level": "2",
@@ -39,7 +40,8 @@
      "text": "人物可以將拔出一把武器的動作與移動動作相互結合而不佔用任何動作，或者也可以以一個迅捷動作同時拔出兩把武器，或者以一個移動動作收起武器（入鞘視爲收起武器）。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_即時備戰#l0002"
     },
     {
      "level": "3",
@@ -52,7 +54,8 @@
      "text": "人物的雙手更加靈活，人物可以以一個自由動作同時拔出兩把武器，他可以將拔出兩把武器的動作與其他的動作相互結合而不佔用任何動作。此外，人物可以以一個迅捷動作收起武器。",
      "priceDefault": null,
      "effectivePrice": null,
-     "priceSource": null
+     "priceSource": null,
+     "uid": "specialty_即時備戰#l0003"
     }
    ]
   },
