@@ -158,8 +158,15 @@ python build\rebuild_all.py           # 完整重建（可重跑；不刪 sample
 - 稽核：`work/_site_audit_2027.py`（E1–E4）
 - 報告：本檔
 
-## 10. commit
-- 見 git log（本檔提交時一併記錄）。
+## 10. commit 與線上
+
+- 本輪 commit：2e1dd30e（回執輪 R1–R4／M1–M2：逐級前提與限制標記、本級/選級複製、搜尋分類篩選排序、稽核 E1–E4、重建入口、單元穩定 uid）；基線 c4fe00ce；已 push origin main。
+- 線上（GitHub Pages，CRLF 正規化後逐檔比對）：
+eader/script.js、
+eader/style.css、
+eader/samples/bloodline_荒古聖體.html、
+eader/samples/title_太陽階梯.html、data/index/items.json 皆 **SAME**（含新 marker：isMetaToken、preview-data、
+eviewStatus）。
 
 ## 11. R2 獨立覆核紀錄（2027-01-01）
 
